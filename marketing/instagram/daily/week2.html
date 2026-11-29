@@ -91,6 +91,23 @@ const D = {
                [5.7, 'The cadenzas', 'His own are lost.', 'Mozart’s cadenzas for this concerto do not survive, so every pianist has to supply them.'],
                [11.1, 'Listen for', 'A march on tiptoe.', 'The strings alone, very quiet, all playing the same notes. Trumpets and drums soon take over.', ['I', '0:00', '13:54']],
                [16.5, 'Listen for', 'Then the famous song.', 'In the slow movement, the piano takes the long, dreaming melody over a soft pulse in threes.', ['II', '1:30', '7:15']]] },
+  // 5–6 Dec stories (week 3: feed posts are made separately, in week3.html; `post` kept for completeness).
+  M6: { img: ['img/hodler-woodcutter.jpg', '50% 30%'], sbg: '88% 0%', credit: 'Ferdinand Hodler, The Woodcutter, 1910. Musée d’Orsay, Paris',
+       end: 'Mahler<br>Symphony No. 6, “Tragic”',
+       post: { label: 'Mahler · Symphony No. 6 · 1903–04', head: 'Like the fall of an axe.',
+               stop: ['IV', '12:50', '31:07'], line: 'In the finale a hammer strikes at the height of the march: a heavy, dull crash.' },
+       beats: [[0.3, 'Mahler · Maiernigg, 1903–04', 'Written in happy summers.', 'Newly married to Alma, a second daughter born in June 1904. Yet this is his darkest symphony.'],
+               [5.7, 'The “Tragic”', 'It ends in the minor.', 'The only one of Mahler’s symphonies that does. The nickname is not in the score.'],
+               [11.1, 'Listen for', 'Major turns to minor.', 'Trumpets blare a major chord, and it fades into minor over a stiff drum beat. The symphony’s signature.', ['I', '1:40', '24:56']],
+               [16.5, 'Listen for', 'Like the fall of an axe.', 'In the finale a hammer strikes, a heavy, dull crash at the height of the march. Count the blows.', ['IV', '12:50', '31:07']]] },
+  F: { img: ['img/halonen-washing.jpg', '50% 50%'], credit: 'Pekka Halonen, Washing on the Ice, 1900. Ateneum Art Museum, Helsinki',
+       end: 'Sibelius<br>Finlandia',
+       post: { label: 'Sibelius · Finlandia · 1899–1900', head: 'Finland awakes.',
+               stop: ['I', '5:25', '9:26'], line: 'Everything calms, and the woodwinds play a slow, noble hymn. It is Sibelius’s own.' },
+       beats: [[0.3, 'Sibelius · Helsinki, 1899', 'Music for a protest.', 'Written for the Press Celebrations, a covert protest against Russian censorship. The last tableau: “Finland Awakes”.'],
+               [5.7, '6 December', 'Finland’s Independence Day.', 'Declared in 1917. The hymn at the heart of Finlandia is sung there almost as a second anthem.'],
+               [11.1, 'Listen for', 'Dark, heavy brass.', 'Slow, threatening chords open the piece: the weight of oppression.', ['I', '0:00', '9:26']],
+               [16.5, 'Listen for', 'Then a hymn of hope.', 'Everything calms, and the woodwinds play a slow, noble melody. Not a folk tune: Sibelius wrote it.', ['I', '5:25', '9:26']]] },
 };
 const q = new URLSearchParams(location.search);
 const kind = q.get('k') || 'post';

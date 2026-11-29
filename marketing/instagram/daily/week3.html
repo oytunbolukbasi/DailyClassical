@@ -1,0 +1,189 @@
+<!doctype html>
+<meta charset="utf-8">
+<!-- Week of 29 Nov – 6 Dec 2026: one visual idea per piece. Same palette and Literata as weeks 1–2, but every day
+     gets its own layout (a detail crop, a rhythm, a score-like wave, a pair of letters, a recurring motif, a
+     diary page, three hammer blows, a date), so the grid does not repeat. Posts only; stories stay on week2.html.
+     ?d=<day key>. 1080×1350. Type floor: body 40 px, titles 72 px, credits 22 px.
+     Render: ./week3-render.sh (headless Chrome screenshot → out/week3/2026-MM-DD-post.jpg). -->
+<style>
+@font-face { font-family: Lit; src: url('../../../ios/DailyClassical/Resources/Fonts/Literata-Regular.ttf'); font-weight: 400; }
+@font-face { font-family: Lit; src: url('../../../ios/DailyClassical/Resources/Fonts/Literata-Medium.ttf'); font-weight: 500; }
+@font-face { font-family: Lit; src: url('../../../ios/DailyClassical/Resources/Fonts/Literata-Italic.ttf'); font-weight: 400; font-style: italic; }
+:root { --ink: #111010; --ink2: #1C1A18; --cream: #F0EBE3; --paper: #EFE8DC; --text: #E6DFD5; --gold: #D4AE84; --golddk: #8C6436;
+        --mute: #B3ABA1; --dim: #8A837B; --inkdim: #6E665D; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1080px; height: 1350px; overflow: hidden; background: var(--ink); }
+body { font-family: Lit, serif; color: var(--cream); -webkit-font-smoothing: antialiased; }
+#root { position: relative; width: 1080px; height: 1350px; overflow: hidden; }
+.sans { font-family: -apple-system, 'SF Pro Text', 'Helvetica Neue', sans-serif; }
+.abs { position: absolute; }
+.label { font-size: 26px; letter-spacing: .16em; text-transform: uppercase; font-weight: 600; color: var(--gold); white-space: nowrap; }
+.big { font-weight: 500; letter-spacing: -.015em; line-height: 1.06; text-wrap: balance; }
+.body { font-size: 42px; line-height: 1.34; color: var(--text); text-wrap: pretty; }
+.mark { font-size: 28px; color: var(--mute); }
+.credit { font-size: 22px; line-height: 1.35; color: var(--dim); }
+.img { background-repeat: no-repeat; background-size: cover; }
+.num { font-variant-numeric: tabular-nums; }
+.light { background: var(--paper); color: #1E1B17; }
+.light .label { color: var(--golddk); } .light .body { color: #2B2722; } .light .mark, .light .credit { color: var(--inkdim); }
+i { font-style: italic; }
+</style>
+<body><div id="root"></div>
+<script>
+const P = 'img/w3/';
+// A crop of a painting: show the source rectangle [x, y, w, h] (in source pixels, source size [W, H]) in a box bw wide.
+const crop = (file, [W, H], [x, y, w, h], bw) => { const k = bw / w;
+  return `background-image:url(${P}${file});background-size:${W * k}px ${H * k}px;background-position:${-x * k}px ${-y * k}px;background-repeat:no-repeat`; };
+// The whole painting, small, with the detail's rectangle marked: says "this is a detail" without words.
+const locator = (file, [W, H], [x, y, w, h], tw) => { const k = tw / W;
+  return `<div style="position:relative;width:${tw}px;height:${H * k}px;flex:none;background:url(${P}${file}) center/cover;box-shadow:0 0 0 1px rgba(240,235,227,.18)">
+    <div style="position:absolute;inset:0;background:rgba(17,16,16,.45)"></div>
+    <div style="position:absolute;left:${x * k}px;top:${y * k}px;width:${w * k}px;height:${h * k}px;${crop(file, [W, H], [x, y, w, h], w * k)};box-shadow:0 0 0 2px var(--gold)"></div></div>`; };
+
+// Footer: credit on the left, wordmark on the right.
+const foot = (credit) => `<div class="abs" style="left:72px;right:72px;bottom:56px;display:flex;align-items:flex-end;gap:24px">
+  <div class="credit sans" style="flex:1">${credit}</div><div class="mark">DailyClassical</div></div>`;
+
+const DAYS = {
+  // Sun 29 Nov. Idea: a detail crop. In the foreground of Kasprzycki's park view someone waves a handkerchief at a
+  // departing gig; the post is about the farewell concert. The locator shows where the detail sits in the painting.
+  chopin: () => { const f = 'chopin-piano-concerto-1.jpg', S = [4000, 2789], R = [900, 1672, 1700, 1117];
+    return `<div class="abs" style="left:0;top:0;width:1080px;height:710px;${crop(f, S, R, 1080)}"></div>
+    <div class="abs" style="left:0;top:550px;width:1080px;height:161px;background:linear-gradient(180deg,rgba(17,16,16,0),rgba(17,16,16,.9))"></div>
+    <div class="abs" style="left:72px;right:72px;top:758px">
+      <div class="label sans">Chopin · Piano Concerto No. 1 · 1830</div>
+      <div class="big" style="font-size:92px;margin-top:20px;white-space:nowrap">Goodbye to Warsaw.</div>
+      <div class="body" style="margin-top:30px">11 October 1830: Chopin, twenty, plays his new concerto at a farewell concert. Three weeks later he leaves Poland, and never returns.</div>
+    </div>
+    <div class="abs" style="left:72px;right:72px;bottom:60px;display:flex;align-items:center;gap:24px">
+      ${locator(f, S, R, 150)}
+      <div class="credit sans" style="flex:1">Detail: Wincenty Kasprzycki,<br>View of Morysinek, 1834.<br>National Museum in Warsaw</div>
+      <div class="mark" style="align-self:flex-end">DailyClassical</div>
+    </div>`; },
+  // Mon 30 Nov. Idea: the rhythm itself, drawn. The Allegretto's long, short-short, long, long as bars, stacked in
+  // four rows the way the movement stacks it (times from the guide's stops), each row heavier than the last.
+  beethoven: () => { const f = 'beethoven-symphony-7.jpg';
+    const rows = [['0:05', 'low strings', 8, .34], ['0:45', 'second violins', 13, .5], ['1:30', 'first violins', 19, .72], ['2:10', 'full orchestra', 28, 1]];
+    const bar = (h, o) => [2, 1, 1, 2, 2].map((u) => `<i style="display:block;width:${u * 27 - 9}px;height:${h}px;background:rgba(30,27,23,${o});border-radius:2px"></i>`).join('');
+    return `<!--light--><div class="abs" style="left:0;top:0;width:1080px;height:390px;${crop(f, [3570, 2458], [0, 520, 3570, 1289], 1080)}"></div>
+    <div class="abs" style="left:72px;right:72px;top:438px">
+      <div class="label sans">Beethoven · Symphony No. 7 · II. Allegretto</div>
+      <div class="big" style="font-size:84px;margin-top:20px">Long, short-short,<br>long, long.</div>
+    </div>
+    <div class="abs sans" style="left:72px;right:72px;top:722px;display:grid;grid-template-columns:118px 1fr 300px;row-gap:0;align-items:center;font-size:34px">
+      ${rows.map(([t, who, h, o]) => `<div class="num" style="font-weight:600;color:var(--golddk);height:66px;line-height:66px">${t}</div>
+        <div style="display:flex;gap:9px;align-items:center">${bar(h, o)}<span style="width:14px"></span>${bar(h, o)}</div>
+        <div style="text-align:right;color:rgba(30,27,23,${Math.max(o, .62)});font-weight:${o === 1 ? 600 : 400}">${who}</div>`).join('')}
+    </div>
+    <div class="abs body" style="left:72px;right:72px;top:1012px;font-size:40px">One walking rhythm, and each time it returns another layer is added. The first audience, in 1813, demanded it again on the spot.</div>
+    ${foot('Detail: Pieter Bruegel the Elder, The Peasant Dance, c. 1568.<br>Kunsthistorisches Museum, Vienna')}`; },
+
+  // Tue 1 Dec. Idea: a score-like wave. The opening bars of the Prélude as dots by pitch; the low G that starts every
+  // wave is gold. The headline is the title of Anna Magdalena Bach's copy: "senza Basso".
+  bach: () => { const f = 'bach-cello-suite-1.jpg';
+    const bars = [[0, 7, 16, 14, 16, 7, 16, 7], [0, 9, 17, 16, 17, 9, 17, 9], [0, 11, 17, 16, 17, 11, 17, 11], [0, 12, 16, 14, 16, 12, 16, 12]];
+    const notes = bars.flatMap((b) => [...b, ...b]);
+    const X = (i) => 10 + i * 14.54, Y = (n) => 150 - n * 7.4;
+    const wave = `<svg width="936" height="170" viewBox="0 0 936 170" style="position:absolute;left:0;top:0;overflow:visible">
+      <polyline points="${notes.map((n, i) => `${X(i)},${Y(n)}`).join(' ')}" fill="none" stroke="rgba(240,235,227,.28)" stroke-width="2" stroke-linejoin="round"/>
+      ${notes.map((n, i) => n === 0 ? `<circle cx="${X(i)}" cy="${Y(n)}" r="11" fill="#D4AE84"/>` : `<circle cx="${X(i)}" cy="${Y(n)}" r="5" fill="#F0EBE3"/>`).join('')}</svg>`;
+    return `<div class="abs" style="left:0;top:0;width:1080px;height:540px;${crop(f, [2539, 3187], [0, 300, 2539, 1270], 1080)}"></div>
+    <div class="abs" style="left:0;top:380px;width:1080px;height:161px;background:linear-gradient(180deg,rgba(17,16,16,0),var(--ink))"></div>
+    <div class="abs" style="left:72px;right:72px;top:572px">
+      <div class="label sans">Bach · Cello Suite No. 1 · c. 1717–23</div>
+      <div class="big" style="font-size:104px;margin-top:14px;font-style:italic;font-weight:400">senza Basso.</div>
+      <div class="body" style="font-size:40px;margin-top:22px">“Without a bass”, says Anna Magdalena Bach’s copy. Yet the lowest note of each wave in the Prélude makes a bass line of its own.</div>
+    </div>
+    <div class="abs" style="left:72px;width:936px;top:1016px;height:170px">${wave}</div>
+    ${foot('Giacomo Ceruti, Portrait of a Cello Player, c. 1740 (detail).<br>Kunsthistorisches Museum, Vienna')}`; },
+
+  // Wed 2 Dec. Idea: a corrected dedication. One name struck through, another set under it, over Courbet's Alps
+  // (painted on the lake where the concerto was written).
+  tchaikovsky: () => { const f = 'tchaikovsky-violin-concerto.jpg';
+    return `<div class="abs img" style="inset:0;background-image:url(${P}${f});background-size:auto 1350px;background-position:38% 0"></div>
+    <div class="abs" style="inset:0;background:linear-gradient(180deg,rgba(17,16,16,0) 36%,rgba(17,16,16,.93) 52%,var(--ink) 64%)"></div>
+    <div class="abs" style="left:72px;right:72px;top:668px">
+      <div class="label sans">Tchaikovsky · Violin Concerto · 1878</div>
+      <div style="font-size:46px;font-style:italic;color:var(--mute);margin-top:26px">Dedicated to</div>
+      <div class="big" style="font-size:108px;margin-top:6px;white-space:nowrap"><span style="position:relative;color:var(--dim)">Leopold Auer<span style="position:absolute;left:-10px;right:-10px;top:56%;height:5px;background:var(--gold)"></span></span></div>
+      <div class="big" style="font-size:108px;margin-top:4px;white-space:nowrap">Adolph Brodsky</div>
+      <div class="body" style="font-size:40px;margin-top:28px">Auer would not play it. Brodsky gave the first performance, in Vienna on 4 December 1881.</div>
+    </div>
+    ${foot('Gustave Courbet, Panoramic View of the Alps,<br>Les Dents du Midi, 1877. The Cleveland Museum of Art')}`; },
+
+  // Thu 3 Dec. Idea: a triptych. Hokusai's wave cut into three panels, one per "symphonic sketch"; the call that
+  // links the first and the last is marked under panels I and III.
+  debussy: () => { const f = 'debussy-la-mer.jpg', S = [3859, 2594], pw = 280, ph = 565, gap = 48;
+    const sw = S[0] / 3, cap = [['I', '0:50 · a short call'], ['II', ''], ['III', '0:40 · the call returns']];
+    return `<!--light--><div class="abs" style="left:72px;right:72px;top:68px">
+      <div class="label sans">Debussy · La mer · 1905</div>
+      <div class="big" style="font-size:84px;margin-top:18px">Three sketches,<br>one picture.</div>
+    </div>
+    <div class="abs" style="left:72px;top:318px;display:flex;gap:${gap}px">
+      ${cap.map(([n, c], i) => `<div style="width:${pw}px"><div style="width:${pw}px;height:${ph}px;${crop(f, S, [i * sw, 0, sw, S[1]], pw)};box-shadow:0 0 0 1px rgba(30,27,23,.18), 0 18px 40px rgba(60,45,25,.18)"></div>
+        <div style="font-size:44px;font-weight:500;margin-top:20px;line-height:1">${n}</div>
+        <div class="sans" style="font-size:26px;margin-top:8px;color:var(--golddk);font-weight:600;white-space:nowrap">${c}</div></div>`).join('')}
+    </div>
+    <div class="abs body" style="left:72px;right:72px;top:1024px;font-size:40px">Debussy asked for Hokusai’s wave on the cover of the first edition. A call from the first sketch returns in the storm of the last.</div>
+    ${foot('Katsushika Hokusai, Under the Wave off Kanagawa, c. 1830–32.<br>The Metropolitan Museum of Art, New York')}`; },
+
+  // Fri 4 Dec. Idea: a diary. Two dates set large, a day apart: finished on the 9th, played on the 10th.
+  // Above them, a detail of The Swing (the shoe in mid-air).
+  mozart: () => { const f = 'mozart-piano-concerto-21.jpg';
+    const day = (n, what) => `<div><div class="big num" style="font-size:230px;line-height:.9;color:var(--cream)">${n}</div>
+      <div style="font-size:46px;font-style:italic;color:var(--gold);margin-top:14px">${what}</div></div>`;
+    return `<div class="abs" style="left:0;top:0;width:1080px;height:560px;${crop(f, [3186, 4000], [560, 1750, 1900, 985], 1080)}"></div>
+    <div class="abs" style="left:0;top:400px;width:1080px;height:161px;background:linear-gradient(180deg,rgba(17,16,16,0),var(--ink))"></div>
+    <div class="abs" style="left:72px;right:72px;top:598px">
+      <div class="label sans">Mozart · Piano Concerto No. 21 · March 1785</div>
+      <div style="display:flex;align-items:flex-start;gap:44px;margin-top:34px">
+        ${day('9', 'finished')}
+        <div style="flex:1;height:2px;background:var(--gold);opacity:.6;margin-top:104px"></div>
+        ${day('10', 'played')}
+      </div>
+      <div class="body" style="font-size:40px;margin-top:40px">Mozart finished the concerto in Vienna one day and played it the next, at a concert of his own in the Burgtheater.</div>
+    </div>
+    ${foot('Detail: Jean-Honoré Fragonard, The Swing, 1767–68.<br>The Wallace Collection, London')}`; },
+
+  // Sat 5 Dec. Idea: three marks on the finale's timeline, the third one hollow: the hammer blow Mahler removed.
+  // Hodler's woodcutter above ("like the fall of an axe" is Mahler's own instruction for the sound).
+  mahler: () => { const f = 'mahler-symphony-6.jpg', len = 31 * 60 + 7, W = 936;
+    const blows = [['13:10', 13 * 60 + 10, 1], ['17:50', 17 * 60 + 50, 1], ['29:10', 29 * 60 + 10, 0]];
+    return `<!--light--><div class="abs" style="left:0;top:0;width:1080px;height:656px;${crop(f, [3067, 4000], [0, 110, 3067, 1863], 1080)}"></div>
+    <div class="abs" style="left:72px;right:72px;top:698px">
+      <div class="label sans">Mahler · Symphony No. 6 · IV. Finale</div>
+      <div class="big" style="font-size:80px;margin-top:18px">The third blow<br>is missing.</div>
+    </div>
+    <div class="abs sans" style="left:72px;width:${W}px;top:958px;height:120px">
+      <div style="position:absolute;left:0;right:0;top:36px;height:3px;background:rgba(30,27,23,.28)"></div>
+      ${blows.map(([t, s, solid]) => { const x = W * s / len;
+        return `<div style="position:absolute;left:${x - 9}px;top:0;width:18px;height:74px;${solid ? 'background:#1E1B17' : 'background:var(--paper);border:4px dashed var(--golddk)'}"></div>
+          <div class="num" style="position:absolute;left:${x - 80}px;width:160px;text-align:center;top:84px;font-size:30px;font-weight:600;color:${solid ? '#1E1B17' : 'var(--golddk)'}">${t}</div>`; }).join('')}
+      <div class="num" style="position:absolute;left:0;top:84px;font-size:30px;color:var(--inkdim)">0:00</div>
+    </div>
+    <div class="abs body" style="left:72px;right:72px;top:1100px;font-size:40px">Mahler wrote three hammer blows, then removed the last. Listen for the sudden stillness.</div>
+    ${foot('Detail: Ferdinand Hodler, The Woodcutter, 1910. Musée d’Orsay, Paris')}`; },
+
+  // Sun 6 Dec, Finnish Independence Day. Idea: the post is the piece's own journey: the ground runs from dark to
+  // the snow of Halonen's painting, and the hymn's timecode sits in the snow.
+  sibelius: () => { const f = 'sibelius-finlandia.jpg';
+    return `<div class="abs" style="inset:0;background:linear-gradient(180deg,var(--ink) 0%,var(--ink) 30%,#5b554f 44%,#EEEAE6 54%)"></div>
+    <div class="abs img" style="left:0;top:584px;width:1080px;height:766px;background-image:url(${P}${f});-webkit-mask-image:linear-gradient(180deg,transparent 0,#000 120px)"></div>
+    <div class="abs" style="left:72px;right:72px;top:68px">
+      <div class="label sans">Sibelius · Finlandia · 1900</div>
+      <div class="big" style="font-size:96px;margin-top:20px">From darkness<br>to light.</div>
+      <div class="body" style="font-size:40px;margin-top:28px;color:var(--cream)">Written for a protest against Russian censorship. Heavy brass, a call to struggle, then a hush.</div>
+    </div>
+    <div class="abs" style="left:72px;top:870px;color:#1E1B17">
+      <div class="big num" style="font-size:150px;line-height:1">5:25</div>
+      <div style="font-size:46px;font-style:italic;margin-top:8px">the hymn begins</div>
+    </div>
+    <div class="abs sans" style="left:72px;bottom:56px;font-size:22px;line-height:1.35;color:#5E564D">Pekka Halonen,<br>Washing on the Ice, 1900.<br>Ateneum Art Museum,<br>Finnish National Gallery, Helsinki</div>
+    <div class="abs" style="right:72px;bottom:56px;font-size:28px;color:#5E564D">DailyClassical</div>`; },
+};
+const key = new URLSearchParams(location.search).get('d') || 'chopin';
+const html = DAYS[key]();
+const root = document.getElementById('root');
+if (html.startsWith('<!--light-->')) root.classList.add('light');
+root.innerHTML = html;
+</script>
