@@ -74,6 +74,20 @@ const V = {
   //   en: prices differ by country, so a percentage instead ("up to": US is 23%, euro 33%).
   tr: () => V.b({ small: '699,99 TL', big: '499,99 TL', strike: true }),
   en: () => V.b({ small: 'Up to', big: '33% off' }),
+  // Instagram feed post (1080×1350, English-only account): the same block as `en`, larger, with one line that says
+  // what the offer is. The painting fades into paper below the gate so the text has a calm ground. Type floor 28 px.
+  ig: () => `<div class="abs" style="inset:0;background:var(--paper)"></div>
+    <div class="abs" style="left:0;top:0;width:1080px;height:988px;${crop(...MO, [0, 430, 1900, 1739], 1080)}"></div>
+    <div class="abs" style="left:0;top:600px;width:1080px;height:390px;background:linear-gradient(180deg,rgba(239,232,220,0),rgba(239,232,220,.8) 62%,var(--paper))"></div>
+    <div class="abs" style="left:76px;top:722px;height:104px;padding:0 34px 2px;display:flex;align-items:center;gap:24px;background:#1E1B17;border-radius:13px;box-shadow:0 0 0 1.5px rgba(212,174,132,.55) inset;white-space:nowrap;font-variant-numeric:lining-nums">
+      <span style="font-size:42px;color:rgba(240,235,227,.8)">Up to</span><span style="font-size:62px;font-weight:500;color:var(--gold)">33% off</span></div>
+    <div class="abs" style="left:68px;top:848px;display:flex;align-items:stretch;gap:42px;color:#1E1B17">
+      <div class="word" style="font-size:212px">Coda</div>
+      <div style="display:flex;gap:14px;padding:28px 0 10px"><i style="display:block;width:5px;background:#1E1B17"></i><i style="display:block;width:20px;background:#1E1B17"></i></div></div>
+    <div class="abs" style="left:76px;top:1090px;font-size:44px;color:#2B2722;white-space:nowrap">Lifetime Premium · until 31 December</div>
+    <div class="abs" style="left:76px;right:76px;top:1202px;display:flex;justify-content:space-between;align-items:baseline">
+      <div class="sans code" style="font-size:44px;color:var(--golddk)">CODA26</div>
+      <div class="mark" style="color:#4A433B;font-size:30px">DailyClassical</div></div>`,
 
   // c. The sign as a window. On ink, the coda sign's oval opens onto the fireworks; the word and the code sit beside
   //    it like a title page. The quietest of the three and the one that survives the smallest thumbnail.
@@ -89,7 +103,26 @@ const V = {
       <div class="mark" style="margin-top:26px;color:var(--mute);font-size:24px">DailyClassical</div>
     </div>`; },
 };
+
 const q = new URLSearchParams(location.search);
+// Instagram story (1080×1920): the feed post's block, kept clear of the top 250 px and bottom 340 px. The paper
+// between y 1380 and 1540 is left empty for the link sticker the owner adds in Instagram; the cue sits above it.
+V.story = () => `<div class="abs" style="inset:0;background:var(--paper)"></div>
+    <div class="abs" style="left:0;top:0;width:1080px;height:940px;${crop(...MO, [0, 400, 1700, 1480], 1080)}"></div>
+    <div class="abs" style="left:0;top:600px;width:1080px;height:342px;background:linear-gradient(180deg,rgba(239,232,220,0),rgba(239,232,220,.8) 62%,var(--paper))"></div>
+    <div class="abs" style="left:76px;top:730px;height:104px;padding:0 34px 2px;display:flex;align-items:center;gap:24px;background:#1E1B17;border-radius:13px;box-shadow:0 0 0 1.5px rgba(212,174,132,.55) inset;white-space:nowrap;font-variant-numeric:lining-nums">
+      <span style="font-size:42px;color:rgba(240,235,227,.8)">Up to</span><span style="font-size:62px;font-weight:500;color:var(--gold)">33% off</span></div>
+    <div class="abs" style="left:68px;top:852px;display:flex;align-items:stretch;gap:42px;color:#1E1B17">
+      <div class="word" style="font-size:212px">Coda</div>
+      <div style="display:flex;gap:14px;padding:28px 0 10px"><i style="display:block;width:5px;background:#1E1B17"></i><i style="display:block;width:20px;background:#1E1B17"></i></div></div>
+    <div class="abs" style="left:76px;top:1090px;font-size:44px;color:#2B2722;white-space:nowrap">Lifetime Premium · until 31 December</div>
+    <div class="abs" style="left:76px;right:76px;top:1186px;display:flex;justify-content:space-between;align-items:baseline">
+      <div class="sans code" style="font-size:44px;color:var(--golddk)">CODA26</div>
+      <div class="mark" style="color:#4A433B;font-size:30px">DailyClassical</div></div>
+    <div class="abs" style="left:0;right:0;top:1300px;text-align:center;font-size:42px;font-style:italic;color:#4A433B;white-space:nowrap">Tap the link to redeem</div>
+    ${q.get('guide') ? '<div class="abs" style="left:240px;top:1380px;width:600px;height:160px;outline:2px dashed #f0f"></div><div class="abs" style="left:0;top:250px;width:1080px;height:1330px;outline:2px solid #0af"></div>' : ''}`;
+const SIZE = { ig: [1080, 1350], story: [1080, 1920] };
+if (SIZE[q.get('v')]) for (const e of [document.documentElement, document.body, document.getElementById('root')]) { e.style.width = SIZE[q.get('v')][0] + 'px'; e.style.height = SIZE[q.get('v')][1] + 'px'; }
 document.getElementById('root').innerHTML = (V[q.get('v')] || V.a)() +
   (q.get('guide') ? '<div class="abs" style="left:150px;top:0;width:900px;height:900px;box-shadow:0 0 0 2px #f0f inset"></div>' : '');
 </script>
