@@ -5,6 +5,13 @@
 #   ./render.sh ig       the Instagram feed post, 1080×1350 → out/coda-instagram.jpg
 #   ./render.sh story    the Instagram story, 1080×1920 → out/coda-story.jpg
 cd "$(dirname "$0")"
+# ./render.sh video [frames dir]   the animated story, 13 s → out/coda-story.mp4 (frames go to a temp dir, not the repo)
+if [[ "$1" == video ]]; then
+  frames="${2:-${TMPDIR:-/tmp}/coda-story-frames}"; rm -rf "$frames"; mkdir -p out
+  node ../../instagram/daily/render-frames.mjs "coda.html?v=story-video" 1080 1920 "$frames" 30 &&
+  swift ../../../design/app-store/video/encode.swift "$frames" out/coda-story.mp4 1080 1920 30 && echo out/coda-story.mp4
+  exit
+fi
 mkdir -p out
 vs=($@); [[ $# -eq 0 ]] && vs=(tr en)
 for v in $vs; do
