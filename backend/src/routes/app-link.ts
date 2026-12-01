@@ -32,6 +32,7 @@ export type AppLinkDeps = {
 };
 
 const RETENTION_DAYS = 400;
+const CODA_REDEEM_URL = "https://apps.apple.com/redeem?ctx=offercodes&id=6820556910&code=CODA26";
 const PREVIEW_TTL = 5 * 60_000;
 
 export function appLinkRoutes(deps: Partial<AppLinkDeps> = {}) {
@@ -55,6 +56,18 @@ export function appLinkRoutes(deps: Partial<AppLinkDeps> = {}) {
       if (piece) return c.html(previewPage(piece, shareLinkUrl(tags), appStoreUrl(ct)));
     }
     return c.redirect(appStoreUrl(ct), 302);
+  });
+
+  // GET /coda: the year-end offer (custom code CODA26, valid to 31 Dec 2026). Counted like /app
+  // (campaign "coda" unless utm_campaign says otherwise), then straight to the App Store's
+  // redemption sheet with the code filled in.
+  routes.get("/coda", async (c) => {
+    const tags = tagsOf((k) => c.req.query(k));
+    if (!tags.campaign) tags.campaign = "coda";
+    if (c.req.method === "GET") await record(c, tags, campaignToken(tags));
+    c.header("Cache-Control", "no-store");
+    c.header("Referrer-Policy", "no-referrer");
+    return c.redirect(CODA_REDEEM_URL, 302);
   });
 
   return routes;
