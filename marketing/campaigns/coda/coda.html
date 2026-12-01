@@ -1,0 +1,95 @@
+<!doctype html>
+<meta charset="utf-8">
+<!-- "Coda": the year-end Lifetime Premium offer (code CODA26, until 31 Dec 2026). One image for the in-app message
+     and the push notification: 1200×900 (4:3, shown scaledToFill); the push thumbnail crops the centred square, so
+     everything essential sits inside x 150–1050. The chosen design is b (Monet), shipped in two language versions with a
+     price badge: ?v=tr and ?v=en. a, b, c are the badge-less candidates.   Render: ./render.sh  → out/coda-tr.jpg, coda-en.jpg
+       a  Whistler's falling rocket, full bleed, under a gold coda sign
+       b  Monet's magpie on the gate (one last note on a stave), "Coda" closed by a final double barline
+       c  the coda sign as a window onto the fireworks, on ink
+     ?guide=1 draws the push thumbnail's square. -->
+<style>
+@font-face { font-family: Lit; src: url('../../../ios/DailyClassical/Resources/Fonts/Literata-Regular.ttf'); font-weight: 400; }
+@font-face { font-family: Lit; src: url('../../../ios/DailyClassical/Resources/Fonts/Literata-Medium.ttf'); font-weight: 500; }
+@font-face { font-family: Lit; src: url('../../../ios/DailyClassical/Resources/Fonts/Literata-Italic.ttf'); font-weight: 400; font-style: italic; }
+@font-face { font-family: Lit; src: url('../../../ios/DailyClassical/Resources/Fonts/Literata-MediumItalic.ttf'); font-weight: 500; font-style: italic; }
+:root { --ink: #111010; --cream: #F0EBE3; --paper: #EFE8DC; --gold: #D4AE84; --golddk: #8C6436; --mute: #B3ABA1; --inkdim: #6E665D; }
+* { margin: 0; padding: 0; box-sizing: border-box; }
+html, body { width: 1200px; height: 900px; overflow: hidden; background: var(--ink); }
+body { font-family: Lit, serif; color: var(--cream); -webkit-font-smoothing: antialiased; }
+#root { position: relative; width: 1200px; height: 900px; overflow: hidden; }
+.sans { font-family: -apple-system, 'SF Pro Text', 'Helvetica Neue', sans-serif; }
+.abs { position: absolute; }
+.word { font-weight: 500; letter-spacing: -.015em; line-height: 1; white-space: nowrap; }
+.code { font-weight: 600; letter-spacing: .3em; margin-right: -.3em; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.mark { font-size: 26px; white-space: nowrap; }
+</style>
+<body><div id="root"></div>
+<script>
+const W = 1200, H = 900;
+// Show the source rectangle [x, y, w, h] of a painting (source size [SW, SH]) in a box bw wide.
+const crop = (file, [SW, SH], [x, y, w, h], bw) => { const k = bw / w;
+  return `background-image:url(img/${file});background-size:${SW * k}px ${SH * k}px;background-position:${-x * k}px ${-y * k}px;background-repeat:no-repeat`; };
+const WH = ['whistler-falling-rocket.jpg', [1957, 2600]], MO = ['monet-magpie.jpg', [3200, 2170]];
+
+// The coda sign (𝄌), drawn rather than set from a music font: an oval ring, heavy at the sides and thin at top and
+// bottom, crossed by a vertical and a horizontal hairline that run out past it. `fill` is what shows through the ring.
+const codaSign = ({ cx, cy, rx, ry, t, ext, color = 'var(--gold)', hair = 3, fill = 'none', id = 'cs' }) => {
+  const ix = rx - t, iy = ry - t * .3;
+  return `<svg class="abs" style="left:0;top:0" width="${W}" height="${H}" viewBox="0 0 ${W} ${H}">
+    <defs><clipPath id="${id}"><ellipse cx="${cx}" cy="${cy}" rx="${ix}" ry="${iy}"/></clipPath></defs>
+    ${fill === 'none' ? '' : fill}
+    <path fill="${color}" fill-rule="evenodd" d="M${cx - rx},${cy}a${rx},${ry} 0 1,0 ${2 * rx},0a${rx},${ry} 0 1,0 ${-2 * rx},0Z
+      M${cx - ix},${cy}a${ix},${iy} 0 1,0 ${2 * ix},0a${ix},${iy} 0 1,0 ${-2 * ix},0Z"/>
+    <rect fill="${color}" x="${cx - hair / 2}" y="${cy - ry - ext}" width="${hair}" height="${2 * (ry + ext)}"/>
+    <rect fill="${color}" x="${cx - rx - ext}" y="${cy - hair / 2}" width="${2 * (rx + ext)}" height="${hair}"/></svg>`; };
+
+const V = {
+  // a. The falling rocket. Whistler's gold sparks coming down over the Thames are the year's last notes; the coda
+  //    sign hangs among them in the same gold. Stack: wordmark, sign, word, code, all on the centre line.
+  a: () => `<div class="abs" style="inset:0;${crop(...WH, [0, 250, 1957, 1468], W)}"></div>
+    <div class="abs" style="inset:0;background:radial-gradient(ellipse 60% 70% at 50% 62%,rgba(17,16,16,.5),rgba(17,16,16,.12) 70%),linear-gradient(180deg,rgba(17,16,16,.25),rgba(17,16,16,0) 30%,rgba(17,16,16,.55))"></div>
+    ${codaSign({ cx: 600, cy: 318, rx: 118, ry: 158, t: 30, ext: 62 })}
+    <div class="abs word" style="left:0;right:0;top:556px;text-align:center;font-size:150px;font-style:italic;color:var(--cream)">Coda</div>
+    <div class="abs sans code" style="left:0;right:0;top:752px;text-align:center;font-size:40px;color:var(--gold)">CODA26</div>
+    <div class="abs mark" style="left:0;right:0;top:828px;text-align:center;color:rgba(240,235,227,.6);font-size:22px">DailyClassical</div>`,
+
+  // b. The last note. Monet's magpie sits on the top rail of a gate that reads like a stave with one note left on it.
+  //    The word is set in the snow below and closed, like a score, by a final double barline (thin, then thick).
+  b: (badge = '') => `<div class="abs" style="inset:0;${crop(...MO, [0, 520, 2020, 1515], W)}"></div>
+    <div class="abs" style="left:0;right:0;bottom:0;height:400px;background:linear-gradient(180deg,rgba(239,232,220,0),rgba(239,232,220,.62) 55%,rgba(239,232,220,.8))"></div>
+    <div class="abs" style="left:432px;top:612px;display:flex;align-items:stretch;gap:34px;color:#1E1B17">
+      <div><div class="word" style="font-size:168px">Coda</div></div>
+      <div style="display:flex;gap:11px;padding:22px 0 8px"><i style="display:block;width:4px;background:#1E1B17"></i><i style="display:block;width:16px;background:#1E1B17"></i></div>
+    </div>
+    <div class="abs" style="left:440px;width:498px;top:806px;display:flex;justify-content:space-between;align-items:baseline">
+      <div class="sans code" style="font-size:34px;color:var(--golddk)">CODA26</div>
+      <div class="mark" style="color:#4A433B;font-size:24px">DailyClassical</div></div>
+    ${badge && `<div class="abs" style="left:440px;top:500px;height:92px;padding:0 30px 2px;display:flex;align-items:center;gap:22px;background:#1E1B17;border-radius:12px;box-shadow:0 0 0 1.5px rgba(212,174,132,.55) inset;white-space:nowrap;font-variant-numeric:lining-nums tabular-nums">
+      <span style="font-size:36px;color:rgba(240,235,227,.78);${badge.strike ? 'text-decoration:line-through;text-decoration-thickness:2.5px;text-decoration-color:var(--cream)' : ''}">${badge.small}</span>
+      <span style="font-size:54px;font-weight:500;color:var(--gold);letter-spacing:-.005em">${badge.big}</span></div>`}`,
+  // The chosen image (variant b) with the price badge: an ink plate with a gold hairline, set on the word's left edge,
+  // so badge, word and code read as one block. The server picks the file by device language.
+  //   tr: old price struck through, new price in gold (Turkish number format).
+  //   en: prices differ by country, so a percentage instead ("up to": US is 23%, euro 33%).
+  tr: () => V.b({ small: '699,99 TL', big: '499,99 TL', strike: true }),
+  en: () => V.b({ small: 'Up to', big: '33% off' }),
+
+  // c. The sign as a window. On ink, the coda sign's oval opens onto the fireworks; the word and the code sit beside
+  //    it like a title page. The quietest of the three and the one that survives the smallest thumbnail.
+  c: () => { const s = { cx: 372, cy: 450, rx: 180, ry: 242, t: 33, ext: 58, id: 'cw' }, ix = s.rx - s.t, iy = s.ry - s.t * .3, bw = 2 * ix + 8, bh = 2 * iy + 8;
+    const src = [560, 120, 1260, 1260 * bh / bw];
+    return `<div class="abs" style="inset:0;background:radial-gradient(ellipse 70% 80% at 31% 50%,#1F1C19,var(--ink) 75%)"></div>
+    <div class="abs" style="left:${s.cx - bw / 2}px;top:${s.cy - bh / 2}px;width:${bw}px;height:${bh}px;border-radius:50%;${crop(...WH, src, bw)}"></div>
+    ${codaSign(s)}
+    <div class="abs" style="left:690px;top:306px">
+      <div class="word" style="font-size:142px;font-style:italic;margin-left:-6px">Coda</div>
+      <div style="width:64px;height:3px;background:var(--gold);margin:40px 0 34px"></div>
+      <div class="sans code" style="font-size:40px;color:var(--gold)">CODA26</div>
+      <div class="mark" style="margin-top:26px;color:var(--mute);font-size:24px">DailyClassical</div>
+    </div>`; },
+};
+const q = new URLSearchParams(location.search);
+document.getElementById('root').innerHTML = (V[q.get('v')] || V.a)() +
+  (q.get('guide') ? '<div class="abs" style="left:150px;top:0;width:900px;height:900px;box-shadow:0 0 0 2px #f0f inset"></div>' : '');
+</script>

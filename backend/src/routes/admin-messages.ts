@@ -404,7 +404,7 @@ async function messagesView(email: string, ok?: string, err?: string) {
         </div>
         <div class="row">
           ${linkPicker()}
-          <label class="grow">Görsel <input name="image" data-p="image" placeholder="https://www.dailyclassical.co/images/…jpg"></label>
+          <label class="grow">Görsel <input name="image" data-p="image" placeholder="https://www.dailyclassical.co/images/…jpg · {lang} = tr/en"></label>
         </div>
         <div class="foot">
           <label>Kime <select name="audience">${(Object.keys(AUDIENCES) as Audience[]).map((a) => html`<option value="${a}">${AUDIENCES[a]}</option>`)}</select></label>
@@ -486,7 +486,7 @@ async function messagesView(email: string, ok?: string, err?: string) {
         </div>
         <div class="row">
           ${linkPicker()}
-          <label class="grow">Görsel <input name="image" data-q="image" placeholder="https://www.dailyclassical.co/images/…jpg"></label>
+          <label class="grow">Görsel <input name="image" data-q="image" placeholder="https://www.dailyclassical.co/images/…jpg · {lang} = tr/en"></label>
         </div>
         <div class="foot">
           <label>Kime <select name="audience">${(Object.keys(AUDIENCES) as Audience[]).map((a) => html`<option value="${a}">${AUDIENCES[a]}</option>`)}</select></label>
@@ -591,7 +591,7 @@ for (const [prefix, form] of [["p", document.querySelector('form[action$="/push"
     const key = el.dataset[prefix];
     const out = document.getElementById(prefix + "-" + key);
     if (!out) return;
-    if (key === "image") { out.hidden = !/^https:\\/\\//.test(el.value); if (!out.hidden) out.src = el.value; return; }
+    if (key === "image") { out.hidden = !/^https:\\/\\//.test(el.value); if (!out.hidden) out.src = el.value.replaceAll("{lang}", "tr"); return; }
     if (key === "button") out.hidden = !el.value.trim();
     out.textContent = el.value.trim() || (key === "title" ? "Başlık" : key === "body" ? "Metin" : "Buton");
   });

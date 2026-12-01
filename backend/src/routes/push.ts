@@ -4,6 +4,7 @@ import { sql } from "../db/client.js";
 import { optionalUserId } from "../lib/auth.js";
 import { hashResetToken } from "../lib/reset-token.js";
 import { enforceRateLimit } from "../lib/rate-limit.js";
+import { localizedImage } from "../lib/push-sender.js";
 
 /**
  * Push notifications and in-app messages from our own server (no third party). The admin page
@@ -104,7 +105,7 @@ push.get("/messages", async (c) => {
       body: (tr ? m.body_tr : m.body_en)?.trim() ?? "",
       button: (tr ? m.button_tr : m.button_en)?.trim() || null,
       link: m.link,
-      imageUrl: m.image_url,
+      imageUrl: localizedImage(m.image_url, q.locale),
       endsAt: m.ends_at ? new Date(m.ends_at).toISOString() : null,
     }))
     .filter((m) => m.title && m.body);

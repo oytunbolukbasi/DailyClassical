@@ -32,12 +32,17 @@ export async function recipients(c: Pick<CampaignRow, "audience" | "test_only">)
       and (${c.audience} = 'all' or (${c.audience} = 'premium') = is_premium)`;
 }
 
+/** An image URL may hold `{lang}` for a per-language image (e.g. a price badge): "tr" or "en". */
+export function localizedImage(url: string | null, locale: string): string | null {
+  return url ? url.replaceAll("{lang}", locale === "tr" ? "tr" : "en") : null;
+}
+
 export function messageFor(c: CampaignRow, locale: string): ApnsMessage | null {
   const tr = locale === "tr";
   const title = (tr ? c.title_tr : c.title_en)?.trim();
   const body = (tr ? c.body_tr : c.body_en)?.trim();
   if (!title || !body) return null;
-  return { title, body, link: c.link, imageUrl: c.image_url, campaignId: c.id };
+  return { title, body, link: c.link, imageUrl: localizedImage(c.image_url, locale), campaignId: c.id };
 }
 
 export async function sendCampaign(c: CampaignRow): Promise<{ sent: number; failed: number }> {
