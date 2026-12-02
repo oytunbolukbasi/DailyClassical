@@ -5,11 +5,13 @@ Definition: one or two sentences, written for the pop-over.
 
 | Term | Short | Definition |
 | --- | --- | --- |
+| A cappella | Voices alone, without instruments | Italian for "in the manner of the chapel": music sung by voices alone, with no instrumental accompaniment. |
 | Alborada | A Spanish morning song, a dance to greet the sunrise | Spanish for "dawn song": a lively folk piece played or sung at daybreak, typical of Galicia and Asturias in northern Spain, often for bagpipe or pipe and drum. |
 | Alla turca | In the "Turkish" style, imitating Janissary bands | Italian for "in the Turkish manner": music that imitates, often only distantly, the Ottoman Janissary bands (mehter), with a march rhythm, loud unison tunes, repeated figures and the sound of drums and cymbals. It was a European fashion of the 18th century, not real Ottoman music. |
 | Allemande | A moderate German dance in four, often first in a suite | A dance of German origin in a moderate four beats, usually the first dance of a Baroque suite, with a flowing line of quick notes. |
 | Aria | A solo song in an opera, oratorio or cantata | A song for one singer with orchestra in an opera, oratorio or cantata, where the action pauses and a character expresses a feeling at length. |
 | Arpeggio | The notes of a chord played one after another | The notes of a chord played one after another instead of together. |
+| Atonality | Music without a home key | Music that does not centre on a key, so no note or chord acts as "home". Schoenberg and his pupils began writing it around 1908; he himself disliked the word. |
 | Attacca | Go straight on into the next movement, without a pause | Italian for "attack": the next movement begins at once, with no break, so the two are heard as one continuous piece. |
 | Bariolage | Rapid rocking across strings, often with an open string | A string-playing effect in which the bow moves quickly back and forth across two or more strings, alternating a changing note with a repeated one, often an open string, so that the line seems to shimmer. |
 | Basset clarinet | A clarinet extended downwards, with extra low notes | A clarinet with a longer body that reaches four semitones lower than the ordinary instrument. Mozart wrote his Clarinet Concerto for it. |
@@ -39,6 +41,7 @@ Definition: one or two sentences, written for the pop-over.
 | Development | The middle of sonata form, where the themes are worked | The middle stage of sonata form, where the themes are broken up, combined and pushed through different keys. |
 | Dies irae | A medieval chant for the dead, a symbol of death | A medieval chant from the Mass for the dead. Composers quote it as a symbol of death. |
 | Divisi | A string section split to play separate lines | A string section split into two or more groups, each playing a different line. |
+| Dorian mode | An old church scale: like a minor scale with a raised sixth | One of the old church modes, the scale from D to D on the white keys. It sounds like a minor scale with its sixth note raised, which gives it a grave, archaic colour. |
 | Double exposition | The themes presented twice: orchestra, then soloist | In the first movement of a Classical concerto, the main themes are presented twice: first by the orchestra alone, then by the soloist with the orchestra, this time moving to a new key. |
 | Double stop | Two notes played at once on a string instrument | Bowing two strings at the same time, so that a single violinist or cellist sounds two notes together. |
 | Drone | A long-held low note, like a bagpipe's | One or more low notes held or repeated for a long time under a melody, like the drone pipes of a bagpipe. |
@@ -58,6 +61,7 @@ Definition: one or two sentences, written for the pop-over.
 | Gigue | A fast jig in skipping groups of three | A fast dance descended from the British jig, in a skipping rhythm of three-note groups. It usually ends a Baroque suite. |
 | Glissando | A continuous slide from one note to another | A continuous slide from one note to another. |
 | Ground bass | A short bass line repeated under changing music | A short bass line repeated over and over, while the music above it changes with each repeat. |
+| Habanera | A swaying dance with a dotted rhythm, from Cuba | A dance in a moderate two-beat time with a characteristic swaying, dotted rhythm. It came from Cuba (the name means "from Havana") and became fashionable in Spain and France in the 19th century; Carmen's first aria in Bizet's opera is a habanera. |
 | Hammer | A huge, dull blow on wood in Mahler's Sixth | A percussion instrument Mahler devised for the finale of his Sixth Symphony: a heavy hammer or mallet brought down on a wooden box or block, giving a short, mighty crash that thuds rather than rings. |
 | Harmonics | High, glassy notes made by lightly touching a string | High, glassy, almost flute-like notes, made on a string instrument by touching the string lightly at certain points instead of pressing it down. |
 | Hemiola | Two bars of three beats regrouped into three pairs | A rhythmic shift in which two bars of three beats are accented as if they were three groups of two, so they sound like one long bar of three slow beats. The beat seems to stumble or stretch. |
@@ -69,12 +73,14 @@ Definition: one or two sentences, written for the pop-over.
 | Kujawiak | A lilting Polish country dance in three | A folk dance from the Kujawy region of central Poland, in triple time like the mazurka but slower and more swaying. |
 | Leitmotif | A recurring theme tied to a character or idea | A short theme linked to a character, object or idea, which returns whenever it appears or is meant. Wagner made the technique famous. |
 | Lied | A German art song for voice and piano | A German art song, usually a poem set for one voice with piano. Schubert wrote more than six hundred. |
+| Liturgical sequence | A Latin hymn sung at Mass before the Gospel | A Latin hymn of rhyming verses, sung at Mass on certain feasts before the Gospel. The Roman Missal of 1570 kept only four, the *Dies irae* among them; the *Stabat Mater* was added in 1727. |
 | Lydian mode | An old church scale: like a major scale with a raised fourth | One of the old church modes. It sounds like a major scale with its fourth note raised a half step (F to F with B natural), which gives a bright, floating sound. |
 | Ländler | A rustic Austrian dance in three, ancestor of the waltz | A rustic Austrian country dance in three beats, a slower, heavier ancestor of the waltz. |
 | Major | The kind of key that sounds bright or settled | The kind of key that generally sounds bright or settled. Its darker counterpart is the minor. |
 | Makam | A Turkish mode: a scale with its own melodic path | In Turkish and Middle Eastern classical music, a type of melody: each makam has its own scale, often with intervals smaller than a semitone, and its own typical way of moving, resting and ending. The composers of the Turkish Five drew on makams for their melodies and harmonies. |
 | Mannheim rocket | A fast figure shooting up the notes of a chord | A quick, bold melody that rises through the notes of a chord, named after the orchestra of Mannheim, which made it a trademark in the 18th century. |
 | Mass | The main Catholic service, and music for its fixed texts | The central service of the Catholic Church. In music, a setting of its five fixed sung texts: Kyrie, Gloria, Credo, Sanctus with Benedictus, and Agnus Dei. |
+| Mazurka | Polish dance in three with accents off the first beat | A Polish folk dance in triple time, lively and proud, whose strong accents often fall on the second or third beat. It became a ballroom dance all over Europe in the 19th century, and Chopin wrote dozens for the piano. |
 | Minuet | An elegant 18th-century dance in three beats | An elegant 18th-century dance in three beats, used as the third movement of Classical symphonies. |
 | Motet | A sacred choral piece on a Latin text | A sacred piece for choir, usually unaccompanied, on a Latin text; one of the main forms of Renaissance church music. |
 | Motif | A short musical idea that keeps returning | The smallest musical idea, just a few notes, from which a theme is built. |
@@ -90,6 +96,7 @@ Definition: one or two sentences, written for the pop-over.
 | Offstage | Players placed out of sight, heard from a distance | Instruments placed behind the stage or outside the hall, so that they sound far away. |
 | Ophicleide | Keyed bass brass instrument, later replaced by the tuba | A deep brass instrument with keys over holes in its tube, invented in Paris around 1817. It played the bass of 19th-century orchestras and bands until the tuba took its place; today its parts are usually played on a tuba. |
 | Ostinato | A short pattern repeated over and over | A short rhythm or melody repeated persistently, often underneath changing music. |
+| Parody | Reusing earlier music with new words | In Baroque music, adapting an existing piece to a new text, often reworking it on the way. Bach did it often, moving the best movements of cantatas written for one occasion into works that could be performed again. |
 | Pas d'action | A ballet scene in which the dance tells the story | French for "dance of action": a number in a ballet in which the dancers act out part of the plot, often a long duet with mime, rather than simply showing off steps. |
 | Passacaglia | A short theme repeated while the music around it changes | A form in which a short theme repeats over and over while the music around it keeps changing. |
 | Pastorale | Gentle, rocking shepherds' music over a drone | In Baroque music, a slow, rocking piece in 6/8 or 12/8 with a tune in thirds over a long-held bass, recalling the bagpipes and reed pipes played at Christmas in Italy. |
@@ -97,6 +104,7 @@ Definition: one or two sentences, written for the pop-over.
 | Pentatonic scale | A five-note scale heard in folk music worldwide | A scale of five notes instead of the usual seven, with no semitone steps between them. It gives melodies an open, folk-like sound found in music all over the world. |
 | Perpetuum mobile | "Perpetual motion": fast, even notes without a break | A fast piece or movement in which one line runs on in rapid, even notes from start to finish, with hardly a pause. |
 | Piano trio | A chamber group of piano, violin and cello | A group of three players, piano, violin and cello, and the name for music written for them. |
+| Piccolo trumpet | The smallest, highest trumpet | A small trumpet pitched an octave above the ordinary B-flat trumpet, usually with four valves. Trumpeters use it for the very high parts of Baroque music and for oboe and violin concertos borrowed from that period. |
 | Pizzicato | Plucking the strings instead of using the bow | Plucking the strings of a string instrument with the finger instead of using the bow. |
 | Plainchant | Ancient unaccompanied church melody, in free rhythm | The ancient melody of the Western Church, sung without accompaniment in a free, speech-like rhythm by one voice or many in unison. Also called plainsong or Gregorian chant. |
 | Polka | A lively Bohemian couple dance in two beats | A lively dance for couples in two beats, with a little hop, that began in Bohemia around 1830 and swept the ballrooms of Europe. Czech composers such as Smetana and Dvořák brought it into concert music. |
@@ -126,10 +134,13 @@ Definition: one or two sentences, written for the pop-over.
 | Sinfonia concertante | A symphony-like piece with several soloists | A work for two or more solo instruments and orchestra, halfway between a symphony and a concerto; very fashionable in Paris in the 1770s. |
 | Sonata form | Three stages: exposition, development, recapitulation | A three-stage structure: themes are introduced (exposition), worked and set against each other (development), and brought back (recapitulation). |
 | Sonatina | A small sonata form, often without a development | A short, simple sonata form: the themes are presented and then return, with little or no development in between. |
+| Song without words | A short instrumental piece that sings like a song | A short piece for an instrument built like a song: a singing melody over a simple accompaniment, with no text. The name comes from Mendelssohn's *Lieder ohne Worte* (*Songs without Words*) for piano. |
+| Stile antico | The strict church style of the sixteenth century | Italian for "old style": the smooth, strict vocal counterpoint of Palestrina's time, which Baroque composers still used for solemn church texts, often in long notes with the instruments simply doubling the voices. |
 | Sturm und Drang | "Storm and stress": a taste for agitated, dark music | German for "storm and stress", a name borrowed from a German literary movement of the 1770s. In music it describes the agitated, often minor-key style of some of Haydn's symphonies around 1770. |
 | Suite | A set of dances in one key, played as one work | A set of contrasting movements, usually dances, in the same key and played as one work. Bach also used the Italian word partita. |
 | Sul ponticello | Bowing right next to the bridge, for a glassy, thin tone | Italian for "on the little bridge": the string player bows very close to the bridge, which brings out high overtones and gives a thin, glassy, whispering sound. |
 | Sul tasto | Bowing over the fingerboard for a soft, veiled tone | Italian for "on the fingerboard": the string player bows over the end of the fingerboard instead of near the bridge, which gives a soft, flute-like, veiled sound. French scores write *sur la touche*. |
+| Suspension | A held note that clashes, then resolves downwards | A note held over from one chord into the next, where it clashes with the new harmony, before it falls by a step into place. Chains of suspensions give music a feeling of sweet, aching tension. |
 | Sustain pedal | The piano pedal that keeps notes ringing after release | The piano's right-hand pedal. It lifts the dampers off the strings, so notes keep ringing after the keys are let go and blend into one another. |
 | Symphonic poem | A one-movement orchestral piece that tells a story | A single-movement orchestral work that describes a story, a place or a scene. The form was pioneered by Liszt. |
 | Syncopation | Accents off the beat that pull against the pulse | Accents placed off the main beats, which makes the rhythm feel as if it is floating or pulling against the pulse. |
@@ -144,6 +155,7 @@ Definition: one or two sentences, written for the pop-over.
 | Triplet | Three equal notes in the time of two | Three notes of equal length played in the time normally taken by two, so that the beat is divided into three instead of two. |
 | Tristan chord | Wagner's unresolved chord that opens *Tristan und Isolde* | The first chord of Wagner's *Tristan und Isolde*. It hangs in the air instead of resolving as the ear expects, and became a symbol of musical longing and of modern harmony. |
 | Tutti | The whole orchestra playing together | Italian for "all": the whole orchestra playing together, as opposed to the soloist. |
+| Twelve-tone technique | Composing with a fixed order of all twelve notes | Schoenberg's method, from the early 1920s, of building a piece from a "row": all twelve notes of the chromatic scale in an order chosen by the composer, used forwards, backwards, upside down and transposed, so that no note is favoured. |
 | Unison | Everyone playing the same notes at once | Everyone playing the same notes at the same time. |
 | Variation | A theme repeated with something changed | A repeat of a theme in which something is changed: the decoration, the rhythm, the harmony or the instruments. |
 | Vocalise | A melody sung on a vowel, without words | A melody sung on a vowel sound, with no words: an exercise for singers, or, as in Debussy's *Sirènes*, a way of using voices as a colour of the orchestra. |

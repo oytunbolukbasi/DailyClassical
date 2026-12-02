@@ -3543,3 +3543,143 @@ salieri-requiem:
   thumb: { width: 300, height: 395, bytes: 17541 }
   full: { width: 3040, height: 4000, bytes: 1216596 }
   placeholder_color: "#4a4447"
+
+tchaikovsky-souvenir-dun-lieu-cher:
+  # Looks like a scan of a printed reproduction: canvas only, no frame, but flat, slightly warm (pinkish) colour.
+  # The Tretyakov's own object page could not be reached; source_url is the gallery magazine's article with its caption.
+  image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Vrubel_Siren.jpg
+  source_url: https://www.tretyakovgallerymagazine.com/node/8025
+  commons_page: https://commons.wikimedia.org/wiki/File:Vrubel_Siren.jpg
+  width: 2229
+  height: 2025
+  medium: Oil on canvas
+  license: Public domain (PD-Art)
+  credit_line: Mikhail Vrubel, Lilac, 1900. State Tretyakov Gallery, Moscow. Image via Wikimedia Commons, public domain.
+  rights_status: public_domain
+  hero: { width: 1981, height: 1800, bytes: 619197 }
+  thumb: { width: 330, height: 300, bytes: 36533 }
+  full: { width: 2229, height: 2025, bytes: 803136 }
+  placeholder_color: "#665c61"
+
+albinoni-concerto-op-7-3:
+  # Google Art Project image, canvas only (no frame), natural colour. YCBA declares the image CC0 / public domain.
+  image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Marco_Ricci_-_Rehearsal_of_an_opera_-_Google_Art_Project_(2328395).jpg
+  source_url: https://collections.britishart.yale.edu/catalog/tms:1007
+  commons_page: https://commons.wikimedia.org/wiki/File:Marco_Ricci_-_Rehearsal_of_an_opera_-_Google_Art_Project_(2328395).jpg
+  width: 5431
+  height: 4507
+  medium: Oil on canvas
+  license: Public domain (PD-Art; YCBA CC0)
+  credit_line: Marco Ricci, Rehearsal of an Opera, ca. 1709. Yale Center for British Art, Paul Mellon Collection (B1981.25.523). Image via Wikimedia Commons, public domain.
+  rights_status: public_domain
+  hero: { width: 2169, height: 1800, bytes: 450868 }
+  thumb: { width: 362, height: 300, bytes: 13143 }
+  full: { width: 4000, height: 3319, bytes: 2047242 }
+  placeholder_color: "#5a422f"
+
+lalo-symphonie-espagnole:
+  # Google Art Project image: panel only, no frame, natural colour. Oil on panel, 60 × 93.5 cm (MNAC 010698-000).
+  image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Mari%C3%A0_Fortuny_-_The_Spanish_Wedding_-_Google_Art_Project.jpg
+  source_url: https://art.mnac.cat/fitxatecnica.html?tab=technical_data&inventoryNumber=010698-000&lang=es
+  commons_page: https://commons.wikimedia.org/wiki/File:Mari%C3%A0_Fortuny_-_The_Spanish_Wedding_-_Google_Art_Project.jpg
+  width: 4873
+  height: 2950
+  medium: Oil on panel
+  license: Public domain (PD-Art)
+  credit_line: Marià Fortuny, The Spanish Wedding (La Vicaría), 1870. Museu Nacional d'Art de Catalunya, Barcelona (010698-000). Image via Wikimedia Commons, public domain.
+  rights_status: public_domain
+  hero: { width: 2973, height: 1800, bytes: 902427 }
+  thumb: { width: 496, height: 300, bytes: 29794 }
+  full: { width: 4000, height: 2422, bytes: 1553559 }
+  placeholder_color: "#433b33"
+
+schoenberg-verklarte-nacht:
+  # Google Art Project scan of the Munch Museum's version (MM.M.00044). Checked at 960 px: true colours, canvas only,
+  # no frame. The museum dates it 1896; some secondary sources say 1894–95. The first version (1893) is in Boston.
+  image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Edvard_Munch_-_The_Voice_,_Summer_Night_-_Google_Art_Project.jpg
+  source_url: https://www.munch.no/en/object/MM.M.00044
+  commons_page: https://commons.wikimedia.org/wiki/File:Edvard_Munch_-_The_Voice_,_Summer_Night_-_Google_Art_Project.jpg
+  width: 4589
+  height: 3467
+  medium: Oil on unprimed canvas
+  license: Public domain (PD-Art, PD-old-auto-1923; artist d. 1944)
+  credit_line: Edvard Munch, Summer Night. The Voice (Sommernatt. Stemmen), 1896. Munch Museum (MUNCH), Oslo (MM.M.00044). Image via Wikimedia Commons, public domain.
+  rights_status: public_domain
+  hero: { width: 2383, height: 1800, bytes: 1181618 }
+  thumb: { width: 397, height: 300, bytes: 27360 }
+  full: { width: 4000, height: 3022, bytes: 2863140 }
+  placeholder_color: "#445f64"
+
+khachaturian-masquerade-suite:
+  # Google Art Project scan of the Walters version (37.51), a replica with slight variations of the 1857 picture
+  # in the Musée Condé. Very large (8401 × 5760): the pipeline downscales it. Checked at 960 px: natural colours,
+  # canvas only, no frame.
+  image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_The_Duel_After_the_Masquerade_-_Google_Art_Project.jpg
+  source_url: https://art.thewalters.org/object/37.51
+  commons_page: https://commons.wikimedia.org/wiki/File:Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_The_Duel_After_the_Masquerade_-_Google_Art_Project.jpg
+  width: 8401
+  height: 5760
+  medium: Oil on canvas
+  license: Public domain (PD-Art; artist d. 1904)
+  credit_line: Jean-Léon Gérôme, The Duel After the Masquerade, 1857–59. The Walters Art Museum, Baltimore (37.51). Image via Wikimedia Commons, public domain.
+  rights_status: public_domain
+  hero: { width: 2625, height: 1800, bytes: 604114 }
+  thumb: { width: 438, height: 300, bytes: 17520 }
+  full: { width: 4000, height: 2743, bytes: 1619804 }
+  placeholder_color: "#967f60"
+
+pergolesi-stabat-mater:
+  # Portrait format (3361 × 4226, ≈ 0.8:1): plan the hero crop (face and joined hands). Checked at 960 px:
+  # true colours, canvas only; a thin dark strip along the top edge, no frame.
+  image_url: https://commons.wikimedia.org/wiki/Special:FilePath/SASSOFERRATO_-_Virgen_rezando_(National_Gallery,_Londres,_1640-50).jpg
+  source_url: https://www.nationalgallery.org.uk/paintings/sassoferrato-the-virgin-in-prayer
+  commons_page: https://commons.wikimedia.org/wiki/File:SASSOFERRATO_-_Virgen_rezando_(National_Gallery,_Londres,_1640-50).jpg
+  width: 3361
+  height: 4226
+  medium: Oil on canvas
+  license: Public domain (PD-Art, PD-old-auto-expired; artist d. 1685)
+  credit_line: Sassoferrato (Giovanni Battista Salvi), The Virgin in Prayer, 1640–50. The National Gallery, London (NG200). Image via Wikimedia Commons, public domain.
+  rights_status: public_domain
+  hero: { width: 1800, height: 2263, bytes: 737411 }
+  thumb: { width: 300, height: 377, bytes: 16906 }
+  full: { width: 3181, height: 4000, bytes: 2506366 }
+  placeholder_color: "#3e3946"
+
+bach-mass-in-b-minor:
+  # Straight-on photo of the central panel only, by Wolfgang Sauber (2016), tagged CC BY-SA 4.0 on Commons;
+  # a faithful photo of a 2-D PD painting, handled like the Longhi entry. The top edge cuts through the INRI
+  # tablet. Master in the originals cache is CROPPED (frame strip at the right removed: .source.jpg
+  # cropped to 2646 × 3112 at 0,0); do not pass --refresh for this id. Attribution: en.wikipedia says begun
+  # by the Elder and finished by the Younger; de.wikipedia (recent research) says the Younger, 1552–55.
+  image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Weimar_Herderkirche_-_Cranach-Altar_Mittelteil_1.jpg
+  source_url: https://en.wikipedia.org/wiki/Weimar_Altarpiece
+  commons_page: https://commons.wikimedia.org/wiki/File:Weimar_Herderkirche_-_Cranach-Altar_Mittelteil_1.jpg
+  width: 2646
+  height: 3112
+  medium: Oil on limewood panel
+  license: Public domain (painting); photograph by Wolfgang Sauber, CC BY-SA 4.0
+  credit_line: Lucas Cranach the Younger, The Weimar Altarpiece (central panel), The Crucifixion, 1555. Stadtkirche St. Peter und Paul (Herderkirche), Weimar. Image via Wikimedia Commons, public domain (photo Wolfgang Sauber, CC BY-SA 4.0).
+  rights_status: public_domain
+  hero: { width: 1800, height: 2117, bytes: 562469 }
+  thumb: { width: 300, height: 353, bytes: 28985 }
+  full: { width: 2646, height: 3112, bytes: 1176943 }
+  placeholder_color: "#736b6a"
+
+beethoven-missa-solemnis:
+  # Commons licence: {{PD-Art|PD-old-100-1923}} (Oehme d. 1855). A Commons user's own photo (Canon PowerShot SX110 IS),
+  # 2088 × 2692 (portrait), whole canvas, no frame. Colours are warmer and brighter (yellowish) than the museum's own
+  # thumbnail, which is cooler and greyer; the SKD's image is "In Copyright" with no download, so it is not used.
+  # If the cast is judged too strong, alternative 2 below is a clean museum scan of Oehme's smaller version.
+  image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Oehme_Dom_1821.jpg
+  source_url: https://skd-online-collection.skd.museum/Details/Index/306804
+  commons_page: https://commons.wikimedia.org/wiki/File:Oehme_Dom_1821.jpg
+  width: 2088
+  height: 2692
+  medium: Oil on canvas
+  license: Public domain (PD-Art)
+  credit_line: Ernst Ferdinand Oehme, Cathedral in Winter (Dom im Winter), 1821. Galerie Neue Meister, Staatliche Kunstsammlungen Dresden (Gal.-Nr. 2219 B). Image via Wikimedia Commons, public domain.
+  rights_status: public_domain
+  hero: { width: 1800, height: 2321, bytes: 702048 }
+  thumb: { width: 300, height: 387, bytes: 16618 }
+  full: { width: 2088, height: 2692, bytes: 991772 }
+  placeholder_color: "#50453a"

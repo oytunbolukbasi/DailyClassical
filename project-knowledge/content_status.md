@@ -1,6 +1,6 @@
 # İçerik durumu
 
-Son güncelleme: 28 Kasım 2026. Katalog: **209 eser** (takvimdekiler `schedule.yaml`'da; gerisi takvim dışı), 145 sözlük terimi, 54 besteci. Proje bilgisi ve içerik yazım rehberi `project_information.md`'de, açık işler `backlog.md`'de.
+Son güncelleme: 2 Aralık 2026. Katalog: **217 eser** (takvimdekiler `schedule.yaml`'da; gerisi takvim dışı), 157 sözlük terimi, 59 besteci. Proje bilgisi ve içerik yazım rehberi `project_information.md`'de, açık işler `backlog.md`'de.
 
 ## Aşamalar
 
@@ -21,6 +21,27 @@ Oytun zamanlamayı bıraktı: çok vakit alıyor. Kulakla zamanlanan 7 eser (Ero
 - **15. günden itibaren** haftada yaklaşık 7 eser takvime girer; 30 Kasım'dan sonrası her hafta eklenecek. İlk hafta (takvimde): Beethoven 3, Vivaldi İlkbahar, Ay Işığı, Dvořák Çello, Boléro, Mozart 41, Chopin 1. Piyano Konçertosu.
 - **28 Kasım değişikliği:** 5 Aralık'ta Şehrazat yerine Mahler 6 (Oytun'un isteği, yeni haftanın ilk günü); Şehrazat sona, 28 Aralık'a taşındı.
 - **30 Kasım – 27 Aralık (17 Kasım'da eklendi, 28 gün):** tanınmış eserler önce; özel günler: 6 Ara Finlandia (Finlandiya bağımsızlık günü), 17 Ara Beethoven 5. Piyano Konçertosu (uygulamada Beethoven günü, vaftiz), 21 Ara Vivaldi Kış (gündönümü), 24 Ara Ave verum corpus, 25 Ara Handel Havai Fişek Müziği. Sıradaki ekleme 28 Aralık'tan itibaren; Kasım partisinin zayıf zamanlamalı eserleri (bkz. Kasım 2026 partisi) sona bırakılsın, Op. 131 yeni uygulama sürümünü bekler.
+
+## Aralık 2026 partisi (8 eser): tamamlandı
+
+2 Aralık 2026'da 4 agent'la yazıldı, aynı gün birleştirildi. Oytun eserleri parça linkleriyle verdi; albümler parçadan bulundu.
+
+- **Oytun'un kayıtları:**
+  - Çaykovski, *Souvenir d'un lieu cher*: Jansen · Harding, Lascae düzenlemesi, albümün 4–6. parçaları.
+  - Albinoni, Op. 7 No. 3: Helseth, obua konçertosu trompetle.
+  - Lalo, *Symphonie espagnole*: Dueñas · Dudamel, 2026, 5 bölüm.
+  - Schoenberg, *Verklärte Nacht*: Jansen ve arkadaşları, 5 parça. Spotify'daki "bar 200" başlığı yanlış, doğrusu bar 100.
+  - Haçaturyan, *Maskeli Balo*: Stanley Black · LSO, derleme albümün 4–8. parçaları.
+  - Pergolesi, *Stabat Mater*: Abbado, 1983, 12 bölüm.
+  - Beethoven, *Missa solemnis*: Karajan, 1966, 21 parça.
+- **Seçimle:** Bach, Si minör Missa: Pichon · Pygmalion (2024, Gramophone Yılın Kaydı 2025), 27 parça.
+- **Yeni besteciler:** Albinoni (portre geleneksel kimlikli), Lalo, Schoenberg (1925 ajans fotoğrafı), Haçaturyan (1971, CC0, Nationaal Archief), Pergolesi.
+- **Kırpılan ana görseller** (önbellekte `.source.jpg`, `--refresh` verilmez): Bach (Cranach, sağdaki çerçeve şeridi), Schoenberg (negatif kenarı ve numara), Haçaturyan (yalnızca kendisi).
+- **Takvime koymadan önce bakılacaklar:**
+  - En zayıf zamanlamalar: *Maskeli Balo* (partisyon telifli), *Missa solemnis* XI ve IV, Bach Kyrie I ve Confiteor.
+  - Lalo'nun katalog numarası ve kayıt tarihi ikincil kaynaktan.
+  - Albinoni kaydının tarihi bilinmiyor.
+  - Vrubel *Leylak* görseli baskıdan taranmış, renkleri biraz pembe.
 
 ## Kasım 2026 üçüncü parti (9 eser + 2 kayıt değişikliği): tamamlandı
 
@@ -848,6 +869,87 @@ Written from the score, published analyses and the exact track lengths; none wer
 | Mozart – Clarinet Concerto in A major | I Allegro | 13:26 | 13:02 | −0:24 | Prinz / Böhm / Wiener Philharmoniker 1972, Spotify `4OKpa6vVWkqHQu8SeuJHip` (track 1) | 0:00, 2:00, 2:40, 3:40, 4:50, 5:35, 9:10, Near the end | New reference, Nov 2026: stops scaled ×0.970 from the Thea King estimates, not heard. Least certain: the development ≈ 5:35 and the recapitulation ≈ 9:10 |
 | Mozart – Clarinet Concerto in A major | II Adagio | 7:52 | 8:09 | +0:17 | same (track 2) | 0:00, 0:40, 2:40, 4:50, 5:00, Near the end | Scaled ×1.036. Least certain: the link and the return ≈ 4:50–5:00 |
 | Mozart – Clarinet Concerto in A major | III Rondo: Allegro | 9:27 | 9:31 | +0:04 | same (track 3) | 0:00, 0:15, 1:30, 3:00, 3:45, 5:15, 6:00, Near the end | Within 5 s of the old track: stops left as they were |
+| Tchaikovsky – Souvenir d'un lieu cher | I Méditation | – | 9:49 | – | Jansen / Harding / Mahler Chamber Orchestra 2008 (arr. Lascae), Spotify `1E7V8YSMBzpyuGVHrXT7ZW` (track 4) | 0:00, 0:20, 1:45–2:45, 3:15, 4:30–5:30, 6:15, Last minute | Dec 2026: estimated from bar counts, markings, programme notes and the track length, not heard; no score read. Least certain: the middle section ≈ 3:15 and the climax (± 45 s), the return ≈ 6:15 |
+| Tchaikovsky – Souvenir d'un lieu cher | II Scherzo | – | 3:31 | – | same (track 5) | 0:00, 0:40, 1:10–2:10, 2:15, Last 20 seconds | Least certain: the boundaries of the slower middle section (± 20 s) |
+| Tchaikovsky – Souvenir d'un lieu cher | III Mélodie | – | 3:52 | – | same (track 6) | 0:00, 0:45, 1:20–2:10, 2:15, Last 30 seconds | Least certain: the middle section and the return (± 20 s); whether the reprise is an octave higher (the guide says "higher") |
+| Albinoni – Concerto in B-flat major, Op. 7 No. 3 | I Allegro | – | 2:41 | – | Helseth (trumpet) / Norwegian Chamber Orchestra 2007, Spotify `4wL0H6UyrYeyRk4Sg9kARN` (track 4) | 0:00, 0:20, 0:35–1:20, 1:20, 1:35–2:20, Last 20 seconds | Dec 2026: estimated from the ritornello plan (Brilliant notes) and the track length, not heard; no score read. Least certain: the soloist's entry ≈ 0:20 (± 10 s) and the mid-movement ritornello ≈ 1:20 |
+| Albinoni – Concerto in B-flat major, Op. 7 No. 3 | II Adagio | – | 2:42 | – | same (track 5) | 0:00, 0:15, 0:50–1:50, Last 30 seconds | Least certain: whether the strings play an introduction before the soloist (≈ 0:15) |
+| Albinoni – Concerto in B-flat major, Op. 7 No. 3 | III Allegro | – | 2:06 | – | same (track 6) | 0:00, 0:15, 0:30–1:45, Last 15 seconds | Least certain: the soloist's entry (± 10 s) |
+| Lalo – Symphonie espagnole | I Allegro non troppo | – | 8:24 | – | Dueñas / Dudamel / Simón Bolívar SO 2025, Spotify `2G6BxZBQ8C3QA0PqgPdS09` (track 1) | 0:00, 0:10, 0:30–1:40, 1:45, 3:15–4:45, 4:45, 6:00, Last minute | Dec 2026: estimated from programme notes (CSO, Runyan, Henle) and the track length, not heard; no score read. Least certain: second theme ≈ 1:45 and the development/recapitulation boundaries (± 45 s) |
+| Lalo – Symphonie espagnole | II Scherzando | – | 4:29 | – | same (track 2) | 0:00, 0:15, 1:30–2:30, 2:45, Last 20 seconds | Least certain: the middle section and the return (± 30 s) |
+| Lalo – Symphonie espagnole | III Intermezzo | – | 6:29 | – | same (track 3) | 0:00, 0:35, 1:45–3:00, 3:15, 4:30, Last 30 seconds | Least certain: the violin's entry ≈ 0:35; whether a calmer middle melody comes at ≈ 3:15 |
+| Lalo – Symphonie espagnole | IV Andante | – | 6:34 | – | same (track 4) | 0:00, 0:50, 2:15–3:45, 4:00, Last minute | Least certain: violin entry ≈ 0:50 (± 20 s); the return ≈ 4:00 |
+| Lalo – Symphonie espagnole | V Rondo | – | 8:34 | – | same (track 5) | 0:00, 0:50, 1:30–3:30, 4:00–5:30, 5:45, Last minute | Least certain: violin entry after the 30-bar introduction (≈ 0:50, ± 20 s); the slower middle section (± 45 s) |
+| Schoenberg – Verklärte Nacht | I Sehr langsam | – | 6:41 | – | Jansen et al., Decca 2012, Spotify `3UryiawoJI8M3Q0EE9EkIE` (track 1) | 0:00, 1:00–2:40, 2:45, 3:35, 4:00, 5:15, Last 30 seconds | Dec 2026: estimated from bar positions (Rodrigues 2021, Schoenberg's 1950 notes) and track lengths, not heard. Least certain: the outburst ≈ 2:45 (± 20 s) and the C minor theme ≈ 5:15 (± 30 s) |
+| Schoenberg – Verklärte Nacht | II Breiter | – | 6:28 | – | same (track 2; Spotify's "bar 200" is bar 100) | 0:00, 1:20, 2:00–4:30, 4:30, 5:40, Last 20 seconds | Least certain: peak of the climb and the E-flat return ≈ 4:30 (± 40 s) |
+| Schoenberg – Verklärte Nacht | III Schwer betont | – | 2:36 | – | same (track 3) | 0:00, 1:00, 1:40, Last 15 seconds | Least certain: E-flat minor cadence ≈ 1:40 |
+| Schoenberg – Verklärte Nacht | IV Sehr breit und langsam | – | 9:41 | – | same (track 4) | 0:00, 0:40, 1:20, 2:00, 3:15, 4:10–6:00, 6:10, 7:20, Last minute | Least certain: the duet ≈ 2:00, the D-flat theme ≈ 6:10 and the climax ≈ 7:20 (± 45 s) |
+| Schoenberg – Verklärte Nacht | V Sehr ruhig | – | 4:23 | – | same (track 5) | 0:00, 0:45–1:50, 2:45, 3:15, Last 30 seconds | Least certain: the coda texture ≈ 3:15 (± 30 s) |
+| Khachaturian – Masquerade Suite | I Waltz | – | 4:05 | – | LSO / Stanley Black, Decca Phase 4 1978, Spotify `28X0vX0fCKlZU5SfFdF4xe` (track 4) | 0:00, 0:40, 1:00, 1:50–2:40, 2:45, Last 20 seconds | Dec 2026: estimated from the usual shape of the number and the track length only (no score available), not heard. Least certain of the batch: second theme ≈ 1:00 and middle ≈ 1:50–2:40 (± 30 s) |
+| Khachaturian – Masquerade Suite | II Nocturne | – | 4:22 | – | same (track 5) | 0:00, 0:20, 1:40, 2:45, Last 30 seconds | Least certain: the violin's return ≈ 2:45 |
+| Khachaturian – Masquerade Suite | III Mazurka | – | 2:36 | – | same (track 6) | 0:00, 0:30, 1:00–1:40, 1:40, Last 10 seconds | Least certain: middle section ≈ 1:00–1:40 |
+| Khachaturian – Masquerade Suite | IV Romance | – | 3:34 | – | same (track 7) | 0:00, 0:10, 1:20–2:20, 2:30, Last 20 seconds | Least certain: climax window ≈ 1:20–2:20 |
+| Khachaturian – Masquerade Suite | V Galop | – | 2:50 | – | same (track 8) | 0:00, 0:30, 1:20, 2:00, Last 15 seconds | Least certain: middle ≈ 1:20 and return ≈ 2:00 |
+| Pergolesi – Stabat Mater | I Stabat Mater dolorosa | – | 4:38 | – | Marshall, Valentini Terrani, LSO, Abbado, DG 1985, Spotify `0p6GLIRVHxDAXuKDxnvz3C` (track 1) | 0:00, 0:45, 1:30–3:30, Last 30 seconds | Dec 2026: estimated from the layout of each number and the track lengths, not heard. Least certain: voices' entry ≈ 0:45 (± 15 s) |
+| Pergolesi – Stabat Mater | II Cujus animam | – | 3:08 | – | same (track 2) | 0:00, 0:20, 1:30, Last 20 seconds | Least certain: "Pertransivit gladius" ≈ 1:30 |
+| Pergolesi – Stabat Mater | III O quam tristis | – | 2:34 | – | same (track 3) | 0:00, 0:15, 1:30, Last 15 seconds | Least certain: "Mater Unigeniti" ≈ 1:30 |
+| Pergolesi – Stabat Mater | IV Quae moerebat | – | 2:49 | – | same (track 4) | 0:00, 0:15, 1:20, Last 15 seconds | Least certain: second statement ≈ 1:20 |
+| Pergolesi – Stabat Mater | V Quis est homo | – | 3:01 | – | same (track 5) | 0:00, 1:00, 1:40, Last 15 seconds | Least certain: change to Allegro ≈ 1:40 (± 20 s) |
+| Pergolesi – Stabat Mater | VI Vidit suum | – | 3:32 | – | same (track 6) | 0:00, 0:20, 2:00, Last 20 seconds | Least certain: "Dum emisit spiritum" ≈ 2:00 |
+| Pergolesi – Stabat Mater | VII Eia Mater | – | 2:54 | – | same (track 7) | 0:00, 0:20, 1:40, Last 15 seconds | Least certain: the repeat ≈ 1:40 |
+| Pergolesi – Stabat Mater | VIII Fac ut ardeat | – | 2:40 | – | same (track 8) | 0:00, 0:20, 1:20–2:20, Last 15 seconds | Least certain: voices' entry ≈ 0:20 |
+| Pergolesi – Stabat Mater | IX Sancta Mater | – | 5:59 | – | same (track 9) | 0:00, 0:20, 2:00, 3:30, 4:45, Last 20 seconds | Least certain: the text sections ≈ 2:00, 3:30, 4:45 (± 45 s) |
+| Pergolesi – Stabat Mater | X Fac ut portem | – | 3:42 | – | same (track 10) | 0:00, 0:30, 2:00, Last 20 seconds | Least certain: "Fac me plagis" ≈ 2:00 |
+| Pergolesi – Stabat Mater | XI Inflammatus | – | 2:49 | – | same (track 11) | 0:00, 0:15, 1:20, Last 15 seconds | Least certain: "Fac me cruce" ≈ 1:20 |
+| Pergolesi – Stabat Mater | XII Quando corpus – Amen | – | 4:58 | – | same (track 12) | 0:00, 0:20, 2:30, 3:45, Last 10 seconds | Least certain: start of the Amen ≈ 3:45 (± 30 s) |
+| Bach – Mass in B minor | I Kyrie eleison I | – | 10:00 | – | Pichon / Pygmalion 2024, Spotify `36I1sHlTYnsyrTDGVdI4uY` (track 1) | 0:00, 2:20, 6:00 | Dec 2026: estimated from the score layout and track length, not heard. Least certain: first vocal entry and second fugue, ± 45 s |
+| Bach – Mass in B minor | II Christe eleison | – | 4:32 | – | same (track 2) | 0:00, 0:35, Last 20 seconds | Voices' entry ≈ 0:35 |
+| Bach – Mass in B minor | III Kyrie eleison II | – | 4:25 | – | same (track 3) | 0:00, 0:30, Last 30 seconds | All four voices in ≈ 0:30 |
+| Bach – Mass in B minor | IV Gloria in excelsis | – | 1:34 | – | same (track 4) | 0:00, 0:20 | Choir's entry ≈ 0:20 |
+| Bach – Mass in B minor | V Et in terra pax | – | 5:16 | – | same (track 5) | 0:00, 1:30–3:30, Last minute | Fugal window ≈ 1:30–3:30 |
+| Bach – Mass in B minor | VI Laudamus te | – | 4:12 | – | same (track 6) | 0:00, 0:30, Last 20 seconds | Voice's entry ≈ 0:30 |
+| Bach – Mass in B minor | VII Gratias agimus tibi | – | 3:21 | – | same (track 7) | 0:00, 1:00, Last minute | Second subject ≈ 1:00 |
+| Bach – Mass in B minor | VIII Domine Deus | – | 5:10 | – | same (track 8) | 0:00, 0:35, Last 20 seconds | Voices' entry ≈ 0:35 |
+| Bach – Mass in B minor | IX Qui tollis | – | 3:46 | – | same (track 9) | 0:00, 2:00, Last 20 seconds | "Suscipe" ≈ 2:00 |
+| Bach – Mass in B minor | X Qui sedes | – | 3:57 | – | same (track 10) | 0:00, 0:25, Last 20 seconds | Voice's entry ≈ 0:25 |
+| Bach – Mass in B minor | XI Quoniam | – | 4:05 | – | same (track 11) | 0:00, 0:40, Last 20 seconds | Voice's entry ≈ 0:40 |
+| Bach – Mass in B minor | XII Cum Sancto Spiritu | – | 3:37 | – | same (track 12) | 0:00, 0:40, Last 30 seconds | Start of the fugue ≈ 0:40 |
+| Bach – Mass in B minor | XIII Credo in unum Deum | – | 1:40 | – | same (track 13) | 0:00, 0:10–0:50, 1:15 | Augmented bass entry ≈ 1:15 |
+| Bach – Mass in B minor | XIV Patrem omnipotentem | – | 1:52 | – | same (track 14) | 0:00, 0:40, Last 10 seconds | Trumpets ≈ 0:40 |
+| Bach – Mass in B minor | XV Et in unum Dominum | – | 4:14 | – | same (track 15) | 0:00, 0:30, Last 20 seconds | Voices' entry ≈ 0:30 |
+| Bach – Mass in B minor | XVI Et incarnatus est | – | 3:44 | – | same (track 16) | 0:00, 0:10, Last 30 seconds | First voice entry ≈ 0:10 |
+| Bach – Mass in B minor | XVII Crucifixus | – | 2:31 | – | same (track 17) | 0:00, 0:15, Last 30 seconds | Voices' entry ≈ 0:15 |
+| Bach – Mass in B minor | XVIII Et resurrexit | – | 3:42 | – | same (track 18) | 0:00, 2:00, Last 20 seconds | "Et iterum" bass solo ≈ 2:00, ± 20 s |
+| Bach – Mass in B minor | XIX Et in Spiritum Sanctum | – | 4:47 | – | same (track 19) | 0:00, 0:35, 3:00 | "Et unam sanctam" ≈ 3:00, ± 30 s |
+| Bach – Mass in B minor | XX Confiteor | – | 4:37 | – | same (track 20) | 0:00, 1:50–2:40, 3:05 | Cantus firmus window and the Adagio ≈ 3:05, ± 30 s |
+| Bach – Mass in B minor | XXI Et expecto | – | 1:58 | – | same (track 21) | 0:00, 0:40, Last 20 seconds | Runs on "resurrectionem" ≈ 0:40 |
+| Bach – Mass in B minor | XXII Sanctus, Pleni sunt coeli | – | 5:11 | – | same (track 22) | 0:00, 2:50, Last 20 seconds | Start of Pleni sunt coeli ≈ 2:50, ± 20 s |
+| Bach – Mass in B minor | XXIII Osanna in excelsis | – | 2:35 | – | same (track 23) | 0:00, 0:45, Last 20 seconds | Fugal section ≈ 0:45 |
+| Bach – Mass in B minor | XXIV Benedictus | – | 4:38 | – | same (track 24) | 0:00, 0:35, Last 20 seconds | Tenor's entry ≈ 0:35 |
+| Bach – Mass in B minor | XXV Osanna in excelsis (repeat) | – | 2:36 | – | same (track 25) | 0:00, 0:20, Last 20 seconds | Soft opening taken from a review (EMA), not heard; full strength ≈ 0:20 |
+| Bach – Mass in B minor | XXVI Agnus Dei | – | 5:31 | – | same (track 26) | 0:00, 0:45, Last 30 seconds | Alto's entry ≈ 0:45 |
+| Bach – Mass in B minor | XXVII Dona nobis pacem | – | 3:48 | – | same (track 27) | 0:00, 1:30, Last minute | Build-up ≈ 1:30; soft opening from reviews |
+| Beethoven – Missa solemnis in D major | I Kyrie: Kyrie eleison | – | 4:17 | – | Karajan / Berliner Philharmoniker / Wiener Singverein 1966, Spotify `1DDCDwFcuLdKo6ntWljkkI` (track 1) | 0:00, 1:00, 1:40–3:30 | Dec 2026: estimated from Wikipedia's bar counts, programme notes and the exact track length, not heard. Least certain: Choir's entry ≈ 1:00 (± 15 s) |
+| Beethoven – Missa solemnis in D major | II Kyrie: Christe eleison | – | 1:49 | – | same (track 2) | 0:00, 1:00 | Least certain: Choir joining ≈ 1:00 |
+| Beethoven – Missa solemnis in D major | III Kyrie: Kyrie eleison | – | 5:02 | – | same (track 3) | 0:00, 2:30, Last minute | Least certain: Return to D major ≈ 2:30 (± 30 s) |
+| Beethoven – Missa solemnis in D major | IV Gloria: Gloria in excelsis Deo | – | 4:51 | – | same (track 4) | 0:00, 2:30, 3:45 | Least certain: Gratias ≈ 2:30 and Tempo I ≈ 3:45 (± 30 s) |
+| Beethoven – Missa solemnis in D major | V Gloria: Qui tollis peccata mundi | – | 6:03 | – | same (track 5) | 0:00, 0:45, 3:00 | Least certain: "Qui sedes" ≈ 3:00 (± 40 s) |
+| Beethoven – Missa solemnis in D major | VI Gloria: Quoniam tu solus sanctus | – | 1:53 | – | same (track 6) | 0:00, Last 20 seconds | Least certain: – |
+| Beethoven – Missa solemnis in D major | VII Gloria: In gloria Dei Patris | – | 2:56 | – | same (track 7) | 0:00, 1:30 | Least certain: Bass cantus firmus ≈ 1:30 (± 30 s) |
+| Beethoven – Missa solemnis in D major | VIII Gloria: Amen | – | 2:18 | – | same (track 8) | 0:00, 1:30, Last 10 seconds | Least certain: Presto ≈ 1:30 (± 15 s) |
+| Beethoven – Missa solemnis in D major | IX Credo: Credo in unum Deum | – | 4:58 | – | same (track 9) | 0:00, 1:00–3:30, Last 40 seconds | Least certain: "Deum de Deo" range |
+| Beethoven – Missa solemnis in D major | X Credo: Et incarnatus est | – | 6:17 | – | same (track 10) | 0:00, 2:30, 3:10 | Least certain: "Et homo factus est" ≈ 2:30, Crucifixus ≈ 3:10 (± 30 s); assumed that the a cappella "Et resurrexit" ends this track |
+| Beethoven – Missa solemnis in D major | XI Credo: Et ascendit in coelum | – | 5:44 | – | same (track 11) | 0:00, 1:30, 3:15 | Least certain: "Judicare" ≈ 1:30, "Credo in Spiritum" ≈ 3:15 (± 40 s) |
+| Beethoven – Missa solemnis in D major | XII Credo: Et vitam venturi saeculi | – | 1:56 | – | same (track 12) | 0:00, 1:00 | Least certain: – |
+| Beethoven – Missa solemnis in D major | XIII Credo: Amen | – | 3:29 | – | same (track 13) | 0:00, 1:35, Last 40 seconds | Least certain: Grave ≈ 1:35 (± 15 s) |
+| Beethoven – Missa solemnis in D major | XIV Sanctus: Sanctus Dominus Deus Sabaoth | – | 2:36 | – | same (track 14) | 0:00, 1:20 | Least certain: "Dominus Deus Sabaoth" ≈ 1:20 |
+| Beethoven – Missa solemnis in D major | XV Sanctus: Pleni sunt coeli | – | 1:15 | – | same (track 15) | 0:00, 0:40 | Least certain: Osanna ≈ 0:40 (± 10 s) |
+| Beethoven – Missa solemnis in D major | XVI Sanctus: Praeludium | – | 1:39 | – | same (track 16) | 0:00, Last 15 seconds | Least certain: – |
+| Beethoven – Missa solemnis in D major | XVII Sanctus: Benedictus | – | 12:15 | – | same (track 17) | 0:00, 1:30, Last 2 minutes | Least certain: Soloists' melody ≈ 1:30, choir's Osanna (± 45 s) |
+| Beethoven – Missa solemnis in D major | XVIII Agnus Dei: Agnus Dei | – | 7:04 | – | same (track 18) | 0:00, 1:20, 2:40 | Least certain: Choir ≈ 1:20, higher soloists ≈ 2:40 (± 30 s) |
+| Beethoven – Missa solemnis in D major | XIX Agnus Dei: Dona nobis pacem | – | 2:19 | – | same (track 19) | 0:00, 1:00 | Least certain: Fugato ≈ 1:00 |
+| Beethoven – Missa solemnis in D major | XX Agnus Dei: Allegro assai | – | 2:49 | – | same (track 20) | 0:00, 0:20, 1:00 | Least certain: Return of Tempo I ≈ 1:00 (± 15 s) |
+| Beethoven – Missa solemnis in D major | XXI Agnus Dei: Presto | – | 4:23 | – | same (track 21) | 0:00, 1:10, Last 40 seconds | Least certain: Second war episode ≈ 1:10 (± 20 s) |
 
 ## Birleştirme günlüğü (Ekim 2026 partisi)
 

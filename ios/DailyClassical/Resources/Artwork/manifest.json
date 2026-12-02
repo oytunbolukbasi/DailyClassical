@@ -1,6 +1,31 @@
 {
   "version": 2,
   "images": {
+    "composers/albinoni": {
+      "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Tomaso_Albinoni.jpg",
+      "color": "#746457",
+      "hero": {
+        "path": "composers/albinoni-hero.heic",
+        "width": 804,
+        "height": 936,
+        "bytes": 96753,
+        "hash": "8d3c0cc15d"
+      },
+      "thumb": {
+        "path": "composers/albinoni-thumb.heic",
+        "width": 300,
+        "height": 349,
+        "bytes": 16968,
+        "hash": "16521d0de7"
+      },
+      "full": {
+        "path": "composers/albinoni-full.heic",
+        "width": 804,
+        "height": 936,
+        "bytes": 106339,
+        "hash": "3fcf0479c2"
+      }
+    },
     "composers/allegri": {
       "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Gregorio_Allegri.jpg",
       "color": "#9c9c9c",
@@ -665,6 +690,61 @@
         "hash": "65401fe8a4"
       }
     },
+    "composers/khachaturian": {
+      "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Russische_componist_Chatsjaturian_arriveert_op_Schiphol,_Chatsjaturian,_kop,_Bestanddeelnr_924-9784.jpg",
+      "color": "#5a5a5a",
+      "credit": {
+        "en": "Photo: Rob Mieremet / Anefo, Nationaal Archief, CC0",
+        "tr": "Fotoğraf: Rob Mieremet / Anefo, Hollanda Ulusal Arşivi, CC0"
+      },
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
+      "hero": {
+        "path": "composers/khachaturian-hero.heic",
+        "width": 1800,
+        "height": 2390,
+        "bytes": 600166,
+        "hash": "ca9c923c09"
+      },
+      "thumb": {
+        "path": "composers/khachaturian-thumb.heic",
+        "width": 300,
+        "height": 398,
+        "bytes": 15011,
+        "hash": "dd16bb58bd"
+      },
+      "full": {
+        "path": "composers/khachaturian-full.heic",
+        "width": 1850,
+        "height": 2456,
+        "bytes": 735406,
+        "hash": "027cf8d21b"
+      }
+    },
+    "composers/lalo": {
+      "source": "https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89douard_Lalo.jpg",
+      "color": "#a08a66",
+      "hero": {
+        "path": "composers/lalo-hero.heic",
+        "width": 1800,
+        "height": 2483,
+        "bytes": 531874,
+        "hash": "398eab6b65"
+      },
+      "thumb": {
+        "path": "composers/lalo-thumb.heic",
+        "width": 300,
+        "height": 414,
+        "bytes": 19387,
+        "hash": "10d1a1cb6d"
+      },
+      "full": {
+        "path": "composers/lalo-full.heic",
+        "width": 2450,
+        "height": 3380,
+        "bytes": 986583,
+        "hash": "8f43746349"
+      }
+    },
     "composers/liszt": {
       "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Liszt_(Lehmann_portrait).jpg",
       "color": "#272120",
@@ -813,6 +893,31 @@
         "height": 4000,
         "bytes": 1872058,
         "hash": "b1bdc6e32a"
+      }
+    },
+    "composers/pergolesi": {
+      "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Giovanni_Battista_Pergolesi.jpg",
+      "color": "#3e300c",
+      "hero": {
+        "path": "composers/pergolesi-hero.heic",
+        "width": 1106,
+        "height": 1420,
+        "bytes": 250592,
+        "hash": "2434d2aecd"
+      },
+      "thumb": {
+        "path": "composers/pergolesi-thumb.heic",
+        "width": 300,
+        "height": 385,
+        "bytes": 22456,
+        "hash": "321bc42ea4"
+      },
+      "full": {
+        "path": "composers/pergolesi-full.heic",
+        "width": 1106,
+        "height": 1420,
+        "bytes": 275690,
+        "hash": "3cc0ea59dd"
       }
     },
     "composers/prokofiev": {
@@ -1013,6 +1118,31 @@
         "height": 3543,
         "bytes": 1580181,
         "hash": "7f70ff6ad9"
+      }
+    },
+    "composers/schoenberg": {
+      "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Arnold_Schonberg_(i.e._Schoenberg),_compositeur_autrichien_(CN)_-_btv1b53141950j.jpg",
+      "color": "#575757",
+      "hero": {
+        "path": "composers/schoenberg-hero.heic",
+        "width": 1800,
+        "height": 2654,
+        "bytes": 460202,
+        "hash": "13c72ef349"
+      },
+      "thumb": {
+        "path": "composers/schoenberg-thumb.heic",
+        "width": 300,
+        "height": 442,
+        "bytes": 15416,
+        "hash": "444b77aa46"
+      },
+      "full": {
+        "path": "composers/schoenberg-full.heic",
+        "width": 2713,
+        "height": 4000,
+        "bytes": 910021,
+        "hash": "fed10047ef"
       }
     },
     "composers/schubert": {
@@ -1313,6 +1443,31 @@
         "hash": "4929d9b95f"
       }
     },
+    "paintings/albinoni-concerto-op-7-3": {
+      "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Marco_Ricci_-_Rehearsal_of_an_opera_-_Google_Art_Project_(2328395).jpg",
+      "color": "#5a422f",
+      "hero": {
+        "path": "paintings/albinoni-concerto-op-7-3-hero.heic",
+        "width": 2169,
+        "height": 1800,
+        "bytes": 450868,
+        "hash": "4d79d9e2cf"
+      },
+      "thumb": {
+        "path": "paintings/albinoni-concerto-op-7-3-thumb.heic",
+        "width": 362,
+        "height": 300,
+        "bytes": 13143,
+        "hash": "b1dadb1298"
+      },
+      "full": {
+        "path": "paintings/albinoni-concerto-op-7-3-full.heic",
+        "width": 4000,
+        "height": 3319,
+        "bytes": 2047242,
+        "hash": "fe1b6e6c24"
+      }
+    },
     "paintings/allegri-miserere": {
       "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-Auguste-Dominique_Ingres,_Pope_Pius_VII_in_the_Sistine_Chapel,_1814,_NGA_41606.jpg",
       "color": "#4e3a21",
@@ -1513,6 +1668,31 @@
         "hash": "c5a1d633d9"
       }
     },
+    "paintings/bach-mass-in-b-minor": {
+      "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Weimar_Herderkirche_-_Cranach-Altar_Mittelteil_1.jpg",
+      "color": "#736b6a",
+      "hero": {
+        "path": "paintings/bach-mass-in-b-minor-hero.heic",
+        "width": 1800,
+        "height": 2117,
+        "bytes": 562469,
+        "hash": "01448bf0d6"
+      },
+      "thumb": {
+        "path": "paintings/bach-mass-in-b-minor-thumb.heic",
+        "width": 300,
+        "height": 353,
+        "bytes": 28985,
+        "hash": "a4a49796ea"
+      },
+      "full": {
+        "path": "paintings/bach-mass-in-b-minor-full.heic",
+        "width": 2646,
+        "height": 3112,
+        "bytes": 1176943,
+        "hash": "d999d3d983"
+      }
+    },
     "paintings/bach-orchestral-suite-2": {
       "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Concert_Champ%C3%AAtre_MET_DP317730.jpg",
       "color": "#4a3d2f",
@@ -1711,6 +1891,31 @@
         "height": 1586,
         "bytes": 485549,
         "hash": "f879846061"
+      }
+    },
+    "paintings/beethoven-missa-solemnis": {
+      "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Oehme_Dom_1821.jpg",
+      "color": "#50453a",
+      "hero": {
+        "path": "paintings/beethoven-missa-solemnis-hero.heic",
+        "width": 1800,
+        "height": 2321,
+        "bytes": 702048,
+        "hash": "98f9d7e691"
+      },
+      "thumb": {
+        "path": "paintings/beethoven-missa-solemnis-thumb.heic",
+        "width": 300,
+        "height": 387,
+        "bytes": 16618,
+        "hash": "bea9c74b03"
+      },
+      "full": {
+        "path": "paintings/beethoven-missa-solemnis-full.heic",
+        "width": 2088,
+        "height": 2692,
+        "bytes": 991772,
+        "hash": "a3381e1bd9"
       }
     },
     "paintings/beethoven-piano-concerto-3": {
@@ -3788,6 +3993,56 @@
         "hash": "d4e2974d1c"
       }
     },
+    "paintings/khachaturian-masquerade-suite": {
+      "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Jean-L%C3%A9on_G%C3%A9r%C3%B4me_-_The_Duel_After_the_Masquerade_-_Google_Art_Project.jpg",
+      "color": "#967f60",
+      "hero": {
+        "path": "paintings/khachaturian-masquerade-suite-hero.heic",
+        "width": 2625,
+        "height": 1800,
+        "bytes": 604114,
+        "hash": "400a9d54a2"
+      },
+      "thumb": {
+        "path": "paintings/khachaturian-masquerade-suite-thumb.heic",
+        "width": 438,
+        "height": 300,
+        "bytes": 17520,
+        "hash": "ec2bbc89f5"
+      },
+      "full": {
+        "path": "paintings/khachaturian-masquerade-suite-full.heic",
+        "width": 4000,
+        "height": 2743,
+        "bytes": 1619804,
+        "hash": "62ae5981dd"
+      }
+    },
+    "paintings/lalo-symphonie-espagnole": {
+      "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Mari%C3%A0_Fortuny_-_The_Spanish_Wedding_-_Google_Art_Project.jpg",
+      "color": "#433b33",
+      "hero": {
+        "path": "paintings/lalo-symphonie-espagnole-hero.heic",
+        "width": 2973,
+        "height": 1800,
+        "bytes": 902427,
+        "hash": "083f18c674"
+      },
+      "thumb": {
+        "path": "paintings/lalo-symphonie-espagnole-thumb.heic",
+        "width": 496,
+        "height": 300,
+        "bytes": 29794,
+        "hash": "2a3e6de2ef"
+      },
+      "full": {
+        "path": "paintings/lalo-symphonie-espagnole-full.heic",
+        "width": 4000,
+        "height": 2422,
+        "bytes": 1553559,
+        "hash": "3ed2467d1e"
+      }
+    },
     "paintings/liszt-les-preludes": {
       "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Cole,_The_Voyage_of_Life_-_Manhood,_1842,_NGA_52452.jpg",
       "color": "#4b3d2d",
@@ -4763,6 +5018,31 @@
         "hash": "ae6796d877"
       }
     },
+    "paintings/pergolesi-stabat-mater": {
+      "source": "https://commons.wikimedia.org/wiki/Special:FilePath/SASSOFERRATO_-_Virgen_rezando_(National_Gallery,_Londres,_1640-50).jpg",
+      "color": "#3e3946",
+      "hero": {
+        "path": "paintings/pergolesi-stabat-mater-hero.heic",
+        "width": 1800,
+        "height": 2263,
+        "bytes": 737411,
+        "hash": "c3537792c3"
+      },
+      "thumb": {
+        "path": "paintings/pergolesi-stabat-mater-thumb.heic",
+        "width": 300,
+        "height": 377,
+        "bytes": 16906,
+        "hash": "60931af2aa"
+      },
+      "full": {
+        "path": "paintings/pergolesi-stabat-mater-full.heic",
+        "width": 3181,
+        "height": 4000,
+        "bytes": 2506366,
+        "hash": "a28b324ffa"
+      }
+    },
     "paintings/prokofiev-piano-concerto-3": {
       "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Paul_Gauguin,_Breton_Girls_Dancing,_Pont-Aven,_1888,_NGA_61369.jpg",
       "color": "#7e7a5f",
@@ -5336,6 +5616,31 @@
         "height": 4000,
         "bytes": 1216596,
         "hash": "f19ff96a39"
+      }
+    },
+    "paintings/schoenberg-verklarte-nacht": {
+      "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Edvard_Munch_-_The_Voice_,_Summer_Night_-_Google_Art_Project.jpg",
+      "color": "#445f64",
+      "hero": {
+        "path": "paintings/schoenberg-verklarte-nacht-hero.heic",
+        "width": 2383,
+        "height": 1800,
+        "bytes": 1181618,
+        "hash": "c35e21579f"
+      },
+      "thumb": {
+        "path": "paintings/schoenberg-verklarte-nacht-thumb.heic",
+        "width": 397,
+        "height": 300,
+        "bytes": 27360,
+        "hash": "28c9c2cee5"
+      },
+      "full": {
+        "path": "paintings/schoenberg-verklarte-nacht-full.heic",
+        "width": 4000,
+        "height": 3022,
+        "bytes": 2863140,
+        "hash": "ae7d1bbb72"
       }
     },
     "paintings/schubert-arpeggione-sonata": {
@@ -6211,6 +6516,31 @@
         "height": 3298,
         "bytes": 3155466,
         "hash": "38aa78d502"
+      }
+    },
+    "paintings/tchaikovsky-souvenir-dun-lieu-cher": {
+      "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Vrubel_Siren.jpg",
+      "color": "#665c61",
+      "hero": {
+        "path": "paintings/tchaikovsky-souvenir-dun-lieu-cher-hero.heic",
+        "width": 1981,
+        "height": 1800,
+        "bytes": 619197,
+        "hash": "237947ff89"
+      },
+      "thumb": {
+        "path": "paintings/tchaikovsky-souvenir-dun-lieu-cher-thumb.heic",
+        "width": 330,
+        "height": 300,
+        "bytes": 36533,
+        "hash": "fd0116013b"
+      },
+      "full": {
+        "path": "paintings/tchaikovsky-souvenir-dun-lieu-cher-full.heic",
+        "width": 2229,
+        "height": 2025,
+        "bytes": 803136,
+        "hash": "ff6bbf92fd"
       }
     },
     "paintings/tchaikovsky-swan-lake": {
