@@ -546,7 +546,7 @@ async function messagesView(email: string, ok?: string, err?: string, lq: ListQu
           <label>Kime <select name="audience">${(Object.keys(AUDIENCES) as Audience[]).map((a) => html`<option value="${a}">${AUDIENCES[a]}</option>`)}</select></label>
           <label>Ne zaman <select name="when" data-when><option value="now">Hemen</option><option value="later">Zamanla</option></select></label>
           <label class="when-at">Saat <input type="datetime-local" name="send_at" value="${now}"></label>
-          <button class="primary end" data-confirm="Bu push seçilen kitledeki gerçek kullanıcılara gidecek. Emin misiniz?">Kullanıcılara gönder</button>
+          <button class="primary end" data-confirm="Bu push seçilen kitledeki gerçek kullanıcılara gidecek. Emin misiniz?" data-ok="Gönder">Kullanıcılara gönder</button>
         </div>
       </form>
     </section>
@@ -566,11 +566,11 @@ async function messagesView(email: string, ok?: string, err?: string, lq: ListQu
           <td class="n">${x.status === "sent" ? html`${fmt.format(x.sent_count)}${x.failed_count ? html`<div class="m small">${fmt.format(x.failed_count)} hata</div>` : ""}` : "—"}</td>
           <td class="n">${x.status === "sent" ? html`${fmt.format(x.opened_count)}<div class="m small">${pct(x.opened_count, x.sent_count)}</div>` : "—"}</td>
           <td class="actions">${
-            x.status === "scheduled" ? html`<form method="post" action="/admin/messages/push/${x.id}/cancel">${backHere("push", "history")}<button class="link">İptal</button></form>`
+            x.status === "scheduled" ? html`<form method="post" action="/admin/messages/push/${x.id}/cancel">${backHere("push", "history")}<button class="link danger" data-confirm="Bu zamanlanmış push iptal edilsin mi? Gönderilmeyecek." data-ok="İptal et">İptal</button></form>`
             : x.status === "sending" ? ""
             : lq.push.archived ? html`<form method="post" action="/admin/messages/push/${x.id}/archive">${backHere("push", "history")}<button class="link">Geri al</button></form>
-                <form method="post" action="/admin/messages/push/${x.id}/delete">${backHere("push", "history")}<button class="link danger" data-confirm="Bu push ve istatistikleri kalıcı olarak silinsin mi?">Sil</button></form>`
-            : html`<form method="post" action="/admin/messages/push/${x.id}/archive">${backHere("push", "history")}<button class="link">Arşivle</button></form>`}</td>
+                <form method="post" action="/admin/messages/push/${x.id}/delete">${backHere("push", "history")}<button class="link danger" data-confirm="Bu push ve istatistikleri kalıcı olarak silinsin mi? Geri alınamaz." data-ok="Sil">Sil</button></form>`
+            : html`<form method="post" action="/admin/messages/push/${x.id}/archive">${backHere("push", "history")}<button class="link" data-confirm="Bu push arşive taşınsın mı? İstatistikleri korunur, Arşiv'den geri alabilirsiniz." data-ok="Arşivle">Arşivle</button></form>`}</td>
         </tr>`)}</tbody></table></div>
       ${pager("push", pushTotal, "history")}`}
     </section>
@@ -636,7 +636,7 @@ async function messagesView(email: string, ok?: string, err?: string, lq: ListQu
           <label>En düşük sürüm <input name="min_version" placeholder="1.4" size="5"></label>
           <label>Başlangıç <input type="datetime-local" name="starts_at" value="${toLocal(new Date())}"></label>
           <label>Bitiş <input type="datetime-local" name="ends_at"></label>
-          <button class="primary end" data-confirm="Bu kart seçilen kitledeki gerçek kullanıcılara gösterilecek. Emin misiniz?">Kullanıcılar için yayınla</button>
+          <button class="primary end" data-confirm="Bu kart seçilen kitledeki gerçek kullanıcılara gösterilecek. Emin misiniz?" data-ok="Yayınla">Kullanıcılar için yayınla</button>
         </div>
       </form>
     </section>
@@ -660,9 +660,9 @@ async function messagesView(email: string, ok?: string, err?: string, lq: ListQu
           <td class="n">${fmt.format(m.tapped_count)}<div class="m small">${pct(m.tapped_count, m.shown_count)}</div></td>
           <td class="actions">${lq.inapp.archived
             ? html`<form method="post" action="/admin/messages/inapp/${m.id}/archive">${backHere("inapp", "inapp-list")}<button class="link">Geri al</button></form>
-                <form method="post" action="/admin/messages/inapp/${m.id}/delete">${backHere("inapp", "inapp-list")}<button class="link danger" data-confirm="Bu mesaj ve istatistikleri kalıcı olarak silinsin mi?">Sil</button></form>`
-            : html`<form method="post" action="/admin/messages/inapp/${m.id}/toggle">${backHere("inapp", "inapp-list")}<button class="link">${m.active ? "Kapat" : "Aç"}</button></form>
-                <form method="post" action="/admin/messages/inapp/${m.id}/archive">${backHere("inapp", "inapp-list")}<button class="link">Arşivle</button></form>`}</td>
+                <form method="post" action="/admin/messages/inapp/${m.id}/delete">${backHere("inapp", "inapp-list")}<button class="link danger" data-confirm="Bu mesaj ve istatistikleri kalıcı olarak silinsin mi? Geri alınamaz." data-ok="Sil">Sil</button></form>`
+            : html`<form method="post" action="/admin/messages/inapp/${m.id}/toggle">${backHere("inapp", "inapp-list")}<button class="link" ${m.active ? raw(`data-confirm="Bu kart kapatılsın mı? Kullanıcılara gösterilmez." data-ok="Kapat"`) : ""}>${m.active ? "Kapat" : "Aç"}</button></form>
+                <form method="post" action="/admin/messages/inapp/${m.id}/archive">${backHere("inapp", "inapp-list")}<button class="link" data-confirm="Bu kart arşive taşınsın mı? Kapatılır; istatistikleri korunur, Arşiv'den geri alabilirsiniz." data-ok="Arşivle">Arşivle</button></form>`}</td>
         </tr>`;
         })}</tbody></table></div>
       ${pager("inapp", inappTotal, "inapp-list")}`}
@@ -715,6 +715,14 @@ const CSS = `
 .link{border:0;background:none;color:var(--accent);padding:0;font-size:14px}
 td .link{min-height:0;height:auto;line-height:inherit}
 .link.danger{color:var(--danger)}
+dialog.confirm{border:0;border-radius:18px;padding:22px 22px 18px;max-width:380px;width:calc(100% - 32px);background:var(--surface);color:var(--ink);box-shadow:0 0 0 .5px var(--rule),0 24px 60px rgba(0,0,0,.35)}
+dialog.confirm::backdrop{background:rgba(0,0,0,.45)}
+dialog.confirm .q{margin:0 0 18px;font-size:15px;line-height:1.45}
+dialog.confirm .acts{display:flex;justify-content:flex-end;gap:10px}
+dialog.confirm button{height:38px;padding:0 16px;border-radius:19px;font:500 14px -apple-system,system-ui,sans-serif;cursor:pointer;border:0}
+dialog.confirm .ghost{background:transparent;color:var(--ink2);box-shadow:inset 0 0 0 .5px var(--rule)}
+dialog.confirm .ok{background:var(--accent);color:var(--onaccent)}
+dialog.confirm .ok.danger{background:var(--danger);color:#fff}
 td.actions{white-space:nowrap}td.actions form{display:inline}td.actions form+form{margin-left:12px}
 .list-tools{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;margin:0 0 12px}
 .seg{display:flex;align-items:center;gap:2px;height:36px;box-sizing:border-box;background:var(--surface);border-radius:18px;padding:3px;box-shadow:0 0 0 .5px var(--rule);flex:none}
@@ -798,7 +806,28 @@ if (flash) {
   const u = new URL(location.href); u.searchParams.delete("ok"); u.searchParams.delete("err");
   history.replaceState(null, "", u.pathname + u.search + u.hash);
 }
-document.querySelectorAll("[data-confirm]").forEach((b) => b.addEventListener("click", (e) => { if (!confirm(b.dataset.confirm)) e.preventDefault(); }));
+// Confirmations: a small modal instead of the browser's confirm(); Escape or a click outside cancels.
+const dlg = document.createElement("dialog");
+dlg.className = "confirm";
+dlg.innerHTML = '<form method="dialog"><p class="q"></p><div class="acts"><button value="no" class="ghost">Vazgeç</button><button value="yes" class="primary ok"></button></div></form>';
+document.body.appendChild(dlg);
+dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close("no"); });
+document.querySelectorAll("[data-confirm]").forEach((b) => b.addEventListener("click", (e) => {
+  if (b.dataset.confirmed) { delete b.dataset.confirmed; return; }
+  e.preventDefault();
+  dlg.querySelector(".q").textContent = b.dataset.confirm;
+  const ok = dlg.querySelector(".ok");
+  ok.textContent = b.dataset.ok || "Evet";
+  ok.classList.toggle("danger", b.classList.contains("danger"));
+  dlg.returnValue = "";
+  dlg.showModal();
+  ok.focus();
+  dlg.addEventListener("close", () => {
+    if (dlg.returnValue !== "yes") return;
+    b.dataset.confirmed = "1";
+    b.click();
+  }, { once: true });
+}));
 // "Zamanla" shows the time field (CSS) and renames the send button.
 const whenSelect = document.querySelector("select[data-when]");
 whenSelect?.addEventListener("change", () => {
