@@ -533,8 +533,7 @@ async function messagesView(email: string, ok?: string, err?: string, lq: ListQu
               <img id="p-image" alt="" hidden>
             </div>
             <div class="testsend">
-              <button type="button" class="secondary" data-test="/admin/messages/push/test">Test cihazlarına şimdi gönder</button>
-              <span class="m small">${fmt.format(devices!.test)} cihaz</span>
+              <button type="button" class="secondary" data-test="/admin/messages/push/test">Test cihazlarına şimdi gönder (${fmt.format(devices!.test)})</button>
             </div>
           </aside>
         </div>
@@ -622,8 +621,7 @@ async function messagesView(email: string, ok?: string, err?: string, lq: ListQu
               <div class="iamclose">Kapat</div>
             </div>
             <div class="testsend">
-              <button type="button" class="secondary" data-test="/admin/messages/inapp/test">Test cihazlarında göster</button>
-              <span class="m small">${fmt.format(devices!.test)} cihaz</span>
+              <button type="button" class="secondary" data-test="/admin/messages/inapp/test">Test cihazlarında göster (${fmt.format(devices!.test)})</button>
             </div>
           </aside>
         </div>
@@ -751,7 +749,7 @@ td.actions{white-space:nowrap}td.actions form{display:inline}td.actions form+for
 .compose .link-custom{display:none}
 .compose .row:has(select[data-link] option[value=__custom]:checked) .link-custom{display:flex}
 .compose:has(select[data-when] option[value=later]:checked) .when-at{display:flex}
-.testsend{display:flex;align-items:center;gap:10px;flex-wrap:wrap;margin-top:14px}
+.testsend{display:flex;justify-content:center;margin-top:14px}
 .invite{padding:14px 18px}.invite .row{align-items:flex-end}.invite .primary{align-self:flex-end;margin:0;height:40px;padding:0 20px}
 `;
 
