@@ -171,7 +171,7 @@ const todayIn = (tz: string) => new Intl.DateTimeFormat("en-CA", { timeZone: tz 
 
 async function loadDashboard() {
   const today = todayIn(TZ);
-  const [kpi] = await sql<{ dau: number; dau_yesterday: number; mau: number; wau: number; avg_dau_30: number; installs: number; new_7d: number; accounts: number; favourites: number; opens: number; opens_7d: number; premium: number; premium_trial: number; premium_monthly: number; premium_lifetime: number }[]>`
+  const kpiQ = sql<{ dau: number; dau_yesterday: number; mau: number; wau: number; avg_dau_30: number; installs: number; new_7d: number; accounts: number; favourites: number; opens: number; opens_7d: number; premium: number; premium_trial: number; premium_monthly: number; premium_lifetime: number }[]>`
     with real_days as (
       select d.install_id, d.day from app_install_days d join app_installs i using (install_id) where not i.is_test
     )
@@ -197,7 +197,7 @@ async function loadDashboard() {
       (select count(*) from users where not premium_sandbox and premium_plan = 'lifetime' and premium_status = 'active')::int as premium_lifetime`;
   // Every App Store sale RevenueCat reported (routes/revenuecat.ts), with or without an account:
   // most buyers never sign in, so "Premium (hesaplı)" alone missed them. Sandbox left out.
-  const [sales] = await sql<{ lifetime: number; monthly: number; trials: number; refunds: number; revenue: number | null; last_event_ms: number | null; events: number }[]>`
+  const salesQ = sql<{ lifetime: number; monthly: number; trials: number; refunds: number; revenue: number | null; last_event_ms: number | null; events: number }[]>`
     -- raw holds the webhook body; older rows may hold it as a JSON string, so unwrap that first.
     with e as (select type, product_id,
         case when jsonb_typeof(raw) = 'string' then (raw #>> '{}')::jsonb else raw end as raw
@@ -215,7 +215,7 @@ async function loadDashboard() {
       -- Epoch ms: this client returns timestamps as text, which Intl.DateTimeFormat rejects.
       (select extract(epoch from max(received_at)) * 1000 from revenuecat_events)::float as last_event_ms,
       (select count(*) from revenuecat_events)::int as events`;
-  const series = await sql<{ day: string; n: number }[]>`
+  const seriesQ = sql<{ day: string; n: number }[]>`
     select g::date::text as day, count(i.install_id)::int as n
     from generate_series(${today}::date - 29, ${today}::date, interval '1 day') g
     left join app_install_days d on d.day = g::date
@@ -232,7 +232,7 @@ async function loadDashboard() {
     left join paintings p on p.piece_id = pc.id
     left join painting_localizations ptl on ptl.painting_id = p.id and ptl.locale = 'tr'
     left join recordings r on r.piece_id = pc.id and r.role = 'reference'`;
-  const schedule = await sql<ScheduleRow[]>`
+  const scheduleQ = sql<ScheduleRow[]>`
     select s.day::text as day, s.piece_id, ${pieceColumns},
       coalesce(a.readers, 0)::int as readers, coalesce(a.opens, 0)::int as opens, coalesce(a.taps, 0)::int as taps
     from daily_schedule s
@@ -245,7 +245,7 @@ async function loadDashboard() {
     where s.day >= date_trunc('month', ${today}::date) - interval '6 months'
       and s.day < date_trunc('month', ${today}::date) + interval '7 months'
     order by s.day`;
-  const catalogue = await sql<CatalogueRow[]>`
+  const catalogueQ = sql<CatalogueRow[]>`
     select pc.id as piece_id, pc.form, ${pieceColumns},
       (select min(day)::text from daily_schedule where piece_id = pc.id and day >= ${today}::date) as next_day,
       (select max(day)::text from daily_schedule where piece_id = pc.id and day < ${today}::date) as last_day,
@@ -260,16 +260,16 @@ async function loadDashboard() {
     ) t on true
     order by readers desc, next_day nulls last, pc.id`;
   // Installs that saw / answered each prompt (1.0.1 on); `times` counts every showing.
-  const prompts = await sql<{ prompt: string; action: string; installs: number; times: number }[]>`
+  const promptsQ = sql<{ prompt: string; action: string; installs: number; times: number }[]>`
     select pe.prompt, pe.action, count(distinct pe.install_id)::int as installs, sum(pe.count)::int as times
     from prompt_events pe join app_installs i using (install_id)
     where not i.is_test
     group by pe.prompt, pe.action`;
   // MetricKit reports (1.0.1 on): totals of the last 30 days, and faults grouped by signature.
-  const diagTotals = await sql<{ kind: string; n: number }[]>`
+  const diagTotalsQ = sql<{ kind: string; n: number }[]>`
     select kind, count(*)::int as n from diagnostic_reports
     where not is_test and received_at > now() - interval '30 days' group by kind`;
-  const diagGroups = await sql<DiagnosticGroup[]>`
+  const diagGroupsQ = sql<DiagnosticGroup[]>`
     select signature, min(kind) as kind, count(*)::int as n, bool_and(is_test) as test_only,
       array_agg(distinct app_version || ' (' || build || ')') as versions, array_agg(distinct os_version) as os,
       max(received_at)::text as last_seen, (array_agg(id::text order by received_at desc))[1] as latest_id
@@ -277,7 +277,7 @@ async function loadDashboard() {
     group by signature order by bool_and(is_test), max(received_at) desc limit 50`;
   // Copies of install postbacks (routes/attribution.ts), last 90 days, per ad network and campaign.
   // Conversion values (ios Core/Services/AdAttribution.swift): 20+ opened a piece, 40+ trial or purchase.
-  const adGroups = await sql<AdGroup[]>`
+  const adGroupsQ = sql<AdGroup[]>`
     select ad_network_id, coalesce(source_identifier, '—') as source_identifier,
       count(*) filter (where coalesce(postback_index, 0) = 0 and conversion_type is distinct from 'redownload' and conversion_type is distinct from 'reengagement')::int as installs,
       count(*) filter (where coalesce(postback_index, 0) = 0 and conversion_type = 'redownload')::int as redownloads,
@@ -288,6 +288,8 @@ async function loadDashboard() {
       max(received_at)::text as last_seen
     from ad_postbacks where received_at > now() - interval '90 days'
     group by ad_network_id, coalesce(source_identifier, '—') order by max(received_at) desc limit 50`;
+    // Independent queries: run them together (they used to run one after another, ~2 s in all).
+  const [[kpi], [sales], series, schedule, catalogue, prompts, diagTotals, diagGroups, adGroups] = await Promise.all([kpiQ, salesQ, seriesQ, scheduleQ, catalogueQ, promptsQ, diagTotalsQ, diagGroupsQ, adGroupsQ]);
   return { today, kpi: kpi!, sales: sales!, series, schedule, catalogue, prompts, diagTotals, diagGroups, adGroups };
 }
 
@@ -306,7 +308,7 @@ async function loadLinks(today: string, f: LinkFilter) {
     }
     return w;
   };
-  const groups = await sql<LinkGroup[]>`
+  const groupsQ = sql<LinkGroup[]>`
     select source, medium, campaign, content,
       count(*)::int as clicks,
       count(distinct (visitor, at::date))::int as visitors,
@@ -316,20 +318,21 @@ async function loadLinks(today: string, f: LinkFilter) {
     from link_clicks where ${where()}
     group by 1, 2, 3, 4 order by count(*) desc limit 500`;
   // Each menu lists the values left under the other filters (and the period), with their clicks.
-  const options: LinkOption[] = [];
-  for (const tag of Object.keys(LINK_TAGS) as LinkTag[]) {
+  const optionsQ = Promise.all((Object.keys(LINK_TAGS) as LinkTag[]).map(async (tag) => {
     const rows = await sql<{ value: string | null; n: number }[]>`
       select ${sql(tag)} as value, count(*)::int as n from link_clicks where ${where(tag)}
       group by 1 order by 2 desc, 1 limit 200`;
-    options.push(...rows.map((r) => ({ tag, ...r })));
-  }
+    return rows.map((r) => ({ tag, ...r }));
+  }));
   // Daily clicks: the period's days (at most the last 90 for "Tümü").
   const days = f.period === "all" ? 90 : Number(f.period);
-  const daily = await sql<{ day: string; n: number }[]>`
+  const dailyQ = sql<{ day: string; n: number }[]>`
     select d::date::text as day, count(c.id)::int as n
     from generate_series(${today}::date - ${days - 1}::int, ${today}::date, interval '1 day') d
     left join link_clicks c on (c.at at time zone ${TZ})::date = d::date and ${where()}
     group by d order by d`;
+  const [groups, optionRows, daily] = await Promise.all([groupsQ, optionsQ, dailyQ]);
+  const options: LinkOption[] = optionRows.flat();
   return { groups, options, daily };
 }
 
@@ -416,8 +419,8 @@ function chart(series: { day: string; n: number }[], unit = "aktif kullanıcı",
 }
 
 async function dashboardView(email: string, linkFilter: LinkFilter) {
-  const { today, kpi, sales, series, schedule, catalogue, prompts, diagTotals, diagGroups, adGroups } = await loadDashboard();
-  const links = await loadLinks(today, linkFilter);
+  const [{ today, kpi, sales, series, schedule, catalogue, prompts, diagTotals, diagGroups, adGroups }, links] =
+    await Promise.all([loadDashboard(), loadLinks(todayIn(TZ), linkFilter)]);
   const linkGroups = links.groups;
   const linkTotal = (k: "clicks" | "visitors" | "ios" | "instagram") => linkGroups.reduce((a, g) => a + g[k], 0);
   const filtered = (Object.keys(LINK_TAGS) as LinkTag[]).some((t) => linkFilter[t] !== undefined);
@@ -669,8 +672,37 @@ export function headerView(email: string, current: "panel" | "messages") {
       <form method="post" action="/admin/logout">
         <button class="out" title="Çıkış · ${email}" aria-label="Çıkış (${email})">${raw(DOOR_ICON)}</button>
       </form>
-    </header>`;
+    </header>
+    ${raw(SKELETON)}`;
 }
+
+/**
+ * Switching between Panel and Engage is a full page load (1–2 s for the Panel's queries). The
+ * clicked tab turns on at once and the page under the header gives way to a shimmering skeleton,
+ * so the click is seen; a page restored from the back/forward cache drops it again.
+ */
+const SKELETON = `<div class="skel" aria-hidden="true">
+  <div class="sk sk-h"></div>
+  <div class="sk-tiles">${'<div class="sk sk-tile"></div>'.repeat(6)}</div>
+  <div class="sk sk-h"></div>
+  <div class="sk sk-block"></div>
+  <div class="sk sk-row"></div><div class="sk sk-row"></div><div class="sk sk-row"></div>
+</div>
+<div class="sr-only" role="status" aria-live="polite" id="nav-status"></div>
+<script>
+document.querySelectorAll(".tabs a").forEach((a) => a.addEventListener("click", (e) => {
+  if (a.classList.contains("on") || e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+  document.querySelectorAll(".tabs a").forEach((t) => t.classList.toggle("on", t === a));
+  document.body.classList.add("navigating");
+  window.scrollTo(0, 0);
+  document.getElementById("nav-status").textContent = a.textContent + " yükleniyor";
+}));
+addEventListener("pageshow", (e) => {
+  if (!e.persisted) return;
+  document.body.classList.remove("navigating");
+  document.querySelectorAll(".tabs a").forEach((t) => t.classList.toggle("on", t.hasAttribute("aria-current")));
+});
+</script>`;
 
 function closedView() {
   return html`<main class="narrow"><a class="wordmark" href="/admin" lang="en" style="margin-bottom:28px"><span class="icon" aria-hidden="true">d</span><span>DailyClassical</span></a><h1>Yönetim kapalı</h1>
@@ -703,6 +735,16 @@ a{color:var(--accent)}
 .top{display:flex;justify-content:space-between;align-items:center;gap:16px}.wordmark{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font:500 18px Literata,Georgia,serif;letter-spacing:-.01em}.wordmark .icon{width:28px;height:28px;border-radius:6.16px;background:#F5F2EC;box-shadow:inset 0 0 0 1px rgba(30,27,23,.12);display:flex;align-items:center;justify-content:center;font:500 22px/1 Literata,Georgia,serif;color:#1E1B17;padding-bottom:2px;flex:none}button.out{display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;border:0;background:transparent;color:var(--ink2);cursor:pointer}button.out:hover{background:var(--surface);color:var(--ink);box-shadow:0 0 0 .5px var(--rule)}
 .tabs{display:flex;gap:4px;margin-right:auto;margin-left:12px;background:var(--surface);border-radius:20px;padding:3px;box-shadow:0 0 0 .5px var(--rule)}.tabs a{padding:6px 14px;border-radius:17px;text-decoration:none;color:var(--ink2);font-size:14px;font-weight:500}.tabs a.on{background:var(--accent);color:var(--onaccent)}.tabs a:not(.on):hover{color:var(--ink)}@media (max-width:560px){.top{flex-wrap:wrap}.tabs{order:3;flex:1 0 100%;margin:4px 0 0}.tabs a{flex:1;text-align:center}}
 .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(132px,1fr));gap:10px}
+.skel{display:none}
+body.navigating>:not(header.top):not(.skel){display:none!important}
+body.navigating .skel{display:block;margin-top:28px}
+.sk{border-radius:16px;background:linear-gradient(90deg,var(--surface) 0%,var(--today) 50%,var(--surface) 100%);background-size:200% 100%;animation:sk 1.2s ease-in-out infinite;box-shadow:0 0 0 .5px var(--rule)}
+.sk-h{height:22px;width:220px;border-radius:8px;margin:12px 0 14px}
+.sk-tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(132px,1fr));gap:10px;margin-bottom:28px}
+.sk-tile{height:86px}.sk-block{height:180px;margin-bottom:12px}.sk-row{height:44px;margin-bottom:8px;border-radius:10px}
+@keyframes sk{0%{background-position:100% 0}100%{background-position:-100% 0}}
+@media (prefers-reduced-motion:reduce){.sk{animation:none}}
+.sr-only{position:absolute;width:1px;height:1px;overflow:hidden;clip:rect(0 0 0 0);white-space:nowrap}
 .tile,.card{background:var(--surface);border-radius:16px;box-shadow:0 0 0 .5px var(--rule);padding:16px 18px}
 .tile{padding:13px 14px;min-width:0}
 .tile .k{font-size:12px;color:var(--ink2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}

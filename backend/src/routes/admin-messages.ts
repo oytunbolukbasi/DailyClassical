@@ -90,8 +90,44 @@ async function requireAdmin(c: Context): Promise<string | null> {
 adminMessages.get("/admin/messages", async (c) => {
   const email = await requireAdmin(c);
   if (!email) return c.redirect("/admin", 303);
-  return c.html(page("Engage", await messagesView(email, c.req.query("ok"), c.req.query("err"))));
+  return c.html(page("Engage", await messagesView(email, c.req.query("ok"), c.req.query("err"), listQueryOf((k) => c.req.query(k)))));
 });
+
+// ---- Lists: search, archive, pages ----
+
+const PAGE_SIZE = 20;
+/** One list's state in the URL: p… for pushes, i… for in-app messages (q search, a archive, p page). */
+type ListState = { q: string; archived: boolean; page: number };
+type ListQuery = { push: ListState; inapp: ListState };
+function listQueryOf(q: (k: string) => string | undefined): ListQuery {
+  const one = (prefix: "p" | "i"): ListState => ({
+    q: (q(`${prefix}q`) ?? "").trim().slice(0, 80),
+    archived: q(`${prefix}a`) === "1",
+    page: Math.max(1, Math.min(1000, Number.parseInt(q(`${prefix}p`) ?? "1", 10) || 1)),
+  });
+  return { push: one("p"), inapp: one("i") };
+}
+/** The query string for a list state change, keeping the other list's state. */
+function listHref(lq: ListQuery, which: "push" | "inapp", change: Partial<ListState>, anchor: string): string {
+  const next: ListQuery = { ...lq, [which]: { ...lq[which], ...change } };
+  const u = new URLSearchParams();
+  for (const [prefix, st] of [["p", next.push], ["i", next.inapp]] as const) {
+    if (st.q) u.set(`${prefix}q`, st.q);
+    if (st.archived) u.set(`${prefix}a`, "1");
+    if (st.page > 1) u.set(`${prefix}p`, String(st.page));
+  }
+  const qs = u.toString();
+  return `/admin/messages${qs ? `?${qs}` : ""}#${anchor}`;
+}
+/** A back link from a POST (hidden field), only ever to this page. */
+const backOf = (v: unknown, anchor: string) => {
+  const s = String(v ?? "");
+  return /^\/admin\/messages(\?[^#\s]*)?(#[a-z-]+)?$/.test(s) ? s : `/admin/messages#${anchor}`;
+};
+const withFlash = (back: string, key: "ok" | "err", text: string) => {
+  const [path, hash] = back.split("#");
+  return `${path}${path!.includes("?") ? "&" : "?"}${key}=${encodeURIComponent(text)}${hash ? `#${hash}` : ""}`;
+};
 
 type PushForm = { titleTr: string | null; bodyTr: string | null; titleEn: string | null; bodyEn: string | null; link: string | null; image: string | null; audience: Audience };
 
@@ -205,8 +241,57 @@ adminMessages.get("/test-device/:invite", (c) => {
 adminMessages.post("/admin/messages/push/:id/cancel", async (c) => {
   if (!(await requireAdmin(c))) return c.redirect("/admin", 303);
   const id = c.req.param("id");
+  const f = await c.req.parseBody();
   if (/^[0-9a-f-]{36}$/.test(id)) await sql`update push_campaigns set status = 'cancelled' where id = ${id} and status = 'scheduled'`;
-  return c.redirect(`/admin/messages?ok=${encodeURIComponent("Zamanlanmış push iptal edildi.")}#history`, 303);
+  return c.redirect(withFlash(backOf(f.back, "history"), "ok", "Zamanlanmış push iptal edildi."), 303);
+});
+
+adminMessages.post("/admin/messages/push/:id/archive", async (c) => {
+  if (!(await requireAdmin(c))) return c.redirect("/admin", 303);
+  const f = await c.req.parseBody();
+  const back = backOf(f.back, "history");
+  const id = c.req.param("id");
+  if (!/^[0-9a-f-]{36}$/.test(id)) return c.redirect(back, 303);
+  const [row] = await sql<{ status: string; archived: boolean }[]>`select status, archived_at is not null as archived from push_campaigns where id = ${id}`;
+  if (!row) return c.redirect(back, 303);
+  if (!row.archived && (row.status === "scheduled" || row.status === "sending"))
+    return c.redirect(withFlash(back, "err", "Zamanlanmış bir push arşivlenmez: önce iptal edin."), 303);
+  await sql`update push_campaigns set archived_at = case when archived_at is null then now() else null end where id = ${id}`;
+  return c.redirect(withFlash(back, "ok", row.archived ? "Push arşivden çıkarıldı." : "Push arşivlendi."), 303);
+});
+
+adminMessages.post("/admin/messages/push/:id/delete", async (c) => {
+  if (!(await requireAdmin(c))) return c.redirect("/admin", 303);
+  const f = await c.req.parseBody();
+  const back = backOf(f.back, "history");
+  const id = c.req.param("id");
+  // Only from the archive, and never one that is still to be sent.
+  if (/^[0-9a-f-]{36}$/.test(id))
+    await sql`delete from push_campaigns where id = ${id} and archived_at is not null and status not in ('scheduled', 'sending')`;
+  return c.redirect(withFlash(back, "ok", "Push silindi."), 303);
+});
+
+adminMessages.post("/admin/messages/inapp/:id/archive", async (c) => {
+  if (!(await requireAdmin(c))) return c.redirect("/admin", 303);
+  const f = await c.req.parseBody();
+  const back = backOf(f.back, "inapp-list");
+  const id = c.req.param("id");
+  if (!/^[0-9a-f-]{36}$/.test(id)) return c.redirect(back, 303);
+  // Archiving also switches the card off, so nothing hidden is still shown; restoring leaves it off.
+  const [row] = await sql<{ archived: boolean }[]>`
+    update in_app_messages set archived_at = case when archived_at is null then now() else null end,
+      active = case when archived_at is null then false else active end
+    where id = ${id} returning archived_at is not null as archived`;
+  return c.redirect(withFlash(back, "ok", row?.archived ? "Mesaj arşivlendi ve kapatıldı." : "Mesaj arşivden çıkarıldı (kapalı)."), 303);
+});
+
+adminMessages.post("/admin/messages/inapp/:id/delete", async (c) => {
+  if (!(await requireAdmin(c))) return c.redirect("/admin", 303);
+  const f = await c.req.parseBody();
+  const back = backOf(f.back, "inapp-list");
+  const id = c.req.param("id");
+  if (/^[0-9a-f-]{36}$/.test(id)) await sql`delete from in_app_messages where id = ${id} and archived_at is not null`;
+  return c.redirect(withFlash(back, "ok", "Mesaj silindi."), 303);
 });
 
 type InAppForm = {
@@ -269,14 +354,15 @@ adminMessages.post("/admin/messages/inapp/test", async (c) => {
 adminMessages.post("/admin/messages/inapp/:id/toggle", async (c) => {
   if (!(await requireAdmin(c))) return c.redirect("/admin", 303);
   const id = c.req.param("id");
-  if (/^[0-9a-f-]{36}$/.test(id)) await sql`update in_app_messages set active = not active where id = ${id}`;
-  return c.redirect("/admin/messages#inapp-list", 303);
+  const f = await c.req.parseBody();
+  if (/^[0-9a-f-]{36}$/.test(id)) await sql`update in_app_messages set active = not active where id = ${id} and archived_at is null`;
+  return c.redirect(backOf(f.back, "inapp-list"), 303);
 });
 
 // ---- View ----
 
-async function messagesView(email: string, ok?: string, err?: string) {
-  const [devices] = await sql<{ total: number; reachable: number; tr: number; en: number; premium: number; test: number; sandbox: number }[]>`
+async function messagesView(email: string, ok?: string, err?: string, lq: ListQuery = listQueryOf(() => undefined)) {
+  const devicesQ = sql<{ total: number; reachable: number; tr: number; en: number; premium: number; test: number; sandbox: number }[]>`
     select count(*)::int as total,
       count(*) filter (where environment = any(${apnsEnvironments()}) and not is_test)::int as reachable,
       count(*) filter (where locale = 'tr' and not is_test)::int as tr,
@@ -289,7 +375,7 @@ async function messagesView(email: string, ok?: string, err?: string) {
   // (routes/events.ts), by when it was last active; test builds left out. Push-reachable
   // devices per version beside it. An estimate: an install that never opened the app since
   // updating still counts under its old version.
-  const versions = await sql<{ version: string; d7: number; d30: number; push: number }[]>`
+  const versionsQ = sql<{ version: string; d7: number; d30: number; push: number }[]>`
     with v as (
       select coalesce(app_version, '?') as version,
         count(*) filter (where last_seen >= current_date - 6)::int as d7,
@@ -302,24 +388,40 @@ async function messagesView(email: string, ok?: string, err?: string) {
     select coalesce(v.version, p.version) as version, coalesce(v.d7, 0) as d7, coalesce(v.d30, 0) as d30, coalesce(p.push, 0) as push
     from v full join p on p.version = v.version
     where coalesce(v.d30, 0) > 0 or coalesce(p.push, 0) > 0`;
-  versions.sort((a, b) => compareVersions(b.version, a.version));
-  const campaigns = await sql<Campaign[]>`
+  // Test sends (test_only) are never listed; each list shows the live rows or the archive, searched, a page at a time.
+  const like = (q: string) => `%${q.replace(/[\\%_]/g, (ch) => `\\${ch}`)}%`;
+  const pushWhere = sql`not test_only and archived_at is ${lq.push.archived ? sql`not null` : sql`null`}
+    ${lq.push.q ? sql`and concat_ws(' ', title_tr, body_tr, title_en, body_en, link) ilike ${like(lq.push.q)}` : sql``}`;
+  const inappWhere = sql`not test_only and archived_at is ${lq.inapp.archived ? sql`not null` : sql`null`}
+    ${lq.inapp.q ? sql`and concat_ws(' ', title_tr, body_tr, button_tr, title_en, body_en, button_en, link) ilike ${like(lq.inapp.q)}` : sql``}`;
+  const campaignsQ = sql<(Campaign & { total: number })[]>`
     select id, created_at::text, created_by, title_en, body_en, title_tr, body_tr, link, image_url, audience, test_only,
-           send_at::text, status, sent_count, failed_count, opened_count
-    from push_campaigns where not test_only order by send_at desc limit 50`;
-  const messages = await sql<Message[]>`
+           send_at::text, status, sent_count, failed_count, opened_count, count(*) over ()::int as total
+    from push_campaigns where ${pushWhere}
+    order by send_at desc limit ${PAGE_SIZE} offset ${(lq.push.page - 1) * PAGE_SIZE}`;
+  const messagesQ = sql<(Message & { total: number })[]>`
     select id, created_at::text, title_en, body_en, button_en, title_tr, body_tr, button_tr, link, image_url, audience, test_only,
-           min_app_version, starts_at::text, ends_at::text, active, shown_count, tapped_count
-    from in_app_messages where not test_only order by created_at desc limit 50`;
-  const testDevices = await sql<{ id: string; email: string; invited_at: string; expires_at: string; verified_at: string | null; device: string | null; app_version: string | null; has_token: boolean }[]>`
+           min_app_version, starts_at::text, ends_at::text, active, shown_count, tapped_count, count(*) over ()::int as total
+    from in_app_messages where ${inappWhere}
+    order by created_at desc limit ${PAGE_SIZE} offset ${(lq.inapp.page - 1) * PAGE_SIZE}`;
+  const archivedQ = sql<{ push: number; inapp: number }[]>`
+    select (select count(*) from push_campaigns where not test_only and archived_at is not null)::int as push,
+           (select count(*) from in_app_messages where not test_only and archived_at is not null)::int as inapp`;
+  const testDevicesQ = sql<{ id: string; email: string; invited_at: string; expires_at: string; verified_at: string | null; device: string | null; app_version: string | null; has_token: boolean }[]>`
     select t.id, t.email, t.invited_at::text, t.expires_at::text, t.verified_at::text, t.device, t.app_version,
       exists (select 1 from push_devices d where d.token = t.push_token or (t.install_id is not null and d.install_id = t.install_id)) as has_token
     from push_test_devices t order by t.invited_at desc limit 50`;
-  const pieces = await sql<{ id: string; title: string | null; composer: string | null }[]>`
+  const piecesQ = sql<{ id: string; title: string | null; composer: string | null }[]>`
     select pc.id, pl.title, cl.short_name as composer from pieces pc
     left join piece_localizations pl on pl.piece_id = pc.id and pl.locale = 'tr'
     left join composer_localizations cl on cl.composer_id = pc.composer_id and cl.locale = 'tr'
     order by cl.short_name, pl.title`;
+  // Independent queries: run them together.
+  const [[devices], versions, campaigns, messages, [archived], testDevices, pieces] =
+    await Promise.all([devicesQ, versionsQ, campaignsQ, messagesQ, archivedQ, testDevicesQ, piecesQ]);
+  versions.sort((a, b) => compareVersions(b.version, a.version));
+  const pushTotal = campaigns[0]?.total ?? 0;
+  const inappTotal = messages[0]?.total ?? 0;
   const now = toLocal(new Date(Date.now() + 60 * 60_000));
   const tile = (label: string, value: number, note?: string) =>
     html`<div class="tile"><div class="k">${label}</div><div class="v">${fmt.format(value)}</div>${note ? html`<div class="m">${note}</div>` : ""}</div>`;
@@ -341,6 +443,40 @@ async function messagesView(email: string, ok?: string, err?: string) {
             </select>
           </label>
           <label class="grow link-custom">Web adresi <input name="link_custom" placeholder="https://www.dailyclassical.co/…"></label>`;
+  /** Above a list: live / archive switch, search and the page links. */
+  const listTools = (which: "push" | "inapp", total: number, archivedCount: number, id: string, noun: string) => {
+    const st = lq[which];
+    const prefix = which === "push" ? "p" : "i";
+    const other = which === "push" ? lq.inapp : lq.push;
+    const otherPrefix = which === "push" ? "i" : "p";
+    const pages = Math.max(1, Math.ceil(total / PAGE_SIZE));
+    return html`<div class="list-tools">
+      <div class="seg" role="tablist">
+        <a role="tab" href="${listHref(lq, which, { archived: false, page: 1 }, id)}" class="${st.archived ? "" : "on"}" ${st.archived ? "" : raw('aria-selected="true"')}>Liste</a>
+        <a role="tab" href="${listHref(lq, which, { archived: true, page: 1 }, id)}" class="${st.archived ? "on" : ""}" ${st.archived ? raw('aria-selected="true"') : ""}>Arşiv${archivedCount ? ` · ${fmt.format(archivedCount)}` : ""}</a>
+      </div>
+      <form method="get" action="/admin/messages#${id}" class="search" role="search">
+        <input type="search" name="${prefix}q" value="${st.q}" placeholder="${noun} ara: başlık, metin, link" aria-label="${noun} ara">
+        ${st.archived ? html`<input type="hidden" name="${prefix}a" value="1">` : ""}
+        ${other.q ? html`<input type="hidden" name="${otherPrefix}q" value="${other.q}">` : ""}
+        ${other.archived ? html`<input type="hidden" name="${otherPrefix}a" value="1">` : ""}
+        ${other.page > 1 ? html`<input type="hidden" name="${otherPrefix}p" value="${other.page}">` : ""}
+        ${st.q ? html`<a class="clear" href="${listHref(lq, which, { q: "", page: 1 }, id)}" aria-label="Aramayı temizle" title="Aramayı temizle">×</a>` : ""}
+      </form>
+      <span class="m small count">${fmt.format(total)} ${noun.toLocaleLowerCase("tr-TR")}${pages > 1 ? ` · sayfa ${st.page}/${pages}` : ""}</span>
+    </div>`;
+  };
+  const pager = (which: "push" | "inapp", total: number, id: string) => {
+    const st = lq[which];
+    const pages = Math.max(1, Math.ceil(total / PAGE_SIZE));
+    if (pages <= 1) return "";
+    return html`<nav class="pager" aria-label="Sayfalar">
+      ${st.page > 1 ? html`<a href="${listHref(lq, which, { page: st.page - 1 }, id)}">‹ Önceki</a>` : html`<span class="off">‹ Önceki</span>`}
+      <span class="m">${st.page} / ${pages}</span>
+      ${st.page < pages ? html`<a href="${listHref(lq, which, { page: st.page + 1 }, id)}">Sonraki ›</a>` : html`<span class="off">Sonraki ›</span>`}
+    </nav>`;
+  };
+  const backHere = (which: "push" | "inapp", id: string) => html`<input type="hidden" name="back" value="${listHref(lq, which, {}, id)}">`;
 
   return html`
     ${headerView(email, "messages")}
@@ -416,8 +552,9 @@ async function messagesView(email: string, ok?: string, err?: string) {
     </section>
 
     <section id="history">
-      <h2>Push'lar <span class="m">son 50</span></h2>
-      ${campaigns.length === 0 ? html`<p class="m">Henüz push yok.</p>` : html`
+      <h2>Push'lar</h2>
+      ${listTools("push", pushTotal, archived!.push, "history", "Push")}
+      ${campaigns.length === 0 ? html`<p class="m">${lq.push.q ? "Aramaya uyan push yok." : lq.push.archived ? "Arşiv boş." : "Henüz push yok."}</p>` : html`
       <div class="scroll"><table>
         <thead><tr><th>Zaman</th><th>Mesaj</th><th>Kime</th><th>Durum</th><th class="n">Giden</th><th class="n">Açılan</th><th></th></tr></thead>
         <tbody>${campaigns.map((x) => html`<tr>
@@ -428,8 +565,14 @@ async function messagesView(email: string, ok?: string, err?: string) {
           <td>${STATUS[x.status] ?? x.status}</td>
           <td class="n">${x.status === "sent" ? html`${fmt.format(x.sent_count)}${x.failed_count ? html`<div class="m small">${fmt.format(x.failed_count)} hata</div>` : ""}` : "—"}</td>
           <td class="n">${x.status === "sent" ? html`${fmt.format(x.opened_count)}<div class="m small">${pct(x.opened_count, x.sent_count)}</div>` : "—"}</td>
-          <td>${x.status === "scheduled" ? html`<form method="post" action="/admin/messages/push/${x.id}/cancel"><button class="link">İptal</button></form>` : ""}</td>
-        </tr>`)}</tbody></table></div>`}
+          <td class="actions">${
+            x.status === "scheduled" ? html`<form method="post" action="/admin/messages/push/${x.id}/cancel">${backHere("push", "history")}<button class="link">İptal</button></form>`
+            : x.status === "sending" ? ""
+            : lq.push.archived ? html`<form method="post" action="/admin/messages/push/${x.id}/archive">${backHere("push", "history")}<button class="link">Geri al</button></form>
+                <form method="post" action="/admin/messages/push/${x.id}/delete">${backHere("push", "history")}<button class="link danger" data-confirm="Bu push ve istatistikleri kalıcı olarak silinsin mi?">Sil</button></form>`
+            : html`<form method="post" action="/admin/messages/push/${x.id}/archive">${backHere("push", "history")}<button class="link">Arşivle</button></form>`}</td>
+        </tr>`)}</tbody></table></div>
+      ${pager("push", pushTotal, "history")}`}
     </section>
 
     <section id="test-devices">
@@ -499,8 +642,9 @@ async function messagesView(email: string, ok?: string, err?: string) {
     </section>
 
     <section id="inapp-list">
-      <h2>Uygulama içi mesajlar <span class="m">son 50</span></h2>
-      ${messages.length === 0 ? html`<p class="m">Henüz mesaj yok.</p>` : html`
+      <h2>Uygulama içi mesajlar</h2>
+      ${listTools("inapp", inappTotal, archived!.inapp, "inapp-list", "Mesaj")}
+      ${messages.length === 0 ? html`<p class="m">${lq.inapp.q ? "Aramaya uyan mesaj yok." : lq.inapp.archived ? "Arşiv boş." : "Henüz mesaj yok."}</p>` : html`
       <div class="scroll"><table>
         <thead><tr><th>Yayın</th><th>Mesaj</th><th>Kime</th><th>Durum</th><th class="n">Gösterim</th><th class="n">Tıklama</th><th></th></tr></thead>
         <tbody>${messages.map((m) => {
@@ -514,9 +658,14 @@ async function messagesView(email: string, ok?: string, err?: string) {
           <td>${state}</td>
           <td class="n">${fmt.format(m.shown_count)}</td>
           <td class="n">${fmt.format(m.tapped_count)}<div class="m small">${pct(m.tapped_count, m.shown_count)}</div></td>
-          <td><form method="post" action="/admin/messages/inapp/${m.id}/toggle"><button class="link">${m.active ? "Kapat" : "Aç"}</button></form></td>
+          <td class="actions">${lq.inapp.archived
+            ? html`<form method="post" action="/admin/messages/inapp/${m.id}/archive">${backHere("inapp", "inapp-list")}<button class="link">Geri al</button></form>
+                <form method="post" action="/admin/messages/inapp/${m.id}/delete">${backHere("inapp", "inapp-list")}<button class="link danger" data-confirm="Bu mesaj ve istatistikleri kalıcı olarak silinsin mi?">Sil</button></form>`
+            : html`<form method="post" action="/admin/messages/inapp/${m.id}/toggle">${backHere("inapp", "inapp-list")}<button class="link">${m.active ? "Kapat" : "Aç"}</button></form>
+                <form method="post" action="/admin/messages/inapp/${m.id}/archive">${backHere("inapp", "inapp-list")}<button class="link">Arşivle</button></form>`}</td>
         </tr>`;
-        })}</tbody></table></div>`}
+        })}</tbody></table></div>
+      ${pager("inapp", inappTotal, "inapp-list")}`}
     </section>
     <script>${raw(JS)}</script>`;
 }
@@ -565,6 +714,21 @@ const CSS = `
 .pill{display:inline-block;margin-top:4px;font-size:11px;padding:1px 7px;border-radius:10px;background:var(--today);color:var(--accent)}
 .link{border:0;background:none;color:var(--accent);padding:0;font-size:14px}
 td .link{min-height:0;height:auto;line-height:inherit}
+.link.danger{color:var(--danger)}
+td.actions{white-space:nowrap}td.actions form{display:inline}td.actions form+form{margin-left:12px}
+.list-tools{display:flex;flex-wrap:wrap;align-items:center;gap:10px 12px;margin:0 0 12px}
+.seg{display:flex;align-items:center;gap:2px;height:36px;box-sizing:border-box;background:var(--surface);border-radius:18px;padding:3px;box-shadow:0 0 0 .5px var(--rule);flex:none}
+.seg a{display:flex;align-items:center;height:30px;padding:0 12px;border-radius:15px;text-decoration:none;color:var(--ink2);font-size:13px;font-weight:500;white-space:nowrap}
+.seg a.on{background:var(--today);color:var(--accent)}
+.search{position:relative;display:flex;align-items:center;margin:0;flex:1 1 260px;max-width:420px;height:36px}
+.search input{-webkit-appearance:none;appearance:none;box-sizing:border-box;width:100%;height:36px;margin:0;padding:0 34px 0 14px;border-radius:18px;border:0;background:var(--surface);color:var(--ink);box-shadow:0 0 0 .5px var(--rule);font:14px/36px -apple-system,system-ui,sans-serif}
+.search input::-webkit-search-cancel-button{display:none}
+.search .clear{position:absolute;right:6px;top:50%;transform:translateY(-50%);width:24px;height:24px;border-radius:12px;display:flex;align-items:center;justify-content:center;text-decoration:none;color:var(--ink2);font-size:16px;line-height:1}
+.search .clear:hover{background:var(--today);color:var(--ink)}
+.list-tools .count{margin:0 0 0 auto;white-space:nowrap}
+@media (max-width:560px){.search{flex-basis:100%;max-width:none;order:3}.list-tools .count{margin-left:auto}}
+.pager{display:flex;justify-content:center;align-items:center;gap:16px;margin:14px 0 0;font-size:14px}
+.pager a{text-decoration:none}.pager .off{color:var(--ink3)}
 .secondary{height:40px;padding:0 18px;border-radius:20px;border:0;background:var(--today);color:var(--accent);font-weight:600;box-shadow:inset 0 0 0 1px var(--accent)}
 .compose .foot{display:flex;flex-wrap:wrap;gap:12px;align-items:flex-end;padding-top:14px;border-top:.5px solid var(--rule)}
 .compose .foot label{flex:0 1 auto}

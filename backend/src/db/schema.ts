@@ -472,6 +472,8 @@ export const pushCampaigns = pgTable(
     sentCount: integer("sent_count").notNull().default(0),
     failedCount: integer("failed_count").notNull().default(0),
     openedCount: integer("opened_count").notNull().default(0),
+    /** Hidden from the Engage list (admin "Arşivle"); stats are kept. */
+    archivedAt: timestamp("archived_at", { withTimezone: true }),
   },
   (t) => [index("push_campaigns_status_idx").on(t.status, t.sendAt)],
 );
@@ -501,6 +503,8 @@ export const inAppMessages = pgTable("in_app_messages", {
   active: boolean("active").notNull().default(true),
   shownCount: integer("shown_count").notNull().default(0),
   tappedCount: integer("tapped_count").notNull().default(0),
+  /** Hidden from the Engage list (admin "Arşivle"); an archived message is also switched off. */
+  archivedAt: timestamp("archived_at", { withTimezone: true }),
 });
 
 /**

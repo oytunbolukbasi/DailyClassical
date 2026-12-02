@@ -1,6 +1,7 @@
 import { fileURLToPath } from "node:url";
 import { serveStatic } from "@hono/node-server/serve-static";
 import { Hono } from "hono";
+import { compress } from "hono/compress";
 import { HTTPException } from "hono/http-exception";
 import { logger } from "hono/logger";
 import { secureHeaders } from "hono/secure-headers";
@@ -45,6 +46,9 @@ app.get("/health", async (c) => {
 });
 
 // Optimized painting/portrait HEICs (scripts/optimize-images.ts). URLs carry ?v=<hash>, so they never change.
+// The admin pages are large server-rendered HTML (the Panel ~400 KB): gzip them.
+app.use("/admin", compress());
+app.use("/admin/*", compress());
 app.use("/images/*", async (c, next) => {
   await next();
   if ((c.res.status === 200 || c.res.status === 206) && /\.(heic|jpg)$/.test(c.req.path)) {
