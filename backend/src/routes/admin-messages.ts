@@ -592,7 +592,7 @@ async function messagesView(email: string, ok?: string, err?: string, lq: ListQu
             : new Date(t.expires_at) < new Date() ? "Süresi doldu" : html`Bekliyor<div class="m small">${when(t.expires_at)}'e kadar</div>`}</td>
           <td>${t.device ?? "—"}${t.app_version ? html`<div class="m small">${t.app_version}</div>` : ""}</td>
           <td>${t.verified_at ? (t.has_token ? "İzin var" : "İzin yok") : "—"}</td>
-          <td><form method="post" action="/admin/messages/test-devices/${t.id}/remove"><button class="link">Kaldır</button></form></td>
+          <td><form method="post" action="/admin/messages/test-devices/${t.id}/remove"><button class="link danger" data-confirm="${`${t.email} test cihazlarından kaldırılsın mı? Bu cihaza artık test gönderimi gitmez; yeniden eklemek için yeni davet gerekir.`}" data-ok="Kaldır">Kaldır</button></form></td>
         </tr>`)}</tbody></table></div>`}
     </section>
 
@@ -719,7 +719,8 @@ dialog.confirm{border:0;border-radius:18px;padding:22px 22px 18px;max-width:380p
 dialog.confirm::backdrop{background:rgba(0,0,0,.45)}
 dialog.confirm .q{margin:0 0 18px;font-size:15px;line-height:1.45}
 dialog.confirm .acts{display:flex;justify-content:flex-end;gap:10px}
-dialog.confirm button{height:38px;padding:0 16px;border-radius:19px;font:500 14px -apple-system,system-ui,sans-serif;cursor:pointer;border:0}
+dialog.confirm .acts{align-items:center}
+dialog.confirm .acts button{display:inline-flex;align-items:center;justify-content:center;height:38px;min-height:0;margin:0;padding:0 18px;border-radius:19px;font:500 14px/1 -apple-system,system-ui,sans-serif;cursor:pointer;border:0;box-sizing:border-box}
 dialog.confirm .ghost{background:transparent;color:var(--ink2);box-shadow:inset 0 0 0 .5px var(--rule)}
 dialog.confirm .ok{background:var(--accent);color:var(--onaccent)}
 dialog.confirm .ok.danger{background:var(--danger);color:#fff}
