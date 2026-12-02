@@ -75,7 +75,14 @@ admin.get("/admin", async (c) => {
   if (env.ADMIN_EMAILS.length === 0) return c.html(page("Yönetim", closedView()), 404);
   const email = await sessionEmail(c);
   if (!email) return c.html(page("Giriş", loginView()));
-  return c.html(page("Yönetim", await dashboardView(email, linkFilterOf((k) => c.req.query(k)))));
+  const t: Timings = {};
+  const start = performance.now();
+  const view = await dashboardView(email, linkFilterOf((k) => c.req.query(k)), t);
+  t.data = performance.now() - start;
+  const body = await page("Yönetim", view);
+  t.total = performance.now() - start;
+  c.header("Server-Timing", serverTiming(t));
+  return c.html(body);
 });
 
 admin.post("/admin/login", async (c) => {
@@ -167,9 +174,17 @@ type DiagnosticGroup = { signature: string; kind: string; n: number; test_only: 
 const DIAGNOSTIC_KINDS: Record<string, string> = { crash: "Çökme", hang: "Donma", launch: "Yavaş açılış", cpu: "Aşırı işlemci", disk: "Aşırı disk yazma" };
 type CatalogueRow = PieceRow & { form: string; next_day: string | null; last_day: string | null; times_scheduled: number };
 
+/** Server-Timing for the Panel: how long each query took (DevTools › Network › Timing, or performance.getEntries()). */
+type Timings = Record<string, number>;
+const timed = <T,>(t: Timings, name: string, q: PromiseLike<T>): Promise<T> => {
+  const start = performance.now();
+  return Promise.resolve(q).then((v) => { t[name] = performance.now() - start; return v; });
+};
+const serverTiming = (t: Timings) => Object.entries(t).map(([k, v]) => `${k};dur=${v.toFixed(1)}`).join(", ");
+
 const todayIn = (tz: string) => new Intl.DateTimeFormat("en-CA", { timeZone: tz }).format(new Date());
 
-async function loadDashboard() {
+async function loadDashboard(t: Timings = {}) {
   const today = todayIn(TZ);
   const kpiQ = sql<{ dau: number; dau_yesterday: number; mau: number; wau: number; avg_dau_30: number; installs: number; new_7d: number; accounts: number; favourites: number; opens: number; opens_7d: number; premium: number; premium_trial: number; premium_monthly: number; premium_lifetime: number }[]>`
     with real_days as (
@@ -232,32 +247,44 @@ async function loadDashboard() {
     left join paintings p on p.piece_id = pc.id
     left join painting_localizations ptl on ptl.painting_id = p.id and ptl.locale = 'tr'
     left join recordings r on r.piece_id = pc.id and r.role = 'reference'`;
+  // Activity is aggregated once and joined, not looked up per row: a lateral subquery per day and
+  // per piece scanned piece_activity hundreds of times (no index leads with piece_id).
   const scheduleQ = sql<ScheduleRow[]>`
+    with act as (
+      select pa.piece_id, pa.day, count(*) filter (where pa.opens > 0) as readers, sum(pa.opens) as opens, sum(pa.spotify_taps) as taps
+      from piece_activity pa join app_installs i using (install_id)
+      where not i.is_test
+        and pa.day >= date_trunc('month', ${today}::date) - interval '6 months'
+      group by pa.piece_id, pa.day
+    )
     select s.day::text as day, s.piece_id, ${pieceColumns},
       coalesce(a.readers, 0)::int as readers, coalesce(a.opens, 0)::int as opens, coalesce(a.taps, 0)::int as taps
     from daily_schedule s
     ${pieceJoins(sql`s.piece_id`)}
-    left join lateral (
-      select count(*) filter (where pa.opens > 0) as readers, sum(pa.opens) as opens, sum(pa.spotify_taps) as taps
-      from piece_activity pa join app_installs i using (install_id)
-      where not i.is_test and pa.piece_id = s.piece_id and pa.day = s.day
-    ) a on true
+    left join act a on a.piece_id = s.piece_id and a.day = s.day
     where s.day >= date_trunc('month', ${today}::date) - interval '6 months'
       and s.day < date_trunc('month', ${today}::date) + interval '7 months'
     order by s.day`;
   const catalogueQ = sql<CatalogueRow[]>`
+    with sched as (
+      select piece_id,
+        min(day) filter (where day >= ${today}::date) as next_day,
+        max(day) filter (where day < ${today}::date) as last_day,
+        count(*) filter (where day < ${today}::date) as times_scheduled
+      from daily_schedule group by piece_id
+    ), tot as (
+      select pa.piece_id, count(distinct pa.install_id) filter (where pa.opens > 0) as readers,
+        sum(pa.opens) as opens, sum(pa.spotify_taps) as taps
+      from piece_activity pa join app_installs i using (install_id)
+      where not i.is_test group by pa.piece_id
+    )
     select pc.id as piece_id, pc.form, ${pieceColumns},
-      (select min(day)::text from daily_schedule where piece_id = pc.id and day >= ${today}::date) as next_day,
-      (select max(day)::text from daily_schedule where piece_id = pc.id and day < ${today}::date) as last_day,
-      (select count(*) from daily_schedule where piece_id = pc.id and day < ${today}::date)::int as times_scheduled,
+      sc.next_day::text as next_day, sc.last_day::text as last_day, coalesce(sc.times_scheduled, 0)::int as times_scheduled,
       coalesce(t.readers, 0)::int as readers, coalesce(t.opens, 0)::int as opens, coalesce(t.taps, 0)::int as taps
     from (select id from pieces) base
     ${pieceJoins(sql`base.id`)}
-    left join lateral (
-      select count(distinct pa.install_id) filter (where pa.opens > 0) as readers, sum(pa.opens) as opens, sum(pa.spotify_taps) as taps
-      from piece_activity pa join app_installs i using (install_id)
-      where not i.is_test and pa.piece_id = pc.id
-    ) t on true
+    left join sched sc on sc.piece_id = pc.id
+    left join tot t on t.piece_id = pc.id
     order by readers desc, next_day nulls last, pc.id`;
   // Installs that saw / answered each prompt (1.0.1 on); `times` counts every showing.
   const promptsQ = sql<{ prompt: string; action: string; installs: number; times: number }[]>`
@@ -289,7 +316,7 @@ async function loadDashboard() {
     from ad_postbacks where received_at > now() - interval '90 days'
     group by ad_network_id, coalesce(source_identifier, '—') order by max(received_at) desc limit 50`;
     // Independent queries: run them together (they used to run one after another, ~2 s in all).
-  const [[kpi], [sales], series, schedule, catalogue, prompts, diagTotals, diagGroups, adGroups] = await Promise.all([kpiQ, salesQ, seriesQ, scheduleQ, catalogueQ, promptsQ, diagTotalsQ, diagGroupsQ, adGroupsQ]);
+  const [[kpi], [sales], series, schedule, catalogue, prompts, diagTotals, diagGroups, adGroups] = await Promise.all([timed(t, "kpi", kpiQ), timed(t, "sales", salesQ), timed(t, "series", seriesQ), timed(t, "schedule", scheduleQ), timed(t, "catalogue", catalogueQ), timed(t, "prompts", promptsQ), timed(t, "diagTotals", diagTotalsQ), timed(t, "diagGroups", diagGroupsQ), timed(t, "adGroups", adGroupsQ)]);
   return { today, kpi: kpi!, sales: sales!, series, schedule, catalogue, prompts, diagTotals, diagGroups, adGroups };
 }
 
@@ -297,7 +324,7 @@ async function loadDashboard() {
  * Clicks on dailyclassical.co/app (routes/app-link.ts) for the chosen period and UTM tags; link
  * previews (bots) are left out. A visitor hash changes daily, so "kişi" counts a person once per day.
  */
-async function loadLinks(today: string, f: LinkFilter) {
+async function loadLinks(today: string, f: LinkFilter, t: Timings = {}) {
   const since = f.period === "all" ? sql`true` : sql`at > now() - make_interval(days => ${Number(f.period)}::int)`;
   const where = (except?: LinkTag) => {
     let w = sql`device <> 'bot' and ${since}`;
@@ -331,7 +358,7 @@ async function loadLinks(today: string, f: LinkFilter) {
     from generate_series(${today}::date - ${days - 1}::int, ${today}::date, interval '1 day') d
     left join link_clicks c on (c.at at time zone ${TZ})::date = d::date and ${where()}
     group by d order by d`;
-  const [groups, optionRows, daily] = await Promise.all([groupsQ, optionsQ, dailyQ]);
+  const [groups, optionRows, daily] = await Promise.all([timed(t, "linkGroups", groupsQ), timed(t, "linkOptions", optionsQ), timed(t, "linkDaily", dailyQ)]);
   const options: LinkOption[] = optionRows.flat();
   return { groups, options, daily };
 }
@@ -418,9 +445,9 @@ function chart(series: { day: string; n: number }[], unit = "aktif kullanıcı",
     <text x="0" y="10" class="tick">en çok ${fmt.format(max)}</text></svg>`);
 }
 
-async function dashboardView(email: string, linkFilter: LinkFilter) {
+async function dashboardView(email: string, linkFilter: LinkFilter, t: Timings = {}) {
   const [{ today, kpi, sales, series, schedule, catalogue, prompts, diagTotals, diagGroups, adGroups }, links] =
-    await Promise.all([loadDashboard(), loadLinks(todayIn(TZ), linkFilter)]);
+    await Promise.all([timed(t, "dashboard", loadDashboard(t)), timed(t, "links", loadLinks(todayIn(TZ), linkFilter, t))]);
   const linkGroups = links.groups;
   const linkTotal = (k: "clicks" | "visitors" | "ios" | "instagram") => linkGroups.reduce((a, g) => a + g[k], 0);
   const filtered = (Object.keys(LINK_TAGS) as LinkTag[]).some((t) => linkFilter[t] !== undefined);
@@ -692,10 +719,14 @@ const SKELETON = `<div class="skel" aria-hidden="true">
 <script>
 document.querySelectorAll(".tabs a").forEach((a) => a.addEventListener("click", (e) => {
   if (a.classList.contains("on") || e.metaKey || e.ctrlKey || e.shiftKey || e.button !== 0) return;
+  // Paint the skeleton first, then navigate: a fast response (Engage, ~0.8 s) otherwise replaces
+  // the page before the browser ever draws it.
+  e.preventDefault();
   document.querySelectorAll(".tabs a").forEach((t) => t.classList.toggle("on", t === a));
   document.body.classList.add("navigating");
   window.scrollTo(0, 0);
   document.getElementById("nav-status").textContent = a.textContent + " yükleniyor";
+  requestAnimationFrame(() => requestAnimationFrame(() => { location.href = a.href; }));
 }));
 addEventListener("pageshow", (e) => {
   if (!e.persisted) return;
