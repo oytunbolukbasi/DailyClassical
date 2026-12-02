@@ -33,6 +33,7 @@ Kaydırma düzeltmeleri (Kitaplık/Ayarlar üst esneme b39ea16, Ayarlar alt sayf
 
 ## Sonraki sürüm (1.6)
 
+- **"Tüm katalogu göster" sunucudan okusun (Oytun, 2 Aralık).** Şimdi takvim dışı eserler uygulamaya gömülü fixture'lardan geliyor (`ContentSource.api.pieces` ve `piece`); yeni bir partiyi telefonda görmek için her seferinde dev build gerekiyor. Backend: test kurulumlarına (`app_installs.is_test` ya da test cihazı) takvim dışı eserleri de dönen bir liste/eser uç noktası. iOS: test ayarı açıkken bu uç noktayı kullansın, fixture'a yalnız çevrimdışıyken düşsün. Sonrasında yeni parti = push, build yok.
 - **Yeni tür: "Nefesli çalgı konçertoları" / "Wind concertos" (Oytun, 28 Kasım).** Obua ve klarnet konçertoları şimdilik Keşfet › Türler'de "Diğer konçertolar" altında (14 eser). Yeni `form` (ör. `wind-concerto`): backend `PIECE_FORMS`, iOS `PieceForm`, iki dizgi, `BrowseArt.formImage` için tablo; sonra Mozart obua, klarnet, korno 4 ve Haydn trompet bu forma taşınır (flüt ve arp sınırda, karar verilecek). Eski sürümler bilinmeyen formu `.other` okur ve Türler/Kitaplık filtresinde göstermez: içerik değişikliği 1.6 yaygınlaşınca yayına girmeli.
 
 ## 1.4 (14): kendi push ve uygulama içi mesaj sistemimiz (25 Kasım 2026, incelemede: Oytun gönderdi)
