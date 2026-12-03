@@ -22,13 +22,22 @@ export const apnsConfigured = () => !!(env.APNS_KEY_ID && env.APNS_PRIVATE_KEY &
 /** The key we have is Production-only; sandbox tokens (Xcode builds) are skipped unless APNS_SANDBOX. */
 export const apnsEnvironments = (): ApnsEnvironment[] => (env.APNS_SANDBOX ? ["production", "sandbox"] : ["production"]);
 
-let cachedToken: { jwt: string; at: number } | null = null;
-async function providerToken(): Promise<string> {
-  if (cachedToken && Date.now() - cachedToken.at < 50 * 60_000) return cachedToken.jwt;
-  const key = await importPKCS8(normalizePrivateKey(env.APNS_PRIVATE_KEY!), "ES256");
-  const jwt = await new SignJWT({}).setProtectedHeader({ alg: "ES256", kid: env.APNS_KEY_ID! })
-    .setIssuer(env.APPLE_TEAM_ID!).setIssuedAt().sign(key);
-  cachedToken = { jwt, at: Date.now() };
+// One token at a time, shared by every concurrent send. A send starts PARALLEL requests at once;
+// when each signed its own token on a cold cache, Apple saw ~20 new tokens in a second and refused
+// all but the first with TooManyProviderTokenUpdates (3 Dec 2026: 2 sent, 157 failed). The pending
+// promise is cached too, so concurrent callers wait for the same signature.
+let cachedToken: { jwt: Promise<string>; at: number } | null = null;
+export function providerToken(now = Date.now()): Promise<string> {
+  if (cachedToken && now - cachedToken.at < 50 * 60_000) return cachedToken.jwt;
+  const jwt = (async () => {
+    const key = await importPKCS8(normalizePrivateKey(env.APNS_PRIVATE_KEY!), "ES256");
+    return new SignJWT({}).setProtectedHeader({ alg: "ES256", kid: env.APNS_KEY_ID! })
+      .setIssuer(env.APPLE_TEAM_ID!).setIssuedAt().sign(key);
+  })();
+  const entry = { jwt, at: now };
+  cachedToken = entry;
+  // A failed signature must not stick: the next send tries again.
+  jwt.catch(() => { if (cachedToken === entry) cachedToken = null; });
   return jwt;
 }
 
