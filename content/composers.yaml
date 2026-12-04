@@ -1856,12 +1856,13 @@
   names:
     en: { name: Johann Pachelbel, short: Pachelbel }
     tr: { name: Johann Pachelbel, short: Pachelbel }
-  nationality: { en: German, tr: Alman }
+    de: { name: Johann Pachelbel, short: Pachelbel, short_genitive: Pachelbels }
+  nationality: { en: German, tr: Alman, de: deutsch }
   facts:
-    born: { en: "Baptised 1 September 1653 (Old Style), Nuremberg", tr: "1 Eylül 1653'te vaftiz edildi (eski takvim), Nürnberg" }
-    died: { en: "Early March 1706, Nuremberg (buried 9 March)", tr: "Mart 1706 başı, Nürnberg (9 Mart'ta gömüldü)" }
-    symphonies: { en: "None (the form came after his time)", tr: "Yok (bu tür ondan sonra doğdu)" }
-    best_known_for: { en: "*Canon in D*, organ chorales and fugues, *Hexachordum Apollinis*", tr: "*Re majör Kanon*, org koralleri ve fügleri, *Hexachordum Apollinis*" }
+    born: { en: "Baptised 1 September 1653 (Old Style), Nuremberg", tr: "1 Eylül 1653'te vaftiz edildi (eski takvim), Nürnberg", de: "Getauft am 1. September 1653 (julianischer Kalender), Nürnberg" }
+    died: { en: "Early March 1706, Nuremberg (buried 9 March)", tr: "Mart 1706 başı, Nürnberg (9 Mart'ta gömüldü)", de: "Anfang März 1706, Nürnberg (beigesetzt am 9. März)" }
+    symphonies: { en: "None (the form came after his time)", tr: "Yok (bu tür ondan sonra doğdu)", de: "Keine (die Gattung entstand erst nach ihm)" }
+    best_known_for: { en: "*Canon in D*, organ chorales and fugues, *Hexachordum Apollinis*", tr: "*Re majör Kanon*, org koralleri ve fügleri, *Hexachordum Apollinis*", de: "*Kanon D-Dur*, Orgelchoräle und Fugen, *Hexachordum Apollinis*" }
   bio:
     en: |-
       Pachelbel was born in Nuremberg in 1653, the son of a wine merchant. After brief studies at the University of Altdorf and at a grammar school in Regensburg, he was working by 1673 as deputy organist of St Stephen's Cathedral in Vienna. He spent five years there, and although he was a Lutheran, the Italian and south German music of the Catholic south shaped his style for good.
@@ -1875,6 +1876,12 @@
       1677'de Eisenach'ta saray orgcusu oldu ve Bach ailesiyle yakınlaştı; 1678'de Predigerkirche'nin orgcusu olarak Erfurt'a geçti. Oradaki on iki yılında Almanya'nın önde gelen org bestecilerinden biri oldu. Johann Sebastian'ın ağabeyi Johann Christoph Bach'a ders verdi ve Bach kızlarından birinin vaftiz babası oldu. İlk karısı ve oğulları 1683'te vebadan öldü. Stuttgart'ta ve Gotha'da kısa süreli görevlerin ardından, Nürnberg 1695'te onu her zamanki sınava sokmadan St. Sebaldus Kilisesi'nin orgcusu olarak memleketine çağırdı.
 
       Mart 1706'da, 52 yaşında Nürnberg'de öldü. Hayattayken her şeyden önce, çoğu koral prelüdü ve füg olan iki yüzü aşkın org eseriyle ve Buxtehude'ye ithaf ettiği klavye varyasyonları dizisi *Hexachordum Apollinis* (1699) ile ünlüydü. Yüz kadar vokal eser de yazdı; oda müziğinden ise pek azı günümüze ulaştı. Bugün daha çok, ancak 20. yüzyılda yeniden keşfedilen Re majör [[canon|kanon]]uyla tanınıyor.
+    de: |-
+      Pachelbel wurde 1653 in Nürnberg als Sohn eines Weinhändlers geboren. Nach kurzen Studien an der Universität Altdorf und an einem Gymnasium in Regensburg arbeitete er spätestens 1673 als stellvertretender Organist am Wiener Stephansdom. Fünf Jahre blieb er dort, und obwohl er Lutheraner war, prägte die italienische und süddeutsche Musik des katholischen Südens seinen Stil auf Dauer.
+
+      1677 wurde er Hoforganist in Eisenach, wo er der Familie Bach nahekam, und 1678 ging er als Organist der Predigerkirche nach Erfurt. In den zwölf Jahren dort wurde er einer der führenden Orgelkomponisten Deutschlands. Er unterrichtete Johann Christoph Bach, den ältesten Bruder Johann Sebastians, und war Pate einer der Bach-Töchter. Seine erste Frau und ihr gemeinsamer Sohn starben 1683 an der Pest. Nach kurzen Anstellungen in Stuttgart und Gotha holte ihn Nürnberg 1695 als Organist an St. Sebald in die Heimat zurück, ohne das übliche Probespiel.
+
+      Er starb im März 1706 in Nürnberg, im Alter von 52 Jahren. Zu Lebzeiten war er vor allem für seine Orgelmusik berühmt, mehr als zweihundert Stücke, viele davon Choralvorspiele und Fugen, und für *Hexachordum Apollinis* (1699), eine Sammlung von Variationen für Tasteninstrumente, die er Buxtehude widmete. Außerdem schrieb er rund hundert Vokalwerke; von seiner Kammermusik ist nur wenig erhalten. Heute kennt man ihn vor allem durch seinen [[canon|Kanon]] D-Dur, ein Stück, das erst im 20. Jahrhundert wiederentdeckt wurde.
   portrait: null
 
 - id: borodin
@@ -2629,20 +2636,23 @@
   birthday_note:
     en: "Rodrigo was born on St Cecilia’s Day, the feast of the patron saint of music. A fitting start for a composer who never played the guitar, yet wrote the *Concierto de Aranjuez*."
     tr: "Rodrigo, müziğin koruyucu azizesi Cecilia’nın yortu gününde doğdu. Gitar çalmadığı hâlde *Concierto de Aranjuez*’i yazacak bir besteci için yerinde bir başlangıç."
+    de: "Rodrigo wurde am Cäcilientag geboren, dem Fest der Schutzpatronin der Musik. Ein passender Anfang für einen Komponisten, der nie Gitarre spielte und doch das *Concierto de Aranjuez* schrieb."
   birthday_line:
     en: "Born on this day in 1901, in Sagunto."
     tr: "1901’de bugün Sagunto’da doğdu."
+    de: "An diesem Tag im Jahr 1901 in Sagunto geboren."
   died: 1999
   era: modern
   names:
     en: { name: Joaquín Rodrigo, short: Rodrigo }
     tr: { name: Joaquín Rodrigo, short: Rodrigo, short_genitive: Rodrigo’nun }
-  nationality: { en: Spanish, tr: İspanyol }
+    de: { name: Joaquín Rodrigo, short: Rodrigo, short_genitive: Rodrigos }
+  nationality: { en: Spanish, tr: İspanyol, de: spanisch }
   facts:
-    born: { en: "22 November 1901, Sagunto, Valencia", tr: "22 Kasım 1901, Sagunto, Valensiya" }
-    died: { en: "6 July 1999, Madrid", tr: "6 Temmuz 1999, Madrid" }
-    symphonies: { en: "None", tr: "Yok" }
-    best_known_for: { en: "*Concierto de Aranjuez*, *Fantasía para un gentilhombre*", tr: "*Concierto de Aranjuez*, *Fantasía para un gentilhombre*" }
+    born: { en: "22 November 1901, Sagunto, Valencia", tr: "22 Kasım 1901, Sagunto, Valensiya", de: "22. November 1901, Sagunto, Valencia" }
+    died: { en: "6 July 1999, Madrid", tr: "6 Temmuz 1999, Madrid", de: "6. Juli 1999, Madrid" }
+    symphonies: { en: "None", tr: "Yok", de: "Keine" }
+    best_known_for: { en: "*Concierto de Aranjuez*, *Fantasía para un gentilhombre*", tr: "*Concierto de Aranjuez*, *Fantasía para un gentilhombre*", de: "*Concierto de Aranjuez*, *Fantasía para un gentilhombre*" }
   bio:
     en: |-
       Rodrigo was born in 1901 in Sagunto, near Valencia. At the age of three he caught diphtheria and lost his sight almost completely. He began to study music at eight, the piano and the violin first, then harmony and composition in Valencia; all his life he wrote his music in Braille, and it was copied out for publication. In 1927 he went to Paris to study composition with Paul Dukas at the École Normale de Musique. There he met the pianist Victoria Kamhi, born in Istanbul, and they married in 1933. She gave up her own career to work at his side for the rest of her life.
@@ -2656,6 +2666,12 @@
       İspanya İç Savaşı sırasında çift yurt dışında, Fransa'da ve Almanya'da yaşadı. Rodrigo *Concierto de Aranjuez*'i 1939'un başında Paris'te gitarist Regino Sainz de la Maza için yazdı; oysa kendisi piyanistti ve hiç gitar çalmadı. Aynı yıl İspanya'ya döndü; konçertonun Kasım 1940'ta Barselona'daki ilk seslendirilişi onu neredeyse bir gecede ünlü yaptı. 1947'den itibaren Madrid Üniversitesi'nde, Manuel de Falla'nın adını taşıyan kürsüde müzik tarihi okuttu; öğrencileri arasında Türk besteci ve piyanist Yüksel Koptagel de vardı.
 
       Konçertonun başarısı ünlü solistlerden siparişler getirdi: Andrés Segovia için *Fantasía para un gentilhombre* (1954), arpçı Nicanor Zabaleta, flütçü James Galway, çellist Julian Lloyd Webber ve gitarcı Romero ailesi için konçertolar. Melodik, eski İspanya'nın danslarıyla ve renkleriyle dolu müziği geleneğe yakın kaldı; *Concierto de Aranjuez*'in ünü yazdığı hemen her şeyi gölgede bıraktı. 1991'de Kral I. Juan Carlos ona "Aranjuez Bahçeleri Markisi" unvanını verdi. Victoria 1997'de öldü; Rodrigo 6 Temmuz 1999'da, 97 yaşında Madrid'deki evinde öldü. İkisi Aranjuez'de yan yana gömülüdür.
+    de: |-
+      Rodrigo wurde 1901 in Sagunto bei Valencia geboren. Mit drei Jahren erkrankte er an Diphtherie und verlor fast vollständig das Augenlicht. Mit acht begann er Musik zu lernen, zuerst Klavier und Violine, dann Harmonielehre und Komposition in Valencia; sein Leben lang schrieb er seine Musik in Brailleschrift, und für den Druck wurde sie in Notenschrift übertragen. 1927 ging er nach Paris, um an der École Normale de Musique bei Paul Dukas Komposition zu studieren. Dort lernte er die in Istanbul geborene Pianistin Victoria Kamhi kennen, und 1933 heirateten die beiden. Victoria gab ihre eigene Laufbahn auf, um für den Rest ihres Lebens an seiner Seite zu arbeiten.
+
+      Während des Spanischen Bürgerkriegs lebte das Paar im Ausland, in Frankreich und in Deutschland. Anfang 1939 schrieb Rodrigo in Paris das *Concierto de Aranjuez* für den Gitarristen Regino Sainz de la Maza, obwohl er Pianist war und selbst nie Gitarre spielte. Noch im selben Jahr kehrte er nach Spanien zurück, und die Uraufführung des Konzerts im November 1940 in Barcelona machte ihn fast über Nacht berühmt. Ab 1947 lehrte er Musikgeschichte an der Universität Madrid, auf einem Lehrstuhl, der den Namen Manuel de Fallas trug; bei ihm studierte unter anderen die türkische Komponistin und Pianistin Yüksel Koptagel.
+
+      Der Erfolg des Konzerts brachte Aufträge berühmter Solisten: die *Fantasía para un gentilhombre* (1954) für Andrés Segovia sowie Konzerte für den Harfenisten Nicanor Zabaleta, den Flötisten James Galway, den Cellisten Julian Lloyd Webber und die Gitarristenfamilie Romero. Seine Musik, melodiös und voller Tänze und Farben des alten Spanien, blieb der Tradition nahe, und der Ruhm des *Concierto de Aranjuez* überstrahlte fast alles andere, was er schrieb. 1991 verlieh ihm König Juan Carlos I. den Adelstitel Marqués de los Jardines de Aranjuez, „Marquis der Gärten von Aranjuez“. Victoria starb 1997; Rodrigo starb am 6. Juli 1999 mit 97 Jahren in seinem Haus in Madrid, und beide sind gemeinsam in Aranjuez begraben.
   # No portrait: Rodrigo died in 1999, so the brief requires a CC-licensed photo with credit, or null.
   # Commons has no freely licensed photograph of him (only monuments, busts, plaques and his grave,
   # whose sculptures are themselves recent works). See content/research/composers-sources.md.

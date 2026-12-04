@@ -46,7 +46,7 @@ painting:
 - The symphony was written for Sibelius's 50th birthday, 8 December 1915, which Finland marked as a national holiday. He conducted the first performance that evening in Helsinki.
 - He was not satisfied. He revised it in 1916 and again from 1917 to 1919, joining the first two of its four movements into one. The version heard today is the last, first played on 24 November 1919.
 - In April 1915, while he was working on it, he saw sixteen swans flying by and called it one of the great experiences of his life. The swinging horn theme of the finale grew from that moment.
-- There are no big tunes at the start. Short fragments, first heard in the horns and woodwinds, slowly join up into larger shapes. It is the only one of Sibelius's symphonies with every movement in a major key.
+- There are no big tunes at the start. Short fragments, first heard in the horns and woodwinds, slowly join up into larger shapes. Of Sibelius's symphonies in several movements, it is the only one with every movement in a major key.
 - In one line: a slow horn call that speeds up into a whirling dance (I), a light, plucked intermezzo (II), rushing strings and the great swan hymn (III).
 
 ### Movements
@@ -141,4 +141,4 @@ painting:
 - **Pieces of a mosaic.** Sibelius wrote in his diary that working on this symphony felt like God throwing down pieces of a mosaic for him to fit together. Listen for small fragments that only later join up into tunes.
 - **Slow to fast, fast to slow.** The first movement starts slowly and ends at top speed; the finale starts fast and ends in a broad, slow hymn.
 - **Swans.** The finale's swinging theme came from sixteen swans in flight, seen in April 1915 while he was writing the first version.
-- **Major keys.** It is Sibelius's only symphony in which every movement is in a major key. The mood is grand and bright, even in its darkest passages.
+- **Major keys.** Of his symphonies in several movements, it is the only one in which every movement is in a major key. The mood is grand and bright, even in its darkest passages.

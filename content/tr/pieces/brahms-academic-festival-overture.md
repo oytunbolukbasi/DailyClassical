@@ -43,7 +43,7 @@ painting:
 
 ### Genel bakış
 
-- 1879'da Breslau Üniversitesi (bugün Polonya'daki Wrocław) Brahms'a fahri doktora verdi. Kalabalık törenlerden nefret eden Brahms kısa bir teşekkür notu göndermekle yetindi. Onu aday gösteren şef Bernhard Scholz, üniversitenin müzikli bir teşekkür beklediğini anlattı ve şakayla ekledi: "Bize güzel bir senfoni bestele!" Brahms 1880 yazında bu uvertürle cevap verdi.
+- 1879'da Breslau Üniversitesi (bugün Polonya'daki Wrocław) Brahms'a fahri doktora verdi. Kalabalık törenlerden nefret eden Brahms kısa bir teşekkür notu göndermekle yetindi. Onu aday gösteren şef Bernhard Scholz, üniversitenin müzikli bir teşekkür beklediğini anlattı ve Breslau için bir "doktora senfonisi" yazıp yazmayacağını sordu. Brahms 1880 yazında bu uvertürle cevap verdi.
 - Brahms ona "öğrenci şarkılarından çok gürültülü bir potpuri" diyordu. Eser, Alman öğrencilerin toplantılarında söylediği dört şarkı üzerine kuruludur: ağırbaşlı bir ilahiden bir içki şarkısına ve eski Latince öğrenci marşı *Gaudeamus igitur*'a ("Öyleyse sevinelim") kadar. Şaka, bu şarkıları büyük bir orkestra için yazıp ustalıkla birbirine örerek bir akademik törene taşımaktaydı.
 - İlk seslendirmeyi Brahms kendisi, 4 Ocak 1881'de Breslau'da, üniversitenin doktorası için düzenlediği kutlamanın bir parçası olarak yönetti. Böylesine ağırbaşlı bir günde içki şarkıları duymak bazı profesörleri kızdırdı, bazılarını da eğlendirdi.
 - Bir [[concert overture|konser uvertürüdür]]: bir oyunu ya da operayı açmak için değil, kendi başına çalınmak için yazılmıştır. Brahms onu daha karanlık bir eşiyle, *Trajik Uvertür*, Op. 81'le yan yana yazdı. Bunun için bütün eserleri arasında en büyük orkestralardan birini kullandı: pikolo, kontrfagot, tuba, büyük davul, zil ve üçgen de var.

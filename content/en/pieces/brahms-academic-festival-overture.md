@@ -42,7 +42,7 @@ painting:
 
 ### The big picture
 
-- In 1879 the University of Breslau (today Wrocław, in Poland) gave Brahms an honorary doctorate. Brahms, who hated public fuss, sent back a short note of thanks. The conductor Bernhard Scholz, who had proposed him, explained that the university expected a musical thank-you, and joked: "Compose a fine symphony for us!" Brahms answered in the summer of 1880 with this overture.
+- In 1879 the University of Breslau (today Wrocław, in Poland) gave Brahms an honorary doctorate. Brahms, who hated public fuss, sent back a short note of thanks. The conductor Bernhard Scholz, who had proposed him, explained that the university expected a musical thank-you, and asked whether he would write a "doctoral symphony" for Breslau. Brahms answered in the summer of 1880 with this overture.
 - He called it "a very boisterous potpourri of student songs". It is built on four songs that German students sang at their gatherings, from a solemn hymn to a drinking song and the old Latin student anthem *Gaudeamus igitur* ("So let us rejoice"). The joke was to bring them, scored for a large orchestra and woven together with real craft, into an academic ceremony.
 - Brahms conducted the first performance himself, in Breslau, on 4 January 1881, as part of the university's celebration of his degree. Drinking songs on such a solemn occasion annoyed some of the professors and delighted others.
 - It is a [[concert overture]], written as a piece on its own, not to open a play or an opera. Brahms wrote it alongside a darker companion, the *Tragic Overture*, Op. 81. For it he used one of the biggest orchestras of all his works, with piccolo, contrabassoon, tuba, bass drum, cymbals and triangle.

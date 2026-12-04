@@ -47,7 +47,7 @@ painting:
 - Senfoni, Sibelius'un 8 Aralık 1915'teki 50. doğum günü için yazıldı; Finlandiya o günü ulusal bayram ilan etmişti. İlk seslendirmeyi o akşam Helsinki'de kendisi yönetti.
 - Sonuçtan memnun kalmadı. Eseri 1916'da, ardından 1917–1919 arasında yeniden elden geçirdi; dört bölümünün ilk ikisini tek bölümde birleştirdi. Bugün çalınan, ilk kez 24 Kasım 1919'da seslendirilen son versiyondur.
 - Nisan 1915'te, senfoni üzerinde çalışırken uçup geçen on altı kuğu gördü ve bunu hayatının en büyük deneyimlerinden biri olarak andı. Finaldeki salınan korno teması o andan doğdu.
-- Başta büyük ezgiler yoktur. Önce kornolarda ve tahta üflemelilerde duyulan kısa parçalar, yavaş yavaş birleşip daha büyük biçimlere dönüşür. Sibelius'un bütün bölümleri majör tonda olan tek senfonisidir.
+- Başta büyük ezgiler yoktur. Önce kornolarda ve tahta üflemelilerde duyulan kısa parçalar, yavaş yavaş birleşip daha büyük biçimlere dönüşür. Sibelius'un çok bölümlü senfonileri arasında bütün bölümleri majör tonda olan tek senfonidir.
 - Tek cümleyle: hızlanarak dönen bir dansa dönüşen yavaş bir korno çağrısı (I), hafif, parmakla çalınan bir ara bölüm (II), koşuşan yaylılar ve büyük kuğu ilahisi (III).
 
 ### Bölümler
@@ -142,4 +142,4 @@ painting:
 - **Mozaik parçaları.** Sibelius günlüğüne, bu senfoni üzerinde çalışmanın, Tanrı'nın ona yerleştirmesi için gökten mozaik parçaları atması gibi olduğunu yazmıştı. Ancak sonradan ezgilere dönüşen küçük parçalara kulak verin.
 - **Yavaştan hızlıya, hızlıdan yavaşa.** Birinci bölüm yavaş başlayıp son hızla biter; final ise hızlı başlayıp geniş, ağır bir ilahiyle biter.
 - **Kuğular.** Finalin salınan teması, Sibelius'un Nisan 1915'te, ilk versiyonu yazarken gördüğü on altı uçan kuğudan doğdu.
-- **Majör tonlar.** Sibelius'un bütün bölümleri majör tonda olan tek senfonisidir. En karanlık pasajlarında bile havası görkemli ve aydınlıktır.
+- **Majör tonlar.** Sibelius'un çok bölümlü senfonileri arasında bütün bölümleri majör tonda olan tek senfonidir. En karanlık pasajlarında bile havası görkemli ve aydınlıktır.
