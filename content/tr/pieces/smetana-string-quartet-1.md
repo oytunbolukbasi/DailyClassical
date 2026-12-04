@@ -128,7 +128,7 @@ painting:
 
 **Dikkat edilecekler**
 
-1. Smetana, döneminin çalgıcılarının bu bölümü çalınamaz bulduğunu yazmıştı. Çizgilerin, özellikle birinci kemanda, ne kadar tiz ve korumasız olduğuna kulak verin.
+1. İlk çalgıcılar bu kuarteti çalmakta zorlanmıştı. Burada çizgilerin, özellikle birinci kemanda, ne kadar tiz ve korumasız olduğuna kulak verin.
 
 ### IV. Vivace
 

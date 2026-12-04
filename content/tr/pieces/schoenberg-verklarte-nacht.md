@@ -119,7 +119,7 @@ painting:
 
 ### III. Schwer betont
 
-**Özet.** Üçüncü kıta: yine yürüyüş. Açılış teması ağır vurgularla geri gelir; kadın sevdiği adamın yanında yürür ve onun yargısından korkar. Bölüm sessizce, ana tonun yarım ses altında, Mi bemol minörde biter.
+**Özet.** Üçüncü kıta: yine yürüyüş. Açılış teması ağır vurgularla geri gelir; kadın sevdiği adamın yanında yürür ve onun yargısından korkar. Bölüm sessizce, ana tonun yarım ses üstünde, Mi bemol minörde biter.
 
 **Ana fikirler**
 

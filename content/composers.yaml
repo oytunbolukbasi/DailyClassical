@@ -659,20 +659,23 @@
   birthday_note:
     en: "Bruckner is said to have dedicated the Ninth Symphony “to the beloved God”. Its slow third movement, which ends in peace, was the last movement Bruckner completed."
     tr: "Bruckner’in 9. Senfoni’yi “sevgili Tanrı’ya” adadığı söylenir. Huzurla biten ağır üçüncü bölüm, Bruckner’in tamamlayabildiği son bölümdü."
+    de: "Bruckner soll die 9. Sinfonie „dem lieben Gott“ gewidmet haben. Ihr langsamer dritter Satz, der in Frieden endet, war der letzte Satz, den Bruckner vollendete."
   birthday_line:
     en: "Born on this day in 1824, in Ansfelden."
     tr: "1824’te bugün Ansfelden’de doğdu."
+    de: "An diesem Tag im Jahr 1824 in Ansfelden geboren."
   died: 1896
   era: late_romantic
   names:
     en: { name: Anton Bruckner, short: Bruckner }
     tr: { name: Anton Bruckner, short: Bruckner, short_genitive: Bruckner’in }
-  nationality: { en: Austrian, tr: Avusturyalı }
+    de: { name: Anton Bruckner, short: Bruckner, short_genitive: Bruckners }
+  nationality: { en: Austrian, tr: Avusturyalı, de: österreichisch }
   facts:
-    born: { en: "4 September 1824, Ansfelden", tr: "4 Eylül 1824, Ansfelden" }
-    died: { en: "11 October 1896, Vienna", tr: "11 Ekim 1896, Viyana" }
-    symphonies: { en: "Nine numbered (the Ninth unfinished), plus two early ones", tr: "Dokuz numaralı (Dokuzuncu yarım kaldı) ve iki erken senfoni" }
-    best_known_for: { en: "Symphonies, Masses, *Te Deum*", tr: "Senfonileri, ayin müzikleri, *Te Deum*" }
+    born: { en: "4 September 1824, Ansfelden", tr: "4 Eylül 1824, Ansfelden", de: "4. September 1824, Ansfelden" }
+    died: { en: "11 October 1896, Vienna", tr: "11 Ekim 1896, Viyana", de: "11. Oktober 1896, Wien" }
+    symphonies: { en: "Nine numbered (the Ninth unfinished), plus two early ones", tr: "Dokuz numaralı (Dokuzuncu yarım kaldı) ve iki erken senfoni", de: "Neun nummerierte (die Neunte unvollendet), dazu zwei frühe" }
+    best_known_for: { en: "Symphonies, Masses, *Te Deum*", tr: "Senfonileri, ayin müzikleri, *Te Deum*", de: "Sinfonien, Messen, *Te Deum*" }
   bio:
     en: |-
       Bruckner was born in 1824 in Ansfelden, a village near Linz in Upper Austria, the eldest child of the village schoolmaster. His father gave him his first music lessons and taught him the organ. When his father died in 1837, the 13-year-old was sent to the Augustinian monastery of St Florian as a choirboy, and he was in awe of its great organ. He trained as a schoolteacher and spent his late teens and twenties teaching in village schools, playing the organ and composing on the side.
@@ -686,18 +689,24 @@
       1848’de Aziz Florian’ın orgcusu oldu, 1855’te de Linz Katedrali’nin orgcusu olarak seçildi. Aynı yıl Viyanalı kuramcı Simon Sechter’le, çoğunu mektupla sürdürdüğü uzun bir öğrenim dönemine başladı. Ciddi olarak beste yapmaya ancak 37 yaşında, kendisini Richard Wagner’in müziğiyle tanıştıran genç şef Otto Kitzler’le çalıştıktan sonra başladı. 1868’de Konservatuvar’da ders vermek için Viyana’ya taşındı; orgcu olarak 1869’da Fransa’da, 1871’de İngiltere’de konserler verdi ve Royal Albert Hall’da çaldı.
 
       Senfonileri Viyana’da zor günler geçirdi. Bruckner Wagner’e hayrandı ve Üçüncü Senfonisi’ni ona ithaf etti; Brahms’ın savunucusu olan, şehrin en güçlü eleştirmeni Eduard Hanslick o andan itibaren onu tehlikeli bir Wagner taklitçisi olarak gördü. Üçüncü’nün 1877’deki ilk seslendirmesi tam bir fiyaskoydu. Gerçek başarı ancak 60 yaşında, 1884’te Leipzig’de Yedinci Senfoni’yle geldi. Kendine karşı son derece eleştirel olduğundan partisyonlarını tekrar tekrar elden geçirdi; bu yüzden eserlerinin birçoğunun birden fazla versiyonu vardır. 1896’da Viyana’da, Dokuzuncu Senfonisi yarım kalmışken öldü; Aziz Florian’ın mahzeninde, çok sevdiği orgun tam altında yatıyor.
+    de: |-
+      Bruckner wurde 1824 in Ansfelden geboren, einem Dorf bei Linz in Oberösterreich, als ältestes Kind des Dorfschullehrers. Der Vater gab ihm den ersten Musikunterricht und brachte ihm das Orgelspiel bei. Als der Vater 1837 starb, kam der Dreizehnjährige als Sängerknabe in das Augustiner-Chorherrenstift St. Florian, und die große Orgel des Stifts erfüllte ihn mit Ehrfurcht. Er ließ sich zum Lehrer ausbilden und unterrichtete in seinen späten Jugendjahren und mit Mitte zwanzig an Dorfschulen; nebenher spielte er Orgel und komponierte.
+
+      1848 wurde er Organist in St. Florian, und 1855 gewann er die Stelle des Domorganisten in Linz. Im selben Jahr begann er ein jahrelanges Studium, großenteils brieflich, bei dem Wiener Theoretiker Simon Sechter. Ernsthaft zu komponieren begann er erst mit 37, nach Unterricht bei dem jungen Dirigenten Otto Kitzler, der ihn mit der Musik Richard Wagners bekannt machte. 1868 zog er nach Wien, um am Konservatorium zu unterrichten, und als Organist unternahm er Konzertreisen nach Frankreich (1869) und England (1871), wo er in der Royal Albert Hall spielte.
+
+      Seine Sinfonien hatten es in Wien schwer. Bruckner verehrte Wagner und widmete ihm seine 3. Sinfonie, und von da an behandelte ihn der mächtigste Kritiker der Stadt, Eduard Hanslick, ein Fürsprecher von Brahms, als gefährlichen Wagnerianer. Die Uraufführung der Dritten 1877 wurde ein Fiasko. Der wirkliche Erfolg kam erst mit 60, mit der 7. Sinfonie 1884 in Leipzig. Bruckner war unerbittlich selbstkritisch und überarbeitete seine Partituren immer wieder; darum liegen viele in mehreren Fassungen vor. Als er 1896 in Wien starb, war seine 9. Sinfonie unvollendet. Er ruht in der Gruft von St. Florian, unter seiner geliebten Orgel.
   portrait:
     artist: Ferry Bératon
-    title: { en: Portrait of Anton Bruckner, tr: Anton Bruckner’in Portresi }
+    title: { en: Portrait of Anton Bruckner, tr: Anton Bruckner’in Portresi, de: "Bildnis Anton Bruckners" }
     year: "1889"
-    collection: { en: "Wien Museum, Vienna", tr: "Wien Museum, Viyana" }
+    collection: { en: "Wien Museum, Vienna", tr: "Wien Museum, Viyana", de: "Wien Museum, Wien" }
     image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Anton_bruckner.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Anton_bruckner.jpg
     width: 2329
     height: 2521
     license: Public domain painting (PD-Art, artist d. 1900); museum photograph CC BY 4.0 (Wien Museum)
     license_url: https://creativecommons.org/licenses/by/4.0/
-    credit_line: { en: "Photo: Birgit and Peter Kainz, Wien Museum, CC BY 4.0", tr: "Fotoğraf: Birgit ve Peter Kainz, Wien Museum, CC BY 4.0" }
+    credit_line: { en: "Photo: Birgit and Peter Kainz, Wien Museum, CC BY 4.0", tr: "Fotoğraf: Birgit ve Peter Kainz, Wien Museum, CC BY 4.0", de: "Foto: Birgit und Peter Kainz, Wien Museum, CC BY 4.0" }
     focal_y: 0.3
     hero: { width: 1800, height: 1948, bytes: 738331 }
     thumb: { width: 300, height: 325, bytes: 11343 }
@@ -1705,20 +1714,23 @@
   birthday_note:
     en: "In *Scheherazade* the solo violin is the storyteller, returning between the tales. Rimsky-Korsakov later dropped the movement titles, so that listeners could imagine the stories for themselves."
     tr: "*Şehrazat*’ta solo keman hikâye anlatıcısıdır, masalların arasında tekrar tekrar döner. Rimski-Korsakov sonradan bölüm başlıklarını kaldırdı; hikâyeleri dinleyici kendisi hayal etsin istedi."
+    de: "In *Scheherazade* ist die Solovioline die Erzählerin, die zwischen den Geschichten wiederkehrt. Später strich Rimski-Korsakow die Satztitel, damit sich das Publikum die Geschichten selbst ausmalen konnte."
   birthday_line:
     en: "Born on this day in 1844, in Tikhvin."
     tr: "1844’te bugün Tihvin’de doğdu."
+    de: "An diesem Tag im Jahr 1844 in Tichwin geboren."
   died: 1908
   era: late_romantic
   names:
     en: { name: Nikolai Rimsky-Korsakov, short: Rimsky-Korsakov }
     tr: { name: Nikolay Rimski-Korsakov, short: Rimski-Korsakov, short_genitive: Rimski-Korsakov’un }
-  nationality: { en: Russian, tr: Rus }
+    de: { name: Nikolai Rimski-Korsakow, short: Rimski-Korsakow, short_genitive: Rimski-Korsakows }
+  nationality: { en: Russian, tr: Rus, de: russisch }
   facts:
-    born: { en: "18 March 1844, Tikhvin", tr: "18 Mart 1844, Tihvin" }
-    died: { en: "21 June 1908, Lyubensk, near Luga", tr: "21 Haziran 1908, Lyubensk, Luga yakınları" }
-    symphonies: { en: "Three", tr: "Üç" }
-    best_known_for: { en: "*Scheherazade*, *Capriccio espagnol*, operas", tr: "*Şehrazat*, *İspanyol Kapriçyosu*, operaları" }
+    born: { en: "18 March 1844, Tikhvin", tr: "18 Mart 1844, Tihvin", de: "18. März 1844, Tichwin" }
+    died: { en: "21 June 1908, Lyubensk, near Luga", tr: "21 Haziran 1908, Lyubensk, Luga yakınları", de: "21. Juni 1908, Ljubensk bei Luga" }
+    symphonies: { en: "Three", tr: "Üç", de: "Drei" }
+    best_known_for: { en: "*Scheherazade*, *Capriccio espagnol*, operas", tr: "*Şehrazat*, *İspanyol Kapriçyosu*, operaları", de: "*Scheherazade*, *Capriccio espagnol*, Opern" }
   bio:
     en: |-
       Rimsky-Korsakov was born in 1844 in Tikhvin, east of St Petersburg, into a noble family. As a boy he loved the sea long before he had seen it, from books and from his older brother's stories of the navy, and he trained as a naval officer himself. At eighteen he sailed on the clipper *Almaz* on a voyage that lasted two years and eight months, and he wrote the slow movement of his First Symphony during a stop in England. Back on shore he joined the circle of composers around Mily Balakirev, later known as The Five, who wanted a music that sounded Russian rather than German.
@@ -1732,11 +1744,17 @@
       1871’de, 27 yaşında ve hâlâ deniz subayıyken, St. Petersburg Konservatuvarı’nda kompozisyon ve orkestrasyon profesörü oldu. Kuramdan pek az şey bildiğini, öğretirken kendini de eğitmek zorunda kaldığını ve kendi deyişiyle konservatuvarın en iyi öğrencisi olduğunu itiraf etti. Orada 35 yıl ders verdi. Öğrencileri arasında Glazunov, Prokofyev ve Respighi vardı; Stravinski’ye de özel ders verdi. Dostlarının yarım kalmış ya da cilalanmamış eserlerini, aralarında Musorgski’nin operaları ve Borodin’in *Knyaz İgor*’u da olmak üzere, seslendirmeye hazırladı.
 
       Kendi müziği parlak orkestra renkleriyle ünlüdür: *İspanyol Kapriçyosu*, ikisi de 1888 yazında yazılan *Rus Paskalya Uvertürü* ve *Şehrazat*, bir de Rus masallarından ve efsanelerinden beslenen on beş opera. 1905’te devrim sırasında eylem yapan öğrencileri savundu, konservatuvardan uzaklaştırıldı ve müziği bir süre polis tarafından yasaklandı; bu yasak Rusya’da ve yurt dışında büyük tepki topladı. 1908’de St. Petersburg’un güneyinde, Luga yakınlarındaki çiftliğinde öldü.
+    de: |-
+      Rimski-Korsakow wurde 1844 in Tichwin östlich von Sankt Petersburg geboren, in einer adligen Familie. Schon als Junge liebte er das Meer, lange bevor er es gesehen hatte; er kannte es aus Büchern und aus den Marinegeschichten seines älteren Bruders, und er ließ sich selbst zum Marineoffizier ausbilden. Mit achtzehn ging er an Bord des Klippers *Almas*, auf eine Reise, die zwei Jahre und acht Monate dauerte, und den langsamen Satz seiner 1. Sinfonie schrieb er während eines Aufenthalts in England. Nach seiner Rückkehr schloss er sich dem Kreis von Komponisten um Mili Balakirew an, der später als „Gruppe der Fünf“ bekannt wurde und eine Musik wollte, die russisch klang und nicht deutsch.
+
+      1871, mit 27 Jahren und noch immer Marineoffizier, wurde er Professor für Komposition und Instrumentation am Sankt Petersburger Konservatorium. Er gab zu, dass er wenig von Theorie verstand und sich das Nötige beim Unterrichten selbst beibringen musste; so wurde er, wie er sagte, der beste Schüler des Konservatoriums. Er lehrte dort 35 Jahre lang. Zu seinen Schülern gehörten Glasunow, Prokofjew und Respighi, und Strawinsky unterrichtete er privat. Außerdem bereitete er unvollendete oder unausgefeilte Werke seiner Freunde für die Aufführung vor, darunter Mussorgskis Opern und Borodins *Fürst Igor*.
+
+      Seine eigene Musik ist berühmt für ihre glänzenden Orchesterfarben: *Capriccio espagnol*, die Ouvertüre *Russische Ostern* und *Scheherazade* (die beiden letzten schrieb er im Sommer 1888) sowie fünfzehn Opern nach russischen Märchen und Sagen. 1905 stellte er sich hinter Studierende, die während der Revolution protestierten, und wurde vom Konservatorium entlassen; eine Zeit lang verbot die Polizei seine Musik, was in Russland und im Ausland einen Sturm der Entrüstung auslöste. Er starb 1908 auf seinem Landgut bei Luga, südlich von Sankt Petersburg.
   portrait:
-    artist: { en: Valentin Serov, tr: Valentin Serov }
-    title: { en: Portrait of Nikolai Rimsky-Korsakov, tr: Nikolay Rimski-Korsakov’un Portresi }
+    artist: { en: Valentin Serov, tr: Valentin Serov, de: "Valentin Serow" }
+    title: { en: Portrait of Nikolai Rimsky-Korsakov, tr: Nikolay Rimski-Korsakov’un Portresi, de: "Bildnis Nikolai Rimski-Korsakows" }
     year: "1898"
-    collection: { en: "State Tretyakov Gallery, Moscow", tr: "Devlet Tretyakov Galerisi, Moskova" }
+    collection: { en: "State Tretyakov Gallery, Moscow", tr: "Devlet Tretyakov Galerisi, Moskova", de: "Staatliche Tretjakow-Galerie, Moskau" }
     image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Walentin_Alexandrowitsch_Serow_004.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Walentin_Alexandrowitsch_Serow_004.jpg
     width: 3840
@@ -1841,20 +1859,23 @@
   birthday_note:
     en: "A professor of chemistry all along, Borodin took up the name “Sunday composer”, writing music when the laboratory allowed. The String Quartet No. 2 shows what those Sundays could hold."
     tr: "Ömrü boyunca kimya profesörü olan Borodin kendine “pazar bestecisi” derdi; laboratuvar izin verdikçe beste yapardı. 2. Yaylı Dörtlü, o pazarlara neler sığabildiğini gösteriyor."
+    de: "Borodin, sein Leben lang Professor für Chemie, nannte sich selbst einen „Sonntagskomponisten“; er schrieb Musik, wenn das Labor es zuließ. Das 2. Streichquartett zeigt, was diese Sonntage fassen konnten."
   birthday_line:
     en: "Born on this day in 1833, in St Petersburg."
     tr: "1833’te bugün St. Petersburg’da doğdu."
+    de: "An diesem Tag im Jahr 1833 in Sankt Petersburg geboren."
   died: 1887
   era: romantic
   names:
     en: { name: Alexander Borodin, short: Borodin }
     tr: { name: Aleksandr Borodin, short: Borodin, short_genitive: Borodin’in }
-  nationality: { en: Russian, tr: Rus }
+    de: { name: Alexander Borodin, short: Borodin, short_genitive: Borodins }
+  nationality: { en: Russian, tr: Rus, de: russisch }
   facts:
-    born: { en: "12 November 1833, St Petersburg", tr: "12 Kasım 1833, St. Petersburg" }
-    died: { en: "27 February 1887, St Petersburg", tr: "27 Şubat 1887, St. Petersburg" }
-    symphonies: { en: "Two, and an unfinished Third", tr: "İki, bir de yarım kalmış Üçüncü" }
-    best_known_for: { en: "*Prince Igor*, *In the Steppes of Central Asia*, String Quartet No. 2", tr: "*Knyaz İgor*, *Orta Asya Bozkırlarında*, 2. Yaylı Dörtlü" }
+    born: { en: "12 November 1833, St Petersburg", tr: "12 Kasım 1833, St. Petersburg", de: "12. November 1833, Sankt Petersburg" }
+    died: { en: "27 February 1887, St Petersburg", tr: "27 Şubat 1887, St. Petersburg", de: "27. Februar 1887, Sankt Petersburg" }
+    symphonies: { en: "Two, and an unfinished Third", tr: "İki, bir de yarım kalmış Üçüncü", de: "Zwei, dazu eine unvollendete Dritte" }
+    best_known_for: { en: "*Prince Igor*, *In the Steppes of Central Asia*, String Quartet No. 2", tr: "*Knyaz İgor*, *Orta Asya Bozkırlarında*, 2. Yaylı Dörtlü", de: "*Fürst Igor*, *Eine Steppenskizze aus Mittelasien*, Streichquartett Nr. 2" }
   bio:
     en: |-
       Borodin was born in St Petersburg in 1833, the illegitimate son of an elderly Georgian nobleman, Luka Gedevanishvili. The nobleman registered the boy as the son of one of his serfs, Porfiry Borodin, which is where the name comes from, and freed him when he was seven. Taught at home by private tutors, he entered the Medical–Surgical Academy in St Petersburg in 1850 and became a chemist. From 1859 he worked for three years in Heidelberg, where he played chamber music on the cello and met the pianist Ekaterina Protopopova, whom he married in 1863.
@@ -1868,11 +1889,17 @@
       1862'de Tıp ve Cerrahi Akademisi'nde kimya profesörü oldu ve bu mesleği ömrü boyunca sürdürdü. Aldol tepkimesinin keşfi, Fransız kimyacı Charles-Adolphe Wurtz'la birlikte ona atfedilir; kadınlar için tıp kurslarının kurulmasına da öncülük etti. Aynı yıl Mili Balakirev'den ders almaya başladı ve sonradan "Beşler" diye anılacak, Rus gibi duyulan bir müzik isteyen çevreye katıldı. İşinin ona bıraktığı zamanlarda, çoğu kez de hastayken beste yaptı: Birinci Senfoni ilk kez 1869'da, İkinci 1877'de çalındı; *Orta Asya Bozkırlarında* adlı orkestra tablosu 1880'de geldi. Aynı yıl Liszt, Birinci Senfoni'nin Almanya'da seslendirilmesini sağladı.
 
       Büyük tasarısı *Knyaz İgor* operasıydı; 1860'ların sonundan ölümüne kadar onunla uğraştı, eseri Rimski-Korsakov ve Glazunov tamamladı. Operanın Polovets Dansları, en çok bilinen müziğidir. Şubat 1887'de St. Petersburg'da bir baloda, 53 yaşında ansızın öldü. Uzun, lirik melodileri ve zengin armonileri sonradan Debussy'yi ve Ravel'i büyüledi; 1953'te Broadway onları *Kismet* müzikaline dönüştürdü.
+    de: |-
+      Borodin wurde 1833 in Sankt Petersburg geboren, als unehelicher Sohn eines betagten georgischen Adligen, Luka Gedewanischwili. Der Adlige ließ den Jungen als Sohn eines seiner Leibeigenen, Porfiri Borodin, eintragen, daher der Name, und gab ihn frei, als er sieben war. Borodin wurde zu Hause von Privatlehrern unterrichtet, trat 1850 in die Medizinisch-Chirurgische Akademie in Sankt Petersburg ein und wurde Chemiker. Ab 1859 arbeitete er drei Jahre in Heidelberg; dort spielte er Kammermusik auf dem Cello und lernte die Pianistin Jekaterina Protopopowa kennen, die er 1863 heiratete.
+
+      1862 wurde er Professor für Chemie an der Medizinisch-Chirurgischen Akademie, und diesen Beruf übte er sein Leben lang aus. Gemeinsam mit dem Franzosen Charles-Adolphe Wurtz gilt er als Entdecker der Aldolreaktion, und er half, medizinische Kurse für Frauen zu gründen. Im selben Jahr begann er Unterricht bei Mili Balakirew zu nehmen und schloss sich dem Kreis an, der später als „Gruppe der Fünf“ bekannt wurde und eine Musik wollte, die russisch klang. Er komponierte in der Zeit, die ihm seine Arbeit ließ, oft wenn er krank war: Die 1. Sinfonie erklang erstmals 1869, die 2. Sinfonie 1877, und 1880 folgte das Orchesterbild *Eine Steppenskizze aus Mittelasien*. Im selben Jahr sorgte Liszt für eine Aufführung der 1. Sinfonie in Deutschland.
+
+      Sein großes Vorhaben war die Oper *Fürst Igor*, die ihn von den späten 1860er-Jahren bis zu seinem Tod beschäftigte; Rimski-Korsakow und Glasunow vollendeten sie. Die Polowetzer Tänze aus dieser Oper sind seine bekannteste Musik. Im Februar 1887 starb er plötzlich auf einem Ball in Sankt Petersburg, mit 53 Jahren. Seine langen, lyrischen Melodien und seine reichen Harmonien faszinierten später Debussy und Ravel, und 1953 machte der Broadway daraus das Musical *Kismet*.
   portrait:
-    artist: { en: "After a painting by A. Levinstein", tr: "A. Levinstein'ın bir tablosundan" }
-    title: { en: Portrait of Alexander Borodin, tr: Aleksandr Borodin'in Portresi }
+    artist: { en: "After a painting by A. Levinstein", tr: "A. Levinstein'ın bir tablosundan", de: "Nach einem Gemälde von A. Levinstein" }
+    title: { en: Portrait of Alexander Borodin, tr: Aleksandr Borodin'in Portresi, de: "Bildnis Alexander Borodins" }
     year: "Print, 1910"
-    collection: { en: "Bibliothèque nationale de France, Paris", tr: "Fransa Ulusal Kütüphanesi, Paris" }
+    collection: { en: "Bibliothèque nationale de France, Paris", tr: "Fransa Ulusal Kütüphanesi, Paris", de: "Bibliothèque nationale de France, Paris" }
     # Master in the originals cache is CROPPED to the photograph (the scan shows the book page and its border): borodin.source.jpg cropped to 1420 × 2040 at offset 893,838. Do not pass --refresh for this id.
     image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Alexandre_Borodine_-_d%27apr%C3%A8s_le_tableau_de_A._Levinstein_-_btv1b8415940h.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Alexandre_Borodine_-_d%27apr%C3%A8s_le_tableau_de_A._Levinstein_-_btv1b8415940h.jpg
@@ -2555,20 +2582,23 @@
   birthday_note:
     en: "Corelli wanted a whole orchestra to bow as one, all up or all down. Francesco Geminiani, probably his pupil, said he would stop a rehearsal if he saw a single bow out of line."
     tr: "Corelli bütün orkestranın yayları tek bir kişi gibi, hep birlikte yukarı ya da aşağı çekmesini isterdi. Büyük olasılıkla öğrencisi olan Francesco Geminiani, tek bir yay bile ters gitse provayı durdurduğunu anlatır."
+    de: "Corelli wollte, dass ein ganzes Orchester im gleichen Bogenstrich spielte, alle Bögen zugleich auf oder ab. Francesco Geminiani, wahrscheinlich sein Schüler, berichtete, er habe eine Probe unterbrochen, sobald er einen einzigen Bogen aus der Reihe tanzen sah."
   birthday_line:
     en: "Born on this day in 1653, in Fusignano."
     tr: "1653’te bugün Fusignano’da doğdu."
+    de: "An diesem Tag im Jahr 1653 in Fusignano geboren."
   died: 1713
   era: baroque
   names:
     en: { name: Arcangelo Corelli, short: Corelli }
     tr: { name: Arcangelo Corelli, short: Corelli, short_genitive: Corelli’nin }
-  nationality: { en: Italian, tr: İtalyan }
+    de: { name: Arcangelo Corelli, short: Corelli, short_genitive: Corellis }
+  nationality: { en: Italian, tr: İtalyan, de: italienisch }
   facts:
-    born: { en: "17 February 1653, Fusignano", tr: "17 Şubat 1653, Fusignano" }
-    died: { en: "8 January 1713, Rome", tr: "8 Ocak 1713, Roma" }
-    symphonies: { en: "None (the form came after his time)", tr: "Yok (bu tür ondan sonra doğdu)" }
-    best_known_for: { en: "*Christmas Concerto*, concerti grossi Op. 6, violin sonatas Op. 5 (with *La Folia*)", tr: "*Noel Konçertosu*, Op. 6 concerti grossi, Op. 5 keman sonatları (*La Folia* ile)" }
+    born: { en: "17 February 1653, Fusignano", tr: "17 Şubat 1653, Fusignano", de: "17. Februar 1653, Fusignano" }
+    died: { en: "8 January 1713, Rome", tr: "8 Ocak 1713, Roma", de: "8. Januar 1713, Rom" }
+    symphonies: { en: "None (the form came after his time)", tr: "Yok (bu tür ondan sonra doğdu)", de: "Keine (die Gattung entstand erst nach seiner Zeit)" }
+    best_known_for: { en: "*Christmas Concerto*, concerti grossi Op. 6, violin sonatas Op. 5 (with *La Folia*)", tr: "*Noel Konçertosu*, Op. 6 concerti grossi, Op. 5 keman sonatları (*La Folia* ile)", de: "*Weihnachtskonzert*, Concerti grossi op. 6, Violinsonaten op. 5 (mit *La Folia*)" }
   bio:
     en: |-
       Corelli was born in 1653 in Fusignano, a small town in Romagna, then part of the Papal States; his father had died five weeks before. He had his first music lessons in nearby towns and in 1666 moved to Bologna, a city with a famous school of violinists, and the title pages of his first three published collections still call him "il Bolognese". Many stories about his youth, such as a trip to Paris from which the jealous Lully is said to have chased him, are legends without contemporary evidence.
@@ -2582,13 +2612,19 @@
       1675'e gelindiğinde Roma'da çalıyordu ve bu kent onun yurdu oldu. Roma'nın kalıcı bir orkestrası yoktu, ama kardinalleri ve prensleri görkemli gösteriler düzenliyordu; Corelli bunları yöneten kişi oldu, kimi zaman yüzü aşkın çalıcıyla. İsveç Kraliçesi Christina için müzik yönetti, önce Kardinal Benedetto Pamphili, sonra Kardinal Pietro Ottoboni için çalıştı; Ottoboni'nin sarayında yaşadı ve oradaki ünlü pazartesi konserlerini yönetti. Hem kemancı olarak hem de orkestradaki her yayın birlikte hareket etmesini isteyen titiz bir yönetici olarak hayranlık uyandırdı.
 
       Az yayımladı: 1681 ile 1700 arasında beş sonat derlemesi (sonuncusu olan Op. 5, *La Folia* üzerine varyasyonlarla biter) ve 1714'te Amsterdam'da çıkan on iki [[concerto grosso|concerto grosso]], Op. 6. Bunlar bütün bir kuşağa örnek oldu; Händel, Vivaldi, Bach ve Couperin onlardan öğrendi, Bach da onun temalarından birine dayanan bir org fügü yazdı. Corelli 8 Ocak 1713'te Roma'da, bir resim ve değerli keman koleksiyonuna sahip varlıklı bir adam olarak öldü ve Pantheon'a gömüldü.
+    de: |-
+      Corelli wurde 1653 in Fusignano geboren, einer Kleinstadt in der Romagna, die damals zum Kirchenstaat gehörte; sein Vater war fünf Wochen vor seiner Geburt gestorben. Den ersten Musikunterricht erhielt er in benachbarten Orten, und 1666 zog er nach Bologna, in eine Stadt mit einer berühmten Geigerschule; auf den Titelblättern seiner ersten drei gedruckten Sammlungen heißt er noch „il Bolognese“. Viele Geschichten über seine Jugend, etwa eine Reise nach Paris, von wo ihn der eifersüchtige Lully vertrieben haben soll, sind Legenden ohne zeitgenössische Belege.
+
+      Spätestens 1675 spielte er in Rom, das seine Heimat wurde. Die Stadt hatte kein festes Orchester, doch ihre Kardinäle und Fürsten richteten prunkvolle Aufführungen aus, und Corelli wurde derjenige, der sie leitete, bisweilen mit mehr als hundert Mitwirkenden. Er leitete Musik für Königin Christina von Schweden, stand im Dienst des Kardinals Benedetto Pamphili und danach des Kardinals Pietro Ottoboni, in dessen Palast er wohnte und die berühmten Montagskonzerte leitete. Man bewunderte ihn als Geiger und als strengen Orchesterleiter, der verlangte, dass sich jeder Bogen im Orchester gleich bewegte.
+
+      Er veröffentlichte wenig: zwischen 1681 und 1700 fünf Sonatensammlungen, deren letzte, op. 5, mit Variationen über *La Folia* endet, und die zwölf Konzerte op. 6, jedes ein [[concerto grosso|Concerto grosso]], die 1714 in Amsterdam erschienen. Sie wurden einer ganzen Generation zum Vorbild; Händel, Vivaldi, Bach und Couperin lernten alle von ihnen, und Bach legte einer Orgelfuge eines von Corellis Themen zugrunde. Corelli starb am 8. Januar 1713 in Rom als wohlhabender Mann, mit einer Sammlung von Gemälden und kostbaren Violinen, und wurde im Pantheon beigesetzt.
   portrait:
     # Engraving by Jacob Folkema (1692–1767), Rijksmuseum RP-P-OB-52.009 (Rijksmuseum dates it 1702–1767).
     # Half-length, holding a sheet of music; Latin caption "Arcangelus Corellius de Fusignano dictus Bononiensis".
     artist: Jacob Folkema
-    title: { en: Portrait of Arcangelo Corelli, tr: Arcangelo Corelli’nin Portresi }
+    title: { en: Portrait of Arcangelo Corelli, tr: Arcangelo Corelli’nin Portresi, de: "Bildnis Arcangelo Corellis" }
     year: "1702–1767"
-    collection: { en: "Rijksmuseum, Amsterdam", tr: "Rijksmuseum, Amsterdam" }
+    collection: { en: "Rijksmuseum, Amsterdam", tr: "Rijksmuseum, Amsterdam", de: "Rijksmuseum, Amsterdam" }
     image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Portret_van_Arcangelo_Corelli,_RP-P-OB-52.009.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Portret_van_Arcangelo_Corelli,_RP-P-OB-52.009.jpg
     width: 4238
@@ -2990,20 +3026,23 @@
   birthday_note:
     en: "All but the wealthiest of Salieri’s pupils had their lessons free, as Gassmann had once paid for the orphaned Salieri’s education. Among them were Beethoven, Schubert and the young Liszt."
     tr: "Salieri, en varlıklıları dışında bütün öğrencilerine ücretsiz ders verdi; tıpkı Gassmann’ın bir zamanlar öksüz Salieri’nin eğitimini üstlenmesi gibi. Öğrencileri arasında Beethoven, Schubert ve genç Liszt vardı."
+    de: "Bei Salieri musste nur bezahlen, wer sehr wohlhabend war, so wie einst Gassmann die Ausbildung des verwaisten Salieri übernommen hatte. Bei ihm lernten Beethoven, Schubert und der junge Liszt."
   birthday_line:
     en: "Born on this day in 1750, in Legnago."
     tr: "1750’de bugün Legnago’da doğdu."
+    de: "An diesem Tag im Jahr 1750 in Legnago geboren."
   died: 1825
   era: classical
   names:
     en: { name: Antonio Salieri, short: Salieri }
     tr: { name: Antonio Salieri, short: Salieri, short_genitive: Salieri’nin }
-  nationality: { en: Italian, tr: İtalyan }
+    de: { name: Antonio Salieri, short: Salieri, short_genitive: Salieris }
+  nationality: { en: Italian, tr: İtalyan, de: italienisch }
   facts:
-    born: { en: "18 August 1750, Legnago", tr: "18 Ağustos 1750, Legnago" }
-    died: { en: "7 May 1825, Vienna", tr: "7 Mayıs 1825, Viyana" }
-    symphonies: { en: "Two, both in D major: *Il giorno onomastico* (1775) and *La Veneziana*", tr: "İki, ikisi de Re majör: *Il giorno onomastico* (1775) ve *La Veneziana*" }
-    best_known_for: { en: "Operas (*Les Danaïdes*, *Tarare*, *Axur, re d’Ormus*), the *Requiem* in C minor, teaching Beethoven, Schubert and Liszt", tr: "Operaları (*Les Danaïdes*, *Tarare*, *Axur, re d’Ormus*), Do minör *Requiem*, Beethoven’e, Schubert’e ve Liszt’e hocalığı" }
+    born: { en: "18 August 1750, Legnago", tr: "18 Ağustos 1750, Legnago", de: "18. August 1750, Legnago" }
+    died: { en: "7 May 1825, Vienna", tr: "7 Mayıs 1825, Viyana", de: "7. Mai 1825, Wien" }
+    symphonies: { en: "Two, both in D major: *Il giorno onomastico* (1775) and *La Veneziana*", tr: "İki, ikisi de Re majör: *Il giorno onomastico* (1775) ve *La Veneziana*", de: "Zwei, beide in D-Dur: *Il giorno onomastico* (1775) und *La Veneziana*" }
+    best_known_for: { en: "Operas (*Les Danaïdes*, *Tarare*, *Axur, re d’Ormus*), the *Requiem* in C minor, teaching Beethoven, Schubert and Liszt", tr: "Operaları (*Les Danaïdes*, *Tarare*, *Axur, re d’Ormus*), Do minör *Requiem*, Beethoven’e, Schubert’e ve Liszt’e hocalığı", de: "Opern (*Les Danaïdes*, *Tarare*, *Axur, re d’Ormus*), das *Requiem* c-Moll, Lehrer von Beethoven, Schubert und Liszt" }
   bio:
     en: |-
       Salieri was born in 1750 in Legnago, a small town in the Republic of Venice, and had his first music lessons from his older brother Francesco. By 1764 he had lost both parents, and a Venetian nobleman, Giovanni Mocenigo, took him in. In Venice the composer Florian Leopold Gassmann noticed him and in June 1766 took him to Vienna, where he directed and paid for the boy's education. The poet Pietro Metastasio taught him Italian verse and declamation, and Christoph Willibald Gluck became his friend and adviser. In 1774, after Gassmann's death, Salieri took over his post as court composer and director of the Italian opera; he married Therese Helferstorfer, with whom he had eight children.
@@ -3017,11 +3056,17 @@
       Avrupa çapındaki ününü opera getirdi. *Les Danaïdes* (Paris, 1784) ilk önce bir Gluck eseri olarak sunuldu; Beaumarchais’nin librettosuyla yazdığı *Tarare* (1787), Lorenzo Da Ponte’nin sözleriyle İtalyanca *Axur, re d’Ormus* olarak 1788’de Viyana’da sahnelendi. Aynı yıl imparatorluk kilisesinin müziğinden sorumlu Hofkapellmeister oldu ve bu görevi 1824’e kadar, ondan önce ya da sonra hiç kimsenin kalmadığı kadar uzun süre sürdürdü. Aynı zamanda adanmış bir öğretmendi: en varlıklıları dışında bütün öğrencilerine ücretsiz ders verdi. Öğrencileri arasında ilk keman sonatlarını (Op. 12) ona adayan Beethoven, Schubert, genç Liszt, Johann Nepomuk Hummel ve Mozart’ın küçük oğlu Franz Xaver vardı.
 
       1804’te kendi cenazesi için Do minör bir *Requiem* yazdı. Üç yıl içinde önce tek oğlunu, sonra karısını kaybetti; 1815’te orkestra için *La Folia* üzerine 26 çeşitlemesini yazdı. Kasım 1823’te intihara kalkıştı ve ömrünün son bir buçuk yılını bunama içinde, tıbbi bakım altında geçirdi. 7 Mayıs 1825’te Viyana’da öldü; *Requiem*’i ilk kez o haziran, anma ayininde duyuldu. O sıralarda Mozart’ı zehirlediğine dair bir söylenti yayılıyordu; hiçbir kanıtı yoktur, ama Puşkin’in *Mozart ve Salieri* oyunu (1831) ve Peter Shaffer’ın *Amadeus*’u (1979) onu Salieri hakkında en çok bilinen öykü yaptı.
+    de: |-
+      Salieri wurde 1750 in Legnago geboren, einer kleinen Stadt in der Republik Venedig, und erhielt den ersten Musikunterricht von seinem älteren Bruder Francesco. 1764 hatte er beide Eltern verloren, und ein venezianischer Adliger, Giovanni Mocenigo, nahm ihn bei sich auf. In Venedig wurde der Komponist Florian Leopold Gassmann auf ihn aufmerksam und nahm ihn im Juni 1766 mit nach Wien, wo er die Ausbildung des Jungen leitete und bezahlte. Der Dichter Pietro Metastasio unterrichtete ihn in italienischer Verskunst und Deklamation, und Christoph Willibald Gluck wurde sein Freund und Ratgeber. 1774, nach Gassmanns Tod, übernahm Salieri dessen Stelle als Hofkomponist und Leiter der italienischen Oper; er heiratete Therese Helferstorfer, mit der er acht Kinder hatte.
+
+      Die Oper machte ihn in ganz Europa bekannt. *Les Danaïdes* (Paris, 1784) wurde zunächst als Werk Glucks vorgestellt; *Tarare* (1787), auf ein Libretto von Beaumarchais, wurde auf Italienisch zu *Axur, re d’Ormus* und 1788 in Wien mit einem Text von Lorenzo Da Ponte aufgeführt. Im selben Jahr wurde er Hofkapellmeister und damit für die Musik der kaiserlichen Hofkapelle verantwortlich; das Amt hatte er bis 1824 inne, länger als jeder andere vor oder nach ihm. Er war auch ein hingebungsvoller Lehrer: Bezahlen musste bei ihm nur, wer sehr wohlhabend war. Zu seinen Schülern gehörten Beethoven, der ihm seine ersten Violinsonaten op. 12 widmete, Schubert, der junge Liszt, Johann Nepomuk Hummel und Mozarts jüngerer Sohn Franz Xaver.
+
+      1804 schrieb er für seine eigene Beerdigung ein *Requiem* c-Moll. Innerhalb von drei Jahren verlor er erst seinen einzigen Sohn und dann seine Frau; 1815 schrieb er seine 26 Variationen für Orchester über *La Folia*. Im November 1823 unternahm er einen Suizidversuch und verbrachte die letzten anderthalb Jahre seines Lebens in ärztlicher Pflege, an Demenz erkrankt. Er starb am 7. Mai 1825 in Wien, und sein *Requiem* erklang im Juni desselben Jahres zum ersten Mal, bei der Messe zu seinem Gedenken. Damals verbreitete sich bereits das Gerücht, er habe Mozart vergiftet; es gibt keinen Beleg dafür, doch Puschkins Drama *Mozart und Salieri* (1831) und Peter Shaffers *Amadeus* (1979) machten es zur bekanntesten Geschichte über ihn.
   portrait:
     artist: Joseph Willibrord Mähler
-    title: { en: Portrait of Antonio Salieri, tr: Antonio Salieri’nin Portresi }
+    title: { en: Portrait of Antonio Salieri, tr: Antonio Salieri’nin Portresi, de: "Bildnis Antonio Salieris" }
     year: "c. 1815"
-    collection: { en: "Gesellschaft der Musikfreunde, Vienna", tr: "Gesellschaft der Musikfreunde, Viyana" }
+    collection: { en: "Gesellschaft der Musikfreunde, Vienna", tr: "Gesellschaft der Musikfreunde, Viyana", de: "Gesellschaft der Musikfreunde, Wien" }
     image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Antonio_Salieri_painted_by_Joseph_Willibrord_M%C3%A4hler.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Antonio_Salieri_painted_by_Joseph_Willibrord_M%C3%A4hler.jpg
     width: 2737
@@ -3152,20 +3197,23 @@
   birthday_note:
     en: "Born on the 13th, Schoenberg feared the number 13. He dreaded his 76th year because 7 and 6 make 13, and he died on Friday 13 July 1951, shortly before midnight."
     tr: "Ayın 13’ünde doğan Schönberg 13 sayısından korkardı. 7 ile 6’nın toplamı 13 ettiği için 76. yaşından çekiniyordu; 13 Temmuz 1951 Cuma günü, gece yarısından az önce öldü."
+    de: "Schönberg war an einem 13. geboren und fürchtete die Zahl 13. Vor seinem 76. Lebensjahr graute ihm, weil 7 und 6 zusammen 13 ergeben, und er starb an einem Freitag, dem 13. Juli 1951, kurz vor Mitternacht."
   birthday_line:
     en: "Born on this day in 1874, in Vienna."
     tr: "1874’te bugün Viyana’da doğdu."
+    de: "An diesem Tag im Jahr 1874 in Wien geboren."
   died: 1951
   era: modern
   names:
     en: { name: Arnold Schoenberg, short: Schoenberg }
     tr: { name: Arnold Schönberg, short: Schönberg, short_genitive: Schönberg’in }
-  nationality: { en: "Austrian, later American", tr: "Avusturyalı, sonradan Amerikalı" }
+    de: { name: Arnold Schönberg, short: Schönberg, short_genitive: Schönbergs }
+  nationality: { en: "Austrian, later American", tr: "Avusturyalı, sonradan Amerikalı", de: "österreichisch, später amerikanisch" }
   facts:
-    born: { en: "13 September 1874, Vienna", tr: "13 Eylül 1874, Viyana" }
-    died: { en: "13 July 1951, Los Angeles", tr: "13 Temmuz 1951, Los Angeles" }
-    symphonies: { en: "None numbered; two chamber symphonies", tr: "Numaralı senfonisi yok; iki oda senfonisi" }
-    best_known_for: { en: "*Verklärte Nacht*, *Pierrot lunaire*, *Gurre-Lieder*, the twelve-tone method", tr: "*Verklärte Nacht*, *Pierrot lunaire*, *Gurre-Lieder*, on iki ton yöntemi" }
+    born: { en: "13 September 1874, Vienna", tr: "13 Eylül 1874, Viyana", de: "13. September 1874, Wien" }
+    died: { en: "13 July 1951, Los Angeles", tr: "13 Temmuz 1951, Los Angeles", de: "13. Juli 1951, Los Angeles" }
+    symphonies: { en: "None numbered; two chamber symphonies", tr: "Numaralı senfonisi yok; iki oda senfonisi", de: "Keine nummerierte; zwei Kammersinfonien" }
+    best_known_for: { en: "*Verklärte Nacht*, *Pierrot lunaire*, *Gurre-Lieder*, the twelve-tone method", tr: "*Verklärte Nacht*, *Pierrot lunaire*, *Gurre-Lieder*, on iki ton yöntemi", de: "*Verklärte Nacht*, *Pierrot lunaire*, *Gurre-Lieder*, die Zwölftonmethode" }
   bio:
     en: |-
       Schoenberg was born in Vienna in 1874, the son of a Jewish shoe-shop owner in the Leopoldstadt district. He began the violin at eight and taught himself composition by arranging and imitating the music he played with friends; his one real teacher was Alexander von Zemlinsky, with whom he studied counterpoint from about 1894. In 1899, on holiday with Zemlinsky and his sister Mathilde, he wrote the string sextet *Verklärte Nacht*. He married Mathilde in 1901, and they spent two years in Berlin, where Richard Strauss helped him to a scholarship and a teaching post.
@@ -3179,16 +3227,22 @@
       Viyana’ya dönünce ders vermeye başladı; öğrencilerinden Alban Berg ve Anton Webern en az onun kadar önemli besteciler oldu. 1908’den itibaren müziği majör ve minör tonları geride bıraktı; bu adıma sonradan [[atonality|atonalite]] dendi. İkinci Yaylı Dörtlüsü’nün son bölümünde bir soprano “Başka bir gezegenin havasını duyuyorum” diye söyler; *Pierrot lunaire* (1912) ise küçük bir topluluğun üzerinde yarı konuşan, yarı şarkı söyleyen bir anlatıcı için yazılmıştır. Konserleri olay çıkarıyordu, ama dev, geç Romantik *Gurre-Lieder* 1913’te bir zafer oldu. Resim de yaptı; tablolarını Kandinsky’nin Mavi Süvari grubuyla birlikte sergiledi. 1920’lerin başında, kromatik dizinin on iki notasının hepsini sabit bir sıra içinde kullanan bir besteleme yöntemine ulaştı: onlarca yıl müziğe yön veren [[twelve-tone technique|on iki ton tekniği]].
 
       Mathilde 1923’te öldü; Schönberg 1924’te Gertrud Kolisch ile evlendi. 1926’dan itibaren Berlin’de Prusya Sanat Akademisi’nde kompozisyon dersi verdi; 1933’te Naziler onu görevden attı. Paris’te resmen Yahudi inancına döndü ve aynı yılın sonbaharında Amerika Birleşik Devletleri’ne gitti. 1934’te Los Angeles’a yerleşti, 1944’e kadar UCLA’de ders verdi, 1941’de Amerikan vatandaşı oldu ve adını Schoenberg diye yazmaya başladı. Son eserleri arasında *Varşova’dan Bir Kurtulan* (1947) vardır; operası *Moses und Aron* yarım kaldı. 13 Temmuz 1951’de Los Angeles’ta öldü.
+    de: |-
+      Schönberg wurde 1874 in Wien geboren, als Sohn eines jüdischen Schuhgeschäftsinhabers in der Leopoldstadt. Mit acht Jahren begann er Geige zu spielen, und das Komponieren brachte er sich selbst bei, indem er die Musik, die er mit Freunden spielte, bearbeitete und nachahmte; sein einziger wirklicher Lehrer war Alexander von Zemlinsky, bei dem er etwa ab 1894 Kontrapunkt studierte. 1899 schrieb er während eines Urlaubs mit Zemlinsky und dessen Schwester Mathilde das Streichsextett *Verklärte Nacht*. 1901 heiratete er Mathilde, und das Paar verbrachte zwei Jahre in Berlin, wo Richard Strauss ihm zu einem Stipendium und einer Lehrstelle verhalf.
+
+      Zurück in Wien begann er zu unterrichten, und zwei seiner Schüler, Alban Berg und Anton Webern, wurden Komponisten von gleichem Rang. Ab 1908 ließ seine Musik Dur und Moll hinter sich, ein Schritt, den man später [[atonality|Atonalität]] nannte: Im letzten Satz seines 2. Streichquartetts singt eine Sopranstimme „Ich fühle luft von anderem planeten“, und im *Pierrot lunaire* (1912) halb spricht, halb singt eine Sprechstimme über einem kleinen Ensemble. Seine Konzerte lösten Tumulte aus, doch die gewaltigen spätromantischen *Gurre-Lieder* wurden 1913 ein Triumph. Er malte auch und stellte seine Bilder mit Kandinskys Gruppe Der Blaue Reiter aus. Anfang der 1920er-Jahre fand er zu einer Methode, mit allen zwölf Tönen der chromatischen Tonleiter in einer festgelegten Reihenfolge zu komponieren, der [[twelve-tone technique|Zwölftontechnik]], die die Musik über Jahrzehnte prägte.
+
+      Mathilde starb 1923, und 1924 heiratete er Gertrud Kolisch. Ab 1926 unterrichtete er Komposition an der Preußischen Akademie der Künste in Berlin, bis ihn die Nationalsozialisten 1933 entließen. In Paris trat er formell wieder zum jüdischen Glauben über, und im Herbst desselben Jahres ging er in die Vereinigten Staaten. 1934 ließ er sich in Los Angeles nieder, lehrte bis 1944 an der UCLA, wurde 1941 amerikanischer Staatsbürger und schrieb seinen Namen nun Schoenberg. Zu seinen späten Werken gehört *Ein Überlebender aus Warschau* (1947); seine Oper *Moses und Aron* blieb unvollendet. Er starb am 13. Juli 1951 in Los Angeles.
   # Agence Rol press photograph, January 1925 (BnF, Estampes et photographie, EI-13 (1181); Rol 98131).
   # Public domain: anonymous agency work published in 1925 ({{PD-France}}: 70 years after publication) and
   # published before 1931 in the US sense ({{PD-1996}} on Commons). The scan shows the glass negative's
   # edge and a handwritten number ("Rol 98131 – K191375") at the upper left: crop before use.
   # Master in the originals cache is CROPPED (negative edge and handwritten number removed): .source.jpg cropped to 5303 × 7818 at 650,147; do not pass --refresh.
   portrait:
-    artist: { en: Agence Rol, tr: Agence Rol }
-    title: { en: Arnold Schoenberg, tr: Arnold Schönberg }
+    artist: { en: Agence Rol, tr: Agence Rol, de: "Agence Rol" }
+    title: { en: Arnold Schoenberg, tr: Arnold Schönberg, de: "Arnold Schönberg" }
     year: "1925"
-    collection: { en: "Bibliothèque nationale de France, Paris", tr: "Fransa Ulusal Kütüphanesi, Paris" }
+    collection: { en: "Bibliothèque nationale de France, Paris", tr: "Fransa Ulusal Kütüphanesi, Paris", de: "Bibliothèque nationale de France, Paris" }
     image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Arnold_Schonberg_(i.e._Schoenberg),_compositeur_autrichien_(CN)_-_btv1b53141950j.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Arnold_Schonberg_(i.e._Schoenberg),_compositeur_autrichien_(CN)_-_btv1b53141950j.jpg
     width: 6120
@@ -3209,20 +3263,23 @@
   birthday_note:
     en: "Khachaturian came to music late. In Moscow in the early 1920s he studied biology at the university and the cello at the Gnessin school at the same time, and began composition only in his twenties."
     tr: "Haçaturyan müziğe geç başladı. 1920’lerin başında Moskova’da üniversitede biyoloji, Gnesin okulunda ise aynı anda çello okudu; besteciliğe ancak yirmili yaşlarında başladı."
+    de: "Chatschaturjan kam spät zur Musik. Anfang der 1920er-Jahre studierte er in Moskau zugleich Biologie an der Universität und Cello an der Gnessin-Schule, und mit dem Komponieren begann er erst nach seinem zwanzigsten Lebensjahr."
   birthday_line:
     en: "Born on this day in 1903, in Tiflis (Tbilisi)."
     tr: "1903’te bugün Tiflis’te doğdu."
+    de: "An diesem Tag im Jahr 1903 in Tiflis (Tbilissi) geboren."
   died: 1978
   era: modern
   names:
     en: { name: Aram Khachaturian, short: Khachaturian }
     tr: { name: Aram Haçaturyan, short: Haçaturyan, short_genitive: Haçaturyan’ın }
-  nationality: { en: Soviet Armenian, tr: Sovyet Ermeni }
+    de: { name: Aram Chatschaturjan, short: Chatschaturjan, short_genitive: Chatschaturjans }
+  nationality: { en: Soviet Armenian, tr: Sovyet Ermeni, de: sowjetisch-armenisch }
   facts:
-    born: { en: "6 June 1903, Tiflis (now Tbilisi, Georgia)", tr: "6 Haziran 1903, Tiflis (bugün Gürcistan’ın başkenti)" }
-    died: { en: "1 May 1978, Moscow", tr: "1 Mayıs 1978, Moskova" }
-    symphonies: { en: "3", tr: "3" }
-    best_known_for: { en: "*Gayane* (the \"Sabre Dance\"), *Spartacus*, *Masquerade*, the Violin Concerto", tr: "*Gayane* (“Kılıç Dansı”), *Spartaküs*, *Maskeli Balo*, Keman Konçertosu" }
+    born: { en: "6 June 1903, Tiflis (now Tbilisi, Georgia)", tr: "6 Haziran 1903, Tiflis (bugün Gürcistan’ın başkenti)", de: "6. Juni 1903, Tiflis (heute Tbilissi, Georgien)" }
+    died: { en: "1 May 1978, Moscow", tr: "1 Mayıs 1978, Moskova", de: "1. Mai 1978, Moskau" }
+    symphonies: { en: "3", tr: "3", de: "3" }
+    best_known_for: { en: "*Gayane* (the \"Sabre Dance\"), *Spartacus*, *Masquerade*, the Violin Concerto", tr: "*Gayane* (“Kılıç Dansı”), *Spartaküs*, *Maskeli Balo*, Keman Konçertosu", de: "*Gajaneh* (der „Säbeltanz“), *Spartakus*, *Maskerade*, das Violinkonzert" }
   bio:
     en: |-
       Khachaturian was born in 1903 in Tiflis, now Tbilisi in Georgia, the youngest child of an Armenian bookbinder. Tiflis was a city of many peoples, and as a boy he soaked up the Armenian, Georgian and Azerbaijani folk music around him, with no formal training at all. In 1921 he followed his elder brother Suren, a stage director, to Moscow, where he studied biology at the university and the cello at the Gnessin music school. In 1929 he entered the Moscow Conservatory and studied composition with Nikolai Myaskovsky; there he met the composer Nina Makarova, whom he married in 1933.
@@ -3236,22 +3293,28 @@
       Birinci Senfonisi mezuniyet eseriydi; 1936 tarihli Piyano Konçertosu adını duyurdu; ilk kez David Oystrah’ın çaldığı 1940 tarihli Keman Konçertosu Stalin Ödülü kazandı. Savaş yılları, Lermontov’un *Maskeli Balo* oyunu için müziği (1941), “Kılıç Dansı”yla *Gayane* balesini (1942), İkinci Senfoni’yi (1943) ve Sovyet Ermenistanı’nın marşını (1944) getirdi. Üslubu, Kafkasya halk müziğinin ritimlerini ve makamsı dizilerini gür, parlak renkli bir orkestrayla birleştirir.
 
       1948’de Komünist Parti’nin “formalizm”e karşı kararnamesi onu Şostakoviç ve Prokofyev’le birlikte andı; özür diledi ve kısa sürede yeniden gözde oldu. İlk kez 1956’da Leningrad’da sahnelenen *Spartaküs* balesi 1959’da Lenin Ödülü’nü kazandı. Moskova’da ders verdi, kendi eserlerini dünyanın dört bir yanında yönetti ve Besteciler Birliği’nde üst görevler üstlendi. 1 Mayıs 1978’de Moskova’da öldü ve Erivan’daki Komitas Panteonu’na gömüldü. Ermenistan’da hiç yaşamadı; ama portresi sonradan bir Ermeni banknotunun üzerine basıldı.
+    de: |-
+      Chatschaturjan wurde 1903 in Tiflis, dem heutigen Tbilissi in Georgien, als jüngstes Kind eines armenischen Buchbinders geboren. Tiflis war eine Stadt vieler Völker, und als Junge sog er die armenische, georgische und aserbaidschanische Volksmusik um sich herum auf, ganz ohne Unterricht. 1921 folgte er seinem älteren Bruder Suren, einem Theaterregisseur, nach Moskau, wo er an der Universität Biologie und an der Gnessin-Musikschule Cello studierte. 1929 trat er in das Moskauer Konservatorium ein und studierte Komposition bei Nikolai Mjaskowski; dort lernte er die Komponistin Nina Makarowa kennen, die er 1933 heiratete.
+
+      Seine 1. Sinfonie war seine Abschlussarbeit, das Klavierkonzert von 1936 machte ihn bekannt, und das Violinkonzert von 1940, das David Oistrach uraufführte, brachte ihm einen Stalinpreis ein. In den Kriegsjahren entstanden die Musik zu Lermontows Drama *Maskerade* (1941), das Ballett *Gajaneh* (1942) mit seinem „Säbeltanz“, die 2. Sinfonie (1943) und die Hymne Sowjetarmeniens (1944). Sein Stil verbindet die Rhythmen und Tonleitern der Volksmusik des Kaukasus mit einem üppigen, leuchtend farbigen Orchesterklang.
+
+      1948 nannte ihn ein Beschluss der Kommunistischen Partei gegen den „Formalismus“ in einem Atemzug mit Schostakowitsch und Prokofjew; er entschuldigte sich und war bald wieder gelitten. Sein Ballett *Spartakus*, das 1956 in Leningrad uraufgeführt wurde, erhielt 1959 den Leninpreis. Er unterrichtete in Moskau, dirigierte seine eigene Musik in aller Welt und hatte hohe Ämter im Komponistenverband inne. Er starb am 1. Mai 1978 in Moskau und wurde im Komitas-Pantheon in Jerewan beigesetzt. In Armenien hatte er nie gelebt, und doch erschien sein Porträt später auf einem armenischen Geldschein.
   # Anefo press photograph (Rob Mieremet), Schiphol, 27 September 1971; Nationaal Archief, released as CC0.
   # The frame also shows his wife, Nina Makarova, on the right: crop to the left half (Khachaturian) before use.
   # Clear reason under the brief: explicit CC0 release by the archive. No credit required; credit_line given as courtesy.
   # Master in the originals cache is CROPPED to him alone (his wife was on the right): .source.jpg cropped to 1850 × 2456 at 150,0; do not pass --refresh.
   portrait:
-    artist: { en: "Rob Mieremet / Anefo", tr: "Rob Mieremet / Anefo" }
-    title: { en: Aram Khachaturian at Schiphol Airport, tr: Aram Haçaturyan Schiphol Havalimanı’nda }
+    artist: { en: "Rob Mieremet / Anefo", tr: "Rob Mieremet / Anefo", de: "Rob Mieremet / Anefo" }
+    title: { en: Aram Khachaturian at Schiphol Airport, tr: Aram Haçaturyan Schiphol Havalimanı’nda, de: "Aram Chatschaturjan auf dem Flughafen Schiphol" }
     year: "1971"
-    collection: { en: "Nationaal Archief, The Hague", tr: "Hollanda Ulusal Arşivi, Lahey" }
+    collection: { en: "Nationaal Archief, The Hague", tr: "Hollanda Ulusal Arşivi, Lahey", de: "Nationaal Archief, Den Haag" }
     image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Russische_componist_Chatsjaturian_arriveert_op_Schiphol,_Chatsjaturian,_kop,_Bestanddeelnr_924-9784.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Russische_componist_Chatsjaturian_arriveert_op_Schiphol,_Chatsjaturian,_kop,_Bestanddeelnr_924-9784.jpg
     width: 3680
     height: 2456
     license: CC0 1.0 (Nationaal Archief, Anefo collection)
     license_url: https://creativecommons.org/publicdomain/zero/1.0/
-    credit_line: { en: "Photo: Rob Mieremet / Anefo, Nationaal Archief, CC0", tr: "Fotoğraf: Rob Mieremet / Anefo, Hollanda Ulusal Arşivi, CC0" }
+    credit_line: { en: "Photo: Rob Mieremet / Anefo, Nationaal Archief, CC0", tr: "Fotoğraf: Rob Mieremet / Anefo, Hollanda Ulusal Arşivi, CC0", de: "Foto: Rob Mieremet / Anefo, Nationaal Archief, CC0" }
     focal_y: 0.2
     hero: { width: 1800, height: 2390, bytes: 600166 }
     thumb: { width: 300, height: 398, bytes: 15011 }

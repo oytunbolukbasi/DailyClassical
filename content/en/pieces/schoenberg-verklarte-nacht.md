@@ -119,7 +119,7 @@ painting:
 
 ### III. Schwer betont
 
-**Summary.** The third stanza: the walk again. The opening theme comes back, heavily stressed, as the woman walks beside the man she loves and fears his judgement. The section ends, quietly, in E-flat minor, a half-step below the home key.
+**Summary.** The third stanza: the walk again. The opening theme comes back, heavily stressed, as the woman walks beside the man she loves and fears his judgement. The section ends, quietly, in E-flat minor, a half-step above the home key.
 
 **Main ideas**
 

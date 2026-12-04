@@ -127,7 +127,7 @@ painting:
 
 **Things to notice**
 
-1. Smetana wrote that the players of his day thought this movement impossible to perform. Listen to how high and exposed the lines are, especially for the first violin.
+1. The first players found this quartet hard to play. Listen to how high and exposed the lines are here, especially for the first violin.
 
 ### IV. Vivace
 
