@@ -44,7 +44,7 @@ painting:
 
 ### Genel bakış
 
-- Wagner eseri 1870'te, ailenin "Fidi" dediği oğulları Siegfried'in doğumundan bir buçuk yıl sonra, eşi Cosima için gizlice yazdı. İlk kez 25 Aralık 1870 Noel sabahı, aynı zamanda Cosima'nın doğum günüydü, Zürih'ten gelen küçük bir müzisyen grubu tarafından çiftin Luzern Gölü kıyısındaki Tribschen evinin merdiveninde çalındı. Cosima açılış ölçüleriyle uyandı.
+- Wagner eseri 1870'te, ailenin "Fidi" dediği oğulları Siegfried'in doğumundan bir buçuk yıl sonra, eşi Cosima için gizlice yazdı. İlk kez 25 Aralık 1870 Noel sabahı, Cosima'nın doğum gününü kutladığı gün (24 Aralık'ta doğmuştu), Zürih'ten gelen küçük bir müzisyen grubu tarafından çiftin Luzern Gölü kıyısındaki Tribschen evinin merdiveninde çalındı. Cosima açılış ölçüleriyle uyandı.
 - Wagner'in kendi koyduğu ad şuydu: "Fidi'nin kuş şarkısı ve turuncu gün doğumuyla Tribschen İdili, senfonik bir doğum günü tebriki olarak". Kuş şarkısının ve gün doğumunun çiftin özel anılarına işaret ettiği düşünülür.
 - İlk topluluk 13 çalgıcıdan oluşuyordu: birer flüt, obua ve fagot, iki klarnet, iki korno, bir trompet ve beş yaylı. Şef Hans Richter 13 ölçülük trompet partisi için trompet çalmayı öğrendi; anlatılana göre sırrı ele vermemek için gölün ortasında bir kayıkta çalıştı.
 - Müzik yumuşak ve ağır akışlıdır; Wagner'in *Siegfried* operasının son sahnesinde de kullandığı melodilerden ve eski bir Alman ninnisi olan "Schlaf, Kindlein, schlaf"tan kurulmuştur.
@@ -62,7 +62,7 @@ painting:
 
 **Ana fikirler**
 
-- Açılış melodisi: yaylılarda yavaş, sıcak ve sallanan bir ezgi; Wagner onu sonradan *Siegfried*'i bitiren aşk düetinde Brünnhilde'ye verdi.
+- Açılış melodisi: yaylılarda yavaş, sıcak ve sallanan bir ezgi; Wagner'in bir yıl önce bestelediği, *Siegfried*'i bitiren aşk düetinde Brünnhilde'nin söylediği melodinin ta kendisi.
 - Ninni: obuada, Alman beşik şarkısı "Schlaf, Kindlein, schlaf"tan gelen sade, sallanan bir ezgi.
 - Kuş şarkısı: flütte ve öteki tahta üflemelilerde hızlı, cıvıl cıvıl çağrılar.
 - Korno çağrıları: kornolarda, operadaki Siegfried'in borusu gibi kısa, açık çağrılar.

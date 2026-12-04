@@ -113,7 +113,7 @@ painting:
 
 ### III. Act 2, No. 13: Dances of the Swans
 
-**Summary.** Siegfried has met Odette and learned of the spell: she and her companions are swans by day and girls only at night. Now the swans dance. The number is a chain of seven dances on one track: three waltzes for the whole flock, two solos, a small dance for the youngest swans and, at its centre, a long love duet for Odette and Siegfried, a [[pas d'action]] with solo violin and cello. Tchaikovsky took the duet's melody from *Undina*, an opera he had abandoned.
+**Summary.** Siegfried has met Odette and learned of the spell: she and her companions are swans by day and girls only at night. Now the swans dance. The number is a chain of seven dances on one track: three waltzes for the whole flock, a solo for Odette, a small dance for the youngest swans, a long love duet for Odette and Siegfried, a [[pas d'action]] with solo violin and cello, and a closing coda. Tchaikovsky took the duet's melody from *Undina*, an opera he had abandoned.
 
 **Main ideas**
 

@@ -114,7 +114,7 @@ painting:
 
 ### III. 2. perde, No. 13: Kuğuların Dansları
 
-**Özet.** Siegfried Odette'le tanışmış ve büyüyü öğrenmiştir: Odette ve arkadaşları gündüzleri kuğu, yalnızca geceleri genç kızdır. Şimdi kuğular dans eder. Bu numara tek bir parçada yedi danslık bir zincirdir: bütün sürü için üç vals, iki solo, en küçük kuğular için küçük bir dans ve ortada Odette ile Siegfried'in uzun aşk düeti, solo keman ve çellolu bir [[pas d'action|pas d'action]]. Çaykovski düetin melodisini yarım bıraktığı *Undina* operasından aldı.
+**Özet.** Siegfried Odette'le tanışmış ve büyüyü öğrenmiştir: Odette ve arkadaşları gündüzleri kuğu, yalnızca geceleri genç kızdır. Şimdi kuğular dans eder. Bu numara tek bir parçada yedi danslık bir zincirdir: bütün sürü için üç vals, Odette'in solosu, en küçük kuğular için küçük bir dans, Odette ile Siegfried'in uzun aşk düeti, solo keman ve çellolu bir [[pas d'action|pas d'action]]; en sonda da bir koda. Çaykovski düetin melodisini yarım bıraktığı *Undina* operasından aldı.
 
 **Ana fikirler**
 

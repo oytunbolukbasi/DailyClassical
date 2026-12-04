@@ -43,7 +43,7 @@ painting:
 
 ### The big picture
 
-- Wagner wrote the piece in secret in 1870 for his wife Cosima, a year and a half after the birth of their son Siegfried, whom the family called "Fidi". It was first played on Christmas morning, 25 December 1870, which was also Cosima's birthday, by a small group of musicians from Zurich standing on the staircase of the couple's house at Tribschen on Lake Lucerne. Cosima woke to the opening bars.
+- Wagner wrote the piece in secret in 1870 for his wife Cosima, a year and a half after the birth of their son Siegfried, whom the family called "Fidi". It was first played on Christmas morning, 25 December 1870, the day Cosima celebrated her birthday (she was born on the 24th), by a small group of musicians from Zurich standing on the staircase of the couple's house at Tribschen on Lake Lucerne. Cosima woke to the opening bars.
 - Wagner's own title was "Tribschen Idyll, with Fidi's birdsong and the orange sunrise, as a symphonic birthday greeting". The birdsong and the sunrise are thought to refer to private moments of the couple.
 - The original band had 13 players: one each of flute, oboe and bassoon, two clarinets, two horns, a trumpet and five strings. The conductor Hans Richter learned the trumpet for its 13 bars; the story goes that he practised in a boat in the middle of the lake, so as not to give the secret away.
 - The music is gentle and slow-moving, built from melodies Wagner also used in the last scene of his opera *Siegfried*, and from an old German lullaby, "Schlaf, Kindlein, schlaf".
@@ -61,7 +61,7 @@ painting:
 
 **Main ideas**
 
-- The opening melody: slow, warm and rocking, in the strings; Wagner later gave it to Brünnhilde in the love duet that ends *Siegfried*.
+- The opening melody: slow, warm and rocking, in the strings; the same melody Brünnhilde sings in the love duet that ends *Siegfried*, which Wagner had composed the year before.
 - The lullaby: a simple, rocking tune on the oboe, from the German cradle song "Schlaf, Kindlein, schlaf".
 - Birdsong: quick, chirping calls in the flute and other woodwinds.
 - The horn calls: short, open calls in the horns, like Siegfried's horn in the opera.

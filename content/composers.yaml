@@ -836,20 +836,23 @@
   birthday_note:
     en: "Schumann sketched the *Spring* Symphony in four days in January 1841, in the first winter after marrying Clara. Outside it was still winter; in the music, spring has already come."
     tr: "Schumann *Bahar* Senfonisi’nin taslağını Ocak 1841’de, Clara’yla evlendikten sonraki ilk kışta dört günde çıkardı. Dışarıda hâlâ kış vardı; müzikte bahar çoktan gelmişti."
+    de: "Schumann skizzierte die *Frühlingssinfonie* im Januar 1841 in vier Tagen, im ersten Winter nach der Hochzeit mit Clara. Draußen war noch Winter; in der Musik ist der Frühling schon da."
   birthday_line:
     en: "Born on this day in 1810, in Zwickau."
     tr: "1810’da bugün Zwickau’da doğdu."
+    de: "An diesem Tag im Jahr 1810 in Zwickau geboren."
   died: 1856
   era: romantic
   names:
     en: { name: Robert Schumann, short: Schumann }
     tr: { name: Robert Schumann, short: Schumann, short_genitive: Schumann’ın }
-  nationality: { en: German, tr: Alman }
+    de: { name: Robert Schumann, short: Schumann, short_genitive: Schumanns }
+  nationality: { en: German, tr: Alman, de: deutsch }
   facts:
-    born: { en: "8 June 1810, Zwickau", tr: "8 Haziran 1810, Zwickau" }
-    died: { en: "29 July 1856, Endenich, near Bonn", tr: "29 Temmuz 1856, Endenich, Bonn yakınları" }
-    symphonies: { en: "Four", tr: "Dört" }
-    best_known_for: { en: "Piano music, songs, Piano Concerto", tr: "Piyano eserleri, şarkıları, Piyano Konçertosu" }
+    born: { en: "8 June 1810, Zwickau", tr: "8 Haziran 1810, Zwickau", de: "8. Juni 1810, Zwickau" }
+    died: { en: "29 July 1856, Endenich, near Bonn", tr: "29 Temmuz 1856, Endenich, Bonn yakınları", de: "29. Juli 1856, Endenich bei Bonn" }
+    symphonies: { en: "Four", tr: "Dört", de: "Vier" }
+    best_known_for: { en: "Piano music, songs, Piano Concerto", tr: "Piyano eserleri, şarkıları, Piyano Konçertosu", de: "Klaviermusik, Lieder, Klavierkonzert" }
   bio:
     en: |-
       Schumann was born in 1810 in Zwickau, in Saxony, the son of a bookseller and publisher, and he grew up loving literature as much as music. He went to university in Leipzig and Heidelberg to study law, but he soon gave it up for the piano and lessons with Friedrich Wieck, a famous teacher in Leipzig. A weakness in the fingers of his right hand, whose cause is still uncertain, ended his hopes of a career as a pianist, and by 1832 he had turned to composing.
@@ -863,9 +866,15 @@
       1834’te *Neue Zeitschrift für Musik* adlı bir müzik dergisinin kurucuları arasında yer aldı ve on yıl boyunca derginin büyük kısmını kendisi yazdı; yazılarını çoğu zaman uydurduğu iki karakterin adıyla imzaladı: ateşli Florestan ve hayalci Eusebius. 1830’lar boyunca çoğunlukla *Carnaval* ve *Çocukluktan Sahneler* (*Kinderszenen*) gibi piyano eserleri yazdı. Wieck’in, daha o yaşta ünlü bir piyanist olan kızı Clara’ya âşık oldu; babası bu evliliğe mahkemede karşı çıktı ve ikisi ancak Eylül 1840’ta evlenebildi. Schumann o yıl *Bir Şairin Aşkı* (*Dichterliebe*) döngüsü de dahil şarkı üstüne şarkı yazdı; 1841’de senfonilere yöneldi.
 
       Aile 1844’te Dresden’e, 1850’de de Schumann’ın şehrin müzik direktörü olduğu Düsseldorf’a taşındı. 1853’te yirmi yaşındaki Brahms Schumann’ları ziyaret etti; Robert onu bir yazısında dâhi diye selamladı. Kısa süre sonra ruh sağlığı çöktü. Şubat 1854’te kendini Ren Nehri’ne attı, kurtarıldı ve son iki yılını Bonn yakınlarındaki Endenich’te bir akıl hastanesinde geçirdi; 1856’da, 46 yaşında orada öldü. Clara ondan kırk yıl daha yaşadı ve uzun kariyeri boyunca onun müziğini çalmayı sürdürdü.
+    de: |-
+      Schumann wurde 1810 im sächsischen Zwickau als Sohn eines Buchhändlers und Verlegers geboren und wuchs mit einer Liebe zur Literatur auf, die seiner Liebe zur Musik nicht nachstand. In Leipzig und Heidelberg studierte er Jura, gab das Studium aber bald auf, um sich dem Klavier zu widmen und bei Friedrich Wieck, einem berühmten Leipziger Lehrer, Unterricht zu nehmen. Eine Schwäche in den Fingern seiner rechten Hand, deren Ursache bis heute ungeklärt ist, machte seine Hoffnung auf eine Laufbahn als Pianist zunichte, und 1832 hatte er sich dem Komponieren zugewandt.
+
+      1834 gründete er die Musikzeitschrift *Neue Zeitschrift für Musik* mit, und zehn Jahre lang schrieb er einen großen Teil davon selbst, oft unter den Namen zweier erfundener Figuren: des feurigen Florestan und des träumerischen Eusebius. In den 1830er-Jahren schrieb er vor allem Klaviermusik, etwa *Carnaval* und die *Kinderszenen*. Er verliebte sich in Wiecks Tochter Clara, schon damals eine gefeierte Pianistin; ihr Vater bekämpfte die Verbindung vor Gericht, und erst im September 1840 konnten die beiden heiraten. In diesem Jahr schrieb er Lied um Lied, darunter den Zyklus *Dichterliebe*, und 1841 wandte er sich der Sinfonie zu.
+
+      1844 zog die Familie nach Dresden und 1850 nach Düsseldorf, wo er Musikdirektor der Stadt wurde. 1853 besuchte der zwanzigjährige Brahms die Schumanns, und Robert feierte ihn in einem Artikel als Genie. Bald darauf brach Schumann psychisch zusammen. Im Februar 1854 stürzte er sich in den Rhein, wurde gerettet und verbrachte seine letzten zwei Jahre in einer Heilanstalt in Endenich bei Bonn, wo er 1856 mit 46 Jahren starb. Clara überlebte ihn um vierzig Jahre und spielte seine Musik während ihrer ganzen langen Laufbahn.
   portrait:
     artist: Josef Kriehuber
-    title: { en: Robert Schumann, tr: Robert Schumann }
+    title: { en: Robert Schumann, tr: Robert Schumann, de: "Robert Schumann" }
     year: "1839"
     collection: null
     image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Robert_Schumann_1839.jpg
@@ -1136,20 +1145,23 @@
   birthday_note:
     en: "Bruch sold the First Violin Concerto outright and earned nothing from its huge later success, a lasting grievance. Violinists, and listeners, have been grateful for it ever since."
     tr: "Bruch 1. Keman Konçertosu’nu tek seferlik bir ödemeyle sattı ve eserin sonraki büyük başarısından hiçbir şey kazanmadı; bu hep içinde ukde kaldı. Kemancılar da dinleyiciler de o günden beri bu konçertoya minnettar."
+    de: "Bruch verkaufte das 1. Violinkonzert gegen eine einmalige Zahlung und verdiente nichts an dessen späterem gewaltigem Erfolg; das kränkte ihn sein Leben lang. Wer Geige spielt und wer zuhört, ist für dieses Konzert seither dankbar."
   birthday_line:
     en: "Born on this day in 1838, in Cologne."
     tr: "1838’de bugün Köln’de doğdu."
+    de: "An diesem Tag im Jahr 1838 in Köln geboren."
   died: 1920
   era: romantic
   names:
     en: { name: Max Bruch, short: Bruch }
     tr: { name: Max Bruch, short: Bruch, short_genitive: Bruch’un }
-  nationality: { en: German, tr: Alman }
+    de: { name: Max Bruch, short: Bruch, short_genitive: Bruchs }
+  nationality: { en: German, tr: Alman, de: deutsch }
   facts:
-    born: { en: "6 January 1838, Cologne", tr: "6 Ocak 1838, Köln" }
-    died: { en: "2 October 1920, Berlin", tr: "2 Ekim 1920, Berlin" }
-    symphonies: { en: "Three", tr: "Üç" }
-    best_known_for: { en: "Violin Concerto No. 1, *Scottish Fantasy*, *Kol Nidrei*", tr: "1. Keman Konçertosu, *İskoç Fantezisi*, *Kol Nidrei*" }
+    born: { en: "6 January 1838, Cologne", tr: "6 Ocak 1838, Köln", de: "6. Januar 1838, Köln" }
+    died: { en: "2 October 1920, Berlin", tr: "2 Ekim 1920, Berlin", de: "2. Oktober 1920, Berlin" }
+    symphonies: { en: "Three", tr: "Üç", de: "Drei" }
+    best_known_for: { en: "Violin Concerto No. 1, *Scottish Fantasy*, *Kol Nidrei*", tr: "1. Keman Konçertosu, *İskoç Fantezisi*, *Kol Nidrei*", de: "Violinkonzert Nr. 1, *Schottische Fantasie*, *Kol Nidrei*" }
   bio:
     en: |-
       Bruch was born in Cologne in 1838. His mother, Wilhelmine, was a singer, and his father a lawyer who rose to be deputy head of the city's police. He had his early training from the composer Ferdinand Hiller, and his talent was noticed by the pianist Ignaz Moscheles. Bruch spent the first half of his career moving from post to post as a conductor and choral director: Mannheim, Koblenz, where he wrote the first version of his First Violin Concerto, Sondershausen, Berlin and Bonn.
@@ -1163,11 +1175,17 @@
       Kendi döneminde en çok *Odysseus* gibi büyük koro eserleriyle tanınıyordu. Çağdaşı Brahms gibi, Liszt'in ve Wagner'in "Yeni Müzik"ine karşı klasik geleneği savundu. 1880–1883 arasında Liverpool Filarmoni Derneği'nin şefliğini yaptı, 1881'de şarkıcı Clara Tuczek ile evlendi. 1. Keman Konçertosu'ndan sonra en tanınmış eserleri, keman ve orkestra için *İskoç Fantezisi* ile bir Yahudi ezgisine dayanan, viyolonsel ve orkestra için *Kol Nidrei*'dir. 1890'dan 1910'a kadar Berlin'de kompozisyon öğretti; Ottorino Respighi de öğrencilerinden biriydi.
 
       Üç keman konçertosu ve üç senfoni yazdı, ama 1. Keman Konçertosu öteki her şeyi gölgede bıraktı; bu da onu çileden çıkarıyordu. *Kol Nidrei* yüzünden birçok kişi onun Yahudi olduğunu sandı. Protestandı, ama Naziler döneminde müziği kısıtlandı ve Almanya'da büyük ölçüde unutuldu. Birinci Dünya Savaşı'ndan sonra yoksul düştü ve 1920'de Berlin'de öldü. Mezar taşında "Müzik Tanrı'nın dilidir" yazar.
+    de: |-
+      Bruch wurde 1838 in Köln geboren. Seine Mutter Wilhelmine war Sängerin, sein Vater ein Jurist, der es bis zum stellvertretenden Polizeipräsidenten der Stadt brachte. Seine erste Ausbildung erhielt er bei dem Komponisten Ferdinand Hiller, und der Pianist Ignaz Moscheles wurde auf sein Talent aufmerksam. In der ersten Hälfte seiner Laufbahn zog Bruch als Dirigent und Chorleiter von Stelle zu Stelle: Mannheim, Koblenz, wo er die erste Fassung seines 1. Violinkonzerts schrieb, Sondershausen, Berlin und Bonn.
+
+      Zu seiner Zeit war er vor allem für große Chorwerke bekannt, etwa *Odysseus*. Wie sein Zeitgenosse Brahms stand er für die klassische Tradition und gegen die Neudeutsche Schule um Liszt und Wagner. Von 1880 bis 1883 leitete er die Liverpool Philharmonic Society, und 1881 heiratete er die Sängerin Clara Tuczek. Neben dem 1. Violinkonzert sind seine bekanntesten Werke die *Schottische Fantasie* für Violine und Orchester und *Kol Nidrei* für Cello und Orchester, das auf einer jüdischen Melodie beruht. Von 1890 bis 1910 unterrichtete er Komposition in Berlin; Ottorino Respighi war einer seiner Schüler.
+
+      Er schrieb drei Violinkonzerte und drei Sinfonien, doch das 1. Violinkonzert stellte alles andere in den Schatten, und das erbitterte ihn. Wegen *Kol Nidrei* glaubten viele, er sei Jude. Bruch war Protestant, doch unter den Nationalsozialisten wurde seine Musik eingeschränkt und geriet in Deutschland weitgehend in Vergessenheit. Nach dem Ersten Weltkrieg war er verarmt, und 1920 starb er in Berlin. Sein Grabstein nennt die Musik die Sprache Gottes.
   portrait:
-    artist: { en: "Adolf Neumann, after a photograph", tr: "Adolf Neumann, bir fotoğraftan" }
-    title: { en: Max Bruch, tr: Max Bruch }
+    artist: { en: "Adolf Neumann, after a photograph", tr: "Adolf Neumann, bir fotoğraftan", de: "Adolf Neumann, nach einer Fotografie" }
+    title: { en: Max Bruch, tr: Max Bruch, de: "Max Bruch" }
     year: "1881"
-    collection: { en: "Wood engraving, published in Die Gartenlaube, 1881", tr: "Ağaç baskı, Die Gartenlaube dergisinde yayımlandı, 1881" }
+    collection: { en: "Wood engraving, published in Die Gartenlaube, 1881", tr: "Ağaç baskı, Die Gartenlaube dergisinde yayımlandı, 1881", de: "Holzstich, veröffentlicht in Die Gartenlaube, 1881" }
     image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Die_Gartenlaube_(1881)_b_557.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Die_Gartenlaube_(1881)_b_557.jpg
     width: 2147
@@ -1802,20 +1820,23 @@
   birthday_note:
     en: "*Siegfried Idyll* was a birthday surprise: on Christmas morning 1870 a small orchestra on the stairs at Tribschen played it to wake Cosima, Wagner’s wife. A fitting piece for a birthday."
     tr: "*Siegfried İdili* bir doğum günü sürpriziydi: 1870’in Noel sabahı Tribschen’deki evin merdivenlerine yerleşen küçük bir orkestra, Wagner’in eşi Cosima’yı bu müzikle uyandırdı. Doğum günü için yerinde bir eser."
+    de: "Das *Siegfried-Idyll* war eine Geburtstagsüberraschung: Am Weihnachtsmorgen 1870 spielte ein kleines Orchester auf der Treppe in Tribschen das Werk, um Cosima, Wagners Frau, zu wecken. Ein passendes Stück für einen Geburtstag."
   birthday_line:
     en: "Born on this day in 1813, in Leipzig."
     tr: "1813’te bugün Leipzig’de doğdu."
+    de: "An diesem Tag im Jahr 1813 in Leipzig geboren."
   died: 1883
   era: romantic
   names:
     en: { name: Richard Wagner, short: Wagner }
     tr: { name: Richard Wagner, short: Wagner, short_genitive: Wagner’in }
-  nationality: { en: German, tr: Alman }
+    de: { name: Richard Wagner, short: Wagner, short_genitive: Wagners }
+  nationality: { en: German, tr: Alman, de: deutsch }
   facts:
-    born: { en: "22 May 1813, Leipzig", tr: "22 Mayıs 1813, Leipzig" }
-    died: { en: "13 February 1883, Venice", tr: "13 Şubat 1883, Venedik" }
-    symphonies: { en: "One, written at 19", tr: "Bir; 19 yaşında yazdığı" }
-    best_known_for: { en: "*The Ring of the Nibelung*, *Tristan und Isolde*, *Parsifal*", tr: "*Nibelung Yüzüğü*, *Tristan ve Isolde*, *Parsifal*" }
+    born: { en: "22 May 1813, Leipzig", tr: "22 Mayıs 1813, Leipzig", de: "22. Mai 1813, Leipzig" }
+    died: { en: "13 February 1883, Venice", tr: "13 Şubat 1883, Venedik", de: "13. Februar 1883, Venedig" }
+    symphonies: { en: "One, written at 19", tr: "Bir; 19 yaşında yazdığı", de: "Eine, mit 19 Jahren geschrieben" }
+    best_known_for: { en: "*The Ring of the Nibelung*, *Tristan und Isolde*, *Parsifal*", tr: "*Nibelung Yüzüğü*, *Tristan ve Isolde*, *Parsifal*", de: "*Der Ring des Nibelungen*, *Tristan und Isolde*, *Parsifal*" }
   bio:
     en: |-
       Wagner was born in Leipzig in 1813 and grew up in a household that loved the theatre. Hearing Beethoven's Seventh and Ninth Symphonies as a teenager decided his future. Unlike almost every other opera composer, he wrote his own librettos. His early years were spent in small theatre posts, in Riga and in Paris, and were plagued by debts. In 1842 he moved to Dresden, where he became conductor at the Saxon court and where *The Flying Dutchman* and *Tannhäuser* were first staged.
@@ -1829,11 +1850,17 @@
       1849’da Dresden’de bastırılan bir ayaklanmaya katıldı ve hakkında tutuklama kararı çıkınca İsviçre’ye kaçtı. On iki yıl sürgünde yaşadı; müziği, şiiri ve tiyatroyu birleştirecek bir “toplam sanat eseri” üzerine denemeler yazdı ve *Nibelung Yüzüğü*’nün dört operasına başladı. Bu işe *Tristan ve Isolde*’yi (1857–59) yazmak için ara verdi. Talihi 1864’te döndü: Bavyera’nın genç kralı II. Ludwig borçlarını ödedi ve onu Münih’e getirdi; *Tristan* 1865’te orada ilk kez sahnelendi. 1870’te Liszt’in kızı Cosima ile evlendi.
 
       Wagner Bayreuth’ta kendi tiyatrosunu yaptırdı; tiyatro 1876’da ilk tam *Yüzük* ile açıldı, son operası *Parsifal* de 1882’de orada sahnelendi. 1883’te Venedik’te öldü. [[leitmotif|Leitmotif]] kullanımı ve huzursuz, kromatik armonisi sonraki yüzyılın müziğini değiştirdi. Öte yandan “Müzikte Yahudilik” (1850) ile başlayan antisemitik yazılar da yazdı; müziği sonradan Hitler tarafından sahiplenildi. Bu miras bugün hâlâ tartışılıyor.
+    de: |-
+      Wagner wurde 1813 in Leipzig geboren und wuchs in einem Haushalt auf, der das Theater liebte. Als Jugendlicher hörte er Beethovens 7. und 9. Sinfonie, und dieses Erlebnis entschied über seine Zukunft. Anders als fast alle anderen Opernkomponisten schrieb er die Texte seiner Opern selbst. Seine frühen Jahre verbrachte er auf kleinen Theaterposten, in Riga und in Paris, und Schulden plagten ihn. 1842 zog er nach Dresden; dort wurde er Kapellmeister am sächsischen Hof, und dort wurden *Der fliegende Holländer* und *Tannhäuser* uraufgeführt.
+
+      1849 beteiligte er sich in Dresden an einem gescheiterten Aufstand und floh in die Schweiz, während ein Haftbefehl gegen ihn vorlag. Zwölf Jahre lebte er im Exil. Er schrieb Aufsätze über ein „Gesamtkunstwerk“, das Musik, Dichtung und Theater vereinen sollte, und begann *Der Ring des Nibelungen*, einen Zyklus aus vier Opern. Für *Tristan und Isolde* (1857–1859) unterbrach er diese Arbeit. 1864 wendete sich das Blatt: Der junge König Ludwig II. von Bayern bezahlte seine Schulden und holte ihn nach München, wo *Tristan* 1865 uraufgeführt wurde. 1870 heiratete er Cosima, die Tochter Liszts.
+
+      In Bayreuth ließ Wagner sich ein eigenes Theater bauen, das 1876 mit dem ersten vollständigen *Ring* eröffnet wurde; dort folgte 1882 auch seine letzte Oper, *Parsifal*. Er starb 1883 in Venedig. Sein Einsatz des [[leitmotif|Leitmotivs]] und seine unruhige, chromatische Harmonik veränderten die Musik des folgenden Jahrhunderts. Er schrieb auch antisemitische Aufsätze, als ersten „Das Judenthum in der Musik“ (1850), und Hitler machte sich seine Musik später zu eigen; über dieses Erbe wird bis heute gestritten.
   portrait:
     artist: Pierre-Auguste Renoir
-    title: { en: Richard Wagner, tr: Richard Wagner }
+    title: { en: Richard Wagner, tr: Richard Wagner, de: "Richard Wagner" }
     year: "1882"
-    collection: { en: "Musée d'Orsay, Paris", tr: "Musée d'Orsay, Paris" }
+    collection: { en: "Musée d'Orsay, Paris", tr: "Musée d'Orsay, Paris", de: "Musée d’Orsay, Paris" }
     image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Pierre-Auguste_Renoir_114.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Pierre-Auguste_Renoir_114.jpg
     width: 2024
@@ -1955,20 +1982,23 @@
   birthday_note:
     en: "In 1914, the year of *The Lark Ascending*, Vaughan Williams was at Margate and later told how a Boy Scout made a citizen’s arrest, taking the jottings in a notebook for maps for the enemy."
     tr: "Vaughan Williams, *Yükselen Tarlakuşu*’nu yazdığı 1914 yılında Margate’teydi. Sonradan anlattığına göre bir izci, defterdeki notları düşmana gidecek haritalar sanıp besteciyi “tutuklamıştı”."
+    de: "1914, im Jahr von *The Lark Ascending*, war Vaughan Williams in Margate. Später erzählte er, wie ihn dort ein Pfadfinder auf eigene Faust festnahm, weil er die Notizen im Heft des Komponisten für Karten für den Feind hielt."
   birthday_line:
     en: "Born on this day in 1872, in Down Ampney."
     tr: "1872’de bugün Down Ampney’de doğdu."
+    de: "An diesem Tag im Jahr 1872 in Down Ampney geboren."
   died: 1958
   era: modern
   names:
     en: { name: Ralph Vaughan Williams, short: Vaughan Williams }
     tr: { name: Ralph Vaughan Williams, short: Vaughan Williams, short_genitive: Vaughan Williams’ın }
-  nationality: { en: English, tr: İngiliz }
+    de: { name: Ralph Vaughan Williams, short: Vaughan Williams, short_genitive: Vaughan Williams’ }
+  nationality: { en: English, tr: İngiliz, de: englisch }
   facts:
-    born: { en: "12 October 1872, Down Ampney, Gloucestershire", tr: "12 Ekim 1872, Down Ampney, Gloucestershire" }
-    died: { en: "26 August 1958, London", tr: "26 Ağustos 1958, Londra" }
-    symphonies: { en: "Nine", tr: "Dokuz" }
-    best_known_for: { en: "*The Lark Ascending*, *Fantasia on a Theme by Thomas Tallis*, nine symphonies", tr: "*Yükselen Tarlakuşu*, *Thomas Tallis’in Bir Teması Üzerine Fantezi*, dokuz senfoni" }
+    born: { en: "12 October 1872, Down Ampney, Gloucestershire", tr: "12 Ekim 1872, Down Ampney, Gloucestershire", de: "12. Oktober 1872, Down Ampney, Gloucestershire" }
+    died: { en: "26 August 1958, London", tr: "26 Ağustos 1958, Londra", de: "26. August 1958, London" }
+    symphonies: { en: "Nine", tr: "Dokuz", de: "Neun" }
+    best_known_for: { en: "*The Lark Ascending*, *Fantasia on a Theme by Thomas Tallis*, nine symphonies", tr: "*Yükselen Tarlakuşu*, *Thomas Tallis’in Bir Teması Üzerine Fantezi*, dokuz senfoni", de: "*The Lark Ascending*, *Fantasie über ein Thema von Thomas Tallis*, neun Sinfonien" }
   bio:
     en: |-
       Vaughan Williams was born in 1872 at Down Ampney in Gloucestershire, where his father was the vicar. His father died when he was two, and the family moved to his mother's family home in Surrey; she was a great-granddaughter of the potter Josiah Wedgwood and a niece of Charles Darwin. He began piano lessons at five but much preferred the violin. He studied at the Royal College of Music with Hubert Parry and at Cambridge, and was a late developer: he found his own voice only in his late thirties.
@@ -1982,9 +2012,15 @@
       1903’ten itibaren İngiliz kırsalını dolaşıp köylerdeki halk şarkıcılarından türküler derledi; bu şarkıların eski modları, Tudor dönemi kilise müziğine duyduğu sevgiyle birlikte, müziğini ömrünün sonuna dek biçimlendirdi. 1907–08 kışında Paris’te üç ay Maurice Ravel ile çalıştı; Ravel onun için “benim müziğimi yazmayan tek öğrencim” dedi. 1910’daki iki ilk seslendirme adını duyurdu: Gloucester Katedrali’nde *Thomas Tallis’in Bir Teması Üzerine Fantezi* ve Leeds’te *Deniz Senfonisi*.
 
       1914’te savaş çıkınca 42 yaşına girmek üzereyken gönüllü oldu; Fransa’da ve Yunanistan’da sedyeci, sonra da topçu subayı olarak görev yaptı; top sesleri işitmesine zarar verdi. Ardından Kraliyet Müzik Koleji’nde ders verdi ve neredeyse yarım yüzyıla yayılan dokuz senfoni yazdı; sonuncusu ölümünden dört ay önce ilk kez seslendirildi. İlk eşi Adeline’in ölümünden sonra, 1953’te şair Ursula Wood ile evlendi. 26 Ağustos 1958’de, 85 yaşında Londra’da öldü; külleri Westminster Abbey’de, Henry Purcell’in yakınında yatıyor.
+    de: |-
+      Vaughan Williams wurde 1872 in Down Ampney in Gloucestershire geboren, wo sein Vater Pfarrer war. Der Vater starb, als der Sohn zwei Jahre alt war, und die Familie zog in das Elternhaus der Mutter in Surrey. Die Mutter war eine Urenkelin des Töpfers Josiah Wedgwood und eine Nichte von Charles Darwin. Mit fünf Jahren bekam Ralph Klavierunterricht, doch die Violine war ihm viel lieber. Er studierte am Royal College of Music bei Hubert Parry und in Cambridge und entwickelte sich spät: Seine eigene Stimme fand er erst mit Ende dreißig.
+
+      Ab 1903 zog er durch das ländliche England und sammelte Volkslieder bei Sängerinnen und Sängern in den Dörfern. Die alten Kirchentonarten dieser Lieder prägten seine Musik für den Rest seines Lebens, zusammen mit seiner Liebe zur Kirchenmusik der Tudorzeit. Im Winter 1907–1908 studierte er drei Monate in Paris bei Maurice Ravel, der über ihn sagte, er sei „mein einziger Schüler, der nicht meine Musik schreibt“. Zwei Uraufführungen im Jahr 1910 machten ihn bekannt: die *Fantasie über ein Thema von Thomas Tallis* in der Kathedrale von Gloucester und *A Sea Symphony* in Leeds.
+
+      Als 1914 der Krieg ausbrach, meldete er sich mit fast 42 Jahren freiwillig und diente als Krankenträger in Frankreich und Griechenland und später als Artillerieoffizier; der Geschützlärm schädigte sein Gehör. Danach unterrichtete er am Royal College of Music und schrieb in fast einem halben Jahrhundert neun Sinfonien; die letzte wurde vier Monate vor seinem Tod uraufgeführt. Nach dem Tod seiner ersten Frau Adeline heiratete er 1953 die Dichterin Ursula Wood. Er starb am 26. August 1958 im Alter von 85 Jahren in London; seine Asche ruht in der Westminster Abbey, nahe bei Henry Purcell.
   portrait:
-    artist: { en: William G. Whittaker, tr: William G. Whittaker }
-    title: { en: Vaughan Williams (right) with Gustav Holst in the Malvern Hills, tr: Malvern Tepeleri’nde Gustav Holst ile Vaughan Williams (sağda) }
+    artist: { en: William G. Whittaker, tr: William G. Whittaker, de: "William G. Whittaker" }
+    title: { en: Vaughan Williams (right) with Gustav Holst in the Malvern Hills, tr: Malvern Tepeleri’nde Gustav Holst ile Vaughan Williams (sağda), de: "Vaughan Williams (rechts) mit Gustav Holst in den Malvern Hills" }
     year: "1921"
     collection: null
     # Master in the originals cache is CROPPED to the photograph (the scan shows the mount): vaughan-williams.source.jpg cropped to 1010 × 1660 at offset 140,140. Do not pass --refresh for this id.
@@ -2350,20 +2386,23 @@
   birthday_note:
     en: "Mussorgsky finished the first *Night on Bald Mountain* on St John’s Eve 1867, the very night of the witches’ sabbath it depicts. The version we usually hear is Rimsky-Korsakov’s, made after Mussorgsky died."
     tr: "Musorgski *Kel Dağda Bir Gece*’nin ilk versiyonunu 1867’de Aziz Yahya arifesinde, yani anlattığı cadılar şabatının gecesinde bitirdi. Bugün genellikle duyduğumuz ise Rimski-Korsakov’un, bestecinin ölümünden sonra hazırladığı versiyon."
+    de: "Mussorgski vollendete die erste Fassung von *Eine Nacht auf dem kahlen Berge* am Johannisabend 1867, in genau der Nacht des Hexensabbats, den das Stück schildert. Die Fassung, die man gewöhnlich hört, stammt von Rimski-Korsakow, der sie nach Mussorgskis Tod einrichtete."
   birthday_line:
     en: "Born on this day in 1839, in Karevo."
     tr: "1839’da bugün Karevo’da doğdu."
+    de: "An diesem Tag im Jahr 1839 in Karewo geboren."
   died: 1881
   era: romantic
   names:
     en: { name: Modest Mussorgsky, short: Mussorgsky }
     tr: { name: Modest Musorgski, short: Musorgski, short_genitive: Musorgski’nin }
-  nationality: { en: Russian, tr: Rus }
+    de: { name: Modest Mussorgski, short: Mussorgski, short_genitive: Mussorgskis }
+  nationality: { en: Russian, tr: Rus, de: russisch }
   facts:
-    born: { en: "21 March 1839, Karevo, Pskov Governorate", tr: "21 Mart 1839, Karevo, Pskov Guberniyası" }
-    died: { en: "28 March 1881, St Petersburg", tr: "28 Mart 1881, St. Petersburg" }
-    symphonies: { en: "None", tr: "Yok" }
-    best_known_for: { en: "*Boris Godunov*, *Pictures at an Exhibition*, *Night on Bald Mountain*", tr: "*Boris Godunov*, *Bir Sergiden Tablolar*, *Kel Dağda Bir Gece*" }
+    born: { en: "21 March 1839, Karevo, Pskov Governorate", tr: "21 Mart 1839, Karevo, Pskov Guberniyası", de: "21. März 1839, Karewo, Gouvernement Pskow" }
+    died: { en: "28 March 1881, St Petersburg", tr: "28 Mart 1881, St. Petersburg", de: "28. März 1881, Sankt Petersburg" }
+    symphonies: { en: "None", tr: "Yok", de: "Keine" }
+    best_known_for: { en: "*Boris Godunov*, *Pictures at an Exhibition*, *Night on Bald Mountain*", tr: "*Boris Godunov*, *Bir Sergiden Tablolar*, *Kel Dağda Bir Gece*", de: "*Boris Godunow*, *Bilder einer Ausstellung*, *Eine Nacht auf dem kahlen Berge*" }
   bio:
     en: |-
       Mussorgsky was born in 1839 at Karevo, a country estate in the Pskov region of western Russia, into a wealthy family of landowning nobles. His mother gave him his first piano lessons when he was six. At ten he was sent to school in St Petersburg, and at thirteen he entered the Cadet School of the Guards, the usual path for a boy of his class. In 1856 he became an officer in the Preobrazhensky Regiment. That winter he met the composer Alexander Dargomyzhsky, and soon afterwards Mily Balakirev, who taught him musical form. In 1858 he resigned his commission to devote himself to music.
@@ -2377,11 +2416,17 @@
       1861'de serfliğin kaldırılması ailesine mülkünün yarısına mal oldu; Musorgski hayatının büyük kısmında geçimini alt kademede bir devlet memuru olarak sağladı, beste yapmaya ise geriye kalan zamanda vakit buldu. Rus gibi duyulan bir müzik isteyen ve sonradan "Beşler" diye anılacak olan Balakirev çevresine katıldı. Sesli müziğinin Rusça konuşmanın doğal ritimlerini izlemesini istiyordu ve *Boris Godunov* operası tam da bunu yaptı. Mariinski Tiyatrosu operanın ilk biçimini 1871'de geri çevirdi; düzeltilmiş biçim Şubat 1874'te sahneye çıktı. Aynı yıl, mimar ve ressam dostu Viktor Hartmann'ın anısına piyano için *Bir Sergiden Tablolar*'ı yazdı.
 
       1860'larda başlayan ağır içki alışkanlığı sağlığını ve çalışmasını yıprattı. *Hovanşçina* ve *Soroçintsi Panayırı* operalarını yarım bıraktı. Mart 1881'de, ölümünden birkaç gün önce, İlya Repin onun portresini St. Petersburg'daki bir askeri hastanede yaptı. 42. doğum gününden bir hafta sonra öldü. Dostu Nikolay Rimski-Korsakov müziğinin büyük bölümünü tamamladı ve düzenledi, pürüzlü armonilerini yumuşattı; dünya onu önce çoğunlukla bu biçimlerle tanıdı. Ravel'in 1922 tarihli orkestrasyonu *Bir Sergiden Tablolar*'ı konser salonlarında ünlü yaptı.
+    de: |-
+      Mussorgski wurde 1839 in Karewo geboren, einem Landgut im Gebiet Pskow im Westen Russlands, in einer wohlhabenden Familie adliger Grundbesitzer. Den ersten Klavierunterricht gab ihm seine Mutter, als er sechs war. Mit zehn wurde er auf eine Schule in Sankt Petersburg geschickt, und mit dreizehn trat er in die Kadettenschule der Garde ein, wie es für einen Jungen seines Standes üblich war. 1856 wurde er Offizier im Preobraschenski-Regiment. In jenem Winter lernte er den Komponisten Alexander Dargomyschski kennen und bald darauf Mili Balakirew, der ihn in musikalischer Form unterrichtete. 1858 nahm er seinen Abschied, um sich ganz der Musik zu widmen.
+
+      Die Aufhebung der Leibeigenschaft 1861 kostete seine Familie die Hälfte ihres Besitzes, und die meiste Zeit seines Lebens verdiente Mussorgski sein Geld als kleiner Beamter; komponieren konnte er nur in der Zeit, die ihm blieb. Er gehörte zum Kreis um Balakirew, der später als „Gruppe der Fünf“ bekannt wurde und eine Musik wollte, die russisch klang. Seine Vokalmusik sollte den natürlichen Rhythmen der russischen Sprache folgen, und genau das tat seine Oper *Boris Godunow*. Das Mariinski-Theater lehnte die erste Fassung 1871 ab; eine überarbeitete Fassung kam im Februar 1874 auf die Bühne. Im selben Jahr schrieb er *Bilder einer Ausstellung* für Klavier, zum Andenken an seinen Freund Viktor Hartmann, einen Architekten und Maler.
+
+      Schwerer Alkoholkonsum, der ihm schon in den 1860er-Jahren zu schaffen machte, schadete seiner Gesundheit und seiner Arbeit. Die Opern *Chowanschtschina* und *Der Jahrmarkt von Sorotschinzy* ließ er unvollendet. Im März 1881, wenige Tage vor seinem Tod, porträtierte ihn Ilja Repin in einem Sankt Petersburger Militärkrankenhaus. Mussorgski starb eine Woche nach seinem 42. Geburtstag. Sein Freund Nikolai Rimski-Korsakow vollendete und bearbeitete einen großen Teil seiner Musik und glättete ihre rauen Harmonien, und meist in diesen Fassungen lernte die Welt ihn zuerst kennen. Ravels Orchestrierung der *Bilder einer Ausstellung* (1922) machte die Suite im Konzertsaal berühmt.
   portrait:
-    artist: { en: Ilya Repin, tr: İlya Repin }
-    title: { en: Portrait of the Composer Modest Mussorgsky, tr: Besteci Modest Musorgski'nin Portresi }
+    artist: { en: Ilya Repin, tr: İlya Repin, de: "Ilja Repin" }
+    title: { en: Portrait of the Composer Modest Mussorgsky, tr: Besteci Modest Musorgski'nin Portresi, de: "Bildnis des Komponisten Modest Mussorgski" }
     year: "1881"
-    collection: { en: "State Tretyakov Gallery, Moscow", tr: "Devlet Tretyakov Galerisi, Moskova" }
+    collection: { en: "State Tretyakov Gallery, Moscow", tr: "Devlet Tretyakov Galerisi, Moskova", de: "Staatliche Tretjakow-Galerie, Moskau" }
     image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Ilya_Repin_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B0_%D0%9C.%D0%9F.%D0%9C%D1%83%D1%81%D0%BE%D1%80%D0%B3%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Ilya_Repin_-_%D0%9F%D0%BE%D1%80%D1%82%D1%80%D0%B5%D1%82_%D0%BA%D0%BE%D0%BC%D0%BF%D0%BE%D0%B7%D0%B8%D1%82%D0%BE%D1%80%D0%B0_%D0%9C.%D0%9F.%D0%9C%D1%83%D1%81%D0%BE%D1%80%D0%B3%D1%81%D0%BA%D0%BE%D0%B3%D0%BE_-_Google_Art_Project.jpg
     width: 3205
@@ -2456,20 +2501,23 @@
   birthday_note:
     en: "In *Pines of Rome* Respighi asks for a gramophone record of a real nightingale, singing in the moonlit pines: one of the first uses of recorded sound in a concert work."
     tr: "Respighi *Roma’nın Çamları*’nda gerçek bir bülbülün plak kaydını ister; bülbül ay ışığındaki çamlarda öter. Bu, konser müziğinde kayıtlı sesin ilk kullanımlarından biridir."
+    de: "In *Pinien von Rom* verlangt Respighi die Schallplatte einer echten Nachtigall, die in den mondbeschienenen Pinien singt: einer der ersten Einsätze aufgezeichneten Klangs in einem Konzertwerk."
   birthday_line:
     en: "Born on this day in 1879, in Bologna."
     tr: "1879’da bugün Bologna’da doğdu."
+    de: "An diesem Tag im Jahr 1879 in Bologna geboren."
   died: 1936
   era: modern
   names:
     en: { name: Ottorino Respighi, short: Respighi }
     tr: { name: Ottorino Respighi, short: Respighi, short_genitive: Respighi’nin }
-  nationality: { en: Italian, tr: İtalyan }
+    de: { name: Ottorino Respighi, short: Respighi, short_genitive: Respighis }
+  nationality: { en: Italian, tr: İtalyan, de: italienisch }
   facts:
-    born: { en: "9 July 1879, Bologna", tr: "9 Temmuz 1879, Bologna" }
-    died: { en: "18 April 1936, Rome", tr: "18 Nisan 1936, Roma" }
-    symphonies: { en: "One, the *Sinfonia drammatica* (1914)", tr: "Bir: *Sinfonia drammatica* (1914)" }
-    best_known_for: { en: "*Fountains of Rome*, *Pines of Rome*, *Roman Festivals*, *Ancient Airs and Dances*", tr: "*Roma'nın Çeşmeleri*, *Roma'nın Çamları*, *Roma Şenlikleri*, *Eski Havalar ve Danslar*" }
+    born: { en: "9 July 1879, Bologna", tr: "9 Temmuz 1879, Bologna", de: "9. Juli 1879, Bologna" }
+    died: { en: "18 April 1936, Rome", tr: "18 Nisan 1936, Roma", de: "18. April 1936, Rom" }
+    symphonies: { en: "One, the *Sinfonia drammatica* (1914)", tr: "Bir: *Sinfonia drammatica* (1914)", de: "Eine, die *Sinfonia drammatica* (1914)" }
+    best_known_for: { en: "*Fountains of Rome*, *Pines of Rome*, *Roman Festivals*, *Ancient Airs and Dances*", tr: "*Roma'nın Çeşmeleri*, *Roma'nın Çamları*, *Roma Şenlikleri*, *Eski Havalar ve Danslar*", de: "*Brunnen von Rom*, *Pinien von Rom*, *Römische Feste*, *Alte Tänze und Weisen*" }
   bio:
     en: |-
       Respighi was born in Bologna in 1879. His father, a post-office worker, was a fine pianist who taught music, and gave the boy his first lessons on the piano and the violin. At twelve he entered the Liceo Musicale of Bologna, where he studied violin, viola and composition; he took his violin diploma in 1899. The following winter he went to St Petersburg as principal viola of the Imperial opera orchestra, and there he took lessons in orchestration from Rimsky-Korsakov, whose brilliant use of the orchestra shaped his own. When he finished his composition studies in 1901, his teacher Giuseppe Martucci said: "Respighi is not a pupil, Respighi is a master." He was a voracious reader and came to read literature in eleven languages.
@@ -2483,12 +2531,18 @@
       Sonraki on yıl boyunca geçimini çoğunlukla Bologna'da kemancı ve viyolacı olarak sağladı; bir yandan şarkılar ve operalar besteledi, bir yandan da ömür boyu tutkusu olacak unutulmuş 17. ve 18. yüzyıl İtalyan müziğini düzenledi. 1913'te Liceo Musicale di Santa Cecilia'da kompozisyon profesörü olarak Roma'ya taşındı. Öğrencilerinden biri şarkıcı Elsa Olivieri-Sangiacomo'ydu; 1919'da evlendiler. Elsa onun en yakın yol arkadaşı, ölümünden sonra da müziğinin bekçisi oldu. *Roma'nın Çeşmeleri* 1917'deki ilk seslendirilişinde soğuk karşılandı; ama 1918'de Toscanini eseri Milano'da yönetti ve Respighi'yi ünlü yaptı. Ardından eski lavta parçalarından serbestçe düzenlediği *Eski Havalar ve Danslar* süitleri ve Diaghilev'in Rus Baleleri için Rossini'nin piyano parçalarından yaptığı *La Boutique fantasque* balesi geldi.
 
       1923'te Conservatorio di Santa Cecilia'nın ilk müdürü oldu; ama yazışmalardan ve evrak işlerinden hoşlanmadı, 1926'da istifa etti, kompozisyon derslerini ise 1935'e kadar sürdürdü. *Roma'nın Çamları* (1924) ve *Roma Şenlikleri* (1928) Roma üçlemesini tamamladı; 1925'ten itibaren Amerika Birleşik Devletleri'nde ve Güney Amerika'da kendi eserlerini şef ve piyanist olarak seslendirdiği turnelere çıktı. Mussolini rejimine temkinli bir mesafede durdu; rejim yine de onu onurlandırdı ve müziğini kullandı. 1935'in sonunda, *Lucrezia* operası üzerinde çalışırken o dönemde tedavisi olmayan bir kalp enfeksiyonuna yakalandı ve 18 Nisan 1936'da, 56 yaşında Roma'da öldü. Elsa ondan neredeyse altmış yıl fazla yaşadı.
+    de: |-
+      Respighi wurde 1879 in Bologna geboren. Sein Vater, ein Postbeamter, war ein ausgezeichneter Pianist, der Musikunterricht gab, und erteilte dem Jungen die ersten Stunden auf Klavier und Violine. Mit zwölf trat er in das Liceo Musicale in Bologna ein, wo er Violine, Bratsche und Komposition studierte; 1899 legte er sein Violindiplom ab. Im folgenden Winter ging er als Solobratscher des kaiserlichen Opernorchesters nach Sankt Petersburg und nahm dort Unterricht in Orchestrierung bei Rimski-Korsakow, dessen glänzender Umgang mit dem Orchester seinen eigenen Stil prägte. Als er 1901 sein Kompositionsstudium abschloss, sagte sein Lehrer Giuseppe Martucci: „Respighi ist kein Schüler, Respighi ist ein Meister.“ Er war ein unersättlicher Leser und las mit der Zeit Literatur in elf Sprachen.
+
+      Im folgenden Jahrzehnt verdiente er seinen Lebensunterhalt vor allem als Geiger und Bratscher in Bologna; daneben komponierte er Lieder und Opern und bearbeitete vergessene italienische Musik des 17. und 18. Jahrhunderts, eine Leidenschaft, die ihn sein Leben lang begleitete. 1913 ging er als Professor für Komposition am Liceo Musicale di Santa Cecilia nach Rom. Zu seinen Schülerinnen gehörte die Sängerin Elsa Olivieri-Sangiacomo; 1919 heirateten die beiden, und Elsa wurde seine engste Gefährtin und nach seinem Tod die Hüterin seiner Musik. *Brunnen von Rom* wurde bei der Uraufführung 1917 kühl aufgenommen, doch 1918 dirigierte Toscanini das Werk in Mailand, und es machte Respighi berühmt. Es folgten die Suiten *Alte Tänze und Weisen*, freie Bearbeitungen alter Lautenstücke, und das Ballett *La Boutique fantasque* nach Klavierstücken von Rossini, für Djagilews Ballets Russes.
+
+      1923 wurde er der erste Direktor des Conservatorio di Santa Cecilia, doch die Verwaltungsarbeit lag ihm nicht, und 1926 trat er zurück; Komposition unterrichtete er weiter bis 1935. *Pinien von Rom* (1924) und *Römische Feste* (1928) vollendeten seine römische Trilogie, und ab 1925 reiste er als Dirigent und Pianist seiner eigenen Werke durch die Vereinigten Staaten und Südamerika. Zum Regime Mussolinis hielt er vorsichtig Abstand; das Regime ehrte ihn dennoch und nutzte seine Musik. Ende 1935, während der Arbeit an der Oper *Lucrezia*, erkrankte er an einer Infektion des Herzens, die damals nicht heilbar war, und am 18. April 1936 starb er in Rom, mit 56 Jahren. Elsa überlebte ihn um fast sechzig Jahre.
   # Photograph published 1927 in Germany (front matter of the vocal score of La campana sommersa, Bote & Bock);
   # photographer Marie Böhm of the Berlin studio Becker & Maass, died 1953: PD in the EU/Turkey since 2024
   # (life + 70) and in the US since 2023 (95 years from publication). See content/research/composers-sources.md.
   portrait:
-    artist: { en: Becker & Maass (Marie Böhm), tr: Becker & Maass (Marie Böhm) }
-    title: { en: Ottorino Respighi, tr: Ottorino Respighi }
+    artist: { en: Becker & Maass (Marie Böhm), tr: Becker & Maass (Marie Böhm), de: "Becker & Maass (Marie Böhm)" }
+    title: { en: Ottorino Respighi, tr: Ottorino Respighi, de: "Ottorino Respighi" }
     year: "1927"
     collection: null
     image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Ottorino_Respighi,_1927_(cropped).jpg
@@ -2810,20 +2864,23 @@
   birthday_note:
     en: "Dukas was so hard on his own music that he destroyed many of his manuscripts. *The Sorcerer’s Apprentice* survived, and became so popular that it came to irritate him."
     tr: "Dukas kendi müziğine o kadar acımasızdı ki birçok el yazmasını yok etti. *Büyücünün Çırağı* kurtuldu ve öyle sevildi ki zamanla onu sinirlendirmeye başladı."
+    de: "Dukas ging so streng mit seiner eigenen Musik ins Gericht, dass er viele seiner Manuskripte vernichtete. *Der Zauberlehrling* blieb erhalten und wurde so beliebt, dass der Erfolg des Stücks seinen Komponisten mit der Zeit ärgerte."
   birthday_line:
     en: "Born on this day in 1865, in Paris."
     tr: "1865’te bugün Paris’te doğdu."
+    de: "An diesem Tag im Jahr 1865 in Paris geboren."
   died: 1935
   era: late_romantic
   names:
     en: { name: Paul Dukas, short: Dukas }
     tr: { name: Paul Dukas, short: Dukas, short_genitive: Dukas’ın }
-  nationality: { en: French, tr: Fransız }
+    de: { name: Paul Dukas, short: Dukas, short_genitive: Dukas’ }
+  nationality: { en: French, tr: Fransız, de: französisch }
   facts:
-    born: { en: "1 October 1865, Paris", tr: "1 Ekim 1865, Paris" }
-    died: { en: "17 May 1935, Paris", tr: "17 Mayıs 1935, Paris" }
-    symphonies: { en: "One, in C major", tr: "Bir, Do majör" }
-    best_known_for: { en: "*The Sorcerer’s Apprentice*, *Ariane et Barbe-bleue*, *La Péri*", tr: "*Büyücünün Çırağı*, *Ariane et Barbe-bleue*, *La Péri*" }
+    born: { en: "1 October 1865, Paris", tr: "1 Ekim 1865, Paris", de: "1. Oktober 1865, Paris" }
+    died: { en: "17 May 1935, Paris", tr: "17 Mayıs 1935, Paris", de: "17. Mai 1935, Paris" }
+    symphonies: { en: "One, in C major", tr: "Bir, Do majör", de: "Eine, C-Dur" }
+    best_known_for: { en: "*The Sorcerer’s Apprentice*, *Ariane et Barbe-bleue*, *La Péri*", tr: "*Büyücünün Çırağı*, *Ariane et Barbe-bleue*, *La Péri*", de: "*Der Zauberlehrling*, *Ariane et Barbe-bleue*, *La Péri*" }
   bio:
     en: |-
       Dukas was born in Paris in 1865 into a Jewish family. His father was a banker; his mother, a pianist, died when he was five. He entered the Paris Conservatoire at the end of 1881 and studied composition with Ernest Guiraud; Claude Debussy, a fellow student, became a close friend. In 1888 he came second in the Prix de Rome with his cantata *Velléda*, and the next year he left the Conservatoire.
@@ -2837,13 +2894,19 @@
       1892’den itibaren müzik eleştirmeni olarak ün kazandı; en az beş Fransız dergisine düzenli yazdı ve Camille Saint-Saëns ile birlikte Rameau’nun eserlerinin yeni bir basımı üzerinde çalıştı. Kendi eserleri ağır ağır geldi: *Polyeucte* uvertürü (1891), Do majör Senfoni (1895–96) ve 1897’de, Goethe’nin bir baladına dayanan [[scherzo|scherzo]] *Büyücünün Çırağı*. Bu eser öyle sevildi ki yazdığı her şeyi gölgede bıraktı; bu da onu sinirlendirdi. Maurice Maeterlinck’in metni üzerine yazdığı *Ariane et Barbe-bleue* operası 1907’de Opéra-Comique’te sahnelendi, *La Péri* balesi de 1912’de geldi.
 
       *La Péri* son büyük eseri oldu. Dukas kendine karşı son derece acımasızdı ve bestelerinin birçoğunu yok etti; 1912’den sonra yalnızca birkaç kısa parça tamamladı, aralarında 1920’de Debussy’ye yazdığı bir saygı duruşu da vardı. Bunun yerine etkili bir öğretmen oldu: 1927’den itibaren Konservatuvar’da ve École Normale de Musique’te kompozisyon okuttu; öğrencileri arasında Olivier Messiaen, Maurice Duruflé ve Joaquín Rodrigo vardı. 1934’te Académie des Beaux-Arts’a seçildi ve 17 Mayıs 1935’te, 69 yaşında Paris’te öldü.
+    de: |-
+      Dukas wurde 1865 in Paris geboren, in eine jüdische Familie. Sein Vater war Bankier; seine Mutter, eine Pianistin, starb, als er fünf war. Ende 1881 trat er in das Pariser Conservatoire ein und studierte Komposition bei Ernest Guiraud; Claude Debussy, ein Studienkollege, wurde ein enger Freund. 1888 errang er mit seiner Kantate *Velléda* den zweiten Platz beim Prix de Rome, und im Jahr darauf verließ er das Conservatoire.
+
+      Ab 1892 machte er sich als Musikkritiker einen Namen; er schrieb regelmäßig für mindestens fünf französische Zeitschriften und arbeitete mit Camille Saint-Saëns an einer neuen Ausgabe der Werke Rameaus. Seine eigenen Werke entstanden langsam: die Ouvertüre *Polyeucte* (1891), eine Sinfonie C-Dur (1895–1896) und 1897 das [[scherzo|Scherzo]] *Der Zauberlehrling* nach einer Ballade von Goethe. Das Stück wurde so beliebt, dass es alles andere, was er schrieb, in den Schatten stellte, und das ärgerte ihn. Seine Oper *Ariane et Barbe-bleue* nach einem Text von Maurice Maeterlinck kam 1907 an der Opéra-Comique auf die Bühne, 1912 folgte das Ballett *La Péri*.
+
+      *La Péri* war sein letztes großes Werk. Dukas war äußerst selbstkritisch und vernichtete viele seiner Kompositionen; nach 1912 vollendete er nur noch wenige kurze Stücke, darunter 1920 eine Hommage an Debussy. Stattdessen wurde er ein einflussreicher Lehrer: Ab 1927 unterrichtete er Komposition am Conservatoire und an der École Normale de Musique, und zu seinen Schülern gehörten Olivier Messiaen, Maurice Duruflé und Joaquín Rodrigo. 1934 wurde er in die Académie des Beaux-Arts gewählt; er starb am 17. Mai 1935 in Paris, mit 69 Jahren.
   portrait:
-    artist: { en: Unknown photographer, tr: Fotoğrafçısı bilinmiyor }
-    title: { en: Paul Dukas, tr: Paul Dukas }
+    artist: { en: Unknown photographer, tr: Fotoğrafçısı bilinmiyor, de: "Fotograf unbekannt" }
+    title: { en: Paul Dukas, tr: Paul Dukas, de: "Paul Dukas" }
     # Undated in the BnF record (white hair and beard: probably 1920s, not confirmed). Dated alternative:
     # File:Paul_Dukas_-_btv1b8417391c.jpg (1934, Dukas in a beret, outdoors; 2952 × 3920, also PD-France).
     year: null
-    collection: { en: "Bibliothèque nationale de France, Paris", tr: "Bibliothèque nationale de France, Paris" }
+    collection: { en: "Bibliothèque nationale de France, Paris", tr: "Bibliothèque nationale de France, Paris", de: "Bibliothèque nationale de France, Paris" }
     image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Paul_Dukas_-_btv1b8417379x.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Paul_Dukas_-_btv1b8417379x.jpg
     width: 2176
