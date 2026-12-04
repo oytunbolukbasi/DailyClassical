@@ -4,6 +4,7 @@ import { sql } from "../db/client.js";
 import { optionalUserId } from "../lib/auth.js";
 import { hashResetToken } from "../lib/reset-token.js";
 import { enforceRateLimit } from "../lib/rate-limit.js";
+import { isTestInstall } from "../lib/test-device.js";
 import { localizedImage, messageLanguage } from "../lib/push-sender.js";
 
 /**
@@ -116,11 +117,6 @@ push.get("/messages", async (c) => {
   c.header("Cache-Control", "no-store");
   return c.json({ messages });
 });
-
-async function isTestInstall(installId: string): Promise<boolean> {
-  const [row] = await sql`select 1 from push_test_devices where verified_at is not null and install_id = ${installId} limit 1`;
-  return !!row;
-}
 
 /**
  * POST /v1/push/test-device: the app opened an invite link (dailyclassical://test-device/<invite>).

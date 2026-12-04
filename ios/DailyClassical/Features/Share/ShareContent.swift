@@ -75,8 +75,7 @@ struct ShareCard {
         }
         kind = subject == .piece ? .piece : .moment
         composer = piece.composer.name
-        // "E-flat", "C-sharp": a word joiner after the hyphen keeps the key on one line.
-        title = piece.title.replacingOccurrences(of: #"(?<=\p{L})-(?=\p{L})"#, with: "-\u{2060}", options: .regularExpression)
+        title = piece.title.keepingKeysTogether
         hook = piece.hook
         caption = piece.painting.map { Caption(artist: $0.artist, title: $0.title, year: $0.yearLabel) }
         imageURL = piece.painting?.imageUrl

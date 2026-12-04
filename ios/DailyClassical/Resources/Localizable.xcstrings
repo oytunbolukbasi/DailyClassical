@@ -4675,6 +4675,29 @@
         }
       }
     },
+    "form.wind-concerto": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wind concertos"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nefesli çalgı konçertoları"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bläserkonzerte"
+          }
+        }
+      }
+    },
     "glossary.index.accessibilityLabel": {
       "extractionState": "manual",
       "localizations": {
@@ -7724,7 +7747,7 @@
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Werke, Komponisten, Begriffe"
+            "value": "Werk, Komponist, Begriff"
           }
         }
       }

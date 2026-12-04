@@ -4,7 +4,7 @@ import SwiftUI
 /// App Store screenshots (project-knowledge/project_information.md §7): launch arguments that put the app on one screen,
 /// so every language is shot on the same frame without driving the simulator by hand.
 ///
-///     -shotTab library              Library tab
+///     -shotTab library              Library tab (also settings, search = Discover)
 ///     -shotPiece <id>               push a piece on Today
 ///     -shotScroll <points>          scroll that piece's page down
 ///     -shotSheet glossary:<term>    a router sheet (also composer:<id>, paywall, auth:signIn)
@@ -34,6 +34,15 @@ enum ScreenshotScene {
         switch tab {
         case "library": router.tab = .library
         case "settings": router.tab = .settings
+        case "search":
+            router.tab = .search
+            // Selecting the search tab focuses the field; without a hardware keyboard the software
+            // keyboard would cover Discover. Keep the field at the bottom, the keyboard down.
+            // The focus lands at an uneven moment, so dismiss a few times.
+            for _ in 0..<4 {
+                try? await Task.sleep(for: .seconds(1))
+                UIApplication.shared.sendAction(#selector(UIResponder.resignFirstResponder), to: nil, from: nil, for: nil)
+            }
         default: break
         }
         if let piece { router.todayPath = NavigationPath([PieceRoute(id: piece)]) }

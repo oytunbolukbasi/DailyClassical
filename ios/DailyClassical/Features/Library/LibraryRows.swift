@@ -55,7 +55,7 @@ struct LibraryRow: View {
                                 .foregroundStyle(Palette.accent)
                         }
                     }
-                    Text(verbatim: piece.title)
+                    Text(verbatim: piece.title.keepingKeysTogether)
                         .font(Typography.rowTitleS)
                         .lineHeight(1.3)
                         .foregroundStyle(Palette.ink)
@@ -97,7 +97,7 @@ struct FavouriteRow: View {
                     PieceThumbnail(url: piece.painting?.imageUrl)
                     VStack(alignment: .leading, spacing: 3) {
                         PieceMetaLine(piece: piece, isToday: isToday)
-                        Text(verbatim: piece.title)
+                        Text(verbatim: piece.title.keepingKeysTogether)
                             .font(Typography.rowTitleS)
                             .lineHeight(1.3)
                             .foregroundStyle(Palette.ink)

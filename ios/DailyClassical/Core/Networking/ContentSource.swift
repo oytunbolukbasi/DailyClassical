@@ -16,19 +16,30 @@ struct ContentSource: Sendable {
     static let api = ContentSource(
         today: { try await APIClient.shared.today(language: $0).piece },
         pieces: { language, day in
-            let published = try await APIClient.shared.pieces(day: day, language: language)
-            // Settings › Test › whole catalogue: the API lists published pieces only, so the
-            // unscheduled ones come from the bundled fixtures (without a publish date).
-            guard ContentSource.showsWholeCatalogue,
-                  let bundled = try? Fixtures.load([PieceSummary].self, "pieces", language) else { return published }
-            let known = Set(published.map(\.id))
-            return published + bundled.filter { !known.contains($0.id) }.map { var p = $0; p.publishDate = nil; return p }
+            guard ContentSource.showsWholeCatalogue else { return try await APIClient.shared.pieces(day: day, language: language) }
+            // Settings › Test › whole catalogue: the server's own catalogue (GET /v1/catalogue), so a
+            // new batch shows after a server deploy, without an app build.
+            do {
+                return try await APIClient.shared.catalogue(day: day, language: language, installId: await Analytics.shared.installId)
+            } catch let error as APIError where error.isOffline || error.isNotTestDevice {
+                // Offline with no cached catalogue, or an install the server doesn't know as a test
+                // device (no verified invite): published pieces from the API (or its cache), the
+                // unscheduled ones from the bundled fixtures, without a publish date.
+                let published = try await APIClient.shared.pieces(day: day, language: language)
+                guard let bundled = try? Fixtures.load([PieceSummary].self, "pieces", language) else { return published }
+                let known = Set(published.map(\.id))
+                return published + bundled.filter { !known.contains($0.id) }.map { var p = $0; p.publishDate = nil; return p }
+            }
         },
         schedule: { try await APIClient.shared.schedule(until: $1, language: $0) },
         piece: { id, language in
-            do { return try await APIClient.shared.piece(id: id, language: language) } catch {
-                // An unpublished piece shown by the whole-catalogue test setting.
-                if ContentSource.showsWholeCatalogue, let p = try? Fixtures.load(Piece.self, "piece-\(id)", language) { return p }
+            guard ContentSource.showsWholeCatalogue else { return try await APIClient.shared.piece(id: id, language: language) }
+            do {
+                return try await APIClient.shared.cataloguePiece(id: id, language: language, installId: await Analytics.shared.installId)
+            } catch let error as APIError where error.isOffline || error.isNotTestDevice {
+                // As in `pieces`: the published piece from the API, else the bundled fixture.
+                if error.isNotTestDevice, let p = try? await APIClient.shared.piece(id: id, language: language) { return p }
+                if let p = try? Fixtures.load(Piece.self, "piece-\(id)", language) { return p }
                 throw error
             }
         },
@@ -69,9 +80,10 @@ struct ContentSource: Sendable {
 
     static var `default`: ContentSource { isAPI ? .api : .bundled }
 
-    /// Settings › Test: the Library and Keşfet list unscheduled pieces too (from the bundled
-    /// fixtures when reading the API), so new pieces can be read on a device before they are
-    /// scheduled. Never in App Store builds.
+    /// Settings › Test: the Library and Keşfet list unscheduled pieces too, so new pieces can be read
+    /// on a device before they are scheduled. Reading the API they come from GET /v1/catalogue (verified
+    /// test devices only); the bundled fixtures stand in offline or for an install the server doesn't
+    /// know as a test device. Never in App Store builds.
     nonisolated static var showsWholeCatalogue: Bool {
         TestBuild.isActive && UserDefaults.standard.bool(forKey: "debugShowAllPieces")
     }

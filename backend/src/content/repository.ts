@@ -213,6 +213,25 @@ export async function listPublishedPieces(db: DB, locale: Locale, today: string)
     .sort((a, b) => b.publishDate.localeCompare(a.publishDate));
 }
 
+/**
+ * The whole catalogue for test devices (GET /v1/catalogue): the published pieces as listPublishedPieces
+ * gives them (newest first, with `publishDate`), then every other piece in the database by year with
+ * `publishDate: null` (not scheduled yet, or scheduled after `today`).
+ */
+export async function listCatalogue(db: DB, locale: Locale, today: string) {
+  const [published, all] = await Promise.all([listPublishedPieces(db, locale, today), listPieces(db, locale)]);
+  return mergeCatalogue(published, all);
+}
+
+/** Published pieces in their order, then the others in theirs with `publishDate: null`; each piece once. */
+export function mergeCatalogue<T extends { id: string }>(published: (T & { publishDate: string })[], all: T[]) {
+  const known = new Set(published.map((p) => p.id));
+  return [
+    ...published.map((p): T & { publishDate: string | null } => p),
+    ...all.filter((p) => !known.has(p.id)).map((p) => ({ ...p, publishDate: null })),
+  ];
+}
+
 /** "2026-10-07" + 2 → "2026-10-09" (calendar arithmetic in UTC, no time-zone drift). */
 export function addDays(day: string, n: number) {
   const d = new Date(`${day}T00:00:00Z`);

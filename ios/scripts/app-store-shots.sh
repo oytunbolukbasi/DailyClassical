@@ -3,7 +3,7 @@
 # 6.9" simulator (1320×2868) into design/app-store/raw/<lang>/, using the Debug-only launch
 # arguments in App/ScreenshotScene.swift. Then design/app-store/render.sh frames them.
 #
-#   ios/scripts/app-store-shots.sh <simulator-udid> [en tr]
+#   ios/scripts/app-store-shots.sh <simulator-udid> [en tr de]
 #
 # Build the Debug app for that simulator first. Slow on purpose: the app needs ~20 s to settle.
 set -e
@@ -21,7 +21,7 @@ xcrun simctl ui $D appearance light
 shot() {  # shot <lang> <name> <seconds> [launch args…]
   local lang=$1 name=$2 wait=$3; shift 3
   xcrun simctl launch --terminate-running-process $D co.dailyclassical.app \
-    -hasCompletedOnboarding YES -appLanguage $lang -AppleLanguages "($lang)" "$@" >/dev/null
+    -hasCompletedOnboarding YES -widgetTip.done YES -appLanguage $lang -AppleLanguages "($lang)" "$@" >/dev/null
   sleep $wait
   mkdir -p $OUT/$lang
   xcrun simctl io $D screenshot $OUT/$lang/$name.png >/dev/null 2>&1
@@ -29,14 +29,15 @@ shot() {  # shot <lang> <name> <seconds> [launch args…]
 }
 
 for lang in $LANGS; do
-  # The stop under the reading line differs by language (Turkish text runs longer).
-  [[ $lang == tr ]] && stops=2290 || stops=2400
+  # Scroll so the 8:00 stop sits under the reading line; the cards above it differ in height by language.
+  case $lang in tr) stops=2290 ;; de) stops=2550 ;; *) stops=2400 ;; esac
   shot $lang 01-today     24
   shot $lang 02-piece     30 -shotPiece tchaikovsky-symphony-6 -shotScroll $stops
   shot $lang 03-glossary  30 -shotPiece tchaikovsky-symphony-6 -shotScroll 2750 -shotSheet glossary:recapitulation
   shot $lang 04-library   20 -shotTab library
   shot $lang 05-composer  24 -shotSheet composer:tchaikovsky
   shot $lang 06-wallpaper 34 -shotPiece rachmaninoff-piano-concerto-2 -shotArtwork YES -shotWallpaper YES
+  shot $lang 07-discover  24 -shotTab search
 done
 
 # In-app purchase review screenshots (App Store Connect › each product › Review Screenshot), English.

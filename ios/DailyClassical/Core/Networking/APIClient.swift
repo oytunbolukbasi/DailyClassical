@@ -10,6 +10,10 @@ nonisolated enum APIError: Error, Equatable {
     /// No connection and nothing cached: the only failure that says "You're offline". Server
     /// and decoding errors show the generic message instead (SPEC §4.26).
     var isOffline: Bool { self == .offline }
+
+    /// GET /v1/catalogue refused this install: the server doesn't know it as a test device (no
+    /// verified invite from the admin page).
+    var isNotTestDevice: Bool { self == .server(status: 403, code: "not_test_device") }
 }
 
 /// Thin async client for the DailyClassical API. Content requests carry the active
@@ -78,6 +82,22 @@ nonisolated struct APIClient: Sendable {
         try await get("v1/pieces/\(id)", language: language, cacheKey: "piece-\(id)")
     }
 
+    /// Settings › Test › whole catalogue (GET /v1/catalogue): every piece on the server, the published
+    /// ones first with their `publishDate`, then the unscheduled ones without. Only answered for a
+    /// verified test device (403 `not_test_device` otherwise, see `isNotTestDevice`).
+    func catalogue(day: String, language: String, installId: String) async throws -> [PieceSummary] {
+        struct R: Decodable { let pieces: LossyList<PieceSummary> }
+        let r: R = try await get("v1/catalogue", query: ["date": day], language: language, cacheKey: "catalogue",
+                                 headers: ["X-Install-Id": installId])
+        return r.pieces.elements
+    }
+
+    /// One piece of the whole catalogue, scheduled or not (GET /v1/catalogue/:id). Shares the cache
+    /// with `piece(id:)`: same answer, so either can open the page offline.
+    func cataloguePiece(id: String, language: String, installId: String) async throws -> Piece {
+        try await get("v1/catalogue/\(id)", language: language, cacheKey: "piece-\(id)", headers: ["X-Install-Id": installId])
+    }
+
     func glossary(language: String) async throws -> [GlossaryTerm] {
         struct R: Decodable { let terms: LossyList<GlossaryTerm> }
         let r: R = try await get("v1/glossary", language: language, cacheKey: "glossary")
@@ -98,13 +118,15 @@ nonisolated struct APIClient: Sendable {
     // MARK: Plumbing
 
     private func get<T: Decodable>(
-        _ path: String, query: [String: String] = [:], language: String, cacheKey: String, token: String? = nil
+        _ path: String, query: [String: String] = [:], language: String, cacheKey: String, token: String? = nil,
+        headers: [String: String] = [:]
     ) async throws -> T {
         var components = URLComponents(url: baseURL.appending(path: path), resolvingAgainstBaseURL: false)!
         components.queryItems = (query.merging(["locale": language]) { a, _ in a }).map { URLQueryItem(name: $0, value: $1) }
         var request = URLRequest(url: components.url!)
         request.setValue(language, forHTTPHeaderField: "Accept-Language")
         if let token { request.setValue("Bearer \(token)", forHTTPHeaderField: "Authorization") }
+        for (name, value) in headers { request.setValue(value, forHTTPHeaderField: name) }
         let key = "\(language)/\(cacheKey)"
 
         do {

@@ -35,6 +35,7 @@ enum BrowseArt {
         .pianoConcerto: "liszt-piano-concerto-1",                 // Danhauser, Liszt at the Piano
         .violinConcerto: "mahler-symphony-4",                     // Böcklin (to review)
         .celloConcerto: "haydn-cello-concerto-1",                 // Zoffany, The Gore Family
+        .windConcerto: "mozart-oboe-concerto",                    // Vallayer-Coster, Attributes of Music
         .concerto: "haydn-trumpet-concerto",                      // Brueghel and Rubens, Hearing
         .stringQuartet: "bach-brandenburg-concerto-3",            // Longhi, The Little Concert
         .chamber: "bach-double-violin-concerto",                  // Mercier, The Sense of Hearing

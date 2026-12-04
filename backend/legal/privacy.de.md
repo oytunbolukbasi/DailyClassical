@@ -1,6 +1,6 @@
 # Datenschutzerklärung
 
-Stand: 25. November 2026
+Stand: 5. Dezember 2026
 
 DailyClassical („wir“, „uns“) ist eine App, die jeden Tag ein klassisches Werk mit einem Hörführer anbietet. Diese Erklärung beschreibt, welche Daten die App und unser Server verarbeiten, warum, und welche Wahlmöglichkeiten Sie haben.
 

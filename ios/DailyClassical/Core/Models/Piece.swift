@@ -77,6 +77,7 @@ nonisolated enum Era: String, Codable, CaseIterable, Sendable {
 nonisolated enum PieceForm: String, Codable, CaseIterable, Sendable {
     case symphony
     case pianoConcerto = "piano-concerto", violinConcerto = "violin-concerto", celloConcerto = "cello-concerto"
+    case windConcerto = "wind-concerto"  // 1.6; older apps decode it as `.other`
     case concerto
     case pianoSonata = "piano-sonata", sonata
     case stringQuartet = "string-quartet", chamber, orchestral, choral, other

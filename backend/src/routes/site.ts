@@ -19,10 +19,15 @@ const versioned = (html: string, file: string) => {
   return html.replace(`/assets/${file}"`, `/assets/${file}?v=${hash}"`);
 };
 const page = ["site.css", "site.js"].reduce(versioned, readFileSync(`${root}/index.html`, "utf8"));
-// German has no landing copy yet: it gets the English page (index.html holds en/tr spans only).
 const rendered = {
   en: page,
-  de: page,
+  de: page
+    .replace('<html lang="en">', '<html lang="de">')
+    .replace("<title>DailyClassical · One classical work a day</title>", "<title>DailyClassical · Jeden Tag ein klassisches Werk</title>")
+    .replace(
+      'content="A symphony, a concerto or a sonata, chosen for today, with a listening guide and a painting from the same world. For iPhone."',
+      'content="Eine Sinfonie, ein Konzert oder eine Sonate, für heute ausgewählt, mit einem Hörführer und einem Gemälde aus derselben Welt. Für das iPhone."',
+    ),
   tr: page
     .replace('<html lang="en">', '<html lang="tr">')
     .replace("<title>DailyClassical · One classical work a day</title>", "<title>DailyClassical · Her gün bir klasik eser</title>")

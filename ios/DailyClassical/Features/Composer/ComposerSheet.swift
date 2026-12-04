@@ -219,7 +219,7 @@ struct ComposerSheet: View {
                 .frame(width: 44, height: 44)
                 .clipShape(.rect(cornerRadius: Radius.thumbS))
             VStack(alignment: .leading, spacing: 2) {
-                Text(verbatim: piece.title)
+                Text(verbatim: piece.title.keepingKeysTogether)
                     .font(Typography.rowTitleXS)
                     .foregroundStyle(Palette.ink)
                     .multilineTextAlignment(.leading)

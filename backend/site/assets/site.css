@@ -38,7 +38,7 @@
 }
 
 /* Language: both are in the page; <html lang> picks one. */
-html[lang="tr"] [data-l="en"], html:not([lang="tr"]) [data-l="tr"] { display: none !important; }
+html[lang="tr"] [data-l="en"], html[lang="de"] [data-l="en"], html:not([lang="tr"]) [data-l="tr"], html:not([lang="de"]) [data-l="de"] { display: none !important; }
 
 * { box-sizing: border-box; }
 html { -webkit-text-size-adjust: 100%; }
@@ -65,7 +65,7 @@ h1, h2, p, figure { margin: 0; }
 .lang { display: flex; gap: 4px; font: 500 13px var(--sans); letter-spacing: .06em; }
 .lang button { position: relative; padding: 6px 8px; min-height: 30px; border-radius: 999px; color: var(--ink3); }
 .lang button::before { content: ""; position: absolute; inset: -7px -2px; }  /* 44 pt hit target, same look */
-html:not([lang="tr"]) .lang [data-set-lang="en"], html[lang="tr"] .lang [data-set-lang="tr"] { color: var(--ink); background: color-mix(in oklab, var(--ink) 8%, transparent); }
+html:not([lang="tr"]):not([lang="de"]) .lang [data-set-lang="en"], html[lang="tr"] .lang [data-set-lang="tr"], html[lang="de"] .lang [data-set-lang="de"] { color: var(--ink); background: color-mix(in oklab, var(--ink) 8%, transparent); }
 
 .badge { display: inline-block; flex: none; border-radius: 9px; }
 .badge img { width: auto; }

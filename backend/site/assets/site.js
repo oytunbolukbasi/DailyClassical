@@ -5,20 +5,20 @@
 
 const reduced = matchMedia("(prefers-reduced-motion: reduce)");
 const html = document.documentElement;
-const lang = () => (html.lang === "tr" ? "tr" : "en");
+const lang = () => (html.lang === "tr" || html.lang === "de" ? html.lang : "en");
 
 // Public-domain paintings (Wikimedia Commons). Credit line: artist, title, year, museum.
 const PAINTINGS = {
-  vernet: { artist: "Claude-Joseph Vernet", year: "1773", en: ["A Shipwreck in Stormy Seas", "National Gallery, London"], tr: ["Fırtınalı Denizde Bir Gemi Kazası", "Ulusal Galeri, Londra"] },
-  levitan: { artist: "Isaac Levitan", year: "1894", en: ["Above the Eternal Peace", "State Tretyakov Gallery, Moscow"], tr: ["Ebedî Huzurun Üzerinde", "Devlet Tretyakov Galerisi, Moskova"] },
-  monk: { artist: "Caspar David Friedrich", year: "1808–10", en: ["The Monk by the Sea", "Alte Nationalgalerie, Berlin"], tr: ["Deniz Kıyısındaki Keşiş", "Alte Nationalgalerie, Berlin"] },
-  wanderer: { artist: "Caspar David Friedrich", year: { en: "c. 1818", tr: "y. 1818" }, en: ["Wanderer above the Sea of Fog", "Hamburger Kunsthalle"], tr: ["Sis Denizi Üzerindeki Gezgin", "Hamburger Kunsthalle"] },
-  bierstadt: { artist: "Albert Bierstadt", year: "1868", en: ["Among the Sierra Nevada, California", "Smithsonian American Art Museum, Washington"], tr: ["Sierra Nevada Dağlarında, Kaliforniya", "Smithsonian Amerikan Sanatı Müzesi, Washington"] },
-  klimt: { artist: "Gustav Klimt", year: "1902", en: ["Beech Grove I", "Galerie Neue Meister, Dresden"], tr: ["Kayın Korusu I", "Galerie Neue Meister, Dresden"] },
-  turner: { artist: "J. M. W. Turner", year: "1839", en: ["The Fighting Temeraire", "National Gallery, London"], tr: ["Savaşan Temeraire", "Ulusal Galeri, Londra"] },
-  millet: { artist: "Jean-François Millet", year: "1857–59", en: ["The Angelus", "Musée d’Orsay, Paris"], tr: ["Angelus", "Musée d’Orsay, Paris"] },
-  watteau: { artist: "Antoine Watteau", year: "1717", en: ["The Embarkation for Cythera", "Musée du Louvre, Paris"], tr: ["Kythira’ya Yolculuk", "Louvre Müzesi, Paris"] },
-  fuseli: { artist: "Henry Fuseli", year: "1781", en: ["The Nightmare", "Detroit Institute of Arts"], tr: ["Kâbus", "Detroit Sanat Enstitüsü"] },
+  vernet: { artist: "Claude-Joseph Vernet", year: "1773", en: ["A Shipwreck in Stormy Seas", "National Gallery, London"], tr: ["Fırtınalı Denizde Bir Gemi Kazası", "Ulusal Galeri, Londra"], de: ["Schiffbruch auf stürmischer See", "National Gallery, London"] },
+  levitan: { artist: "Isaac Levitan", year: "1894", en: ["Above the Eternal Peace", "State Tretyakov Gallery, Moscow"], tr: ["Ebedî Huzurun Üzerinde", "Devlet Tretyakov Galerisi, Moskova"], de: ["Über der ewigen Ruhe", "Staatliche Tretjakow-Galerie, Moskau"] },
+  monk: { artist: "Caspar David Friedrich", year: "1808–10", en: ["The Monk by the Sea", "Alte Nationalgalerie, Berlin"], tr: ["Deniz Kıyısındaki Keşiş", "Alte Nationalgalerie, Berlin"], de: ["Der Mönch am Meer", "Alte Nationalgalerie, Berlin"] },
+  wanderer: { artist: "Caspar David Friedrich", year: { en: "c. 1818", tr: "y. 1818", de: "um 1818" }, en: ["Wanderer above the Sea of Fog", "Hamburger Kunsthalle"], tr: ["Sis Denizi Üzerindeki Gezgin", "Hamburger Kunsthalle"], de: ["Der Wanderer über dem Nebelmeer", "Hamburger Kunsthalle"] },
+  bierstadt: { artist: "Albert Bierstadt", year: "1868", en: ["Among the Sierra Nevada, California", "Smithsonian American Art Museum, Washington"], tr: ["Sierra Nevada Dağlarında, Kaliforniya", "Smithsonian Amerikan Sanatı Müzesi, Washington"], de: ["In der Sierra Nevada, Kalifornien", "Smithsonian American Art Museum, Washington"] },
+  klimt: { artist: "Gustav Klimt", year: "1902", en: ["Beech Grove I", "Galerie Neue Meister, Dresden"], tr: ["Kayın Korusu I", "Galerie Neue Meister, Dresden"], de: ["Buchenwald I", "Galerie Neue Meister, Dresden"] },
+  turner: { artist: "J. M. W. Turner", year: "1839", en: ["The Fighting Temeraire", "National Gallery, London"], tr: ["Savaşan Temeraire", "Ulusal Galeri, Londra"], de: ["Die letzte Fahrt der Temeraire", "National Gallery, London"] },
+  millet: { artist: "Jean-François Millet", year: "1857–59", en: ["The Angelus", "Musée d’Orsay, Paris"], tr: ["Angelus", "Musée d’Orsay, Paris"], de: ["Das Angelusgebet", "Musée d’Orsay, Paris"] },
+  watteau: { artist: "Antoine Watteau", year: "1717", en: ["The Embarkation for Cythera", "Musée du Louvre, Paris"], tr: ["Kythira’ya Yolculuk", "Louvre Müzesi, Paris"], de: ["Die Einschiffung nach Kythera", "Musée du Louvre, Paris"] },
+  fuseli: { artist: "Henry Fuseli", year: "1781", en: ["The Nightmare", "Detroit Institute of Arts"], tr: ["Kâbus", "Detroit Sanat Enstitüsü"], de: ["Der Nachtmahr", "Detroit Institute of Arts"] },
 };
 const year = (p, l) => (typeof p.year === "string" ? p.year : p.year[l]);
 const altText = (key, l = lang()) => { const p = PAINTINGS[key]; return `${p.artist}, ${p[l][0]}, ${year(p, l)}`; };
@@ -37,7 +37,7 @@ const today = new Date();
 function setChip(chip, offset) {
   const d = new Date(today);
   d.setDate(d.getDate() + offset);
-  const locale = lang() === "tr" ? "tr-TR" : "en-US";
+  const locale = { tr: "tr-TR", de: "de-DE" }[lang()] ?? "en-US";
   chip.querySelector(".n").textContent = d.getDate();
   chip.querySelector(".w").textContent = d.toLocaleDateString(locale, { weekday: "long" });
   chip.querySelector(".m").textContent = d.toLocaleDateString(locale, { month: "long", year: "numeric" });
@@ -176,6 +176,7 @@ sheetIO.observe(mSteps.children[2]);
 const COPY = {
   en: { title: "DailyClassical · One classical work a day", description: "A symphony, a concerto or a sonata, chosen for today, with a listening guide and a painting from the same world. For iPhone." },
   tr: { title: "DailyClassical · Her gün bir klasik eser", description: "Bugün için seçilmiş bir senfoni, konçerto ya da sonat; bir dinleme rehberi ve aynı dünyadan bir tabloyla. iPhone için." },
+  de: { title: "DailyClassical · Jeden Tag ein klassisches Werk", description: "Eine Sinfonie, ein Konzert oder eine Sonate, für heute ausgewählt, mit einem Hörführer und einem Gemälde aus derselben Welt. Für das iPhone." },
 };
 function applyLang(l) {
   html.lang = l;

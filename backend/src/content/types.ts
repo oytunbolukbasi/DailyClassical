@@ -60,7 +60,7 @@ export interface Thread {
 
 /** Musical form; drives the Library filter. Adding one also needs iOS `PieceForm` + strings. */
 export const PIECE_FORMS = [
-  "symphony", "piano-concerto", "violin-concerto", "cello-concerto", "concerto",
+  "symphony", "piano-concerto", "violin-concerto", "cello-concerto", "wind-concerto", "concerto",
   "piano-sonata", "sonata", "string-quartet", "chamber", "orchestral", "choral",
 ] as const;
 export type PieceForm = (typeof PIECE_FORMS)[number];

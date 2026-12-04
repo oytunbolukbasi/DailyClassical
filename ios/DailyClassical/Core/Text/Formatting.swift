@@ -56,10 +56,18 @@ extension Piece {
     /// Header title with the catalogue number before the nickname, as in the design:
     /// "Symphony No. 6 in B minor, Op. 74, “Pathétique”". Library rows keep the short `title`.
     var headerTitle: String {
-        guard let catalogue, !title.contains(catalogue) else { return title }
+        guard let catalogue, !title.contains(catalogue) else { return title.keepingKeysTogether }
         if let range = title.range(of: ", “") {
-            return title[..<range.lowerBound] + ", \(catalogue)" + title[range.lowerBound...]
+            return (title[..<range.lowerBound] + ", \(catalogue)" + title[range.lowerBound...]).keepingKeysTogether
         }
-        return "\(title), \(catalogue)"
+        return "\(title), \(catalogue)".keepingKeysTogether
+    }
+}
+
+extension String {
+    /// "E-flat", "C-Dur", "fis-Moll": a word joiner after a hyphen between letters keeps the key on
+    /// one line ("C-" / "Dur" was a German line break). For display only; search matches `title`.
+    var keepingKeysTogether: String {
+        replacingOccurrences(of: #"(?<=\p{L})-(?=\p{L})"#, with: "-\u{2060}", options: .regularExpression)
     }
 }
