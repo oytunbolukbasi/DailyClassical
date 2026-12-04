@@ -48,7 +48,7 @@ painting:
 
 - Chopin bu konçertoyu, öğrenimini henüz bitirmişken, 1829 sonbaharıyla 1830 ilkbaharının başı arasında Varşova'da yazdı. On dokuz yaşındaydı. İki piyano konçertosunun ilkidir; 2 numarayı taşıması ikinci olarak yayımlanmasındandır.
 - Evde ve dostlar arasında yapılan iki provadan sonra eseri 17 Mart 1830'da Varşova Ulusal Tiyatrosu'nda halk önünde çaldı. Bu, kendi kentindeki ilk büyük konseriydi. Yedi ay sonra Polonya'dan ayrıldı ve bir daha hiç dönmedi.
-- 3 Ekim 1829'da arkadaşı Tytus Woyciechowski'ye yazdığı bir mektupta, altı aydır sessizce sevdiği "idealinden" söz eder: konçertosunun Adagio'suna ilham veren odur. Biyografi yazarları onun genç şarkıcı Konstancja Gładkowska olduğunda birleşir. Yayımlanan konçerto ise Kontes Delfina Potocka'ya ithaf edilmiştir.
+- 3 Ekim 1829'da arkadaşı Tytus Woyciechowski'ye yazdığı bir mektupta, altı aydır sessizce sevdiği "idealinden" söz eder ve konçertosunun Adagio'sunu onun anısına bestelediğini yazar. Biyografi yazarları onun genç şarkıcı Konstancja Gładkowska olduğunda birleşir. Yayımlanan konçerto ise Kontes Delfina Potocka'ya ithaf edilmiştir.
 - Chopin'in öbür konçertosunda olduğu gibi orkestra piyanoyla yarışmaz, onu çerçeveler. Piyano bir opera şarkıcısı gibi uzun, süslü melodilerle şarkı söyler; Polonya'nın dansları da hiç uzakta değildir: birinci bölümde bir mazurka ritmi, sonuncuda bir kujawiak.
 - Tek cümleyle: mazurka ritminde gururlu, hüzünlü bir Allegro (I), gizli bir aşk için bir noktürn (II), Fa majörde biten bir Polonya köy dansı (III).
 
@@ -142,10 +142,10 @@ painting:
 **Dikkat edilecekler**
 
 1. İkinci ara bölümde piyano ezgisinin altındaki tıkırtıyı dinleyin. Yaylı çalgıcılar yaylarının tahtasıyla vuruyor; o dönem için alışılmadık bir etki.
-2. Kornonun çağrısını çaldığı ana kulak verin. Birkaç saniye içinde bütün konçertonun minör tonu yerini Fa majöre bırakır.
+2. Kornonun çağrısını çaldığı ana kulak verin. Birkaç saniye içinde konçertonun ana tonu Fa minör yerini Fa majöre bırakır.
 
 ### Bağlayan ipler
 
 - **Şarkıcı.** Chopin melodiyi bir şarkıcı gibi duyardı; piyano cümleleri uzun, süslü aryalar gibi soluk alır, en çok da Larghetto'da.
 - **Polonya.** Birinci bölümün mazurka ritmi ve finalin kujawiak'ı, yurdunun danslarını konser salonuna taşır.
-- **Minörden majöre.** Konçerto son bir buçuk dakikasına dek minörde kalır, sonra Fa majöre döner.
+- **Minörden majöre.** Ana ton Fa minör son bir buçuk dakikaya dek sürer, sonra Fa majöre döner.

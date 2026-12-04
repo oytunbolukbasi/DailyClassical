@@ -44,7 +44,7 @@ painting:
 
 - Schubert wrote the symphony in September 1816 and dated the score as finished on 3 October 1816. He was nineteen. It was meant for an amateur orchestra in Vienna founded by Otto Hatwig, in which Schubert played the viola and his brother Ferdinand the violin, and that orchestra gave its first performance that autumn.
 - That June he wrote in his diary: "O Mozart! immortal Mozart!" The symphony uses the smallest orchestra of all his symphonies: one flute, two oboes, two bassoons, two horns and strings, with no clarinets, trumpets or timpani. Many have compared its light, clear scoring to Mozart's.
-- It was not played in public until 17 October 1841, thirteen years after Schubert's death, and not printed until the 1880s, in the first complete edition of his works, edited by Brahms.
+- It was not played in public until 17 October 1841, thirteen years after Schubert's death, and not printed until the 1880s, in the first complete edition of his works, in the symphony volumes Brahms edited.
 - It does not sound like an imitation. Schubert slides into distant keys, turns from major to minor in a moment, and starts the return of the first movement in the "wrong" key.
 - In one line: a bright, quick opening (I), a song without words (II), a stormy minuet with a country-dance trio (III), a light-footed dance to finish (IV).
 

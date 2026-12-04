@@ -45,7 +45,7 @@ painting:
 
 - Schubert senfoniyi Eylül 1816'da yazdı ve partisyonun sonuna bitiş tarihi olarak 3 Ekim 1816'yı not etti. On dokuz yaşındaydı. Eser, Viyana'da Otto Hatwig'in kurduğu, Schubert'in viyola, ağabeyi Ferdinand'ın keman çaldığı amatör bir orkestra için yazılmıştı; ilk seslendirmeyi de aynı sonbaharda bu orkestra yaptı.
 - O yılın haziranında günlüğüne şöyle yazmıştı: "Ey Mozart! Ölümsüz Mozart!" Senfoni, Schubert'in bütün senfonileri içinde en küçük orkestrayı kullanır: bir flüt, iki obua, iki fagot, iki korno ve yaylılar; klarnet, trompet ve timpani yok. Pek çok kişi bu hafif, berrak orkestrasyonu Mozart'ınkine benzetmiştir.
-- Halk önünde ilk kez Schubert'in ölümünden on üç yıl sonra, 17 Ekim 1841'de çalındı; basılması ise 1880'leri, Brahms'ın yayına hazırladığı ilk toplu eserler baskısını buldu.
+- Halk önünde ilk kez Schubert'in ölümünden on üç yıl sonra, 17 Ekim 1841'de çalındı; basılması ise 1880'leri, ilk toplu eserler baskısında Brahms'ın yayına hazırladığı senfoni ciltlerini buldu.
 - Yine de bir taklit gibi gelmez. Schubert uzak tonlara kayar, bir anda majörden minöre döner ve birinci bölümün yeniden serimini "yanlış" tonda başlatır.
 - Tek cümleyle: parlak, çevik bir açılış (I), sözsüz bir şarkı (II), köy dansı triosuyla fırtınalı bir menuet (III), son olarak hafif ayaklı bir dans (IV).
 

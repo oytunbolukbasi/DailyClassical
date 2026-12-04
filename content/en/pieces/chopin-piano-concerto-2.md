@@ -47,7 +47,7 @@ painting:
 
 - Chopin wrote this concerto in Warsaw between the autumn of 1829 and the early spring of 1830, when he had just finished his studies. He was nineteen. It was the first of his two piano concertos; it is called No. 2 only because it was published second.
 - After two run-throughs at home and among friends, he played it in public on 17 March 1830 at the National Theatre in Warsaw. It was his first big concert in his own city. Seven months later he left Poland, and he never returned.
-- In a letter of 3 October 1829 to his friend Tytus Woyciechowski he wrote of his "ideal", whom he had loved in silence for six months, and who "inspired the Adagio of my Concerto". His biographers agree that she was the young singer Konstancja Gładkowska. The published concerto, however, is dedicated to Countess Delfina Potocka.
+- In a letter of 3 October 1829 to his friend Tytus Woyciechowski he wrote of his "ideal", whom he had loved in silence for six months, in whose memory, he wrote, "I composed the Adagio of my Concerto". His biographers agree that she was the young singer Konstancja Gładkowska. The published concerto, however, is dedicated to Countess Delfina Potocka.
 - As in his other concerto, the orchestra frames the piano rather than competing with it. The piano sings like an opera singer, in long, ornamented melodies, and the dances of Poland are never far away: a mazurka rhythm in the first movement, a kujawiak in the last.
 - In one line: a proud, sorrowful Allegro in a mazurka's rhythm (I), a nocturne for a secret love (II), a Polish country dance that ends in F major (III).
 
@@ -141,10 +141,10 @@ painting:
 **Things to notice**
 
 1. In the second episode, listen for the clicking sound under the piano tune. It is the string players tapping with the wood of their bows, an unusual effect at the time.
-2. Listen for the moment the horn sounds its call. Within seconds, the minor key of the whole concerto gives way to F major.
+2. Listen for the moment the horn sounds its call. Within seconds, F minor, the concerto's home key, gives way to F major.
 
 ### Threads
 
 - **The singer.** Chopin heard melody as a singer would, and his piano phrases breathe like long, ornamented arias, nowhere more than in the Larghetto.
 - **Poland.** The mazurka rhythm of the first movement and the kujawiak of the finale bring the dances of his homeland into the concert hall.
-- **Minor to major.** The concerto stays in the minor until its last minute and a half, and then turns to F major.
+- **Minor to major.** The home key, F minor, holds until the last minute and a half, and then turns to F major.

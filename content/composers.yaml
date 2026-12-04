@@ -1012,20 +1012,23 @@
   birthday_note:
     en: "At the height of “Lisztomania”, fans fought over Liszt’s gloves and handkerchiefs, and one admirer had a discarded cigar stump set in a locket. The pop concert is older than it looks."
     tr: "“Lisztomani” doruktayken hayranlar Liszt’in eldivenleri ve mendilleri için kapışırdı; bir hayran, sokağa atılmış bir puro izmaritini madalyon içinde saklattı. Pop konserinin geçmişi göründüğünden eski."
+    de: "Auf dem Höhepunkt der „Lisztomanie“ rissen sich die Fans um Liszts Handschuhe und Taschentücher, und jemand ließ sogar einen weggeworfenen Zigarrenstummel in ein Medaillon fassen. Das Popkonzert ist älter, als es aussieht."
   birthday_line:
     en: "Born on this day in 1811, in Raiding."
     tr: "1811’de bugün Raiding’de doğdu."
+    de: "An diesem Tag im Jahr 1811 in Raiding geboren."
   died: 1886
   era: romantic
   names:
     en: { name: Franz Liszt, short: Liszt }
     tr: { name: Franz Liszt, short: Liszt, short_genitive: Liszt’in }
-  nationality: { en: Hungarian, tr: Macar }
+    de: { name: Franz Liszt, short: Liszt, short_genitive: Liszts }
+  nationality: { en: Hungarian, tr: Macar, de: ungarisch }
   facts:
-    born: { en: "22 October 1811, Raiding (Doborján), Hungary", tr: "22 Ekim 1811, Raiding (Doborján), Macaristan" }
-    died: { en: "31 July 1886, Bayreuth", tr: "31 Temmuz 1886, Bayreuth" }
-    symphonies: { en: "Two: *A Faust Symphony* and the *Dante Symphony*", tr: "İki: *Faust Senfonisi* ve *Dante Senfonisi*" }
-    best_known_for: { en: "Piano Sonata in B minor, *Hungarian Rhapsodies*, symphonic poems", tr: "Si minör Piyano Sonatı, *Macar Rapsodileri*, senfonik şiirleri" }
+    born: { en: "22 October 1811, Raiding (Doborján), Hungary", tr: "22 Ekim 1811, Raiding (Doborján), Macaristan", de: "22. Oktober 1811, Raiding (Doborján), Königreich Ungarn" }
+    died: { en: "31 July 1886, Bayreuth", tr: "31 Temmuz 1886, Bayreuth", de: "31. Juli 1886, Bayreuth" }
+    symphonies: { en: "Two: *A Faust Symphony* and the *Dante Symphony*", tr: "İki: *Faust Senfonisi* ve *Dante Senfonisi*", de: "Zwei: *Eine Faust-Symphonie* und die *Dante-Symphonie*" }
+    best_known_for: { en: "Piano Sonata in B minor, *Hungarian Rhapsodies*, symphonic poems", tr: "Si minör Piyano Sonatı, *Macar Rapsodileri*, senfonik şiirleri", de: "Klaviersonate h-Moll, *Ungarische Rhapsodien*, sinfonische Dichtungen" }
   bio:
     en: |-
       Liszt was born in 1811 in Raiding (Doborján in Hungarian), a village in the Kingdom of Hungary, where his father worked as a steward for Prince Esterházy. He was a child prodigy. In Vienna he studied piano with Carl Czerny and composition with Antonio Salieri, and in 1823 the family settled in Paris. In 1832 he heard the violinist Niccolò Paganini, and set out to do for the piano what Paganini had done for the violin.
@@ -1039,11 +1042,17 @@
       Avrupa'nın en ünlü piyanisti oldu. Bütün kıtayı dolaşan turneler yaptı, solo piyano resitaline bugünkü biçimini verdi ve öyle bir heyecan yarattı ki şair Heinrich Heine bunun için "Lisztomani" sözcüğünü uydurdu. Kontes Marie d'Agoult ile ilişkisinden doğan kızı Cosima, sonradan Richard Wagner'le evlendi. 1848'de Prenses Carolyne zu Sayn-Wittgenstein ile birlikte saray müzik direktörü olarak Weimar'a yerleşti. Orada Wagner'in ve Berlioz'un yeni eserlerini yönetti, 1850'de *Lohengrin*'in ilk temsili de bunlardan biriydi; kendi en iddialı eserlerini de orada yazdı: senfonik şiirler, *Faust Senfonisi* ve Si minör Piyano Sonatı.
 
       1860'larda Roma'ya taşındı ve 1865'te Katolik Kilisesi'nde alt rütbeden ruhban oldu; artık "Abbé Liszt" diye anılıyordu. 1872'den sonra yılını Roma, Weimar ve Budapeşte arasında bölüştürdü; Budapeşte'de bugün onun adını taşıyan müzik akademisinin kuruluşuna yardım etti. Yüzlerce piyanist yetiştirdi ve derslerinden hiç ücret almadı. Geç dönem piyano eserleri yalın ve tuhaftır; 20. yüzyılın müziğini önceden sezer. 1886'da Bayreuth'ta öldü.
+    de: |-
+      Liszt wurde 1811 in Raiding (ungarisch Doborján) geboren, einem Dorf im Königreich Ungarn, wo sein Vater als Verwalter im Dienst des Fürsten Esterházy arbeitete. Er war ein Wunderkind. In Wien nahm er Klavierunterricht bei Carl Czerny und Kompositionsunterricht bei Antonio Salieri, und 1823 ließ sich die Familie in Paris nieder. 1832 hörte er den Geiger Niccolò Paganini und nahm sich vor, für das Klavier zu leisten, was Paganini für die Violine geleistet hatte.
+
+      Er wurde der gefeiertste Pianist Europas. Er reiste durch den ganzen Kontinent, gab dem Klavierabend seine heutige Form und löste eine solche Begeisterung aus, dass der Dichter Heinrich Heine das Wort „Lisztomanie“ prägte. Seine Tochter Cosima, aus der Verbindung mit der Gräfin Marie d’Agoult, heiratete später Richard Wagner. 1848 ließ er sich mit der Fürstin Carolyne zu Sayn-Wittgenstein in Weimar nieder, als Hofkapellmeister. Dort dirigierte er neue Musik von Wagner und Berlioz, darunter 1850 die Uraufführung des *Lohengrin*, und schrieb seine eigenen ehrgeizigsten Werke: die sinfonischen Dichtungen, die *Faust-Symphonie* und die Klaviersonate h-Moll.
+
+      In den 1860er-Jahren zog er nach Rom und empfing 1865 die niederen Weihen der katholischen Kirche; fortan war er der „Abbé Liszt“. Ab 1872 teilte er sein Jahr zwischen Rom, Weimar und Budapest auf, wo er half, die Musikakademie zu gründen, die heute seinen Namen trägt. Er unterrichtete Hunderte von Pianistinnen und Pianisten und nahm für seinen Unterricht nie Geld. Seine späten Klavierstücke sind karg und seltsam und weisen auf die Musik des 20. Jahrhunderts voraus. Er starb 1886 in Bayreuth.
   portrait:
     artist: Henri Lehmann
-    title: { en: Portrait of Franz Liszt, tr: Franz Liszt'in Portresi }
+    title: { en: Portrait of Franz Liszt, tr: Franz Liszt'in Portresi, de: "Bildnis Franz Liszts" }
     year: "1839"
-    collection: { en: "Musée Carnavalet, Paris", tr: "Carnavalet Müzesi, Paris" }
+    collection: { en: "Musée Carnavalet, Paris", tr: "Carnavalet Müzesi, Paris", de: "Musée Carnavalet, Paris" }
     image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Liszt_(Lehmann_portrait).jpg
     source_url: https://commons.wikimedia.org/wiki/File:Liszt_(Lehmann_portrait).jpg
     width: 4760
