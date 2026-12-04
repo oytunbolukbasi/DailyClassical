@@ -33,7 +33,7 @@ The plan is `content/research/de-batches.json` (70 groups of 3, 12 waves of 6; s
 1. `python3 content/research/de-batch.py status`: published / ready / partial / todo, and the next step.
 2. **ready** groups: read the drafts (spot-check at least one piece per group in full, skim the rest, read every §3 decision), fix what the rules don't allow, then `de-batch.py merge <groups…>`, then `cd backend && npm run -s content:build && npm run -s fixtures`. Add new rules to §6.7a when a decision should bind later groups.
 3. **partial** groups (an agent stopped, e.g. at a session limit): launch them again; the agent overwrites its drafts.
-4. Next wave: one background agent per group with the text of `de-batch.py prompt <group>` as its prompt. Launch a wave only after the previous one is merged, so later agents see the newer glossary and composer sheets.
+4. Next wave: one background agent per group with the text of `de-batch.py prompt <group>` as its prompt, plus "Group notes" (original-language quotes to verify, transliteration, published pieces to follow as models) and the closing self-check paragraph used in earlier waves (ask agents to list factual errors in the English under "Source errors"; fix confirmed ones in en/tr too). Launch a wave only after the previous one is merged, so later agents see the newer glossary and composer sheets.
 5. Log each merged wave in `content/research/de-batches.log.md` (date, groups, notable fixes).
 
-Nothing is committed by the batch flow; commits happen when the user asks.
+The user asked (4 Dec) to keep going wave after wave and to commit each merged wave on branch `german-1-6` (never marketing/ or content/drafts/).

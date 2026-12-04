@@ -1419,20 +1419,23 @@
   birthday_note:
     en: "The Violin Sonata was a wedding present for Eugène Ysaÿe. At its public premiere, in a Brussels gallery where no lamps were allowed, the last movements were played from memory in the fading light."
     tr: "Keman Sonatı, Eugène Ysaÿe’ye bir düğün armağanıydı. Lamba yakılmasına izin verilmeyen bir Brüksel galerisindeki ilk halka açık seslendirmede son bölümler, kararan ışıkta ezberden çalındı."
+    de: "Die Violinsonate war ein Hochzeitsgeschenk für Eugène Ysaÿe. Bei der ersten öffentlichen Aufführung, in einer Brüsseler Galerie, in der keine Lampen erlaubt waren, wurden die letzten Sätze im schwindenden Licht auswendig gespielt."
   birthday_line:
     en: "Born on this day in 1822, in Liège."
     tr: "1822’de bugün Liège’de doğdu."
+    de: "An diesem Tag im Jahr 1822 in Lüttich geboren."
   died: 1890
   era: romantic
   names:
     en: { name: César Franck, short: Franck }
     tr: { name: César Franck, short: Franck, short_genitive: Franck’ın }
-  nationality: { en: French, tr: Fransız }
+    de: { name: César Franck, short: Franck, short_genitive: Francks }
+  nationality: { en: French, tr: Fransız, de: französisch }
   facts:
-    born: { en: "10 December 1822, Liège", tr: "10 Aralık 1822, Liège" }
-    died: { en: "8 November 1890, Paris", tr: "8 Kasım 1890, Paris" }
-    symphonies: { en: "One, in D minor", tr: "Bir, Re minör" }
-    best_known_for: { en: "Violin Sonata, Symphony in D minor, organ music", tr: "Keman Sonatı, Re minör Senfoni, org eserleri" }
+    born: { en: "10 December 1822, Liège", tr: "10 Aralık 1822, Liège", de: "10. Dezember 1822, Lüttich" }
+    died: { en: "8 November 1890, Paris", tr: "8 Kasım 1890, Paris", de: "8. November 1890, Paris" }
+    symphonies: { en: "One, in D minor", tr: "Bir, Re minör", de: "Eine, d-Moll" }
+    best_known_for: { en: "Violin Sonata, Symphony in D minor, organ music", tr: "Keman Sonatı, Re minör Senfoni, org eserleri", de: "Violinsonate, Sinfonie d-Moll, Orgelwerke" }
   bio:
     en: |-
       Franck was born in Liège, in today's Belgium, in 1822. His father, a bank clerk, wanted him to become a touring piano prodigy like Liszt, arranged his first concerts at the age of eleven and in 1835 took him to Paris to study. The virtuoso career never came. Franck broke with his father to marry one of his piano pupils, Félicité Saillot, in February 1848, in the middle of a revolution: the wedding party had to climb over the barricades to reach the church.
@@ -1446,14 +1449,20 @@
       Hayatının geri kalanında geçimini kilise orgculuğu ve öğretmenlikle sağladı. 1859'dan itibaren Paris'teki Sainte-Clotilde kilisesinin orgcusuydu ve doğaçlamalarıyla ünlüydü; 1872'den itibaren Paris Konservatuvarı'nda org profesörü oldu ve bu görev için Fransız vatandaşlığına geçti. Aralarında Vincent d'Indy, Ernest Chausson ve Henri Duparc'ın da bulunduğu, ona bağlı bir öğrenci çevresi "Père Franck" ("Franck Baba") dedikleri hocalarının etrafında toplandı.
 
       Bugün hatırlanan müziğinin neredeyse tamamı hayatının son on iki yılında doğdu: Piyanolu Beşli, Keman Sonatı, Re minör Senfoni ve ölümünden birkaç hafta önce bitirdiği org *Koralleri*. Bu eserlerin çoğu, temaların bir bölümden ötekine geri döndüğü [[cyclic form|döngüsel form]]u kullanır. Başarı geç geldi: Nisan 1890'da ilk kez çalınan Yaylı Dörtlüsü, onun ilk tartışmasız halk başarısı oldu. O yılın kasımında Paris'te öldü.
+    de: |-
+      Franck wurde 1822 in Lüttich im heutigen Belgien geboren. Sein Vater, ein Bankangestellter, wollte aus ihm ein reisendes Wunderkind am Klavier machen, wie Liszt eines gewesen war; er veranstaltete die ersten Konzerte des Elfjährigen und brachte ihn 1835 zum Studium nach Paris. Die Virtuosenlaufbahn kam nie zustande. Franck brach mit seinem Vater, um im Februar 1848 eine seiner Klavierschülerinnen, Félicité Saillot, zu heiraten, mitten in einer Revolution: Die Hochzeitsgesellschaft musste über die Barrikaden klettern, um zur Kirche zu gelangen.
+
+      Für den Rest seines Lebens verdiente er sein Geld als Kirchenorganist und Lehrer. Ab 1859 war er Organist an Sainte-Clotilde in Paris und wurde für seine Improvisationen berühmt; ab 1872 war er Professor für Orgel am Pariser Konservatorium und nahm für diese Stelle die französische Staatsangehörigkeit an. Ein treuer Schülerkreis, darunter Vincent d’Indy, Ernest Chausson und Henri Duparc, scharte sich um den Mann, den man dort „Père Franck“ nannte.
+
+      Fast alle Musik, für die man ihn heute kennt, entstand in seinen letzten zwölf Jahren: das Klavierquintett, die Violinsonate, die Sinfonie d-Moll und die *Trois Chorals* für Orgel, die er wenige Wochen vor seinem Tod vollendete. Viele dieser Werke folgen der [[cyclic form|zyklischen Form]]: Themen kehren von einem Satz zum nächsten wieder. Der Erfolg kam spät. Sein Streichquartett, das im April 1890 zum ersten Mal erklang, wurde sein erster uneingeschränkter Erfolg beim Publikum. Im November desselben Jahres starb er in Paris.
   portrait:
     # Master in the originals cache is CROPPED (blank paper margins around the etched image): franck.source.jpg cropped to
     # 2524 × 3412 at offset 1305,1305. Do not pass --refresh for this id.
     artist: Fernand Desmoulin
-    title: { en: Portrait of César Franck, tr: César Franck'ın Portresi }
+    title: { en: Portrait of César Franck, tr: César Franck'ın Portresi, de: "Bildnis César Francks" }
     # Undated etching; Desmoulin died in 1914. See the research note.
     year: "before 1914"
-    collection: { en: "Musée Carnavalet, Paris", tr: "Musée Carnavalet, Paris" }
+    collection: { en: "Musée Carnavalet, Paris", tr: "Musée Carnavalet, Paris", de: "Musée Carnavalet, Paris" }
     image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_de_C%C3%A9sar_Franck._G.12664_(1_of_2).jpg
     source_url: https://commons.wikimedia.org/wiki/File:Portrait_de_C%C3%A9sar_Franck._G.12664_(1_of_2).jpg
     width: 2524
@@ -2069,20 +2078,23 @@
   birthday_note:
     en: "In *Danse macabre* Death plays a violin with its top string tuned down, so the open strings clash. The skeletons dance until a cockerel, played by the oboe, sends them back to their graves."
     tr: "*Danse macabre*’da Ölüm, en ince teli pese akort edilmiş bir keman çalar; boş teller birbiriyle çatışır. İskeletler, obuanın çaldığı horoz ötüp onları mezarlarına geri gönderene kadar dans eder."
+    de: "In *Danse macabre* spielt der Tod eine Violine, deren höchste Saite tiefer gestimmt ist, sodass sich die leeren Saiten reiben. Die Skelette tanzen, bis die Oboe als Hahn kräht und sie in ihre Gräber zurückschickt."
   birthday_line:
     en: "Born on this day in 1835, in Paris."
     tr: "1835’te bugün Paris’te doğdu."
+    de: "An diesem Tag im Jahr 1835 in Paris geboren."
   died: 1921
   era: romantic
   names:
     en: { name: Camille Saint-Saëns, short: Saint-Saëns }
     tr: { name: Camille Saint-Saëns, short: Saint-Saëns, short_genitive: Saint-Saëns’ın }
-  nationality: { en: French, tr: Fransız }
+    de: { name: Camille Saint-Saëns, short: Saint-Saëns, short_genitive: Saint-Saëns’ }
+  nationality: { en: French, tr: Fransız, de: französisch }
   facts:
-    born: { en: "9 October 1835, Paris", tr: "9 Ekim 1835, Paris" }
-    died: { en: "16 December 1921, Algiers", tr: "16 Aralık 1921, Cezayir" }
-    symphonies: { en: "Five, three of them numbered", tr: "Beş; üçü numaralı" }
-    best_known_for: { en: "*The Carnival of the Animals*, *Danse macabre*, *Samson and Delilah*", tr: "*Hayvanlar Karnavalı*, *Danse macabre*, *Samson ve Dalila*" }
+    born: { en: "9 October 1835, Paris", tr: "9 Ekim 1835, Paris", de: "9. Oktober 1835, Paris" }
+    died: { en: "16 December 1921, Algiers", tr: "16 Aralık 1921, Cezayir", de: "16. Dezember 1921, Algier" }
+    symphonies: { en: "Five, three of them numbered", tr: "Beş; üçü numaralı", de: "Fünf, davon drei nummeriert" }
+    best_known_for: { en: "*The Carnival of the Animals*, *Danse macabre*, *Samson and Delilah*", tr: "*Hayvanlar Karnavalı*, *Danse macabre*, *Samson ve Dalila*", de: "*Der Karneval der Tiere*, *Danse macabre*, *Samson et Dalila*" }
   bio:
     en: |-
       Saint-Saëns was born in Paris in 1835. His father, an official at the Ministry of the Interior, died of tuberculosis when Camille was only a few months old, and the boy was brought up by his mother and her aunt, Charlotte Masson, who taught him the piano. Before he was three he showed perfect pitch, and at ten, in 1846, he made his official debut at the Salle Pleyel, playing concertos by Mozart and Beethoven. At thirteen he entered the Paris Conservatoire, where he studied the organ with François Benoist and composition with Fromental Halévy. He was just as gifted at school, and kept a lifelong amateur passion for astronomy.
@@ -2096,11 +2108,17 @@
       1853'te Saint-Merri Kilisesi'nin, 1858'de de İmparatorluğun resmî kilisesi La Madeleine'in orgcusu oldu; Liszt onu orada dinleyince dünyanın en büyük orgcusu olduğunu söyledi. 1861'den 1865'e kadar École Niedermeyer'de piyano öğretti; öğrencisi Gabriel Fauré ömür boyu dostu olarak kaldı. 1871'de, Fransa-Prusya Savaşı'nın ardından, yeni Fransız müziğini tanıtmak için kurulan Société nationale de musique'in kurucuları arasında yer aldı. Liszt'in [[symphonic poem|senfonik şiirlerine]] hayrandı ve bu türde kendi eserlerini de yazdı; *Danse macabre* bunlardan biridir. *Samson ve Dalila* operası da ilk kez Liszt'in aracılığıyla, 1877'de Weimar'da sahnelendi. 1875'te yaptığı evlilik, iki küçük oğlunun 1878'de ölmesinden sonra dağıldı; 1881'de karısını bıraktı.
 
       1880'lerde bütün Avrupa'da, en çok da İngiltere'de ünlüydü; Londra Filarmoni Derneği 1886'da ondan "Org" Senfonisi'ni istedi. Aynı yıl *Hayvanlar Karnavalı*'nı da bitirdi, ama ciddi bir besteci olarak adına zarar vereceği kaygısıyla eserin sağlığında çalınmasını yasakladı. Durmadan yolculuk etti, kışları Cezayir'de ve Mısır'da geçirdi; 1908'de *L'Assassinat du duc de Guise* filmi için müzik yazdı. Yaşlılığında Debussy'ye ve 20. yüzyılın yeni müziğine saldırdı, tutucu biri olarak anılır oldu. Aralık 1921'de, 86 yaşında Cezayir'de öldü ve La Madeleine'de devlet töreniyle uğurlandı. Bir yazısında sanatın güzellik ve karakter yaratmak için var olduğunu, duygunun ise sonra geldiğini söylemişti; Fauré ve Fauré'nin öğrencisi Ravel onu bir dahi olarak sayarlardı.
+    de: |-
+      Saint-Saëns wurde 1835 in Paris geboren. Sein Vater, Beamter im Innenministerium, starb an Tuberkulose, als Camille erst wenige Monate alt war, und der Junge wuchs bei seiner Mutter und deren Tante Charlotte Masson auf, die ihm Klavierunterricht gab. Noch vor seinem dritten Geburtstag zeigte sich sein absolutes Gehör, und mit zehn, 1846, gab er in der Salle Pleyel sein offizielles Debüt mit Konzerten von Mozart und Beethoven. Mit dreizehn kam er an das Pariser Conservatoire, wo er bei François Benoist Orgel und bei Fromental Halévy Komposition studierte. In der Schule war er ebenso begabt, und die Astronomie blieb sein Leben lang seine Liebhaberei.
+
+      1853 wurde er Organist an der Kirche Saint-Merri und 1858 an der Madeleine, der offiziellen Kirche des Kaiserreichs; Liszt hörte ihn dort und nannte ihn den größten Organisten der Welt. Von 1861 bis 1865 unterrichtete er Klavier an der École Niedermeyer, wo sein Schüler Gabriel Fauré ein Freund fürs Leben wurde. 1871, nach dem Deutsch-Französischen Krieg, gründete er die Société nationale de musique mit, um neue französische Musik zu fördern. Er bewunderte Liszts [[symphonic poem|sinfonische Dichtungen]] und schrieb eigene, darunter *Danse macabre*, und durch Liszt kam auch seine Oper *Samson et Dalila* zum ersten Mal auf die Bühne, 1877 in Weimar. Seine 1875 geschlossene Ehe zerbrach, nachdem 1878 beide kleinen Söhne gestorben waren; 1881 verließ er seine Frau.
+
+      In den 1880er-Jahren war er in ganz Europa berühmt, besonders in England, wo die Philharmonic Society in London 1886 seine „Orgelsinfonie“ in Auftrag gab. Im selben Jahr vollendete er auch den *Karneval der Tiere*, verbot aber Aufführungen zu seinen Lebzeiten, weil er fürchtete, das Werk könne seinem Ruf als ernsthafter Komponist schaden. Er reiste ständig, verbrachte die Winter in Algier und Ägypten und schrieb 1908 die Musik zum Film *L’Assassinat du duc de Guise*. Im Alter griff er Debussy und die neue Musik des 20. Jahrhunderts an und galt zunehmend als konservativ. Er starb im Dezember 1921 mit 86 Jahren in Algier und erhielt ein Staatsbegräbnis in der Madeleine. Einmal schrieb er, die Kunst sei dazu da, Schönheit und Charakter zu schaffen, das Gefühl komme erst danach; Fauré und dessen Schüler Ravel verehrten ihn als Genie.
   portrait:
     artist: Eugène Pirou
-    title: { en: Camille Saint-Saëns, tr: Camille Saint-Saëns }
+    title: { en: Camille Saint-Saëns, tr: Camille Saint-Saëns, de: "Camille Saint-Saëns" }
     year: "1880"
-    collection: { en: "Bibliothèque nationale de France, Paris", tr: "Fransa Ulusal Kütüphanesi, Paris" }
+    collection: { en: "Bibliothèque nationale de France, Paris", tr: "Fransa Ulusal Kütüphanesi, Paris", de: "Bibliothèque nationale de France, Paris" }
     image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Camille_Saint-Sa%C3%ABns_by_Eug%C3%A8ne_Pirou,_1880_(cropped,_retouched).jpg
     source_url: https://commons.wikimedia.org/wiki/File:Camille_Saint-Sa%C3%ABns_by_Eug%C3%A8ne_Pirou,_1880_(cropped,_retouched).jpg
     width: 2310
@@ -2861,20 +2879,23 @@
   birthday_note:
     en: "In November 1936 Bartók travelled to southern Turkey to record folk songs. With Ahmed Adnan Saygun and two young Ankara teachers, Ulvi Cemal Erkin and Necil Kazım Akses, he went from village to village around Osmaniye."
     tr: "Bartók Kasım 1936’da halk ezgisi kaydetmek için Türkiye’nin güneyine gitti. Ahmed Adnan Saygun ve Ankara’dan iki genç öğretmen, Ulvi Cemal Erkin ile Necil Kâzım Akses ile birlikte Osmaniye çevresinde köy köy dolaştı."
+    de: "Im November 1936 reiste Bartók in den Süden der Türkei, um Volkslieder aufzunehmen. Mit Ahmed Adnan Saygun und zwei jungen Lehrern aus Ankara, Ulvi Cemal Erkin und Necil Kazım Akses, zog er rund um Osmaniye von Dorf zu Dorf."
   birthday_line:
     en: "Born on this day in 1881, in Nagyszentmiklós."
     tr: "1881’de bugün Nagyszentmiklós’ta doğdu."
+    de: "An diesem Tag im Jahr 1881 in Nagyszentmiklós geboren."
   died: 1945
   era: modern
   names:
     en: { name: Béla Bartók, short: Bartók }
     tr: { name: Béla Bartók, short: Bartók, short_genitive: Bartók’un }
-  nationality: { en: Hungarian, tr: Macar }
+    de: { name: Béla Bartók, short: Bartók, short_genitive: Bartóks }
+  nationality: { en: Hungarian, tr: Macar, de: ungarisch }
   facts:
-    born: { en: "25 March 1881, Nagyszentmiklós, Hungary (now Sânnicolau Mare, Romania)", tr: "25 Mart 1881, Nagyszentmiklós, Macaristan (bugün Sânnicolau Mare, Romanya)" }
-    died: { en: "26 September 1945, New York", tr: "26 Eylül 1945, New York" }
-    symphonies: { en: "None numbered; the *Concerto for Orchestra* fills the role", tr: "Numaralı senfonisi yok; *Orkestra için Konçerto* bu yeri tutar" }
-    best_known_for: { en: "*Concerto for Orchestra*, six string quartets, *Music for Strings, Percussion and Celesta*", tr: "*Orkestra için Konçerto*, altı yaylı dörtlü, *Yaylılar, Vurmalılar ve Çelesta için Müzik*" }
+    born: { en: "25 March 1881, Nagyszentmiklós, Hungary (now Sânnicolau Mare, Romania)", tr: "25 Mart 1881, Nagyszentmiklós, Macaristan (bugün Sânnicolau Mare, Romanya)", de: "25. März 1881, Nagyszentmiklós, Ungarn (heute Sânnicolau Mare, Rumänien)" }
+    died: { en: "26 September 1945, New York", tr: "26 Eylül 1945, New York", de: "26. September 1945, New York" }
+    symphonies: { en: "None numbered; the *Concerto for Orchestra* fills the role", tr: "Numaralı senfonisi yok; *Orkestra için Konçerto* bu yeri tutar", de: "Keine nummerierte; das *Konzert für Orchester* nimmt ihren Platz ein" }
+    best_known_for: { en: "*Concerto for Orchestra*, six string quartets, *Music for Strings, Percussion and Celesta*", tr: "*Orkestra için Konçerto*, altı yaylı dörtlü, *Yaylılar, Vurmalılar ve Çelesta için Müzik*", de: "*Konzert für Orchester*, sechs Streichquartette, *Musik für Saiteninstrumente, Schlagzeug und Celesta*" }
   bio:
     en: |-
       Bartók was born in 1881 in Nagyszentmiklós, then in Hungary and now in Romania. His father, the director of an agricultural school, died when he was seven, and his mother moved the family several times before settling in Pozsony (now Bratislava). He gave his first public recital at eleven and from 1899 to 1903 studied the piano and composition at the Academy of Music in Budapest, where he met Zoltán Kodály. His early works, such as the symphonic poem *Kossuth* (1903), were written in a late-Romantic style.
@@ -2888,11 +2909,17 @@
       1904’te Lidi Dósa adlı genç bir kadının halk şarkıları söylediğini duydu; kısa süre sonra Kodály ile birlikte köy köy dolaşıp Macar, Slovak ve Rumen şarkıları derlemeye, bunların çoğunu fonografla kaydetmeye başladı. Daha sonra Cezayir’de (1913) ve Türkiye’de (1936) de derleme yaptı. Alışılmadık dizileri ve düzensiz ritimleriyle eski köylü ezgileri onun müziğini kökten değiştirdi. 1907’den 1934’e kadar Budapeşte Akademisi’nde piyano öğretti. *Mavi Sakal’ın Şatosu* operasını (1911), *Tahta Prens* ve *Mucizevi Mandarin* balelerini, altı yaylı dörtlüyü, *Yaylılar, Vurmalılar ve Çelesta için Müzik*’i (1936) ve bir kısmını oğlu Péter için yazdığı piyano parçaları dizisi *Mikrokosmos*’u yazdı.
 
       Macaristan Nazi Almanyası’na yaklaşırken, Ekim 1940’ta ikinci eşi piyanist Ditta Pásztory ile Amerika Birleşik Devletleri’ne göç etti. Oradaki hayat zordu: az para, az konser ve 1943’ten itibaren onu öldürecek olan lösemi. Serge Koussevitzky’nin bir siparişi, en sevilen eseri olan *Orkestra için Konçerto*’yu (1943) doğurdu. 26 Eylül 1945’te New York’ta öldü; Üçüncü Piyano Konçertosu neredeyse bitmiş, bir Viyola Konçertosu da taslak halinde kalmıştı. 1988’de naaşı Budapeşte’ye getirildi ve devlet töreniyle yeniden toprağa verildi.
+    de: |-
+      Bartók wurde 1881 in Nagyszentmiklós geboren, das damals zu Ungarn gehörte und heute in Rumänien liegt. Sein Vater, Direktor einer Landwirtschaftsschule, starb, als Béla sieben Jahre alt war, und die Mutter zog mit der Familie mehrmals um, bevor sie sich in Pressburg (heute Bratislava) niederließ. Mit elf gab er sein erstes öffentliches Konzert, und von 1899 bis 1903 studierte er Klavier und Komposition an der Musikakademie in Budapest, wo er Zoltán Kodály kennenlernte. Seine frühen Werke, etwa die sinfonische Dichtung *Kossuth* (1903), sind im spätromantischen Stil geschrieben.
+
+      1904 hörte er eine junge Frau, Lidi Dósa, Volkslieder singen, und bald zogen er und Kodály von Dorf zu Dorf und sammelten ungarische, slowakische und rumänische Lieder; viele davon nahmen sie mit dem Phonographen auf. Später sammelte er auch in Algerien (1913) und in der Türkei (1936). Die alten Bauernweisen mit ihren ungewöhnlichen Tonleitern und unregelmäßigen Rhythmen verwandelten seine eigene Musik. Von 1907 bis 1934 unterrichtete er Klavier an der Budapester Akademie. Er schrieb die Oper *Herzog Blaubarts Burg* (1911), die Ballette *Der holzgeschnitzte Prinz* und *Der wunderbare Mandarin*, sechs Streichquartette, die *Musik für Saiteninstrumente, Schlagzeug und Celesta* (1936) und den *Mikrokosmos*, eine Folge von Klavierstücken, die er zum Teil für seinen Sohn Péter schrieb.
+
+      Als sich Ungarn dem nationalsozialistischen Deutschland annäherte, wanderte er im Oktober 1940 mit seiner zweiten Frau, der Pianistin Ditta Pásztory, in die Vereinigten Staaten aus. Das Leben dort war hart: wenig Geld, wenige Auftritte und ab 1943 die Leukämie, an der er sterben sollte. Ein Auftrag von Serge Koussevitzky führte zum *Konzert für Orchester* (1943), seinem beliebtesten Werk. Er starb am 26. September 1945 in New York; sein 3. Klavierkonzert hinterließ er fast vollendet, ein Bratschenkonzert in Skizzen. 1988 wurden seine sterblichen Überreste nach Budapest gebracht und nach einem Staatsbegräbnis neu beigesetzt.
   portrait:
-    artist: { en: Unknown photographer, tr: Fotoğrafçısı bilinmiyor }
-    title: { en: Béla Bartók, tr: Béla Bartók }
+    artist: { en: Unknown photographer, tr: Fotoğrafçısı bilinmiyor, de: "Fotograf unbekannt" }
+    title: { en: Béla Bartók, tr: Béla Bartók, de: "Béla Bartók" }
     year: "1922"
-    collection: { en: "United Nations Office at Geneva Library (League of Nations archives)", tr: "Birleşmiş Milletler Cenevre Ofisi Kütüphanesi (Milletler Cemiyeti arşivi)" }
+    collection: { en: "United Nations Office at Geneva Library (League of Nations archives)", tr: "Birleşmiş Milletler Cenevre Ofisi Kütüphanesi (Milletler Cemiyeti arşivi)", de: "Bibliothek des Büros der Vereinten Nationen in Genf (Archiv des Völkerbunds)" }
     image_url: https://commons.wikimedia.org/wiki/Special:FilePath/B%C3%A9la_Bart%C3%B3k_WDL11594.png
     source_url: https://commons.wikimedia.org/wiki/File:B%C3%A9la_Bart%C3%B3k_WDL11594.png
     width: 1024
