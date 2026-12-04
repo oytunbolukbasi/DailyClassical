@@ -100,6 +100,11 @@ export const AUTH_RATE_LIMITS = {
   adminVerify: [
     { scope: "ip", limit: 20, windowMs: 15 * MINUTE },
   ],
+  contact: [
+    // The website's contact form (routes/contact.ts): each message is an email to our inbox.
+    { scope: "email", limit: 5, windowMs: HOUR },
+    { scope: "ip", limit: 10, windowMs: HOUR },
+  ],
   passwordResetConfirm: [
     // Tokens are 256-bit, so this is about scrypt CPU rather than guessing.
     { scope: "ip", limit: 20, windowMs: 15 * MINUTE },

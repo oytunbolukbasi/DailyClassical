@@ -2,108 +2,133 @@
   "birthday.line %@ %lld": {
     "en": "%1$@ birthday · %2$lld years",
     "tr": "%1$@ doğum günü · %2$lld yıl",
+    "de": "%1$@ Geburtstag · %2$lld Jahre",
     "comment": "Today, under the date chip. %1$@ is the possessive short name (Mozart’s / Mozart’ın)."
   },
   "birthday.overline %lld": {
     "en": "Born on this day · %lld years ago",
-    "tr": "Bugün doğdu · %lld yıl önce"
+    "tr": "Bugün doğdu · %lld yıl önce",
+    "de": "Heute vor %lld Jahren geboren"
   },
   "birthday.overline.baptism %lld": {
     "en": "Baptised on this day · %lld years ago",
-    "tr": "Bugün vaftiz edildi · %lld yıl önce"
+    "tr": "Bugün vaftiz edildi · %lld yıl önce",
+    "de": "Heute vor %lld Jahren getauft"
   },
   "birthday.pieces %@ %@": {
     "en": "Pieces by %1$@",
     "tr": "%2$@ eserleri",
+    "de": "Werke von %1$@",
     "comment": "%1$@ short name (EN), %2$@ possessive (TR: Mozart’ın)."
   },
   "birthday.openToday": {
     "en": "Open today",
-    "tr": "Bugün açık"
+    "tr": "Bugün açık",
+    "de": "Heute freigeschaltet"
   },
   "birthday.today": {
     "en": "Today",
-    "tr": "Bugün"
+    "tr": "Bugün",
+    "de": "Heute"
   },
   "birthday.two.title": {
     "en": "Born on this day",
-    "tr": "Bugün doğdular"
+    "tr": "Bugün doğdular",
+    "de": "Heute geboren"
   },
   "birthday.two.footnote": {
     "en": "Each opens that composer’s birthday page.",
-    "tr": "Her biri o bestecinin doğum günü sayfasını açar."
+    "tr": "Her biri o bestecinin doğum günü sayfasını açar.",
+    "de": "Jeder Name öffnet die jeweilige Geburtstagsseite."
   },
   "birthday.library.show": {
     "en": "Show them",
-    "tr": "Göster"
+    "tr": "Göster",
+    "de": "Anzeigen"
   },
   "birthday.library.ended %@": {
     "en": "%@ birthday is over, and those pieces have closed again.",
-    "tr": "%@ doğum günü bitti; o eserler yeniden kilitlendi."
+    "tr": "%@ doğum günü bitti; o eserler yeniden kilitlendi.",
+    "de": "%@ Geburtstag ist vorbei, die Werke sind wieder gesperrt."
   },
   "birthday.library.premium": {
     "en": "They stay open with Premium",
-    "tr": "Premium ile açık kalırlar"
+    "tr": "Premium ile açık kalırlar",
+    "de": "Mit Premium bleiben sie freigeschaltet"
   },
   "birthday.notification.title %@ %lld": {
     "en": "%1$@, %2$lld years",
-    "tr": "%1$@ %2$lld yaşında"
+    "tr": "%1$@ %2$lld yaşında",
+    "de": "%2$lld Jahre %1$@"
   },
   "birthday.notification.sameFree %@ %@": {
     "en": "Today’s piece is %1$@, and all %2$@ pieces are open today.",
-    "tr": "Bugünün eseri %1$@; bugün bütün %2$@ eserleri açık."
+    "tr": "Bugünün eseri %1$@; bugün bütün %2$@ eserleri açık.",
+    "de": "Das Werk des Tages ist %1$@, und heute sind alle Werke von %2$@ frei zugänglich."
   },
   "birthday.notification.samePremium %@": {
     "en": "Today’s piece is %@.",
-    "tr": "Bugünün eseri: %@."
+    "tr": "Bugünün eseri: %@.",
+    "de": "Das Werk des Tages ist %@."
   },
   "birthday.notification.otherFree %@ %@ %@": {
     "en": "All %1$@ pieces are open today. Today’s piece: %2$@, %3$@.",
-    "tr": "Bugün bütün %1$@ eserleri açık. Bugünün eseri: %2$@, %3$@."
+    "tr": "Bugün bütün %1$@ eserleri açık. Bugünün eseri: %2$@, %3$@.",
+    "de": "Heute sind alle Werke von %1$@ frei zugänglich. Das Werk des Tages: %2$@, %3$@."
   },
   "birthday.notification.otherPremium %@ %@ %@": {
     "en": "Today’s piece: %2$@, %3$@. %1$@ is in the Library.",
-    "tr": "Bugünün eseri: %2$@, %3$@. %1$@ Kitaplık’ta."
+    "tr": "Bugünün eseri: %2$@, %3$@. %1$@ Kitaplık’ta.",
+    "de": "Das Werk des Tages: %2$@, %3$@. %1$@ finden Sie in der Bibliothek."
   },
   "birthday.notification.giftOnly %@": {
     "en": "All %@ pieces are open today.",
-    "tr": "Bugün bütün %@ eserleri açık."
+    "tr": "Bugün bütün %@ eserleri açık.",
+    "de": "Heute sind alle Werke von %@ frei zugänglich."
   },
   "widget.birthday %@ %lld": {
     "en": "%1$@ birthday · %2$lld",
     "tr": "%1$@ %2$lld yaşında",
+    "de": "%1$@ · %2$lld. Geburtstag",
     "comment": "Widget overline. EN %1$@ is the possessive (Mozart’s), TR the plain short name."
   },
   "birthday.gift %@": {
     "en": "A birthday gift: all %@ pieces are open today.",
-    "tr": "Doğum günü armağanı: bugün bütün %@ eserleri açık."
+    "tr": "Doğum günü armağanı: bugün bütün %@ eserleri açık.",
+    "de": "Ein Geburtstagsgeschenk: Heute sind alle Werke von %@ frei zugänglich."
   },
   "birthday.composer.gift %@": {
     "en": "All %@ pieces are open today",
-    "tr": "Bugün bütün %@ eserleri açık"
+    "tr": "Bugün bütün %@ eserleri açık",
+    "de": "Heute sind alle Werke von %@ frei zugänglich"
   },
   "birthday.library.line %@ %@": {
     "en": "%1$@ birthday: all %2$@ pieces are open today.",
-    "tr": "%1$@ doğum günü: bugün bütün %2$@ eserleri açık."
+    "tr": "%1$@ doğum günü: bugün bütün %2$@ eserleri açık.",
+    "de": "%1$@ Geburtstag: Heute sind alle Werke von %2$@ frei zugänglich."
   },
   "birthday.line.many %@": {
     "en": "%@ · birthdays",
     "tr": "%@ · doğum günleri",
+    "de": "%@ · Geburtstage",
     "comment": "Today, two or three composers share the day: a list of short names (“Brahms and Tchaikovsky”)."
   },
   "birthday.gift.many %@": {
     "en": "A birthday gift: all %@ pieces are open today.",
     "tr": "Doğum günü armağanı: bugün bütün %@ eserleri açık.",
+    "de": "Ein Geburtstagsgeschenk: Heute sind alle Werke von %@ frei zugänglich.",
     "comment": "A list of short names."
   },
   "birthday.notification.also %@": {
     "en": "Also born on this day: %@.",
     "tr": "Bugün ayrıca %@ doğdu.",
+    "de": "Ebenfalls heute geboren: %@.",
     "comment": "A list of short names."
   },
   "birthday.signature.accessibilityLabel %@": {
     "en": "%@’s signature",
     "tr": "%@ imzası",
+    "de": "Unterschrift von %@",
     "comment": "%@: EN short name, TR genitive is not needed (“Mozart imzası”)."
   }
 }

@@ -4,12 +4,16 @@ Son güncelleme: 25 Kasım 2026
 
 DailyClassical (“biz”), her gün bir klasik eseri bir dinleme rehberiyle sunan bir uygulamadır. Bu politika, uygulamanın ve sunucumuzun hangi bilgileri neden işlediğini ve sizin hangi seçeneklere sahip olduğunuzu açıklar.
 
+## Veri sorumlusu
+
+Verilerinizin sorumlusu İsmail Oytun Bölükbaşı’dır: Çınar Mahallesi, Akalın Sokak No. 4/14, 34841 Maltepe, İstanbul, Türkiye. E-posta: [hello@dailyclassical.co](mailto:hello@dailyclassical.co). Ayrıca bkz. [Künye](/imprint?locale=tr).
+
 ## Kısaca
 
 - DailyClassical’ı hesap açmadan kullanabilirsiniz. Bu durumda sunucularımızda, size bağlanmayan anonim kullanım sayıları ve çökme raporları dışında sizinle ilgili hiçbir bilgi saklamayız.
 - Hesap açarsanız e-posta adresinizi, şifrenizin korunmuş bir biçimini, dilinizi ve favorilerinizi saklarız.
 - Satın almaları Apple yönetir. Ödeme bilgilerinizi hiçbir zaman görmeyiz.
-- Uygulamada reklam ve takip yoktur: tek üçüncü taraf kodu, kendi reklam kampanyalarımızı reklam tanımlayıcısı olmadan ölçen, sınırlı moddaki Meta SDK’dır (bkz. Reklam ölçümü). Verilerinizi asla satmayız.
+- Uygulamada reklam ve takip yoktur. Kendi reklam kampanyalarımızı ölçmek için uygulama, reklam verdiğimiz platformlara birkaç anonim adım bildirebilir; bunu reklam tanımlayıcısı olmadan ve AB, AEA, Birleşik Krallık ve İsviçre’de yalnızca onayınızla yapar (bkz. Reklam ölçümü). Verilerinizi asla satmayız.
 
 ## İşlediğimiz bilgiler
 
@@ -21,7 +25,7 @@ Ayarlarınız (dil, tema, günlük hatırlatıcı saati) ve açtığınız eserl
 
 **Çökme ve performans raporları.** Uygulama çöktüğünde, donduğunda, yavaş açıldığında ya da çok fazla işlemci zamanı veya depolama kullandığında iOS teknik bir rapor hazırlar (Apple’ın MetricKit’i) ve bunu uygulamaya daha sonraki bir açılışta verir; uygulama da raporu sunucumuza gönderir. Raporda uygulamanın ve iOS’un sürümü, cihaz modeli (örneğin “iPhone17,2”) ve hatanın programın neresinde olduğu bulunur; yazdığınız ya da okuduğunuz bir şey, herhangi bir tanımlayıcı ya da hesabınıza bağlı bir bilgi bulunmaz. Bu raporları yalnızca hataları bulup düzeltmek için kullanır, 180 gün sonra sileriz.
 
-**Reklam ölçümü.** Hangi reklamlarımızın insanları uygulamaya getirdiğini öğrenmek için uygulama, Meta’nın yazılım geliştirme kitini (Meta SDK) sınırlı modda içerir. SDK Meta’ya uygulamanın kurulduğunu ve açıldığını; karşılama ekranlarının bittiğini, bir eser sayfasının ilk kez açıldığını, ücretsiz denemenin başladığını ya da bir satın alma yapıldığını (fiyatıyla) bildirir. Ad, e-posta adresi ya da hesap bilgisi göndermez ve reklam tanımlayıcısını hiç kullanmaz: takip izni istemediğimiz için Meta bu bilgileri yalnızca toplu ve gizliliği koruyan biçimde (Toplu Olay Ölçümü ve Apple’ın SKAdNetwork / AdAttributionKit’i) kampanyalarımızı ölçmek için kullanabilir. Apple ayrıca her reklam kurulum raporunun gecikmeli ve kimliksiz bir kopyasını bize gönderir; kampanyayı ve uygulamanın ilk günlerde ne kadar kullanıldığını gösterir. Meta’nın bu bilgileri nasıl işlediği Meta’nın Gizlilik İlkesi’nde (facebook.com/privacy/policy) anlatılır.
+**Reklam ölçümü.** Hangi reklamlarımızın insanları uygulamaya getirdiğini öğrenmek için uygulama, reklam verdiğimiz platformların yazılım geliştirme kitlerini içerebilir. Şu anda bir platform vardır: Meta (Facebook ve Instagram), sınırlı moddaki Meta SDK aracılığıyla. SDK platforma uygulamanın kurulduğunu ve açıldığını; karşılama ekranlarının bittiğini, bir eser sayfasının ilk kez açıldığını, ücretsiz denemenin başladığını ya da bir satın alma yapıldığını (fiyatıyla) bildirir. Ad, e-posta adresi ya da hesap bilgisi göndermez ve reklam tanımlayıcısını hiç kullanmaz: takip izni istemediğimiz için platform bu bilgileri yalnızca toplu ve gizliliği koruyan biçimde (Meta için Toplu Olay Ölçümü ve Apple’ın SKAdNetwork / AdAttributionKit’i) kampanyalarımızı ölçmek için kullanabilir. App Store ülkeniz AB, AEA, Birleşik Krallık ya da İsviçre’deyse SDK siz izin verene kadar başlamaz; diğer ülkelerde siz kapatmadıkça çalışır. Tercihinizi istediğiniz zaman Ayarlar › Gizlilik › Reklam ölçümü’nden değiştirebilirsiniz. Apple ayrıca her reklam kurulum raporunun gecikmeli ve kimliksiz bir kopyasını bize gönderir; kampanyayı ve uygulamanın ilk günlerde ne kadar kullanıldığını gösterir, bunda hiçbir platformun kodu yer almaz. Meta’nın bu bilgileri nasıl işlediği Meta’nın Gizlilik İlkesi’nde (facebook.com/privacy/policy) anlatılır. Yeni bir platformu, kodunu uygulamaya eklemeden önce bu listeye ekleriz.
 
 **Hesap açtığınızda.** Şunları saklarız:
 
@@ -49,12 +53,12 @@ E-posta adresinizi doğrulamak ya da şifrenizi sıfırlamak için size kısa bi
 ## Yapmadıklarımız
 
 - Uygulamada reklam göstermeyiz.
-- Üçüncü taraf analitik yazılımı kullanmayız; sizi başka uygulama ve sitelerde takip etmeyiz. Meta SDK yalnızca reklamlarımızı ölçmek için sınırlı modda çalışır (bkz. Reklam ölçümü).
+- Üçüncü taraf analitik yazılımı kullanmayız; sizi başka uygulama ve sitelerde takip etmeyiz. Reklam platformlarının kodu yalnızca Reklam ölçümü bölümünde anlatıldığı gibi reklamlarımızı ölçmek için çalışır.
 - Bilgilerinizi satmayız ve başkalarının pazarlaması için kimseyle paylaşmayız.
 
 ## Bilgilerinizi neden kullanıyoruz
 
-Hesap bilgilerinizi istediğiniz hizmeti sunmak için kullanırız: girişinizi yapmak, favorilerinizi cihazlar arasında korumak ve Premium’a erişiminizi sağlamak. Bildirim anahtarını ve etiketlerini yalnızca kendi bildirim ve mesajlarımızı göndermek için kullanırız. Anonim kullanım sayılarını hangi eserlerin okunduğunu anlamak ve kataloğu planlamak için, çökme ve performans raporlarını hataları düzeltmek için; teknik istek verilerini ve kötüye kullanım sayaçlarını ise hizmeti erişilebilir ve güvenli tutmaktaki meşru menfaatimiz nedeniyle kullanırız. Kanunun bilgi saklamamızı ya da paylaşmamızı gerektirdiği durumlarda bunu yalnızca o ölçüde yaparız.
+Hesap bilgilerinizi istediğiniz hizmeti sunmak için kullanırız: girişinizi yapmak, favorilerinizi cihazlar arasında korumak ve Premium’a erişiminizi sağlamak. Bildirim anahtarını ve etiketlerini yalnızca kendi bildirim ve mesajlarımızı göndermek için kullanırız. Anonim kullanım sayılarını hangi eserlerin okunduğunu anlamak ve kataloğu planlamak için, çökme ve performans raporlarını hataları düzeltmek için; teknik istek verilerini ve kötüye kullanım sayaçlarını ise hizmeti erişilebilir ve güvenli tutmaktaki meşru menfaatimiz nedeniyle kullanırız. Kanunun bilgi saklamamızı ya da paylaşmamızı gerektirdiği durumlarda bunu yalnızca o ölçüde yaparız. Reklam ölçümü, kanunun gerektirdiği yerlerde (AB, AEA, Birleşik Krallık ve İsviçre) onayınıza, diğer yerlerde hangi reklamların işe yaradığını bilmekteki meşru menfaatimize dayanır; her iki durumda da Ayarlar’dan kapatabilirsiniz.
 
 ## Hizmet sağlayıcılar
 
@@ -65,11 +69,15 @@ DailyClassical’ı çalıştırmak için, verileri yalnızca bizim adımıza i�
 - **Resend** e-postalarımızı iletir (doğrulama kodları, şifre sıfırlama).
 - **RevenueCat** uygulama içi satın almaları ve abonelik durumunu yönetir (Amerika Birleşik Devletleri).
 
-Bu sağlayıcılar Amerika Birleşik Devletleri’nde olduğundan bilgileriniz yurt dışında işlenebilir. Verileri sektör standardı güvenlik önlemleri ve sözleşmesel güvencelerle koruyan sağlayıcıları seçiyoruz.
+Bu sağlayıcılar Amerika Birleşik Devletleri’nde olduğundan bilgileriniz yurt dışında işlenebilir. Verileri sektör standardı güvenlik önlemleriyle koruyan sağlayıcıları seçiyoruz. AB, AEA, Birleşik Krallık ve İsviçre’den yapılan aktarımlar, Avrupa Komisyonu’nun Standart Sözleşme Hükümlerine ya da sağlayıcı sertifikalıysa AB–ABD Veri Gizliliği Çerçevesi’ne dayanır.
 
 ## E-postalar
 
 Yalnızca hesabınız için gereken e-postaları göndeririz: e-posta doğrulama kodları, şifre sıfırlama bağlantıları ve bir karşılama mesajı. Bülten ya da pazarlama e-postası göndermeyiz.
+
+## İletişim formu
+
+Sitemizdeki iletişim formuyla bize yazarsanız adınız (verdiyseniz), e-posta adresiniz ve mesajınız Resend aracılığıyla gelen kutumuza iletilir. Bunları yalnızca size yanıt vermek için kullanır, yazışma sonuçlandığında sileriz. Form sunucumuzda hiçbir şey saklamaz.
 
 ## Bilgileri ne kadar süre saklıyoruz
 

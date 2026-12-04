@@ -222,6 +222,65 @@ Rules the parser and app rely on:
 - Yaml keeps English keys; translate `title`, `key`, `hook`, `painting.title`, `painting.collection` (Viyana, Moskova), `pairing_note`; add `composer_display`. Recording fields stay as on the album.
 - Pizzicato is "parmakla çekmek" (never "koparmak").
 
+### 6.7a German (de, from version 1.6)
+
+Translate **from the English file**, not the Turkish one. Same facts, stops, times, bullet counts and movement sections; nothing added, nothing dropped. Write the German a German programme-note editor would publish: natural, plain, short sentences, not English word order. Avoid needless Anglicisms ("Aufnahme", not "Recording"; "Werk", not "Piece").
+
+**Voice.** Address the reader as **Sie** (capitalised), everywhere: app, notifications, emails, content. Content rarely addresses the reader except in "Hörtipps" and the stops table header.
+
+**Labels** (the parser reads them; exact spelling):
+
+| English | German |
+| --- | --- |
+| The big picture | Überblick |
+| In one line: | Kurz gesagt: |
+| Movements | Sätze |
+| Summary | Zusammenfassung |
+| Main ideas | Hauptgedanken |
+| Listening stops | Hörstationen |
+| Things to notice | Hörtipps |
+| In this recording | In dieser Aufnahme |
+| Threads | Rote Fäden |
+
+- Movements table: `| | Tempo | Tonart | Takt | Dauer |`; `Title` → `Titel`, `Title or tempo` → `Titel oder Tempo`. Stops table: `| Zeit | Was Sie hören | Was geschieht |`.
+- "Near the end" → "Gegen Ende", "Last minute" → "Letzte Minute", "Last 40 seconds" → "Letzte 40 Sekunden", "Mid-development" → "Mitte der Durchführung", "Immediately after" → "Unmittelbar danach", "Opening" → "Beginn". Keep `≈`, `m:ss`, and the en dash in ranges (`9:30–10:30`), never "bis".
+- Movement headings `### I. <heading>`: Italian tempo words stay as they are, punctuation as in the English file (`Allegro con brio`, `Marcia funebre: Adagio assai`); descriptive English headings are translated (`Dance of the Knights` → `Tanz der Ritter`), or use the German original title where the work has one.
+
+**Titles and keys** (German concert-programme usage):
+- Keys: major with capital letter and `-Dur`, minor with lower case and `-Moll`: `C-Dur`, `c-Moll`, `Es-Dur`, `fis-Moll`. German note names: E-flat = **Es**, A-flat = **As**, D-flat = **Des**, G-flat = **Ges**, **B-flat = B**, **B = H** (B major = `H-Dur`, B minor = `h-Moll`), F-sharp = Fis, C-sharp = Cis. Check every key twice; B/H is the classic mistake.
+- `title` without "in": `Klavierkonzert Nr. 2 c-Moll`, `Sinfonie Nr. 3 Es-Dur „Eroica“`. Use **Sinfonie** (not Symphonie) except in original titles (`Symphonie fantastique`). Forms: Klavierkonzert, Violinkonzert, Cellokonzert, Konzert, Klaviersonate, Sonate, Streichquartett, Klaviertrio, Ouvertüre, Sinfonische Dichtung, Suite, Messe.
+- `catalogue`: `op. 18` (lower case), `op. 7 Nr. 3`, `KV 467` (Mozart's K. becomes KV), `BWV`, `HWV`, `Hob. I:94`, `D 929`, `RV`, `WoO`. "No." is always **Nr.**
+- Works with an original German title keep it (`Ein deutsches Requiem`, `Eine kleine Nachtmusik`, `Das Lied von der Erde`, `Verklärte Nacht`); other non-English originals as in German usage (`Le Sacre du printemps` stays French; established German titles win where they exist: `Die Moldau`, `Bilder einer Ausstellung`, `Der Nussknacker`, `Schwanensee`).
+- **Sung texts:** when the work sets German words (Brahms Requiem, Schubert, Mahler, Bach cantatas and Passions, Beethoven 9), quote the **original German text** (e.g. Luther's Bible as Brahms set it), never a back-translation of the English. Latin and Italian texts stay in the original, with a German gloss if the English gives one.
+
+**Names.** Composers as `composers.yaml` › `names.de` (German conventional spelling: Tschaikowsky, Rachmaninow, Schostakowitsch, Prokofjew, Strawinsky, Rimski-Korsakow, Mussorgski, Chatschaturjan, Skrjabin, Händel; Czech, Polish etc. names keep their diacritics: Dvořák, Janáček). `short_genitive`: `Mozarts`, `Bachs`, `Brahms’`, `Liszts`, `Ravels` (apostrophe after s, ß, x, z). Performers, orchestras, labels and venues in recording fields stay exactly as on the album.
+
+**Wording fixed by sample set 1** (reference: `content/research/de-sample-1.shared.md` §3). Instruments: Celli, Bratschen, Violinen, Bässe / tiefe Streicher, das volle Blech; orchestral "drums" = Pauken. tune = Melodie, theme/subject = Thema, "Theme 1/2" = `Thema 1/2`, second group = zweite Themengruppe, home key = Grundtonart, bar = Takt, metre = Taktart, climax = Höhepunkt, build-up = Steigerung, bridge = Überleitung. Linked terms keep a fixed frame: `im [[pizzicato|Pizzicato]]`, `im [[unison|Unisono]]`, `Die [[coda|Coda]] im *Presto*` (no hyphen compounds between italics and links). People: rephrase to avoid the generic masculine for mixed groups ("zwei großen deutschen Stimmen"; "Hörerinnen und Hörer"); no gender star. Other works, films and paintings: the established German title where one exists (*Leonoren-Ouvertüre*, *Die Geschöpfe des Prometheus*, *Begegnung* for *Brief Encounter*, *Der Judenfriedhof*), otherwise the original; song titles stay original. Year ranges in full (`1803–1804`). English glosses of German words are dropped. **Bible quotations:** Luther's wording as the composer set it, modern spelling (`dass`, `muss`) but Luther's word forms kept (`bleibet`, `Erlöseten`, `hie`); German book names and verse format (`Matthäus 5,4`, `1. Korinther 15,51`) and **Luther numbering** (psalm superscriptions count, so KJV Psalm 39:4 = `Psalm 39,5`; Sirach 51:27 = `51,35`): the one place a German number may differ from the English.
+
+**Rules from the independent review of set 1** (these errors multiply across a batch; check each one):
+- **Pronouns:** after a sentence with two nouns of the same gender (Finale/Ballett, Satz/Konzert), repeat the noun instead of „es“/„sein“. Both meaning errors in set 1 came from this.
+- **Ton, not Note,** for anything heard (`kurze Töne`); *Note* is the written sign. Home chord = `Dreiklang der Grundtonart` (never „Grundakkord“).
+- **Calques to avoid:** busy ≠ geschäftig (→ bewegt, lebhaft); close harmony ≠ enge Harmonie (→ dicht beieinander, in enger Lage); for everyone ≠ für alle (→ im ganzen Orchester); has the tune ≠ hat die Melodie (→ die Melodie liegt in …); tracks 1–4 ≠ steht auf den Titeln (→ umfasst die Titel 1–4); explodes into ≠ bricht in … aus (→ entlädt sich in …); anxious ≠ ängstlich (→ unruhig); glory ≠ Ruhm (→ Glanz, Herrlichkeit); grander ≠ größer (→ breiter, gewichtiger); shuddering ≠ schaudernd (→ bebend); a run (race) ≠ Lauf (that is a scale run; → Schlussspurt); pull against ≠ gegen … ziehen (→ sich gegen … stemmen).
+- **Syntax:** no trailing participles („…, von der Kritik verrissen“ → „; die Kritik verriss sie“) and no fronted adjective groups („Zuerst leise …, sammelt …“). A colon before a direct quotation after verbs of saying or singing („singt der Chor: „…““).
+- **Variety:** „Melodie“ and „kehrt zurück“ are defaults, not fixed equations; vary with Thema, Weise, Gesang, Linie; erklingt erneut, Wiederkehr, ist wieder da.
+- **People:** collective or neutral nouns first: Publikum (listeners, audience), Fachleute / die Forschung (musicologists, scholars), Solostimme / Solo (soloist; never a masculine for a female singer). „Hörerinnen und Hörer“ only where no neutral noun fits.
+- **Quotations of German speakers** (letters, Beethoven, Schumann, Ries, Brahms) are quoted in their original wording from a cited source, never back-translated from the English; if the source can't be found, paraphrase without quotation marks.
+- **Ordinals:** digits in prose (`die 1. Sinfonie`, `das 2. Klavierkonzert`); a capitalised word only when the noun is dropped (`Beethovens Neunte`); movements stay in words (`im zweiten Satz`). **Portrait titles:** follow the English; "Portrait of X" = `Bildnis` + genitive (`Bildnis Franz Schuberts`), the art-history term, never „Porträt“. Verbs with a pejorative ring (`zerfällt`) are avoided for neutral structure (`gliedert sich in zwei Hälften`).
+- **Homonyms:** Kadenz (cadenza; a harmonic cadence is `Schlusswendung` in prose), Satz (movement; use `Phrase` for a musical phrase).
+- Section label **Things to notice = `Hörtipps`**.
+
+**Composer sheets** (`composers.yaml`, a `de:` beside every `{en, tr}`; plain strings get none). `nationality.de`: lower-case adjective (`deutsch`, `russisch`, `deutsch-britisch`, `österreichisch, später amerikanisch`), never `Deutscher`/`Deutsch`. Works in prose: `die 5. Sinfonie`, `das 2. Klavierkonzert` (not italic, as the English); titles the English italicises keep italics with their German title (`*Ein deutsches Requiem*`, `*Sinfonische Tänze*`). `facts.symphonies`: number word (`Neun`). `birthday_line`: participle sentence without subject, `An diesem Tag im Jahr 1833 in Hamburg geboren.` / `… getauft.` Places in German (`Gouvernement Nowgorod`, `Vierwaldstättersee`); Russian names in German transliteration (`Swerew`, `Natalja`, `Bolschoi-Theater`). Measures converted where the English uses feet or miles. Reference: `content/research/de-composers-sample-1.md`.
+
+**Paintings.** `painting.title`: the German title where the work has an established one (German-speaking museums, German painters), otherwise a faithful German translation. `painting.collection`: museum name in its original language or established German form, city in German (Wien, München, Moskau, Sankt Petersburg, Florenz, Venedig, Mailand, Rom, Prag, Warschau, Den Haag): `Staatliche Tretjakow-Galerie, Moskau`, `Musée du Louvre, Paris`, `National Gallery, London`. `painting.year`: `um 1709` for c., `1894–1895`.
+
+**Typography and numbers.** German quotes „…“ (nested ‚…‘), written directly in the file. Decimal comma, thousands with a dot (`1.200`). Dates `27. Januar 1756`; centuries `im 18. Jahrhundert`. En dash for ranges and in the `## Komponist – Titel` heading.
+
+**Glossary.** Always `[[english key|deutsche Form]]`, with the case and number the sentence needs (`[[recapitulation|Reprise]]`, `[[development|Durchführung]]`, `[[cadenza|Kadenz]]`). Table `| Key | Begriff | Kurz | Definition |`; **Kurz** ≤ ~60 characters, a phrase, no full stop. Fixed terms: movement = Satz; theme = Thema; exposition = Exposition; development = Durchführung; recapitulation = Reprise; coda = Coda; sonata form = Sonatensatzform; cadenza = Kadenz; pedal note = Orgelpunkt; muted = mit Dämpfer; pizzicato = Pizzicato ("gezupft" in plain description); unison = Unisono; tutti = Tutti; hemiola = Hemiole; fugue = Fuge; variation = Variation. Woodwinds = Holzbläser, brass = Blechbläser, strings = Streicher, timpani = Pauken, horn = Horn, cor anglais = Englischhorn.
+
+**Yaml.** Keys stay English. Translate `title`, `catalogue` (as above; stored per language in `piece_localizations.catalogue`, so `KV 467` shows in German), `key`, `hook`, `painting.title`, `painting.year`, `painting.collection`, `painting.pairing_note`; add `composer_display` (= `names.de.name`). Copy `reference_recording`, `also_recommended` and `painting.artist` unchanged: they are read from the English file only (artists stay as in English, e.g. Isaac Levitan). Comments in the yaml may be dropped.
+
+**App copy.** Apple's German terms: Einstellungen, Mitteilungen (notifications), Widget, Teilen, Abbrechen, Fertig. Buttons in the infinitive or as a noun ("Erinnerung einrichten"). German runs ~30% longer than English: keep UI strings as short as the English allows.
+
 ### 6.8 New composer
 
 Entry in `content/composers.yaml` (format at the top of the file): names EN/TR, nationality, facts, three-paragraph bio in both languages, public-domain or CC portrait with credit (or `null`). Sources in `content/research/composers-sources.md`.

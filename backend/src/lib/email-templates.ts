@@ -26,6 +26,7 @@ interface Block {
 const footerCopy = {
   en: "You’re receiving this because of activity on your DailyClassical account.",
   tr: "Bu e-postayı DailyClassical hesabınızdaki bir işlem nedeniyle alıyorsunuz.",
+  de: "Sie erhalten diese E-Mail wegen einer Aktivität in Ihrem DailyClassical-Konto.",
 };
 
 function layout(lang: Locale, b: Block): string {
@@ -106,6 +107,13 @@ const copy = {
       caption: (minutes: number) => `Kod ${minutes} dakika geçerlidir.`,
       ignore: "Kaydolmaya siz çalışmadıysanız bu e-postayı yok sayabilirsiniz. Hesap oluşturulmaz.",
     },
+    de: {
+      subject: (code: string) => `${code} ist Ihr DailyClassical-Code`,
+      heading: "Bestätigen Sie Ihre E-Mail-Adresse",
+      body: "Geben Sie diesen Code in DailyClassical ein, um die Einrichtung Ihres Kontos abzuschließen.",
+      caption: (minutes: number) => `Der Code ist ${minutes} Minuten lang gültig.`,
+      ignore: "Wenn Sie sich nicht registrieren wollten, können Sie diese E-Mail ignorieren. Es wird kein Konto angelegt.",
+    },
   },
   emailChange: {
     en: {
@@ -122,6 +130,13 @@ const copy = {
       caption: (minutes: number) => `Kod ${minutes} dakika geçerlidir.`,
       ignore: "Bunu siz istemediyseniz bu e-postayı yok sayabilirsiniz. Hiçbir şey değişmez.",
     },
+    de: {
+      subject: (code: string) => `${code} ist Ihr DailyClassical-Code`,
+      heading: "Bestätigen Sie Ihre neue E-Mail-Adresse",
+      body: "Geben Sie diesen Code in DailyClassical ein, um diese Adresse für Ihr Konto zu verwenden.",
+      caption: (minutes: number) => `Der Code ist ${minutes} Minuten lang gültig.`,
+      ignore: "Wenn Sie das nicht angefordert haben, können Sie diese E-Mail ignorieren. Es ändert sich nichts.",
+    },
   },
   emailChanged: {
     en: {
@@ -135,6 +150,12 @@ const copy = {
       heading: "E-postanız değişti",
       body: (to: string) => `DailyClassical hesabınız artık ${to} adresini kullanıyor. Bundan sonra bu adresle giriş yapın.`,
       ignore: "Bu değişikliği siz yapmadıysanız hello@dailyclassical.co adresine yazın.",
+    },
+    de: {
+      subject: "Ihre DailyClassical-E-Mail-Adresse wurde geändert",
+      heading: "Ihre E-Mail-Adresse wurde geändert",
+      body: (to: string) => `Ihr DailyClassical-Konto verwendet jetzt ${to}. Melden Sie sich ab sofort mit dieser Adresse an.`,
+      ignore: "Wenn Sie diese Änderung nicht vorgenommen haben, schreiben Sie uns an hello@dailyclassical.co.",
     },
   },
   reset: {
@@ -152,6 +173,13 @@ const copy = {
       action: "Yeni şifre seç",
       ignore: "Bu isteği siz yapmadıysanız bu e-postayı yok sayabilirsiniz. Şifreniz değişmez.",
     },
+    de: {
+      subject: "DailyClassical-Passwort zurücksetzen",
+      heading: "Neues Passwort wählen",
+      body: "Für Ihr DailyClassical-Konto wurde das Zurücksetzen des Passworts angefordert. Über die Schaltfläche unten können Sie ein neues wählen. Der Link ist 30 Minuten lang gültig.",
+      action: "Neues Passwort wählen",
+      ignore: "Wenn Sie das nicht angefordert haben, können Sie diese E-Mail ignorieren. Ihr Passwort bleibt unverändert.",
+    },
   },
   welcome: {
     en: {
@@ -165,6 +193,12 @@ const copy = {
       heading: "Hoş geldiniz",
       body: "Hesabınız hazır. Herhangi bir eserdeki kalbe dokunarak onu Kitaplık’ta saklayabilirsiniz; favorileriniz artık giriş yaptığınız her cihazda sizinle.",
       sign: "Yarının eseri şimdiden hazır.",
+    },
+    de: {
+      subject: "Willkommen bei DailyClassical",
+      heading: "Willkommen",
+      body: "Ihr Konto ist bereit. Tippen Sie bei einem Werk auf das Herz, um es in Ihrer Bibliothek zu behalten; Ihre Favoriten sind jetzt auf jedem Gerät dabei, auf dem Sie angemeldet sind.",
+      sign: "Das Werk für morgen wartet schon.",
     },
   },
 } as const;
@@ -282,5 +316,16 @@ export function testDeviceInviteEmail(link: string, days: number): EmailContent 
       footnote: escapeHtml(ignore),
     }),
     text: `${heading}\n\n${body}\n\n${link}\n\n${caption}\n\n${ignore}`,
+  };
+}
+
+/** A message from the website's contact form, to our own inbox: plain, no branding. */
+export function contactMessageEmail(m: { email: string; name: string; text: string; locale: Locale }): EmailContent {
+  const from = m.name ? `${m.name} <${m.email}>` : m.email;
+  const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
+  return {
+    subject: `Contact form: ${m.name || m.email}`,
+    text: `From: ${from}\nLanguage: ${m.locale}\n\n${m.text}`,
+    html: `<p>From: ${esc(from)}<br>Language: ${m.locale}</p><p style="white-space:pre-wrap">${esc(m.text)}</p>`,
   };
 }

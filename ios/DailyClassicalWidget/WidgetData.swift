@@ -22,13 +22,14 @@ enum WidgetData {
     /// Shared with the app (LanguageSettings writes `appLanguage` there too).
     static let appGroup = "group.co.dailyclassical"
 
-    /// The app's language choice ("system" | "en" | "tr"), resolved like AppLanguage does.
+    /// The app's language choice ("system" | "en" | "tr" | "de"), resolved like AppLanguage does.
     static var languageCode: String {
         let stored = UserDefaults(suiteName: appGroup)?.string(forKey: "appLanguage") ?? "system"
-        if stored == "en" || stored == "tr" { return stored }
+        let supported = ["en", "tr", "de"]
+        if supported.contains(stored) { return stored }
         return Locale.preferredLanguages
             .compactMap { Locale(identifier: $0).language.languageCode?.identifier }
-            .first { ["en", "tr"].contains($0) } ?? "en"
+            .first { supported.contains($0) } ?? "en"
     }
 
     private struct Schedule: Decodable { let order: [String]; let days: [String: String] }
@@ -145,12 +146,15 @@ extension WidgetData {
 
 extension WidgetPiece {
     /// "Symphony No. 6 in B minor, “Pathétique”" → "Symphony No. 6, “Pathétique”";
-    /// "Si minör 6. Senfoni, “Patetik”" → "6. Senfoni, “Patetik”". Small and medium sizes use it.
+    /// "Si minör 6. Senfoni, “Patetik”" → "6. Senfoni, “Patetik”";
+    /// "Sinfonie Nr. 6 h-Moll „Pathétique“" → "Sinfonie Nr. 6 „Pathétique“". Small and medium sizes use it.
     var shortTitle: String {
         let en = #" in [A-G](-flat|-sharp)? (major|minor)"#
         let tr = #"^(Do|Re|Mi|Fa|Sol|La|Si)( bemol| diyez)? (majör|minör) "#
+        let de = #" [A-Ha-h][a-z]{0,2}-(Dur|Moll)\b"#
         return title
             .replacingOccurrences(of: en, with: "", options: .regularExpression)
             .replacingOccurrences(of: tr, with: "", options: .regularExpression)
+            .replacingOccurrences(of: de, with: "", options: .regularExpression)
     }
 }

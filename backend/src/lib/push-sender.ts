@@ -10,7 +10,7 @@ import { apnsConfigured, apnsEnvironments, apnsSession, type ApnsEnvironment, ty
 export type Audience = "all" | "free" | "premium";
 export type CampaignRow = {
   id: string; title_en: string | null; body_en: string | null; title_tr: string | null; body_tr: string | null;
-  link: string | null; image_url: string | null; audience: Audience; test_only: boolean;
+  title_de: string | null; body_de: string | null; link: string | null; image_url: string | null; audience: Audience; test_only: boolean;
 };
 type Device = { token: string; environment: ApnsEnvironment; locale: string };
 
@@ -32,17 +32,32 @@ export async function recipients(c: Pick<CampaignRow, "audience" | "test_only">)
       and (${c.audience} = 'all' or (${c.audience} = 'premium') = is_premium)`;
 }
 
-/** An image URL may hold `{lang}` for a per-language image (e.g. a price badge): "tr" or "en". */
-export function localizedImage(url: string | null, locale: string): string | null {
-  return url ? url.replaceAll("{lang}", locale === "tr" ? "tr" : "en") : null;
+export type MessageLanguage = "en" | "tr" | "de";
+type Texts = { title_en: string | null; body_en: string | null; title_tr: string | null; body_tr: string | null;
+  title_de: string | null; body_de: string | null };
+
+/**
+ * The language a device reads a message in: its own; German falls back to English while the German
+ * fields are empty (German arrived in 1.6 and older messages have none). Turkish and English never
+ * fall back: an empty language is not sent.
+ */
+export function messageLanguage(m: Texts, locale: string): MessageLanguage {
+  if (locale === "tr") return "tr";
+  if (locale === "de" && m.title_de?.trim() && m.body_de?.trim()) return "de";
+  return "en";
+}
+
+/** An image URL may hold `{lang}` for a per-language image (e.g. a price badge): "tr", "de" or "en". */
+export function localizedImage(url: string | null, language: string): string | null {
+  return url ? url.replaceAll("{lang}", language === "tr" || language === "de" ? language : "en") : null;
 }
 
 export function messageFor(c: CampaignRow, locale: string): ApnsMessage | null {
-  const tr = locale === "tr";
-  const title = (tr ? c.title_tr : c.title_en)?.trim();
-  const body = (tr ? c.body_tr : c.body_en)?.trim();
+  const lang = messageLanguage(c, locale);
+  const title = c[`title_${lang}`]?.trim();
+  const body = c[`body_${lang}`]?.trim();
   if (!title || !body) return null;
-  return { title, body, link: c.link, imageUrl: localizedImage(c.image_url, locale), campaignId: c.id };
+  return { title, body, link: c.link, imageUrl: localizedImage(c.image_url, lang), campaignId: c.id };
 }
 
 export async function sendCampaign(c: CampaignRow): Promise<{ sent: number; failed: number }> {
@@ -79,7 +94,7 @@ export async function sendDueCampaigns(): Promise<void> {
   const due = await sql<CampaignRow[]>`
     update push_campaigns set status = 'sending'
     where id in (select id from push_campaigns where status = 'scheduled' and send_at <= now() order by send_at limit 5)
-    returning id, title_en, body_en, title_tr, body_tr, link, image_url, audience, test_only`;
+    returning id, title_en, body_en, title_tr, body_tr, title_de, body_de, link, image_url, audience, test_only`;
   for (const c of due) {
     try {
       const r = await sendCampaign(c);

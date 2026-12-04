@@ -1,13 +1,16 @@
 import SwiftUI
 
-/// Words for birthdays in the app's language. Turkish suffixes on foreign names come from content
-/// (composers.yaml `short_genitive`, `birthday_line`), never from code.
+/// Words for birthdays in the app's language. Turkish suffixes and German genitives on names come
+/// from content (composers.yaml `short_genitive`, `birthday_line`), never from code.
 enum BirthdayCopy {
-    static func code(_ locale: Locale) -> String { locale.language.languageCode?.identifier == "tr" ? "tr" : "en" }
+    static func code(_ locale: Locale) -> String {
+        let code = locale.language.languageCode?.identifier ?? "en"
+        return AppLanguage.supported.contains(code) ? code : "en"
+    }
 
-    /// "Mozart’s" / "Mozart’ın".
+    /// "Mozart’s" / "Mozart’ın" / "Mozarts".
     static func possessive(_ c: Composer, code: String) -> String {
-        code == "tr" ? (c.shortGenitive ?? c.shortName) : "\(c.shortName)’s"
+        code == "en" ? "\(c.shortName)’s" : (c.shortGenitive ?? c.shortName)
     }
 
     static func format(_ key: String, code: String, _ args: CVarArg...) -> String {

@@ -30,12 +30,14 @@ const STATUS: Record<string, string> = { scheduled: "Zamanlandı", sending: "Gö
 
 type Campaign = {
   id: string; created_at: string; created_by: string; title_en: string | null; body_en: string | null; title_tr: string | null; body_tr: string | null;
+  title_de: string | null; body_de: string | null;
   link: string | null; image_url: string | null; audience: Audience; test_only: boolean; send_at: string; status: string;
   sent_count: number; failed_count: number; opened_count: number;
 };
 type Message = {
   id: string; created_at: string; title_en: string | null; body_en: string | null; button_en: string | null;
-  title_tr: string | null; body_tr: string | null; button_tr: string | null; link: string | null; image_url: string | null;
+  title_tr: string | null; body_tr: string | null; button_tr: string | null;
+  title_de: string | null; body_de: string | null; button_de: string | null; link: string | null; image_url: string | null;
   audience: Audience; test_only: boolean; min_app_version: string | null; starts_at: string; ends_at: string | null; active: boolean;
   shown_count: number; tapped_count: number;
 };
@@ -129,17 +131,22 @@ const withFlash = (back: string, key: "ok" | "err", text: string) => {
   return `${path}${path!.includes("?") ? "&" : "?"}${key}=${encodeURIComponent(text)}${hash ? `#${hash}` : ""}`;
 };
 
-type PushForm = { titleTr: string | null; bodyTr: string | null; titleEn: string | null; bodyEn: string | null; link: string | null; image: string | null; audience: Audience };
+type PushForm = {
+  titleTr: string | null; bodyTr: string | null; titleEn: string | null; bodyEn: string | null; titleDe: string | null; bodyDe: string | null; link: string | null; image: string | null; audience: Audience };
 
 /** The push form, checked; a Turkish error message when something is missing or malformed. */
 function readPush(f: Record<string, unknown>): PushForm | string {
-  const t = { titleTr: text(f.title_tr, 100), bodyTr: text(f.body_tr, 300), titleEn: text(f.title_en, 100), bodyEn: text(f.body_en, 300) };
+  const t = {
+    titleTr: text(f.title_tr, 100), bodyTr: text(f.body_tr, 300), titleEn: text(f.title_en, 100), bodyEn: text(f.body_en, 300),
+    titleDe: text(f.title_de, 100), bodyDe: text(f.body_de, 300),
+  };
   const link = linkOf(f.link === "__custom" ? f.link_custom : f.link);
   const image = imageOf(f.image);
-  const tr = !!(t.titleTr && t.bodyTr), en = !!(t.titleEn && t.bodyEn);
-  return !tr && !en ? "Bir dilde başlık ve metin gerekli."
+  const tr = !!(t.titleTr && t.bodyTr), en = !!(t.titleEn && t.bodyEn), de = !!(t.titleDe && t.bodyDe);
+  return !tr && !en ? "Türkçe ya da İngilizce başlık ve metin gerekli."
     : (t.titleTr || t.bodyTr) && !tr ? "Türkçe başlık ve metin birlikte yazılmalı."
     : (t.titleEn || t.bodyEn) && !en ? "İngilizce başlık ve metin birlikte yazılmalı."
+    : (t.titleDe || t.bodyDe) && !de ? "Almanca başlık ve metin birlikte yazılmalı."
     : link === undefined ? "Link dailyclassical:// ya da https:// ile başlamalı."
     : image === undefined ? "Görsel adresi https:// ile başlamalı."
     : { ...t, link, image, audience: audienceOf(f.audience) };
@@ -154,8 +161,8 @@ adminMessages.post("/admin/messages/push", async (c) => {
   const err = typeof p === "string" ? p : !sendAt ? "Gönderim zamanı seçin." : null;
   if (err || typeof p === "string") return c.redirect(`/admin/messages?err=${encodeURIComponent(err!)}#push`, 303);
   await sql`
-    insert into push_campaigns (created_by, title_en, body_en, title_tr, body_tr, link, image_url, audience, test_only, send_at)
-    values (${email}, ${p.titleEn}, ${p.bodyEn}, ${p.titleTr}, ${p.bodyTr}, ${p.link}, ${p.image},
+    insert into push_campaigns (created_by, title_en, body_en, title_tr, body_tr, title_de, body_de, link, image_url, audience, test_only, send_at)
+    values (${email}, ${p.titleEn}, ${p.bodyEn}, ${p.titleTr}, ${p.bodyTr}, ${p.titleDe}, ${p.bodyDe}, ${p.link}, ${p.image},
             ${p.audience}, false, ${sendAt!.toISOString()}::timestamptz)`;
   const ok = f.when === "later" ? "Push zamanlandı." : apnsConfigured() ? "Push gönderim sırasına alındı; bir dakika içinde gider." : "Push kaydedildi; APNs anahtarı tanımlı olmadığı için gönderilmeyecek.";
   return c.redirect(`/admin/messages?ok=${encodeURIComponent(ok)}#history`, 303);
@@ -173,10 +180,11 @@ adminMessages.post("/admin/messages/push/test", async (c) => {
   if (typeof p === "string") return c.json({ error: p }, 400);
   if (!apnsConfigured()) return c.json({ error: "APNs anahtarı sunucuda tanımlı değil; push gönderilemez." }, 400);
   const [row] = await sql<{ id: string }[]>`
-    insert into push_campaigns (created_by, title_en, body_en, title_tr, body_tr, link, image_url, audience, test_only, send_at, status)
-    values (${email}, ${p.titleEn}, ${p.bodyEn}, ${p.titleTr}, ${p.bodyTr}, ${p.link}, ${p.image}, ${p.audience}, true, now(), 'sending')
+    insert into push_campaigns (created_by, title_en, body_en, title_tr, body_tr, title_de, body_de, link, image_url, audience, test_only, send_at, status)
+    values (${email}, ${p.titleEn}, ${p.bodyEn}, ${p.titleTr}, ${p.bodyTr}, ${p.titleDe}, ${p.bodyDe}, ${p.link}, ${p.image}, ${p.audience}, true, now(), 'sending')
     returning id`;
   const r = await sendCampaign({ id: row!.id, title_en: p.titleEn, body_en: p.bodyEn, title_tr: p.titleTr, body_tr: p.bodyTr,
+    title_de: p.titleDe, body_de: p.bodyDe,
     link: p.link, image_url: p.image, audience: p.audience, test_only: true });
   await sql`update push_campaigns set status = 'sent', sent_at = now(), sent_count = ${r.sent}, failed_count = ${r.failed} where id = ${row!.id}`;
   if (r.sent + r.failed === 0) return c.json({ error: "Gönderilecek test cihazı yok: davet edilen cihaz doğrulanmış ve bildirime izin vermiş olmalı." }, 400);
@@ -296,6 +304,7 @@ adminMessages.post("/admin/messages/inapp/:id/delete", async (c) => {
 
 type InAppForm = {
   titleTr: string | null; bodyTr: string | null; buttonTr: string | null; titleEn: string | null; bodyEn: string | null; buttonEn: string | null;
+  titleDe: string | null; bodyDe: string | null; buttonDe: string | null;
   link: string | null; image: string | null; audience: Audience; minVersion: string | null; startsAt: Date; endsAt: Date | null;
 };
 
@@ -303,14 +312,16 @@ function readInApp(f: Record<string, unknown>): InAppForm | string {
   const t = {
     titleTr: text(f.title_tr, 80), bodyTr: text(f.body_tr, 400), buttonTr: text(f.button_tr, 30),
     titleEn: text(f.title_en, 80), bodyEn: text(f.body_en, 400), buttonEn: text(f.button_en, 30),
+    titleDe: text(f.title_de, 80), bodyDe: text(f.body_de, 400), buttonDe: text(f.button_de, 30),
   };
   const link = linkOf(f.link === "__custom" ? f.link_custom : f.link);
   const image = imageOf(f.image);
   const startsAt = fromLocal(String(f.starts_at ?? "")) ?? new Date();
   const endsAt = fromLocal(String(f.ends_at ?? ""));
   const minVersion = text(f.min_version, 20);
-  const tr = !!(t.titleTr && t.bodyTr), en = !!(t.titleEn && t.bodyEn);
-  return !tr && !en ? "Bir dilde başlık ve metin gerekli."
+  const tr = !!(t.titleTr && t.bodyTr), en = !!(t.titleEn && t.bodyEn), de = !!(t.titleDe && t.bodyDe);
+  return !tr && !en ? "Türkçe ya da İngilizce başlık ve metin gerekli."
+    : (t.titleDe || t.bodyDe) && !de ? "Almanca başlık ve metin birlikte yazılmalı."
     : link === undefined ? "Link dailyclassical:// ya da https:// ile başlamalı."
     : image === undefined ? "Görsel adresi https:// ile başlamalı."
     : minVersion && !/^\d+(\.\d+){0,2}$/.test(minVersion) ? "En düşük sürüm 1.4 gibi yazılmalı."
@@ -320,10 +331,10 @@ function readInApp(f: Record<string, unknown>): InAppForm | string {
 
 async function saveInApp(email: string, m: InAppForm, test: boolean) {
   await sql`
-    insert into in_app_messages (created_by, title_en, body_en, button_en, title_tr, body_tr, button_tr, link, image_url,
-                                 audience, test_only, min_app_version, starts_at, ends_at)
-    values (${email}, ${m.titleEn}, ${m.bodyEn}, ${m.buttonEn}, ${m.titleTr}, ${m.bodyTr}, ${m.buttonTr}, ${m.link}, ${m.image},
-            ${m.audience}, ${test}, ${m.minVersion}, ${m.startsAt.toISOString()}::timestamptz,
+    insert into in_app_messages (created_by, title_en, body_en, button_en, title_tr, body_tr, button_tr,
+                                 title_de, body_de, button_de, link, image_url, audience, test_only, min_app_version, starts_at, ends_at)
+    values (${email}, ${m.titleEn}, ${m.bodyEn}, ${m.buttonEn}, ${m.titleTr}, ${m.bodyTr}, ${m.buttonTr},
+            ${m.titleDe}, ${m.bodyDe}, ${m.buttonDe}, ${m.link}, ${m.image}, ${m.audience}, ${test}, ${m.minVersion}, ${m.startsAt.toISOString()}::timestamptz,
             ${m.endsAt ? m.endsAt.toISOString() : null}::timestamptz)`;
 }
 
@@ -362,11 +373,12 @@ adminMessages.post("/admin/messages/inapp/:id/toggle", async (c) => {
 // ---- View ----
 
 async function messagesView(email: string, ok?: string, err?: string, lq: ListQuery = listQueryOf(() => undefined)) {
-  const devicesQ = sql<{ total: number; reachable: number; tr: number; en: number; premium: number; test: number; sandbox: number }[]>`
+  const devicesQ = sql<{ total: number; reachable: number; tr: number; de: number; en: number; premium: number; test: number; sandbox: number }[]>`
     select count(*)::int as total,
       count(*) filter (where environment = any(${apnsEnvironments()}) and not is_test)::int as reachable,
       count(*) filter (where locale = 'tr' and not is_test)::int as tr,
-      count(*) filter (where locale <> 'tr' and not is_test)::int as en,
+      count(*) filter (where locale = 'de' and not is_test)::int as de,
+      count(*) filter (where locale not in ('tr', 'de') and not is_test)::int as en,
       count(*) filter (where is_premium and not is_test)::int as premium,
       (select count(*) from push_test_devices where verified_at is not null)::int as test,
       count(*) filter (where environment = 'sandbox')::int as sandbox
@@ -391,16 +403,16 @@ async function messagesView(email: string, ok?: string, err?: string, lq: ListQu
   // Test sends (test_only) are never listed; each list shows the live rows or the archive, searched, a page at a time.
   const like = (q: string) => `%${q.replace(/[\\%_]/g, (ch) => `\\${ch}`)}%`;
   const pushWhere = sql`not test_only and archived_at is ${lq.push.archived ? sql`not null` : sql`null`}
-    ${lq.push.q ? sql`and concat_ws(' ', title_tr, body_tr, title_en, body_en, link) ilike ${like(lq.push.q)}` : sql``}`;
+    ${lq.push.q ? sql`and concat_ws(' ', title_tr, body_tr, title_en, body_en, title_de, body_de, link) ilike ${like(lq.push.q)}` : sql``}`;
   const inappWhere = sql`not test_only and archived_at is ${lq.inapp.archived ? sql`not null` : sql`null`}
-    ${lq.inapp.q ? sql`and concat_ws(' ', title_tr, body_tr, button_tr, title_en, body_en, button_en, link) ilike ${like(lq.inapp.q)}` : sql``}`;
+    ${lq.inapp.q ? sql`and concat_ws(' ', title_tr, body_tr, button_tr, title_en, body_en, button_en, title_de, body_de, button_de, link) ilike ${like(lq.inapp.q)}` : sql``}`;
   const campaignsQ = sql<(Campaign & { total: number })[]>`
-    select id, created_at::text, created_by, title_en, body_en, title_tr, body_tr, link, image_url, audience, test_only,
+    select id, created_at::text, created_by, title_en, body_en, title_tr, body_tr, title_de, body_de, link, image_url, audience, test_only,
            send_at::text, status, sent_count, failed_count, opened_count, count(*) over ()::int as total
     from push_campaigns where ${pushWhere}
     order by send_at desc limit ${PAGE_SIZE} offset ${(lq.push.page - 1) * PAGE_SIZE}`;
   const messagesQ = sql<(Message & { total: number })[]>`
-    select id, created_at::text, title_en, body_en, button_en, title_tr, body_tr, button_tr, link, image_url, audience, test_only,
+    select id, created_at::text, title_en, body_en, button_en, title_tr, body_tr, button_tr, title_de, body_de, button_de, link, image_url, audience, test_only,
            min_app_version, starts_at::text, ends_at::text, active, shown_count, tapped_count, count(*) over ()::int as total
     from in_app_messages where ${inappWhere}
     order by created_at desc limit ${PAGE_SIZE} offset ${(lq.inapp.page - 1) * PAGE_SIZE}`;
@@ -426,8 +438,8 @@ async function messagesView(email: string, ok?: string, err?: string, lq: ListQu
   const tile = (label: string, value: number, note?: string) =>
     html`<div class="tile"><div class="k">${label}</div><div class="v">${fmt.format(value)}</div>${note ? html`<div class="m">${note}</div>` : ""}</div>`;
   const pct = (a: number, b: number) => (b ? `%${Math.round((a / b) * 100)}` : "—");
-  const both = (tr: string | null, en: string | null) =>
-    html`${tr ? html`<div><span class="lang">TR</span> ${tr}</div>` : ""}${en ? html`<div><span class="lang">EN</span> ${en}</div>` : ""}`;
+  const both = (tr: string | null, en: string | null, de: string | null) =>
+    html`${tr ? html`<div><span class="lang">TR</span> ${tr}</div>` : ""}${en ? html`<div><span class="lang">EN</span> ${en}</div>` : ""}${de ? html`<div><span class="lang">DE</span> ${de}</div>` : ""}`;
   const audienceCell = (a: Audience, test: boolean) => html`${AUDIENCES[a]}${test ? html`<div class="pill">yalnız test</div>` : ""}`;
   /** Where a tap leads: an app screen, a piece, or a web page (then the field below). */
   const linkPicker = () => html`<label class="grow">Deeplink
@@ -489,7 +501,8 @@ async function messagesView(email: string, ok?: string, err?: string, lq: ListQu
         ${tile("Ulaşılabilir", devices!.reachable, "test cihazları hariç")}
         ${tile("Türkçe", devices!.tr)}
         ${tile("İngilizce", devices!.en)}
-        ${tile("Premium", devices!.premium, pct(devices!.premium, devices!.tr + devices!.en))}
+        ${tile("Almanca", devices!.de)}
+        ${tile("Premium", devices!.premium, pct(devices!.premium, devices!.tr + devices!.en + devices!.de))}
         ${tile("Test cihazı", devices!.test, "davetle doğrulanmış")}
       </div>
       ${!apnsConfigured() ? html`<p class="note">APNs anahtarı sunucuda tanımlı değil (APNS_KEY_ID, APNS_PRIVATE_KEY): push'lar kaydedilir ama gönderilmez.</p>` : ""}
@@ -524,6 +537,11 @@ async function messagesView(email: string, ok?: string, err?: string, lq: ListQu
             <label>Başlık <input name="title_en" maxlength="100" placeholder="Better with DailyClassical Premium"></label>
             <label>Metin <textarea name="body_en" maxlength="300" rows="3" placeholder="Every past piece, search, and each day's painting as a wallpaper."></textarea></label>
           </fieldset>
+          <fieldset>
+            <legend>Almanca <span class="m">boşsa İngilizce gider</span></legend>
+            <label>Başlık <input name="title_de" maxlength="100" placeholder="Besser mit DailyClassical Premium"></label>
+            <label>Metin <textarea name="body_de" maxlength="300" rows="3" placeholder="Alle früheren Werke, die Suche und jedes Tagesgemälde als Hintergrundbild."></textarea></label>
+          </fieldset>
           <aside class="preview" aria-label="Önizleme">
             <div class="ct">Önizleme (Türkçe)</div>
             <div class="notif">
@@ -539,7 +557,7 @@ async function messagesView(email: string, ok?: string, err?: string, lq: ListQu
         </div>
         <div class="row">
           ${linkPicker()}
-          <label class="grow">Görsel <input name="image" data-p="image" placeholder="https://www.dailyclassical.co/images/…jpg · {lang} = tr/en"></label>
+          <label class="grow">Görsel <input name="image" data-p="image" placeholder="https://www.dailyclassical.co/images/…jpg · {lang} = tr/en/de"></label>
         </div>
         <div class="foot">
           <label>Kime <select name="audience">${(Object.keys(AUDIENCES) as Audience[]).map((a) => html`<option value="${a}">${AUDIENCES[a]}</option>`)}</select></label>
@@ -558,7 +576,7 @@ async function messagesView(email: string, ok?: string, err?: string, lq: ListQu
         <thead><tr><th>Zaman</th><th>Mesaj</th><th>Kime</th><th>Durum</th><th class="n">Giden</th><th class="n">Açılan</th><th></th></tr></thead>
         <tbody>${campaigns.map((x) => html`<tr>
           <td class="day">${when(x.send_at)}</td>
-          <td class="msg">${both(x.title_tr && `${x.title_tr} — ${x.body_tr}`, x.title_en && `${x.title_en} — ${x.body_en}`)}
+          <td class="msg">${both(x.title_tr && `${x.title_tr} — ${x.body_tr}`, x.title_en && `${x.title_en} — ${x.body_en}`, x.title_de && `${x.title_de} — ${x.body_de}`)}
             ${x.link ? html`<div class="m small"><code>${x.link}</code></div>` : ""}</td>
           <td>${audienceCell(x.audience, x.test_only)}</td>
           <td>${STATUS[x.status] ?? x.status}</td>
@@ -611,6 +629,12 @@ async function messagesView(email: string, ok?: string, err?: string, lq: ListQu
             <label>Metin <textarea name="body_en" maxlength="400" rows="4"></textarea></label>
             <label>Buton <input name="button_en" maxlength="30" placeholder="See Premium"></label>
           </fieldset>
+          <fieldset>
+            <legend>Almanca <span class="m">boşsa İngilizce gösterilir</span></legend>
+            <label>Başlık <input name="title_de" maxlength="80"></label>
+            <label>Metin <textarea name="body_de" maxlength="400" rows="4"></textarea></label>
+            <label>Buton <input name="button_de" maxlength="30" placeholder="Premium ansehen"></label>
+          </fieldset>
           <aside class="preview" aria-label="Önizleme">
             <div class="ct">Önizleme (Türkçe)</div>
             <div class="iam">
@@ -627,7 +651,7 @@ async function messagesView(email: string, ok?: string, err?: string, lq: ListQu
         </div>
         <div class="row">
           ${linkPicker()}
-          <label class="grow">Görsel <input name="image" data-q="image" placeholder="https://www.dailyclassical.co/images/…jpg · {lang} = tr/en"></label>
+          <label class="grow">Görsel <input name="image" data-q="image" placeholder="https://www.dailyclassical.co/images/…jpg · {lang} = tr/en/de"></label>
         </div>
         <div class="foot">
           <label>Kime <select name="audience">${(Object.keys(AUDIENCES) as Audience[]).map((a) => html`<option value="${a}">${AUDIENCES[a]}</option>`)}</select></label>
@@ -650,7 +674,7 @@ async function messagesView(email: string, ok?: string, err?: string, lq: ListQu
           const state = !m.active ? "Kapalı" : live ? "Yayında" : m.ends_at && new Date(m.ends_at) <= new Date() ? "Bitti" : "Bekliyor";
           return html`<tr>
           <td class="day">${when(m.starts_at)}${m.ends_at ? html`<div class="m small">→ ${when(m.ends_at)}</div>` : ""}</td>
-          <td class="msg">${both(m.title_tr && `${m.title_tr} — ${m.body_tr}`, m.title_en && `${m.title_en} — ${m.body_en}`)}
+          <td class="msg">${both(m.title_tr && `${m.title_tr} — ${m.body_tr}`, m.title_en && `${m.title_en} — ${m.body_en}`, m.title_de && `${m.title_de} — ${m.body_de}`)}
             ${m.link ? html`<div class="m small"><code>${m.link}</code></div>` : ""}</td>
           <td>${audienceCell(m.audience, m.test_only)}${m.min_app_version ? html`<div class="m small">${m.min_app_version}+</div>` : ""}</td>
           <td>${state}</td>
@@ -678,8 +702,9 @@ const CSS = `
 @keyframes flash-in{from{opacity:0;transform:translateY(-8px)}to{opacity:1;transform:none}}
 @media (max-width:560px){.flash{left:16px;right:16px;max-width:none}}
 .compose{display:flex;flex-direction:column;gap:14px;padding:18px}
-.compose .cols{display:grid;grid-template-columns:1fr 1fr minmax(260px,320px);gap:16px}
-@media (max-width:900px){.compose .cols{grid-template-columns:1fr}}
+.compose .cols{display:grid;grid-template-columns:1fr 1fr 1fr minmax(260px,320px);gap:16px}
+@media (max-width:1200px){.compose .cols{grid-template-columns:1fr 1fr}}
+@media (max-width:700px){.compose .cols{grid-template-columns:1fr}}
 .compose fieldset{border:0;margin:0;padding:0;display:flex;flex-direction:column;gap:10px;min-width:0}
 .compose legend{font:500 16px Literata,Georgia,serif;margin-bottom:6px;padding:0}
 .compose label{display:flex;flex-direction:column;gap:4px}

@@ -1,10 +1,10 @@
 #!/usr/bin/env python3
 """Merge ios/strings/*.json into DailyClassical/Resources/Localizable.xcstrings.
 
-Each JSON file maps a key to {"en": "...", "tr": "...", "comment": "optional"}.
+Each JSON file maps a key to {"en": "...", "tr": "...", "de": "...", "comment": "optional"}.
 Format specifiers follow String Catalog rules (%@, %lld). Run after editing strings:
     python3 ios/scripts/build-strings.py
-Every key must have both languages; the script fails otherwise so TR never lags EN.
+Every key must have every language; the script fails otherwise so TR and DE never lag EN.
 Counts that need a singular ("1 minute") reference a plural variable in the value, %N$#@name@,
 and define it under "plurals": {"name": {"arg": N, "en": {"one": "%arg minute", "other": "%arg
 minutes"}}}. A language without its own rules (Turkish nouns stay singular after a number) just
@@ -16,6 +16,7 @@ import json, pathlib, sys
 
 root = pathlib.Path(__file__).resolve().parent.parent
 INFO_PLIST = "infoplist.json"
+LANGS = ("en", "tr", "de")
 
 
 def read(files):
@@ -24,8 +25,9 @@ def read(files):
         for key, v in json.loads(f.read_text()).items():
             if key in merged:
                 sys.exit(f"duplicate key {key} in {f.name}")
-            for lang in ("en", "tr"):
-                if not v.get(lang):
+            for lang in LANGS:
+                # An empty value is fine only where English is empty too (era.dates.other).
+                if lang not in v or (v[lang] == "" and v.get("en") != ""):
                     missing.append(f"{f.name}: {key} [{lang}]")
             merged[key] = v
     if missing:
@@ -60,7 +62,7 @@ def write(merged, name):
     for key in sorted(merged):
         v = merged[key]
         entry = {"extractionState": "manual", "localizations": {
-            lang: localization(key, v, lang) for lang in ("en", "tr")}}
+            lang: localization(key, v, lang) for lang in LANGS}}
         if v.get("comment"):
             entry["comment"] = v["comment"]
         catalog["strings"][key] = entry

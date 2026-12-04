@@ -35,23 +35,25 @@ private struct OnboardingModifier: ViewModifier {
 // MARK: - Pager
 
 /// Cards 1–3 (idea, follow along, written for listeners), card 4 (the free trial, only while the
-/// Apple ID can take it and the reader isn't Premium), then the reminder. "Skip" jumps to the
-/// reminder; signing in from card 1 does too.
+/// Apple ID can take it and the reader isn't Premium), then the reminder, then the ad-measurement
+/// consent where the storefront needs it (AdConsent.swift). "Skip" jumps to the reminder; signing in
+/// from card 1 does too.
 struct WelcomeFlow: View {
     let onFinish: () -> Void
 
-    enum Page: Hashable { case idea, follow, listeners, trial, reminder }
+    enum Page: Hashable { case idea, follow, listeners, trial, reminder, adConsent }
 
     @Environment(EntitlementStore.self) private var entitlements
     @Environment(SessionStore.self) private var session
     @Environment(LanguageSettings.self) private var language
     @State private var page: Page = .idea
     @State private var showSignIn = false
+    @State private var asksConsent = false
 
     private var pages: [Page] {
         var list: [Page] = [.idea, .follow, .listeners]
         if entitlements.trialDays != nil, !entitlements.isPremium { list.append(.trial) }
-        return list + [.reminder]
+        return list + [.reminder] + (asksConsent ? [.adConsent] : [])
     }
 
     private func dots(_ p: Page) -> PageDots {
@@ -84,7 +86,7 @@ struct WelcomeFlow: View {
         .background(Palette.background.ignoresSafeArea())
         .ignoresSafeArea(edges: .top)
         .overlay(alignment: .topTrailing) {
-            if page != .reminder {
+            if page != .reminder && page != .adConsent {
                 Button { withAnimation { page = .reminder } } label: {
                     Text("onboarding.skip")
                         .font(Typography.chip)
@@ -107,6 +109,7 @@ struct WelcomeFlow: View {
             AuthSheet(initial: .signIn)
         }
         .interactiveDismissDisabled()
+        .task { asksConsent = await AdAttribution.shouldAskConsent() }
     }
 
     @ViewBuilder private func content(for p: Page) -> some View {
@@ -146,7 +149,11 @@ struct WelcomeFlow: View {
         case .trial:
             TrialCard(dots: dots(.trial)) { withAnimation { page = .reminder } }
         case .reminder:
-            OnboardingReminderScreen(dots: dots(.reminder), onFinish: onFinish)
+            OnboardingReminderScreen(dots: dots(.reminder)) {
+                if asksConsent { withAnimation { page = .adConsent } } else { onFinish() }
+            }
+        case .adConsent:
+            AdConsentScreen(dots: dots(.adConsent), onAnswer: onFinish)
         }
     }
 
@@ -505,7 +512,7 @@ private struct WelcomeSides: ViewModifier {
     }
 }
 
-private extension View {
+extension View {
     /// Keeps text and buttons clear of the iPhone Duo's side column (zero elsewhere).
     func welcomeSides() -> some View { modifier(WelcomeSides()) }
 }

@@ -52,6 +52,7 @@ const SAFARI_IPHONE = "Mozilla/5.0 (iPhone; CPU iPhone OS 26_1 like Mac OS X) Ap
 const PATHETIQUE = {
   en: { locale: "en", composerShortName: "Tchaikovsky", title: "Symphony No. 6 in B minor, “Pathétique”", hook: "A symphony that ends not in triumph but in silence." },
   tr: { locale: "tr", composerShortName: "Çaykovski", title: "Si minör 6. Senfoni, “Patetik”", hook: "Zaferle değil, sessizlikle biten bir senfoni." },
+  de: { locale: "de", composerShortName: "Tschaikowsky", title: "Sinfonie Nr. 6 h-Moll „Pathétique“", hook: "Eine Sinfonie, die nicht im Triumph endet, sondern in der Stille." },
 };
 
 async function shareRoutes() {
@@ -62,7 +63,7 @@ async function shareRoutes() {
       calls.preview.push(`${id}:${locale}`);
       if (id !== "tchaikovsky-symphony-6") return null;
       return {
-        ...PATHETIQUE[locale === "tr" ? "tr" : "en"],
+        ...PATHETIQUE[locale],
         imageUrl: "https://api.dailyclassical.co/images/widget/tchaikovsky-symphony-6.jpg?v=e86db379aa",
         imageAlt: "Isaac Levitan, Above Eternal Peace",
       };
@@ -106,6 +107,15 @@ test("the preview follows the request's language (Accept-Language, ?locale)", as
   html = await (await routes.request(`${SHARE}&locale=tr`, { headers: { "user-agent": IMESSAGE } })).text();
   assert.equal(metaContent(html, "og:title"), "Çaykovski: Si minör 6. Senfoni, “Patetik”");
   assert.deepEqual(calls.preview, ["tchaikovsky-symphony-6:tr", "tchaikovsky-symphony-6:tr"]);
+});
+
+test("a German request gets the German preview", async () => {
+  const { routes } = await shareRoutes();
+  const html = await (await routes.request(SHARE, { headers: { "user-agent": "WhatsApp/2.23.20.0", "accept-language": "de-DE,de;q=0.9,en;q=0.8" } })).text();
+  assert.equal(metaContent(html, "og:title"), "Tschaikowsky: Sinfonie Nr. 6 h-Moll „Pathétique“");
+  assert.equal(metaContent(html, "og:description"), "Eine Sinfonie, die nicht im Triumph endet, sondern in der Stille. Ein Hörführer in DailyClassical.");
+  assert.equal(metaContent(html, "og:locale"), "de_DE");
+  assert.match(html, /<html lang="de">/);
 });
 
 test("people are redirected exactly as before, even on a share link", async () => {

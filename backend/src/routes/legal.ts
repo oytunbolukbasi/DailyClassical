@@ -1,4 +1,4 @@
-import { readFileSync } from "node:fs";
+import { existsSync, readFileSync } from "node:fs";
 import { fileURLToPath } from "node:url";
 import { Hono } from "hono";
 import { type Locale, locales } from "../db/schema.js";
@@ -6,29 +6,28 @@ import { requestLocale } from "../lib/locale.js";
 import { renderMarkdown } from "../lib/markdown.js";
 
 /**
- * GET /terms, /privacy and /support (?locale=tr, else Accept-Language): the Terms of Use, Privacy
- * Policy and support page, written in backend/legal/<page>.<locale>.md. The app opens them in an
+ * GET /terms, /privacy, /support and /imprint (?locale=tr, else Accept-Language): the Terms of Use,
+ * Privacy Policy, support page and legal notice (Impressum, § 5 DDG; /impressum opens it in German), written in backend/legal/<page>.<locale>.md. The app opens them in an
  * in-app browser; App Store Connect links to /privacy (privacy URL) and /support (support URL).
  * Served on dailyclassical.co (and api.dailyclassical.co, which the app still links to).
  */
 export const legal = new Hono();
 
-const pages = ["terms", "privacy", "support"] as const;
+const pages = ["terms", "privacy", "support", "imprint"] as const;
 type Page = (typeof pages)[number];
 
-const read = (page: Page, locale: Locale) =>
-  readFileSync(fileURLToPath(new URL(`../../legal/${page}.${locale}.md`, import.meta.url)), "utf8");
+const path = (page: Page, locale: Locale) => fileURLToPath(new URL(`../../legal/${page}.${locale}.md`, import.meta.url));
+/** A page not yet translated is served in English (the language links still offer every language). */
+const read = (page: Page, locale: Locale) => readFileSync(existsSync(path(page, locale)) ? path(page, locale) : path(page, "en"), "utf8");
 
-const other: Record<Locale, { locale: Locale; label: string }> = {
-  en: { locale: "tr", label: "Türkçe" },
-  tr: { locale: "en", label: "English" },
-};
+const languageNames: Record<Locale, string> = { en: "English", tr: "Türkçe", de: "Deutsch" };
 
 export function renderLegalPage(page: Page, locale: Locale, markdown: string): string {
   const body = renderMarkdown(markdown);
   const heading = markdown.match(/^#\s+(.*)$/m)?.[1];
   const title = heading ? `${heading} · DailyClassical` : "DailyClassical";
-  const switchTo = other[locale];
+  const links = locales.filter((l) => l !== locale)
+    .map((l) => `<a href="/${page}?locale=${l}" hreflang="${l}" lang="${l}">${languageNames[l]}</a>`).join(" · ");
   return `<!doctype html>
 <html lang="${locale}">
 <head>
@@ -44,6 +43,7 @@ main{max-width:640px;margin:0 auto;padding:40px 24px 64px}
 .top{display:flex;justify-content:space-between;align-items:baseline;margin:0 0 28px}
 .top .brand{font-size:12px;font-weight:600;letter-spacing:.1em;text-transform:uppercase;color:var(--ink2);text-decoration:none}
 .top a{font-size:14px}
+.langs{font-size:14px;color:var(--ink3)}
 h1{font:500 32px/1.15 Literata,Georgia,"Times New Roman",serif;letter-spacing:-.01em;margin:0 0 6px}
 h1+p{font-size:13px;color:var(--ink3);margin:0 0 28px}
 h2{font:500 21px/1.25 Literata,Georgia,"Times New Roman",serif;margin:36px 0 10px;padding-top:24px;border-top:.5px solid var(--rule)}
@@ -57,7 +57,7 @@ a{color:var(--accent);text-decoration-thickness:.5px;text-underline-offset:2px}
 </head>
 <body>
 <main>
-<div class="top"><a class="brand" lang="en" href="/?locale=${locale}">DailyClassical</a><a href="/${page}?locale=${switchTo.locale}" hreflang="${switchTo.locale}">${switchTo.label}</a></div>
+<div class="top"><a class="brand" lang="en" href="/?locale=${locale}">DailyClassical</a><span class="langs">${links}</span></div>
 ${body}
 </main>
 </body>
@@ -68,6 +68,8 @@ ${body}
 const rendered = Object.fromEntries(
   pages.flatMap((page) => locales.map((locale) => [`${page}.${locale}`, renderLegalPage(page, locale, read(page, locale))])),
 );
+
+legal.get("/impressum", (c) => c.redirect("/imprint?locale=de", 301));
 
 for (const page of pages) {
   legal.get(`/${page}`, (c) => {

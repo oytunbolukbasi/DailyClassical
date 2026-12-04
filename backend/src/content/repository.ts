@@ -105,7 +105,7 @@ export async function listPieces(db: DB, locale: Locale, ids?: string[]) {
   const [pl, cl, pt, ptl] = await Promise.all([
     db.select({
       pieceId: pieceLocalizations.pieceId, locale: pieceLocalizations.locale, title: pieceLocalizations.title,
-      keyLabel: pieceLocalizations.keyLabel, hook: pieceLocalizations.hook,
+      keyLabel: pieceLocalizations.keyLabel, catalogue: pieceLocalizations.catalogue, hook: pieceLocalizations.hook,
     }).from(pieceLocalizations).where(and(inArray(pieceLocalizations.pieceId, pieceIds), inArray(pieceLocalizations.locale, ls))),
     db.select().from(composerLocalizations).where(and(inArray(composerLocalizations.composerId, composerIds), inArray(composerLocalizations.locale, ls))),
     db.select().from(paintings).where(inArray(paintings.pieceId, pieceIds)),
@@ -123,7 +123,7 @@ export async function listPieces(db: DB, locale: Locale, ids?: string[]) {
       contentLocale: l.locale,
       composer: { id: p.composerId, name: c.name, shortName: c.shortName },
       title: l.title,
-      catalogue: p.catalogue,
+      catalogue: l.catalogue ?? p.catalogue,
       keyLabel: l.keyLabel,
       year: p.year,
       era: p.era,

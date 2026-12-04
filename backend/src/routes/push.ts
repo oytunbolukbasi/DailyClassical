@@ -4,7 +4,7 @@ import { sql } from "../db/client.js";
 import { optionalUserId } from "../lib/auth.js";
 import { hashResetToken } from "../lib/reset-token.js";
 import { enforceRateLimit } from "../lib/rate-limit.js";
-import { localizedImage } from "../lib/push-sender.js";
+import { localizedImage, messageLanguage } from "../lib/push-sender.js";
 
 /**
  * Push notifications and in-app messages from our own server (no third party). The admin page
@@ -20,7 +20,10 @@ import { localizedImage } from "../lib/push-sender.js";
 export const push = new Hono();
 
 const version = z.string().max(20).regex(/^\d+(\.\d+){0,2}$/);
-const locale = z.string().max(10).transform((l) => (l.toLowerCase().startsWith("tr") ? "tr" : "en"));
+const locale = z.string().max(10).transform((l) => {
+  const code = l.toLowerCase().slice(0, 2);
+  return code === "tr" || code === "de" ? code : "en";
+});
 
 const device = z.object({
   token: z.string().regex(/^[0-9a-f]{64,200}$/i).transform((t) => t.toLowerCase()),
@@ -71,6 +74,7 @@ export function versionAtLeast(v: string, min: string): boolean {
 type MessageRow = {
   id: string; title_en: string | null; body_en: string | null; button_en: string | null;
   title_tr: string | null; body_tr: string | null; button_tr: string | null;
+  title_de: string | null; body_de: string | null; button_de: string | null;
   link: string | null; image_url: string | null; min_app_version: string | null; ends_at: Date | string | null;
 };
 
@@ -89,23 +93,23 @@ push.get("/messages", async (c) => {
   const q = parsed.data;
   const isTest = q.installId ? await isTestInstall(q.installId) : false;
   const rows = await sql<MessageRow[]>`
-    select id, title_en, body_en, button_en, title_tr, body_tr, button_tr, link, image_url, min_app_version, ends_at
+    select id, title_en, body_en, button_en, title_tr, body_tr, button_tr, title_de, body_de, button_de, link, image_url, min_app_version, ends_at
     from in_app_messages
     where active and starts_at <= now() and (ends_at is null or ends_at > now())
       and (not test_only or ${isTest})
       and (audience = 'all' or (audience = 'premium') = ${q.premium})
     order by starts_at desc
     limit 5`;
-  const tr = q.locale === "tr";
   const messages = rows
     .filter((m) => !m.min_app_version || versionAtLeast(q.appVersion, m.min_app_version))
-    .map((m) => ({
+    .map((m) => ({ m, lang: messageLanguage(m, q.locale) }))
+    .map(({ m, lang }) => ({
       id: m.id,
-      title: (tr ? m.title_tr : m.title_en)?.trim() ?? "",
-      body: (tr ? m.body_tr : m.body_en)?.trim() ?? "",
-      button: (tr ? m.button_tr : m.button_en)?.trim() || null,
+      title: m[`title_${lang}`]?.trim() ?? "",
+      body: m[`body_${lang}`]?.trim() ?? "",
+      button: m[`button_${lang}`]?.trim() || null,
       link: m.link,
-      imageUrl: localizedImage(m.image_url, q.locale),
+      imageUrl: localizedImage(m.image_url, lang),
       endsAt: m.ends_at ? new Date(m.ends_at).toISOString() : null,
     }))
     .filter((m) => m.title && m.body);

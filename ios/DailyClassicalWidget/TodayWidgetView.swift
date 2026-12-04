@@ -107,13 +107,14 @@ struct TodayWidgetView: View {
     /// "TODAY · MON 5 OCT" (medium) / "TODAY · MONDAY 5 OCTOBER" (large), in the app's language.
     private func dateLine(short: Bool) -> some View {
         // en_GB gives the design's "Mon 5 Oct" order (en_US would print "Mon, Oct 5").
-        let locale = Locale(identifier: entry.language == "tr" ? "tr_TR" : "en_GB")
+        let locale = Locale(identifier: ["tr": "tr_TR", "de": "de_DE"][entry.language] ?? "en_GB")
         let style = short
             ? Date.FormatStyle(locale: locale).weekday(.abbreviated).day().month(.abbreviated)
             : Date.FormatStyle(locale: locale).weekday(.wide).day().month(.wide)
-        // A composer's birthday replaces the date (A6): "Mozart’s birthday · 271" / "Mozart 271 yaşında".
+        // A composer's birthday replaces the date (A6): "Mozart’s birthday · 271" / "Mozart 271 yaşında" /
+        // "Mozart · 271. Geburtstag".
         if let b = entry.birthday {
-            let name = entry.language == "tr" ? b.name : "\(b.name)’s"
+            let name = entry.language == "en" ? "\(b.name)’s" : b.name
             return Text("widget.birthday \(name) \(b.years)").modifier(Overline(color: Palette.accent))
         }
         return Text("widget.today \(entry.date.formatted(style))").modifier(Overline(color: Palette.ink3))

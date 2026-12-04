@@ -263,11 +263,12 @@ private struct HomeScreenPreview: View {
     private static func shortTitle(_ title: String) -> String {
         title.replacingOccurrences(of: #" in [A-G](-flat|-sharp)? (major|minor)"#, with: "", options: .regularExpression)
             .replacingOccurrences(of: #"^(Do|Re|Mi|Fa|Sol|La|Si)( bemol| diyez)? (majör|minör) "#, with: "", options: .regularExpression)
+            .replacingOccurrences(of: #" [A-Ha-h][a-z]{0,2}-(Dur|Moll)\b"#, with: "", options: .regularExpression)
     }
 
     /// "Mon 9 Nov" / "Pzt 9 Kas", as the medium widget writes it.
     private var dateStyle: Date.FormatStyle {
-        let id = locale.language.languageCode?.identifier == "tr" ? "tr_TR" : "en_GB"
+        let id = ["tr": "tr_TR", "de": "de_DE"][locale.language.languageCode?.identifier ?? ""] ?? "en_GB"
         return Date.FormatStyle(locale: Locale(identifier: id)).weekday(.abbreviated).day().month(.abbreviated)
     }
 }

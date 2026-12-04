@@ -5,6 +5,7 @@ import { parse as parseYaml } from "yaml";
 import { normalizeRich, slugify } from "../src/content/parse.js";
 import { composerResponse, imageFields } from "../src/content/repository.js";
 import type { PaintingAsset, ParsedContent, RecordingMeta } from "../src/content/types.js";
+import { locales } from "../src/db/schema.js";
 
 /**
  * content/build/<locale>.json → ios/DailyClassical/Resources/Fixtures/<locale>/*.json,
@@ -39,7 +40,7 @@ const en = JSON.parse(readFileSync(join(contentDir, "build/en.json"), "utf8")) a
 const albumId = (u: string | null) => u?.match(/album\/([A-Za-z0-9]+)/)?.[1] ?? null;
 
 rmSync(out, { recursive: true, force: true });
-for (const locale of ["en", "tr"]) {
+for (const locale of locales) {
   const path = join(contentDir, `build/${locale}.json`);
   if (!existsSync(path)) continue;
   const content = JSON.parse(readFileSync(path, "utf8")) as ParsedContent;
@@ -61,7 +62,7 @@ for (const locale of ["en", "tr"]) {
     const summary = {
       id: base.id, contentLocale: content.pieces.includes(local) ? locale : "en",
       composer: { id: composer.id, name: names.name, shortName: names.short },
-      title: m.title, catalogue: base.catalogue, keyLabel: m.key, year: base.year, era: composer.era, form: base.form,
+      title: m.title, catalogue: m.catalogue ?? base.catalogue, keyLabel: m.key, year: base.year, era: composer.era, form: base.form,
       durationMin: base.durationMin, movementCount: base.movementCount, hook: m.hook,
       painting: {
         artist: base.painting.artist, title: m.painting.title, yearLabel: m.painting.year,
@@ -101,7 +102,9 @@ for (const locale of ["en", "tr"]) {
     });
   }).sort((a, b) => a.shortName.localeCompare(b.shortName, locale))));
 
-  const glossary = (content.glossary.length ? content.glossary : en.glossary)
+  // Per term, like the API: a term not yet translated keeps its English row (German arrives in batches).
+  const translated = new Set(content.glossary.map((g) => g.id || slugify(g.key)));
+  const glossary = [...content.glossary, ...en.glossary.filter((g) => !translated.has(g.id || slugify(g.key)))]
     .map((g) => ({ id: g.id || slugify(g.key), term: g.term, short: g.short ?? null, definition: g.definition }))
     .sort((a, b) => a.term.localeCompare(b.term, locale));
   writeFileSync(join(dir, "glossary.json"), JSON.stringify(glossary));

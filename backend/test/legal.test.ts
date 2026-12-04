@@ -14,12 +14,17 @@ test("markdown subset: headings, lists, bold, links; HTML in the source is escap
   assert.doesNotMatch(renderMarkdown("[x](//evil.example)"), /href=/);
 });
 
-test("legal pages exist in both languages with the same sections", () => {
-  for (const page of ["terms", "privacy", "support"]) {
+test("a line ending in two spaces breaks the line; other line ends join the paragraph", () => {
+  assert.equal(renderMarkdown("Name  \nStreet 1\nCity"), "<p>Name<br>Street 1 City</p>");
+});
+
+test("legal pages exist in every language with the same sections", () => {
+  for (const page of ["terms", "privacy", "support", "imprint"]) {
     const sections = (locale: string) =>
       readFileSync(new URL(`../legal/${page}.${locale}.md`, import.meta.url), "utf8").match(/^## /gm)?.length;
-    assert.ok(sections("en")! > 5);
+    assert.ok(sections("en")! >= (page === "imprint" ? 3 : 6));
     assert.equal(sections("tr"), sections("en"));
+    assert.equal(sections("de"), sections("en"));
   }
 });
 
@@ -32,4 +37,14 @@ test("the legal routes serve both pages in the requested language", async () => 
   assert.match(await en.text(), /<h1>Terms of Use<\/h1>/);
   const support = await legal.request("/support?locale=tr");
   assert.match(await support.text(), /<h1>Destek<\/h1>[\s\S]*hello@dailyclassical\.co/);
+});
+
+test("the legal notice is served in German at /impressum and names who is responsible", async () => {
+  const { legal } = await import("../src/routes/legal.js");
+  const short = await legal.request("/impressum");
+  assert.equal(short.status, 301);
+  assert.equal(short.headers.get("location"), "/imprint?locale=de");
+  const de = await (await legal.request("/imprint?locale=de")).text();
+  assert.match(de, /<h1>Impressum<\/h1>[\s\S]*§ 5 Digitale-Dienste-Gesetz[\s\S]*hello@dailyclassical\.co[\s\S]*<a href="\/contact\?locale=de">/);
+  assert.match(await (await legal.request("/privacy?locale=de")).text(), /<h2>Verantwortlicher<\/h2>/);
 });

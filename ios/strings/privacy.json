@@ -1,0 +1,80 @@
+{
+  "adConsent.title": {
+    "en": "May we measure our ads?",
+    "tr": "Reklamlarımızı ölçmemize izin verir misiniz?",
+    "de": "Dürfen wir unsere Werbung messen?",
+    "comment": "Ad-measurement consent (EU/EEA, UK, CH storefronts): onboarding step and one-time sheet. Title."
+  },
+  "adConsent.body": {
+    "en": "With your permission, the app shares a few anonymous steps with the platforms we advertise on, so we can see which ads work.",
+    "tr": "İzin verirseniz uygulama, hangi reklamımızın işe yaradığını görmemiz için reklam verdiğimiz platformlara birkaç anonim adım bildirir.",
+    "de": "Mit Ihrer Erlaubnis meldet die App den Plattformen, auf denen wir werben, einige anonyme Schritte, damit wir sehen, welche Werbung wirkt.",
+    "comment": "Ad-measurement consent: body. The steps and 'no advertising ID' are drawn in the card below. Platforms are named in the privacy policy, not here."
+  },
+  "adConsent.step.install": {
+    "en": "Install",
+    "tr": "Yükleme",
+    "de": "Installation",
+    "comment": "Ad-measurement consent card: step 1 shared."
+  },
+  "adConsent.step.firstRead": {
+    "en": "First read",
+    "tr": "İlk okuma",
+    "de": "Erstes Werk",
+    "comment": "Ad-measurement consent card: step 2 shared (first piece opened)."
+  },
+  "adConsent.step.trial": {
+    "en": "Trial",
+    "tr": "Deneme",
+    "de": "Probeabo",
+    "comment": "Ad-measurement consent card: step 3 shared (free trial started)."
+  },
+  "adConsent.step.purchase": {
+    "en": "Purchase",
+    "tr": "Satın alma",
+    "de": "Kauf",
+    "comment": "Ad-measurement consent card: step 4 shared."
+  },
+  "adConsent.notShared": {
+    "en": "No advertising ID, no tracking",
+    "tr": "Reklam kimliği yok, izleme yok",
+    "de": "Keine Werbe-ID, kein Tracking",
+    "comment": "Ad-measurement consent card: bottom line, what is never shared."
+  },
+  "adConsent.footnote": {
+    "en": "Change it any time in Settings › Privacy. Our partners are listed in the [Privacy Policy](https://api.dailyclassical.co/privacy?locale=en).",
+    "tr": "Ayarlar › Gizlilik’ten her an değiştirebilirsiniz. Ortaklarımız [Gizlilik Politikası](https://api.dailyclassical.co/privacy?locale=tr)’nda listelenir.",
+    "de": "Jederzeit änderbar unter Einstellungen › Datenschutz. Unsere Partner nennt die [Datenschutzerklärung](https://api.dailyclassical.co/privacy?locale=de).",
+    "comment": "Ad-measurement consent: small print under the buttons, with a link to the privacy policy."
+  },
+  "adConsent.allow": {
+    "en": "Allow",
+    "tr": "İzin ver",
+    "de": "Erlauben",
+    "comment": "Ad-measurement consent: yes button (same weight as the no button)."
+  },
+  "adConsent.deny": {
+    "en": "Don’t allow",
+    "tr": "İzin verme",
+    "de": "Nicht erlauben",
+    "comment": "Ad-measurement consent: no button (same weight as the yes button)."
+  },
+  "settings.section.privacy": {
+    "en": "Privacy",
+    "tr": "Gizlilik",
+    "de": "Datenschutz",
+    "comment": "Settings section header."
+  },
+  "settings.adMeasurement": {
+    "en": "Ad measurement",
+    "tr": "Reklam ölçümü",
+    "de": "Werbemessung",
+    "comment": "Settings › Privacy: switch for ad measurement."
+  },
+  "settings.adMeasurement.footer": {
+    "en": "Shares anonymous steps with the platforms we advertise on, so we can see which ads work. No advertising ID.",
+    "tr": "Hangi reklamımızın işe yaradığını görmek için reklam verdiğimiz platformlara anonim adımlar bildirir. Reklam kimliği kullanılmaz.",
+    "de": "Meldet den Plattformen, auf denen wir werben, anonyme Schritte, damit wir sehen, welche Werbung wirkt. Keine Werbe-ID.",
+    "comment": "Settings › Privacy: footer under the ad measurement switch."
+  }
+}

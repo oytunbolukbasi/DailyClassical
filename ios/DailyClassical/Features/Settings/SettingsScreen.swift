@@ -23,6 +23,8 @@ struct SettingsScreen: View {
     @State private var restoring = false
     @State private var redeemingCode = false
     @State private var showManageSubscription = false
+    /// Settings › Privacy: ad measurement (AdAttribution); nil until the storefront is known.
+    @State private var adMeasurement: Bool?
 
     var body: some View {
         @Bindable var language = language
@@ -100,6 +102,26 @@ struct SettingsScreen: View {
                     SettingsHeader("settings.section.premium")
                 }
 
+                if let adMeasurement {
+                    Section {
+                        Toggle(isOn: Binding(
+                            get: { adMeasurement },
+                            set: { on in
+                                self.adMeasurement = on
+                                AdAttribution.setConsent(on ? .granted : .denied)
+                            }
+                        )) {
+                            Text("settings.adMeasurement").foregroundStyle(Palette.ink)
+                        }
+                        .tint(Palette.accent)
+                        .settingsRow()
+                    } header: {
+                        SettingsHeader("settings.section.privacy")
+                    } footer: {
+                        SettingsFooter("settings.adMeasurement.footer")
+                    }
+                }
+
                 Section {
                     NavigationLink { AboutScreen() } label: {
                         Text("settings.about.credits").foregroundStyle(Palette.ink)
@@ -132,6 +154,7 @@ struct SettingsScreen: View {
             .toolbar(.hidden, for: .navigationBar)
             .topBounceDisabled()  // DesignSystem/Components/TopBounce.swift
             .manageSubscriptionsSheet(isPresented: $showManageSubscription)
+            .task { adMeasurement = await AdAttribution.isAllowed() }
             .onChange(of: language.code) { _, code in
                 // Keep the scheduled notification in the language the app now speaks.
                 guard let hour = reminderHour, let minute = reminderMinute else { return }

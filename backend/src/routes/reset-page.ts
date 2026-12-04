@@ -46,6 +46,23 @@ const copy = {
     expiredTitle: "Bu bağlantının süresi doldu",
     expiredBody: "Sıfırlama bağlantıları bir kez kullanılabilir ve 30 dakika sonra geçersiz olur. Yeni bir bağlantı için uygulamada giriş ekranındaki “Şifrenizi mi unuttunuz?” seçeneğine dokunun.",
   },
+  de: {
+    title: "Neues Passwort wählen",
+    intro: "Geben Sie ein neues Passwort für Ihr DailyClassical-Konto ein.",
+    password: "Neues Passwort",
+    confirm: "Passwort wiederholen",
+    hint: "Mindestens 8 Zeichen.",
+    submit: "Passwort speichern",
+    tooShort: "Verwenden Sie mindestens 8 Zeichen.",
+    mismatch: "Die Passwörter stimmen nicht überein.",
+    generic: "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut.",
+    offline: "Keine Verbindung. Prüfen Sie Ihre Internetverbindung und versuchen Sie es erneut.",
+    rateLimited: "Zu viele Versuche. Bitte warten Sie einen Moment und versuchen Sie es dann erneut.",
+    doneTitle: "Passwort geändert",
+    doneBody: "Sie können sich jetzt mit Ihrem neuen Passwort bei DailyClassical anmelden. Auf anderen Geräten wurden Sie abgemeldet.",
+    expiredTitle: "Dieser Link ist abgelaufen",
+    expiredBody: "Links zum Zurücksetzen funktionieren nur einmal und laufen nach 30 Minuten ab. Tippen Sie in der App auf dem Anmeldebildschirm auf „Passwort vergessen?“, um einen neuen zu erhalten.",
+  },
 } as const satisfies Record<Locale, Record<string, string>>;
 
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");

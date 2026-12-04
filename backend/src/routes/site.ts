@@ -19,8 +19,10 @@ const versioned = (html: string, file: string) => {
   return html.replace(`/assets/${file}"`, `/assets/${file}?v=${hash}"`);
 };
 const page = ["site.css", "site.js"].reduce(versioned, readFileSync(`${root}/index.html`, "utf8"));
+// German has no landing copy yet: it gets the English page (index.html holds en/tr spans only).
 const rendered = {
   en: page,
+  de: page,
   tr: page
     .replace('<html lang="en">', '<html lang="tr">')
     .replace("<title>DailyClassical · One classical work a day</title>", "<title>DailyClassical · Her gün bir klasik eser</title>")

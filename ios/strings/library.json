@@ -1,221 +1,275 @@
 {
   "library.title": {
     "en": "Library",
-    "tr": "Kitaplık"
+    "tr": "Kitaplık",
+    "de": "Bibliothek"
   },
   "library.segment.all": {
     "en": "All pieces",
-    "tr": "Tüm eserler"
+    "tr": "Tüm eserler",
+    "de": "Alle Werke"
   },
   "library.segment.favourites": {
     "en": "Favourites",
-    "tr": "Favoriler"
+    "tr": "Favoriler",
+    "de": "Favoriten"
   },
   "library.filter.composer": {
     "en": "Composer",
-    "tr": "Besteci"
+    "tr": "Besteci",
+    "de": "Komponist"
   },
   "library.filter.era": {
     "en": "Era",
-    "tr": "Dönem"
+    "tr": "Dönem",
+    "de": "Epoche"
   },
   "library.filter.glossary": {
     "en": "Glossary",
-    "tr": "Sözlük"
+    "tr": "Sözlük",
+    "de": "Glossar"
   },
   "library.filter.allComposers": {
     "en": "All composers",
-    "tr": "Tüm besteciler"
+    "tr": "Tüm besteciler",
+    "de": "Alle Komponisten"
   },
   "library.filter.allEras": {
     "en": "All eras",
-    "tr": "Tüm dönemler"
+    "tr": "Tüm dönemler",
+    "de": "Alle Epochen"
   },
   "library.filter.clear": {
     "en": "Clear filters",
-    "tr": "Filtreleri temizle"
+    "tr": "Filtreleri temizle",
+    "de": "Filter zurücksetzen"
   },
   "library.filtered.empty.title": {
     "en": "No pieces match yet",
-    "tr": "Henüz eşleşen eser yok"
+    "tr": "Henüz eşleşen eser yok",
+    "de": "Noch keine passenden Werke"
   },
   "library.filtered.empty.body": {
     "en": "We add one piece a day. Try another composer or era.",
-    "tr": "Her gün bir eser ekliyoruz. Başka bir besteci ya da dönem deneyin."
+    "tr": "Her gün bir eser ekliyoruz. Başka bir besteci ya da dönem deneyin.",
+    "de": "Wir fügen jeden Tag ein Werk hinzu. Versuchen Sie es mit einem anderen Namen oder einer anderen Epoche."
   },
   "library.row.meta %@ %@": {
     "en": "%1$@ · %2$@",
     "tr": "%1$@ · %2$@",
+    "de": "%1$@ · %2$@",
     "comment": "Composer surname · year, e.g. Tchaikovsky · 1893"
   },
   "library.row.metaToday %@ %@": {
     "en": "%1$@ · %2$@ · Today",
     "tr": "%1$@ · %2$@ · Bugün",
+    "de": "%1$@ · %2$@ · Heute",
     "comment": "Today's piece in Library rows"
   },
   "library.row.locked.accessibilityHint": {
     "en": "Opens Premium",
-    "tr": "Premium’u açar"
+    "tr": "Premium’u açar",
+    "de": "Öffnet Premium"
   },
   "library.offline.body": {
     "en": "The library will appear as soon as you reconnect. Pieces you have opened before stay readable offline.",
-    "tr": "Bağlantı gelir gelmez kitaplık burada olacak. Daha önce açtığınız eserler çevrimdışı da okunabilir."
+    "tr": "Bağlantı gelir gelmez kitaplık burada olacak. Daha önce açtığınız eserler çevrimdışı da okunabilir.",
+    "de": "Die Bibliothek erscheint, sobald Sie wieder online sind. Bereits geöffnete Werke bleiben offline lesbar."
   },
   "favourites.row.savedToday": {
     "en": "Saved today",
-    "tr": "Bugün kaydedildi"
+    "tr": "Bugün kaydedildi",
+    "de": "Heute gespeichert"
   },
   "favourites.row.saved %@": {
     "en": "Saved %@",
     "tr": "%@ tarihinde kaydedildi",
+    "de": "Gespeichert am %@",
     "comment": "Date as d MMMM, e.g. Saved 28 September"
   },
   "favourites.footer": {
     "en": "Swipe left to remove. Favourites are free; locked pieces stay locked until Premium.",
-    "tr": "Kaldırmak için sola kaydırın. Favoriler ücretsizdir; kilitli eserler Premium’a kadar kilitli kalır."
+    "tr": "Kaldırmak için sola kaydırın. Favoriler ücretsizdir; kilitli eserler Premium’a kadar kilitli kalır.",
+    "de": "Zum Entfernen nach links wischen. Favoriten sind kostenlos; gesperrte Werke bleiben ohne Premium gesperrt."
   },
   "favourites.empty.title": {
     "en": "Nothing saved yet",
-    "tr": "Henüz kaydettiğiniz bir eser yok"
+    "tr": "Henüz kaydettiğiniz bir eser yok",
+    "de": "Noch nichts gespeichert"
   },
   "favourites.empty.body": {
     "en": "Tap the heart on any piece to keep it here.",
-    "tr": "Bir eseri burada saklamak için kalbe dokunun."
+    "tr": "Bir eseri burada saklamak için kalbe dokunun.",
+    "de": "Tippen Sie bei einem Werk auf das Herz, um es hier zu behalten."
   },
   "favourites.empty.body.guest": {
     "en": "Tap the heart on any piece to keep it here. Sign in and your favourites follow you to every device.",
-    "tr": "Bir eseri burada saklamak için kalbe dokunun. Giriş yaptığınızda favorileriniz tüm cihazlarınızda sizinle olur."
+    "tr": "Bir eseri burada saklamak için kalbe dokunun. Giriş yaptığınızda favorileriniz tüm cihazlarınızda sizinle olur.",
+    "de": "Tippen Sie bei einem Werk auf das Herz, um es hier zu behalten. Wenn Sie sich anmelden, sind Ihre Favoriten auf all Ihren Geräten da."
   },
   "favourites.empty.guestCta": {
     "en": "Sign in or create account",
-    "tr": "Giriş yap ya da hesap oluştur"
+    "tr": "Giriş yap ya da hesap oluştur",
+    "de": "Anmelden oder Konto erstellen"
   },
   "favourites.remove": {
     "en": "Remove",
-    "tr": "Kaldır"
+    "tr": "Kaldır",
+    "de": "Entfernen"
   },
   "glossary.title": {
     "en": "Glossary",
-    "tr": "Sözlük"
+    "tr": "Sözlük",
+    "de": "Glossar"
   },
   "glossary.intro": {
     "en": "Every term that appears in a piece, explained for listeners. Tap one to read it in full.",
-    "tr": "Eserlerde geçen her terim, dinleyiciler için açıklanıyor. Tamamını okumak için birine dokunun."
+    "tr": "Eserlerde geçen her terim, dinleyiciler için açıklanıyor. Tamamını okumak için birine dokunun.",
+    "de": "Alle Begriffe aus den Werken, verständlich erklärt. Tippen Sie auf einen Begriff, um die ganze Erklärung zu lesen."
   },
   "glossary.searchPlaceholder": {
     "en": "Search terms",
-    "tr": "Terim ara"
+    "tr": "Terim ara",
+    "de": "Begriffe suchen"
   },
   "glossary.search.empty.body": {
     "en": "Try a shorter word, or a term like “coda”.",
-    "tr": "Daha kısa bir kelime ya da “koda” gibi bir terim deneyin."
+    "tr": "Daha kısa bir kelime ya da “koda” gibi bir terim deneyin.",
+    "de": "Versuchen Sie ein kürzeres Wort oder einen Begriff wie „Coda“."
   },
   "glossary.index.accessibilityLabel": {
     "en": "Alphabetical index",
-    "tr": "Alfabetik dizin"
+    "tr": "Alfabetik dizin",
+    "de": "Alphabetischer Index"
   },
   "search.placeholder": {
     "en": "Pieces, composers, terms",
-    "tr": "Eser, besteci, terim"
+    "tr": "Eser, besteci, terim",
+    "de": "Werke, Komponisten, Begriffe"
   },
   "search.clear.accessibilityLabel": {
     "en": "Clear search",
-    "tr": "Aramayı temizle"
+    "tr": "Aramayı temizle",
+    "de": "Suche löschen"
   },
   "search.group.pieces": {
     "en": "Pieces",
-    "tr": "Eserler"
+    "tr": "Eserler",
+    "de": "Werke"
   },
   "search.group.composers": {
     "en": "Composers",
-    "tr": "Besteciler"
+    "tr": "Besteciler",
+    "de": "Komponisten"
   },
   "search.group.glossary": {
     "en": "Glossary",
-    "tr": "Sözlük"
+    "tr": "Sözlük",
+    "de": "Glossar"
   },
   "search.recent": {
     "en": "Recent",
-    "tr": "Son aramalar"
+    "tr": "Son aramalar",
+    "de": "Zuletzt gesucht"
   },
   "search.recent.clear": {
     "en": "Clear",
-    "tr": "Temizle"
+    "tr": "Temizle",
+    "de": "Löschen"
   },
   "search.empty.title %@": {
     "en": "Nothing for “%@” yet",
-    "tr": "“%@” için henüz bir şey yok"
+    "tr": "“%@” için henüz bir şey yok",
+    "de": "Noch nichts zu „%@“"
   },
   "search.empty.body": {
     "en": "We add one piece a day. Try a composer from the library, or a term like “coda”.",
-    "tr": "Her gün bir eser ekliyoruz. Kitaplıktan bir besteci ya da “koda” gibi bir terim deneyin."
+    "tr": "Her gün bir eser ekliyoruz. Kitaplıktan bir besteci ya da “koda” gibi bir terim deneyin.",
+    "de": "Wir fügen jeden Tag ein Werk hinzu. Versuchen Sie einen Namen aus der Bibliothek oder einen Begriff wie „Coda“."
   },
   "search.locked.title": {
     "en": "Search is part of Premium",
-    "tr": "Arama Premium’a dahil"
+    "tr": "Arama Premium’a dahil",
+    "de": "Die Suche gehört zu Premium"
   },
   "search.locked.body": {
     "en": "Find any piece, composer or term in the library in a moment.",
-    "tr": "Kitaplıktaki her eseri, besteciyi ve terimi bir anda bulun."
+    "tr": "Kitaplıktaki her eseri, besteciyi ve terimi bir anda bulun.",
+    "de": "Finden Sie jedes Werk, jeden Namen und jeden Begriff der Bibliothek im Nu."
   },
   "search.locked.cta": {
     "en": "See Premium",
-    "tr": "Premium’u gör"
+    "tr": "Premium’u gör",
+    "de": "Premium ansehen"
   },
   "library.filter.form": {
     "en": "Form",
-    "tr": "Tür"
+    "tr": "Tür",
+    "de": "Gattung"
   },
   "library.filter.allForms": {
     "en": "All forms",
-    "tr": "Tüm türler"
+    "tr": "Tüm türler",
+    "de": "Alle Gattungen"
   },
   "form.symphony": {
     "en": "Symphonies",
-    "tr": "Senfoniler"
+    "tr": "Senfoniler",
+    "de": "Sinfonien"
   },
   "form.piano-concerto": {
     "en": "Piano concertos",
-    "tr": "Piyano konçertoları"
+    "tr": "Piyano konçertoları",
+    "de": "Klavierkonzerte"
   },
   "form.violin-concerto": {
     "en": "Violin concertos",
-    "tr": "Keman konçertoları"
+    "tr": "Keman konçertoları",
+    "de": "Violinkonzerte"
   },
   "form.cello-concerto": {
     "en": "Cello concertos",
-    "tr": "Viyolonsel konçertoları"
+    "tr": "Viyolonsel konçertoları",
+    "de": "Cellokonzerte"
   },
   "form.concerto": {
     "en": "Other concertos",
-    "tr": "Diğer konçertolar"
+    "tr": "Diğer konçertolar",
+    "de": "Weitere Konzerte"
   },
   "form.piano-sonata": {
     "en": "Piano sonatas",
-    "tr": "Piyano sonatları"
+    "tr": "Piyano sonatları",
+    "de": "Klaviersonaten"
   },
   "form.sonata": {
     "en": "Other sonatas",
-    "tr": "Diğer sonatlar"
+    "tr": "Diğer sonatlar",
+    "de": "Weitere Sonaten"
   },
   "form.string-quartet": {
     "en": "String quartets",
-    "tr": "Yaylı dörtlüler"
+    "tr": "Yaylı dörtlüler",
+    "de": "Streichquartette"
   },
   "form.chamber": {
     "en": "Chamber music",
-    "tr": "Oda müziği"
+    "tr": "Oda müziği",
+    "de": "Kammermusik"
   },
   "form.orchestral": {
     "en": "Orchestral works",
-    "tr": "Orkestra eserleri"
+    "tr": "Orkestra eserleri",
+    "de": "Orchesterwerke"
   },
   "form.choral": {
     "en": "Choral works",
-    "tr": "Koro eserleri"
+    "tr": "Koro eserleri",
+    "de": "Chorwerke"
   },
   "form.other": {
     "en": "Other works",
-    "tr": "Diğer eserler"
+    "tr": "Diğer eserler",
+    "de": "Weitere Werke"
   }
 }

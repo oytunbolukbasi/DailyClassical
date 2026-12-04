@@ -82,7 +82,7 @@ export function referrerHost(ref: string | undefined): string | null {
  * redirect when a preview bot asks (routes/app-link.ts). Design: design/birthdays-sharing/B3-Link-preview.
  */
 export type PiecePreview = {
-  /** The language the texts are in ("en" or "tr"). */
+  /** The language the texts are in ("en", "tr" or "de"). */
   locale: string;
   composerShortName: string;
   title: string;
@@ -100,7 +100,9 @@ export function previewTitle(p: PiecePreview): string {
 
 /** The hook, then what the link is: "… A listening guide on DailyClassical." */
 export function previewDescription(p: PiecePreview): string {
-  const tail = p.locale === "tr" ? "DailyClassical’da bir dinleme rehberi." : "A listening guide on DailyClassical.";
+  const tail = p.locale === "tr" ? "DailyClassical’da bir dinleme rehberi."
+    : p.locale === "de" ? "Ein Hörführer in DailyClassical."
+    : "A listening guide on DailyClassical.";
   return `${p.hook.trim()} ${tail}`;
 }
 
@@ -130,12 +132,12 @@ export function previewPage(p: PiecePreview, pageUrl: string, appStore: string):
   const image = p.imageUrl ? escapeHtml(p.imageUrl) : null;
   const alt = p.imageAlt ? escapeHtml(p.imageAlt) : null;
   return `<!doctype html>
-<html lang="${p.locale === "tr" ? "tr" : "en"}">
+<html lang="${p.locale === "tr" || p.locale === "de" ? p.locale : "en"}">
 <head>
 <meta charset="utf-8">
 <title>${title}</title>
 <meta name="description" content="${description}">
-${meta("property", "og:type", "website")}${meta("property", "og:site_name", "DailyClassical")}${meta("property", "og:locale", p.locale === "tr" ? "tr_TR" : "en_US")}${meta("property", "og:title", title)}${meta("property", "og:description", description)}${meta("property", "og:url", escapeHtml(pageUrl))}${meta("property", "og:image", image)}${meta("property", "og:image:alt", image && alt)}${meta("name", "twitter:card", "summary_large_image")}${meta("name", "twitter:title", title)}${meta("name", "twitter:description", description)}${meta("name", "twitter:image", image)}<meta http-equiv="refresh" content="0; url=${store}">
+${meta("property", "og:type", "website")}${meta("property", "og:site_name", "DailyClassical")}${meta("property", "og:locale", ({ tr: "tr_TR", de: "de_DE" } as Record<string, string>)[p.locale] ?? "en_US")}${meta("property", "og:title", title)}${meta("property", "og:description", description)}${meta("property", "og:url", escapeHtml(pageUrl))}${meta("property", "og:image", image)}${meta("property", "og:image:alt", image && alt)}${meta("name", "twitter:card", "summary_large_image")}${meta("name", "twitter:title", title)}${meta("name", "twitter:description", description)}${meta("name", "twitter:image", image)}<meta http-equiv="refresh" content="0; url=${store}">
 </head>
 <body>
 <p><a href="${store}">${title}</a></p>

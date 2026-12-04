@@ -2,24 +2,29 @@
   "today.previousDay": {
     "en": "Previous day",
     "tr": "Önceki gün",
+    "de": "Vorheriger Tag",
     "comment": "VoiceOver action on Today: show the piece of the day before"
   },
   "today.nextDay": {
     "en": "Next day",
     "tr": "Sonraki gün",
+    "de": "Nächster Tag",
     "comment": "VoiceOver action on Today: show the piece of the following day (never past today)"
   },
   "today.day.offline.body": {
     "en": "This day’s piece will appear as soon as you reconnect.",
-    "tr": "Bu günün eseri bağlantı gelir gelmez burada olacak."
+    "tr": "Bu günün eseri bağlantı gelir gelmez burada olacak.",
+    "de": "Das Werk dieses Tages erscheint, sobald Sie wieder online sind."
   },
   "search.idle.hint": {
     "en": "Search pieces, composers and glossary terms.",
     "tr": "Eserlerde, bestecilerde ve sözlük terimlerinde arayın.",
+    "de": "Suchen Sie nach Werken, Komponisten und Glossarbegriffen.",
     "comment": "Search tab, idle with no recent searches"
   },
   "today.listenWithPremium": {
     "en": "Listen with Premium",
-    "tr": "Premium ile dinle"
+    "tr": "Premium ile dinle",
+    "de": "Mit Premium hören"
   }
 }

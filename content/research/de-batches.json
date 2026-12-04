@@ -1,0 +1,860 @@
+{
+  "group_size": 3,
+  "wave_size": 6,
+  "groups": [
+    {
+      "id": "g01",
+      "wave": 1,
+      "pieces": [
+        "mozart-symphony-40",
+        "beethoven-piano-sonata-8",
+        "beethoven-symphony-5"
+      ],
+      "composers": [],
+      "notes": ""
+    },
+    {
+      "id": "g02",
+      "wave": 1,
+      "pieces": [
+        "dvorak-symphony-9",
+        "schubert-symphony-8",
+        "brahms-symphony-4"
+      ],
+      "composers": [
+        "dvorak"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "g03",
+      "wave": 1,
+      "pieces": [
+        "mozart-piano-concerto-23",
+        "berlioz-symphonie-fantastique",
+        "beethoven-symphony-9"
+      ],
+      "composers": [
+        "berlioz"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "g04",
+      "wave": 1,
+      "pieces": [
+        "beethoven-piano-concerto-3",
+        "mahler-symphony-5",
+        "shostakovich-symphony-5"
+      ],
+      "composers": [
+        "mahler",
+        "shostakovich"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "g05",
+      "wave": 1,
+      "pieces": [
+        "beethoven-piano-sonata-14",
+        "dvorak-cello-concerto",
+        "ravel-bolero"
+      ],
+      "composers": [
+        "ravel"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "g06",
+      "wave": 1,
+      "pieces": [
+        "mozart-symphony-41",
+        "chopin-piano-concerto-1",
+        "beethoven-symphony-7"
+      ],
+      "composers": [
+        "chopin"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "g07",
+      "wave": 2,
+      "pieces": [
+        "bach-cello-suite-1",
+        "tchaikovsky-violin-concerto",
+        "brahms-symphony-1"
+      ],
+      "composers": [
+        "bach"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "g08",
+      "wave": 2,
+      "pieces": [
+        "grieg-piano-concerto",
+        "schubert-string-quartet-14",
+        "smetana-vltava"
+      ],
+      "composers": [
+        "grieg",
+        "smetana"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "g09",
+      "wave": 2,
+      "pieces": [
+        "beethoven-piano-sonata-23",
+        "mendelssohn-violin-concerto",
+        "allegri-miserere"
+      ],
+      "composers": [
+        "mendelssohn",
+        "allegri"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "g10",
+      "wave": 2,
+      "pieces": [
+        "mahler-symphony-1",
+        "elgar-cello-concerto",
+        "bach-brandenburg-concerto-5"
+      ],
+      "composers": [
+        "elgar"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "g11",
+      "wave": 2,
+      "pieces": [
+        "dvorak-string-quartet-12",
+        "rachmaninoff-symphony-2",
+        "tallis-spem-in-alium"
+      ],
+      "composers": [
+        "tallis"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "g12",
+      "wave": 2,
+      "pieces": [
+        "tchaikovsky-piano-concerto-1",
+        "haydn-cello-concerto-1",
+        "mozart-clarinet-concerto"
+      ],
+      "composers": [
+        "haydn"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "g13",
+      "wave": 3,
+      "pieces": [
+        "rimsky-korsakov-scheherazade",
+        "borodin-polovtsian-dances",
+        "borodin-string-quartet-2"
+      ],
+      "composers": [
+        "rimsky-korsakov",
+        "borodin"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "g14",
+      "wave": 3,
+      "pieces": [
+        "bruckner-symphony-4",
+        "bruckner-symphony-7",
+        "bruckner-symphony-9"
+      ],
+      "composers": [
+        "bruckner"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "g15",
+      "wave": 3,
+      "pieces": [
+        "salieri-requiem",
+        "vivaldi-four-seasons-autumn",
+        "vivaldi-four-seasons-summer"
+      ],
+      "composers": [
+        "salieri"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "g16",
+      "wave": 3,
+      "pieces": [
+        "vivaldi-four-seasons-winter",
+        "dvorak-piano-quintet-2",
+        "dvorak-serenade-for-strings"
+      ],
+      "composers": [],
+      "notes": ""
+    },
+    {
+      "id": "g17",
+      "wave": 3,
+      "pieces": [
+        "dvorak-symphony-7",
+        "dvorak-symphony-8",
+        "khachaturian-masquerade-suite"
+      ],
+      "composers": [
+        "khachaturian"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "g18",
+      "wave": 3,
+      "pieces": [
+        "corelli-concerto-grosso-op-6-8",
+        "schoenberg-verklarte-nacht",
+        "smetana-string-quartet-1"
+      ],
+      "composers": [
+        "corelli",
+        "schoenberg"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "g19",
+      "wave": 4,
+      "pieces": [
+        "bartok-concerto-for-orchestra",
+        "saint-saens-cello-concerto-1",
+        "saint-saens-danse-macabre"
+      ],
+      "composers": [
+        "bartok",
+        "saint-saens"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "g20",
+      "wave": 4,
+      "pieces": [
+        "saint-saens-introduction-and-rondo-capriccioso",
+        "saint-saens-symphony-3",
+        "debussy-nocturnes"
+      ],
+      "composers": [],
+      "notes": ""
+    },
+    {
+      "id": "g21",
+      "wave": 4,
+      "pieces": [
+        "debussy-prelude-faune",
+        "debussy-string-quartet",
+        "franck-violin-sonata"
+      ],
+      "composers": [
+        "franck"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "g22",
+      "wave": 4,
+      "pieces": [
+        "shostakovich-piano-concerto-2",
+        "shostakovich-string-quartet-8",
+        "shostakovich-symphony-10"
+      ],
+      "composers": [],
+      "notes": ""
+    },
+    {
+      "id": "g23",
+      "wave": 4,
+      "pieces": [
+        "shostakovich-symphony-7",
+        "shostakovich-symphony-8",
+        "grieg-holberg-suite"
+      ],
+      "composers": [],
+      "notes": ""
+    },
+    {
+      "id": "g24",
+      "wave": 4,
+      "pieces": [
+        "grieg-peer-gynt-suite-1",
+        "elgar-serenade-for-strings",
+        "elgar-symphony-2"
+      ],
+      "composers": [],
+      "notes": ""
+    },
+    {
+      "id": "g25",
+      "wave": 5,
+      "pieces": [
+        "elgar-violin-concerto",
+        "mendelssohn-hebrides-overture",
+        "mendelssohn-midsummer-nights-dream-overture"
+      ],
+      "composers": [],
+      "notes": ""
+    },
+    {
+      "id": "g26",
+      "wave": 5,
+      "pieces": [
+        "mendelssohn-octet",
+        "mendelssohn-piano-trio-1",
+        "mendelssohn-symphony-3"
+      ],
+      "composers": [],
+      "notes": ""
+    },
+    {
+      "id": "g27",
+      "wave": 5,
+      "pieces": [
+        "mendelssohn-symphony-4",
+        "liszt-les-preludes",
+        "liszt-piano-concerto-1"
+      ],
+      "composers": [
+        "liszt"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "g28",
+      "wave": 5,
+      "pieces": [
+        "liszt-piano-sonata",
+        "schubert-arpeggione-sonata",
+        "schubert-piano-sonata-21"
+      ],
+      "composers": [],
+      "notes": ""
+    },
+    {
+      "id": "g29",
+      "wave": 5,
+      "pieces": [
+        "schubert-piano-trio-2",
+        "schubert-string-quintet",
+        "schubert-symphony-5"
+      ],
+      "composers": [],
+      "notes": ""
+    },
+    {
+      "id": "g30",
+      "wave": 5,
+      "pieces": [
+        "schubert-symphony-9",
+        "chopin-piano-concerto-2",
+        "chopin-piano-sonata-2"
+      ],
+      "composers": [],
+      "notes": ""
+    },
+    {
+      "id": "g31",
+      "wave": 6,
+      "pieces": [
+        "chopin-piano-sonata-3",
+        "faure-requiem",
+        "handel-dixit-dominus"
+      ],
+      "composers": [
+        "faure",
+        "handel"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "g32",
+      "wave": 6,
+      "pieces": [
+        "handel-music-for-the-royal-fireworks",
+        "gershwin-rhapsody-in-blue",
+        "bizet-carmen-suite-1"
+      ],
+      "composers": [
+        "gershwin",
+        "bizet"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "g33",
+      "wave": 6,
+      "pieces": [
+        "rossini-william-tell-overture",
+        "pergolesi-stabat-mater",
+        "palestrina-missa-papae-marcelli"
+      ],
+      "composers": [
+        "rossini",
+        "pergolesi",
+        "palestrina"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "g34",
+      "wave": 6,
+      "pieces": [
+        "holst-the-planets",
+        "mahler-das-lied-von-der-erde",
+        "mahler-symphony-2"
+      ],
+      "composers": [
+        "holst"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "g35",
+      "wave": 6,
+      "pieces": [
+        "mahler-symphony-3",
+        "mahler-symphony-4",
+        "mahler-symphony-6"
+      ],
+      "composers": [],
+      "notes": ""
+    },
+    {
+      "id": "g36",
+      "wave": 6,
+      "pieces": [
+        "mahler-symphony-9",
+        "stravinsky-firebird-suite",
+        "sibelius-finlandia"
+      ],
+      "composers": [
+        "stravinsky",
+        "sibelius"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "g37",
+      "wave": 7,
+      "pieces": [
+        "sibelius-symphony-2",
+        "sibelius-symphony-5",
+        "sibelius-symphony-7"
+      ],
+      "composers": [],
+      "notes": ""
+    },
+    {
+      "id": "g38",
+      "wave": 7,
+      "pieces": [
+        "sibelius-violin-concerto",
+        "rodrigo-concierto-de-aranjuez",
+        "pachelbel-canon"
+      ],
+      "composers": [
+        "rodrigo",
+        "pachelbel"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "g39",
+      "wave": 7,
+      "pieces": [
+        "bach-brandenburg-concerto-3",
+        "bach-double-violin-concerto",
+        "bach-keyboard-concerto-1"
+      ],
+      "composers": [],
+      "notes": ""
+    },
+    {
+      "id": "g40",
+      "wave": 7,
+      "pieces": [
+        "bach-keyboard-concerto-5",
+        "bach-keyboard-partita-6",
+        "bach-mass-in-b-minor"
+      ],
+      "composers": [],
+      "notes": ""
+    },
+    {
+      "id": "g41",
+      "wave": 7,
+      "pieces": [
+        "bach-orchestral-suite-2",
+        "bach-orchestral-suite-3",
+        "bach-violin-concerto-1"
+      ],
+      "composers": [],
+      "notes": ""
+    },
+    {
+      "id": "g42",
+      "wave": 7,
+      "pieces": [
+        "bach-violin-partita-2",
+        "brahms-academic-festival-overture",
+        "brahms-clarinet-quintet"
+      ],
+      "composers": [],
+      "notes": ""
+    },
+    {
+      "id": "g43",
+      "wave": 8,
+      "pieces": [
+        "brahms-double-concerto",
+        "brahms-piano-concerto-1",
+        "brahms-piano-concerto-2"
+      ],
+      "composers": [],
+      "notes": ""
+    },
+    {
+      "id": "g44",
+      "wave": 8,
+      "pieces": [
+        "brahms-symphony-2",
+        "brahms-symphony-3",
+        "brahms-violin-concerto"
+      ],
+      "composers": [],
+      "notes": ""
+    },
+    {
+      "id": "g45",
+      "wave": 8,
+      "pieces": [
+        "haydn-string-quartet-op-33-2",
+        "haydn-string-quartet-op-76-3",
+        "haydn-string-quartet-op-76-4"
+      ],
+      "composers": [],
+      "notes": ""
+    },
+    {
+      "id": "g46",
+      "wave": 8,
+      "pieces": [
+        "haydn-symphony-101",
+        "haydn-symphony-104",
+        "haydn-symphony-45"
+      ],
+      "composers": [],
+      "notes": ""
+    },
+    {
+      "id": "g47",
+      "wave": 8,
+      "pieces": [
+        "haydn-symphony-94",
+        "haydn-trumpet-concerto",
+        "beethoven-egmont-overture"
+      ],
+      "composers": [],
+      "notes": ""
+    },
+    {
+      "id": "g48",
+      "wave": 8,
+      "pieces": [
+        "beethoven-missa-solemnis",
+        "beethoven-piano-concerto-4",
+        "beethoven-piano-concerto-5"
+      ],
+      "composers": [],
+      "notes": ""
+    },
+    {
+      "id": "g49",
+      "wave": 9,
+      "pieces": [
+        "beethoven-piano-sonata-17",
+        "beethoven-piano-sonata-21",
+        "beethoven-piano-sonata-32"
+      ],
+      "composers": [],
+      "notes": ""
+    },
+    {
+      "id": "g50",
+      "wave": 9,
+      "pieces": [
+        "beethoven-piano-trio-7",
+        "beethoven-string-quartet-14",
+        "beethoven-string-quartet-15"
+      ],
+      "composers": [],
+      "notes": ""
+    },
+    {
+      "id": "g51",
+      "wave": 9,
+      "pieces": [
+        "beethoven-string-quartet-16",
+        "beethoven-symphony-4",
+        "beethoven-symphony-6"
+      ],
+      "composers": [],
+      "notes": ""
+    },
+    {
+      "id": "g52",
+      "wave": 9,
+      "pieces": [
+        "beethoven-violin-concerto",
+        "beethoven-violin-sonata-5",
+        "beethoven-violin-sonata-9"
+      ],
+      "composers": [],
+      "notes": ""
+    },
+    {
+      "id": "g53",
+      "wave": 9,
+      "pieces": [
+        "boccherini-musica-notturna",
+        "falla-nights-in-the-gardens-of-spain",
+        "ravel-daphnis-et-chloe-suite-2"
+      ],
+      "composers": [
+        "boccherini",
+        "falla"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "g54",
+      "wave": 9,
+      "pieces": [
+        "ravel-le-tombeau-de-couperin",
+        "ravel-piano-concerto-g",
+        "ravel-string-quartet"
+      ],
+      "composers": [],
+      "notes": ""
+    },
+    {
+      "id": "g55",
+      "wave": 10,
+      "pieces": [
+        "bruch-violin-concerto-1",
+        "mussorgsky-night-on-bald-mountain",
+        "rimsky-korsakov-capriccio-espagnol"
+      ],
+      "composers": [
+        "bruch",
+        "mussorgsky"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "g56",
+      "wave": 10,
+      "pieces": [
+        "respighi-pines-of-rome",
+        "dukas-the-sorcerers-apprentice",
+        "tchaikovsky-1812-overture"
+      ],
+      "composers": [
+        "respighi",
+        "dukas"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "g57",
+      "wave": 10,
+      "pieces": [
+        "tchaikovsky-piano-concerto-2",
+        "tchaikovsky-romeo-and-juliet",
+        "tchaikovsky-serenade-for-strings"
+      ],
+      "composers": [],
+      "notes": ""
+    },
+    {
+      "id": "g58",
+      "wave": 10,
+      "pieces": [
+        "tchaikovsky-souvenir-dun-lieu-cher",
+        "tchaikovsky-swan-lake",
+        "tchaikovsky-symphony-4"
+      ],
+      "composers": [],
+      "notes": ""
+    },
+    {
+      "id": "g59",
+      "wave": 10,
+      "pieces": [
+        "tchaikovsky-symphony-5",
+        "vaughan-williams-lark-ascending",
+        "vaughan-williams-tallis-fantasia"
+      ],
+      "composers": [
+        "vaughan-williams"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "g60",
+      "wave": 10,
+      "pieces": [
+        "wagner-siegfried-idyll",
+        "wagner-tristan-prelude-and-liebestod",
+        "schumann-cello-concerto"
+      ],
+      "composers": [
+        "wagner",
+        "schumann"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "g61",
+      "wave": 11,
+      "pieces": [
+        "schumann-piano-concerto",
+        "schumann-piano-quintet",
+        "schumann-symphony-1"
+      ],
+      "composers": [],
+      "notes": ""
+    },
+    {
+      "id": "g62",
+      "wave": 11,
+      "pieces": [
+        "schumann-symphony-3",
+        "schumann-symphony-4",
+        "barber-adagio-for-strings"
+      ],
+      "composers": [
+        "barber"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "g63",
+      "wave": 11,
+      "pieces": [
+        "barber-violin-concerto",
+        "prokofiev-piano-concerto-3",
+        "prokofiev-symphony-1"
+      ],
+      "composers": [
+        "prokofiev"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "g64",
+      "wave": 11,
+      "pieces": [
+        "prokofiev-symphony-5",
+        "rachmaninoff-piano-concerto-3",
+        "rachmaninoff-piano-concerto-4"
+      ],
+      "composers": [],
+      "notes": ""
+    },
+    {
+      "id": "g65",
+      "wave": 11,
+      "pieces": [
+        "rachmaninoff-symphonic-dances",
+        "albinoni-concerto-op-7-3",
+        "erkin-violin-concerto"
+      ],
+      "composers": [
+        "albinoni",
+        "erkin"
+      ],
+      "notes": ""
+    },
+    {
+      "id": "g66",
+      "wave": 11,
+      "pieces": [
+        "mozart-ave-verum-corpus",
+        "mozart-clarinet-quintet",
+        "mozart-eine-kleine-nachtmusik"
+      ],
+      "composers": [],
+      "notes": ""
+    },
+    {
+      "id": "g67",
+      "wave": 12,
+      "pieces": [
+        "mozart-flute-and-harp-concerto",
+        "mozart-horn-concerto-4",
+        "mozart-oboe-concerto"
+      ],
+      "composers": [],
+      "notes": ""
+    },
+    {
+      "id": "g68",
+      "wave": 12,
+      "pieces": [
+        "mozart-piano-concerto-20",
+        "mozart-piano-concerto-24",
+        "mozart-piano-sonata-11"
+      ],
+      "composers": [],
+      "notes": ""
+    },
+    {
+      "id": "g69",
+      "wave": 12,
+      "pieces": [
+        "mozart-requiem",
+        "mozart-sinfonia-concertante-k364",
+        "mozart-symphony-38"
+      ],
+      "composers": [],
+      "notes": ""
+    },
+    {
+      "id": "g70",
+      "wave": 12,
+      "pieces": [
+        "mozart-violin-concerto-5",
+        "lalo-symphonie-espagnole"
+      ],
+      "composers": [
+        "lalo"
+      ],
+      "notes": ""
+    }
+  ]
+}

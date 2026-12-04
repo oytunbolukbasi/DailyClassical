@@ -148,7 +148,8 @@ struct SavedDateLabel: View {
         let formatter = DateFormatter()
         formatter.locale = locale
         let sameYear = Calendar.current.isDate(date, equalTo: .now, toGranularity: .year)
-        formatter.dateFormat = sameYear ? "d MMMM" : "d MMMM yyyy"
+        let day = locale.language.languageCode?.identifier == "de" ? "d. MMMM" : "d MMMM"  // "5. Dezember"
+        formatter.dateFormat = sameYear ? day : "\(day) yyyy"
         return formatter.string(from: date)
     }
 }

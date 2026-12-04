@@ -1,6 +1,6 @@
 import type { Locale } from "../db/schema.js";
 import { env } from "../env.js";
-import { adminCodeEmail, emailChangeCodeEmail, emailChangedEmail, type EmailContent, passwordResetEmail, verificationCodeEmail, welcomeEmail, testDeviceInviteEmail } from "./email-templates.js";
+import { adminCodeEmail, contactMessageEmail, emailChangeCodeEmail, emailChangedEmail, type EmailContent, passwordResetEmail, verificationCodeEmail, welcomeEmail, testDeviceInviteEmail } from "./email-templates.js";
 import { CODE_TTL_MS } from "./verification-code.js";
 
 /** The reset page is served by this API (GET /reset-password) until there is a website. */
@@ -15,7 +15,7 @@ export function passwordResetLink(token: string, locale: Locale): string {
  * Sends through Resend's HTTP API. Without RESEND_API_KEY (development) the email is
  * logged instead. Throws on a non-2xx response so callers can log the failure.
  */
-async function send(to: string, content: EmailContent): Promise<void> {
+async function send(to: string, content: EmailContent, replyTo?: string): Promise<void> {
   if (!env.RESEND_API_KEY) {
     console.info(`[email:dev] to=${to} subject="${content.subject}"\n${content.text}`);
     return;
@@ -23,7 +23,7 @@ async function send(to: string, content: EmailContent): Promise<void> {
   const res = await fetch("https://api.resend.com/emails", {
     method: "POST",
     headers: { Authorization: `Bearer ${env.RESEND_API_KEY}`, "Content-Type": "application/json" },
-    body: JSON.stringify({ from: env.EMAIL_FROM, to: [to], subject: content.subject, html: content.html, text: content.text }),
+    body: JSON.stringify({ from: env.EMAIL_FROM, to: [to], subject: content.subject, html: content.html, text: content.text, ...(replyTo ? { reply_to: replyTo } : {}) }),
     signal: AbortSignal.timeout(10_000),
   });
   if (!res.ok) {
@@ -57,4 +57,11 @@ export function sendAdminCodeEmail(to: string, code: string): Promise<void> {
 
 export function sendTestDeviceInviteEmail(to: string, link: string, days: number): Promise<void> {
   return send(to, testDeviceInviteEmail(link, days));
+}
+
+/** Where the website's contact form (routes/contact.ts) delivers; replies go straight to the sender. */
+export const CONTACT_INBOX = "hello@dailyclassical.co";
+
+export function sendContactMessage(message: { email: string; name: string; text: string; locale: Locale }): Promise<void> {
+  return send(CONTACT_INBOX, contactMessageEmail(message), message.email);
 }

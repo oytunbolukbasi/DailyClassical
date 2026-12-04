@@ -18,23 +18,23 @@ import { PIECE_FORMS } from "./types.js";
 /**
  * Parser for the content markdown (content/<locale>/pieces/*.md + glossary.md, see
  * project-knowledge/project_information.md §6.4). A `## ` section holding a yaml block is a piece.
- * The English and Turkish files share one structure; only the fixed
- * labels differ, so every label is matched against both languages.
+ * The English, Turkish and German files share one structure; only the fixed
+ * labels differ, so every label is matched against all three languages.
  */
 
 const LABELS = {
-  bigPicture: ["The big picture", "Genel bakış"],
-  movements: ["Movements", "Bölümler"],
-  threads: ["Threads", "Bağlayan ipler"],
-  glossary: ["Glossary", "Sözlük"],
-  glossaryTerm: ["Terim"],
-  glossaryShort: ["Short", "Kısa"],
+  bigPicture: ["The big picture", "Genel bakış", "Überblick"],
+  movements: ["Movements", "Bölümler", "Sätze"],
+  threads: ["Threads", "Bağlayan ipler", "Rote Fäden"],
+  glossary: ["Glossary", "Sözlük", "Glossar"],
+  glossaryTerm: ["Terim", "Begriff"],
+  glossaryShort: ["Short", "Kısa", "Kurz"],
   glossaryDefinition: ["Definition", "Tanım"],
-  summary: ["Summary", "Özet"],
-  mainIdeas: ["Main ideas", "Ana fikirler"],
-  stops: ["Listening stops", "Dinleme durakları"],
-  notice: ["Things to notice", "Dikkat edilecekler"],
-  inOneLine: ["In one line", "Tek cümleyle"],
+  summary: ["Summary", "Özet", "Zusammenfassung"],
+  mainIdeas: ["Main ideas", "Ana fikirler", "Hauptgedanken"],
+  stops: ["Listening stops", "Dinleme durakları", "Hörstationen"],
+  notice: ["Things to notice", "Dikkat edilecekler", "Hörtipps", "Worauf Sie achten können"],
+  inOneLine: ["In one line", "Tek cümleyle", "Kurz gesagt"],
 };
 
 const COLUMN_ALIASES: Record<string, keyof Pick<Movement, "title" | "tempo" | "key" | "metre"> | "duration" | "titleOrTempo"> = {
@@ -49,6 +49,11 @@ const COLUMN_ALIASES: Record<string, keyof Pick<Movement, "title" | "tempo" | "k
   "başlık": "title",
   "title or tempo": "titleOrTempo",
   "başlık veya tempo": "titleOrTempo",
+  tonart: "key",
+  takt: "metre",
+  dauer: "duration",
+  titel: "title",
+  "titel oder tempo": "titleOrTempo",
 };
 
 const is = (text: string, labels: string[]) =>
@@ -64,13 +69,27 @@ export function slugify(s: string): string {
     .replace(/^-|-$/g, "");
 }
 
-/** Straight quotes → typographic: "Pathétique" → “Pathétique”, Viyana'da → Viyana’da. */
+/**
+ * Straight quotes → typographic: "Pathétique" → “Pathétique”, Viyana'da → Viyana’da. German files
+ * write „…“ themselves; parseContent turns any straight double quote left in German prose into „…“
+ * first (germanQuotes), so only apostrophes reach this.
+ */
 export function smartQuotes(s: string): string {
   return s
     .replace(/(^|[\s(\[|—–-])"/g, "$1“")
     .replace(/"/g, "”")
     .replace(/(^|[\s(\[|—–-])'/g, "$1‘")
     .replace(/'/g, "’");
+}
+
+/** German prose: "Eroica" → „Eroica“ (yaml blocks are left alone; their quotes are yaml syntax). */
+export function germanQuotes(markdown: string): string {
+  let inFence = false;
+  return markdown.split("\n").map((l) => {
+    if (l.startsWith("```")) inFence = !inFence;
+    if (inFence || !l.includes('"')) return l;
+    return l.replace(/(^|[\s(\[|—–-])"/g, "$1„").replace(/"/g, "“");
+  }).join("\n");
 }
 
 /** "[[sonata form]]" → "[[sonata-form|sonata form]]"; "[[coda|koda]]" → "[[coda|koda]]". */
@@ -336,7 +355,8 @@ function parsePiece(block: Block): ParsedPiece {
 }
 
 /**
- * EN `| Term | Short | Definition |`, TR `| Key | Terim | Kısa | Tanım |`; the first column is always
+ * EN `| Term | Short | Definition |`, TR `| Key | Terim | Kısa | Tanım |`, DE `| Key | Begriff | Kurz |
+ * Definition |`; the first column is always
  * the English key. Columns are found by their header, so the older tables without a short column
  * (EN `| Term | Definition |`, TR `| Key | Terim | Tanım |`) still parse, with `short: null`.
  */
@@ -346,7 +366,7 @@ function parseGlossary(block: Block): GlossaryEntry[] {
   const column = (labels: string[]) => header.findIndex((h) => is(h, labels));
   const shortCol = column(LABELS.glossaryShort);
   const definitionCol = column(LABELS.glossaryDefinition) >= 0 ? column(LABELS.glossaryDefinition) : header.length - 1;
-  // The translated term (TR only); English shows the key itself.
+  // The translated term (TR, DE); English shows the key itself.
   const termCol = column(LABELS.glossaryTerm) >= 0 ? column(LABELS.glossaryTerm) : -1;
   return rows.map((r) => {
     const key = r[0]!;
@@ -362,7 +382,8 @@ function parseGlossary(block: Block): GlossaryEntry[] {
 }
 
 export function parseContent(markdown: string, locale: string): ParsedContent {
-  const lines = markdown.replace(/\r\n/g, "\n").split("\n");
+  const text = markdown.replace(/\r\n/g, "\n");
+  const lines = (locale === "de" ? germanQuotes(text) : text).split("\n");
   const pieces: ParsedPiece[] = [];
   const glossary: GlossaryEntry[] = [];
   for (const block of splitBlocks(lines, "## ")) {
@@ -373,9 +394,10 @@ export function parseContent(markdown: string, locale: string): ParsedContent {
 }
 
 /** Problems that should block publishing: missing glossary terms or short lines, empty movements. */
-export function validateContent(c: ParsedContent): string[] {
+/** `fallbackTerms`: glossary ids the API serves from another language (German falls back to English per term). */
+export function validateContent(c: ParsedContent, fallbackTerms: Iterable<string> = []): string[] {
   const problems: string[] = [];
-  const ids = new Set(c.glossary.map((g) => g.id));
+  const ids = new Set([...c.glossary.map((g) => g.id), ...fallbackTerms]);
   for (const g of c.glossary) {
     if (!g.short) problems.push(`${c.locale}/glossary: "${g.key}" has no short line`);
   }

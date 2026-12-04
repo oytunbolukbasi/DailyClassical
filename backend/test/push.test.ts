@@ -10,13 +10,23 @@ const { versionAtLeast } = await import("../src/routes/push.js");
 
 const campaign: CampaignRow = {
   id: "c1", title_en: "Title", body_en: "Text", title_tr: "Başlık", body_tr: "Metin",
-  link: "dailyclassical://premium", image_url: null, audience: "free", test_only: false,
+  title_de: null, body_de: null, link: "dailyclassical://premium", image_url: null, audience: "free", test_only: false,
 };
 
 test("each device gets its language; other languages read English", () => {
   assert.equal(messageFor(campaign, "tr")?.title, "Başlık");
   assert.equal(messageFor(campaign, "en")?.title, "Title");
   assert.equal(messageFor(campaign, "de")?.title, "Title");
+  assert.equal(messageFor(campaign, "fr")?.title, "Title");
+});
+
+test("German devices read German once both German fields are written", () => {
+  const de = { ...campaign, title_de: "Titel", body_de: "Text DE", image_url: "https://x.co/{lang}.jpg" };
+  assert.equal(messageFor(de, "de")?.title, "Titel");
+  assert.equal(messageFor(de, "de")?.imageUrl, "https://x.co/de.jpg");
+  assert.equal(messageFor({ ...de, body_de: " " }, "de")?.title, "Title");
+  assert.equal(messageFor({ ...de, body_de: " " }, "de")?.imageUrl, "https://x.co/en.jpg");
+  assert.equal(messageFor(de, "tr")?.title, "Başlık");
 });
 
 test("a language left empty is not sent", () => {

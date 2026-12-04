@@ -1,0 +1,1 @@
+ALTER TABLE "piece_localizations" ADD COLUMN "catalogue" text;

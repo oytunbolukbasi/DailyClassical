@@ -23,7 +23,7 @@ import type { PieceDocument } from "../content/types.js";
  * (PieceDocument), so the layout never depends on hand-tuned text.
  */
 
-export const locales = ["en", "tr"] as const;
+export const locales = ["en", "tr", "de"] as const;
 export type Locale = (typeof locales)[number];
 
 export const localizationStatus = pgEnum("localization_status", ["draft", "review", "published"]);
@@ -69,7 +69,7 @@ export const composerLocalizations = pgTable(
     bio: text("bio"), // three paragraphs separated by "\n\n"; [[glossary-id|surface]] and *italics*
     birthdayNote: text("birthday_note"), // one or two sentences for the birthday sheet
     birthdayLine: text("birthday_line"), // "Born on this day in 1756, in Salzburg." (hand-written: Turkish suffixes)
-    shortGenitive: text("short_genitive"), // TR only: "Mozart’ın", for "Mozart’ın doğum günü"
+    shortGenitive: text("short_genitive"), // TR "Mozart’ın", DE "Mozarts": for "… doğum günü" / "… Geburtstag"
     portraitCaption: jsonb("portrait_caption").$type<ComposerPortraitCaption>(),
   },
   (t) => [primaryKey({ columns: [t.composerId, t.locale] })],
@@ -97,6 +97,8 @@ export const pieceLocalizations = pgTable(
     status: localizationStatus("status").notNull().default("draft"),
     title: text("title").notNull(), // "Symphony No. 6 in B minor, Op. 74, “Pathétique”"
     keyLabel: text("key_label"), // "B minor" / "Si minör"
+    /** The catalogue as this language writes it ("KV 467" for "K. 467"); null = pieces.catalogue. */
+    catalogue: text("catalogue"),
     hook: text("hook").notNull(),
     document: jsonb("document").$type<PieceDocument>().notNull(),
     updatedAt: timestamp("updated_at", { withTimezone: true }).notNull().defaultNow(),
@@ -436,7 +438,7 @@ export const pushDevices = pgTable(
     environment: text("environment").notNull(),   // production | sandbox
     installId: uuid("install_id"),
     userId: uuid("user_id").references(() => users.id, { onDelete: "set null" }),
-    locale: text("locale").notNull(),             // en | tr
+    locale: text("locale").notNull(),             // en | tr | de
     isPremium: boolean("is_premium").notNull().default(false),
     appVersion: text("app_version"),
     isTest: boolean("is_test").notNull().default(false),
@@ -448,7 +450,7 @@ export const pushDevices = pgTable(
 
 /**
  * A push sent from /admin/messages: the same message in each language (a device gets its
- * language's text; a language left empty is not sent), an optional link (dailyclassical://… or
+ * language's text; a language left empty is not sent, except German, which falls back to English), an optional link (dailyclassical://… or
  * https://…) and image. `status`: scheduled → sending → sent, or cancelled. The sender takes a
  * campaign with one UPDATE … WHERE status = 'scheduled', so two instances never both send it.
  */
@@ -462,6 +464,8 @@ export const pushCampaigns = pgTable(
     bodyEn: text("body_en"),
     titleTr: text("title_tr"),
     bodyTr: text("body_tr"),
+    titleDe: text("title_de"),
+    bodyDe: text("body_de"),
     link: text("link"),
     imageUrl: text("image_url"),
     audience: text("audience").notNull(),         // all | free | premium
@@ -481,7 +485,7 @@ export const pushCampaigns = pgTable(
 /**
  * In-app messages: a card the app shows once per message when it opens (GET /v1/messages),
  * between `startsAt` and `endsAt`, to its audience and from `minAppVersion`. Text per language;
- * a language left empty is not shown in that language.
+ * a language left empty is not shown in that language (German falls back to English).
  */
 export const inAppMessages = pgTable("in_app_messages", {
   id: uuid("id").primaryKey().defaultRandom(),
@@ -493,6 +497,9 @@ export const inAppMessages = pgTable("in_app_messages", {
   titleTr: text("title_tr"),
   bodyTr: text("body_tr"),
   buttonTr: text("button_tr"),
+  titleDe: text("title_de"),
+  bodyDe: text("body_de"),
+  buttonDe: text("button_de"),
   link: text("link"),
   imageUrl: text("image_url"),
   audience: text("audience").notNull(),           // all | free | premium

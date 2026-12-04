@@ -129,7 +129,7 @@ await db.transaction(async (tx) => {
     for (const content of [en, ...translations]) {
       const p = content.pieces.find((x) => x.meta.id === meta.id);
       if (!p) continue;
-      const loc = { title: p.meta.title, keyLabel: p.meta.key, hook: p.meta.hook, document: p.document, updatedAt: new Date() };
+      const loc = { title: p.meta.title, keyLabel: p.meta.key, catalogue: p.meta.catalogue, hook: p.meta.hook, document: p.document, updatedAt: new Date() };
       await tx.insert(s.pieceLocalizations).values({ pieceId: meta.id, locale: content.locale, ...loc })
         .onConflictDoUpdate({ target: [s.pieceLocalizations.pieceId, s.pieceLocalizations.locale], set: loc });
       await tx.insert(s.paintingLocalizations).values({

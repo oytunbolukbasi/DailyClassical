@@ -1,0 +1,203 @@
+{
+  "browse.composers": {
+    "en": "Composers",
+    "tr": "Besteciler",
+    "de": "Komponisten"
+  },
+  "browse.composers.meta": {
+    "en": "From Tallis to Barber",
+    "tr": "Tallis’ten Barber’a",
+    "de": "Von Tallis bis Barber"
+  },
+  "browse.count.pieces %lld": {
+    "en": "%1$#@pieces@",
+    "tr": "%1$lld eser",
+    "de": "%1$#@pieces@",
+    "plurals": {
+      "pieces": {
+        "arg": 1,
+        "en": {
+          "one": "%arg piece",
+          "other": "%arg pieces"
+        },
+        "de": {
+          "one": "%arg Werk",
+          "other": "%arg Werke"
+        }
+      }
+    }
+  },
+  "browse.era.empty": {
+    "en": "No pieces from this era yet. We add one a day.",
+    "tr": "Bu dönemden henüz eser yok. Her gün bir eser ekliyoruz.",
+    "de": "Aus dieser Epoche gibt es noch keine Werke. Wir ergänzen jeden Tag eines."
+  },
+  "browse.eras": {
+    "en": "Eras",
+    "tr": "Dönemler",
+    "de": "Epochen"
+  },
+  "browse.eras.meta": {
+    "en": "From the Renaissance to the 20th century",
+    "tr": "Rönesans’tan 20. yüzyıla",
+    "de": "Von der Renaissance bis ins 20. Jahrhundert"
+  },
+  "browse.form.meta %lld": {
+    "en": "%1$#@pieces@",
+    "tr": "%1$lld eser · yazılış yılına göre",
+    "de": "%1$#@pieces@",
+    "plurals": {
+      "pieces": {
+        "arg": 1,
+        "en": {
+          "one": "%arg piece · by year written",
+          "other": "%arg pieces · by year written"
+        },
+        "de": {
+          "one": "%arg Werk · nach Entstehungsjahr",
+          "other": "%arg Werke · nach Entstehungsjahr"
+        }
+      }
+    }
+  },
+  "browse.forms": {
+    "en": "Forms",
+    "tr": "Türler",
+    "de": "Gattungen"
+  },
+  "browse.forms.footer": {
+    "en": "We add one piece a day. Other forms appear here with their first piece.",
+    "tr": "Her gün bir eser ekliyoruz. Diğer türler ilk eserleriyle burada görünecek.",
+    "de": "Wir ergänzen jeden Tag ein Werk. Weitere Gattungen erscheinen hier mit ihrem ersten Werk."
+  },
+  "browse.forms.meta": {
+    "en": "Symphonies, concertos, chamber music",
+    "tr": "Senfoniler, konçertolar, oda müziği",
+    "de": "Sinfonien, Konzerte, Kammermusik"
+  },
+  "browse.showInLibrary": {
+    "en": "Show in Library",
+    "tr": "Kitaplık’ta göster",
+    "de": "In der Bibliothek zeigen"
+  },
+  "browse.sort.az": {
+    "en": "A–Z",
+    "tr": "A–Z",
+    "de": "A–Z"
+  },
+  "browse.sort.era": {
+    "en": "By era",
+    "tr": "Döneme göre",
+    "de": "Nach Epoche"
+  },
+  "browse.title": {
+    "en": "Discover",
+    "tr": "Keşfet",
+    "de": "Entdecken"
+  },
+  "era.dates.baroque": {
+    "en": "c. 1600–1750",
+    "tr": "y. 1600–1750",
+    "de": "ca. 1600–1750"
+  },
+  "era.dates.classical": {
+    "en": "c. 1750–1820",
+    "tr": "y. 1750–1820",
+    "de": "ca. 1750–1820"
+  },
+  "era.dates.late_romantic": {
+    "en": "c. 1850–1910",
+    "tr": "y. 1850–1910",
+    "de": "ca. 1850–1910"
+  },
+  "era.dates.modern": {
+    "en": "1900 onwards",
+    "tr": "1900’den sonra",
+    "de": "ab 1900"
+  },
+  "era.dates.other": {
+    "en": "",
+    "tr": "",
+    "de": ""
+  },
+  "era.dates.renaissance": {
+    "en": "c. 1400–1600",
+    "tr": "y. 1400–1600",
+    "de": "ca. 1400–1600"
+  },
+  "era.dates.romantic": {
+    "en": "c. 1820–1900",
+    "tr": "y. 1820–1900",
+    "de": "ca. 1820–1900"
+  },
+  "era.line.baroque": {
+    "en": "Ornate melody over a steady bass. The age of the concerto, the suite and the fugue.",
+    "tr": "Kesintisiz bir basın üzerinde süslü ezgiler. Konçertonun, süitin ve fügün çağı.",
+    "de": "Verzierte Melodien über einem stetigen Bass. Das Zeitalter von Konzert, Suite und Fuge."
+  },
+  "era.line.classical": {
+    "en": "Clarity, balance and themes you can sing. The symphony, the string quartet and the piano sonata take their lasting shape.",
+    "tr": "Açıklık, denge ve akılda kalan temalar. Senfoni, yaylı dörtlü ve piyano sonatı kalıcı biçimini alır.",
+    "de": "Klarheit, Ausgewogenheit und Themen zum Mitsingen. Sinfonie, Streichquartett und Klaviersonate finden ihre bleibende Gestalt."
+  },
+  "era.line.late_romantic": {
+    "en": "Larger orchestras, longer works, national styles and new colours of sound.",
+    "tr": "Daha büyük orkestralar, daha uzun eserler, ulusal üsluplar ve yeni ses renkleri.",
+    "de": "Größere Orchester, längere Werke, nationale Stile und neue Klangfarben."
+  },
+  "era.line.modern": {
+    "en": "No single style. New rhythms and harmonies; folk music and jazz enter the concert hall.",
+    "tr": "Tek bir üslup yok. Yeni ritimler ve armoniler; halk müziği ve caz konser salonuna girer.",
+    "de": "Kein einheitlicher Stil. Neue Rhythmen und Harmonien; Volksmusik und Jazz ziehen in den Konzertsaal ein."
+  },
+  "era.line.other": {
+    "en": "",
+    "tr": "",
+    "de": ""
+  },
+  "era.line.renaissance": {
+    "en": "Music for voices, woven from many independent lines, much of it written for the church.",
+    "tr": "Birbirinden bağımsız seslerin örüldüğü vokal müzik; önemli bir kısmı kilise için yazıldı.",
+    "de": "Musik für Singstimmen, aus vielen eigenständigen Linien gewoben, vieles davon für die Kirche."
+  },
+  "era.line.romantic": {
+    "en": "Feeling comes first. Music tells stories, paints landscapes and becomes more personal.",
+    "tr": "Önce duygu gelir. Müzik hikâye anlatır, manzara çizer, daha kişisel bir dile bürünür.",
+    "de": "Das Gefühl steht an erster Stelle. Musik erzählt Geschichten, malt Landschaften und wird persönlicher."
+  },
+  "inApp.close": {
+    "en": "Close",
+    "tr": "Kapat",
+    "de": "Schließen"
+  },
+  "library.composerPage %@": {
+    "en": "About %@",
+    "tr": "%@ hakkında",
+    "de": "Über %@"
+  },
+  "paywall.redeemCode": {
+    "en": "Redeem a code",
+    "tr": "Kod kullan",
+    "de": "Code einlösen"
+  },
+  "settings.redeemCode": {
+    "en": "Redeem a code",
+    "tr": "Kod kullan",
+    "de": "Code einlösen"
+  },
+  "settings.redeemCode.done": {
+    "en": "Code redeemed: Premium is on",
+    "tr": "Kod kullanıldı: Premium açık",
+    "de": "Code eingelöst: Premium ist aktiv"
+  },
+  "testDevice.failed": {
+    "en": "Couldn't verify this iPhone as a test device",
+    "tr": "Bu iPhone test cihazı olarak doğrulanamadı",
+    "de": "Dieses iPhone konnte nicht als Testgerät bestätigt werden"
+  },
+  "testDevice.verified": {
+    "en": "This iPhone is now a test device",
+    "tr": "Bu iPhone artık test cihazı",
+    "de": "Dieses iPhone ist jetzt ein Testgerät"
+  }
+}

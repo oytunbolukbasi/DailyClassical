@@ -87,3 +87,36 @@ test("glossary tables without a short column still parse", () => {
   assert.equal(current.glossary[0]!.short, "Kapanış");
   assert.equal(current.glossary[0]!.definition, "Kapanış kısmı.");
 });
+
+test("German: labels, glossary, quotes and English term fallback", () => {
+  const md = [
+    "## Glossar", "", "| Key | Begriff | Kurz | Definition |", "| --- | --- | --- | --- |",
+    "| Coda | Coda | Der Schlussteil eines Satzes | Ein \"Schluss\" nach dem Ende. |", "",
+    "## Beethoven – Sinfonie Nr. 5 c-Moll", "", "```yaml",
+    "id: beethoven-symphony-5", "composer: Ludwig van Beethoven", "form: symphony", "composer_display: Ludwig van Beethoven",
+    "title: Sinfonie Nr. 5 c-Moll", "catalogue: op. 67", "key: c-Moll", "year: 1808", "duration_min: 31", "movement_count: 1",
+    "hook: Vier Töne, die jeder kennt.",
+    "reference_recording:", "  conductor: Carlos Kleiber", "  orchestra: Wiener Philharmoniker", "  year: 1975",
+    "painting:", "  artist: Caspar David Friedrich", "  title: Der Mönch am Meer", "  year: 1808–1810", "  collection: Alte Nationalgalerie, Berlin",
+    "```", "",
+    "### Überblick", "", "- Uraufgeführt 1808 in Wien.", "- Kurz gesagt: vom Dunkel ins Licht (I).", "",
+    "### Sätze", "", "| | Tempo | Tonart | Takt | Dauer |", "| --- | --- | --- | --- | --- |", "| I | Allegro con brio | c-Moll | 2/4 | 7:20 |", "",
+    "### I. Allegro con brio", "", "**Zusammenfassung.** Das \"Schicksalsmotiv\" in der [[coda|Coda]] und der [[development|Durchführung]].", "",
+    "**Hauptgedanken**", "", "- Vier Töne.", "",
+    "**Hörstationen**", "", "| Zeit | Was Sie hören | Was geschieht |", "| --- | --- | --- |", "| 0:00 | Vier laute Töne | Das Motiv |", "",
+    "**Hörtipps**", "", "1. Zählen Sie mit.",
+  ].join("\n");
+  const de = parseContent(md, "de");
+  const piece = de.pieces[0]!;
+  assert.equal(piece.meta.catalogue, "op. 67");
+  assert.equal(de.glossary[0]!.term, "Coda");
+  assert.equal(de.glossary[0]!.short, "Der Schlussteil eines Satzes");
+  assert.equal(de.glossary[0]!.definition, "Ein „Schluss“ nach dem Ende.");
+  assert.equal(piece.document.bigPicture.inOneLine, "vom Dunkel ins Licht (I).");
+  const m = piece.document.movements[0]!;
+  assert.equal(m.key, "c-Moll");
+  assert.equal(m.stops.length, 1);
+  assert.ok(m.summary?.includes("„Schicksalsmotiv“"));
+  assert.deepEqual(validateContent(de), [`de/beethoven-symphony-5: glossary term "development" is not defined`]);
+  assert.deepEqual(validateContent(de, ["development"]), []);
+});

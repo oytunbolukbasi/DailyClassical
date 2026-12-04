@@ -286,7 +286,11 @@ struct ComposerPortraitCaption: View {
         var title = AttributedString(portrait.title)
         title.inlinePresentationIntent = .emphasized
         var result = AttributedString("\(portrait.artist), ") + title
-        if let year = portrait.year, !year.isEmpty { result += AttributedString(", \(year)") }
+        if let year = portrait.year, !year.isEmpty {
+            // The year is language-neutral in composers.yaml ("c. 1920"); German writes "um 1920".
+            let german = locale.language.languageCode?.identifier == "de"
+            result += AttributedString(", \(german && year.hasPrefix("c. ") ? "um " + year.dropFirst(3) : year)")
+        }
         result += AttributedString(".")
         if let collection = portrait.collection, !collection.isEmpty { result += AttributedString(" \(collection).") }
         // Freely licensed (non-PD) portraits carry the attribution their licence requires.

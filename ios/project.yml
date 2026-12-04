@@ -71,7 +71,7 @@ targets:
         REVENUECAT_API_KEY: $(REVENUECAT_API_KEY)
         # HTTPS only (exempt): no export-compliance question on every upload.
         ITSAppUsesNonExemptEncryption: false
-        CFBundleLocalizations: [en, tr]
+        CFBundleLocalizations: [en, tr, de]
         # Ad attribution (Core/Services/AdAttribution.swift, Meta SDK): Meta's SKAdNetwork ids, and
         # copies of winning install postbacks to https://dailyclassical.co/.well-known/... (backend
         # routes/attribution.ts). iOS uses only the registrable domain, so the apex must reach the API.
@@ -161,7 +161,7 @@ targets:
         API_BASE_URL: $(API_BASE_URL)
         NSAppTransportSecurity:
           NSAllowsLocalNetworking: true
-        CFBundleLocalizations: [en, tr]
+        CFBundleLocalizations: [en, tr, de]
         UIAppFonts: [Literata-Regular.ttf, Literata-Medium.ttf, Literata-SemiBold.ttf, Literata-Italic.ttf, Literata-MediumItalic.ttf]
         NSExtension:
           NSExtensionPointIdentifier: com.apple.widgetkit-extension

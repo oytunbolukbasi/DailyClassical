@@ -2,11 +2,13 @@
   "NSLocalNetworkUsageDescription": {
     "en": "Debug builds connect to the development server on this network.",
     "tr": "Debug derlemeleri bu ağdaki geliştirme sunucusuna bağlanır.",
+    "de": "Debug-Builds verbinden sich mit dem Entwicklungsserver in diesem Netzwerk.",
     "comment": "Local network permission prompt (Info.plist). Only debug builds ask; release builds use the public API."
   },
   "NSPhotoLibraryAddUsageDescription": {
     "en": "Saves paintings and share cards you choose to your photos.",
     "tr": "Seçtiğiniz tabloları ve paylaşım kartlarını fotoğraflarınıza kaydeder.",
+    "de": "Speichert die Gemälde und Bilder zum Teilen, die Sie auswählen, in Ihren Fotos.",
     "comment": "Photo library add-only permission (Info.plist)."
   }
 }

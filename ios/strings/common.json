@@ -1,82 +1,104 @@
 {
   "tab.today": {
     "en": "Today",
-    "tr": "Bugün"
+    "tr": "Bugün",
+    "de": "Heute"
   },
   "tab.library": {
     "en": "Library",
-    "tr": "Kitaplık"
+    "tr": "Kitaplık",
+    "de": "Bibliothek"
   },
   "tab.settings": {
     "en": "Settings",
-    "tr": "Ayarlar"
+    "tr": "Ayarlar",
+    "de": "Einstellungen"
   },
   "tab.search": {
     "en": "Search",
-    "tr": "Ara"
+    "tr": "Ara",
+    "de": "Suchen"
   },
   "common.close.accessibilityLabel": {
     "en": "Close",
-    "tr": "Kapat"
+    "tr": "Kapat",
+    "de": "Schließen"
   },
   "common.composerLink.accessibilityHint": {
     "en": "Opens composer details",
-    "tr": "Besteci ayrıntılarını açar"
+    "tr": "Besteci ayrıntılarını açar",
+    "de": "Öffnet die Seite zu Leben und Werk"
   },
   "common.locked.accessibilityLabel": {
     "en": "Premium",
-    "tr": "Premium"
+    "tr": "Premium",
+    "de": "Premium"
   },
   "common.glossaryTerm.accessibilityHint": {
     "en": "Opens definition",
-    "tr": "Tanımı açar"
+    "tr": "Tanımı açar",
+    "de": "Öffnet die Erklärung"
   },
   "common.glossaryTerm.paragraph.accessibilityHint": {
     "en": "Contains glossary terms. Use the Links rotor to open a definition.",
-    "tr": "Sözlük terimleri içerir. Bir tanımı açmak için Bağlantılar rotorunu kullanın."
+    "tr": "Sözlük terimleri içerir. Bir tanımı açmak için Bağlantılar rotorunu kullanın.",
+    "de": "Enthält Glossarbegriffe. Verwenden Sie den Rotor „Links“, um eine Erklärung zu öffnen."
   },
   "state.offline.date %@": {
     "en": "%@",
     "tr": "%@",
+    "de": "%@",
     "comment": "Formatted date, e.g. Saturday, 4 October"
   },
   "state.offline.title": {
     "en": "You’re offline",
-    "tr": "Çevrimdışısınız"
+    "tr": "Çevrimdışısınız",
+    "de": "Sie sind offline"
   },
   "state.offline.body": {
     "en": "Today’s piece will appear as soon as you reconnect. Pieces you have opened before stay readable offline.",
-    "tr": "Bağlantı gelir gelmez bugünün eseri burada olacak. Daha önce açtığınız eserler çevrimdışı da okunabilir."
+    "tr": "Bağlantı gelir gelmez bugünün eseri burada olacak. Daha önce açtığınız eserler çevrimdışı da okunabilir.",
+    "de": "Das Werk des Tages erscheint, sobald Sie wieder online sind. Bereits geöffnete Werke bleiben offline lesbar."
   },
   "state.retry": {
     "en": "Try again",
-    "tr": "Tekrar dene"
+    "tr": "Tekrar dene",
+    "de": "Erneut versuchen"
   },
   "state.loading.accessibilityLabel": {
     "en": "Loading",
-    "tr": "Yükleniyor"
+    "tr": "Yükleniyor",
+    "de": "Wird geladen"
   },
   "state.error.generic": {
     "en": "Something went wrong.",
-    "tr": "Bir şeyler ters gitti."
+    "tr": "Bir şeyler ters gitti.",
+    "de": "Etwas ist schiefgelaufen."
   },
   "state.error.body": {
     "en": "Please try again in a moment.",
-    "tr": "Lütfen birazdan tekrar deneyin."
+    "tr": "Lütfen birazdan tekrar deneyin.",
+    "de": "Bitte versuchen Sie es gleich noch einmal."
   },
   "today.startListening": {
     "en": "Start listening",
-    "tr": "Dinlemeye başla"
+    "tr": "Dinlemeye başla",
+    "de": "Jetzt hören"
   },
   "today.meta %@ %lld %lld": {
     "en": "%1$@ · About %2$#@minutes@ · %3$#@movements@",
     "tr": "%1$@ · Yaklaşık %2$lld dakika · %3$lld bölüm",
+    "de": "%1$@ · Etwa %2$#@minutes@ · %3$#@movements@",
     "plurals": {
       "minutes": {
         "arg": 2,
         "en": {
           "one": "%arg minute",
           "other": "%arg minutes"
+        },
+        "de": {
+          "one": "%arg Minute",
+          "other": "%arg Minuten"
         }
       },
       "movements": {
@@ -84,224 +106,283 @@
         "en": {
           "one": "%arg movement",
           "other": "%arg movements"
+        },
+        "de": {
+          "one": "%arg Satz",
+          "other": "%arg Sätze"
         }
       }
     }
   },
   "today.painting.accessibilityLabel %@ %@": {
     "en": "Painting: %1$@ by %2$@",
-    "tr": "Tablo: %2$@, %1$@"
+    "tr": "Tablo: %2$@, %1$@",
+    "de": "Gemälde: %1$@ von %2$@"
   },
   "piece.meta %@ %lld": {
     "en": "%1$@ · About %2$#@minutes@",
     "tr": "%1$@ · Yaklaşık %2$lld dakika",
+    "de": "%1$@ · Etwa %2$#@minutes@",
     "plurals": {
       "minutes": {
         "arg": 2,
         "en": {
           "one": "%arg minute",
           "other": "%arg minutes"
+        },
+        "de": {
+          "one": "%arg Minute",
+          "other": "%arg Minuten"
         }
       }
     }
   },
   "piece.section.bigPicture": {
     "en": "The big picture",
-    "tr": "Genel bakış"
+    "tr": "Genel bakış",
+    "de": "Überblick"
   },
   "piece.bigPicture.inOneLine": {
     "en": "In one line:",
     "tr": "Tek cümleyle:",
+    "de": "Kurz gesagt:",
     "comment": "Prefix before the one-line map of the movements at the end of The big picture"
   },
   "piece.section.movements": {
     "en": "Movements",
-    "tr": "Bölümler"
+    "tr": "Bölümler",
+    "de": "Sätze"
   },
   "piece.movements.footnote %@": {
     "en": "Durations are from the reference recording: %@. Tap a row to jump to that movement.",
-    "tr": "Süreler referans kayda göredir: %@. Bir satıra dokunarak o bölüme geçebilirsiniz."
+    "tr": "Süreler referans kayda göredir: %@. Bir satıra dokunarak o bölüme geçebilirsiniz.",
+    "de": "Die Zeitangaben folgen der Referenzaufnahme: %@. Tippen Sie auf eine Zeile, um zu diesem Satz zu springen."
   },
   "piece.movement.label %@": {
     "en": "Movement %@",
-    "tr": "%@. Bölüm"
+    "tr": "%@. Bölüm",
+    "de": "%@. Satz"
   },
   "piece.section.mainIdeas": {
     "en": "Main ideas",
-    "tr": "Ana fikirler"
+    "tr": "Ana fikirler",
+    "de": "Hauptgedanken"
   },
   "piece.section.listeningStops": {
     "en": "Listening stops",
-    "tr": "Dinleme durakları"
+    "tr": "Dinleme durakları",
+    "de": "Hörstationen"
   },
   "piece.listeningStops.note %@": {
     "en": "Times are approximate and follow the reference recording: %@.",
-    "tr": "Zamanlar yaklaşıktır ve referans kayda göredir: %@."
+    "tr": "Zamanlar yaklaşıktır ve referans kayda göredir: %@.",
+    "de": "Die Zeiten sind ungefähre Angaben und folgen der Referenzaufnahme: %@."
   },
   "piece.stop.time.single %@": {
     "en": "≈ %@",
-    "tr": "≈ %@"
+    "tr": "≈ %@",
+    "de": "≈ %@"
   },
   "piece.stop.time.range %@ %@": {
     "en": "≈ %1$@ to %2$@",
-    "tr": "≈ %1$@–%2$@"
+    "tr": "≈ %1$@–%2$@",
+    "de": "≈ %1$@–%2$@"
   },
   "piece.stop.time.single.accessibilityLabel %@": {
     "en": "About %@",
-    "tr": "Yaklaşık %@"
+    "tr": "Yaklaşık %@",
+    "de": "Etwa %@"
   },
   "piece.stop.time.range.accessibilityLabel %@ %@": {
     "en": "From about %1$@ to %2$@",
-    "tr": "Yaklaşık %1$@ ile %2$@ arası"
+    "tr": "Yaklaşık %1$@ ile %2$@ arası",
+    "de": "Von etwa %1$@ bis %2$@"
   },
   "piece.section.thingsToNotice": {
     "en": "Things to notice",
-    "tr": "Dikkat edilecekler"
+    "tr": "Dikkat edilecekler",
+    "de": "Hörtipps"
   },
   "piece.section.threads": {
     "en": "Threads that tie the piece together",
-    "tr": "Eseri bir arada tutan ipler"
+    "tr": "Eseri bir arada tutan ipler",
+    "de": "Rote Fäden"
   },
   "piece.section.recordings": {
     "en": "Recommended recordings",
-    "tr": "Önerilen kayıtlar"
+    "tr": "Önerilen kayıtlar",
+    "de": "Empfohlene Aufnahmen"
   },
   "piece.recordings.referenceSuffix %@": {
     "en": "%@ · Reference recording",
-    "tr": "%@ · Referans kayıt"
+    "tr": "%@ · Referans kayıt",
+    "de": "%@ · Referenzaufnahme"
   },
   "piece.section.sources": {
     "en": "Sources and credits",
-    "tr": "Kaynaklar ve künye"
+    "tr": "Kaynaklar ve künye",
+    "de": "Quellen und Nachweise"
   },
   "piece.sources.painting %@": {
     "en": "Painting: %@",
     "tr": "Tablo: %@",
+    "de": "Gemälde: %@",
     "comment": "Piece page sources line: artist, title (italic), year. Collection."
   },
   "piece.sources.painting.publicDomain %@": {
     "en": "Painting: %@ Public domain.",
     "tr": "Tablo: %@ Kamu malı.",
+    "de": "Gemälde: %@ Gemeinfrei.",
     "comment": "As piece.sources.painting, for a public-domain painting"
   },
   "piece.sources.recording %@": {
     "en": "Recording data: Spotify. Durations from %@.",
-    "tr": "Kayıt bilgisi: Spotify. Süreler: %@."
+    "tr": "Kayıt bilgisi: Spotify. Süreler: %@.",
+    "de": "Aufnahmedaten: Spotify. Zeitangaben nach %@."
   },
   "piece.openInSpotify": {
     "en": "Open in Spotify",
-    "tr": "Spotify’da aç"
+    "tr": "Spotify’da aç",
+    "de": "In Spotify öffnen"
   },
   "piece.nav.favourite.accessibilityLabel": {
     "en": "Add to Favourites",
-    "tr": "Favorilere ekle"
+    "tr": "Favorilere ekle",
+    "de": "Zu Favoriten hinzufügen"
   },
   "piece.nav.unfavourite.accessibilityLabel": {
     "en": "Remove from Favourites",
-    "tr": "Favorilerden çıkar"
+    "tr": "Favorilerden çıkar",
+    "de": "Aus Favoriten entfernen"
   },
   "piece.nav.viewArtwork.accessibilityLabel": {
     "en": "View painting",
-    "tr": "Tabloyu görüntüle"
+    "tr": "Tabloyu görüntüle",
+    "de": "Gemälde ansehen"
   },
   "piece.nav.glossary.accessibilityLabel": {
     "en": "Glossary",
-    "tr": "Sözlük"
+    "tr": "Sözlük",
+    "de": "Glossar"
   },
   "piece.switcher.accessibilityLabel %@": {
     "en": "Movement %@",
-    "tr": "%@. Bölüm"
+    "tr": "%@. Bölüm",
+    "de": "%@. Satz"
   },
   "piece.switcher.menu.accessibilityLabel": {
     "en": "Movement",
-    "tr": "Bölüm"
+    "tr": "Bölüm",
+    "de": "Satz"
   },
   "piece.stop.current.accessibilityValue": {
     "en": "Current",
-    "tr": "Şu anki durak"
+    "tr": "Şu anki durak",
+    "de": "Aktuell"
   },
   "favourites.toast.saved": {
     "en": "Saved to Favourites",
-    "tr": "Favorilere kaydedildi"
+    "tr": "Favorilere kaydedildi",
+    "de": "Zu Favoriten hinzugefügt"
   },
   "favourites.toast.removed": {
     "en": "Removed from Favourites",
-    "tr": "Favorilerden çıkarıldı"
+    "tr": "Favorilerden çıkarıldı",
+    "de": "Aus Favoriten entfernt"
   },
   "glossarySheet.seeAll": {
     "en": "See all terms in Library ›",
-    "tr": "Tüm terimler Kitaplık’ta ›"
+    "tr": "Tüm terimler Kitaplık’ta ›",
+    "de": "Alle Begriffe in der Bibliothek ›"
   },
   "recordings.title": {
     "en": "Recordings",
-    "tr": "Kayıtlar"
+    "tr": "Kayıtlar",
+    "de": "Aufnahmen"
   },
   "recordings.subtitle": {
     "en": "Listening-stop times follow the first recording.",
-    "tr": "Dinleme durağı zamanları ilk kayda göredir."
+    "tr": "Dinleme durağı zamanları ilk kayda göredir.",
+    "de": "Die Zeiten der Hörstationen folgen der ersten Aufnahme."
   },
   "recordings.referenceBadge": {
     "en": "Reference recording",
-    "tr": "Referans kayıt"
+    "tr": "Referans kayıt",
+    "de": "Referenzaufnahme"
   },
   "recordings.openInSpotify": {
     "en": "Open in Spotify",
-    "tr": "Spotify’da aç"
+    "tr": "Spotify’da aç",
+    "de": "In Spotify öffnen"
   },
   "recordings.unavailable": {
     "en": "Not on Spotify",
-    "tr": "Spotify’da yok"
+    "tr": "Spotify’da yok",
+    "de": "Nicht auf Spotify"
   },
   "recordings.note": {
     "en": "Opens the album in Spotify. Times in the guide follow the reference recording.",
-    "tr": "Albümü Spotify’da açar. Rehberdeki zamanlar referans kayda göredir."
+    "tr": "Albümü Spotify’da açar. Rehberdeki zamanlar referans kayda göredir.",
+    "de": "Öffnet das Album in Spotify. Die Zeiten im Hörführer folgen der Referenzaufnahme."
   },
   "composer.section.inApp": {
     "en": "In DailyClassical",
-    "tr": "DailyClassical’da"
+    "tr": "DailyClassical’da",
+    "de": "In DailyClassical"
   },
   "composer.piece.today": {
     "en": "Today",
-    "tr": "Bugün"
+    "tr": "Bugün",
+    "de": "Heute"
   },
   "composer.morePiecesNote": {
     "en": "More pieces by this composer will appear here as they are published.",
-    "tr": "Bu bestecinin başka eserleri yayımlandıkça burada görünecek."
+    "tr": "Bu bestecinin başka eserleri yayımlandıkça burada görünecek.",
+    "de": "Weitere Werke erscheinen hier, sobald sie veröffentlicht sind."
   },
   "composer.lifespan %@ %@": {
     "en": "%1$@ – %2$@",
-    "tr": "%1$@ – %2$@"
+    "tr": "%1$@ – %2$@",
+    "de": "%1$@ – %2$@"
   },
   "era.renaissance": {
     "en": "Renaissance",
-    "tr": "Rönesans"
+    "tr": "Rönesans",
+    "de": "Renaissance"
   },
   "era.baroque": {
     "en": "Baroque era",
-    "tr": "Barok dönem"
+    "tr": "Barok dönem",
+    "de": "Barock"
   },
   "era.classical": {
     "en": "Classical era",
-    "tr": "Klasik dönem"
+    "tr": "Klasik dönem",
+    "de": "Klassik"
   },
   "era.romantic": {
     "en": "Romantic era",
-    "tr": "Romantik dönem"
+    "tr": "Romantik dönem",
+    "de": "Romantik"
   },
   "era.late_romantic": {
     "en": "Late Romantic era",
-    "tr": "Geç Romantik dönem"
+    "tr": "Geç Romantik dönem",
+    "de": "Spätromantik"
   },
   "era.modern": {
     "en": "20th century",
-    "tr": "20. yüzyıl"
+    "tr": "20. yüzyıl",
+    "de": "20. Jahrhundert"
   },
   "artwork.publicDomain": {
     "en": "Public domain",
-    "tr": "Kamu malı"
+    "tr": "Kamu malı",
+    "de": "Gemeinfrei"
   },
   "era.other": {
     "en": "Other",
-    "tr": "Diğer"
+    "tr": "Diğer",
+    "de": "Sonstige"
   }
 }

@@ -2,20 +2,20 @@ import Foundation
 import Observation
 import WidgetKit
 
-/// The app ships in English and Turkish. The user can follow the system language or
+/// The app ships in English, Turkish and German (from 1.6). The user can follow the system language or
 /// pin one in Settings; the choice drives both UI strings (via `\.locale`) and the
 /// content locale sent to the API.
 nonisolated enum AppLanguage: String, CaseIterable, Identifiable, Sendable {
-    case system, en, tr
+    case system, en, tr, de
 
     var id: String { rawValue }
 
-    static let supported: [String] = ["en", "tr"]
+    static let supported: [String] = ["en", "tr", "de"]
 
-    /// The concrete language code in effect ("en" or "tr").
+    /// The concrete language code in effect ("en", "tr" or "de").
     var resolvedCode: String {
         switch self {
-        case .en, .tr: rawValue
+        case .en, .tr, .de: rawValue
         case .system:
             Locale.preferredLanguages
                 .lazy
@@ -32,6 +32,7 @@ nonisolated enum AppLanguage: String, CaseIterable, Identifiable, Sendable {
         case .system: nil
         case .en: "English"
         case .tr: "Türkçe"
+        case .de: "Deutsch"
         }
     }
 }

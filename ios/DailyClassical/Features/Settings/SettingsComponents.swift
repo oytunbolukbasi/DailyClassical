@@ -10,15 +10,17 @@ enum AppLinks {
 
     static func terms(_ locale: Locale) -> URL { page("terms", locale) }
     static func privacy(_ locale: Locale) -> URL { page("privacy", locale) }
+    static func imprint(_ locale: Locale) -> URL { page("imprint", locale) }
 
     private static func page(_ name: String, _ locale: Locale) -> URL {
-        let language = locale.language.languageCode?.identifier == "tr" ? "tr" : "en"
+        let code = locale.language.languageCode?.identifier ?? "en"
+        let language = AppLanguage.supported.contains(code) ? code : "en"
         return URL(string: "https://\(pagesHost)/\(name)?locale=\(language)")!
     }
 
     /// Terms and Privacy, opened in the in-app browser (opensOwnPagesInApp).
     static func isOwnPage(_ url: URL) -> Bool {
-        url.host().map(ownHosts.contains) == true && ["/terms", "/privacy", "/support"].contains(url.path())
+        url.host().map(ownHosts.contains) == true && ["/terms", "/privacy", "/support", "/imprint"].contains(url.path())
     }
 }
 

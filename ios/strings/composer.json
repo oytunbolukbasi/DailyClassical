@@ -2,26 +2,31 @@
   "composer.fact.born": {
     "en": "Born",
     "tr": "Doğum",
+    "de": "Geboren",
     "comment": "Composer sheet facts card label (shown uppercase)."
   },
   "composer.fact.died": {
     "en": "Died",
     "tr": "Ölüm",
+    "de": "Gestorben",
     "comment": "Composer sheet facts card label (shown uppercase)."
   },
   "composer.fact.symphonies": {
     "en": "Symphonies",
     "tr": "Senfoniler",
+    "de": "Sinfonien",
     "comment": "Composer sheet facts card label (shown uppercase)."
   },
   "composer.fact.bestKnownFor": {
     "en": "Best known for",
     "tr": "En bilinen eserleri",
+    "de": "Bekannt für",
     "comment": "Composer sheet facts card label (shown uppercase)."
   },
   "composer.portrait.accessibilityLabel %@": {
     "en": "Portrait of %@",
     "tr": "%@ portresi",
+    "de": "Porträt von %@",
     "comment": "VoiceOver label for the composer portrait; the argument is the composer's name."
   }
 }

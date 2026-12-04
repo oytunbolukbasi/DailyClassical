@@ -40,6 +40,7 @@ struct AboutScreen: View {
                 Link(destination: AppLinks.website) { linkLabel("about.website") }.settingsRow()
                 Link(destination: AppLinks.terms(locale)) { linkLabel("about.terms") }.settingsRow()
                 Link(destination: AppLinks.privacy(locale)) { linkLabel("about.privacy") }.settingsRow()
+                Link(destination: AppLinks.imprint(locale)) { linkLabel("about.imprint") }.settingsRow()
             }
 
             Section {

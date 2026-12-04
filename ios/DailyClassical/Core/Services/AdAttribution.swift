@@ -1,8 +1,10 @@
 import UserNotifications
 import FacebookCore
+import StoreKit
 import UIKit
 
-/// Ad measurement for Meta install campaigns, through the Meta SDK (FacebookCore) in its limited mode:
+/// Ad measurement for Meta install campaigns, through the Meta SDK (FacebookCore) in its limited mode,
+/// behind a consent gate where the law asks for one (see Consent below):
 /// the app never asks for tracking permission (ATT), so there is no advertising identifier and Meta
 /// sees aggregated, privacy-preserving data only (Aggregated Event Measurement + SKAdNetwork).
 ///
@@ -13,33 +15,125 @@ import UIKit
 /// "Reklamdan gelen indirmeler" counts by the coarse value).
 enum AdAttribution {
     enum Step { case onboarded, readPiece }
+    enum Consent: String { case granted, denied }
 
-    /// From the app delegate at launch: starts the SDK (it logs the install and app activations,
-    /// FacebookAutoLogAppEventsEnabled in Info.plist).
-    @MainActor static func start(_ application: UIApplication, options: [UIApplication.LaunchOptionsKey: Any]?) {
-        ApplicationDelegate.shared.application(application, didFinishLaunchingWithOptions: options)
+    // MARK: Consent (EU/EEA, UK, Switzerland: opt-in before the SDK touches the device; §25 TDDDG,
+    // ePrivacy Art. 5(3)). Elsewhere the SDK runs unless the reader turns it off in Settings › Privacy.
+
+    private static let consentKey = "adAttribution.consent"
+    private static let regionKey = "adAttribution.optInRegion"
+
+    /// The reader's answer; nil = never asked (or never needed).
+    static var consent: Consent? {
+        get { UserDefaults.standard.string(forKey: consentKey).flatMap(Consent.init(rawValue:)) }
+        set { UserDefaults.standard.set(newValue?.rawValue, forKey: consentKey) }
     }
 
+    /// App Store storefronts (alpha-3) and, as a fallback, regions (alpha-2) where measurement is opt-in.
+    private static let optInStorefronts: Set<String> = [
+        "AUT", "BEL", "BGR", "HRV", "CYP", "CZE", "DNK", "EST", "FIN", "FRA", "DEU", "GRC", "HUN", "IRL", "ITA",
+        "LVA", "LTU", "LUX", "MLT", "NLD", "POL", "PRT", "ROU", "SVK", "SVN", "ESP", "SWE", "ISL", "LIE", "NOR",
+        "GBR", "CHE",
+    ]
+    private static let optInRegions: Set<String> = [
+        "AT", "BE", "BG", "HR", "CY", "CZ", "DK", "EE", "FI", "FR", "DE", "GR", "HU", "IE", "IT",
+        "LV", "LT", "LU", "MT", "NL", "PL", "PT", "RO", "SK", "SI", "ES", "SE", "IS", "LI", "NO",
+        "GB", "CH",
+    ]
+
+    /// Whether this reader's App Store country needs an explicit yes. Cached: the storefront rarely changes.
+    static func needsOptIn() async -> Bool {
+        #if DEBUG
+        // QA: launch with -adAttribution.forceOptIn YES to see the EU flow from any storefront.
+        if UserDefaults.standard.bool(forKey: "adAttribution.forceOptIn") { return true }
+        #endif
+        if let code = await Storefront.current?.countryCode {
+            let optIn = optInStorefronts.contains(code)
+            UserDefaults.standard.set(optIn, forKey: regionKey)
+            return optIn
+        }
+        if UserDefaults.standard.object(forKey: regionKey) != nil { return UserDefaults.standard.bool(forKey: regionKey) }
+        return optInRegions.contains(Locale.current.region?.identifier ?? "")
+    }
+
+    /// The consent step (onboarding) or sheet (existing readers) is due.
+    static func shouldAskConsent() async -> Bool {
+        consent == nil ? await needsOptIn() : false
+    }
+
+    /// Settings › Privacy shows the switch on when measurement runs (or would run) for this reader.
+    static func isAllowed() async -> Bool {
+        switch consent {
+        case .granted: true
+        case .denied: false
+        case nil: !(await needsOptIn())
+        }
+    }
+
+    // MARK: SDK
+
+    @MainActor private static var application: UIApplication?
+    @MainActor private static var launchOptions: [UIApplication.LaunchOptionsKey: Any]?
+    @MainActor private(set) static var started = false
+
+    /// From the app delegate at launch: starts the SDK only when allowed (it then logs the install
+    /// and app activations, FacebookAutoLogAppEventsEnabled in Info.plist). Without a call to
+    /// ApplicationDelegate the SDK (18.x, no auto-init) does nothing.
+    @MainActor static func start(_ application: UIApplication, options: [UIApplication.LaunchOptionsKey: Any]?) {
+        self.application = application
+        launchOptions = options
+        Task { @MainActor in if await isAllowed() { startSDK() } }
+    }
+
+    @MainActor private static func startSDK() {
+        guard !started, let application else { return }
+        Settings.shared.isAutoLogAppEventsEnabled = true
+        ApplicationDelegate.shared.application(application, didFinishLaunchingWithOptions: launchOptions)
+        started = true
+        // Started after the app became active (storefront lookup, or a yes given now): log this activation.
+        if application.applicationState == .active { AppEvents.shared.activateApp() }
+    }
+
+    /// The reader's answer from the consent step, the sheet or Settings › Privacy. A no stops all
+    /// logging at once; the SDK itself stays loaded until the next launch, where it no longer starts.
+    @MainActor static func setConsent(_ value: Consent) {
+        consent = value
+        switch value {
+        case .granted: startSDK()
+        case .denied: if started { Settings.shared.isAutoLogAppEventsEnabled = false }
+        }
+    }
+
+    @MainActor private static var canLog: Bool { started && consent != .denied }
+
+    // MARK: Events
+
     static func record(_ step: Step) {
-        switch step {
-        case .onboarded:
-            AppEvents.shared.logEvent(.completedTutorial)
-        case .readPiece:
-            // Once per install is enough for optimisation; repeats add noise, not signal.
-            let key = "adAttribution.readPieceLogged"
-            guard !UserDefaults.standard.bool(forKey: key) else { return }
-            UserDefaults.standard.set(true, forKey: key)
-            AppEvents.shared.logEvent(.viewedContent, parameters: [.contentType: "piece"])
+        Task { @MainActor in
+            guard canLog else { return }
+            switch step {
+            case .onboarded:
+                AppEvents.shared.logEvent(.completedTutorial)
+            case .readPiece:
+                // Once per install is enough for optimisation; repeats add noise, not signal.
+                let key = "adAttribution.readPieceLogged"
+                guard !UserDefaults.standard.bool(forKey: key) else { return }
+                UserDefaults.standard.set(true, forKey: key)
+                AppEvents.shared.logEvent(.viewedContent, parameters: [.contentType: "piece"])
+            }
         }
     }
 
     /// After a successful purchase. A monthly plan with a free trial counts as a started trial (no
     /// money yet); a paid month or the lifetime plan as a purchase with its price.
     static func purchased(isTrial: Bool, price: Decimal?, currency: String?) {
-        if isTrial {
-            AppEvents.shared.logEvent(.startTrial)
-        } else if let price, let currency {
-            AppEvents.shared.logPurchase(amount: NSDecimalNumber(decimal: price).doubleValue, currency: currency)
+        Task { @MainActor in
+            guard canLog else { return }
+            if isTrial {
+                AppEvents.shared.logEvent(.startTrial)
+            } else if let price, let currency {
+                AppEvents.shared.logPurchase(amount: NSDecimalNumber(decimal: price).doubleValue, currency: currency)
+            }
         }
     }
 }

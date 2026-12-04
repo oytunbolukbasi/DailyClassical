@@ -43,20 +43,23 @@
   birthday_note:
     en: "In 1784 Mozart bought a pet starling that could whistle a tune from a new piano concerto, and wrote it into the household accounts. When the bird died three years later, Mozart buried it in the garden, with a poem."
     tr: "Mozart 1784’te, yeni bir piyano konçertosundan bir ezgiyi ıslıkla çalabilen bir sığırcık aldı ve bunu ev hesaplarına not etti. Kuş üç yıl sonra ölünce Mozart onu bahçeye gömdü, bir de şiir yazdı."
+    de: "1784 kaufte Mozart einen Star, der eine Melodie aus einem neuen Klavierkonzert pfeifen konnte, und vermerkte den Kauf in seinem Haushaltsbuch. Als der Vogel drei Jahre später starb, begrub Mozart ihn im Garten und schrieb ein Gedicht dazu."
   birthday_line:
     en: "Born on this day in 1756, in Salzburg."
     tr: "1756’da bugün Salzburg’da doğdu."
+    de: "An diesem Tag im Jahr 1756 in Salzburg geboren."
   died: 1791
   era: classical
   names:
     en: { name: Wolfgang Amadeus Mozart, short: Mozart }
     tr: { name: Wolfgang Amadeus Mozart, short: Mozart, short_genitive: Mozart’ın }
-  nationality: { en: Austrian, tr: Avusturyalı }
+    de: { name: Wolfgang Amadeus Mozart, short: Mozart, short_genitive: Mozarts }
+  nationality: { en: Austrian, tr: Avusturyalı, de: österreichisch }
   facts:
-    born: { en: "27 January 1756, Salzburg", tr: "27 Ocak 1756, Salzburg" }
-    died: { en: "5 December 1791, Vienna", tr: "5 Aralık 1791, Viyana" }
-    symphonies: { en: "41 numbered (more than 50 in all)", tr: "41 numaralı (toplamda 50’yi aşkın)" }
-    best_known_for: { en: "Operas, piano concertos, *Requiem*", tr: "Operaları, piyano konçertoları, *Requiem*" }
+    born: { en: "27 January 1756, Salzburg", tr: "27 Ocak 1756, Salzburg", de: "27. Januar 1756, Salzburg" }
+    died: { en: "5 December 1791, Vienna", tr: "5 Aralık 1791, Viyana", de: "5. Dezember 1791, Wien" }
+    symphonies: { en: "41 numbered (more than 50 in all)", tr: "41 numaralı (toplamda 50’yi aşkın)", de: "41 nummerierte (insgesamt mehr als 50)" }
+    best_known_for: { en: "Operas, piano concertos, *Requiem*", tr: "Operaları, piyano konçertoları, *Requiem*", de: "Opern, Klavierkonzerte, *Requiem*" }
   bio:
     en: |-
       Mozart was born in Salzburg in 1756, the son of Leopold, a violinist and composer who was also a gifted teacher. Wolfgang was writing little pieces by the age of five, and as a child he toured the courts and concert halls of Europe with his father and his older sister, Nannerl, a brilliant keyboard player herself. Those years on the road filled his ears with every musical style of the day, from Italian opera to German counterpoint.
@@ -70,11 +73,17 @@
       1781’de işvereni Salzburg Başpiskoposu’yla yollarını ayırdı ve Viyana’ya yerleşip serbest çalışan bir müzisyen oldu; o dönem için hem nadir hem de riskli bir karardı bu. Geçimini ders vererek, abonman konserlerinde kendi piyano konçertolarını çalarak ve eserlerini satarak sağladı. Viyana yılları *Figaro’nun Düğünü*, *Don Giovanni* ve *Sihirli Flüt*’ü, bir de 1788 yazında birkaç hafta içinde yazdığı son üç senfonisini getirdi.
 
       Aralık 1791’de, 35 yaşında Viyana’da öldü; *Requiem*’i yarım kalmıştı, eseri öğrencisi Franz Xaver Süssmayr tamamladı. Müziğinden geriye kalan duygu, hiçbir şeyin zorlanmadığıdır. Kendiliğinden doğmuş gibi duran melodiler aslında özenle kurulmuştur; en aydınlık sayfalar bile bir iki ölçü içinde gölgelenebilir. Bu yüzden Mozart ilk dinleyişte etkiler, yüzüncü dinleyişte de bir şeyler vermeyi sürdürür.
+    de: |-
+      Mozart wurde 1756 in Salzburg geboren, als Sohn Leopolds, eines Geigers und Komponisten, der zugleich ein begabter Lehrer war. Mit fünf Jahren schrieb Wolfgang schon kleine Stücke, und als Kind reiste er mit dem Vater und seiner älteren Schwester Nannerl, selbst eine glänzende Klavierspielerin, an die Höfe und in die Konzertsäle Europas. In diesen Jahren auf Reisen nahm er alle musikalischen Stile seiner Zeit in sich auf, von der italienischen Oper bis zum deutschen Kontrapunkt.
+
+      1781 brach er mit seinem Dienstherrn, dem Salzburger Erzbischof, und ließ sich als freischaffender Musiker in Wien nieder, ein seltener und riskanter Schritt in jener Zeit. Mozart lebte vom Unterrichten, von Subskriptionskonzerten, in denen er seine eigenen Klavierkonzerte spielte, und vom Verkauf seiner Werke. Die Wiener Jahre brachten *Die Hochzeit des Figaro*, *Don Giovanni* und *Die Zauberflöte* hervor, dazu seine letzten drei Sinfonien, die er im Sommer 1788 innerhalb weniger Wochen schrieb.
+
+      Mozart starb im Dezember 1791 in Wien, mit 35 Jahren; sein *Requiem* blieb unvollendet, und sein Schüler Franz Xaver Süßmayr stellte es fertig. Was bleibt, ist das Gefühl, dass in seiner Musik nichts erzwungen ist. Melodien, die mühelos klingen, erweisen sich als sorgfältig gebaut, und selbst die hellsten Seiten können sich innerhalb von ein, zwei Takten eintrüben. Darum wirkt seine Musik schon beim ersten Hören und lohnt sich noch beim hundertsten.
   portrait:
     artist: Barbara Krafft
-    title: { en: Portrait of Wolfgang Amadeus Mozart, tr: Wolfgang Amadeus Mozart’ın Portresi }
+    title: { en: Portrait of Wolfgang Amadeus Mozart, tr: Wolfgang Amadeus Mozart’ın Portresi, de: "Bildnis Wolfgang Amadeus Mozarts" }
     year: "1819"
-    collection: { en: "Gesellschaft der Musikfreunde, Vienna", tr: "Gesellschaft der Musikfreunde, Viyana" }
+    collection: { en: "Gesellschaft der Musikfreunde, Vienna", tr: "Gesellschaft der Musikfreunde, Viyana", de: "Gesellschaft der Musikfreunde, Wien" }
     image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Barbara_Krafft_-_Portr%C3%A4t_Wolfgang_Amadeus_Mozart_(1819).jpg
     source_url: https://commons.wikimedia.org/wiki/File:Barbara_Krafft_-_Portr%C3%A4t_Wolfgang_Amadeus_Mozart_(1819).jpg
     width: 1447
@@ -95,20 +104,23 @@
   birthday_note:
     en: "Only the baptism was recorded, in Bonn on 17 December 1770, so this is Beethoven’s day. Posters for the first public concert, in 1778, gave the young performer’s age as six. The real age was seven."
     tr: "Yalnızca vaftiz kayda geçti: 17 Aralık 1770, Bonn. Beethoven’ın günü bu yüzden bugün. 1778’deki ilk halka açık konserin afişleri küçük müzisyeni altı yaşında gösteriyordu; gerçekte yedi yaşındaydı."
+    de: "Belegt ist nur die Taufe am 17. Dezember 1770 in Bonn, darum ist heute Beethovens Tag. Die Plakate zu seinem ersten öffentlichen Konzert 1778 gaben das Alter des jungen Musikers mit sechs Jahren an. Tatsächlich war er sieben."
   birthday_line:
     en: "Baptised on this day in 1770, in Bonn."
     tr: "1770’te bugün Bonn’da vaftiz edildi."
+    de: "An diesem Tag im Jahr 1770 in Bonn getauft."
   died: 1827
   era: classical
   names:
     en: { name: Ludwig van Beethoven, short: Beethoven }
     tr: { name: Ludwig van Beethoven, short: Beethoven, short_genitive: Beethoven’ın }
-  nationality: { en: German, tr: Alman }
+    de: { name: Ludwig van Beethoven, short: Beethoven, short_genitive: Beethovens }
+  nationality: { en: German, tr: Alman, de: deutsch }
   facts:
-    born: { en: "December 1770, Bonn", tr: "Aralık 1770, Bonn" }
-    died: { en: "26 March 1827, Vienna", tr: "26 Mart 1827, Viyana" }
-    symphonies: { en: "Nine", tr: "Dokuz" }
-    best_known_for: { en: "Symphonies, piano sonatas, string quartets", tr: "Senfonileri, piyano sonatları, yaylı dörtlüleri" }
+    born: { en: "December 1770, Bonn", tr: "Aralık 1770, Bonn", de: "Dezember 1770, Bonn" }
+    died: { en: "26 March 1827, Vienna", tr: "26 Mart 1827, Viyana", de: "26. März 1827, Wien" }
+    symphonies: { en: "Nine", tr: "Dokuz", de: "Neun" }
+    best_known_for: { en: "Symphonies, piano sonatas, string quartets", tr: "Senfonileri, piyano sonatları, yaylı dörtlüleri", de: "Sinfonien, Klaviersonaten, Streichquartette" }
   bio:
     en: |-
       Beethoven grew up in Bonn, in a family of court musicians. His father, a singer, pushed him hard as a child prodigy, and in his teens Ludwig was already playing in the court orchestra and helping to support the family. In 1792 he moved to Vienna to study with Haydn, and he soon made his name there as a ferocious pianist, famous above all for his improvising.
@@ -122,11 +134,17 @@
       Yirmili yaşlarının sonunda işitmesini kaybetmeye başladı. 1802’de kardeşlerine yazdığı, bugün Heiligenstadt Vasiyeti olarak bilinen mektupta, canına kıymayı düşündüğünü ve onu yalnızca sanatının alıkoyduğunu itiraf etti. Ardından gelen yıllar, *Eroica* ve Beşinci Senfoni gibi cesur, büyük ölçekli eserlerle doldu. Son yıllarında neredeyse tamamen sağırdı; yine de bestelemeyi sürdürdü, Dokuzuncu Senfoni’yi ve son yaylı dörtlülerini yazdı.
 
       Beethoven 1827’de Viyana’da öldü; cenaze alayını büyük bir kalabalık izledi. Müziğin neler yapabileceğine dair beklentileri değiştirdi: Artık bir senfoni kişisel bir açıklama, zaferle biten bir mücadele ya da derin bir düşünceye dalış olabilirdi. [[sonata form|Sonat formu]] gibi eski kalıpları, eskisinden çok daha fazla dram taşıyabilecekleri hâle gelene dek genişletti. Ondan sonra gelen bestecilerin neredeyse hepsi, Brahms’tan Mahler’e, onun gölgesinde çalıştı.
+    de: |-
+      Beethoven wuchs in Bonn in einer Familie von Hofmusikern auf. Sein Vater, ein Sänger, trieb ihn als Wunderkind unerbittlich an, und schon als Jugendlicher spielte Ludwig im Hoforchester und trug zum Unterhalt der Familie bei. 1792 ging er nach Wien, um bei Haydn zu studieren, und machte sich dort bald einen Namen als ungestümer Pianist, berühmt vor allem für sein Improvisieren.
+
+      Mit Ende zwanzig begann er, sein Gehör zu verlieren. 1802 gestand er in einem Brief an seine Brüder, der heute als Heiligenstädter Testament bekannt ist, dass er daran gedacht habe, sich das Leben zu nehmen, und dass ihn nur seine Kunst davon abgehalten habe. Darauf folgte eine Reihe kühner, groß angelegter Werke, darunter die *Eroica* und die 5. Sinfonie. In seinen letzten Jahren war er fast völlig taub, und doch komponierte er weiter: Er schrieb die 9. Sinfonie und seine späten Streichquartette.
+
+      Beethoven starb 1827 in Wien, und eine riesige Menschenmenge folgte seinem Trauerzug. Er veränderte, was man von Musik erwartete: Eine Sinfonie konnte nun eine persönliche Aussage sein, ein Kampf, der im Triumph endet, oder eine tiefe Meditation. Alte Formen wie die [[sonata form|Sonatensatzform]] dehnte er, bis sie weit mehr Dramatik fassen konnten als zuvor. Fast jeder Komponist nach ihm, von Brahms bis Mahler, stand in seinem Schatten.
   portrait:
     artist: Joseph Karl Stieler
-    title: { en: Beethoven with the Manuscript of the Missa solemnis, tr: Missa solemnis’in Elyazmasıyla Beethoven }
+    title: { en: Beethoven with the Manuscript of the Missa solemnis, tr: Missa solemnis’in Elyazmasıyla Beethoven, de: "Beethoven mit dem Manuskript der Missa solemnis" }
     year: "1820"
-    collection: { en: "Beethoven-Haus, Bonn", tr: "Beethoven-Haus, Bonn" }
+    collection: { en: "Beethoven-Haus, Bonn", tr: "Beethoven-Haus, Bonn", de: "Beethoven-Haus, Bonn" }
     image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Joseph_Karl_Stieler%27s_Beethoven_mit_dem_Manuskript_der_Missa_solemnis.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Joseph_Karl_Stieler%27s_Beethoven_mit_dem_Manuskript_der_Missa_solemnis.jpg
     width: 4330
@@ -147,20 +165,23 @@
   birthday_note:
     en: "Schubert’s friends used the nickname “Schwammerl”, little mushroom, and gathered for evenings of the composer’s music that they called Schubertiades. Today is a good day for one."
     tr: "Schubert’in arkadaşları ona “Schwammerl”, yani küçük mantar derdi; onun müziğiyle geçen akşamlara da Schubertiade adını verdiler. Bugün bunlardan biri için iyi bir gün."
+    de: "Schuberts Freunde nannten ihn „Schwammerl“, wienerisch für Pilzchen, und trafen sich zu Abenden mit seiner Musik, den Schubertiaden. Heute ist ein guter Tag für eine Schubertiade."
   birthday_line:
     en: "Born on this day in 1797, in Vienna."
     tr: "1797’de bugün Viyana’da doğdu."
+    de: "An diesem Tag im Jahr 1797 in Wien geboren."
   died: 1828
   era: romantic
   names:
     en: { name: Franz Schubert, short: Schubert }
     tr: { name: Franz Schubert, short: Schubert, short_genitive: Schubert’in }
-  nationality: { en: Austrian, tr: Avusturyalı }
+    de: { name: Franz Schubert, short: Schubert, short_genitive: Schuberts }
+  nationality: { en: Austrian, tr: Avusturyalı, de: österreichisch }
   facts:
-    born: { en: "31 January 1797, Vienna", tr: "31 Ocak 1797, Viyana" }
-    died: { en: "19 November 1828, Vienna", tr: "19 Kasım 1828, Viyana" }
-    symphonies: { en: "Seven complete, plus the *Unfinished*", tr: "Yedi tamamlanmış ve *Bitmemiş*" }
-    best_known_for: { en: "Songs, chamber music, piano music", tr: "Şarkıları, oda müziği, piyano eserleri" }
+    born: { en: "31 January 1797, Vienna", tr: "31 Ocak 1797, Viyana", de: "31. Januar 1797, Wien" }
+    died: { en: "19 November 1828, Vienna", tr: "19 Kasım 1828, Viyana", de: "19. November 1828, Wien" }
+    symphonies: { en: "Seven complete, plus the *Unfinished*", tr: "Yedi tamamlanmış ve *Bitmemiş*", de: "Sieben vollendete, dazu die *Unvollendete*" }
+    best_known_for: { en: "Songs, chamber music, piano music", tr: "Şarkıları, oda müziği, piyano eserleri", de: "Lieder, Kammermusik, Klaviermusik" }
   bio:
     en: |-
       Schubert was born in Vienna in 1797, the son of a schoolmaster. As a boy he sang in the choir of the imperial court chapel, which came with a place at a boarding school, where he played in the student orchestra and had lessons with Antonio Salieri. For a few years he taught at his father's school, but what he really did was write music, at an astonishing rate.
@@ -174,11 +195,17 @@
       Hiçbir zaman önemli bir görevde bulunmadı; aynı şehirde yaşadığı Beethoven kadar ünlü de olmadı. Bunun yerine çevresinde ona gönülden bağlı bir dost grubu vardı; müziğini dinlemek için bir araya geldikleri akşamlara Schubertiade dendi. Altı yüzden fazla şarkı yazdı; aralarında on sekiz yaşında bestelediği *Erlkönig* ve şarkı döngüsü *Kış Yolculuğu* (*Winterreise*) da var.
 
       Yirmili yaşlarının ortasında ağır bir hastalığa yakalandı ve 1828’de, henüz 31 yaşındayken öldü. *Bitmemiş* Senfoni ve *Büyük* Do majör Senfoni de dahil en büyük eserlerinin çoğu, ancak ölümünden yıllar sonra halka seslendirildi. Yeteneği melodiydi, ama aynı zamanda ruh hâli: Schubert’te ani bir ton değişikliği, güneşin önünden geçen bir bulut gibi hissettirebilir.
+    de: |-
+      Schubert wurde 1797 in Wien als Sohn eines Schullehrers geboren. Als Knabe sang er im Chor der kaiserlichen Hofkapelle; damit verbunden war ein Platz in einem Internat, wo er im Schülerorchester spielte und Unterricht bei Antonio Salieri erhielt. Einige Jahre unterrichtete er an der Schule seines Vaters, doch eigentlich schrieb er Musik, und das in erstaunlichem Tempo.
+
+      Eine bedeutende Stellung hatte er nie inne, und so berühmt wie Beethoven, der in derselben Stadt lebte, wurde er nie. Dafür besaß Schubert einen treuen Freundeskreis, der sich zu Abenden mit seiner Musik traf; man nannte sie bald Schubertiaden. Aus seiner Feder stammen mehr als 600 Lieder, darunter der *Erlkönig*, den er mit 18 komponierte, und der Liederzyklus *Winterreise*.
+
+      Mitte zwanzig erkrankte Schubert schwer, und 1828 starb er mit nur 31 Jahren. Viele seiner bedeutendsten Werke, darunter die *Unvollendete* und die *Große* C-Dur-Sinfonie, wurden erst Jahre nach seinem Tod öffentlich aufgeführt. Seine Gabe war die Melodie, aber auch die Stimmung: Bei Schubert kann ein plötzlicher Tonartwechsel wirken wie eine Wolke, die vor die Sonne zieht.
   portrait:
     artist: Wilhelm August Rieder
-    title: { en: Portrait of Franz Schubert, tr: Franz Schubert’in Portresi }
+    title: { en: Portrait of Franz Schubert, tr: Franz Schubert’in Portresi, de: "Bildnis Franz Schuberts" }
     year: "1875"
-    collection: { en: "Wien Museum, Vienna", tr: "Wien Museum, Viyana" }
+    collection: { en: "Wien Museum, Vienna", tr: "Wien Museum, Viyana", de: "Wien Museum, Wien" }
     image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Franz_Schubert_by_Wilhelm_August_Rieder_1875_larger_version.png
     source_url: https://commons.wikimedia.org/wiki/File:Franz_Schubert_by_Wilhelm_August_Rieder_1875_larger_version.png
     width: 583
@@ -251,20 +278,23 @@
   birthday_note:
     en: "The famous Brahms lullaby was a present, written in 1868 for a friend’s new baby. Today Brahms shares a birthday with Tchaikovsky, born seven years later."
     tr: "Ünlü Brahms ninnisi bir armağandı: 1868’de bir arkadaşın yeni doğan bebeği için yazıldı. Brahms bugün doğum gününü, yedi yıl sonra doğan Çaykovski’yle paylaşıyor."
+    de: "Brahms’ berühmtes Wiegenlied war ein Geschenk, 1868 für das neugeborene Kind einer Freundin geschrieben. Heute teilt Brahms seinen Geburtstag mit Tschaikowsky, der sieben Jahre später zur Welt kam."
   birthday_line:
     en: "Born on this day in 1833, in Hamburg."
     tr: "1833’te bugün Hamburg’da doğdu."
+    de: "An diesem Tag im Jahr 1833 in Hamburg geboren."
   died: 1897
   era: romantic
   names:
     en: { name: Johannes Brahms, short: Brahms }
     tr: { name: Johannes Brahms, short: Brahms, short_genitive: Brahms’ın }
-  nationality: { en: German, tr: Alman }
+    de: { name: Johannes Brahms, short: Brahms, short_genitive: Brahms’ }
+  nationality: { en: German, tr: Alman, de: deutsch }
   facts:
-    born: { en: "7 May 1833, Hamburg", tr: "7 Mayıs 1833, Hamburg" }
-    died: { en: "3 April 1897, Vienna", tr: "3 Nisan 1897, Viyana" }
-    symphonies: { en: "Four", tr: "Dört" }
-    best_known_for: { en: "*A German Requiem*, Hungarian Dances", tr: "*Bir Alman Requiem’i*, Macar Dansları" }
+    born: { en: "7 May 1833, Hamburg", tr: "7 Mayıs 1833, Hamburg", de: "7. Mai 1833, Hamburg" }
+    died: { en: "3 April 1897, Vienna", tr: "3 Nisan 1897, Viyana", de: "3. April 1897, Wien" }
+    symphonies: { en: "Four", tr: "Dört", de: "Vier" }
+    best_known_for: { en: "*A German Requiem*, Hungarian Dances", tr: "*Bir Alman Requiem’i*, Macar Dansları", de: "*Ein deutsches Requiem*, Ungarische Tänze" }
   bio:
     en: |-
       Brahms was born in Hamburg in 1833, the son of a double-bass player who scraped a living in the city's dance halls and theatres. Johannes was earning money at the piano while still a teenager. In 1853 he met Robert and Clara Schumann, and Robert, then one of the most respected composers in Germany, published an article hailing the twenty-year-old as the future of music.
@@ -278,9 +308,15 @@
       Schumann’ın övgüsü hem bir armağan hem de bir yüktü. Brahms, Beethoven’ın gölgesini hep omzunda hissederek Birinci Senfonisi üzerinde yaklaşık yirmi yıl çalıştı; eser sonunda 1876’da, o 43 yaşındayken ilk kez seslendirildi. Robert Schumann’ın ölümünden sonra Clara’ya hayatının sonuna kadar bir dost ve sırdaş olarak bağlı kaldı; aralarındaki bağın tam olarak ne olduğu bugün hâlâ tartışılıyor.
 
       1860’larda Viyana’ya yerleşti ve Avrupa müziğinin en saygın isimlerinden biri oldu: Dört senfoni, *Bir Alman Requiem’i*, konçertolar, çok sayıda oda müziği eseri ve şarkı yazdı. Brahms [[variation|varyasyon]] ve [[passacaglia|passacaglia]] gibi eski biçimleri severdi ve onları sıcak, sonbahar renkli bir duyguyla doldururdu. Clara’dan bir yıl bile geçmeden, 1897’de Viyana’da öldü.
+    de: |-
+      Brahms wurde 1833 in Hamburg geboren, als Sohn eines Kontrabassisten, der sich in den Tanzlokalen und Theatern der Stadt mühsam durchschlug. Schon als Jugendlicher verdiente Johannes am Klavier Geld. 1853 lernte er Robert und Clara Schumann kennen, und Robert, damals einer der angesehensten Komponisten Deutschlands, veröffentlichte einen Artikel, der den Zwanzigjährigen als die Zukunft der Musik feierte.
+
+      Schumanns Lob war Geschenk und Last zugleich. Rund zwanzig Jahre arbeitete Brahms an seiner 1. Sinfonie, stets im Bewusstsein, dass Beethoven ihm über die Schulter sah; uraufgeführt wurde sie schließlich 1876, als er 43 war. Nach Robert Schumanns Tod blieb er Clara bis an ihr Lebensende als Freund und Vertrauter verbunden; welcher Art ihre Beziehung genau war, ist bis heute umstritten.
+
+      In den 1860er-Jahren ließ er sich in Wien nieder und wurde zu einer der meistbewunderten Gestalten der europäischen Musik. Er schrieb vier Sinfonien, *Ein deutsches Requiem*, Konzerte und eine Fülle von Kammermusik und Liedern. Brahms liebte alte Formen wie die [[variation|Variation]] und die [[passacaglia|Passacaglia]] und füllte sie mit warmem, herbstlichem Gefühl. Er starb 1897 in Wien, nicht einmal ein Jahr nach Clara.
   portrait:
     artist: C. Brasch
-    title: { en: Johannes Brahms, tr: Johannes Brahms }
+    title: { en: Johannes Brahms, tr: Johannes Brahms, de: "Johannes Brahms" }
     year: "1889"
     collection: null
     image_url: https://commons.wikimedia.org/wiki/Special:FilePath/JohannesBrahms.jpg
@@ -303,20 +339,23 @@
   birthday_note:
     en: "Tchaikovsky expected the *1812 Overture* to be “very loud and noisy” and doubted its artistic worth. Audiences have disagreed ever since. Today’s birthday is shared with Brahms, seven years older."
     tr: "Çaykovski *1812 Uvertürü*’nün “çok gürültülü” olacağını yazmış, sanat değerinden de şüphe etmişti. Dinleyiciler o günden beri aynı fikirde değil. Bugün doğum gününü kendisinden yedi yaş büyük Brahms’la paylaşıyor."
+    de: "Tschaikowsky rechnete damit, dass die *Ouvertüre 1812* sehr laut und lärmend werden würde, und zweifelte an ihrem künstlerischen Wert. Das Publikum sieht das seither anders. Seinen Geburtstag teilt Tschaikowsky mit dem sieben Jahre älteren Brahms."
   birthday_line:
     en: "Born on this day in 1840, in Votkinsk."
     tr: "1840’ta bugün Votkinsk’te doğdu."
+    de: "An diesem Tag im Jahr 1840 in Wotkinsk geboren."
   died: 1893
   era: late_romantic
   names:
     en: { name: Pyotr Ilyich Tchaikovsky, short: Tchaikovsky }
     tr: { name: Pyotr İlyiç Çaykovski, short: Çaykovski, short_genitive: Çaykovski’nin }
-  nationality: { en: Russian, tr: Rus }
+    de: { name: Pjotr Iljitsch Tschaikowsky, short: Tschaikowsky, short_genitive: Tschaikowskys }
+  nationality: { en: Russian, tr: Rus, de: russisch }
   facts:
-    born: { en: "7 May 1840, Votkinsk", tr: "7 Mayıs 1840, Votkinsk" }
-    died: { en: "6 November 1893, St Petersburg", tr: "6 Kasım 1893, St. Petersburg" }
-    symphonies: { en: "Six, plus *Manfred*", tr: "Altı ve *Manfred*" }
-    best_known_for: { en: "Ballets, Piano Concerto No. 1", tr: "Baleleri, 1. Piyano Konçertosu" }
+    born: { en: "7 May 1840, Votkinsk", tr: "7 Mayıs 1840, Votkinsk", de: "7. Mai 1840, Wotkinsk" }
+    died: { en: "6 November 1893, St Petersburg", tr: "6 Kasım 1893, St. Petersburg", de: "6. November 1893, Sankt Petersburg" }
+    symphonies: { en: "Six, plus *Manfred*", tr: "Altı ve *Manfred*", de: "Sechs, dazu *Manfred*" }
+    best_known_for: { en: "Ballets, Piano Concerto No. 1", tr: "Baleleri, 1. Piyano Konçertosu", de: "Ballette, Klavierkonzert Nr. 1" }
   bio:
     en: |-
       Tchaikovsky was born in 1840 in Votkinsk, a factory town in the Urals where his father managed the ironworks. His family steered him towards a safe career: he trained in law and worked as a clerk at the Ministry of Justice in St Petersburg. In his early twenties he began to study music seriously, and he was among the first students of the new St Petersburg Conservatory.
@@ -330,11 +369,17 @@
       1866’da oradaki konservatuvarda armoni öğretmek için Moskova’ya taşındı. Başarı yavaş yavaş geldi: Birinci Piyano Konçertosu, *Kuğu Gölü* balesi ve *Yevgeni Onegin* operası. Varlıklı bir dul olan Nadejda von Meck ona on üç yıl boyunca, tüm zamanını besteciliğe ayırmasını sağlayan bir maaş bağladı; tek koşul hiç yüz yüze görüşmemeleriydi. 1877’deki kısa evliliği bir felaketti: Çaykovski eşcinseldi ve bunu saklamak zorunda olduğu bir dönemde yaşıyordu.
 
       1880’lerde müziği uluslararası ölçekte kutlanan ilk Rus besteci olmuştu; eserlerini Leipzig’de, Londra’da ve New York’ta yönetti, 1891’de Carnegie Hall’un açılışında da yer aldı. 1893’te, Altıncı Senfonisi *Patetik*’in ilk seslendirilişini yönettikten dokuz gün sonra St. Petersburg’da öldü. Resmî ölüm nedeni koleraydı; konu bugün hâlâ tartışılıyor.
+    de: |-
+      Tschaikowsky wurde 1840 in Wotkinsk geboren, einer Fabrikstadt im Ural, wo sein Vater das Eisenwerk leitete. Die Familie drängte den Sohn zu einer sicheren Laufbahn: Er studierte Rechtswissenschaft und arbeitete als Beamter im Justizministerium in Sankt Petersburg. Anfang zwanzig begann er, ernsthaft Musik zu studieren, und gehörte zum ersten Jahrgang des neuen Sankt Petersburger Konservatoriums.
+
+      1866 zog er nach Moskau, um am dortigen Konservatorium Harmonielehre zu unterrichten. Der Erfolg kam allmählich, mit dem 1. Klavierkonzert, dem Ballett *Schwanensee* und der Oper *Eugen Onegin*. Eine wohlhabende Witwe, Nadeschda von Meck, zahlte ihm dreizehn Jahre lang eine jährliche Zuwendung, die es ihm erlaubte, ganz für das Komponieren zu leben, unter der Bedingung, dass die beiden einander nie begegneten. Seine kurze Ehe 1877 war eine Katastrophe: Tschaikowsky war homosexuell, in einer Zeit, in der er das verbergen musste.
+
+      In den 1880er-Jahren war er der erste russische Komponist, dessen Musik international gefeiert wurde; er dirigierte seine Werke in Leipzig, London und New York, wo er 1891 an der Eröffnung der Carnegie Hall mitwirkte. Tschaikowsky starb 1893 in Sankt Petersburg, neun Tage nachdem er die Uraufführung seiner 6. Sinfonie, der *Pathétique*, dirigiert hatte. Die offizielle Todesursache war Cholera, und diese Angabe ist bis heute umstritten.
   portrait:
     artist: Nikolai Kuznetsov
-    title: { en: Portrait of Tchaikovsky, tr: Çaykovski’nin Portresi }
+    title: { en: Portrait of Tchaikovsky, tr: Çaykovski’nin Portresi, de: "Bildnis Tschaikowskys" }
     year: "1893"
-    collection: { en: "State Tretyakov Gallery, Moscow", tr: "Devlet Tretyakov Galerisi, Moskova" }
+    collection: { en: "State Tretyakov Gallery, Moscow", tr: "Devlet Tretyakov Galerisi, Moskova", de: "Staatliche Tretjakow-Galerie, Moskau" }
     image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Portr%C3%A4t_des_Komponisten_Pjotr_I._Tschaikowski_(1840-1893).jpg
     source_url: https://commons.wikimedia.org/wiki/File:Portr%C3%A4t_des_Komponisten_Pjotr_I._Tschaikowski_(1840-1893).jpg
     width: 1920
@@ -459,20 +504,23 @@
   birthday_note:
     en: "Stravinsky is said to have called Rachmaninoff “a six-and-a-half-foot scowl”. The music tells a warmer story: try the slow movement of the Second Piano Concerto."
     tr: "Stravinski’nin, Rahmaninov’u “iki metrelik bir asık surat” diye tarif ettiği söylenir. Müzik çok daha sıcak bir şey anlatır: 2. Piyano Konçertosu’nun ağır bölümünü dinleyin."
+    de: "Strawinsky soll Rachmaninow „zwei Meter finstere Miene“ genannt haben. Die Musik erzählt etwas Wärmeres: Hören Sie einmal in den langsamen Satz des 2. Klavierkonzerts hinein."
   birthday_line:
     en: "Born on this day in 1873, in the Novgorod Governorate."
     tr: "1873’te bugün Novgorod Guberniyası’nda doğdu."
+    de: "An diesem Tag im Jahr 1873 im Gouvernement Nowgorod geboren."
   died: 1943
   era: late_romantic
   names:
     en: { name: Sergei Rachmaninoff, short: Rachmaninoff }
     tr: { name: Sergey Rahmaninov, short: Rahmaninov, short_genitive: Rahmaninov’un }
-  nationality: { en: Russian, tr: Rus }
+    de: { name: Sergei Rachmaninow, short: Rachmaninow, short_genitive: Rachmaninows }
+  nationality: { en: Russian, tr: Rus, de: russisch }
   facts:
-    born: { en: "1 April 1873, Novgorod Governorate", tr: "1 Nisan 1873, Novgorod Guberniyası" }
-    died: { en: "28 March 1943, Beverly Hills", tr: "28 Mart 1943, Beverly Hills" }
-    symphonies: { en: "Three", tr: "Üç" }
-    best_known_for: { en: "Piano Concertos Nos. 2 and 3, *Rhapsody on a Theme of Paganini*", tr: "2. ve 3. Piyano Konçertoları, *Paganini Rapsodisi*" }
+    born: { en: "1 April 1873, Novgorod Governorate", tr: "1 Nisan 1873, Novgorod Guberniyası", de: "1. April 1873, Gouvernement Nowgorod" }
+    died: { en: "28 March 1943, Beverly Hills", tr: "28 Mart 1943, Beverly Hills", de: "28. März 1943, Beverly Hills" }
+    symphonies: { en: "Three", tr: "Üç", de: "Drei" }
+    best_known_for: { en: "Piano Concertos Nos. 2 and 3, *Rhapsody on a Theme of Paganini*", tr: "2. ve 3. Piyano Konçertoları, *Paganini Rapsodisi*", de: "Klavierkonzerte Nr. 2 und 3, *Rhapsodie über ein Thema von Paganini*" }
   bio:
     en: |-
       Rachmaninoff was born in 1873 into a landowning family in the Novgorod region of north-west Russia. His father’s debts cost the family its estates, and in 1882 they moved to a small flat in St Petersburg. After two unsettled years at the conservatory there, at twelve he was sent to Moscow to live with Nikolai Zverev, a strict piano teacher who took in a few pupils as boarders. He graduated from the Moscow Conservatory in 1892 with the Great Gold Medal. His student opera *Aleko* won Tchaikovsky’s praise, and his Prelude in C-sharp minor soon made his name far beyond Russia.
@@ -486,12 +534,18 @@
       1897’de Birinci Senfonisi’nin ilk seslendirilişi tam bir felaketti ve besteci üç yıl boyunca neredeyse hiçbir şey yazamadı. Doktor Nikolay Dal’ın tedavisi onu yeniden çalışmaya döndürdü; Dal’a ithaf ettiği İkinci Piyano Konçertosu (1901) en sevilen eseri oldu. Ardından dolu yıllar geldi: 1902’de kuzeni Natalya Satina ile evlendi, Bolşoy Tiyatrosu’nda şeflik yaptı, İkinci Senfonisi’ni yazdığı Dresden’de üç kış geçirdi ve 1909’da bu turne için yazdığı Üçüncü Piyano Konçertosu’yla Amerika’yı dolaştı.
 
       Rus Devrimi bu hayata son verdi. Aralık 1917’de ailesiyle birlikte Rusya’dan ayrıldı ve bir daha geri dönmedi. Ailesinin geçimini sağlamak için turne yapan bir piyanist oldu, döneminin en büyüklerinden biri olarak Amerika Birleşik Devletleri’ne yerleşti. Çok daha az beste yaptı; bunların bir kısmını Luzern Gölü kıyısında yaptırdığı villada yazdı, *Paganini Teması Üzerine Rapsodi* (1934) de orada doğdu. Son eseri *Senfonik Danslar* (1940) oldu. 28 Mart 1943’te, yetmişinci doğum gününden dört gün önce Beverly Hills’te öldü.
+    de: |-
+      Rachmaninow kam 1873 in einer Gutsbesitzerfamilie im Gebiet Nowgorod im Nordwesten Russlands zur Welt. Die Schulden des Vaters kosteten die Familie ihre Güter, und 1882 zog sie in eine kleine Wohnung in Sankt Petersburg. Nach zwei unsteten Jahren am dortigen Konservatorium wurde er mit zwölf nach Moskau zu Nikolai Swerew geschickt, einem strengen Klavierlehrer, der einige wenige Schüler bei sich wohnen ließ. 1892 schloss er das Moskauer Konservatorium mit der Großen Goldmedaille ab. Seine Examensoper *Aleko* fand Tschaikowskys Lob, und sein Prélude cis-Moll machte ihn bald weit über Russland hinaus bekannt.
+
+      1897 wurde die Uraufführung seiner 1. Sinfonie zum Desaster, und drei Jahre lang schrieb er fast nichts. Eine Behandlung beim Arzt Nikolai Dahl half ihm, wieder zu arbeiten, und das 2. Klavierkonzert (1901), das er Dahl widmete, wurde sein beliebtestes Werk. Die folgenden Jahre waren ausgefüllt: 1902 heiratete er seine Cousine Natalja Satina, er dirigierte am Bolschoi-Theater, verbrachte drei Winter in Dresden, wo er seine 2. Sinfonie schrieb, und unternahm 1909 eine Amerika-Tournee, für die er sein 3. Klavierkonzert geschrieben hatte.
+
+      Die Russische Revolution beendete dieses Leben. Im Dezember 1917 verließ er mit seiner Familie Russland und kehrte nie zurück. Um sie zu ernähren, wurde er reisender Konzertpianist, einer der größten seiner Zeit, und ließ sich in den Vereinigten Staaten nieder. Er komponierte viel weniger, zum Teil in einer Villa, die er sich am Vierwaldstättersee bauen ließ; dort schrieb er die *Rhapsodie über ein Thema von Paganini* (1934). Sein letztes Werk waren die *Sinfonischen Tänze* (1940). Er starb am 28. März 1943 in Beverly Hills, vier Tage vor seinem siebzigsten Geburtstag.
   portrait:
-    artist: { en: Bain News Service, tr: Bain News Service }
-    title: { en: Sergei Rachmaninoff, tr: Sergey Rahmaninov }
+    artist: { en: Bain News Service, tr: Bain News Service, de: "Bain News Service" }
+    title: { en: Sergei Rachmaninoff, tr: Sergey Rahmaninov, de: "Sergei Rachmaninow" }
     # LOC does not date the negative; "c. 1920" is an estimate (taken in the US, after Nov 1918). See the research note.
     year: "c. 1920"
-    collection: { en: "Library of Congress, Washington, D.C.", tr: "Kongre Kütüphanesi, Washington" }
+    collection: { en: "Library of Congress, Washington, D.C.", tr: "Kongre Kütüphanesi, Washington", de: "Library of Congress, Washington, D.C." }
     image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Sergei_Rachmaninoff_LOC_30160_cropped.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Sergei_Rachmaninoff_LOC_30160_cropped.jpg
     width: 2480
@@ -1144,20 +1198,23 @@
   birthday_note:
     en: "In the slow movement of *Spring*, the violas play a loud, rough figure over and over. Vivaldi marked it in the score: the barking dog, keeping watch over a sleeping goatherd."
     tr: "*İlkbahar*’ın ağır bölümünde viyolalar sert ve yüksek bir figürü durmadan tekrarlar. Vivaldi partisyona not düşmüştü: uyuyan keçi çobanını bekleyen, havlayan köpek."
+    de: "Im langsamen Satz des *Frühlings* spielen die Bratschen immer wieder eine laute, raue Figur. Vivaldi vermerkte in den Noten, was sie darstellt: den bellenden Hund, der über einen schlafenden Ziegenhirten wacht."
   birthday_line:
     en: "Born on this day in 1678, in Venice."
     tr: "1678’de bugün Venedik’te doğdu."
+    de: "An diesem Tag im Jahr 1678 in Venedig geboren."
   died: 1741
   era: baroque
   names:
     en: { name: Antonio Vivaldi, short: Vivaldi }
     tr: { name: Antonio Vivaldi, short: Vivaldi, short_genitive: Vivaldi’nin }
-  nationality: { en: Italian, tr: İtalyan }
+    de: { name: Antonio Vivaldi, short: Vivaldi, short_genitive: Vivaldis }
+  nationality: { en: Italian, tr: İtalyan, de: italienisch }
   facts:
-    born: { en: "4 March 1678, Venice", tr: "4 Mart 1678, Venedik" }
-    died: { en: "28 July 1741, Vienna", tr: "28 Temmuz 1741, Viyana" }
-    symphonies: { en: "None (only short string *sinfonie*)", tr: "Yok (yalnızca kısa yaylı *sinfonia*'lar)" }
-    best_known_for: { en: "*The Four Seasons*, violin concertos, *Gloria*", tr: "*Dört Mevsim*, keman konçertoları, *Gloria*" }
+    born: { en: "4 March 1678, Venice", tr: "4 Mart 1678, Venedik", de: "4. März 1678, Venedig" }
+    died: { en: "28 July 1741, Vienna", tr: "28 Temmuz 1741, Viyana", de: "28. Juli 1741, Wien" }
+    symphonies: { en: "None (only short string *sinfonie*)", tr: "Yok (yalnızca kısa yaylı *sinfonia*'lar)", de: "Keine (nur kurze Streicherstücke namens *Sinfonia*)" }
+    best_known_for: { en: "*The Four Seasons*, violin concertos, *Gloria*", tr: "*Dört Mevsim*, keman konçertoları, *Gloria*", de: "*Die vier Jahreszeiten*, Violinkonzerte, *Gloria*" }
   bio:
     en: |-
       Vivaldi was born in Venice in 1678, the son of a barber who became a professional violinist and taught him the instrument. He trained for the priesthood and was ordained in 1703, and his red hair earned him the nickname "the Red Priest". A chronic "tightness of the chest" soon excused him from saying Mass, and music became his whole career.
@@ -1171,13 +1228,19 @@
       1703'te, Venedik'te terk edilmiş çocuklara bakan bir yurt olan Ospedale della Pietà'nın keman öğretmeni oldu; yurdun kızlardan oluşan orkestrası ve korosu bütün Avrupa'da ün kazandı. Çoğunu bu kızlar için olmak üzere yüzlerce konçerto yazdı; *L'estro armonico* (1711) adlı derlemesi adını yurt dışında duyurdu, Bach da sonradan onun bazı konçertolarını uyarladı. Onlarca opera yazıp sahneledi ve üç yıl Mantova sarayında çalıştı; *Dört Mevsim*'in büyük bölümünü büyük olasılıkla orada besteledi.
 
       Zevkler değişti ve Venedik'te müziği modası geçmiş sayılmaya başladı. Kendisine hayran olan İmparator VI. Karl'ın desteğini umarak Viyana'ya taşındı; ama imparator onun gelişinden kısa süre sonra öldü ve Vivaldi Temmuz 1741'de orada yoksulluk içinde hayata gözlerini yumdu. Yaklaşık iki yüzyıl boyunca neredeyse unutuldu. Müziği 20. yüzyılda yeniden keşfedildi; 2011'e gelindiğinde *Dört Mevsim*'in bine yakın kaydı yapılmıştı.
+    de: |-
+      Vivaldi wurde 1678 in Venedig geboren, als Sohn eines Barbiers, der Berufsgeiger wurde und ihn auf der Violine unterrichtete. Er ließ sich zum Priester ausbilden und wurde 1703 geweiht; sein rotes Haar brachte ihm den Beinamen „der rote Priester“ ein. Wegen einer chronischen „Enge in der Brust“ wurde er bald vom Lesen der Messe befreit, und die Musik wurde sein ganzer Beruf.
+
+      1703 wurde er Violinlehrer am Ospedale della Pietà, einem venezianischen Heim für Findelkinder, dessen Mädchenorchester und Mädchenchor in ganz Europa berühmt wurden. Er schrieb Hunderte von Konzerten, viele davon für die Mädchen, und seine Sammlung *L’estro armonico* (1711) machte ihn im Ausland bekannt; Bach bearbeitete später einige seiner Konzerte. Außerdem schrieb er Dutzende Opern und brachte sie auf die Bühne, und er verbrachte drei Jahre am Hof von Mantua, wo vermutlich ein großer Teil der *Vier Jahreszeiten* entstand.
+
+      Der Geschmack wandelte sich, und in Venedig kam seine Musik aus der Mode. Er zog nach Wien, in der Hoffnung auf die Unterstützung Kaiser Karls VI., der ihn bewundert hatte, doch der Kaiser starb kurz nach Vivaldis Ankunft. Vivaldi selbst starb dort im Juli 1741 in Armut. Fast zwei Jahrhunderte lang war er nahezu vergessen. Im 20. Jahrhundert wurde seine Musik wiederentdeckt, und bis 2011 waren rund tausend Aufnahmen der *Vier Jahreszeiten* entstanden.
   portrait:
     # Master in the originals cache is CROPPED (paper margins around the engraved plate): vivaldi.source.jpg cropped to
     # 1359 × 1793 at offset 233,233. Do not pass --refresh for this id.
     artist: François Morellon de La Cave
-    title: { en: "Portrait of Antonio Vivaldi (Effigies Antonii Vivaldi)", tr: "Antonio Vivaldi'nin Portresi (Effigies Antonii Vivaldi)" }
+    title: { en: "Portrait of Antonio Vivaldi (Effigies Antonii Vivaldi)", tr: "Antonio Vivaldi'nin Portresi (Effigies Antonii Vivaldi)", de: "Bildnis Antonio Vivaldis (Effigies Antonii Vivaldi)" }
     year: "1725"
-    collection: { en: "Rijksmuseum, Amsterdam", tr: "Rijksmuseum, Amsterdam" }
+    collection: { en: "Rijksmuseum, Amsterdam", tr: "Rijksmuseum, Amsterdam", de: "Rijksmuseum, Amsterdam" }
     image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Portret_van_de_Italiaanse_componist_Antonio_Vivaldi_Effigies_Antonii_Vivaldi_(titel_op_object),_RP-P-2016-1496-1.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Portret_van_de_Italiaanse_componist_Antonio_Vivaldi_Effigies_Antonii_Vivaldi_(titel_op_object),_RP-P-2016-1496-1.jpg
     width: 1359
@@ -1407,20 +1470,23 @@
   birthday_note:
     en: "Debussy asked for Hokusai’s *Great Wave* on the cover of the first edition of *La mer*. Much of the music was begun far from any coast, inland in Burgundy."
     tr: "Debussy, *Deniz*’in ilk baskısının kapağına Hokusai’nin *Büyük Dalga*’sının konmasını istedi. Müziğin büyük kısmına ise kıyıdan çok uzakta, Burgonya’nın içlerinde başlanmıştı."
+    de: "Debussy wünschte sich Hokusais *Große Welle* auf dem Umschlag der Erstausgabe von *La Mer*. Begonnen hatte er einen großen Teil der Musik fern jeder Küste, im Landesinneren, in Burgund."
   birthday_line:
     en: "Born on this day in 1862, in Saint-Germain-en-Laye."
     tr: "1862’de bugün Saint-Germain-en-Laye’de doğdu."
+    de: "An diesem Tag im Jahr 1862 in Saint-Germain-en-Laye geboren."
   died: 1918
   era: late_romantic
   names:
     en: { name: Claude Debussy, short: Debussy }
     tr: { name: Claude Debussy, short: Debussy, short_genitive: Debussy’nin }
-  nationality: { en: French, tr: Fransız }
+    de: { name: Claude Debussy, short: Debussy, short_genitive: Debussys }
+  nationality: { en: French, tr: Fransız, de: französisch }
   facts:
-    born: { en: "22 August 1862, Saint-Germain-en-Laye", tr: "22 Ağustos 1862, Saint-Germain-en-Laye" }
-    died: { en: "25 March 1918, Paris", tr: "25 Mart 1918, Paris" }
-    symphonies: { en: "None", tr: "Yok" }
-    best_known_for: { en: "*Prélude à l'après-midi d'un faune*, *La mer*, piano music", tr: "*Bir Faunun Öğleden Sonrası’na Prelüd*, *Deniz*, piyano eserleri" }
+    born: { en: "22 August 1862, Saint-Germain-en-Laye", tr: "22 Ağustos 1862, Saint-Germain-en-Laye", de: "22. August 1862, Saint-Germain-en-Laye" }
+    died: { en: "25 March 1918, Paris", tr: "25 Mart 1918, Paris", de: "25. März 1918, Paris" }
+    symphonies: { en: "None", tr: "Yok", de: "Keine" }
+    best_known_for: { en: "*Prélude à l'après-midi d'un faune*, *La mer*, piano music", tr: "*Bir Faunun Öğleden Sonrası’na Prelüd*, *Deniz*, piyano eserleri", de: "*Prélude à l’après-midi d’un faune*, *La Mer*, Klaviermusik" }
   bio:
     en: |-
       Debussy was born in 1862 in Saint-Germain-en-Laye, outside Paris, into a family of modest means with little interest in the arts. His talent at the piano won him a place at the Paris Conservatoire at the age of ten. There he discovered that he cared more about inventing new harmonies than about following the rules, which his teachers did not appreciate. All the same, in 1884 he won the Prix de Rome, France's most prestigious prize for young composers, and spent two unhappy years at the Villa Medici in Rome.
@@ -1434,11 +1500,17 @@
       Paris’e döndüğünde Wagner’in büyüsüne kapıldı, 1888 ve 1889’da Bayreuth’a gitti; sonra bu etkiden kurtulmak için çok uğraştı. 1889 Paris Dünya Fuarı’nda dinlediği Cava gamelan orkestrasının ışıldayan sesleri ve dizileri aklından hiç çıkmadı. *Bir Faunun Öğleden Sonrası’na Prelüd* (1894) müzikte yeni bir sayfa açtı; Pierre Boulez yıllar sonra modern müziğin bu eserle uyandığını söyleyecekti. Ün, kırk yaşına yaklaşırken, 1902’de tamamlayabildiği tek operası *Pelléas ve Mélisande* ile geldi.
 
       1904’te karısını Emma Bardac için terk etmesi bir skandala yol açtı; kızları Claude-Emma, nam-ı diğer Chouchou, *Deniz*’in yazıldığı 1905 yılında doğdu. Ardından orkestra için *Imajlar*’ı ve iki kitaplık piyano *Prelüdler*’ini yazdı; “empresyonist” etiketini ise hep reddetti. 25 Mart 1918’de, Paris Alman bombardımanı altındayken, kanserden öldü.
+    de: |-
+      Debussy wurde 1862 in Saint-Germain-en-Laye vor den Toren von Paris geboren, in einer Familie mit bescheidenen Mitteln und wenig Sinn für die Künste. Sein Talent am Klavier brachte ihm mit zehn Jahren einen Platz am Pariser Conservatoire ein. Dort merkte er, dass ihm das Erfinden neuer Harmonien mehr bedeutete als das Befolgen der Regeln, und das schätzten seine Lehrer nicht. Trotzdem gewann er 1884 den Prix de Rome, den angesehensten Preis Frankreichs für junge Komponisten, und verbrachte zwei unglückliche Jahre in der Villa Medici in Rom.
+
+      Zurück in Paris geriet er in den Bann Wagners. Er reiste 1888 und 1889 nach Bayreuth und arbeitete danach hart daran, sich von diesem Einfluss zu befreien. Auf der Pariser Weltausstellung 1889 hörte er ein javanisches Gamelan-Orchester, dessen schimmernde Klänge und Tonleitern ihn nicht mehr losließen. Sein *Prélude à l’après-midi d’un faune* (1894) schlug ein neues Kapitel der Musik auf; Pierre Boulez sagte später, mit diesem Werk sei die moderne Musik erwacht. Berühmt wurde Debussy 1902, mit fast vierzig Jahren, durch seine einzige vollendete Oper, *Pelléas et Mélisande*.
+
+      Sein Privatleben löste 1904 einen Skandal aus, als er seine Frau für Emma Bardac verließ; die gemeinsame Tochter Claude-Emma, genannt Chouchou, kam 1905 zur Welt, im Jahr von *La Mer*. Danach schrieb er die *Images* für Orchester und zwei Hefte *Préludes* für Klavier; die Bezeichnung „Impressionist“ lehnte er stets ab. Er starb am 25. März 1918 in Paris an Krebs, während die Stadt unter deutschem Beschuss lag.
   portrait:
     artist: Marcel Baschet
-    title: { en: Portrait of Claude Debussy, tr: Claude Debussy’nin Portresi }
+    title: { en: Portrait of Claude Debussy, tr: Claude Debussy’nin Portresi, de: "Bildnis Claude Debussys" }
     year: "1884"
-    collection: { en: "Musée d'Orsay, Paris", tr: "Musée d'Orsay, Paris" }
+    collection: { en: "Musée d'Orsay, Paris", tr: "Musée d'Orsay, Paris", de: "Musée d’Orsay, Paris" }
     image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Claude_Debussy,_portrait_by_Marcel_Baschet_(1884).jpg
     source_url: https://commons.wikimedia.org/wiki/File:Claude_Debussy,_portrait_by_Marcel_Baschet_(1884).jpg
     width: 5520

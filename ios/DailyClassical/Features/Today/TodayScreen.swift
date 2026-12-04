@@ -382,7 +382,7 @@ private struct TodayOffline: View {
                     .frame(height: 300)
                     .overlay { if error.isOffline { Icon("offline", size: 32).foregroundStyle(Palette.ink3) } }
                 VStack(alignment: .leading, spacing: 12) {
-                    SectionLabel("state.offline.date \(Date.now.formatted(Date.VerbatimFormatStyle(format: "\(weekday: .wide), \(day: .defaultDigits) \(month: .wide)", locale: locale, timeZone: .current, calendar: .current)))", color: Palette.accent)
+                    SectionLabel("state.offline.date \(offlineDate)", color: Palette.accent)
                     (error.isOffline ? Text("state.offline.title") : Text("state.error.generic"))
                         .font(Typography.titleM).lineHeight(1.2, literata: 24).foregroundStyle(Palette.ink)
                         .accessibilityAddTraits(.isHeader)
@@ -399,6 +399,14 @@ private struct TodayOffline: View {
         .scrollBounceBehavior(.basedOnSize)
         .scrollEdgeEffectHidden(true, for: .top)  // the stripes run under the status bar, as the painting does
         .ignoresSafeArea(edges: .top)
+    }
+
+    /// "Friday, 4 December" / "Cuma, 4 Aralık" / "Freitag, 4. Dezember".
+    private var offlineDate: String {
+        let format: Date.FormatString = locale.language.languageCode?.identifier == "de"
+            ? "\(weekday: .wide), \(day: .defaultDigits). \(month: .wide)"
+            : "\(weekday: .wide), \(day: .defaultDigits) \(month: .wide)"
+        return Date.now.formatted(Date.VerbatimFormatStyle(format: format, locale: locale, timeZone: .current, calendar: .current))
     }
 }
 

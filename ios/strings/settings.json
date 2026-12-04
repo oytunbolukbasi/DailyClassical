@@ -1,808 +1,1008 @@
 {
   "settings.title": {
     "en": "Settings",
-    "tr": "Ayarlar"
+    "tr": "Ayarlar",
+    "de": "Einstellungen"
   },
   "settings.section.account": {
     "en": "Account",
-    "tr": "Hesap"
+    "tr": "Hesap",
+    "de": "Konto"
   },
   "settings.account.signIn": {
     "en": "Sign in",
     "tr": "Giriş yap",
+    "de": "Anmelden",
     "comment": "Guest state of the Settings Account row"
   },
   "settings.section.reading": {
     "en": "Reading",
-    "tr": "Okuma"
+    "tr": "Okuma",
+    "de": "Lesen"
   },
   "settings.dailyReminder": {
     "en": "Daily reminder",
-    "tr": "Günlük hatırlatma"
+    "tr": "Günlük hatırlatma",
+    "de": "Tägliche Erinnerung"
   },
   "settings.dailyReminder.off": {
     "en": "Off",
-    "tr": "Kapalı"
+    "tr": "Kapalı",
+    "de": "Aus"
   },
   "settings.theme": {
     "en": "Theme",
-    "tr": "Tema"
+    "tr": "Tema",
+    "de": "Erscheinungsbild"
   },
   "settings.theme.system": {
     "en": "System",
-    "tr": "Sistem"
+    "tr": "Sistem",
+    "de": "System"
   },
   "settings.theme.light": {
     "en": "Light",
-    "tr": "Açık"
+    "tr": "Açık",
+    "de": "Hell"
   },
   "settings.theme.dark": {
     "en": "Dark",
-    "tr": "Koyu"
+    "tr": "Koyu",
+    "de": "Dunkel"
   },
   "settings.language": {
     "en": "Language",
-    "tr": "Dil"
+    "tr": "Dil",
+    "de": "Sprache"
   },
   "settings.language.system": {
     "en": "System",
     "tr": "Sistem",
+    "de": "System",
     "comment": "Follow the iPhone language"
   },
   "settings.language.footer": {
     "en": "Changes the app and every guide right away. “System” follows your iPhone’s language.",
-    "tr": "Uygulamayı ve tüm rehberleri hemen değiştirir. “Sistem” seçeneği iPhone’unuzun dilini izler."
+    "tr": "Uygulamayı ve tüm rehberleri hemen değiştirir. “Sistem” seçeneği iPhone’unuzun dilini izler.",
+    "de": "Ändert die App und alle Hörführer sofort. „System“ folgt der Sprache Ihres iPhone."
   },
   "settings.section.premium": {
     "en": "Premium",
-    "tr": "Premium"
+    "tr": "Premium",
+    "de": "Premium"
   },
   "settings.premium.row": {
     "en": "DailyClassical Premium",
-    "tr": "DailyClassical Premium"
+    "tr": "DailyClassical Premium",
+    "de": "DailyClassical Premium"
   },
   "settings.premium.status.free": {
     "en": "Free",
-    "tr": "Ücretsiz"
+    "tr": "Ücretsiz",
+    "de": "Kostenlos"
   },
   "settings.premium.status.monthly": {
     "en": "Monthly",
-    "tr": "Aylık"
+    "tr": "Aylık",
+    "de": "Monatlich"
   },
   "settings.premium.status.lifetime": {
     "en": "Lifetime",
-    "tr": "Ömür boyu"
+    "tr": "Ömür boyu",
+    "de": "Einmalkauf"
   },
   "settings.premium.status.account": {
     "en": "Active",
     "tr": "Etkin",
+    "de": "Aktiv",
     "comment": "Premium granted on the account (not an App Store purchase)."
   },
   "settings.premium.manage.accessibilityHint": {
     "en": "Manage your subscription",
-    "tr": "Aboneliğinizi yönetin"
+    "tr": "Aboneliğinizi yönetin",
+    "de": "Ihr Abo verwalten"
   },
   "settings.restorePurchases": {
     "en": "Restore purchases",
-    "tr": "Satın alımları geri yükle"
+    "tr": "Satın alımları geri yükle",
+    "de": "Käufe wiederherstellen"
   },
   "settings.restore.restored": {
     "en": "Premium restored",
     "tr": "Premium geri yüklendi",
+    "de": "Premium wiederhergestellt",
     "comment": "Toast"
   },
   "settings.restore.none": {
     "en": "No purchases to restore",
     "tr": "Geri yüklenecek satın alım yok",
+    "de": "Keine Käufe zum Wiederherstellen",
     "comment": "Toast"
   },
   "settings.section.about": {
     "en": "About",
-    "tr": "Hakkında"
+    "tr": "Hakkında",
+    "de": "Info"
   },
   "settings.about.credits": {
     "en": "About and credits",
-    "tr": "Hakkında ve künye"
+    "tr": "Hakkında ve künye",
+    "de": "Info und Nachweise"
   },
   "settings.about.sources": {
     "en": "Painting and recording sources",
-    "tr": "Tablo ve kayıt kaynakları"
+    "tr": "Tablo ve kayıt kaynakları",
+    "de": "Quellen der Gemälde und Aufnahmen"
   },
   "settings.reminder.footer": {
     "en": "One quiet notification a day with today’s piece.",
-    "tr": "Her gün bugünün eseriyle ilgili tek bir sessiz bildirim."
+    "tr": "Her gün bugünün eseriyle ilgili tek bir sessiz bildirim.",
+    "de": "Täglich eine dezente Mitteilung zum Werk des Tages."
   },
   "settings.reminder.denied": {
     "en": "Notifications are turned off for DailyClassical. You can allow them in iOS Settings.",
-    "tr": "DailyClassical için bildirimler kapalı. iOS Ayarları’ndan izin verebilirsiniz."
+    "tr": "DailyClassical için bildirimler kapalı. iOS Ayarları’ndan izin verebilirsiniz.",
+    "de": "Mitteilungen für DailyClassical sind deaktiviert. Sie können sie in den iOS-Einstellungen erlauben."
   },
   "settings.reminder.openSettings": {
     "en": "Open Settings",
-    "tr": "Ayarlar’ı aç"
+    "tr": "Ayarlar’ı aç",
+    "de": "Einstellungen öffnen"
   },
   "about.body": {
     "en": "One classical work a day, with a guide you read while it plays. Each piece is paired with a painting, and every guide is written for listeners, not musicians.",
-    "tr": "Her gün bir klasik eser ve çalarken okuyacağınız bir rehber. Her eser bir tabloyla eşleşir; rehberler müzisyenler için değil, dinleyiciler için yazılır."
+    "tr": "Her gün bir klasik eser ve çalarken okuyacağınız bir rehber. Her eser bir tabloyla eşleşir; rehberler müzisyenler için değil, dinleyiciler için yazılır.",
+    "de": "Jeden Tag ein klassisches Werk, mit einem Hörführer, den Sie lesen, während die Musik läuft. Zu jedem Werk gehört ein Gemälde, und jeder Hörführer ist für das Publikum geschrieben, nicht für Fachleute."
   },
   "about.section.credits": {
     "en": "Credits",
-    "tr": "Künye"
+    "tr": "Künye",
+    "de": "Nachweise"
   },
   "about.credit.paintings": {
     "en": "Paintings",
-    "tr": "Tablolar"
+    "tr": "Tablolar",
+    "de": "Gemälde"
   },
   "about.credit.paintings.detail": {
     "en": "Public-domain works, reproduced from Wikimedia Commons and museum collections.",
-    "tr": "Kamu malı eserler; Wikimedia Commons ve müze koleksiyonlarından alınmıştır."
+    "tr": "Kamu malı eserler; Wikimedia Commons ve müze koleksiyonlarından alınmıştır.",
+    "de": "Gemeinfreie Werke, wiedergegeben nach Wikimedia Commons und Museumssammlungen."
   },
   "about.credit.recordings": {
     "en": "Recording data",
-    "tr": "Kayıt bilgileri"
+    "tr": "Kayıt bilgileri",
+    "de": "Aufnahmedaten"
   },
   "about.credit.recordings.detail": {
     "en": "Albums and links from Spotify. Listening-stop times follow each piece’s reference recording.",
-    "tr": "Albümler ve bağlantılar Spotify’dan. Dinleme durağı zamanları her eserin referans kaydına göredir."
+    "tr": "Albümler ve bağlantılar Spotify’dan. Dinleme durağı zamanları her eserin referans kaydına göredir.",
+    "de": "Alben und Links von Spotify. Die Zeiten der Hörstationen folgen der Referenzaufnahme des jeweiligen Werks."
   },
   "about.credit.typeface": {
     "en": "Typeface",
-    "tr": "Yazı karakteri"
+    "tr": "Yazı karakteri",
+    "de": "Schrift"
   },
   "about.credit.typeface.detail": {
     "en": "Literata by TypeTogether, under the SIL Open Font License.",
-    "tr": "TypeTogether’ın tasarladığı Literata, SIL Open Font License ile."
+    "tr": "TypeTogether’ın tasarladığı Literata, SIL Open Font License ile.",
+    "de": "Literata von TypeTogether, unter der SIL Open Font License."
   },
   "about.website": {
     "en": "Website",
-    "tr": "Web sitesi"
+    "tr": "Web sitesi",
+    "de": "Website"
   },
   "about.terms": {
     "en": "Terms of Use",
-    "tr": "Kullanım Koşulları"
+    "tr": "Kullanım Koşulları",
+    "de": "Nutzungsbedingungen"
   },
   "about.privacy": {
     "en": "Privacy Policy",
-    "tr": "Gizlilik Politikası"
+    "tr": "Gizlilik Politikası",
+    "de": "Datenschutzerklärung"
+  },
+  "about.imprint": {
+    "en": "Legal notice",
+    "tr": "Künye",
+    "de": "Impressum",
+    "comment": "About: link to the legal notice (Impressum, required in Germany)."
   },
   "about.version": {
     "en": "Version",
-    "tr": "Sürüm"
+    "tr": "Sürüm",
+    "de": "Version"
   },
   "sources.painting %@": {
     "en": "Painting: %@",
     "tr": "Tablo: %@",
+    "de": "Gemälde: %@",
     "comment": "Painting credit: artist, title (italic), year, collection"
   },
   "sources.recording %@": {
     "en": "Reference recording: %@",
     "tr": "Referans kayıt: %@",
+    "de": "Referenzaufnahme: %@",
     "comment": "Conductor, orchestra (label, year)"
   },
   "sources.footer": {
     "en": "All paintings are in the public domain. Recording data comes from Spotify.",
-    "tr": "Tüm tablolar kamu malıdır. Kayıt bilgileri Spotify’dan alınmıştır."
+    "tr": "Tüm tablolar kamu malıdır. Kayıt bilgileri Spotify’dan alınmıştır.",
+    "de": "Alle Gemälde sind gemeinfrei. Die Aufnahmedaten stammen von Spotify."
   },
   "reminder.notification.title": {
     "en": "Today’s piece is here",
     "tr": "Bugünün eseri hazır",
+    "de": "Das Werk des Tages ist da",
     "comment": "Daily local notification title"
   },
   "reminder.notification.body": {
     "en": "A few quiet minutes with today’s piece and its guide.",
     "tr": "Bugünün eseri ve rehberiyle birkaç sakin dakika.",
+    "de": "Ein paar ruhige Minuten mit dem Werk des Tages und seinem Hörführer.",
     "comment": "Daily local notification body"
   },
   "reminder.picker.hour": {
     "en": "Hour",
-    "tr": "Saat"
+    "tr": "Saat",
+    "de": "Stunde"
   },
   "reminder.picker.minute": {
     "en": "Minute",
-    "tr": "Dakika"
+    "tr": "Dakika",
+    "de": "Minute"
   },
   "onboarding.continue": {
     "en": "Continue",
-    "tr": "Devam"
+    "tr": "Devam",
+    "de": "Weiter"
   },
   "onboarding.signIn": {
     "en": "Sign in",
-    "tr": "Giriş yapın"
+    "tr": "Giriş yapın",
+    "de": "Anmelden"
   },
   "onboarding.haveAccount %@": {
     "en": "Already have an account? %@",
     "tr": "Zaten hesabınız var mı? %@",
+    "de": "Sie haben schon ein Konto? %@",
     "comment": "%@ = accent link “Sign in”"
   },
   "onboarding.2.title": {
     "en": "When should today’s piece arrive?",
-    "tr": "Bugünün eseri ne zaman gelsin?"
+    "tr": "Bugünün eseri ne zaman gelsin?",
+    "de": "Wann soll das Werk des Tages kommen?"
   },
   "onboarding.2.body": {
     "en": "One quiet notification a day. Change it any time in Settings.",
-    "tr": "Günde tek bir sessiz bildirim. İstediğiniz zaman Ayarlar’dan değiştirebilirsiniz."
+    "tr": "Günde tek bir sessiz bildirim. İstediğiniz zaman Ayarlar’dan değiştirebilirsiniz.",
+    "de": "Täglich eine dezente Mitteilung. Sie können das jederzeit in den Einstellungen ändern."
   },
   "onboarding.2.cta %@": {
     "en": "Remind me at %@",
     "tr": "Her gün %@ saatinde hatırlat",
+    "de": "Täglich um %@ erinnern",
     "comment": "%@ = 24-hour time, e.g. 08:00"
   },
   "onboarding.2.notNow": {
     "en": "Not now",
-    "tr": "Şimdi değil"
+    "tr": "Şimdi değil",
+    "de": "Nicht jetzt"
   },
   "onboarding.page %lld %lld": {
     "en": "Page %1$lld of %2$lld",
     "tr": "Sayfa %1$lld / %2$lld",
+    "de": "Seite %1$lld von %2$lld",
     "comment": "VoiceOver value of the onboarding page dots"
   },
   "favourites.prompt.title": {
     "en": "Keep the pieces you love",
-    "tr": "Sevdiğiniz eserleri saklayın"
+    "tr": "Sevdiğiniz eserleri saklayın",
+    "de": "Behalten Sie Ihre Lieblingswerke"
   },
   "favourites.prompt.body": {
     "en": "Favourites live in your Library and follow you to any device. All it takes is an email address.",
-    "tr": "Favorileriniz Kitaplık’ta durur ve sizi her cihazda takip eder. Tek gereken bir e-posta adresi."
+    "tr": "Favorileriniz Kitaplık’ta durur ve sizi her cihazda takip eder. Tek gereken bir e-posta adresi.",
+    "de": "Favoriten liegen in Ihrer Bibliothek und begleiten Sie auf jedes Gerät. Dafür brauchen Sie nur eine E-Mail-Adresse."
   },
   "favourites.prompt.createAccount": {
     "en": "Create an account",
-    "tr": "Hesap oluştur"
+    "tr": "Hesap oluştur",
+    "de": "Konto erstellen"
   },
   "favourites.prompt.signIn": {
     "en": "Sign in",
-    "tr": "Giriş yap"
+    "tr": "Giriş yap",
+    "de": "Anmelden"
   },
   "favourites.prompt.notNow": {
     "en": "Not now",
-    "tr": "Şimdi değil"
+    "tr": "Şimdi değil",
+    "de": "Nicht jetzt"
   },
   "auth.haveAccount %@": {
     "en": "Already have an account? %@",
     "tr": "Hesabınız var mı? %@",
+    "de": "Sie haben schon ein Konto? %@",
     "comment": "%@ = accent link “Sign in”"
   },
   "auth.newHere %@": {
     "en": "New here? %@",
     "tr": "İlk kez mi geldiniz? %@",
+    "de": "Neu hier? %@",
     "comment": "%@ = accent link “Create an account”"
   },
   "auth.signInLink": {
     "en": "Sign in",
-    "tr": "Giriş yap"
+    "tr": "Giriş yap",
+    "de": "Anmelden"
   },
   "auth.createAccountLink": {
     "en": "Create an account",
-    "tr": "Hesap oluştur"
+    "tr": "Hesap oluştur",
+    "de": "Konto erstellen"
   },
   "auth.create.title": {
     "en": "Create an account",
-    "tr": "Hesap oluştur"
+    "tr": "Hesap oluştur",
+    "de": "Konto erstellen"
   },
   "auth.create.subtitle": {
     "en": "One email, one password. No newsletter.",
-    "tr": "Bir e-posta, bir şifre. Bülten yok."
+    "tr": "Bir e-posta, bir şifre. Bülten yok.",
+    "de": "Eine E-Mail-Adresse, ein Passwort. Kein Newsletter."
   },
   "auth.field.email": {
     "en": "Email",
-    "tr": "E-posta"
+    "tr": "E-posta",
+    "de": "E-Mail"
   },
   "auth.field.password": {
     "en": "Password",
-    "tr": "Şifre"
+    "tr": "Şifre",
+    "de": "Passwort"
   },
   "auth.password.hint": {
     "en": "At least 8 characters.",
-    "tr": "En az 8 karakter."
+    "tr": "En az 8 karakter.",
+    "de": "Mindestens 8 Zeichen."
   },
   "auth.create.cta": {
     "en": "Create account",
-    "tr": "Hesap oluştur"
+    "tr": "Hesap oluştur",
+    "de": "Konto erstellen"
   },
   "auth.legal": {
     "en": "By continuing you agree to the [Terms](https://api.dailyclassical.co/terms?locale=en) and [Privacy Policy](https://api.dailyclassical.co/privacy?locale=en).",
     "tr": "Devam ederek [Kullanım Koşulları](https://api.dailyclassical.co/terms?locale=tr) ve [Gizlilik Politikası](https://api.dailyclassical.co/privacy?locale=tr) metinlerini kabul etmiş olursunuz.",
+    "de": "Wenn Sie fortfahren, stimmen Sie den [Nutzungsbedingungen](https://api.dailyclassical.co/terms?locale=de) zu und nehmen die [Datenschutzerklärung](https://api.dailyclassical.co/privacy?locale=de) zur Kenntnis.",
     "comment": "Markdown links; keep the URLs"
   },
   "auth.signIn.title": {
     "en": "Sign in",
-    "tr": "Giriş yap"
+    "tr": "Giriş yap",
+    "de": "Anmelden"
   },
   "auth.signIn.subtitle": {
     "en": "Welcome back.",
-    "tr": "Tekrar hoş geldiniz."
+    "tr": "Tekrar hoş geldiniz.",
+    "de": "Willkommen zurück."
   },
   "auth.signIn.cta": {
     "en": "Sign in",
-    "tr": "Giriş yap"
+    "tr": "Giriş yap",
+    "de": "Anmelden"
   },
   "auth.forgotPassword": {
     "en": "Forgot password?",
-    "tr": "Şifrenizi mi unuttunuz?"
+    "tr": "Şifrenizi mi unuttunuz?",
+    "de": "Passwort vergessen?"
   },
   "auth.password.show.accessibilityLabel": {
     "en": "Show password",
-    "tr": "Şifreyi göster"
+    "tr": "Şifreyi göster",
+    "de": "Passwort einblenden"
   },
   "auth.password.hide.accessibilityLabel": {
     "en": "Hide password",
-    "tr": "Şifreyi gizle"
+    "tr": "Şifreyi gizle",
+    "de": "Passwort ausblenden"
   },
   "auth.reset.title": {
     "en": "Reset password",
-    "tr": "Şifreyi sıfırla"
+    "tr": "Şifreyi sıfırla",
+    "de": "Passwort zurücksetzen"
   },
   "auth.reset.subtitle": {
     "en": "We will email you a link to choose a new one.",
-    "tr": "Yeni bir şifre seçmeniz için size e-postayla bir bağlantı göndereceğiz."
+    "tr": "Yeni bir şifre seçmeniz için size e-postayla bir bağlantı göndereceğiz.",
+    "de": "Wir senden Ihnen per E-Mail einen Link, mit dem Sie ein neues Passwort wählen können."
   },
   "auth.reset.cta": {
     "en": "Send reset link",
-    "tr": "Sıfırlama bağlantısı gönder"
+    "tr": "Sıfırlama bağlantısı gönder",
+    "de": "Link senden"
   },
   "auth.reset.backToSignIn": {
     "en": "Back to sign in",
-    "tr": "Girişe dön"
+    "tr": "Girişe dön",
+    "de": "Zurück zur Anmeldung"
   },
   "auth.checkEmail.title": {
     "en": "Check your email",
-    "tr": "E-postanızı kontrol edin"
+    "tr": "E-postanızı kontrol edin",
+    "de": "Prüfen Sie Ihre E-Mails"
   },
   "auth.checkEmail.body %@": {
     "en": "A reset link is on its way to %@. It expires in 30 minutes.",
     "tr": "Sıfırlama bağlantısı %@ adresine gönderildi. Bağlantı 30 dakika geçerlidir.",
+    "de": "Ein Link zum Zurücksetzen ist an %@ unterwegs. Er ist 30 Minuten gültig.",
     "comment": "%@ = email address, medium weight"
   },
   "auth.checkEmail.hint": {
     "en": "Nothing there? Check spam, or send it again.",
-    "tr": "Gelmedi mi? İstenmeyen klasörüne bakın ya da yeniden gönderin."
+    "tr": "Gelmedi mi? İstenmeyen klasörüne bakın ya da yeniden gönderin.",
+    "de": "Nichts angekommen? Sehen Sie im Spam-Ordner nach oder senden Sie den Link erneut."
   },
   "auth.checkEmail.openMail": {
     "en": "Open Mail",
-    "tr": "Mail’i aç"
+    "tr": "Mail’i aç",
+    "de": "Mail öffnen"
   },
   "auth.checkEmail.sendAgain": {
     "en": "Send again",
-    "tr": "Yeniden gönder"
+    "tr": "Yeniden gönder",
+    "de": "Erneut senden"
   },
   "auth.checkEmail.sendAgainIn %lld": {
     "en": "Send again in %lld s",
     "tr": "Yeniden gönder (%lld sn)",
+    "de": "In %lld s erneut senden",
     "comment": "Cooldown countdown in seconds"
   },
   "auth.error.invalidEmail": {
     "en": "Enter a valid email address.",
-    "tr": "Geçerli bir e-posta adresi girin."
+    "tr": "Geçerli bir e-posta adresi girin.",
+    "de": "Geben Sie eine gültige E-Mail-Adresse ein."
   },
   "auth.error.passwordTooShort": {
     "en": "Use at least 8 characters.",
-    "tr": "En az 8 karakter kullanın."
+    "tr": "En az 8 karakter kullanın.",
+    "de": "Verwenden Sie mindestens 8 Zeichen."
   },
   "auth.error.wrongCredentials": {
     "en": "Email or password is incorrect.",
-    "tr": "E-posta ya da şifre hatalı."
+    "tr": "E-posta ya da şifre hatalı.",
+    "de": "E-Mail-Adresse oder Passwort ist falsch."
   },
   "auth.error.emailInUse": {
     "en": "An account with this email already exists.",
-    "tr": "Bu e-postayla açılmış bir hesap zaten var."
+    "tr": "Bu e-postayla açılmış bir hesap zaten var.",
+    "de": "Es gibt bereits ein Konto mit dieser E-Mail-Adresse."
   },
   "auth.error.offline": {
     "en": "You’re offline. Check your connection and try again.",
-    "tr": "Çevrimdışısınız. Bağlantınızı kontrol edip tekrar deneyin."
+    "tr": "Çevrimdışısınız. Bağlantınızı kontrol edip tekrar deneyin.",
+    "de": "Sie sind offline. Prüfen Sie Ihre Verbindung und versuchen Sie es erneut."
   },
   "auth.error.tooManyAttempts": {
     "en": "Too many attempts. Please wait a moment and try again.",
-    "tr": "Çok fazla deneme yapıldı. Lütfen biraz bekleyip tekrar deneyin."
+    "tr": "Çok fazla deneme yapıldı. Lütfen biraz bekleyip tekrar deneyin.",
+    "de": "Zu viele Versuche. Bitte warten Sie einen Moment und versuchen Sie es erneut."
   },
   "account.title": {
     "en": "Account",
-    "tr": "Hesap"
+    "tr": "Hesap",
+    "de": "Konto"
   },
   "account.email": {
     "en": "Email",
-    "tr": "E-posta"
+    "tr": "E-posta",
+    "de": "E-Mail"
   },
   "account.changeEmail.title": {
     "en": "Change email",
-    "tr": "E-postayı değiştir"
+    "tr": "E-postayı değiştir",
+    "de": "E-Mail-Adresse ändern"
   },
   "account.changeEmail.body %@": {
     "en": "Your account uses %@. We’ll send a code to the new address; nothing changes until you enter it.",
     "tr": "Hesabınız şu anda %@ adresini kullanıyor. Yeni adrese bir kod göndereceğiz; kodu girene kadar hiçbir şey değişmez.",
+    "de": "Ihr Konto verwendet %@. Wir senden einen Code an die neue Adresse; erst wenn Sie ihn eingeben, ändert sich etwas.",
     "comment": "%@ = current email address"
   },
   "account.changeEmail.newEmail": {
     "en": "New email",
-    "tr": "Yeni adres"
+    "tr": "Yeni adres",
+    "de": "Neue E-Mail-Adresse"
   },
   "account.changeEmail.cta": {
     "en": "Send code",
-    "tr": "Kod gönder"
+    "tr": "Kod gönder",
+    "de": "Code senden"
   },
   "account.changeEmail.verify.title": {
     "en": "Confirm your new email",
-    "tr": "Yeni e-postanızı doğrulayın"
+    "tr": "Yeni e-postanızı doğrulayın",
+    "de": "Neue E-Mail-Adresse bestätigen"
   },
   "account.email.apple.footer": {
     "en": "You sign in with Apple, so your email comes from your Apple Account.",
-    "tr": "Apple ile giriş yaptığınız için e-postanız Apple hesabınızdan gelir."
+    "tr": "Apple ile giriş yaptığınız için e-postanız Apple hesabınızdan gelir.",
+    "de": "Sie melden sich mit Apple an, daher stammt Ihre E-Mail-Adresse aus Ihrem Apple Account."
   },
   "auth.error.wrongPassword": {
     "en": "That password isn’t right.",
-    "tr": "Şifre doğru değil."
+    "tr": "Şifre doğru değil.",
+    "de": "Das Passwort ist nicht richtig."
   },
   "auth.error.sameEmail": {
     "en": "That’s already your account’s email.",
-    "tr": "Bu zaten hesabınızın e-postası."
+    "tr": "Bu zaten hesabınızın e-postası.",
+    "de": "Das ist bereits die E-Mail-Adresse Ihres Kontos."
   },
   "account.changePassword": {
     "en": "Change password",
-    "tr": "Şifreyi değiştir"
+    "tr": "Şifreyi değiştir",
+    "de": "Passwort ändern"
   },
   "account.changePassword.title": {
     "en": "Change password",
-    "tr": "Şifreyi değiştir"
+    "tr": "Şifreyi değiştir",
+    "de": "Passwort ändern"
   },
   "account.changePassword.body %@": {
     "en": "We’ll email a link to %@ so you can choose a new password.",
     "tr": "Yeni bir şifre seçebilmeniz için %@ adresine bir bağlantı göndereceğiz.",
+    "de": "Wir senden einen Link an %@, damit Sie ein neues Passwort wählen können.",
     "comment": "%@ = email address"
   },
   "account.signOut": {
     "en": "Sign out",
-    "tr": "Çıkış yap"
+    "tr": "Çıkış yap",
+    "de": "Abmelden"
   },
   "account.signOut.footer": {
     "en": "You can sign back in any time. Favourites stay with your account.",
-    "tr": "İstediğiniz zaman yeniden giriş yapabilirsiniz. Favorileriniz hesabınızda kalır."
+    "tr": "İstediğiniz zaman yeniden giriş yapabilirsiniz. Favorileriniz hesabınızda kalır.",
+    "de": "Sie können sich jederzeit wieder anmelden. Ihre Favoriten bleiben in Ihrem Konto."
   },
   "account.delete": {
     "en": "Delete account",
-    "tr": "Hesabı sil"
+    "tr": "Hesabı sil",
+    "de": "Konto löschen"
   },
   "account.delete.footer": {
     "en": "Removes your account and favourites permanently. Premium purchases are tied to your Apple ID and are unaffected.",
-    "tr": "Hesabınızı ve favorilerinizi kalıcı olarak siler. Premium satın alımlarınız Apple Kimliğinize bağlıdır ve etkilenmez."
+    "tr": "Hesabınızı ve favorilerinizi kalıcı olarak siler. Premium satın alımlarınız Apple Kimliğinize bağlıdır ve etkilenmez.",
+    "de": "Löscht Ihr Konto und Ihre Favoriten dauerhaft. Premium-Käufe sind an Ihren Apple Account gebunden und bleiben davon unberührt."
   },
   "account.delete.alert.title": {
     "en": "Delete account?",
-    "tr": "Hesap silinsin mi?"
+    "tr": "Hesap silinsin mi?",
+    "de": "Konto löschen?"
   },
   "account.delete.alert.message": {
     "en": "Your account and favourites will be removed permanently. This cannot be undone.",
-    "tr": "Hesabınız ve favorileriniz kalıcı olarak silinecek. Bu işlem geri alınamaz."
+    "tr": "Hesabınız ve favorileriniz kalıcı olarak silinecek. Bu işlem geri alınamaz.",
+    "de": "Ihr Konto und Ihre Favoriten werden dauerhaft gelöscht. Dies kann nicht rückgängig gemacht werden."
   },
   "account.delete.alert.cancel": {
     "en": "Cancel",
-    "tr": "Vazgeç"
+    "tr": "Vazgeç",
+    "de": "Abbrechen"
   },
   "account.delete.alert.confirm": {
     "en": "Delete",
-    "tr": "Sil"
+    "tr": "Sil",
+    "de": "Löschen"
   },
   "account.delete.error.title": {
     "en": "Account not deleted",
-    "tr": "Hesap silinemedi"
+    "tr": "Hesap silinemedi",
+    "de": "Konto nicht gelöscht"
   },
   "account.delete.error.offline": {
     "en": "You’re offline. Try again when you reconnect.",
-    "tr": "Çevrimdışısınız. Bağlantı geri geldiğinde tekrar deneyin."
+    "tr": "Çevrimdışısınız. Bağlantı geri geldiğinde tekrar deneyin.",
+    "de": "Sie sind offline. Versuchen Sie es erneut, sobald Sie wieder verbunden sind."
   },
   "account.delete.error.generic": {
     "en": "Something went wrong. Please try again.",
-    "tr": "Bir şeyler ters gitti. Lütfen tekrar deneyin."
+    "tr": "Bir şeyler ters gitti. Lütfen tekrar deneyin.",
+    "de": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut."
   },
   "account.delete.error.ok": {
     "en": "OK",
-    "tr": "Tamam"
+    "tr": "Tamam",
+    "de": "OK"
   },
   "paywall.painting.caption": {
     "en": "Caspar David Friedrich, *Wanderer above the Sea of Fog*, c. 1818. Hamburger Kunsthalle.",
     "tr": "Caspar David Friedrich, *Sis Denizi Üzerindeki Gezgin*, y. 1818. Hamburger Kunsthalle.",
+    "de": "Caspar David Friedrich, *Der Wanderer über dem Nebelmeer*, um 1818. Hamburger Kunsthalle.",
     "comment": "Markdown italics for the title"
   },
   "paywall.painting.accessibilityLabel": {
     "en": "Painting: Wanderer above the Sea of Fog by Caspar David Friedrich",
-    "tr": "Tablo: Caspar David Friedrich, Sis Denizi Üzerindeki Gezgin"
+    "tr": "Tablo: Caspar David Friedrich, Sis Denizi Üzerindeki Gezgin",
+    "de": "Gemälde: Der Wanderer über dem Nebelmeer von Caspar David Friedrich"
   },
   "paywall.title": {
     "en": "More of this.",
-    "tr": "Bundan daha fazlası."
+    "tr": "Bundan daha fazlası.",
+    "de": "Mehr davon."
   },
   "paywall.subtitle": {
     "en": "Every piece we have written about, whenever you want it.",
-    "tr": "Hakkında yazdığımız her eser, ne zaman isterseniz."
+    "tr": "Hakkında yazdığımız her eser, ne zaman isterseniz.",
+    "de": "Jedes Werk, über das wir geschrieben haben, wann immer Sie möchten."
   },
   "paywall.benefit.library": {
     "en": "The full library of past pieces",
-    "tr": "Geçmiş eserlerin tamamını içeren kitaplık"
+    "tr": "Geçmiş eserlerin tamamını içeren kitaplık",
+    "de": "Die ganze Bibliothek bisheriger Werke"
   },
   "paywall.benefit.search": {
     "en": "Search pieces, composers and terms",
-    "tr": "Eserlerde, bestecilerde ve terimlerde arama"
+    "tr": "Eserlerde, bestecilerde ve terimlerde arama",
+    "de": "Werke, Komponisten und Begriffe durchsuchen"
   },
   "paywall.plan.badge.bestValue": {
     "en": "Best value",
     "tr": "En avantajlı",
+    "de": "Bestes Angebot",
     "comment": "Rendered uppercase"
   },
   "paywall.plan.lifetime.name": {
     "en": "Lifetime",
-    "tr": "Ömür boyu"
+    "tr": "Ömür boyu",
+    "de": "Einmalkauf"
   },
   "paywall.plan.lifetime.detail": {
     "en": "One payment, forever",
-    "tr": "Tek ödeme, süresiz"
+    "tr": "Tek ödeme, süresiz",
+    "de": "Einmal zahlen, für immer"
   },
   "paywall.plan.monthly.name": {
     "en": "Monthly",
-    "tr": "Aylık"
+    "tr": "Aylık",
+    "de": "Monatlich"
   },
   "paywall.plan.monthly.detail": {
     "en": "Per month, cancel any time",
-    "tr": "Her ay, istediğiniz zaman iptal edin"
+    "tr": "Her ay, istediğiniz zaman iptal edin",
+    "de": "Pro Monat, jederzeit kündbar"
   },
   "paywall.plan.monthly.trialDetail %lld": {
     "en": "Billed monthly after a %lld-day free trial. Cancel anytime",
-    "tr": "%lld günlük ücretsiz denemeden sonra her ay. İstediğiniz zaman iptal edin"
+    "tr": "%lld günlük ücretsiz denemeden sonra her ay. İstediğiniz zaman iptal edin",
+    "de": "Nach %lld Tagen gratis monatlich abgerechnet. Jederzeit kündbar"
   },
   "paywall.cta %@": {
     "en": "Continue · %@",
     "tr": "Devam · %@",
+    "de": "Weiter · %@",
     "comment": "%@ = StoreKit displayPrice of the selected plan"
   },
   "paywall.cta.monthly %@": {
     "en": "Subscribe · %@/month",
     "tr": "Abone ol · %@/ay",
+    "de": "Abonnieren · %@/Monat",
     "comment": "Monthly plan button. %@ = StoreKit displayPrice. App Review 3.1.2(c): the billed amount is the most prominent price, a free trial only in smaller text"
   },
   "paywall.price.monthly %@": {
     "en": "%@/month",
     "tr": "%@/ay",
+    "de": "%@/Monat",
     "comment": "%@ = StoreKit displayPrice of the monthly plan"
   },
   "paywall.trial.terms %lld %@": {
     "en": "%2$@ a month, starting after a %1$lld-day free trial. Renews automatically unless cancelled at least 24 hours before the trial ends; manage it in your Apple ID settings.",
-    "tr": "Aylık %2$@; ücretlendirme %1$lld günlük ücretsiz denemeden sonra başlar. Deneme bitmeden en az 24 saat önce iptal edilmezse otomatik yenilenir; Apple Kimliği ayarlarınızdan yönetebilirsiniz."
+    "tr": "Aylık %2$@; ücretlendirme %1$lld günlük ücretsiz denemeden sonra başlar. Deneme bitmeden en az 24 saat önce iptal edilmezse otomatik yenilenir; Apple Kimliği ayarlarınızdan yönetebilirsiniz.",
+    "de": "%2$@ pro Monat, beginnend nach einem kostenlosen Probezeitraum von %1$lld Tagen. Das Abo verlängert sich automatisch, wenn es nicht mindestens 24 Stunden vor Ende des Probezeitraums gekündigt wird; verwalten Sie es in den Einstellungen Ihres Apple Accounts."
   },
   "paywall.monthly.terms %@": {
     "en": "%@ a month. Renews automatically unless cancelled at least 24 hours before the end of the current period; manage it in your Apple ID settings.",
     "tr": "Aylık %@. Dönem bitmeden en az 24 saat önce iptal edilmezse otomatik yenilenir; Apple Kimliği ayarlarınızdan yönetebilirsiniz.",
+    "de": "%@ pro Monat. Das Abo verlängert sich automatisch, wenn es nicht mindestens 24 Stunden vor Ende des laufenden Zeitraums gekündigt wird; verwalten Sie es in den Einstellungen Ihres Apple Accounts.",
     "comment": "Shown under the button when the monthly plan is selected and no free trial applies. %@ = StoreKit displayPrice"
   },
   "rate.title": {
     "en": "Would you like to rate DailyClassical?",
-    "tr": "DailyClassical'ı değerlendirmek ister misiniz?"
+    "tr": "DailyClassical'ı değerlendirmek ister misiniz?",
+    "de": "Möchten Sie DailyClassical bewerten?"
   },
   "rate.body": {
     "en": "A piece and a painting every day. If you enjoy it, your rating on the App Store helps new listeners find us.",
-    "tr": "Her gün bir eser ve bir tablo. Beğeniyorsanız, App Store'daki puanınız yeni dinleyicilerin bizi bulmasına yardım eder."
+    "tr": "Her gün bir eser ve bir tablo. Beğeniyorsanız, App Store'daki puanınız yeni dinleyicilerin bizi bulmasına yardım eder.",
+    "de": "Jeden Tag ein Werk und ein Gemälde. Wenn es Ihnen gefällt, hilft Ihre Bewertung im App Store neuen Hörerinnen und Hörern, uns zu finden."
   },
   "rate.yes": {
     "en": "Yes",
-    "tr": "Evet"
+    "tr": "Evet",
+    "de": "Ja"
   },
   "rate.later": {
     "en": "Later",
-    "tr": "Sonra"
+    "tr": "Sonra",
+    "de": "Später"
   },
   "widgetTip.title": {
     "en": "Today’s piece on your Home Screen",
-    "tr": "Bugünün eseri ana ekranınızda"
+    "tr": "Bugünün eseri ana ekranınızda",
+    "de": "Das Werk des Tages auf Ihrem Home-Bildschirm"
   },
   "widgetTip.body": {
     "en": "The widget shows each day’s piece and its painting, without opening the app.",
-    "tr": "Widget her gün yeni eseri ve tablosunu gösterir; uygulamayı açmadan."
+    "tr": "Widget her gün yeni eseri ve tablosunu gösterir; uygulamayı açmadan.",
+    "de": "Das Widget zeigt jeden Tag das Werk und sein Gemälde, ohne dass Sie die App öffnen."
   },
   "widgetTip.step1": {
     "en": "Touch and hold an empty area of your Home Screen.",
-    "tr": "Ana ekranda boş bir yere basılı tutun."
+    "tr": "Ana ekranda boş bir yere basılı tutun.",
+    "de": "Halten Sie einen leeren Bereich auf dem Home-Bildschirm gedrückt."
   },
   "widgetTip.step2": {
     "en": "Tap **Edit** in the top-left corner, then **Add Widget**.",
     "tr": "Sol üstte **Düzenle**’ye, sonra **Widget Ekle**’ye dokunun.",
+    "de": "Tippen Sie oben links auf **Bearbeiten** und dann auf **Widget hinzufügen**.",
     "comment": "Edit / Add Widget are the system's own Home Screen menu titles in this language"
   },
   "widgetTip.step3": {
     "en": "Search for **DailyClassical** and choose a size.",
-    "tr": "**DailyClassical**’ı arayın, bir boyut seçin."
+    "tr": "**DailyClassical**’ı arayın, bir boyut seçin.",
+    "de": "Suchen Sie nach **DailyClassical** und wählen Sie eine Größe."
   },
   "widgetTip.done": {
     "en": "Got it",
-    "tr": "Anladım"
+    "tr": "Anladım",
+    "de": "Verstanden"
   },
   "widgetTip.later": {
     "en": "Later",
-    "tr": "Sonra"
+    "tr": "Sonra",
+    "de": "Später"
   },
   "widgetTip.preview.accessibilityLabel": {
     "en": "A medium DailyClassical widget with today’s piece",
-    "tr": "Bugünün eserini gösteren orta boy DailyClassical widget'ı"
+    "tr": "Bugünün eserini gösteren orta boy DailyClassical widget'ı",
+    "de": "Ein mittelgroßes DailyClassical-Widget mit dem Werk des Tages"
   },
   "settings.widget": {
     "en": "Home Screen widget",
-    "tr": "Ana ekran widget'ı"
+    "tr": "Ana ekran widget'ı",
+    "de": "Widget für den Home-Bildschirm"
   },
   "paywall.restore": {
     "en": "Restore purchases",
-    "tr": "Satın alımları geri yükle"
+    "tr": "Satın alımları geri yükle",
+    "de": "Käufe wiederherstellen"
   },
   "paywall.restore.none": {
     "en": "No previous purchases were found for this Apple ID.",
-    "tr": "Bu Apple Kimliği için önceki bir satın alım bulunamadı."
+    "tr": "Bu Apple Kimliği için önceki bir satın alım bulunamadı.",
+    "de": "Für diesen Apple Account wurden keine früheren Käufe gefunden."
   },
   "paywall.error.purchase": {
     "en": "The purchase could not be completed. Please try again.",
-    "tr": "Satın alma tamamlanamadı. Lütfen tekrar deneyin."
+    "tr": "Satın alma tamamlanamadı. Lütfen tekrar deneyin.",
+    "de": "Der Kauf konnte nicht abgeschlossen werden. Bitte versuchen Sie es erneut."
   },
   "paywall.terms": {
     "en": "Terms of Use",
-    "tr": "Kullanım Koşulları"
+    "tr": "Kullanım Koşulları",
+    "de": "Nutzungsbedingungen"
   },
   "paywall.privacy": {
     "en": "Privacy",
-    "tr": "Gizlilik"
+    "tr": "Gizlilik",
+    "de": "Datenschutz"
   },
   "update.available.title": {
     "en": "A new version is available",
-    "tr": "Yeni bir sürüm var"
+    "tr": "Yeni bir sürüm var",
+    "de": "Eine neue Version ist verfügbar"
   },
   "update.available.body": {
     "en": "Update DailyClassical from the App Store to get the latest improvements.",
-    "tr": "Son iyileştirmeler için DailyClassical’ı App Store’dan güncelleyin."
+    "tr": "Son iyileştirmeler için DailyClassical’ı App Store’dan güncelleyin.",
+    "de": "Aktualisieren Sie DailyClassical im App Store, um die neuesten Verbesserungen zu erhalten."
   },
   "update.available.later": {
     "en": "Not now",
-    "tr": "Şimdi değil"
+    "tr": "Şimdi değil",
+    "de": "Nicht jetzt"
   },
   "update.action": {
     "en": "Update",
-    "tr": "Güncelle"
+    "tr": "Güncelle",
+    "de": "Aktualisieren"
   },
   "update.required.title": {
     "en": "Please update DailyClassical",
-    "tr": "Lütfen DailyClassical’ı güncelleyin"
+    "tr": "Lütfen DailyClassical’ı güncelleyin",
+    "de": "Bitte aktualisieren Sie DailyClassical"
   },
   "update.required.body": {
     "en": "This version can no longer show today’s piece. The update is free and takes a moment.",
-    "tr": "Bu sürüm artık günün eserini gösteremiyor. Güncelleme ücretsiz ve bir dakikanızı alır."
+    "tr": "Bu sürüm artık günün eserini gösteremiyor. Güncelleme ücretsiz ve bir dakikanızı alır.",
+    "de": "Diese Version kann das Werk des Tages nicht mehr anzeigen. Das Update ist kostenlos und dauert nur einen Moment."
   },
   "auth.or": {
     "en": "or",
-    "tr": "ya da"
+    "tr": "ya da",
+    "de": "oder"
   },
   "auth.apple.error.failed": {
     "en": "Signing in with Apple didn’t work. Please try again.",
-    "tr": "Apple ile giriş yapılamadı. Lütfen tekrar deneyin."
+    "tr": "Apple ile giriş yapılamadı. Lütfen tekrar deneyin.",
+    "de": "Die Anmeldung mit Apple hat nicht funktioniert. Bitte versuchen Sie es erneut."
   },
   "auth.apple.error.otherAppleID": {
     "en": "This email is already linked to a different Apple ID.",
-    "tr": "Bu e-posta adresi başka bir Apple Kimliği’ne bağlı."
+    "tr": "Bu e-posta adresi başka bir Apple Kimliği’ne bağlı.",
+    "de": "Diese E-Mail-Adresse ist bereits mit einem anderen Apple Account verknüpft."
   },
   "auth.apple.error.noEmail": {
     "en": "Apple didn’t share an email address. Please try again, or sign up with your email.",
-    "tr": "Apple bir e-posta adresi paylaşmadı. Lütfen tekrar deneyin ya da e-postanızla kaydolun."
+    "tr": "Apple bir e-posta adresi paylaşmadı. Lütfen tekrar deneyin ya da e-postanızla kaydolun.",
+    "de": "Apple hat keine E-Mail-Adresse übermittelt. Bitte versuchen Sie es erneut oder registrieren Sie sich mit Ihrer E-Mail-Adresse."
   },
   "auth.apple.continue": {
     "en": "Continue with Apple",
     "tr": "Apple ile Devam Et",
+    "de": "Mit Apple fortfahren",
     "comment": "Apple's approved Sign in with Apple title; keep Apple's exact wording and casing."
   },
   "paywall.benefit.catchUp": {
     "en": "Catch up on the days you missed",
-    "tr": "Kaçırdığınız günleri yakalayın"
+    "tr": "Kaçırdığınız günleri yakalayın",
+    "de": "Verpasste Tage nachholen"
   },
   "paywall.benefit.wallpaper": {
     "en": "Each day's painting as a wallpaper",
-    "tr": "Günün tablosu duvar kâğıdı olarak"
+    "tr": "Günün tablosu duvar kâğıdı olarak",
+    "de": "Das Gemälde des Tages als Hintergrundbild"
   },
   "wallpaper.button.accessibilityLabel": {
     "en": "Save as wallpaper",
-    "tr": "Duvar kâğıdı olarak kaydet"
+    "tr": "Duvar kâğıdı olarak kaydet",
+    "de": "Als Hintergrundbild sichern"
   },
   "wallpaper.title": {
     "en": "Wallpaper",
-    "tr": "Duvar kâğıdı"
+    "tr": "Duvar kâğıdı",
+    "de": "Hintergrundbild"
   },
   "wallpaper.hint": {
     "en": "Drag the painting to choose what fills your screen.",
-    "tr": "Ekranınızı dolduracak kısmı seçmek için tabloyu sürükleyin."
+    "tr": "Ekranınızı dolduracak kısmı seçmek için tabloyu sürükleyin.",
+    "de": "Ziehen Sie das Gemälde, um den Bildausschnitt zu wählen."
   },
   "wallpaper.preview.accessibilityLabel": {
     "en": "Wallpaper preview. Drag to move the painting.",
-    "tr": "Duvar kâğıdı önizlemesi. Tabloyu kaydırmak için sürükleyin."
+    "tr": "Duvar kâğıdı önizlemesi. Tabloyu kaydırmak için sürükleyin.",
+    "de": "Vorschau des Hintergrundbilds. Ziehen Sie, um das Gemälde zu verschieben."
   },
   "wallpaper.save": {
     "en": "Save to Photos",
-    "tr": "Fotoğraflar’a kaydet"
+    "tr": "Fotoğraflar’a kaydet",
+    "de": "In Fotos sichern"
   },
   "wallpaper.saved": {
     "en": "Saved",
-    "tr": "Kaydedildi"
+    "tr": "Kaydedildi",
+    "de": "Gesichert"
   },
   "wallpaper.saved.hint": {
     "en": "Set it in Settings › Wallpaper, or press and hold the Lock Screen.",
-    "tr": "Ayarlar › Duvar Kâğıdı’ndan ya da Kilit Ekranı’na basılı tutarak ayarlayabilirsiniz."
+    "tr": "Ayarlar › Duvar Kâğıdı’ndan ya da Kilit Ekranı’na basılı tutarak ayarlayabilirsiniz.",
+    "de": "Legen Sie es unter Einstellungen › Hintergrundbild fest oder halten Sie den Sperrbildschirm gedrückt."
   },
   "wallpaper.error.denied": {
     "en": "DailyClassical can’t add to Photos. Allow it in Settings › Privacy & Security › Photos.",
-    "tr": "DailyClassical Fotoğraflar’a ekleyemiyor. Ayarlar › Gizlilik ve Güvenlik › Fotoğraflar’dan izin verin."
+    "tr": "DailyClassical Fotoğraflar’a ekleyemiyor. Ayarlar › Gizlilik ve Güvenlik › Fotoğraflar’dan izin verin.",
+    "de": "DailyClassical kann nichts zu Fotos hinzufügen. Erlauben Sie es unter Einstellungen › Datenschutz & Sicherheit › Fotos."
   },
   "wallpaper.error.failed": {
     "en": "The wallpaper couldn’t be saved. Please try again.",
-    "tr": "Duvar kâğıdı kaydedilemedi. Lütfen tekrar deneyin."
+    "tr": "Duvar kâğıdı kaydedilemedi. Lütfen tekrar deneyin.",
+    "de": "Das Hintergrundbild konnte nicht gesichert werden. Bitte versuchen Sie es erneut."
   },
   "onboarding.skip": {
     "en": "Skip",
-    "tr": "Geç"
+    "tr": "Geç",
+    "de": "Überspringen"
   },
   "onboarding.idea.title": {
     "en": "One classical work a day.",
-    "tr": "Her gün bir klasik eser."
+    "tr": "Her gün bir klasik eser.",
+    "de": "Jeden Tag ein klassisches Werk."
   },
   "onboarding.idea.body": {
     "en": "A symphony, a concerto or a sonata, chosen for today, with a painting from the same world.",
-    "tr": "Bugün için seçilmiş bir senfoni, konçerto ya da sonat; aynı dünyadan bir tabloyla."
+    "tr": "Bugün için seçilmiş bir senfoni, konçerto ya da sonat; aynı dünyadan bir tabloyla.",
+    "de": "Eine Sinfonie, ein Konzert oder eine Sonate, für heute ausgewählt, mit einem Gemälde aus derselben Welt."
   },
   "onboarding.follow.title": {
     "en": "Press play, then follow along.",
-    "tr": "Çalmaya başlayın, sonra takip edin."
+    "tr": "Çalmaya başlayın, sonra takip edin.",
+    "de": "Starten Sie die Musik und lesen Sie mit."
   },
   "onboarding.follow.body": {
     "en": "The guide tells you what to listen for, minute by minute, timed to a great recording that opens in Spotify.",
-    "tr": "Rehber neyi dinlemeniz gerektiğini dakika dakika anlatır; Spotify’da açılan zamansız bir kayda göre zamanlanmıştır."
+    "tr": "Rehber neyi dinlemeniz gerektiğini dakika dakika anlatır; Spotify’da açılan zamansız bir kayda göre zamanlanmıştır.",
+    "de": "Der Hörführer sagt Ihnen Minute für Minute, worauf Sie hören können, abgestimmt auf eine großartige Aufnahme, die sich in Spotify öffnet."
   },
   "onboarding.follow.stop.hear": {
     "en": "Everything calms; a wide, singing melody on muted strings",
-    "tr": "Her şey sakinleşir; sürdinli yaylılarda geniş, şarkı gibi bir melodi"
+    "tr": "Her şey sakinleşir; sürdinli yaylılarda geniş, şarkı gibi bir melodi",
+    "de": "Alles beruhigt sich; eine weite, singende Melodie in den Streichern mit Dämpfer"
   },
   "onboarding.follow.stop.happening": {
     "en": "Theme 2. The signature tune of the symphony",
-    "tr": "2. tema. Senfoninin imza ezgisi"
+    "tr": "2. tema. Senfoninin imza ezgisi",
+    "de": "Thema 2. Die Erkennungsmelodie der Sinfonie"
   },
   "onboarding.listeners.title": {
     "en": "Written for listeners.",
-    "tr": "Dinleyiciler için yazıldı."
+    "tr": "Dinleyiciler için yazıldı.",
+    "de": "Für Hörerinnen und Hörer geschrieben."
   },
   "onboarding.listeners.body": {
     "en": "When a musical term comes up, tap it for a short, plain explanation.",
-    "tr": "Bir müzik terimi geçtiğinde dokunun, kısa ve sade bir açıklama açılsın."
+    "tr": "Bir müzik terimi geçtiğinde dokunun, kısa ve sade bir açıklama açılsın.",
+    "de": "Taucht ein Fachbegriff auf, tippen Sie darauf: Eine kurze, einfache Erklärung öffnet sich."
   },
   "onboarding.listeners.term": {
     "en": "Recapitulation",
-    "tr": "Yeniden serim"
+    "tr": "Yeniden serim",
+    "de": "Reprise"
   },
   "onboarding.listeners.definition": {
     "en": "The themes come back, this time in the home key.",
-    "tr": "Temalar geri gelir, bu kez ana tonda."
+    "tr": "Temalar geri gelir, bu kez ana tonda.",
+    "de": "Die Themen kehren zurück, diesmal in der Grundtonart."
   },
   "onboarding.trial.title": {
     "en": "The whole library, whenever you like.",
-    "tr": "Kütüphanenin tamamı, istediğiniz zaman."
+    "tr": "Kütüphanenin tamamı, istediğiniz zaman.",
+    "de": "Die ganze Bibliothek, wann immer Sie möchten."
   },
   "onboarding.trial.benefit.library": {
     "en": "The full library of past pieces",
-    "tr": "Geçmiş eserlerin tamamı"
+    "tr": "Geçmiş eserlerin tamamı",
+    "de": "Die ganze Bibliothek bisheriger Werke"
   },
   "onboarding.trial.benefit.search": {
     "en": "Search pieces, composers and terms",
-    "tr": "Eser, besteci ve terim arama"
+    "tr": "Eser, besteci ve terim arama",
+    "de": "Werke, Komponisten und Begriffe durchsuchen"
   },
   "onboarding.trial.continueToday": {
     "en": "Continue with today’s piece",
-    "tr": "Bugünün eseriyle devam et"
+    "tr": "Bugünün eseriyle devam et",
+    "de": "Weiter mit dem Werk des Tages"
   },
   "onboarding.caption.vernet": {
     "en": "Claude-Joseph Vernet, *A Shipwreck in Stormy Seas*, 1773. National Gallery, London.",
     "tr": "Claude-Joseph Vernet, *Fırtınalı Denizde Bir Gemi Kazası*, 1773. Ulusal Galeri, Londra.",
+    "de": "Claude-Joseph Vernet, *Schiffbruch auf stürmischer See*, 1773. National Gallery, London.",
     "comment": "Markdown italics for the title"
   },
   "onboarding.caption.levitan": {
     "en": "Isaac Levitan, *Above the Eternal Peace*, 1894. State Tretyakov Gallery, Moscow.",
     "tr": "Isaac Levitan, *Ebedî Huzurun Üzerinde*, 1894. Devlet Tretyakov Galerisi, Moskova.",
+    "de": "Isaac Levitan, *Über der ewigen Ruhe*, 1894. Staatliche Tretjakow-Galerie, Moskau.",
     "comment": "Markdown italics for the title"
   },
   "onboarding.caption.monk": {
     "en": "Caspar David Friedrich, *The Monk by the Sea*, 1808–10. Alte Nationalgalerie, Berlin.",
     "tr": "Caspar David Friedrich, *Deniz Kıyısındaki Keşiş*, 1808–10. Alte Nationalgalerie, Berlin.",
+    "de": "Caspar David Friedrich, *Der Mönch am Meer*, 1808–1810. Alte Nationalgalerie, Berlin.",
     "comment": "Markdown italics for the title"
   }
 }

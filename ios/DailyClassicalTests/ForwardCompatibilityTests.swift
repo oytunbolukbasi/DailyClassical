@@ -58,7 +58,7 @@ struct ForwardCompatibilityTests {
     }
 
     @Test func bundledGlossaryHasAShortForEveryTerm() throws {
-        for language in ["en", "tr"] {
+        for language in ["en", "tr", "de"] {
             let terms = try Fixtures.load([GlossaryTerm].self, "glossary", language)
             #expect(!terms.isEmpty)
             #expect(terms.allSatisfy { $0.short?.isEmpty == false })

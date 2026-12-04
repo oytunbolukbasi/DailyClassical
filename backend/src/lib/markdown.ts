@@ -1,6 +1,7 @@
 /**
  * The small markdown subset the legal pages use (backend/legal/*.md): "# " and "## " headings,
- * paragraphs, "- " lists, **bold** and [links](url). Text is HTML-escaped before inline marks are
+ * paragraphs (a line ending in two spaces breaks the line, as in an address), "- " lists, **bold** and
+ * [links](url). Text is HTML-escaped before inline marks are
  * applied, so the source can never inject markup.
  */
 const esc = (s: string) => s.replace(/&/g, "&amp;").replace(/</g, "&lt;").replace(/>/g, "&gt;").replace(/"/g, "&quot;");
@@ -15,10 +16,12 @@ export function renderMarkdown(source: string): string {
   const html: string[] = [];
   let list: string[] = [];
   let para: string[] = [];
+  let breaks: boolean[] = [];
   const flush = () => {
-    if (para.length) html.push(`<p>${inline(para.join(" "))}</p>`);
+    if (para.length) html.push(`<p>${para.map((l, i) => inline(l) + (i === para.length - 1 ? "" : breaks[i] ? "<br>" : " ")).join("")}</p>`);
     if (list.length) html.push(`<ul>${list.map((li) => `<li>${inline(li)}</li>`).join("")}</ul>`);
     para = [];
+    breaks = [];
     list = [];
   };
   for (const raw of source.replace(/\r\n/g, "\n").split("\n")) {
@@ -35,6 +38,7 @@ export function renderMarkdown(source: string): string {
     } else {
       if (list.length) flush();
       para.push(line);
+      breaks.push(raw.endsWith("  "));
     }
   }
   flush();

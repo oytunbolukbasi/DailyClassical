@@ -153,18 +153,25 @@ extension Piece {
     }
 
     /// The title as the moment text names it: a numbered work without its key and nickname
-    /// ("Symphony No. 6", "6. Senfoni"); any other title in full ("Piano Quintet in A major, “Trout”").
+    /// ("Symphony No. 6", "6. Senfoni", "Sinfonie Nr. 6"); any other title in full ("Piano Quintet in A major, “Trout”").
     var shortTitle: String {
-        let numbered = contentLocale == "tr"
-            ? title.range(of: #"\d+\. "#, options: .regularExpression) != nil
-            : title.contains("No. ")
+        let numbered = switch contentLocale {
+        case "tr": title.range(of: #"\d+\. "#, options: .regularExpression) != nil
+        case "de": title.contains("Nr. ")
+        default: title.contains("No. ")
+        }
         guard numbered else { return title }
         var t = title
-        if let nickname = t.range(of: #", “[^”]*”$"#, options: .regularExpression) { t.removeSubrange(nickname) }
+        let nicknamePattern = contentLocale == "de" ? #",? ?„[^“]*“$"# : #", “[^”]*”$"#
+        if let nickname = t.range(of: nicknamePattern, options: .regularExpression) { t.removeSubrange(nickname) }
         if let keyLabel {
             let keys = [keyLabel, keyLabel.components(separatedBy: " (").first ?? keyLabel]
             for key in keys {
-                let pattern = contentLocale == "tr" ? "\(key) " : " in \(key)"
+                let pattern = switch contentLocale {
+                case "tr": "\(key) "
+                case "de": " \(key)"
+                default: " in \(key)"
+                }
                 if let r = t.range(of: pattern) {
                     t.removeSubrange(r)
                     break

@@ -16,6 +16,12 @@
             "state": "translated",
             "value": "Her gün bir klasik eser ve çalarken okuyacağınız bir rehber. Her eser bir tabloyla eşleşir; rehberler müzisyenler için değil, dinleyiciler için yazılır."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jeden Tag ein klassisches Werk, mit einem Hörführer, den Sie lesen, während die Musik läuft. Zu jedem Werk gehört ein Gemälde, und jeder Hörführer ist für das Publikum geschrieben, nicht für Fachleute."
+          }
         }
       }
     },
@@ -32,6 +38,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tablolar"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gemälde"
           }
         }
       }
@@ -50,6 +62,12 @@
             "state": "translated",
             "value": "Kamu malı eserler; Wikimedia Commons ve müze koleksiyonlarından alınmıştır."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gemeinfreie Werke, wiedergegeben nach Wikimedia Commons und Museumssammlungen."
+          }
         }
       }
     },
@@ -66,6 +84,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kayıt bilgileri"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aufnahmedaten"
           }
         }
       }
@@ -84,6 +108,12 @@
             "state": "translated",
             "value": "Albümler ve bağlantılar Spotify’dan. Dinleme durağı zamanları her eserin referans kaydına göredir."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alben und Links von Spotify. Die Zeiten der Hörstationen folgen der Referenzaufnahme des jeweiligen Werks."
+          }
         }
       }
     },
@@ -100,6 +130,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Yazı karakteri"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schrift"
           }
         }
       }
@@ -118,8 +154,38 @@
             "state": "translated",
             "value": "TypeTogether’ın tasarladığı Literata, SIL Open Font License ile."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Literata von TypeTogether, unter der SIL Open Font License."
+          }
         }
       }
+    },
+    "about.imprint": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Legal notice"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Künye"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Impressum"
+          }
+        }
+      },
+      "comment": "About: link to the legal notice (Impressum, required in Germany)."
     },
     "about.privacy": {
       "extractionState": "manual",
@@ -134,6 +200,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Gizlilik Politikası"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Datenschutzerklärung"
           }
         }
       }
@@ -152,6 +224,12 @@
             "state": "translated",
             "value": "Künye"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nachweise"
+          }
         }
       }
     },
@@ -168,6 +246,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kullanım Koşulları"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nutzungsbedingungen"
           }
         }
       }
@@ -186,6 +270,12 @@
             "state": "translated",
             "value": "Sürüm"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Version"
+          }
         }
       }
     },
@@ -203,6 +293,12 @@
             "state": "translated",
             "value": "Web sitesi"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Website"
+          }
         }
       }
     },
@@ -219,6 +315,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Hesabınız şu anda %@ adresini kullanıyor. Yeni adrese bir kod göndereceğiz; kodu girene kadar hiçbir şey değişmez."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ihr Konto verwendet %@. Wir senden einen Code an die neue Adresse; erst wenn Sie ihn eingeben, ändert sich etwas."
           }
         }
       },
@@ -238,6 +340,12 @@
             "state": "translated",
             "value": "Kod gönder"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Code senden"
+          }
         }
       }
     },
@@ -254,6 +362,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Yeni adres"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neue E-Mail-Adresse"
           }
         }
       }
@@ -272,6 +386,12 @@
             "state": "translated",
             "value": "E-postayı değiştir"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E-Mail-Adresse ändern"
+          }
         }
       }
     },
@@ -288,6 +408,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Yeni e-postanızı doğrulayın"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neue E-Mail-Adresse bestätigen"
           }
         }
       }
@@ -306,6 +432,12 @@
             "state": "translated",
             "value": "Şifreyi değiştir"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Passwort ändern"
+          }
         }
       }
     },
@@ -322,6 +454,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Yeni bir şifre seçebilmeniz için %@ adresine bir bağlantı göndereceğiz."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wir senden einen Link an %@, damit Sie ein neues Passwort wählen können."
           }
         }
       },
@@ -341,6 +479,12 @@
             "state": "translated",
             "value": "Şifreyi değiştir"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Passwort ändern"
+          }
         }
       }
     },
@@ -357,6 +501,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Hesabı sil"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konto löschen"
           }
         }
       }
@@ -375,6 +525,12 @@
             "state": "translated",
             "value": "Vazgeç"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abbrechen"
+          }
         }
       }
     },
@@ -391,6 +547,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sil"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Löschen"
           }
         }
       }
@@ -409,6 +571,12 @@
             "state": "translated",
             "value": "Hesabınız ve favorileriniz kalıcı olarak silinecek. Bu işlem geri alınamaz."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ihr Konto und Ihre Favoriten werden dauerhaft gelöscht. Dies kann nicht rückgängig gemacht werden."
+          }
         }
       }
     },
@@ -425,6 +593,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Hesap silinsin mi?"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konto löschen?"
           }
         }
       }
@@ -443,6 +617,12 @@
             "state": "translated",
             "value": "Bir şeyler ters gitti. Lütfen tekrar deneyin."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Etwas ist schiefgelaufen. Bitte versuchen Sie es erneut."
+          }
         }
       }
     },
@@ -459,6 +639,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Çevrimdışısınız. Bağlantı geri geldiğinde tekrar deneyin."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sie sind offline. Versuchen Sie es erneut, sobald Sie wieder verbunden sind."
           }
         }
       }
@@ -477,6 +663,12 @@
             "state": "translated",
             "value": "Tamam"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "OK"
+          }
         }
       }
     },
@@ -493,6 +685,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Hesap silinemedi"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konto nicht gelöscht"
           }
         }
       }
@@ -511,6 +709,12 @@
             "state": "translated",
             "value": "Hesabınızı ve favorilerinizi kalıcı olarak siler. Premium satın alımlarınız Apple Kimliğinize bağlıdır ve etkilenmez."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Löscht Ihr Konto und Ihre Favoriten dauerhaft. Premium-Käufe sind an Ihren Apple Account gebunden und bleiben davon unberührt."
+          }
         }
       }
     },
@@ -527,6 +731,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "E-posta"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E-Mail"
           }
         }
       }
@@ -545,6 +755,12 @@
             "state": "translated",
             "value": "Apple ile giriş yaptığınız için e-postanız Apple hesabınızdan gelir."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sie melden sich mit Apple an, daher stammt Ihre E-Mail-Adresse aus Ihrem Apple Account."
+          }
         }
       }
     },
@@ -561,6 +777,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Çıkış yap"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abmelden"
           }
         }
       }
@@ -579,6 +801,12 @@
             "state": "translated",
             "value": "İstediğiniz zaman yeniden giriş yapabilirsiniz. Favorileriniz hesabınızda kalır."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sie können sich jederzeit wieder anmelden. Ihre Favoriten bleiben in Ihrem Konto."
+          }
         }
       }
     },
@@ -596,8 +824,254 @@
             "state": "translated",
             "value": "Hesap"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konto"
+          }
         }
       }
+    },
+    "adConsent.allow": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Allow"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "İzin ver"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erlauben"
+          }
+        }
+      },
+      "comment": "Ad-measurement consent: yes button (same weight as the no button)."
+    },
+    "adConsent.body": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "With your permission, the app shares a few anonymous steps with the platforms we advertise on, so we can see which ads work."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "İzin verirseniz uygulama, hangi reklamımızın işe yaradığını görmemiz için reklam verdiğimiz platformlara birkaç anonim adım bildirir."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mit Ihrer Erlaubnis meldet die App den Plattformen, auf denen wir werben, einige anonyme Schritte, damit wir sehen, welche Werbung wirkt."
+          }
+        }
+      },
+      "comment": "Ad-measurement consent: body. The steps and 'no advertising ID' are drawn in the card below. Platforms are named in the privacy policy, not here."
+    },
+    "adConsent.deny": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Don’t allow"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "İzin verme"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nicht erlauben"
+          }
+        }
+      },
+      "comment": "Ad-measurement consent: no button (same weight as the yes button)."
+    },
+    "adConsent.footnote": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Change it any time in Settings › Privacy. Our partners are listed in the [Privacy Policy](https://api.dailyclassical.co/privacy?locale=en)."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ayarlar › Gizlilik’ten her an değiştirebilirsiniz. Ortaklarımız [Gizlilik Politikası](https://api.dailyclassical.co/privacy?locale=tr)’nda listelenir."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jederzeit änderbar unter Einstellungen › Datenschutz. Unsere Partner nennt die [Datenschutzerklärung](https://api.dailyclassical.co/privacy?locale=de)."
+          }
+        }
+      },
+      "comment": "Ad-measurement consent: small print under the buttons, with a link to the privacy policy."
+    },
+    "adConsent.notShared": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "No advertising ID, no tracking"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reklam kimliği yok, izleme yok"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Werbe-ID, kein Tracking"
+          }
+        }
+      },
+      "comment": "Ad-measurement consent card: bottom line, what is never shared."
+    },
+    "adConsent.step.firstRead": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "First read"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "İlk okuma"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erstes Werk"
+          }
+        }
+      },
+      "comment": "Ad-measurement consent card: step 2 shared (first piece opened)."
+    },
+    "adConsent.step.install": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Install"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Yükleme"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Installation"
+          }
+        }
+      },
+      "comment": "Ad-measurement consent card: step 1 shared."
+    },
+    "adConsent.step.purchase": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Purchase"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Satın alma"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kauf"
+          }
+        }
+      },
+      "comment": "Ad-measurement consent card: step 4 shared."
+    },
+    "adConsent.step.trial": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Trial"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Deneme"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Probeabo"
+          }
+        }
+      },
+      "comment": "Ad-measurement consent card: step 3 shared (free trial started)."
+    },
+    "adConsent.title": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "May we measure our ads?"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reklamlarımızı ölçmemize izin verir misiniz?"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dürfen wir unsere Werbung messen?"
+          }
+        }
+      },
+      "comment": "Ad-measurement consent (EU/EEA, UK, CH storefronts): onboarding step and one-time sheet. Title."
     },
     "artwork.publicDomain": {
       "extractionState": "manual",
@@ -612,6 +1086,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kamu malı"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gemeinfrei"
           }
         }
       }
@@ -629,6 +1109,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Apple ile Devam Et"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mit Apple fortfahren"
           }
         }
       },
@@ -648,6 +1134,12 @@
             "state": "translated",
             "value": "Apple ile giriş yapılamadı. Lütfen tekrar deneyin."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Anmeldung mit Apple hat nicht funktioniert. Bitte versuchen Sie es erneut."
+          }
         }
       }
     },
@@ -664,6 +1156,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Apple bir e-posta adresi paylaşmadı. Lütfen tekrar deneyin ya da e-postanızla kaydolun."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Apple hat keine E-Mail-Adresse übermittelt. Bitte versuchen Sie es erneut oder registrieren Sie sich mit Ihrer E-Mail-Adresse."
           }
         }
       }
@@ -682,6 +1180,12 @@
             "state": "translated",
             "value": "Bu e-posta adresi başka bir Apple Kimliği’ne bağlı."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diese E-Mail-Adresse ist bereits mit einem anderen Apple Account verknüpft."
+          }
         }
       }
     },
@@ -698,6 +1202,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sıfırlama bağlantısı %@ adresine gönderildi. Bağlantı 30 dakika geçerlidir."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ein Link zum Zurücksetzen ist an %@ unterwegs. Er ist 30 Minuten gültig."
           }
         }
       },
@@ -717,6 +1227,12 @@
             "state": "translated",
             "value": "Gelmedi mi? İstenmeyen klasörüne bakın ya da yeniden gönderin."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nichts angekommen? Sehen Sie im Spam-Ordner nach oder senden Sie den Link erneut."
+          }
         }
       }
     },
@@ -733,6 +1249,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Mail’i aç"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mail öffnen"
           }
         }
       }
@@ -751,6 +1273,12 @@
             "state": "translated",
             "value": "Yeniden gönder"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erneut senden"
+          }
         }
       }
     },
@@ -767,6 +1295,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Yeniden gönder (%lld sn)"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In %lld s erneut senden"
           }
         }
       },
@@ -786,6 +1320,12 @@
             "state": "translated",
             "value": "E-postanızı kontrol edin"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Prüfen Sie Ihre E-Mails"
+          }
         }
       }
     },
@@ -802,6 +1342,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Hesap oluştur"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konto erstellen"
           }
         }
       }
@@ -820,6 +1366,12 @@
             "state": "translated",
             "value": "Bir e-posta, bir şifre. Bülten yok."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eine E-Mail-Adresse, ein Passwort. Kein Newsletter."
+          }
         }
       }
     },
@@ -836,6 +1388,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Hesap oluştur"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konto erstellen"
           }
         }
       }
@@ -854,6 +1412,12 @@
             "state": "translated",
             "value": "Hesap oluştur"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konto erstellen"
+          }
         }
       }
     },
@@ -870,6 +1434,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kodun süresi doldu. Yeni bir kod isteyin."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dieser Code ist abgelaufen. Fordern Sie einen neuen an."
           }
         }
       }
@@ -888,6 +1458,12 @@
             "state": "translated",
             "value": "Çok fazla deneme yapıldı. Yeni bir kod isteyin."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zu viele Versuche. Fordern Sie einen neuen Code an."
+          }
         }
       }
     },
@@ -904,6 +1480,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bu e-postayla açılmış bir hesap zaten var."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Es gibt bereits ein Konto mit dieser E-Mail-Adresse."
           }
         }
       }
@@ -922,6 +1504,12 @@
             "state": "translated",
             "value": "Kod eşleşmedi. Tekrar deneyin."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Code stimmt nicht. Versuchen Sie es erneut."
+          }
         }
       }
     },
@@ -938,6 +1526,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Geçerli bir e-posta adresi girin."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geben Sie eine gültige E-Mail-Adresse ein."
           }
         }
       }
@@ -956,6 +1550,12 @@
             "state": "translated",
             "value": "Çevrimdışısınız. Bağlantınızı kontrol edip tekrar deneyin."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sie sind offline. Prüfen Sie Ihre Verbindung und versuchen Sie es erneut."
+          }
         }
       }
     },
@@ -972,6 +1572,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "En az 8 karakter kullanın."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verwenden Sie mindestens 8 Zeichen."
           }
         }
       }
@@ -990,6 +1596,12 @@
             "state": "translated",
             "value": "Bu zaten hesabınızın e-postası."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das ist bereits die E-Mail-Adresse Ihres Kontos."
+          }
         }
       }
     },
@@ -1006,6 +1618,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Çok fazla deneme yapıldı. Lütfen biraz bekleyip tekrar deneyin."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zu viele Versuche. Bitte warten Sie einen Moment und versuchen Sie es erneut."
           }
         }
       }
@@ -1024,6 +1642,12 @@
             "state": "translated",
             "value": "E-posta ya da şifre hatalı."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E-Mail-Adresse oder Passwort ist falsch."
+          }
         }
       }
     },
@@ -1040,6 +1664,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Şifre doğru değil."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Passwort ist nicht richtig."
           }
         }
       }
@@ -1058,6 +1688,12 @@
             "state": "translated",
             "value": "E-posta"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E-Mail"
+          }
         }
       }
     },
@@ -1074,6 +1710,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Şifre"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Passwort"
           }
         }
       }
@@ -1092,6 +1734,12 @@
             "state": "translated",
             "value": "Şifrenizi mi unuttunuz?"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Passwort vergessen?"
+          }
         }
       }
     },
@@ -1108,6 +1756,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Hesabınız var mı? %@"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sie haben schon ein Konto? %@"
           }
         }
       },
@@ -1127,6 +1781,12 @@
             "state": "translated",
             "value": "Devam ederek [Kullanım Koşulları](https://api.dailyclassical.co/terms?locale=tr) ve [Gizlilik Politikası](https://api.dailyclassical.co/privacy?locale=tr) metinlerini kabul etmiş olursunuz."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wenn Sie fortfahren, stimmen Sie den [Nutzungsbedingungen](https://api.dailyclassical.co/terms?locale=de) zu und nehmen die [Datenschutzerklärung](https://api.dailyclassical.co/privacy?locale=de) zur Kenntnis."
+          }
         }
       },
       "comment": "Markdown links; keep the URLs"
@@ -1144,6 +1804,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "İlk kez mi geldiniz? %@"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neu hier? %@"
           }
         }
       },
@@ -1163,6 +1829,12 @@
             "state": "translated",
             "value": "ya da"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "oder"
+          }
         }
       }
     },
@@ -1179,6 +1851,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Şifreyi gizle"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Passwort ausblenden"
           }
         }
       }
@@ -1197,6 +1875,12 @@
             "state": "translated",
             "value": "En az 8 karakter."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mindestens 8 Zeichen."
+          }
         }
       }
     },
@@ -1213,6 +1897,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Şifreyi göster"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Passwort einblenden"
           }
         }
       }
@@ -1231,6 +1921,12 @@
             "state": "translated",
             "value": "Girişe dön"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zurück zur Anmeldung"
+          }
         }
       }
     },
@@ -1247,6 +1943,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sıfırlama bağlantısı gönder"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Link senden"
           }
         }
       }
@@ -1265,6 +1967,12 @@
             "state": "translated",
             "value": "Yeni bir şifre seçmeniz için size e-postayla bir bağlantı göndereceğiz."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wir senden Ihnen per E-Mail einen Link, mit dem Sie ein neues Passwort wählen können."
+          }
         }
       }
     },
@@ -1281,6 +1989,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Şifreyi sıfırla"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Passwort zurücksetzen"
           }
         }
       }
@@ -1299,6 +2013,12 @@
             "state": "translated",
             "value": "Giriş yap"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anmelden"
+          }
         }
       }
     },
@@ -1315,6 +2035,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tekrar hoş geldiniz."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Willkommen zurück."
           }
         }
       }
@@ -1333,6 +2059,12 @@
             "state": "translated",
             "value": "Giriş yap"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anmelden"
+          }
         }
       }
     },
@@ -1349,6 +2081,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Giriş yap"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anmelden"
           }
         }
       }
@@ -1367,6 +2105,12 @@
             "state": "translated",
             "value": "Başka bir e-posta kullan"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Andere E-Mail-Adresse verwenden"
+          }
         }
       }
     },
@@ -1383,6 +2127,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Doğrula"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bestätigen"
           }
         }
       }
@@ -1401,6 +2151,12 @@
             "state": "translated",
             "value": "6 haneli kod"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "6-stelliger Code"
+          }
         }
       }
     },
@@ -1417,6 +2173,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kod 10 dakika geçerlidir. Gelmediyse spam klasörünüze bakın."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Code ist 10 Minuten gültig. Nichts angekommen? Sehen Sie im Spam-Ordner nach."
           }
         }
       }
@@ -1435,6 +2197,12 @@
             "state": "translated",
             "value": "Yeni kod gönder"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neuen Code senden"
+          }
         }
       }
     },
@@ -1451,6 +2219,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "%lld sn sonra yeni kod"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Neuen Code in %lld s senden"
           }
         }
       }
@@ -1469,6 +2243,12 @@
             "state": "translated",
             "value": "%@ adresine 6 haneli bir kod gönderdik."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wir haben einen 6-stelligen Code an %@ gesendet."
+          }
         }
       }
     },
@@ -1485,6 +2265,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "E-postanızı doğrulayın"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "E-Mail-Adresse bestätigen"
           }
         }
       }
@@ -1503,6 +2289,12 @@
             "state": "translated",
             "value": "Bugün bütün %@ eserleri açık"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heute sind alle Werke von %@ frei zugänglich"
+          }
         }
       }
     },
@@ -1520,6 +2312,12 @@
             "state": "translated",
             "value": "Doğum günü armağanı: bugün bütün %@ eserleri açık."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ein Geburtstagsgeschenk: Heute sind alle Werke von %@ frei zugänglich."
+          }
         }
       }
     },
@@ -1536,6 +2334,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Doğum günü armağanı: bugün bütün %@ eserleri açık."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ein Geburtstagsgeschenk: Heute sind alle Werke von %@ frei zugänglich."
           }
         }
       },
@@ -1555,6 +2359,12 @@
             "state": "translated",
             "value": "%@ doğum günü bitti; o eserler yeniden kilitlendi."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ Geburtstag ist vorbei, die Werke sind wieder gesperrt."
+          }
         }
       }
     },
@@ -1571,6 +2381,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "%1$@ doğum günü: bugün bütün %2$@ eserleri açık."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ Geburtstag: Heute sind alle Werke von %2$@ frei zugänglich."
           }
         }
       }
@@ -1589,6 +2405,12 @@
             "state": "translated",
             "value": "Premium ile açık kalırlar"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mit Premium bleiben sie freigeschaltet"
+          }
         }
       }
     },
@@ -1606,6 +2428,12 @@
             "state": "translated",
             "value": "Göster"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anzeigen"
+          }
         }
       }
     },
@@ -1622,6 +2450,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "%1$@ doğum günü · %2$lld yıl"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ Geburtstag · %2$lld Jahre"
           }
         }
       },
@@ -1641,6 +2475,12 @@
             "state": "translated",
             "value": "%@ · doğum günleri"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · Geburtstage"
+          }
         }
       },
       "comment": "Today, two or three composers share the day: a list of short names (“Brahms and Tchaikovsky”)."
@@ -1658,6 +2498,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bugün ayrıca %@ doğdu."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ebenfalls heute geboren: %@."
           }
         }
       },
@@ -1677,6 +2523,12 @@
             "state": "translated",
             "value": "Bugün bütün %@ eserleri açık."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heute sind alle Werke von %@ frei zugänglich."
+          }
         }
       }
     },
@@ -1693,6 +2545,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bugün bütün %1$@ eserleri açık. Bugünün eseri: %2$@, %3$@."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heute sind alle Werke von %1$@ frei zugänglich. Das Werk des Tages: %2$@, %3$@."
           }
         }
       }
@@ -1711,6 +2569,12 @@
             "state": "translated",
             "value": "Bugünün eseri: %2$@, %3$@. %1$@ Kitaplık’ta."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Werk des Tages: %2$@, %3$@. %1$@ finden Sie in der Bibliothek."
+          }
         }
       }
     },
@@ -1727,6 +2591,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bugünün eseri %1$@; bugün bütün %2$@ eserleri açık."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Werk des Tages ist %1$@, und heute sind alle Werke von %2$@ frei zugänglich."
           }
         }
       }
@@ -1745,6 +2615,12 @@
             "state": "translated",
             "value": "Bugünün eseri: %@."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Werk des Tages ist %@."
+          }
         }
       }
     },
@@ -1761,6 +2637,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "%1$@ %2$lld yaşında"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%2$lld Jahre %1$@"
           }
         }
       }
@@ -1779,6 +2661,12 @@
             "state": "translated",
             "value": "Bugün açık"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heute freigeschaltet"
+          }
         }
       }
     },
@@ -1795,6 +2683,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bugün doğdu · %lld yıl önce"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heute vor %lld Jahren geboren"
           }
         }
       }
@@ -1813,6 +2707,12 @@
             "state": "translated",
             "value": "Bugün vaftiz edildi · %lld yıl önce"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heute vor %lld Jahren getauft"
+          }
         }
       }
     },
@@ -1829,6 +2729,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "%2$@ eserleri"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Werke von %1$@"
           }
         }
       },
@@ -1848,6 +2754,12 @@
             "state": "translated",
             "value": "%@ imzası"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Unterschrift von %@"
+          }
         }
       },
       "comment": "%@: EN short name, TR genitive is not needed (“Mozart imzası”)."
@@ -1866,6 +2778,12 @@
             "state": "translated",
             "value": "Bugün"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heute"
+          }
         }
       }
     },
@@ -1882,6 +2800,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Her biri o bestecinin doğum günü sayfasını açar."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jeder Name öffnet die jeweilige Geburtstagsseite."
           }
         }
       }
@@ -1900,6 +2824,12 @@
             "state": "translated",
             "value": "Bugün doğdular"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heute geboren"
+          }
         }
       }
     },
@@ -1916,6 +2846,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Besteciler"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Komponisten"
           }
         }
       }
@@ -1934,6 +2870,12 @@
             "state": "translated",
             "value": "Tallis’ten Barber’a"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Von Tallis bis Barber"
+          }
         }
       }
     },
@@ -1941,18 +2883,28 @@
       "extractionState": "manual",
       "localizations": {
         "en": {
-          "variations": {
-            "plural": {
-              "one": {
-                "stringUnit": {
-                  "state": "translated",
-                  "value": "%lld piece"
-                }
-              },
-              "other": {
-                "stringUnit": {
-                  "state": "translated",
-                  "value": "%lld pieces"
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$#@pieces@"
+          },
+          "substitutions": {
+            "pieces": {
+              "argNum": 1,
+              "formatSpecifier": "lld",
+              "variations": {
+                "plural": {
+                  "one": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg piece"
+                    }
+                  },
+                  "other": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg pieces"
+                    }
+                  }
                 }
               }
             }
@@ -1961,7 +2913,35 @@
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld eser"
+            "value": "%1$lld eser"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$#@pieces@"
+          },
+          "substitutions": {
+            "pieces": {
+              "argNum": 1,
+              "formatSpecifier": "lld",
+              "variations": {
+                "plural": {
+                  "one": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg Werk"
+                    }
+                  },
+                  "other": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg Werke"
+                    }
+                  }
+                }
+              }
+            }
           }
         }
       }
@@ -1980,6 +2960,12 @@
             "state": "translated",
             "value": "Bu dönemden henüz eser yok. Her gün bir eser ekliyoruz."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aus dieser Epoche gibt es noch keine Werke. Wir ergänzen jeden Tag eines."
+          }
         }
       }
     },
@@ -1996,6 +2982,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Dönemler"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Epochen"
           }
         }
       }
@@ -2014,6 +3006,12 @@
             "state": "translated",
             "value": "Rönesans’tan 20. yüzyıla"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Von der Renaissance bis ins 20. Jahrhundert"
+          }
         }
       }
     },
@@ -2021,18 +3019,28 @@
       "extractionState": "manual",
       "localizations": {
         "en": {
-          "variations": {
-            "plural": {
-              "one": {
-                "stringUnit": {
-                  "state": "translated",
-                  "value": "%lld piece · by year written"
-                }
-              },
-              "other": {
-                "stringUnit": {
-                  "state": "translated",
-                  "value": "%lld pieces · by year written"
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$#@pieces@"
+          },
+          "substitutions": {
+            "pieces": {
+              "argNum": 1,
+              "formatSpecifier": "lld",
+              "variations": {
+                "plural": {
+                  "one": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg piece · by year written"
+                    }
+                  },
+                  "other": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg pieces · by year written"
+                    }
+                  }
                 }
               }
             }
@@ -2041,7 +3049,35 @@
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "%lld eser · yazılış yılına göre"
+            "value": "%1$lld eser · yazılış yılına göre"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$#@pieces@"
+          },
+          "substitutions": {
+            "pieces": {
+              "argNum": 1,
+              "formatSpecifier": "lld",
+              "variations": {
+                "plural": {
+                  "one": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg Werk · nach Entstehungsjahr"
+                    }
+                  },
+                  "other": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg Werke · nach Entstehungsjahr"
+                    }
+                  }
+                }
+              }
+            }
           }
         }
       }
@@ -2060,6 +3096,12 @@
             "state": "translated",
             "value": "Türler"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gattungen"
+          }
         }
       }
     },
@@ -2076,6 +3118,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Her gün bir eser ekliyoruz. Diğer türler ilk eserleriyle burada görünecek."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wir ergänzen jeden Tag ein Werk. Weitere Gattungen erscheinen hier mit ihrem ersten Werk."
           }
         }
       }
@@ -2094,6 +3142,12 @@
             "state": "translated",
             "value": "Senfoniler, konçertolar, oda müziği"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sinfonien, Konzerte, Kammermusik"
+          }
         }
       }
     },
@@ -2111,6 +3165,12 @@
             "state": "translated",
             "value": "Kitaplık’ta göster"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In der Bibliothek zeigen"
+          }
         }
       }
     },
@@ -2124,6 +3184,12 @@
           }
         },
         "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "A–Z"
+          }
+        },
+        "de": {
           "stringUnit": {
             "state": "translated",
             "value": "A–Z"
@@ -2145,6 +3211,12 @@
             "state": "translated",
             "value": "Döneme göre"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nach Epoche"
+          }
         }
       }
     },
@@ -2161,6 +3233,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Keşfet"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entdecken"
           }
         }
       }
@@ -2179,6 +3257,12 @@
             "state": "translated",
             "value": "Kapat"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schließen"
+          }
         }
       }
     },
@@ -2195,6 +3279,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Besteci ayrıntılarını açar"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Öffnet die Seite zu Leben und Werk"
           }
         }
       }
@@ -2213,6 +3303,12 @@
             "state": "translated",
             "value": "Tanımı açar"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Öffnet die Erklärung"
+          }
         }
       }
     },
@@ -2230,6 +3326,12 @@
             "state": "translated",
             "value": "Sözlük terimleri içerir. Bir tanımı açmak için Bağlantılar rotorunu kullanın."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Enthält Glossarbegriffe. Verwenden Sie den Rotor „Links“, um eine Erklärung zu öffnen."
+          }
         }
       }
     },
@@ -2243,6 +3345,12 @@
           }
         },
         "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Premium"
+          }
+        },
+        "de": {
           "stringUnit": {
             "state": "translated",
             "value": "Premium"
@@ -2264,6 +3372,12 @@
             "state": "translated",
             "value": "En bilinen eserleri"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bekannt für"
+          }
         }
       },
       "comment": "Composer sheet facts card label (shown uppercase)."
@@ -2281,6 +3395,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Doğum"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Geboren"
           }
         }
       },
@@ -2300,6 +3420,12 @@
             "state": "translated",
             "value": "Ölüm"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gestorben"
+          }
         }
       },
       "comment": "Composer sheet facts card label (shown uppercase)."
@@ -2318,6 +3444,12 @@
             "state": "translated",
             "value": "Senfoniler"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sinfonien"
+          }
         }
       },
       "comment": "Composer sheet facts card label (shown uppercase)."
@@ -2332,6 +3464,12 @@
           }
         },
         "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ – %2$@"
+          }
+        },
+        "de": {
           "stringUnit": {
             "state": "translated",
             "value": "%1$@ – %2$@"
@@ -2353,6 +3491,12 @@
             "state": "translated",
             "value": "Bu bestecinin başka eserleri yayımlandıkça burada görünecek."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Weitere Werke erscheinen hier, sobald sie veröffentlicht sind."
+          }
         }
       }
     },
@@ -2370,6 +3514,12 @@
             "state": "translated",
             "value": "Bugün"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heute"
+          }
         }
       }
     },
@@ -2386,6 +3536,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@ portresi"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Porträt von %@"
           }
         }
       },
@@ -2405,6 +3561,12 @@
             "state": "translated",
             "value": "DailyClassical’da"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In DailyClassical"
+          }
         }
       }
     },
@@ -2421,6 +3583,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Barok dönem"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Barock"
           }
         }
       }
@@ -2439,6 +3607,12 @@
             "state": "translated",
             "value": "Klasik dönem"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klassik"
+          }
         }
       }
     },
@@ -2455,6 +3629,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "y. 1600–1750"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ca. 1600–1750"
           }
         }
       }
@@ -2473,6 +3653,12 @@
             "state": "translated",
             "value": "y. 1750–1820"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ca. 1750–1820"
+          }
         }
       }
     },
@@ -2489,6 +3675,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "y. 1850–1910"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ca. 1850–1910"
           }
         }
       }
@@ -2507,6 +3699,12 @@
             "state": "translated",
             "value": "1900’den sonra"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ab 1900"
+          }
         }
       }
     },
@@ -2520,6 +3718,12 @@
           }
         },
         "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
+          }
+        },
+        "de": {
           "stringUnit": {
             "state": "translated",
             "value": ""
@@ -2541,6 +3745,12 @@
             "state": "translated",
             "value": "y. 1400–1600"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ca. 1400–1600"
+          }
         }
       }
     },
@@ -2557,6 +3767,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "y. 1820–1900"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "ca. 1820–1900"
           }
         }
       }
@@ -2575,6 +3791,12 @@
             "state": "translated",
             "value": "Geç Romantik dönem"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Spätromantik"
+          }
         }
       }
     },
@@ -2591,6 +3813,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kesintisiz bir basın üzerinde süslü ezgiler. Konçertonun, süitin ve fügün çağı."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verzierte Melodien über einem stetigen Bass. Das Zeitalter von Konzert, Suite und Fuge."
           }
         }
       }
@@ -2609,6 +3837,12 @@
             "state": "translated",
             "value": "Açıklık, denge ve akılda kalan temalar. Senfoni, yaylı dörtlü ve piyano sonatı kalıcı biçimini alır."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klarheit, Ausgewogenheit und Themen zum Mitsingen. Sinfonie, Streichquartett und Klaviersonate finden ihre bleibende Gestalt."
+          }
         }
       }
     },
@@ -2625,6 +3859,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Daha büyük orkestralar, daha uzun eserler, ulusal üsluplar ve yeni ses renkleri."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Größere Orchester, längere Werke, nationale Stile und neue Klangfarben."
           }
         }
       }
@@ -2643,6 +3883,12 @@
             "state": "translated",
             "value": "Tek bir üslup yok. Yeni ritimler ve armoniler; halk müziği ve caz konser salonuna girer."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kein einheitlicher Stil. Neue Rhythmen und Harmonien; Volksmusik und Jazz ziehen in den Konzertsaal ein."
+          }
         }
       }
     },
@@ -2656,6 +3902,12 @@
           }
         },
         "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": ""
+          }
+        },
+        "de": {
           "stringUnit": {
             "state": "translated",
             "value": ""
@@ -2677,6 +3929,12 @@
             "state": "translated",
             "value": "Birbirinden bağımsız seslerin örüldüğü vokal müzik; önemli bir kısmı kilise için yazıldı."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Musik für Singstimmen, aus vielen eigenständigen Linien gewoben, vieles davon für die Kirche."
+          }
         }
       }
     },
@@ -2693,6 +3951,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Önce duygu gelir. Müzik hikâye anlatır, manzara çizer, daha kişisel bir dile bürünür."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Gefühl steht an erster Stelle. Musik erzählt Geschichten, malt Landschaften und wird persönlicher."
           }
         }
       }
@@ -2711,6 +3975,12 @@
             "state": "translated",
             "value": "20. yüzyıl"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "20. Jahrhundert"
+          }
         }
       }
     },
@@ -2727,6 +3997,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Diğer"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sonstige"
           }
         }
       }
@@ -2745,6 +4021,12 @@
             "state": "translated",
             "value": "Rönesans"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Renaissance"
+          }
         }
       }
     },
@@ -2761,6 +4043,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Romantik dönem"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Romantik"
           }
         }
       }
@@ -2779,6 +4067,12 @@
             "state": "translated",
             "value": "Bir eseri burada saklamak için kalbe dokunun."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tippen Sie bei einem Werk auf das Herz, um es hier zu behalten."
+          }
         }
       }
     },
@@ -2795,6 +4089,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bir eseri burada saklamak için kalbe dokunun. Giriş yaptığınızda favorileriniz tüm cihazlarınızda sizinle olur."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tippen Sie bei einem Werk auf das Herz, um es hier zu behalten. Wenn Sie sich anmelden, sind Ihre Favoriten auf all Ihren Geräten da."
           }
         }
       }
@@ -2813,6 +4113,12 @@
             "state": "translated",
             "value": "Giriş yap ya da hesap oluştur"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anmelden oder Konto erstellen"
+          }
         }
       }
     },
@@ -2829,6 +4135,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Henüz kaydettiğiniz bir eser yok"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noch nichts gespeichert"
           }
         }
       }
@@ -2847,6 +4159,12 @@
             "state": "translated",
             "value": "Kaldırmak için sola kaydırın. Favoriler ücretsizdir; kilitli eserler Premium’a kadar kilitli kalır."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zum Entfernen nach links wischen. Favoriten sind kostenlos; gesperrte Werke bleiben ohne Premium gesperrt."
+          }
         }
       }
     },
@@ -2863,6 +4181,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Favorileriniz Kitaplık’ta durur ve sizi her cihazda takip eder. Tek gereken bir e-posta adresi."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Favoriten liegen in Ihrer Bibliothek und begleiten Sie auf jedes Gerät. Dafür brauchen Sie nur eine E-Mail-Adresse."
           }
         }
       }
@@ -2881,6 +4205,12 @@
             "state": "translated",
             "value": "Hesap oluştur"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konto erstellen"
+          }
         }
       }
     },
@@ -2897,6 +4227,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Şimdi değil"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nicht jetzt"
           }
         }
       }
@@ -2915,6 +4251,12 @@
             "state": "translated",
             "value": "Giriş yap"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anmelden"
+          }
         }
       }
     },
@@ -2931,6 +4273,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sevdiğiniz eserleri saklayın"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Behalten Sie Ihre Lieblingswerke"
           }
         }
       }
@@ -2949,6 +4297,12 @@
             "state": "translated",
             "value": "Kaldır"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Entfernen"
+          }
         }
       }
     },
@@ -2965,6 +4319,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@ tarihinde kaydedildi"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gespeichert am %@"
           }
         }
       },
@@ -2984,6 +4344,12 @@
             "state": "translated",
             "value": "Bugün kaydedildi"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heute gespeichert"
+          }
         }
       }
     },
@@ -3000,6 +4366,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Favorilerden çıkarıldı"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aus Favoriten entfernt"
           }
         }
       }
@@ -3018,6 +4390,12 @@
             "state": "translated",
             "value": "Favorilere kaydedildi"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zu Favoriten hinzugefügt"
+          }
         }
       }
     },
@@ -3034,6 +4412,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Viyolonsel konçertoları"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Cellokonzerte"
           }
         }
       }
@@ -3052,6 +4436,12 @@
             "state": "translated",
             "value": "Oda müziği"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kammermusik"
+          }
         }
       }
     },
@@ -3068,6 +4458,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Koro eserleri"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Chorwerke"
           }
         }
       }
@@ -3086,6 +4482,12 @@
             "state": "translated",
             "value": "Diğer konçertolar"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Weitere Konzerte"
+          }
         }
       }
     },
@@ -3102,6 +4504,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Orkestra eserleri"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Orchesterwerke"
           }
         }
       }
@@ -3120,6 +4528,12 @@
             "state": "translated",
             "value": "Diğer eserler"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Weitere Werke"
+          }
         }
       }
     },
@@ -3136,6 +4550,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Piyano konçertoları"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klavierkonzerte"
           }
         }
       }
@@ -3154,6 +4574,12 @@
             "state": "translated",
             "value": "Piyano sonatları"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Klaviersonaten"
+          }
         }
       }
     },
@@ -3170,6 +4596,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Diğer sonatlar"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Weitere Sonaten"
           }
         }
       }
@@ -3188,6 +4620,12 @@
             "state": "translated",
             "value": "Yaylı dörtlüler"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Streichquartette"
+          }
         }
       }
     },
@@ -3204,6 +4642,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Senfoniler"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sinfonien"
           }
         }
       }
@@ -3222,6 +4666,12 @@
             "state": "translated",
             "value": "Keman konçertoları"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Violinkonzerte"
+          }
         }
       }
     },
@@ -3238,6 +4688,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Alfabetik dizin"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alphabetischer Index"
           }
         }
       }
@@ -3256,6 +4712,12 @@
             "state": "translated",
             "value": "Eserlerde geçen her terim, dinleyiciler için açıklanıyor. Tamamını okumak için birine dokunun."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle Begriffe aus den Werken, verständlich erklärt. Tippen Sie auf einen Begriff, um die ganze Erklärung zu lesen."
+          }
         }
       }
     },
@@ -3272,6 +4734,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Daha kısa bir kelime ya da “koda” gibi bir terim deneyin."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Versuchen Sie ein kürzeres Wort oder einen Begriff wie „Coda“."
           }
         }
       }
@@ -3290,6 +4758,12 @@
             "state": "translated",
             "value": "Terim ara"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Begriffe suchen"
+          }
         }
       }
     },
@@ -3306,6 +4780,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sözlük"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Glossar"
           }
         }
       }
@@ -3324,6 +4804,12 @@
             "state": "translated",
             "value": "Tüm terimler Kitaplık’ta ›"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle Begriffe in der Bibliothek ›"
+          }
         }
       }
     },
@@ -3340,6 +4826,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kapat"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Schließen"
           }
         }
       }
@@ -3358,6 +4850,12 @@
             "state": "translated",
             "value": "%@ hakkında"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Über %@"
+          }
         }
       }
     },
@@ -3374,6 +4872,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tüm besteciler"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle Komponisten"
           }
         }
       }
@@ -3392,6 +4896,12 @@
             "state": "translated",
             "value": "Tüm dönemler"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle Epochen"
+          }
         }
       }
     },
@@ -3408,6 +4918,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tüm türler"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle Gattungen"
           }
         }
       }
@@ -3426,6 +4942,12 @@
             "state": "translated",
             "value": "Filtreleri temizle"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Filter zurücksetzen"
+          }
         }
       }
     },
@@ -3442,6 +4964,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Besteci"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Komponist"
           }
         }
       }
@@ -3460,6 +4988,12 @@
             "state": "translated",
             "value": "Dönem"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Epoche"
+          }
         }
       }
     },
@@ -3476,6 +5010,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tür"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gattung"
           }
         }
       }
@@ -3494,6 +5034,12 @@
             "state": "translated",
             "value": "Sözlük"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Glossar"
+          }
         }
       }
     },
@@ -3510,6 +5056,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Her gün bir eser ekliyoruz. Başka bir besteci ya da dönem deneyin."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wir fügen jeden Tag ein Werk hinzu. Versuchen Sie es mit einem anderen Namen oder einer anderen Epoche."
           }
         }
       }
@@ -3528,6 +5080,12 @@
             "state": "translated",
             "value": "Henüz eşleşen eser yok"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noch keine passenden Werke"
+          }
         }
       }
     },
@@ -3544,6 +5102,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bağlantı gelir gelmez kitaplık burada olacak. Daha önce açtığınız eserler çevrimdışı da okunabilir."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Bibliothek erscheint, sobald Sie wieder online sind. Bereits geöffnete Werke bleiben offline lesbar."
           }
         }
       }
@@ -3562,6 +5126,12 @@
             "state": "translated",
             "value": "Premium’u açar"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Öffnet Premium"
+          }
         }
       }
     },
@@ -3575,6 +5145,12 @@
           }
         },
         "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ · %2$@"
+          }
+        },
+        "de": {
           "stringUnit": {
             "state": "translated",
             "value": "%1$@ · %2$@"
@@ -3597,6 +5173,12 @@
             "state": "translated",
             "value": "%1$@ · %2$@ · Bugün"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ · %2$@ · Heute"
+          }
         }
       },
       "comment": "Today's piece in Library rows"
@@ -3615,6 +5197,12 @@
             "state": "translated",
             "value": "Tüm eserler"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle Werke"
+          }
         }
       }
     },
@@ -3631,6 +5219,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Favoriler"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Favoriten"
           }
         }
       }
@@ -3649,6 +5243,12 @@
             "state": "translated",
             "value": "Kitaplık"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bibliothek"
+          }
         }
       }
     },
@@ -3666,6 +5266,12 @@
             "state": "translated",
             "value": "Günde tek bir sessiz bildirim. İstediğiniz zaman Ayarlar’dan değiştirebilirsiniz."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Täglich eine dezente Mitteilung. Sie können das jederzeit in den Einstellungen ändern."
+          }
         }
       }
     },
@@ -3682,6 +5288,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Her gün %@ saatinde hatırlat"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Täglich um %@ erinnern"
           }
         }
       },
@@ -3701,6 +5313,12 @@
             "state": "translated",
             "value": "Şimdi değil"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nicht jetzt"
+          }
         }
       }
     },
@@ -3718,6 +5336,12 @@
             "state": "translated",
             "value": "Bugünün eseri ne zaman gelsin?"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wann soll das Werk des Tages kommen?"
+          }
         }
       }
     },
@@ -3734,6 +5358,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Isaac Levitan, *Ebedî Huzurun Üzerinde*, 1894. Devlet Tretyakov Galerisi, Moskova."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Isaac Levitan, *Über der ewigen Ruhe*, 1894. Staatliche Tretjakow-Galerie, Moskau."
           }
         }
       },
@@ -3753,6 +5383,12 @@
             "state": "translated",
             "value": "Caspar David Friedrich, *Deniz Kıyısındaki Keşiş*, 1808–10. Alte Nationalgalerie, Berlin."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Caspar David Friedrich, *Der Mönch am Meer*, 1808–1810. Alte Nationalgalerie, Berlin."
+          }
         }
       },
       "comment": "Markdown italics for the title"
@@ -3770,6 +5406,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Claude-Joseph Vernet, *Fırtınalı Denizde Bir Gemi Kazası*, 1773. Ulusal Galeri, Londra."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Claude-Joseph Vernet, *Schiffbruch auf stürmischer See*, 1773. National Gallery, London."
           }
         }
       },
@@ -3789,6 +5431,12 @@
             "state": "translated",
             "value": "Devam"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Weiter"
+          }
         }
       }
     },
@@ -3805,6 +5453,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Rehber neyi dinlemeniz gerektiğini dakika dakika anlatır; Spotify’da açılan zamansız bir kayda göre zamanlanmıştır."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Hörführer sagt Ihnen Minute für Minute, worauf Sie hören können, abgestimmt auf eine großartige Aufnahme, die sich in Spotify öffnet."
           }
         }
       }
@@ -3823,6 +5477,12 @@
             "state": "translated",
             "value": "2. tema. Senfoninin imza ezgisi"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Thema 2. Die Erkennungsmelodie der Sinfonie"
+          }
         }
       }
     },
@@ -3839,6 +5499,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Her şey sakinleşir; sürdinli yaylılarda geniş, şarkı gibi bir melodi"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alles beruhigt sich; eine weite, singende Melodie in den Streichern mit Dämpfer"
           }
         }
       }
@@ -3857,6 +5523,12 @@
             "state": "translated",
             "value": "Çalmaya başlayın, sonra takip edin."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Starten Sie die Musik und lesen Sie mit."
+          }
         }
       }
     },
@@ -3873,6 +5545,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Zaten hesabınız var mı? %@"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sie haben schon ein Konto? %@"
           }
         }
       },
@@ -3892,6 +5570,12 @@
             "state": "translated",
             "value": "Bugün için seçilmiş bir senfoni, konçerto ya da sonat; aynı dünyadan bir tabloyla."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eine Sinfonie, ein Konzert oder eine Sonate, für heute ausgewählt, mit einem Gemälde aus derselben Welt."
+          }
         }
       }
     },
@@ -3908,6 +5592,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Her gün bir klasik eser."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jeden Tag ein klassisches Werk."
           }
         }
       }
@@ -3926,6 +5616,12 @@
             "state": "translated",
             "value": "Bir müzik terimi geçtiğinde dokunun, kısa ve sade bir açıklama açılsın."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Taucht ein Fachbegriff auf, tippen Sie darauf: Eine kurze, einfache Erklärung öffnet sich."
+          }
         }
       }
     },
@@ -3942,6 +5638,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Temalar geri gelir, bu kez ana tonda."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Themen kehren zurück, diesmal in der Grundtonart."
           }
         }
       }
@@ -3960,6 +5662,12 @@
             "state": "translated",
             "value": "Yeniden serim"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reprise"
+          }
         }
       }
     },
@@ -3977,6 +5685,12 @@
             "state": "translated",
             "value": "Dinleyiciler için yazıldı."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Für Hörerinnen und Hörer geschrieben."
+          }
         }
       }
     },
@@ -3993,6 +5707,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sayfa %1$lld / %2$lld"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Seite %1$lld von %2$lld"
           }
         }
       },
@@ -4012,6 +5732,12 @@
             "state": "translated",
             "value": "Giriş yapın"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anmelden"
+          }
         }
       }
     },
@@ -4028,6 +5754,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Geç"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Überspringen"
           }
         }
       }
@@ -4046,6 +5778,12 @@
             "state": "translated",
             "value": "Geçmiş eserlerin tamamı"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die ganze Bibliothek bisheriger Werke"
+          }
         }
       }
     },
@@ -4062,6 +5800,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Eser, besteci ve terim arama"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Werke, Komponisten und Begriffe durchsuchen"
           }
         }
       }
@@ -4080,6 +5824,12 @@
             "state": "translated",
             "value": "Bugünün eseriyle devam et"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Weiter mit dem Werk des Tages"
+          }
         }
       }
     },
@@ -4096,6 +5846,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kütüphanenin tamamı, istediğiniz zaman."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die ganze Bibliothek, wann immer Sie möchten."
           }
         }
       }
@@ -4114,6 +5870,12 @@
             "state": "translated",
             "value": "Kaçırdığınız günleri yakalayın"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verpasste Tage nachholen"
+          }
         }
       }
     },
@@ -4130,6 +5892,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Geçmiş eserlerin tamamını içeren kitaplık"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die ganze Bibliothek bisheriger Werke"
           }
         }
       }
@@ -4148,6 +5916,12 @@
             "state": "translated",
             "value": "Eserlerde, bestecilerde ve terimlerde arama"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Werke, Komponisten und Begriffe durchsuchen"
+          }
         }
       }
     },
@@ -4165,6 +5939,12 @@
             "state": "translated",
             "value": "Günün tablosu duvar kâğıdı olarak"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Gemälde des Tages als Hintergrundbild"
+          }
         }
       }
     },
@@ -4181,6 +5961,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Devam · %@"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Weiter · %@"
           }
         }
       },
@@ -4200,6 +5986,12 @@
             "state": "translated",
             "value": "Abone ol · %@/ay"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Abonnieren · %@/Monat"
+          }
         }
       },
       "comment": "Monthly plan button. %@ = StoreKit displayPrice. App Review 3.1.2(c): the billed amount is the most prominent price, a free trial only in smaller text"
@@ -4218,6 +6010,12 @@
             "state": "translated",
             "value": "Satın alma tamamlanamadı. Lütfen tekrar deneyin."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Der Kauf konnte nicht abgeschlossen werden. Bitte versuchen Sie es erneut."
+          }
         }
       }
     },
@@ -4234,6 +6032,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Aylık %@. Dönem bitmeden en az 24 saat önce iptal edilmezse otomatik yenilenir; Apple Kimliği ayarlarınızdan yönetebilirsiniz."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ pro Monat. Das Abo verlängert sich automatisch, wenn es nicht mindestens 24 Stunden vor Ende des laufenden Zeitraums gekündigt wird; verwalten Sie es in den Einstellungen Ihres Apple Accounts."
           }
         }
       },
@@ -4253,6 +6057,12 @@
             "state": "translated",
             "value": "Tablo: Caspar David Friedrich, Sis Denizi Üzerindeki Gezgin"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gemälde: Der Wanderer über dem Nebelmeer von Caspar David Friedrich"
+          }
         }
       }
     },
@@ -4269,6 +6079,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Caspar David Friedrich, *Sis Denizi Üzerindeki Gezgin*, y. 1818. Hamburger Kunsthalle."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Caspar David Friedrich, *Der Wanderer über dem Nebelmeer*, um 1818. Hamburger Kunsthalle."
           }
         }
       },
@@ -4288,6 +6104,12 @@
             "state": "translated",
             "value": "En avantajlı"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bestes Angebot"
+          }
         }
       },
       "comment": "Rendered uppercase"
@@ -4306,6 +6128,12 @@
             "state": "translated",
             "value": "Tek ödeme, süresiz"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Einmal zahlen, für immer"
+          }
         }
       }
     },
@@ -4322,6 +6150,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ömür boyu"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Einmalkauf"
           }
         }
       }
@@ -4340,6 +6174,12 @@
             "state": "translated",
             "value": "Her ay, istediğiniz zaman iptal edin"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Pro Monat, jederzeit kündbar"
+          }
         }
       }
     },
@@ -4356,6 +6196,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Aylık"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Monatlich"
           }
         }
       }
@@ -4374,6 +6220,12 @@
             "state": "translated",
             "value": "%lld günlük ücretsiz denemeden sonra her ay. İstediğiniz zaman iptal edin"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nach %lld Tagen gratis monatlich abgerechnet. Jederzeit kündbar"
+          }
         }
       }
     },
@@ -4390,6 +6242,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@/ay"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@/Monat"
           }
         }
       },
@@ -4409,6 +6267,12 @@
             "state": "translated",
             "value": "Gizlilik"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Datenschutz"
+          }
         }
       }
     },
@@ -4425,6 +6289,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kod kullan"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Code einlösen"
           }
         }
       }
@@ -4443,6 +6313,12 @@
             "state": "translated",
             "value": "Satın alımları geri yükle"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Käufe wiederherstellen"
+          }
         }
       }
     },
@@ -4459,6 +6335,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bu Apple Kimliği için önceki bir satın alım bulunamadı."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Für diesen Apple Account wurden keine früheren Käufe gefunden."
           }
         }
       }
@@ -4477,6 +6359,12 @@
             "state": "translated",
             "value": "Hakkında yazdığımız her eser, ne zaman isterseniz."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jedes Werk, über das wir geschrieben haben, wann immer Sie möchten."
+          }
         }
       }
     },
@@ -4493,6 +6381,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kullanım Koşulları"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nutzungsbedingungen"
           }
         }
       }
@@ -4511,6 +6405,12 @@
             "state": "translated",
             "value": "Bundan daha fazlası."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mehr davon."
+          }
         }
       }
     },
@@ -4527,6 +6427,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Aylık %2$@; ücretlendirme %1$lld günlük ücretsiz denemeden sonra başlar. Deneme bitmeden en az 24 saat önce iptal edilmezse otomatik yenilenir; Apple Kimliği ayarlarınızdan yönetebilirsiniz."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%2$@ pro Monat, beginnend nach einem kostenlosen Probezeitraum von %1$lld Tagen. Das Abo verlängert sich automatisch, wenn es nicht mindestens 24 Stunden vor Ende des Probezeitraums gekündigt wird; verwalten Sie es in den Einstellungen Ihres Apple Accounts."
           }
         }
       }
@@ -4545,6 +6451,12 @@
             "state": "translated",
             "value": "Tek cümleyle:"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kurz gesagt:"
+          }
         }
       },
       "comment": "Prefix before the one-line map of the movements at the end of The big picture"
@@ -4562,6 +6474,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Zamanlar yaklaşıktır ve referans kayda göredir: %@."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Zeiten sind ungefähre Angaben und folgen der Referenzaufnahme: %@."
           }
         }
       }
@@ -4602,6 +6520,34 @@
             "state": "translated",
             "value": "%1$@ · Yaklaşık %2$lld dakika"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ · Etwa %2$#@minutes@"
+          },
+          "substitutions": {
+            "minutes": {
+              "argNum": 2,
+              "formatSpecifier": "lld",
+              "variations": {
+                "plural": {
+                  "one": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg Minute"
+                    }
+                  },
+                  "other": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg Minuten"
+                    }
+                  }
+                }
+              }
+            }
+          }
         }
       }
     },
@@ -4618,6 +6564,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@. Bölüm"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@. Satz"
           }
         }
       }
@@ -4636,6 +6588,12 @@
             "state": "translated",
             "value": "Süreler referans kayda göredir: %@. Bir satıra dokunarak o bölüme geçebilirsiniz."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Zeitangaben folgen der Referenzaufnahme: %@. Tippen Sie auf eine Zeile, um zu diesem Satz zu springen."
+          }
         }
       }
     },
@@ -4652,6 +6610,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Favorilere ekle"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zu Favoriten hinzufügen"
           }
         }
       }
@@ -4670,6 +6634,12 @@
             "state": "translated",
             "value": "Sözlük"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Glossar"
+          }
         }
       }
     },
@@ -4686,6 +6656,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Favorilerden çıkar"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aus Favoriten entfernen"
           }
         }
       }
@@ -4704,6 +6680,12 @@
             "state": "translated",
             "value": "Tabloyu görüntüle"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gemälde ansehen"
+          }
         }
       }
     },
@@ -4720,6 +6702,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Spotify’da aç"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In Spotify öffnen"
           }
         }
       }
@@ -4738,6 +6726,12 @@
             "state": "translated",
             "value": "%@ · Referans kayıt"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@ · Referenzaufnahme"
+          }
         }
       }
     },
@@ -4754,6 +6748,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Genel bakış"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Überblick"
           }
         }
       }
@@ -4772,6 +6772,12 @@
             "state": "translated",
             "value": "Dinleme durakları"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hörstationen"
+          }
         }
       }
     },
@@ -4788,6 +6794,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ana fikirler"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hauptgedanken"
           }
         }
       }
@@ -4806,6 +6818,12 @@
             "state": "translated",
             "value": "Bölümler"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sätze"
+          }
         }
       }
     },
@@ -4822,6 +6840,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Önerilen kayıtlar"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Empfohlene Aufnahmen"
           }
         }
       }
@@ -4840,6 +6864,12 @@
             "state": "translated",
             "value": "Kaynaklar ve künye"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quellen und Nachweise"
+          }
         }
       }
     },
@@ -4856,6 +6886,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Dikkat edilecekler"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hörtipps"
           }
         }
       }
@@ -4874,6 +6910,12 @@
             "state": "translated",
             "value": "Eseri bir arada tutan ipler"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Rote Fäden"
+          }
         }
       }
     },
@@ -4890,6 +6932,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tablo: %@"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gemälde: %@"
           }
         }
       },
@@ -4909,6 +6957,12 @@
             "state": "translated",
             "value": "Tablo: %@ Kamu malı."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gemälde: %@ Gemeinfrei."
+          }
         }
       },
       "comment": "As piece.sources.painting, for a public-domain painting"
@@ -4927,6 +6981,12 @@
             "state": "translated",
             "value": "Kayıt bilgisi: Spotify. Süreler: %@."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aufnahmedaten: Spotify. Zeitangaben nach %@."
+          }
         }
       }
     },
@@ -4944,6 +7004,12 @@
             "state": "translated",
             "value": "Şu anki durak"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktuell"
+          }
         }
       }
     },
@@ -4957,6 +7023,12 @@
           }
         },
         "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "≈ %1$@–%2$@"
+          }
+        },
+        "de": {
           "stringUnit": {
             "state": "translated",
             "value": "≈ %1$@–%2$@"
@@ -4978,6 +7050,12 @@
             "state": "translated",
             "value": "Yaklaşık %1$@ ile %2$@ arası"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Von etwa %1$@ bis %2$@"
+          }
         }
       }
     },
@@ -4991,6 +7069,12 @@
           }
         },
         "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "≈ %@"
+          }
+        },
+        "de": {
           "stringUnit": {
             "state": "translated",
             "value": "≈ %@"
@@ -5012,6 +7096,12 @@
             "state": "translated",
             "value": "Yaklaşık %@"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Etwa %@"
+          }
         }
       }
     },
@@ -5028,6 +7118,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "%@. Bölüm"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@. Satz"
           }
         }
       }
@@ -5046,6 +7142,12 @@
             "state": "translated",
             "value": "Bölüm"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Satz"
+          }
         }
       }
     },
@@ -5062,6 +7164,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Her gün bir eser ve bir tablo. Beğeniyorsanız, App Store'daki puanınız yeni dinleyicilerin bizi bulmasına yardım eder."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jeden Tag ein Werk und ein Gemälde. Wenn es Ihnen gefällt, hilft Ihre Bewertung im App Store neuen Hörerinnen und Hörern, uns zu finden."
           }
         }
       }
@@ -5080,6 +7188,12 @@
             "state": "translated",
             "value": "Sonra"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Später"
+          }
         }
       }
     },
@@ -5096,6 +7210,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "DailyClassical'ı değerlendirmek ister misiniz?"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Möchten Sie DailyClassical bewerten?"
           }
         }
       }
@@ -5114,6 +7234,12 @@
             "state": "translated",
             "value": "Evet"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ja"
+          }
         }
       }
     },
@@ -5130,6 +7256,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Albümü Spotify’da açar. Rehberdeki zamanlar referans kayda göredir."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Öffnet das Album in Spotify. Die Zeiten im Hörführer folgen der Referenzaufnahme."
           }
         }
       }
@@ -5148,6 +7280,12 @@
             "state": "translated",
             "value": "Spotify’da aç"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In Spotify öffnen"
+          }
         }
       }
     },
@@ -5164,6 +7302,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Referans kayıt"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Referenzaufnahme"
           }
         }
       }
@@ -5182,6 +7326,12 @@
             "state": "translated",
             "value": "Dinleme durağı zamanları ilk kayda göredir."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Zeiten der Hörstationen folgen der ersten Aufnahme."
+          }
         }
       }
     },
@@ -5198,6 +7348,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kayıtlar"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aufnahmen"
           }
         }
       }
@@ -5216,6 +7372,12 @@
             "state": "translated",
             "value": "Spotify’da yok"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nicht auf Spotify"
+          }
         }
       }
     },
@@ -5232,6 +7394,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bugünün eseri ve rehberiyle birkaç sakin dakika."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ein paar ruhige Minuten mit dem Werk des Tages und seinem Hörführer."
           }
         }
       },
@@ -5251,6 +7419,12 @@
             "state": "translated",
             "value": "Bugünün eseri hazır"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Werk des Tages ist da"
+          }
         }
       },
       "comment": "Daily local notification title"
@@ -5269,6 +7443,12 @@
             "state": "translated",
             "value": "Saat"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Stunde"
+          }
         }
       }
     },
@@ -5285,6 +7465,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Dakika"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Minute"
           }
         }
       }
@@ -5303,6 +7489,12 @@
             "state": "translated",
             "value": "Aramayı temizle"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suche löschen"
+          }
         }
       }
     },
@@ -5319,6 +7511,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Her gün bir eser ekliyoruz. Kitaplıktan bir besteci ya da “koda” gibi bir terim deneyin."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wir fügen jeden Tag ein Werk hinzu. Versuchen Sie einen Namen aus der Bibliothek oder einen Begriff wie „Coda“."
           }
         }
       }
@@ -5337,6 +7535,12 @@
             "state": "translated",
             "value": "“%@” için henüz bir şey yok"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Noch nichts zu „%@“"
+          }
         }
       }
     },
@@ -5353,6 +7557,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Besteciler"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Komponisten"
           }
         }
       }
@@ -5371,6 +7581,12 @@
             "state": "translated",
             "value": "Sözlük"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Glossar"
+          }
         }
       }
     },
@@ -5388,6 +7604,12 @@
             "state": "translated",
             "value": "Eserler"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Werke"
+          }
         }
       }
     },
@@ -5404,6 +7626,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Eserlerde, bestecilerde ve sözlük terimlerinde arayın."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suchen Sie nach Werken, Komponisten und Glossarbegriffen."
           }
         }
       },
@@ -5423,6 +7651,12 @@
             "state": "translated",
             "value": "Kitaplıktaki her eseri, besteciyi ve terimi bir anda bulun."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Finden Sie jedes Werk, jeden Namen und jeden Begriff der Bibliothek im Nu."
+          }
         }
       }
     },
@@ -5439,6 +7673,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Premium’u gör"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Premium ansehen"
           }
         }
       }
@@ -5457,6 +7697,12 @@
             "state": "translated",
             "value": "Arama Premium’a dahil"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Die Suche gehört zu Premium"
+          }
         }
       }
     },
@@ -5473,6 +7719,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Eser, besteci, terim"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Werke, Komponisten, Begriffe"
           }
         }
       }
@@ -5491,6 +7743,12 @@
             "state": "translated",
             "value": "Son aramalar"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Zuletzt gesucht"
+          }
         }
       }
     },
@@ -5507,6 +7765,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Temizle"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Löschen"
           }
         }
       }
@@ -5525,6 +7789,12 @@
             "state": "translated",
             "value": "Hakkında ve künye"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Info und Nachweise"
+          }
         }
       }
     },
@@ -5541,6 +7811,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tablo ve kayıt kaynakları"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Quellen der Gemälde und Aufnahmen"
           }
         }
       }
@@ -5559,9 +7835,63 @@
             "state": "translated",
             "value": "Giriş yap"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Anmelden"
+          }
         }
       },
       "comment": "Guest state of the Settings Account row"
+    },
+    "settings.adMeasurement": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ad measurement"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Reklam ölçümü"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Werbemessung"
+          }
+        }
+      },
+      "comment": "Settings › Privacy: switch for ad measurement."
+    },
+    "settings.adMeasurement.footer": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Shares anonymous steps with the platforms we advertise on, so we can see which ads work. No advertising ID."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hangi reklamımızın işe yaradığını görmek için reklam verdiğimiz platformlara anonim adımlar bildirir. Reklam kimliği kullanılmaz."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Meldet den Plattformen, auf denen wir werben, anonyme Schritte, damit wir sehen, welche Werbung wirkt. Keine Werbe-ID."
+          }
+        }
+      },
+      "comment": "Settings › Privacy: footer under the ad measurement switch."
     },
     "settings.dailyReminder": {
       "extractionState": "manual",
@@ -5576,6 +7906,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Günlük hatırlatma"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tägliche Erinnerung"
           }
         }
       }
@@ -5594,6 +7930,12 @@
             "state": "translated",
             "value": "Kapalı"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aus"
+          }
         }
       }
     },
@@ -5610,6 +7952,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Dil"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sprache"
           }
         }
       }
@@ -5628,6 +7976,12 @@
             "state": "translated",
             "value": "Uygulamayı ve tüm rehberleri hemen değiştirir. “Sistem” seçeneği iPhone’unuzun dilini izler."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ändert die App und alle Hörführer sofort. „System“ folgt der Sprache Ihres iPhone."
+          }
         }
       }
     },
@@ -5644,6 +7998,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sistem"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "System"
           }
         }
       },
@@ -5663,6 +8023,12 @@
             "state": "translated",
             "value": "Aboneliğinizi yönetin"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ihr Abo verwalten"
+          }
         }
       }
     },
@@ -5676,6 +8042,12 @@
           }
         },
         "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DailyClassical Premium"
+          }
+        },
+        "de": {
           "stringUnit": {
             "state": "translated",
             "value": "DailyClassical Premium"
@@ -5697,6 +8069,12 @@
             "state": "translated",
             "value": "Etkin"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktiv"
+          }
         }
       },
       "comment": "Premium granted on the account (not an App Store purchase)."
@@ -5715,6 +8093,12 @@
             "state": "translated",
             "value": "Ücretsiz"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Kostenlos"
+          }
         }
       }
     },
@@ -5731,6 +8115,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ömür boyu"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Einmalkauf"
           }
         }
       }
@@ -5749,6 +8139,12 @@
             "state": "translated",
             "value": "Aylık"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Monatlich"
+          }
         }
       }
     },
@@ -5765,6 +8161,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kod kullan"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Code einlösen"
           }
         }
       }
@@ -5783,6 +8185,12 @@
             "state": "translated",
             "value": "Kod kullanıldı: Premium açık"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Code eingelöst: Premium ist aktiv"
+          }
         }
       }
     },
@@ -5799,6 +8207,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "DailyClassical için bildirimler kapalı. iOS Ayarları’ndan izin verebilirsiniz."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mitteilungen für DailyClassical sind deaktiviert. Sie können sie in den iOS-Einstellungen erlauben."
           }
         }
       }
@@ -5817,6 +8231,12 @@
             "state": "translated",
             "value": "Her gün bugünün eseriyle ilgili tek bir sessiz bildirim."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Täglich eine dezente Mitteilung zum Werk des Tages."
+          }
         }
       }
     },
@@ -5834,6 +8254,12 @@
             "state": "translated",
             "value": "Ayarlar’ı aç"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Einstellungen öffnen"
+          }
         }
       }
     },
@@ -5850,6 +8276,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Geri yüklenecek satın alım yok"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Keine Käufe zum Wiederherstellen"
           }
         }
       },
@@ -5869,6 +8301,12 @@
             "state": "translated",
             "value": "Premium geri yüklendi"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Premium wiederhergestellt"
+          }
         }
       },
       "comment": "Toast"
@@ -5887,6 +8325,12 @@
             "state": "translated",
             "value": "Satın alımları geri yükle"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Käufe wiederherstellen"
+          }
         }
       }
     },
@@ -5903,6 +8347,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Hakkında"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Info"
           }
         }
       }
@@ -5921,6 +8371,12 @@
             "state": "translated",
             "value": "Hesap"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Konto"
+          }
         }
       }
     },
@@ -5938,8 +8394,38 @@
             "state": "translated",
             "value": "Premium"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Premium"
+          }
         }
       }
+    },
+    "settings.section.privacy": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Privacy"
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gizlilik"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Datenschutz"
+          }
+        }
+      },
+      "comment": "Settings section header."
     },
     "settings.section.reading": {
       "extractionState": "manual",
@@ -5954,6 +8440,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Okuma"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Lesen"
           }
         }
       }
@@ -5972,6 +8464,12 @@
             "state": "translated",
             "value": "Tema"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erscheinungsbild"
+          }
         }
       }
     },
@@ -5988,6 +8486,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Koyu"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dunkel"
           }
         }
       }
@@ -6006,6 +8510,12 @@
             "state": "translated",
             "value": "Açık"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hell"
+          }
         }
       }
     },
@@ -6022,6 +8532,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sistem"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "System"
           }
         }
       }
@@ -6040,6 +8556,12 @@
             "state": "translated",
             "value": "Ayarlar"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Einstellungen"
+          }
         }
       }
     },
@@ -6057,6 +8579,12 @@
             "state": "translated",
             "value": "Ana ekran widget'ı"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Widget für den Home-Bildschirm"
+          }
         }
       }
     },
@@ -6073,6 +8601,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Eseri paylaş"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Werk teilen"
           }
         }
       },
@@ -6092,6 +8626,12 @@
             "state": "translated",
             "value": "Koda"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Coda"
+          }
         }
       },
       "comment": "Section label of the share block at the end of the piece page (shown uppercase)."
@@ -6109,6 +8649,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Aklınızda kaldıysa, birine de gönderin."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wenn es in Ihnen nachklingt, geben Sie es weiter."
           }
         }
       },
@@ -6128,6 +8674,12 @@
             "state": "translated",
             "value": "Paylaşım görselinin önizlemesi"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vorschau des Bildes zum Teilen"
+          }
         }
       },
       "comment": "VoiceOver label of the small card preview in the coda block (opens the share preview)."
@@ -6145,6 +8697,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bu anı paylaş"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diesen Moment teilen"
           }
         }
       },
@@ -6164,6 +8722,12 @@
             "state": "translated",
             "value": "Gönderi 4:5"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Beitrag 4:5"
+          }
         }
       },
       "comment": "Share preview format choice: feed image (the default)."
@@ -6181,6 +8745,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Hikâye 9:16"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Story 9:16"
           }
         }
       },
@@ -6200,6 +8770,12 @@
             "state": "translated",
             "value": "Paylaşım görseli: tablo ve eserin etiketi"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bild zum Teilen: das Gemälde mit der Beschriftung des Werks"
+          }
         }
       },
       "comment": "VoiceOver label of the card preview in the share preview sheet."
@@ -6217,6 +8793,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Paylaş"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Teilen"
           }
         }
       },
@@ -6236,6 +8818,12 @@
             "state": "translated",
             "value": "Bu anı paylaş"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diesen Moment teilen"
+          }
         }
       },
       "comment": "Title of the share preview sheet for one listening stop."
@@ -6253,6 +8841,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Eseri paylaş"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Werk teilen"
           }
         }
       },
@@ -6272,6 +8866,12 @@
             "state": "translated",
             "value": "%1$@, %2$@, yaklaşık %3$@: “%4$@” DailyClassical’daki rehberle dinleyin:"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, %2$@, bei etwa %3$@: „%4$@“ Mit dem Hörführer in DailyClassical hören:"
+          }
         }
       },
       "comment": "Share text for one listening stop, followed by the link. 1: composer short name, 2: short title (“Symphony No. 6”), 3: time (“8:00”; Turkish adds the locative suffix in code, “8:00’de”), 4: the stop’s “What you hear” line as a sentence."
@@ -6289,6 +8889,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "%1$@, %2$@: “%3$@” DailyClassical’daki rehberle dinleyin:"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, %2$@: „%3$@“ Mit dem Hörführer in DailyClassical hören:"
           }
         }
       },
@@ -6308,6 +8914,12 @@
             "state": "translated",
             "value": "%1$@, %2$@. %3$@ DailyClassical’daki rehberle dinleyin:"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@, %2$@. %3$@ Mit dem Hörführer in DailyClassical hören:"
+          }
         }
       },
       "comment": "Share text for a piece, followed by the link. 1: composer short name, 2: title, 3: hook (a full sentence)."
@@ -6326,6 +8938,12 @@
             "state": "translated",
             "value": "Tüm tablolar kamu malıdır. Kayıt bilgileri Spotify’dan alınmıştır."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Alle Gemälde sind gemeinfrei. Die Aufnahmedaten stammen von Spotify."
+          }
         }
       }
     },
@@ -6342,6 +8960,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tablo: %@"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gemälde: %@"
           }
         }
       },
@@ -6361,6 +8985,12 @@
             "state": "translated",
             "value": "Referans kayıt: %@"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Referenzaufnahme: %@"
+          }
         }
       },
       "comment": "Conductor, orchestra (label, year)"
@@ -6379,6 +9009,12 @@
             "state": "translated",
             "value": "Lütfen birazdan tekrar deneyin."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bitte versuchen Sie es gleich noch einmal."
+          }
         }
       }
     },
@@ -6395,6 +9031,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bir şeyler ters gitti."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Etwas ist schiefgelaufen."
           }
         }
       }
@@ -6413,6 +9055,12 @@
             "state": "translated",
             "value": "Yükleniyor"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wird geladen"
+          }
         }
       }
     },
@@ -6430,6 +9078,12 @@
             "state": "translated",
             "value": "Bağlantı gelir gelmez bugünün eseri burada olacak. Daha önce açtığınız eserler çevrimdışı da okunabilir."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Werk des Tages erscheint, sobald Sie wieder online sind. Bereits geöffnete Werke bleiben offline lesbar."
+          }
         }
       }
     },
@@ -6443,6 +9097,12 @@
           }
         },
         "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%@"
+          }
+        },
+        "de": {
           "stringUnit": {
             "state": "translated",
             "value": "%@"
@@ -6465,6 +9125,12 @@
             "state": "translated",
             "value": "Çevrimdışısınız"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Sie sind offline"
+          }
         }
       }
     },
@@ -6481,6 +9147,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Tekrar dene"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Erneut versuchen"
           }
         }
       }
@@ -6499,6 +9171,12 @@
             "state": "translated",
             "value": "Kitaplık"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bibliothek"
+          }
         }
       }
     },
@@ -6515,6 +9193,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Ara"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suchen"
           }
         }
       }
@@ -6533,6 +9217,12 @@
             "state": "translated",
             "value": "Ayarlar"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Einstellungen"
+          }
         }
       }
     },
@@ -6549,6 +9239,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bugün"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heute"
           }
         }
       }
@@ -6567,6 +9263,12 @@
             "state": "translated",
             "value": "Bu iPhone test cihazı olarak doğrulanamadı"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dieses iPhone konnte nicht als Testgerät bestätigt werden"
+          }
         }
       }
     },
@@ -6583,6 +9285,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bu iPhone artık test cihazı"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Dieses iPhone ist jetzt ein Testgerät"
           }
         }
       }
@@ -6601,6 +9309,12 @@
             "state": "translated",
             "value": "Bu günün eseri bağlantı gelir gelmez burada olacak."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Werk dieses Tages erscheint, sobald Sie wieder online sind."
+          }
         }
       }
     },
@@ -6617,6 +9331,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Premium ile dinle"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Mit Premium hören"
           }
         }
       }
@@ -6677,6 +9397,54 @@
             "state": "translated",
             "value": "%1$@ · Yaklaşık %2$lld dakika · %3$lld bölüm"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ · Etwa %2$#@minutes@ · %3$#@movements@"
+          },
+          "substitutions": {
+            "minutes": {
+              "argNum": 2,
+              "formatSpecifier": "lld",
+              "variations": {
+                "plural": {
+                  "one": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg Minute"
+                    }
+                  },
+                  "other": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg Minuten"
+                    }
+                  }
+                }
+              }
+            },
+            "movements": {
+              "argNum": 3,
+              "formatSpecifier": "lld",
+              "variations": {
+                "plural": {
+                  "one": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg Satz"
+                    }
+                  },
+                  "other": {
+                    "stringUnit": {
+                      "state": "translated",
+                      "value": "%arg Sätze"
+                    }
+                  }
+                }
+              }
+            }
+          }
         }
       }
     },
@@ -6693,6 +9461,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sonraki gün"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nächster Tag"
           }
         }
       },
@@ -6712,6 +9486,12 @@
             "state": "translated",
             "value": "Tablo: %2$@, %1$@"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gemälde: %1$@ von %2$@"
+          }
         }
       }
     },
@@ -6728,6 +9508,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Önceki gün"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vorheriger Tag"
           }
         }
       },
@@ -6747,6 +9533,12 @@
             "state": "translated",
             "value": "Dinlemeye başla"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Jetzt hören"
+          }
         }
       }
     },
@@ -6763,6 +9555,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Güncelle"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktualisieren"
           }
         }
       }
@@ -6781,6 +9579,12 @@
             "state": "translated",
             "value": "Son iyileştirmeler için DailyClassical’ı App Store’dan güncelleyin."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Aktualisieren Sie DailyClassical im App Store, um die neuesten Verbesserungen zu erhalten."
+          }
         }
       }
     },
@@ -6797,6 +9601,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Şimdi değil"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Nicht jetzt"
           }
         }
       }
@@ -6815,6 +9625,12 @@
             "state": "translated",
             "value": "Yeni bir sürüm var"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Eine neue Version ist verfügbar"
+          }
         }
       }
     },
@@ -6831,6 +9647,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bu sürüm artık günün eserini gösteremiyor. Güncelleme ücretsiz ve bir dakikanızı alır."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Diese Version kann das Werk des Tages nicht mehr anzeigen. Das Update ist kostenlos und dauert nur einen Moment."
           }
         }
       }
@@ -6849,6 +9671,12 @@
             "state": "translated",
             "value": "Lütfen DailyClassical’ı güncelleyin"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Bitte aktualisieren Sie DailyClassical"
+          }
         }
       }
     },
@@ -6865,6 +9693,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Duvar kâğıdı olarak kaydet"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Als Hintergrundbild sichern"
           }
         }
       }
@@ -6883,6 +9717,12 @@
             "state": "translated",
             "value": "DailyClassical Fotoğraflar’a ekleyemiyor. Ayarlar › Gizlilik ve Güvenlik › Fotoğraflar’dan izin verin."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "DailyClassical kann nichts zu Fotos hinzufügen. Erlauben Sie es unter Einstellungen › Datenschutz & Sicherheit › Fotos."
+          }
         }
       }
     },
@@ -6899,6 +9739,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Duvar kâğıdı kaydedilemedi. Lütfen tekrar deneyin."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Hintergrundbild konnte nicht gesichert werden. Bitte versuchen Sie es erneut."
           }
         }
       }
@@ -6917,6 +9763,12 @@
             "state": "translated",
             "value": "Ekranınızı dolduracak kısmı seçmek için tabloyu sürükleyin."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ziehen Sie das Gemälde, um den Bildausschnitt zu wählen."
+          }
         }
       }
     },
@@ -6933,6 +9785,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Duvar kâğıdı önizlemesi. Tabloyu kaydırmak için sürükleyin."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Vorschau des Hintergrundbilds. Ziehen Sie, um das Gemälde zu verschieben."
           }
         }
       }
@@ -6951,6 +9809,12 @@
             "state": "translated",
             "value": "Fotoğraflar’a kaydet"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "In Fotos sichern"
+          }
         }
       }
     },
@@ -6967,6 +9831,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Kaydedildi"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Gesichert"
           }
         }
       }
@@ -6985,6 +9855,12 @@
             "state": "translated",
             "value": "Ayarlar › Duvar Kâğıdı’ndan ya da Kilit Ekranı’na basılı tutarak ayarlayabilirsiniz."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Legen Sie es unter Einstellungen › Hintergrundbild fest oder halten Sie den Sperrbildschirm gedrückt."
+          }
         }
       }
     },
@@ -7002,6 +9878,12 @@
             "state": "translated",
             "value": "Duvar kâğıdı"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Hintergrundbild"
+          }
         }
       }
     },
@@ -7018,6 +9900,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "%1$@ %2$lld yaşında"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "%1$@ · %2$lld. Geburtstag"
           }
         }
       },
@@ -7037,6 +9925,12 @@
             "state": "translated",
             "value": "Günün eseri ve tablosu."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Werk des Tages und sein Gemälde."
+          }
         }
       }
     },
@@ -7053,6 +9947,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Günün eseri"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Werk des Tages"
           }
         }
       }
@@ -7071,6 +9971,12 @@
             "state": "translated",
             "value": "Bugün · %@"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Heute · %@"
+          }
         }
       }
     },
@@ -7087,6 +9993,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Widget her gün yeni eseri ve tablosunu gösterir; uygulamayı açmadan."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Widget zeigt jeden Tag das Werk und sein Gemälde, ohne dass Sie die App öffnen."
           }
         }
       }
@@ -7105,6 +10017,12 @@
             "state": "translated",
             "value": "Anladım"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Verstanden"
+          }
         }
       }
     },
@@ -7121,6 +10039,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sonra"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Später"
           }
         }
       }
@@ -7139,6 +10063,12 @@
             "state": "translated",
             "value": "Bugünün eserini gösteren orta boy DailyClassical widget'ı"
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Ein mittelgroßes DailyClassical-Widget mit dem Werk des Tages"
+          }
         }
       }
     },
@@ -7156,6 +10086,12 @@
             "state": "translated",
             "value": "Ana ekranda boş bir yere basılı tutun."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Halten Sie einen leeren Bereich auf dem Home-Bildschirm gedrückt."
+          }
         }
       }
     },
@@ -7172,6 +10108,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Sol üstte **Düzenle**’ye, sonra **Widget Ekle**’ye dokunun."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Tippen Sie oben links auf **Bearbeiten** und dann auf **Widget hinzufügen**."
           }
         }
       },
@@ -7191,6 +10133,12 @@
             "state": "translated",
             "value": "**DailyClassical**’ı arayın, bir boyut seçin."
           }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Suchen Sie nach **DailyClassical** und wählen Sie eine Größe."
+          }
         }
       }
     },
@@ -7207,6 +10155,12 @@
           "stringUnit": {
             "state": "translated",
             "value": "Bugünün eseri ana ekranınızda"
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Das Werk des Tages auf Ihrem Home-Bildschirm"
           }
         }
       }
