@@ -1,6 +1,6 @@
 # Gizlilik Politikası
 
-Son güncelleme: 5 Aralık 2026
+Son güncelleme: 4 Aralık 2026
 
 DailyClassical (“biz”), her gün bir klasik eseri bir dinleme rehberiyle sunan bir uygulamadır. Bu politika, uygulamanın ve sunucumuzun hangi bilgileri neden işlediğini ve sizin hangi seçeneklere sahip olduğunuzu açıklar.
 

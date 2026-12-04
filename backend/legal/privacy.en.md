@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Last updated: 5 December 2026
+Last updated: 4 December 2026
 
 DailyClassical (“we”, “us”) is an app that offers one classical work a day with a listening guide. This policy explains what information the app and our server handle, why, and the choices you have.
 
