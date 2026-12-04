@@ -713,20 +713,23 @@
   birthday_note:
     en: "In the *Farewell* Symphony the players stop one by one and leave, until two violins remain: Haydn’s hint to the prince that the musicians wanted to go home. The story goes that the court left the next day."
     tr: "*Veda* Senfonisi’nde çalgıcılar birer birer susup çıkar, geriye iki keman kalır: Haydn’ın, müzisyenlerin eve dönmek istediğini prense sezdirme yolu. Anlatılana göre saray ertesi gün yola çıktı."
+    de: "In der *Abschiedssinfonie* hören die Musiker einer nach dem anderen auf zu spielen und gehen hinaus, bis nur noch zwei Violinen übrig sind: Haydns Wink an den Fürsten, dass die Musiker nach Hause wollten. Der Überlieferung nach brach der Hof am nächsten Tag auf."
   birthday_line:
     en: "Born on this day in 1732, in Rohrau."
     tr: "1732’de bugün Rohrau’da doğdu."
+    de: "An diesem Tag im Jahr 1732 in Rohrau geboren."
   died: 1809
   era: classical
   names:
     en: { name: Joseph Haydn, short: Haydn }
     tr: { name: Joseph Haydn, short: Haydn, short_genitive: Haydn’ın }
-  nationality: { en: Austrian, tr: Avusturyalı }
+    de: { name: Joseph Haydn, short: Haydn, short_genitive: Haydns }
+  nationality: { en: Austrian, tr: Avusturyalı, de: österreichisch }
   facts:
-    born: { en: "31 March 1732, Rohrau", tr: "31 Mart 1732, Rohrau" }
-    died: { en: "31 May 1809, Vienna", tr: "31 Mayıs 1809, Viyana" }
-    symphonies: { en: "104 numbered (about 106 in all)", tr: "104 numaralı (toplam 106 kadar)" }
-    best_known_for: { en: "Symphonies, string quartets, *The Creation*", tr: "Senfonileri, yaylı dörtlüleri, *Yaratılış*" }
+    born: { en: "31 March 1732, Rohrau", tr: "31 Mart 1732, Rohrau", de: "31. März 1732, Rohrau" }
+    died: { en: "31 May 1809, Vienna", tr: "31 Mayıs 1809, Viyana", de: "31. Mai 1809, Wien" }
+    symphonies: { en: "104 numbered (about 106 in all)", tr: "104 numaralı (toplam 106 kadar)", de: "104 nummerierte (insgesamt etwa 106)" }
+    best_known_for: { en: "Symphonies, string quartets, *The Creation*", tr: "Senfonileri, yaylı dörtlüleri, *Yaratılış*", de: "Sinfonien, Streichquartette, *Die Schöpfung*" }
   bio:
     en: |-
       Haydn was born in 1732 in Rohrau, a village in Lower Austria near the Hungarian border, the son of a wheelwright. At about eight he was sent to Vienna to sing in the choir of St Stephen's Cathedral. When his voice broke he was dismissed, and for years he scraped a living by teaching and playing while he taught himself to compose. For a time he worked as accompanist and valet to the Italian composer Nicola Porpora, from whom, he said, he learned the true fundamentals of composition.
@@ -740,11 +743,17 @@
       1761’de Esterházy prenslerinin hizmetine girdi ve 1766’dan itibaren yaklaşık otuz yıl boyunca onların müziğini yönetti; bu sürenin büyük bölümünü Macaristan’daki ıssız Eszterháza sarayında geçirdi. Emrinde bir orkestra, şarkıcılar ve bir opera binası vardı; istediği gibi denemeler yapabiliyordu. Sonradan söylediğine göre, dünyadan kopuk olduğu için “özgün olmaya zorlanmıştı”. Senfonilerinin ve yaylı dörtlülerinin çoğunu orada yazdı ve ikisini de Klasik üslubun temel türleri hâline getirdi. Mozart’la yakın dost oldu; 1792’de genç Beethoven onunla çalışmak için Viyana’ya geldi.
 
       Prens Nikolaus 1790’da ölünce Haydn, konser düzenleyicisi Johann Peter Salomon’la birlikte 1791–92’de ve yeniden 1794–95’te Londra’ya gitti. On iki Londra senfonisi büyük bir başarı kazandı; Oxford Üniversitesi ona fahri doktora verdi. Viyana’ya döndükten sonra *Yaratılış* ve *Mevsimler* oratoryolarını ve ezgisi bugün Alman milli marşı olan imparator ilahisini yazdı. Mayıs 1809’da, şehir Napolyon’un ordusunun işgali altındayken Viyana’da öldü. Çoğu zaman senfoninin ve yaylı dörtlünün babası diye anılır: bu türleri o icat etmedi, ama neler yapabileceklerini o gösterdi.
+    de: |-
+      Haydn wurde 1732 in Rohrau geboren, einem Dorf in Niederösterreich nahe der ungarischen Grenze, als Sohn eines Wagnermeisters. Mit etwa acht Jahren kam er nach Wien, um im Chor des Stephansdoms zu singen. Als er in den Stimmbruch kam, wurde er entlassen, und jahrelang hielt er sich mit Unterrichten und Musizieren mühsam über Wasser, während er sich das Komponieren selbst beibrachte. Eine Zeit lang arbeitete er als Begleiter und Kammerdiener des italienischen Komponisten Nicola Porpora, bei dem er, wie er selbst sagte, die wahren Grundlagen der Komposition lernte.
+
+      1761 trat er in den Dienst der Fürsten Esterházy, und ab 1766 leitete er fast dreißig Jahre lang ihre Musik, einen großen Teil der Zeit im abgelegenen Schloss Eszterháza in Ungarn. Ihm standen ein Orchester, Sängerinnen und Sänger und ein Opernhaus zur Verfügung, und er konnte nach Belieben experimentieren. Später sagte er, er sei „von der Welt abgesondert“ gewesen, „und so musste ich original werden“. Dort schrieb er die meisten seiner Sinfonien und Streichquartette und machte beide Gattungen zu zentralen Formen der Klassik. Mit Mozart verband ihn eine enge Freundschaft, und 1792 kam der junge Beethoven nach Wien, um bei ihm zu studieren.
+
+      Nach dem Tod des Fürsten Nikolaus 1790 reiste Haydn mit dem Konzertunternehmer Johann Peter Salomon nach London, 1791–1792 und noch einmal 1794–1795. Seine zwölf Londoner Sinfonien wurden ein Triumph, und die Universität Oxford verlieh ihm die Ehrendoktorwürde. Zurück in Wien schrieb er die Oratorien *Die Schöpfung* und *Die Jahreszeiten* sowie die Kaiserhymne, deren Melodie heute die der deutschen Nationalhymne ist. Er starb im Mai 1809 in Wien, während die Stadt von Napoleons Armee besetzt war. Oft wird er der Vater der Sinfonie und des Streichquartetts genannt: Erfunden hat er beide nicht, aber er zeigte, was in ihnen steckt.
   portrait:
     artist: Thomas Hardy
-    title: { en: Portrait of Joseph Haydn, tr: Joseph Haydn’ın Portresi }
+    title: { en: Portrait of Joseph Haydn, tr: Joseph Haydn’ın Portresi, de: "Bildnis Joseph Haydns" }
     year: "1791"
-    collection: { en: "Royal College of Music, London", tr: "Royal College of Music, Londra" }
+    collection: { en: "Royal College of Music, London", tr: "Royal College of Music, Londra", de: "Royal College of Music, London" }
     image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Hardy_(1757-1804)_-_Joseph_Haydn_(1732%E2%80%931809)_-_PPHC000001_-_Royal_College_of_Music.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Thomas_Hardy_(1757-1804)_-_Joseph_Haydn_(1732%E2%80%931809)_-_PPHC000001_-_Royal_College_of_Music.jpg
     width: 976
@@ -767,12 +776,13 @@
   names:
     en: { name: Gregorio Allegri, short: Allegri }
     tr: { name: Gregorio Allegri, short: Allegri }
-  nationality: { en: Italian, tr: İtalyan }
+    de: { name: Gregorio Allegri, short: Allegri, short_genitive: Allegris }
+  nationality: { en: Italian, tr: İtalyan, de: italienisch }
   facts:
-    born: { en: "c. 1582, Rome", tr: "1582 dolayları, Roma" }
-    died: { en: "17 February 1652, Rome", tr: "17 Şubat 1652, Roma" }
-    symphonies: { en: "None", tr: "Yok" }
-    best_known_for: { en: "*Miserere*, sacred choral music", tr: "*Miserere*, dinî koro müziği" }
+    born: { en: "c. 1582, Rome", tr: "1582 dolayları, Roma", de: "um 1582, Rom" }
+    died: { en: "17 February 1652, Rome", tr: "17 Şubat 1652, Roma", de: "17. Februar 1652, Rom" }
+    symphonies: { en: "None", tr: "Yok", de: "Keine" }
+    best_known_for: { en: "*Miserere*, sacred choral music", tr: "*Miserere*, dinî koro müziği", de: "*Miserere*, geistliche Chormusik" }
   bio:
     en: |-
       Allegri was born in Rome around 1582 and grew up there as a choirboy at San Luigi dei Francesi, the church of the French community, where he studied with the composer Giovanni Bernardino Nanino. He was intended for the Church, and for some years he held a post at the cathedral of Fermo, in central Italy, where he wrote many motets and other sacred works.
@@ -786,11 +796,17 @@
       Müziği Papa VIII. Urbanus’un dikkatini çekti; Allegri 6 Aralık 1629’da Sistina Şapeli korosuna şarkıcı olarak katıldı ve ömrünün sonuna dek bu görevde kaldı. Dinî konçerto ve motet derlemeleri yayımladı; misalar, Yeremya’nın Ağıtları üzerine besteler ve yaylılar için az sayıda eser yazdı. Bu eserlerden biri, bilgin Athanasius Kircher’in müzik üzerine büyük kitabı *Musurgia universalis*’te (1650) basıldı. Yoksullara ve mahkûmlara cömertçe yardım eden iyi kalpli bir insan olarak hatırlandı.
 
       Şubat 1652’de Roma’da öldü. Ünü neredeyse yalnızca tek bir esere dayanır: 1630’larda Sistina Şapeli’nin Kutsal Hafta ayinleri için yazdığı *Miserere*. Papalık şarkıcıları onu kuşaklar boyunca, kulaktan kulağa aktarılan kendi süslemeleriyle söyledi ve müzik bir gizem havasına büründü. On dört yaşındaki Mozart’ın 1770’te eseri ezberden yazıya geçirdiği hikâyesi onu bütün Avrupa’da ünlü yaptı; 20. yüzyılın kayıtları da yükselen soprano çizgisini koro müziğinin en tanınmış seslerinden biri hâline getirdi.
+    de: |-
+      Allegri wurde um 1582 in Rom geboren und wuchs dort als Chorknabe an San Luigi dei Francesi auf, der Kirche der französischen Gemeinde, wo er bei dem Komponisten Giovanni Bernardino Nanino lernte. Er war für den geistlichen Stand bestimmt und hatte einige Jahre lang ein Amt am Dom von Fermo in Mittelitalien inne; dort schrieb er zahlreiche Motetten und andere geistliche Werke.
+
+      Seine Musik fiel Papst Urban VIII. auf, und am 6. Dezember 1629 trat Allegri als Sänger in den Chor der Sixtinischen Kapelle ein, dem er bis an sein Lebensende angehörte. Er veröffentlichte Sammlungen geistlicher Konzerte und Motetten und schrieb Messen, Vertonungen der Klagelieder des Jeremia und ein wenig Musik für Streicher; eines dieser Stücke druckte der Gelehrte Athanasius Kircher in seinem großen Buch über die Musik, *Musurgia universalis* (1650). In Erinnerung blieb er als gütiger Mann, der Armen und Gefangenen großzügig half.
+
+      Er starb im Februar 1652 in Rom. Sein Ruhm beruht fast ganz auf einem einzigen Werk, dem *Miserere*, das er in den 1630er-Jahren für die Gottesdienste der Karwoche in der Sixtinischen Kapelle schrieb. Generationen lang sangen die päpstlichen Sänger das Werk mit eigenen Verzierungen, die nur mündlich weitergegeben wurden, und die Musik umgab bald eine Aura des Geheimnisses. Die Geschichte, der vierzehnjährige Mozart habe das *Miserere* 1770 aus dem Gedächtnis niedergeschrieben, machte es in ganz Europa berühmt, und Aufnahmen des 20. Jahrhunderts machten seine schwebende Sopranlinie zu einem der bekanntesten Klänge der Chormusik.
   portrait:
-    artist: { en: "Anonymous, after Francesco Faraone Aquila", tr: "Anonim, Francesco Faraone Aquila’dan" }
-    title: { en: Portrait of Gregorio Allegri, tr: Gregorio Allegri’nin Portresi }
+    artist: { en: "Anonymous, after Francesco Faraone Aquila", tr: "Anonim, Francesco Faraone Aquila’dan", de: "Anonym, nach Francesco Faraone Aquila" }
+    title: { en: Portrait of Gregorio Allegri, tr: Gregorio Allegri’nin Portresi, de: "Bildnis Gregorio Allegris" }
     year: null
-    collection: { en: "Bibliothèque nationale de France, Paris", tr: "Fransa Ulusal Kütüphanesi, Paris" }
+    collection: { en: "Bibliothèque nationale de France, Paris", tr: "Fransa Ulusal Kütüphanesi, Paris", de: "Bibliothèque nationale de France, Paris" }
     image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Gregorio_Allegri.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Gregorio_Allegri.jpg
     width: 1800
@@ -863,20 +879,23 @@
   birthday_note:
     en: "Travelling in the Scottish islands in 1829, Mendelssohn sent home a letter with a few bars of music in it: the opening of what became *The Hebrides*. You hear them in its first seconds."
     tr: "Mendelssohn 1829’da İskoç adalarını gezerken eve yazdığı bir mektuba birkaç ölçü müzik ekledi: sonradan *Hebrid Adaları* uvertürünün açılışı olacak ölçüler. Onları eserin ilk saniyelerinde duyarsınız."
+    de: "Auf einer Reise zu den schottischen Inseln schickte Mendelssohn 1829 einen Brief nach Hause, in dem ein paar Takte Musik standen: der Anfang der späteren Ouvertüre *Die Hebriden*. Diese Takte hören Sie in den ersten Sekunden des Werks."
   birthday_line:
     en: "Born on this day in 1809, in Hamburg."
     tr: "1809’da bugün Hamburg’da doğdu."
+    de: "An diesem Tag im Jahr 1809 in Hamburg geboren."
   died: 1847
   era: romantic
   names:
     en: { name: Felix Mendelssohn, short: Mendelssohn }
     tr: { name: Felix Mendelssohn, short: Mendelssohn, short_genitive: Mendelssohn’un }
-  nationality: { en: German, tr: Alman }
+    de: { name: Felix Mendelssohn Bartholdy, short: Mendelssohn, short_genitive: Mendelssohns }
+  nationality: { en: German, tr: Alman, de: deutsch }
   facts:
-    born: { en: "3 February 1809, Hamburg", tr: "3 Şubat 1809, Hamburg" }
-    died: { en: "4 November 1847, Leipzig", tr: "4 Kasım 1847, Leipzig" }
-    symphonies: { en: "Five numbered, plus 13 early string symphonies", tr: "Beş numaralı, ayrıca 13 erken dönem yaylı senfonisi" }
-    best_known_for: { en: "Violin Concerto, *A Midsummer Night's Dream*, *Songs without Words*", tr: "Keman Konçertosu, *Bir Yaz Gecesi Rüyası*, *Sözsüz Şarkılar*" }
+    born: { en: "3 February 1809, Hamburg", tr: "3 Şubat 1809, Hamburg", de: "3. Februar 1809, Hamburg" }
+    died: { en: "4 November 1847, Leipzig", tr: "4 Kasım 1847, Leipzig", de: "4. November 1847, Leipzig" }
+    symphonies: { en: "Five numbered, plus 13 early string symphonies", tr: "Beş numaralı, ayrıca 13 erken dönem yaylı senfonisi", de: "Fünf nummerierte, dazu 13 frühe Streichersinfonien" }
+    best_known_for: { en: "Violin Concerto, *A Midsummer Night's Dream*, *Songs without Words*", tr: "Keman Konçertosu, *Bir Yaz Gecesi Rüyası*, *Sözsüz Şarkılar*", de: "Violinkonzert, *Ein Sommernachtstraum*, *Lieder ohne Worte*" }
   bio:
     en: |-
       Mendelssohn was born in Hamburg in 1809 into a wealthy, cultured family; his grandfather was the Jewish philosopher Moses Mendelssohn. The family moved to Berlin when he was two, the children were baptised as Protestants, and his parents later added the surname Bartholdy. Felix and his older sister Fanny, herself a gifted composer, grew up surrounded by music. At 16 he wrote his String Octet, and at 17 the overture to *A Midsummer Night's Dream*.
@@ -890,13 +909,19 @@
       1829’da, yirmi yaşındayken Bach’ın *Matta Pasyonu*’nu Berlin’de yönetti; bu konser Bach’ın müziğinin konser hayatına geri dönmesine yardım etti. Çok gezdi: İtalya’ya ve defalarca Britanya’ya gitti. Bu yolculuklardan *İtalyan* ve *İskoç* senfonileri ile Fingal Mağarası’ndan esinlenen *Hebridler* uvertürü doğdu. 1835’te Leipzig’deki Gewandhaus Orkestrası’nın başına geçti, 1843’te Leipzig Konservatuvarı’nı kurdu.
 
       Besteci, şef, piyanist ve organizatör olarak soluk soluğa çalıştı. *İlyas* (*Elijah*) oratoryosu ilk kez 1846’da Birmingham’da seslendirildi. Mayıs 1847’de ablası Fanny ansızın öldü; altı ay bile geçmeden, 4 Kasım’da, kendisi de art arda geçirdiği felçlerin ardından 38 yaşında Leipzig’de öldü. Yüzyılın sonlarına doğru cilalı, ışık dolu müziği kısmen antisemitizm yüzünden gözden düştü; ama Keman Konçertosu gibi eserler konser salonlarından hiç eksik olmadı.
+    de: |-
+      Mendelssohn wurde 1809 in Hamburg in eine wohlhabende, gebildete Familie geboren; sein Großvater war der jüdische Philosoph Moses Mendelssohn. Als er zwei Jahre alt war, zog die Familie nach Berlin, die Kinder wurden protestantisch getauft, und die Eltern fügten später den Namen Bartholdy hinzu. Felix und seine ältere Schwester Fanny, selbst eine begabte Komponistin, wuchsen umgeben von Musik auf. Mit 16 schrieb er sein Streichoktett, mit 17 die Ouvertüre zu *Ein Sommernachtstraum*.
+
+      1829, mit 20 Jahren, dirigierte er in Berlin Bachs *Matthäus-Passion*; die Aufführung trug dazu bei, Bachs Musik ins Konzertleben zurückzuholen. Er reiste viel, nach Italien und immer wieder nach Großbritannien, und die Reisen schenkten ihm die *Italienische* Sinfonie, die *Schottische* Sinfonie und die Ouvertüre *Die Hebriden*, angeregt von der Fingalshöhle. 1835 wurde er Leiter des Gewandhausorchesters in Leipzig, und 1843 gründete er das Leipziger Konservatorium.
+
+      Als Komponist, Dirigent, Pianist und Organisator arbeitete er in rasendem Tempo. Sein Oratorium *Elias* wurde 1846 in Birmingham uraufgeführt. Im Mai 1847 starb plötzlich seine Schwester Fanny, und keine sechs Monate später, am 4. November, starb er selbst in Leipzig nach mehreren Schlaganfällen, mit 38 Jahren. Später im Jahrhundert geriet seine geschliffene, lichtdurchflutete Musik aus der Mode, zum Teil wegen des Antisemitismus; doch Werke wie das Violinkonzert verschwanden nie aus den Konzertsälen.
   portrait:
     # Master in the originals cache is CROPPED from the framed TIFF (mendelssohn.source.tif):
     # 4780 × 5900 at offset 1200,1180, saved as JPEG q95. Do not pass --refresh for this id.
     artist: Theodor Hildebrandt
-    title: { en: Felix Mendelssohn Bartholdy, tr: Felix Mendelssohn Bartholdy }
+    title: { en: Felix Mendelssohn Bartholdy, tr: Felix Mendelssohn Bartholdy, de: "Felix Mendelssohn Bartholdy" }
     year: "c. 1834"
-    collection: { en: "Staatsbibliothek zu Berlin", tr: "Staatsbibliothek zu Berlin" }
+    collection: { en: "Staatsbibliothek zu Berlin", tr: "Staatsbibliothek zu Berlin", de: "Staatsbibliothek zu Berlin" }
     image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Theodor_Hildebrandt_-_Felix_Mendelssohn_Bartholdy.tif
     source_url: https://commons.wikimedia.org/wiki/File:Theodor_Hildebrandt_-_Felix_Mendelssohn_Bartholdy.tif
     width: 4780
@@ -1030,20 +1055,23 @@
   birthday_note:
     en: "Grieg could not bear to hear “In the Hall of the Mountain King”, a piece that, in the composer’s words, “reeks of cowpats”. Listeners have never agreed: it closes the *Peer Gynt* Suite No. 1."
     tr: "Grieg, “Dağ Kralının Sarayında” parçasını dinlemeye dayanamıyordu; kendi deyişiyle parça “inek tezeği kokuyordu”. Dinleyiciler hiç aynı fikirde olmadı: *Peer Gynt* 1. Süit bu parçayla biter."
+    de: "Grieg mochte „In der Halle des Bergkönigs“ nicht hören; das Stück rieche, wie er selbst schrieb, nach Kuhfladen. Das Publikum sah das nie so: Mit diesem Stück endet die Suite Nr. 1 aus *Peer Gynt*."
   birthday_line:
     en: "Born on this day in 1843, in Bergen."
     tr: "1843’te bugün Bergen’de doğdu."
+    de: "An diesem Tag im Jahr 1843 in Bergen geboren."
   died: 1907
   era: late_romantic
   names:
     en: { name: Edvard Grieg, short: Grieg }
     tr: { name: Edvard Grieg, short: Grieg, short_genitive: Grieg’in }
-  nationality: { en: Norwegian, tr: Norveçli }
+    de: { name: Edvard Grieg, short: Grieg, short_genitive: Griegs }
+  nationality: { en: Norwegian, tr: Norveçli, de: norwegisch }
   facts:
-    born: { en: "15 June 1843, Bergen", tr: "15 Haziran 1843, Bergen" }
-    died: { en: "4 September 1907, Bergen", tr: "4 Eylül 1907, Bergen" }
-    symphonies: { en: "One, which he withdrew", tr: "Bir; sonradan geri çekti" }
-    best_known_for: { en: "Piano Concerto, *Peer Gynt*, *Lyric Pieces*", tr: "Piyano Konçertosu, *Peer Gynt*, *Lirik Parçalar*" }
+    born: { en: "15 June 1843, Bergen", tr: "15 Haziran 1843, Bergen", de: "15. Juni 1843, Bergen" }
+    died: { en: "4 September 1907, Bergen", tr: "4 Eylül 1907, Bergen", de: "4. September 1907, Bergen" }
+    symphonies: { en: "One, which he withdrew", tr: "Bir; sonradan geri çekti", de: "Eine, die er zurückzog" }
+    best_known_for: { en: "Piano Concerto, *Peer Gynt*, *Lyric Pieces*", tr: "Piyano Konçertosu, *Peer Gynt*, *Lirik Parçalar*", de: "Klavierkonzert, *Peer Gynt*, *Lyrische Stücke*" }
   bio:
     en: |-
       Grieg was born in Bergen, on Norway's west coast, in 1843. His mother, Gesine, was a music teacher and gave him his first piano lessons when he was six. In 1858 the famous Norwegian violinist Ole Bull, a friend of the family, persuaded his parents to send the fifteen-year-old to the Leipzig Conservatory. In 1860 he survived pleurisy and tuberculosis, which left him with a ruined left lung for the rest of his life.
@@ -1057,18 +1085,24 @@
       1863'ten başlayarak üç yılını Kopenhag'da geçirdi; orada genç Norveçli besteci Rikard Nordraak ile yakın dost oldu. Nordraak 1866'da ölünce Grieg onun için bir cenaze marşı yazdı. 1867'de kuzeni, soprano Nina Hagerup ile evlendi; Nina ömrü boyunca onun şarkılarını söyledi. Ertesi yıl yazdığı Piyano Konçertosu adını Avrupa'ya duyurdu; Henrik Ibsen'in *Peer Gynt* oyunu için yazdığı, "Sabah" ve "Dağ Kralının Sarayında" bölümlerini de içeren müzik ise onu her yerde tanınır kıldı.
 
       Grieg en iyi eserlerini küçük biçimlerde verdi: şarkılar ve on kitapta yayımlanan altmış altı piyano parçası, *Lirik Parçalar*. Norveç halk dansları ve keman ezgileri müziğinin her yerinde duyulur. Tek senfonisini geri çekti ve yalnızca bir konçerto tamamladı. 1907'de Bergen'de öldü. Evi Troldhaugen bugün bir müze; onun ve Nina'nın külleri yakındaki kayalığa oyulmuş bir mezarda yatıyor.
+    de: |-
+      Grieg wurde 1843 in Bergen an der Westküste Norwegens geboren. Seine Mutter Gesine war Musiklehrerin und gab ihm mit sechs Jahren den ersten Klavierunterricht. 1858 überredete der berühmte norwegische Geiger Ole Bull, ein Freund der Familie, die Eltern, den Fünfzehnjährigen an das Leipziger Konservatorium zu schicken. 1860 überstand er eine Rippenfellentzündung und eine Tuberkulose; sein linker Lungenflügel blieb für den Rest seines Lebens zerstört.
+
+      Ab 1863 verbrachte er drei Jahre in Kopenhagen, wo er sich eng mit dem jungen norwegischen Komponisten Rikard Nordraak anfreundete; als Nordraak 1866 starb, schrieb Grieg für ihn einen Trauermarsch. 1867 heiratete er seine Cousine, die Sopranistin Nina Hagerup, die zeitlebens seine Lieder sang. Das Klavierkonzert, im Jahr darauf entstanden, machte ihn in ganz Europa bekannt, seine Musik zu Henrik Ibsens Drama *Peer Gynt*, mit „Morgenstimmung“ und „In der Halle des Bergkönigs“, schließlich in aller Welt.
+
+      Seine besten Werke schuf Grieg in kleinen Formen: in Liedern und in den sechsundsechzig *Lyrischen Stücken* für Klavier, erschienen in zehn Heften. Norwegische Volkstänze und Fiedelweisen ziehen sich durch seine Musik. Seine einzige Sinfonie zog er zurück, und er vollendete nur ein einziges Konzert. Er starb 1907 in Bergen. Sein Haus Troldhaugen ist heute ein Museum, und die Asche von Edvard und Nina Grieg ruht in einer Gruft im Felsen gleich daneben.
   portrait:
     artist: Eilif Peterssen
-    title: { en: Portrait of the Composer Edvard Grieg, tr: Besteci Edvard Grieg'in Portresi }
+    title: { en: Portrait of the Composer Edvard Grieg, tr: Besteci Edvard Grieg'in Portresi, de: "Bildnis des Komponisten Edvard Grieg" }
     year: "1891"
-    collection: { en: "Nasjonalmuseet, Oslo", tr: "Nasjonalmuseet, Oslo" }
+    collection: { en: "Nasjonalmuseet, Oslo", tr: "Nasjonalmuseet, Oslo", de: "Nasjonalmuseet, Oslo" }
     image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Eilif_Peterssen_-_Portrait_of_the_Composer_Edvard_Grieg_-_NG.M.00396_-_National_Museum_of_Art,_Architecture_and_Design.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Eilif_Peterssen_-_Portrait_of_the_Composer_Edvard_Grieg_-_NG.M.00396_-_National_Museum_of_Art,_Architecture_and_Design.jpg
     width: 4000
     height: 3632
     license: Public domain painting (PD-Art, artist d. 1928); museum photograph CC BY 4.0
     license_url: https://creativecommons.org/licenses/by/4.0/
-    credit_line: { en: "Photo: Nasjonalmuseet, Oslo, CC BY 4.0", tr: "Fotoğraf: Nasjonalmuseet, Oslo, CC BY 4.0" }
+    credit_line: { en: "Photo: Nasjonalmuseet, Oslo, CC BY 4.0", tr: "Fotoğraf: Nasjonalmuseet, Oslo, CC BY 4.0", de: "Foto: Nasjonalmuseet, Oslo, CC BY 4.0" }
     focal_y: 0.25
     hero: { width: 1982, height: 1800, bytes: 549089 }
     thumb: { width: 330, height: 300, bytes: 10903 }
@@ -1188,20 +1222,23 @@
   birthday_note:
     en: "In 1932, aged 75, Elgar recorded the Violin Concerto with the 16-year-old Yehudi Menuhin. The old composer and the young violinist became friends."
     tr: "Elgar 1932’de, 75 yaşındayken, Keman Konçertosu’nu 16 yaşındaki Yehudi Menuhin’le kaydetti. Yaşlı besteciyle genç kemancı dost oldular."
+    de: "1932 nahm Elgar mit 75 Jahren sein Violinkonzert mit dem 16-jährigen Yehudi Menuhin auf. Der alte Komponist und der junge Geiger wurden Freunde."
   birthday_line:
     en: "Born on this day in 1857, in Lower Broadheath."
     tr: "1857’de bugün Lower Broadheath’te doğdu."
+    de: "An diesem Tag im Jahr 1857 in Lower Broadheath geboren."
   died: 1934
   era: late_romantic
   names:
     en: { name: Edward Elgar, short: Elgar }
     tr: { name: Edward Elgar, short: Elgar, short_genitive: Elgar’ın }
-  nationality: { en: English, tr: İngiliz }
+    de: { name: Edward Elgar, short: Elgar, short_genitive: Elgars }
+  nationality: { en: English, tr: İngiliz, de: englisch }
   facts:
-    born: { en: "2 June 1857, Lower Broadheath", tr: "2 Haziran 1857, Lower Broadheath" }
-    died: { en: "23 February 1934, Worcester", tr: "23 Şubat 1934, Worcester" }
-    symphonies: { en: "Two (a third completed from his sketches by Anthony Payne)", tr: "İki (üçüncüsü eskizlerinden Anthony Payne tarafından tamamlandı)" }
-    best_known_for: { en: "*Enigma Variations*, Cello Concerto, *Pomp and Circumstance* marches", tr: "*Enigma Varyasyonları*, Viyolonsel Konçertosu, *Pomp and Circumstance* marşları" }
+    born: { en: "2 June 1857, Lower Broadheath", tr: "2 Haziran 1857, Lower Broadheath", de: "2. Juni 1857, Lower Broadheath" }
+    died: { en: "23 February 1934, Worcester", tr: "23 Şubat 1934, Worcester", de: "23. Februar 1934, Worcester" }
+    symphonies: { en: "Two (a third completed from his sketches by Anthony Payne)", tr: "İki (üçüncüsü eskizlerinden Anthony Payne tarafından tamamlandı)", de: "Zwei (eine dritte vollendete Anthony Payne aus seinen Skizzen)" }
+    best_known_for: { en: "*Enigma Variations*, Cello Concerto, *Pomp and Circumstance* marches", tr: "*Enigma Varyasyonları*, Viyolonsel Konçertosu, *Pomp and Circumstance* marşları", de: "*Enigma-Variationen*, Cellokonzert, *Pomp and Circumstance*-Märsche" }
   bio:
     en: |-
       Elgar was born in 1857 in Lower Broadheath, a village near Worcester, the son of a piano tuner who kept a music shop in the city. Apart from piano and violin lessons, he was almost entirely self-taught. For years he earned his living locally: teaching, playing the violin in festival orchestras, conducting, and writing music for whatever ensembles were at hand, from a wind quintet to the band of a nearby asylum. In 1889 he married Caroline Alice Roberts, a general’s daughter eight years older than him, whose family disapproved of the match. She became his business manager and a perceptive critic of his music.
@@ -1215,14 +1252,20 @@
       Başarı geç geldi. 1899’da, 42 yaşındayken, dostlarının müzikal portrelerinden oluşan *Enigma Varyasyonları* onu tanıttı; 1900’de *Gerontius’un Rüyası* izledi. 1904’te şövalye unvanı aldı. Birinci Senfonisi (1908) bir yıldan biraz uzun bir sürede yüze yakın kez çalındı; 1910’da Keman Konçertosu geldi. Birinci Dünya Savaşı sırasında, ilk *Pomp and Circumstance* marşındaki bir ezgiyle söylenen “Land of Hope and Glory” her zamankinden popüler oldu; Elgar ise boşuna daha az milliyetçi sözler istedi.
 
       Savaştan sonra müziği modası geçmiş sayıldı. Sussex ormanlarındaki bir kulübede üç oda müziği eseri, ardından son büyük eseri Viyolonsel Konçertosu’nu (1919) yazdı. Alice 1920’de öldü ve Elgar bir daha büyük ölçekli bir eser tamamlamadı; yine de gramofonu ciddiye alan ilk bestecilerden biri olarak kendi müziğinin çoğunu kaydetti ve 1924’te Kralın Müzik Ustası (Master of the King’s Music) oldu. 1934’te Worcester’da öldü; geride bıraktığı Üçüncü Senfoni eskizlerini besteci Anthony Payne sonradan tamamladı.
+    de: |-
+      Elgar wurde 1857 in Lower Broadheath geboren, einem Dorf bei Worcester, als Sohn eines Klavierstimmers, der in der Stadt ein Musikaliengeschäft führte. Abgesehen von Klavier- und Geigenstunden brachte er sich fast alles selbst bei. Jahrelang verdiente er seinen Lebensunterhalt in der Gegend: Er unterrichtete, spielte Geige in Festivalorchestern, dirigierte und schrieb Musik für jedes Ensemble, das gerade zur Verfügung stand, vom Bläserquintett bis zur Kapelle einer nahen Heilanstalt. 1889 heiratete er Caroline Alice Roberts, eine acht Jahre ältere Generalstochter, deren Familie die Verbindung missbilligte. Alice wurde seine Managerin und eine scharfsinnige Kritikerin seiner Musik.
+
+      Der Erfolg kam spät. 1899, mit 42 Jahren, machten ihn die *Enigma-Variationen*, eine Reihe musikalischer Porträts seiner Freunde, berühmt, und 1900 folgte *The Dream of Gerontius*. 1904 wurde er zum Ritter geschlagen. Seine 1. Sinfonie (1908) wurde in gut einem Jahr rund hundertmal gespielt, und 1910 folgte das Violinkonzert. Im Ersten Weltkrieg wurde „Land of Hope and Glory“, gesungen auf eine Melodie aus seinem ersten *Pomp and Circumstance*-Marsch, beliebter denn je, obwohl sich Elgar vergeblich einen weniger nationalistischen Text wünschte.
+
+      Nach dem Krieg geriet seine Musik aus der Mode. In einem Häuschen in den Wäldern von Sussex schrieb er drei Kammermusikwerke und dann das Cellokonzert (1919), sein letztes großes Werk. Alice starb 1920, und er vollendete keine groß angelegten Werke mehr. Dafür nahm er als einer der ersten Komponisten das Grammophon ernst und spielte einen Großteil seiner eigenen Musik ein; 1924 wurde er Master of the King’s Music. Er starb 1934 in Worcester und hinterließ Skizzen zu einer 3. Sinfonie, die der Komponist Anthony Payne später vollendete.
   portrait:
     # Master in the originals cache is CROPPED (glass-negative border and handwritten caption):
     # elgar.source.jpg cropped to 3069 × 4208 at offset 316,379. Do not pass --refresh for this id.
-    artist: { en: Bain News Service, tr: Bain News Service }
-    title: { en: Sir Edward Elgar, tr: Sir Edward Elgar }
+    artist: { en: Bain News Service, tr: Bain News Service, de: "Bain News Service" }
+    title: { en: Sir Edward Elgar, tr: Sir Edward Elgar, de: "Sir Edward Elgar" }
     # Published in US newspapers in May 1924 (Keystone View Co. print); the sitting date is unknown.
     year: "1924"
-    collection: { en: "Library of Congress, Washington, D.C.", tr: "Kongre Kütüphanesi, Washington" }
+    collection: { en: "Library of Congress, Washington, D.C.", tr: "Kongre Kütüphanesi, Washington", de: "Library of Congress, Washington, D.C." }
     image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Sir_Edw._Elgar_LCCN2014716700.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Sir_Edw._Elgar_LCCN2014716700.jpg
     width: 3069
@@ -1306,20 +1349,23 @@
   birthday_note:
     en: "In 1705 Bach travelled about 450 km from Arnstadt to Lübeck, reportedly on foot, to hear the organist Dieterich Buxtehude, and stayed some three months longer than the leave allowed."
     tr: "Bach 1705’te orgcu Dieterich Buxtehude’yi dinlemek için Arnstadt’tan Lübeck’e 450 km kadar yol gitti, anlatılana göre yürüyerek; izninden üç ay kadar fazla kaldı."
+    de: "1705 reiste Bach rund 450 Kilometer von Arnstadt nach Lübeck, angeblich zu Fuß, um den Organisten Dieterich Buxtehude zu hören, und blieb etwa drei Monate länger, als sein Urlaub erlaubte."
   birthday_line:
     en: "Born on this day in 1685 (Old Style), in Eisenach."
     tr: "1685’te bugün (eski takvimle) Eisenach’ta doğdu."
+    de: "An diesem Tag im Jahr 1685 (nach julianischem Kalender) in Eisenach geboren."
   died: 1750
   era: baroque
   names:
     en: { name: Johann Sebastian Bach, short: Bach }
     tr: { name: Johann Sebastian Bach, short: Bach, short_genitive: Bach’ın }
-  nationality: { en: German, tr: Alman }
+    de: { name: Johann Sebastian Bach, short: Bach, short_genitive: Bachs }
+  nationality: { en: German, tr: Alman, de: deutsch }
   facts:
-    born: { en: "21 March 1685 (Old Style), Eisenach", tr: "21 Mart 1685 (eski takvim), Eisenach" }
-    died: { en: "28 July 1750, Leipzig", tr: "28 Temmuz 1750, Leipzig" }
-    symphonies: { en: "None (the form came after his time)", tr: "Yok (bu tür ondan sonra doğdu)" }
-    best_known_for: { en: "*Brandenburg Concertos*, *St Matthew Passion*, *The Well-Tempered Clavier*", tr: "*Brandenburg Konçertoları*, *Matta Pasyonu*, *İyi Düzenlenmiş Klavye*" }
+    born: { en: "21 March 1685 (Old Style), Eisenach", tr: "21 Mart 1685 (eski takvim), Eisenach", de: "21. März 1685 (julianischer Kalender), Eisenach" }
+    died: { en: "28 July 1750, Leipzig", tr: "28 Temmuz 1750, Leipzig", de: "28. Juli 1750, Leipzig" }
+    symphonies: { en: "None (the form came after his time)", tr: "Yok (bu tür ondan sonra doğdu)", de: "Keine (die Gattung entstand erst nach ihm)" }
+    best_known_for: { en: "*Brandenburg Concertos*, *St Matthew Passion*, *The Well-Tempered Clavier*", tr: "*Brandenburg Konçertoları*, *Matta Pasyonu*, *İyi Düzenlenmiş Klavye*", de: "*Brandenburgische Konzerte*, *Matthäus-Passion*, *Das Wohltemperierte Klavier*" }
   bio:
     en: |-
       Bach was born in Eisenach in 1685, the youngest child of a town musician, into a family that had produced musicians for generations. Orphaned at ten, he lived for five years with his eldest brother, an organist, and went on to work as an organist himself in Arnstadt and Mühlhausen and then at the court of Weimar, where he became known above all as a brilliant player.
@@ -1333,11 +1379,17 @@
       1717'de, kendisi de tutkulu bir müzisyen olan ve ona iyi ücret ödeyen Anhalt-Köthen Prensi Leopold'ün müzik yönetmeni oldu. Kalvinist saray pek kilise müziğine ihtiyaç duymadığı için Bach orada çalgı müziği yazdı; *Brandenburg Konçertoları* da bunlar arasındadır. 1723'te Leipzig'e Thomaskantor olarak geçti; kentin başlıca kiliselerinin ve Thomas Okulu'nun müziğinden sorumluydu ve bu görevi 27 yıl sürdürdü. Orada yıllık döngüler hâlinde kilise kantatları, *Matta Pasyonu*'nu ve daha sonra *Si minör Missa*'yı yazdı.
 
       Yirmi çocuğu oldu; dördü besteci oldu. 1750'de ölümünden sonra daha çok bir orgcu olarak hatırlandı ve müziği eski moda sayıldı. Mendelssohn'un 1829'da *Matta Pasyonu*'nu seslendirmesi, o günden beri hiç durmayan bir yeniden keşfi başlattı. [[fugue|Füg]] ustalığı ve birkaç ezgiyi bir arada örme becerisi bugün Batı müziğinin temellerinden biri sayılıyor.
+    de: |-
+      Bach wurde 1685 in Eisenach geboren, als jüngstes Kind eines Stadtmusikers, in eine Familie, die seit Generationen Musiker hervorgebracht hatte. Mit zehn Jahren verlor er beide Eltern und lebte danach fünf Jahre bei seinem ältesten Bruder, einem Organisten. Später wirkte er selbst als Organist in Arnstadt und Mühlhausen und dann am Weimarer Hof, wo er vor allem durch sein glänzendes Spiel bekannt wurde.
+
+      1717 wurde er Kapellmeister des Fürsten Leopold von Anhalt-Köthen, eines begeisterten Musikers, der ihn gut bezahlte. Der calvinistische Hof brauchte wenig Kirchenmusik, und so schrieb Bach dort Instrumentalwerke, darunter die *Brandenburgischen Konzerte*. 1723 ging er als Thomaskantor nach Leipzig. Er war dort für die Musik der Hauptkirchen der Stadt und der Thomasschule verantwortlich und hatte das Amt 27 Jahre lang inne. In Leipzig schrieb er ganze Jahrgänge von Kirchenkantaten, die *Matthäus-Passion* und später die *h-Moll-Messe*.
+
+      Er hatte zwanzig Kinder, von denen vier Komponisten wurden. Nach seinem Tod 1750 erinnerte man sich an ihn vor allem als Organisten, und seine Musik galt als altmodisch. Mendelssohns Aufführung der *Matthäus-Passion* 1829 löste eine Wiederentdeckung aus, die bis heute anhält. Seine Meisterschaft in der [[fugue|Fuge]] und im Verweben mehrerer Melodien gilt heute als eines der Fundamente der westlichen Musik.
   portrait:
     artist: Elias Gottlob Haussmann
-    title: { en: Johann Sebastian Bach, tr: Johann Sebastian Bach }
+    title: { en: Johann Sebastian Bach, tr: Johann Sebastian Bach, de: "Johann Sebastian Bach" }
     year: "1746"
-    collection: { en: "Stadtgeschichtliches Museum, Leipzig", tr: "Stadtgeschichtliches Museum, Leipzig" }
+    collection: { en: "Stadtgeschichtliches Museum, Leipzig", tr: "Stadtgeschichtliches Museum, Leipzig", de: "Stadtgeschichtliches Museum, Leipzig" }
     image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Johann_Sebastian_Bach_1746.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Johann_Sebastian_Bach_1746.jpg
     width: 2616
@@ -1415,12 +1467,13 @@
   names:
     en: { name: Thomas Tallis, short: Tallis }
     tr: { name: Thomas Tallis, short: Tallis }
-  nationality: { en: English, tr: İngiliz }
+    de: { name: Thomas Tallis, short: Tallis, short_genitive: Tallis’ }
+  nationality: { en: English, tr: İngiliz, de: englisch }
   facts:
-    born: { en: "c. 1505, probably Kent", tr: "y. 1505, büyük olasılıkla Kent" }
-    died: { en: "November 1585, Greenwich", tr: "Kasım 1585, Greenwich" }
-    symphonies: { en: "None (the form did not exist yet)", tr: "Yok (bu tür henüz ortada yoktu)" }
-    best_known_for: { en: "*Spem in alium*, *Lamentations of Jeremiah*, English anthems", tr: "*Spem in alium*, *Yeremya'nın Ağıtları*, İngilizce ilahiler" }
+    born: { en: "c. 1505, probably Kent", tr: "y. 1505, büyük olasılıkla Kent", de: "um 1505, wahrscheinlich Kent" }
+    died: { en: "November 1585, Greenwich", tr: "Kasım 1585, Greenwich", de: "November 1585, Greenwich" }
+    symphonies: { en: "None (the form did not exist yet)", tr: "Yok (bu tür henüz ortada yoktu)", de: "Keine (die Gattung gab es noch nicht)" }
+    best_known_for: { en: "*Spem in alium*, *Lamentations of Jeremiah*, English anthems", tr: "*Spem in alium*, *Yeremya'nın Ağıtları*, İngilizce ilahiler", de: "*Spem in alium*, *Lamentationes Jeremiae*, englische Anthems" }
   bio:
     en: |-
       Almost nothing is known about Tallis's early life. He was probably born in Kent around 1505, and the first record of him, from 1531, shows him as organist of the priory at Dover. He then worked at a London church and at Waltham Abbey in Essex until it was closed in 1540, when Henry VIII dissolved the monasteries, and after that sang at Canterbury Cathedral.
@@ -1434,14 +1487,20 @@
       Yaklaşık 1543'ten itibaren hükümdarın kendi korosu olan Chapel Royal'in üyesiydi ve sırasıyla dört Tudor hükümdarına hizmet etti: VIII. Henry, VI. Edward, I. Mary ve I. Elizabeth. Resmî din Katoliklik ile Protestanlık arasında gidip gelirken o bir dönem için Latince, ardından gelen dönem için İngilizce müzik yazdı ve çevresindeki dinsel çatışmalardan uzak durmayı başarmış görünüyor. 1552 dolaylarında evlendi ve Greenwich'te yaşadı.
 
       1575'te Elizabeth, Tallis'e ve eski öğrencisi William Byrd'e çok sesli müzik basma tekelini verdi; ikisi birlikte Latince motetlerden oluşan *Cantiones sacrae* derlemesini yayımladı. Tallis Kasım 1585'te Greenwich'te öldü; Byrd onun için bir ağıt yazdı. Hayattayken yapılmış hiçbir portresi günümüze ulaşmadı. Kısa İngilizce ilahilerden *Spem in alium*'un kırk sesine kadar müziği bugün de kiliselerde ve konser salonlarında söyleniyor.
+    de: |-
+      Über Tallis’ Jugend ist fast nichts bekannt. Wahrscheinlich wurde er um 1505 in Kent geboren; das erste Zeugnis von ihm, aus dem Jahr 1531, nennt ihn als Organisten des Priorats in Dover. Danach wirkte er an einer Londoner Kirche und an der Waltham Abbey in Essex, bis die Abtei 1540 geschlossen wurde, als Heinrich VIII. die Klöster auflöste, und sang anschließend an der Kathedrale von Canterbury.
+
+      Ab etwa 1543 gehörte er der Chapel Royal an, dem Hofchor der englischen Krone, und diente nacheinander vier Tudor-Herrschern: Heinrich VIII., Eduard VI., Maria I. und Elisabeth I. Während die Staatsreligion zwischen Katholizismus und Protestantismus hin- und herschwankte, schrieb er für die eine Regentschaft lateinische, für die folgende englische Musik, und er scheint sich aus den religiösen Konflikten um ihn herum herausgehalten zu haben. Um 1552 heiratete er; er lebte in Greenwich.
+
+      1575 verlieh Elisabeth Tallis und seinem früheren Schüler William Byrd das alleinige Recht, mehrstimmige Musik zu drucken, und gemeinsam veröffentlichten die beiden eine Sammlung lateinischer Motetten, die *Cantiones sacrae*. Tallis starb im November 1585 in Greenwich, und Byrd schrieb eine Elegie auf ihn. Kein Bildnis aus seiner Lebenszeit ist erhalten. Seine Musik, von kurzen englischen Anthems bis zu den vierzig Stimmen von *Spem in alium*, erklingt bis heute in Kirchen und Konzertsälen.
   portrait:
     # No portrait from life survives. This 18th-century engraving (Niccolò Haym after Gerard Vandergucht)
     # was made some 150 years after his death; the caption says so. Master cropped to the oval plate
     # (the reproduction's lower part holds his signature and name). See composers-sources.md.
-    artist: { en: "Niccolò Haym, after Gerard Vandergucht", tr: "Niccolò Haym, Gerard Vandergucht'tan" }
-    title: { en: "Thomas Tallis, an imagined likeness", tr: "Thomas Tallis, hayalî bir portre" }
+    artist: { en: "Niccolò Haym, after Gerard Vandergucht", tr: "Niccolò Haym, Gerard Vandergucht'tan", de: "Niccolò Haym, nach Gerard Vandergucht" }
+    title: { en: "Thomas Tallis, an imagined likeness", tr: "Thomas Tallis, hayalî bir portre", de: "Thomas Tallis, ein Fantasiebildnis" }
     year: "18th century"
-    collection: { en: "Engraving, reproduced in The Musical Times, 1913", tr: "Gravür, The Musical Times'ta yayımlanmış, 1913" }
+    collection: { en: "Engraving, reproduced in The Musical Times, 1913", tr: "Gravür, The Musical Times'ta yayımlanmış, 1913", de: "Stich, wiedergegeben in The Musical Times, 1913" }
     image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Tallis_001.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Thomas_Tallis_001.jpg
     width: 1964
@@ -1462,20 +1521,23 @@
   birthday_note:
     en: "*Vltava* follows the river from two small springs, past a hunt, a village wedding and nymphs dancing by moonlight, all the way to Prague. Smetana wrote it after going completely deaf."
     tr: "*Vltava* nehri iki küçük kaynaktan başlayıp bir avın, bir köy düğününün ve ay ışığında dans eden su perilerinin yanından geçerek Prag’a kadar izler. Smetana bu eseri tamamen sağır olduktan sonra yazdı."
+    de: "*Die Moldau* folgt dem Fluss von zwei kleinen Quellen an einer Jagd, einer Bauernhochzeit und im Mondlicht tanzenden Nymphen vorbei bis nach Prag. Smetana schrieb das Werk, nachdem er völlig ertaubt war."
   birthday_line:
     en: "Born on this day in 1824, in Litomyšl."
     tr: "1824’te bugün Litomyšl’de doğdu."
+    de: "An diesem Tag im Jahr 1824 in Leitomischl geboren."
   died: 1884
   era: romantic
   names:
     en: { name: Bedřich Smetana, short: Smetana }
     tr: { name: Bedřich Smetana, short: Smetana, short_genitive: Smetana’nın }
-  nationality: { en: Czech, tr: Çek }
+    de: { name: Bedřich Smetana, short: Smetana, short_genitive: Smetanas }
+  nationality: { en: Czech, tr: Çek, de: tschechisch }
   facts:
-    born: { en: "2 March 1824, Litomyšl", tr: "2 Mart 1824, Litomyšl" }
-    died: { en: "12 May 1884, Prague", tr: "12 Mayıs 1884, Prag" }
-    symphonies: { en: "One, the *Triumphal Symphony* (1853)", tr: "Bir, *Triumf Senfonisi* (1853)" }
-    best_known_for: { en: "*Má vlast*, *The Bartered Bride*", tr: "*Má vlast* (Vatanım), *Satılmış Gelin*" }
+    born: { en: "2 March 1824, Litomyšl", tr: "2 Mart 1824, Litomyšl", de: "2. März 1824, Leitomischl" }
+    died: { en: "12 May 1884, Prague", tr: "12 Mayıs 1884, Prag", de: "12. Mai 1884, Prag" }
+    symphonies: { en: "One, the *Triumphal Symphony* (1853)", tr: "Bir, *Triumf Senfonisi* (1853)", de: "Eine, die *Triumph-Sinfonie* (1853)" }
+    best_known_for: { en: "*Má vlast*, *The Bartered Bride*", tr: "*Má vlast* (Vatanım), *Satılmış Gelin*", de: "*Má vlast*, *Die verkaufte Braut*" }
   bio:
     en: |-
       Smetana was born in 1824 in Litomyšl, in Bohemia, then part of the Habsburg Empire, the son of a prosperous brewer. Like most educated Czechs of his day he grew up speaking German, and he learned to write good Czech only as an adult. He played in public at six, studied music in Prague, and in 1848 briefly joined the uprising there. Liszt, to whom he wrote for help that year, became a friend and supporter.
@@ -1489,12 +1551,18 @@
       Prag'da geçimini sağlayamayınca İsveç'te, Göteborg'da öğretmen ve koro şefi olarak beş yıl geçirdi; 1860'ların başında, Çek kültürünün filizlenmeye başladığı bir dönemde geri döndü. Komik operası *Satılmış Gelin* (1866) büyük başarı kazandı ve Çek operasının ilk yuvası olan Prag Geçici Tiyatrosu'nun baş şefliğine getirildi; ama rakipleri müziğini Wagner'e fazla yakın bulup ona saldırdı.
 
       1874'te tamamen sağır oldu ve tiyatrodan ayrılmak zorunda kaldı. Sonraki yıllarda en güzel eserlerinden bazılarını yazdı: vatanını anlatan altı orkestra tablosundan oluşan *Má vlast* döngüsü ve uzun, tiz bir notanın sağırlığının başlangıcını anlattığı *Hayatımdan* adlı yaylı dörtlüsü. Ardından sağlığı çöktü ve 1884'te Prag'da bir akıl hastanesinde öldü. Kendi ülkesinde Çek müziğinin babası sayılır.
+    de: |-
+      Smetana wurde 1824 in Leitomischl in Böhmen geboren, das damals zum Habsburgerreich gehörte, als Sohn eines wohlhabenden Bierbrauers. Wie die meisten gebildeten Tschechen seiner Zeit wuchs er mit der deutschen Sprache auf; gutes Tschechisch schreiben lernte er erst als Erwachsener. Mit sechs Jahren trat er öffentlich auf, er studierte Musik in Prag und schloss sich 1848 kurz dem Aufstand in der Stadt an. Liszt, den er im selben Jahr brieflich um Hilfe bat, wurde sein Freund und Förderer.
+
+      Da er in Prag nicht von der Musik leben konnte, verbrachte er fünf Jahre im schwedischen Göteborg als Lehrer und Chorleiter. Anfang der 1860er-Jahre kehrte er zurück, als die tschechische Kultur aufzublühen begann. Seine komische Oper *Die verkaufte Braut* (1866) wurde ein großer Erfolg, und er wurde Erster Kapellmeister am Prager Interimstheater, der ersten Heimstätte der tschechischen Oper, obwohl Gegner seine Musik als zu wagnerisch angriffen.
+
+      1874 ertaubte er völlig und musste das Theater verlassen. In den folgenden Jahren schrieb er einige seiner schönsten Werke, darunter *Má vlast*, einen Zyklus von sechs Orchesterbildern seiner Heimat, und das Streichquartett *Aus meinem Leben*, in dem ein langer, hoher Ton den Beginn seiner Taubheit darstellt. Danach brach seine Gesundheit zusammen, und er starb 1884 in einer Prager Nervenheilanstalt. In seiner Heimat gilt er als Vater der tschechischen Musik.
   portrait:
-    artist: { en: "Unknown photographer (copy by Bain News Service)", tr: "Bilinmeyen fotoğrafçı (Bain News Service kopyası)" }
-    title: { en: Bedřich Smetana, tr: Bedřich Smetana }
+    artist: { en: "Unknown photographer (copy by Bain News Service)", tr: "Bilinmeyen fotoğrafçı (Bain News Service kopyası)", de: "Fotograf unbekannt (Kopie von Bain News Service)" }
+    title: { en: Bedřich Smetana, tr: Bedřich Smetana, de: "Bedřich Smetana" }
     # The Bain copy negative is captioned "1900" (unverified); the photograph itself predates Smetana's death in 1884.
     year: "before 1884"
-    collection: { en: "Library of Congress, Washington, D.C.", tr: "Kongre Kütüphanesi, Washington" }
+    collection: { en: "Library of Congress, Washington, D.C.", tr: "Kongre Kütüphanesi, Washington", de: "Library of Congress, Washington, D.C." }
     image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Smetana_LCCN2014716851_(cropped).jpg
     source_url: https://commons.wikimedia.org/wiki/File:Smetana_LCCN2014716851_(cropped).jpg
     width: 3173
