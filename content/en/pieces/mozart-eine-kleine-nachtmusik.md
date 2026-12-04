@@ -44,7 +44,7 @@ painting:
 - Mozart entered the work in his own catalogue of compositions on 10 August 1787, in Vienna. He was in the middle of writing his opera *Don Giovanni* at the time.
 - Nobody knows why he wrote it, who asked for it, or whether it was ever played in his lifetime. Most of his serenades were commissions, so it may have been one whose first performance simply went unrecorded.
 - The famous name comes from that catalogue entry, which begins "Eine kleine Nacht-Musick". It means "a little night music", but Mozart was probably just noting that he had finished "a little serenade", not giving it a title.
-- The same entry lists five movements, with a minuet and trio after the opening Allegro. That movement is lost; no one knows who removed it. The serenade was published only around 1827, long after Mozart's death, when his widow Constanze sold it to a publisher with a bundle of his manuscripts.
+- The same entry lists five movements, with a minuet and trio after the opening Allegro. That movement is lost; no one knows who removed it. The serenade was published only around 1827, long after Mozart's death; his widow Constanze had sold it to a publisher in 1799 with a bundle of his manuscripts.
 - It is written for five string players (two violins, viola, cello and double bass) but is usually played, as here, by a string orchestra.
 - In one line: a brisk, sunny opening (I), a gentle song with a darker middle (II), a firm little dance (III), a quick, playful finale (IV).
 

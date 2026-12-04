@@ -44,7 +44,7 @@ painting:
 ### Genel bakış
 
 - Eylül 1850'de Robert ve Clara Schumann, Robert'in kentin müzik direktörü olduğu Ren kıyısındaki Düsseldorf'a taşındı. Karşılama sıcaktı, Schumann'ın keyfi yerindeydi. Bu senfoniyi Kasım ve Aralık 1850'de, beş hafta kadar içinde yazdı.
-- Eylül sonunda ve Kasım başında Köln'e gidip o sırada hâlâ bitmemiş olan katedrali gezdi. Dördüncü bölümün ilk başlığı "ağırbaşlı bir törene eşlik eder gibi" idi. Bölüm çoğu zaman, Köln Başpiskoposu'nun 12 Kasım 1850'de kardinal yapıldığı törenle ilişkilendirilir; ama Schumann'ın günlüğü o gün orada olmadığını düşündürür.
+- Eylül sonunda ve Kasım başında Köln'e gidip o sırada hâlâ bitmemiş olan katedrali gezdi. Dördüncü bölümün ilk başlığı "ağırbaşlı bir törene eşlik eder gibi" idi. Bölüm çoğu zaman, Köln Başpiskoposu'nun kardinalliğe yükselişini kutlayan 12 Kasım 1850 tarihli katedral töreniyle ilişkilendirilir; ama Schumann'ın günlüğü o gün orada olmadığını düşündürür.
 - İlk seslendirmeyi Şubat 1851'de Düsseldorf'ta kendisi yönetti; dinleyiciler bölümlerin arasında alkışladı. Bestelediği son senfoni budur. 3 numarayı taşıması, 1841 tarihli Re minör senfonisinin sonradan elden geçirilip 4 numarayla yayımlanmasındandır.
 - Dört yerine beş bölümü vardır ve "Ren" adı Schumann'ın değildir: ilk biyografi yazarı Wilhelm Joseph von Wasielewski'den gelir. Schumann betimleyici başlıkları yayından önce kaldırdı; dinleyicinin müziği kendi başına duymasını istiyordu.
 - Tek cümleyle: adımlarını geniş atan, güneşli bir açılış (I), yuvarlanıp giden bir köy dansı (II), sessiz bir ara müzik (III), yüksek kemerlerin altında ağırbaşlı bir tören (IV), şenlikli bir final (V).

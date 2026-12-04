@@ -45,7 +45,7 @@ painting:
 - Mozart eseri 10 Ağustos 1787'de, Viyana'da, kendi eser kataloğuna kaydetti. O sırada *Don Giovanni* operasını yazmakla meşguldü.
 - Neden yazdığını, kimin istediğini ya da sağlığında hiç çalınıp çalınmadığını kimse bilmiyor. Serenatlarının çoğu ısmarlamaydı; bu da ilk seslendirilişi kayda geçmemiş bir sipariş olabilir.
 - Ünlü adı, "Eine kleine Nacht-Musick" diye başlayan o katalog kaydından geliyor. Anlamı "küçük bir gece müziği"; ama Mozart büyük olasılıkla esere bir ad koymuyor, yalnızca "küçük bir serenat" bitirdiğini not ediyordu.
-- Aynı kayıt beş bölüm sayıyor: açılıştaki Allegro'dan sonra bir menuet ve trio daha var. O bölüm kayıp; kimin çıkardığı bilinmiyor. Serenat ancak 1827 dolaylarında, Mozart'ın ölümünden çok sonra yayımlandı: dul eşi Constanze, kocasının bir yığın el yazmasıyla birlikte onu bir yayıncıya sattı.
+- Aynı kayıt beş bölüm sayıyor: açılıştaki Allegro'dan sonra bir menuet ve trio daha var. O bölüm kayıp; kimin çıkardığı bilinmiyor. Serenat ancak 1827 dolaylarında, Mozart'ın ölümünden çok sonra yayımlandı; dul eşi Constanze onu 1799'da, kocasının bir yığın el yazmasıyla birlikte bir yayıncıya satmıştı.
 - Beş yaylı çalgı için yazılmış (iki keman, viyola, çello ve kontrbas), ama genellikle burada olduğu gibi bir yaylı çalgılar orkestrasıyla çalınıyor.
 - Tek cümleyle: canlı, güneşli bir açılış (I), ortası kararan yumuşak bir şarkı (II), kısa ve kararlı bir dans (III), hızlı, oyunbaz bir final (IV).
 

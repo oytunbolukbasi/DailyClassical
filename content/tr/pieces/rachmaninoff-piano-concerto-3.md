@@ -63,7 +63,7 @@ painting:
 - Rahmaninov konçertoyu 1909 yazında yazdı ve 23 Eylül'de, ilk Amerika turnesinden hemen önce bitirdi. Eseri bu turne için yazmıştı; zamanı o kadar azdı ki yolculuk sırasında sessiz bir klavye üzerinde çalıştı.
 - İlk seslendirilişinde piyanoyu 28 Kasım 1909'da New York'ta kendisi çaldı; New York Senfoni Derneği'ni Walter Damrosch yönetti. İki ay sonra eseri bir kez de Gustav Mahler yönetiminde çaldı ve Mahler'in her ayrıntıyı, öngörülen saati çoktan aşarak nasıl çalıştırdığını hep hatırladı.
 - Konçerto, onu hiçbir zaman konserde çalmayan piyanist Josef Hofmann'a ithaf edilmiştir. Rahmaninov bu konçertoyu, "çalması rahatsız" bulduğu İkinci'ye tercih ederdi.
-- Yazılmış en zor piyano konçertolarından biri olarak tanınır. 1927'de eseri Rahmaninov'a çalan Vladimir Horowitz, 1930 tarihli kaydıyla onu ünlü yaptı. 1996 yapımı *Shine* filmi de onu yeniden gündeme getirdi.
+- Yazılmış en zor piyano konçertolarından biri olarak tanınır. 1928'de eseri Rahmaninov'a çalan Vladimir Horowitz, 1930 tarihli kaydıyla onu ünlü yaptı. 1996 yapımı *Shine* filmi de onu yeniden gündeme getirdi.
 - Tek cümleyle: sade bir melodiden doğan, devasa bir solo [[cadenza|kadansı]] olan geniş bir birinci bölüm (I), içe kapanık bir varyasyonlar dizisi (II), birinci bölümün temalarını geri getirip Re majörde zaferle biten coşkulu bir final (III).
 
 ### Bölümler

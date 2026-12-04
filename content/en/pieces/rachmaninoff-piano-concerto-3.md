@@ -62,7 +62,7 @@ painting:
 - Rachmaninoff wrote the concerto in the summer of 1909 and finished it on 23 September, just before his first tour of the United States. He wrote it for that tour, and had so little time that he practised it on a silent keyboard during the voyage.
 - He played the first performance himself in New York on 28 November 1909, with the New York Symphony Society conducted by Walter Damrosch. Two months later he played it again with Gustav Mahler conducting, and he remembered how Mahler rehearsed every detail long past the scheduled hour.
 - It is dedicated to the pianist Josef Hofmann, who never played it in public. Rachmaninoff himself preferred it to his Second Concerto, which he found "uncomfortable to play".
-- It has a reputation as one of the hardest piano concertos. Vladimir Horowitz, who played it for Rachmaninoff in 1927, made it famous with his recording of 1930. The 1996 film *Shine* made it famous again.
+- It has a reputation as one of the hardest piano concertos. Vladimir Horowitz, who played it for Rachmaninoff in 1928, made it famous with his recording of 1930. The 1996 film *Shine* made it famous again.
 - In one line: a simple melody grows into a vast first movement with a huge solo [[cadenza]] (I), a brooding set of variations (II), a driving finale that brings back the first movement's themes and ends in triumph in D major (III).
 
 ### Movements

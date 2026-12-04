@@ -45,8 +45,8 @@ painting:
 ### The big picture
 
 - Schumann wrote the quintet in a few weeks in September and October 1842, in what is called his "year of chamber music". Until then he had written almost nothing but piano music and songs; that year brought three string quartets, this quintet and a piano quartet.
-- He dedicated it to his wife Clara, the great pianist. She was to play it at its first private performance in December 1842, but fell ill, and Felix Mendelssohn sight-read the difficult piano part instead. His suggestions led Schumann to revise the inner movements, adding a second [[trio]] to the scherzo.
-- Clara played it at the first public performance, at the Leipzig Gewandhaus on 8 January 1843, and called it "splendid, full of vigour and freshness". She performed it often for the rest of her life.
+- He dedicated it to his wife Clara, the great pianist. She was to play it at a private performance in December 1842, but fell ill, and Felix Mendelssohn sight-read the difficult piano part instead. His suggestions led Schumann to revise the inner movements, adding a second [[trio]] to the scherzo.
+- In her diary she called it "splendid, full of vigour and freshness". She played it at the first public performance, at the Leipzig Gewandhaus on 8 January 1843, and performed it often for the rest of her life.
 - Its success made piano and string quartet a favourite combination: Brahms, Dvořák and many others followed. The piano sometimes converses with the strings and sometimes faces them like a soloist with an orchestra.
 - In one line: an exuberant opening (I), a funeral march with a storm inside (II), a scherzo of rushing scales (III), a finale that ends by combining its own theme with the first movement's (IV).
 

@@ -2044,20 +2044,23 @@
   birthday_note:
     en: "Prokofiev celebrated on 23 April all life long. The birth certificate, found only after the composer’s death, says 27 April: four days later, and the day we keep."
     tr: "Prokofyev doğum gününü ömrü boyunca 23 Nisan’da kutladı. Ölümünden sonra bulunan doğum belgesinde ise 27 Nisan yazıyor: dört gün sonrası. Biz bu günü tutuyoruz."
+    de: "Prokofjew feierte sein Leben lang am 23. April Geburtstag. Die Geburtsurkunde, die erst nach dem Tod des Komponisten gefunden wurde, nennt den 27. April: vier Tage später, und an diesen Tag halten wir uns."
   birthday_line:
     en: "Born on this day in 1891, in Sontsovka."
     tr: "1891’de bugün Sontsovka’da doğdu."
+    de: "An diesem Tag im Jahr 1891 in Sonzowka geboren."
   died: 1953
   era: modern
   names:
     en: { name: Sergei Prokofiev, short: Prokofiev }
     tr: { name: Sergey Prokofyev, short: Prokofyev, short_genitive: Prokofyev’in }
-  nationality: { en: Russian, tr: Rus }
+    de: { name: Sergei Prokofjew, short: Prokofjew, short_genitive: Prokofjews }
+  nationality: { en: Russian, tr: Rus, de: russisch }
   facts:
-    born: { en: "27 April 1891, Sontsovka (now Ukraine)", tr: "27 Nisan 1891, Sontsovka (bugün Ukrayna)" }
-    died: { en: "5 March 1953, Moscow", tr: "5 Mart 1953, Moskova" }
-    symphonies: { en: "Seven", tr: "Yedi" }
-    best_known_for: { en: "*Peter and the Wolf*, *Romeo and Juliet*, the *Classical* Symphony", tr: "*Peter ile Kurt*, *Romeo ve Juliet*, *Klasik* Senfoni" }
+    born: { en: "27 April 1891, Sontsovka (now Ukraine)", tr: "27 Nisan 1891, Sontsovka (bugün Ukrayna)", de: "27. April 1891, Sonzowka (heute Ukraine)" }
+    died: { en: "5 March 1953, Moscow", tr: "5 Mart 1953, Moskova", de: "5. März 1953, Moskau" }
+    symphonies: { en: "Seven", tr: "Yedi", de: "Sieben" }
+    best_known_for: { en: "*Peter and the Wolf*, *Romeo and Juliet*, the *Classical* Symphony", tr: "*Peter ile Kurt*, *Romeo ve Juliet*, *Klasik* Senfoni", de: "*Peter und der Wolf*, *Romeo und Julia*, die *Symphonie classique*" }
   bio:
     en: |-
       Prokofiev was born in 1891 on a country estate at Sontsovka, in what is now eastern Ukraine, where his father managed the land. His mother was a keen pianist, and he wrote his first piano piece at five and his first opera at nine. At thirteen he entered the St Petersburg Conservatory, where he was younger than most of his classmates and soon known as a rebel. His spiky, percussive piano music and his first two piano concertos caused scandals; he finished his studies in 1914 by winning the Conservatory's piano prize with his own First Concerto.
@@ -2071,12 +2074,18 @@
       Devrimlerin yılı olan 1917’de *Klasik* Senfoni’yi ve Birinci Keman Konçertosu’nu yazdı. 1918’de resmî izinle Rusya’dan ayrıldı ve sonraki yılları yurt dışında geçirdi: önce Amerika Birleşik Devletleri’nde, *Üç Portakala Aşk* operası 1921’de Chicago’da sahnelendi; sonra Paris’te, Diaghilev’in Rus Baleleri için çalıştı ve piyanist olarak turneler yaptı. 1923’te İspanyol şarkıcı Lina Codina ile evlendi; iki oğulları oldu.
 
       1936’da ailesiyle Moskova’ya yerleşti. Aynı yıl *Peter ile Kurt*’u yazdı; Sovyetler’deki başarıları arasında *Romeo ve Juliet* balesi ve Eisenstein’ın *Aleksandr Nevski* (1938) filminin müziği de vardı. Savaş yıllarında *Savaş ve Barış* operası üzerinde çalıştı. 1948’de Sovyet yönetimi müziğini “biçimci” diye kınadı; aynı yıl eski eşi Lina casusluk suçlamasıyla tutuklandı. 5 Mart 1953’te, Stalin’le aynı gün Moskova’da öldü; diktatörün yasını tutan kalabalıklar yüzünden tabutu sokaklardan güçlükle taşınabildi.
+    de: |-
+      Prokofjew wurde 1891 auf einem Landgut in Sonzowka geboren, im heutigen Osten der Ukraine, wo sein Vater die Ländereien verwaltete. Seine Mutter war eine begeisterte Pianistin, und mit fünf Jahren schrieb er sein erstes Klavierstück, mit neun seine erste Oper. Mit dreizehn trat er in das Sankt Petersburger Konservatorium ein, wo er jünger war als die meisten seiner Mitstudierenden und bald als Rebell galt. Seine kantige, perkussive Klaviermusik und seine ersten beiden Klavierkonzerte lösten Skandale aus; 1914 schloss er sein Studium ab, indem er mit seinem eigenen 1. Klavierkonzert den Klavierpreis des Konservatoriums gewann.
+
+      1917, im Jahr der Revolutionen, schrieb er die *Symphonie classique* und sein 1. Violinkonzert. 1918 verließ er Russland mit offizieller Erlaubnis und verbrachte die folgenden Jahre im Ausland: zuerst in den Vereinigten Staaten, wo seine Oper *Die Liebe zu den drei Orangen* 1921 in Chicago auf die Bühne kam, dann in Paris, wo er für Djagilews Ballets Russes arbeitete und als Pianist auf Tournee ging. 1923 heiratete er die spanische Sängerin Lina Codina; das Paar bekam zwei Söhne.
+
+      1936 ließ er sich mit seiner Familie in Moskau nieder. Im selben Jahr schrieb er *Peter und der Wolf*; zu seinen sowjetischen Erfolgen gehörten außerdem das Ballett *Romeo und Julia* und seine Musik zu Eisensteins Film *Alexander Newski* (1938). Während des Krieges arbeitete er an der Oper *Krieg und Frieden*. 1948 verurteilten die sowjetischen Behörden seine Musik als „formalistisch“, und im selben Jahr wurde seine frühere Frau Lina verhaftet und der Spionage angeklagt. Er starb am 5. März 1953 in Moskau, am selben Tag wie Stalin; wegen der Menschenmengen, die um den Diktator trauerten, ließ sich selbst sein Sarg kaum durch die Straßen tragen.
   portrait:
-    artist: { en: Bain News Service, tr: Bain News Service }
-    title: { en: Sergei Prokofiev, tr: Sergey Prokofyev }
+    artist: { en: Bain News Service, tr: Bain News Service, de: "Bain News Service" }
+    title: { en: Sergei Prokofiev, tr: Sergey Prokofyev, de: "Sergei Prokofjew" }
     # LOC does not date the negative; "c. 1918" follows LOC/Commons (taken in the US, after August 1918).
     year: "c. 1918"
-    collection: { en: "Library of Congress, Washington, D.C.", tr: "Kongre Kütüphanesi, Washington" }
+    collection: { en: "Library of Congress, Washington, D.C.", tr: "Kongre Kütüphanesi, Washington", de: "Library of Congress, Washington, D.C." }
     image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Sergei_Prokofiev_circa_1918_over_Chair_Bain.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Sergei_Prokofiev_circa_1918_over_Chair_Bain.jpg
     width: 2116
@@ -2097,20 +2106,23 @@
   birthday_note:
     en: "The *Adagio for Strings* began as the slow movement of a string quartet, written in 1936 when Barber was 26. Two years later Toscanini conducted it on the radio, and it has hardly been silent since."
     tr: "*Yaylılar için Adagio*, Barber’ın 1936’da, 26 yaşında yazdığı bir yaylı dörtlünün ağır bölümü olarak doğdu. İki yıl sonra Toscanini onu radyoda yönetti; o günden beri pek susmadı."
+    de: "Das *Adagio for Strings* entstand als langsamer Satz eines Streichquartetts, das Barber 1936 mit 26 Jahren schrieb. Zwei Jahre später dirigierte Toscanini das Adagio im Radio, und seitdem ist es kaum je verstummt."
   birthday_line:
     en: "Born on this day in 1910, in West Chester."
     tr: "1910’da bugün West Chester’da doğdu."
+    de: "An diesem Tag im Jahr 1910 in West Chester geboren."
   died: 1981
   era: modern
   names:
     en: { name: Samuel Barber, short: Barber }
     tr: { name: Samuel Barber, short: Barber, short_genitive: Barber’ın }
-  nationality: { en: American, tr: Amerikalı }
+    de: { name: Samuel Barber, short: Barber, short_genitive: Barbers }
+  nationality: { en: American, tr: Amerikalı, de: amerikanisch }
   facts:
-    born: { en: "9 March 1910, West Chester, Pennsylvania", tr: "9 Mart 1910, West Chester, Pensilvanya" }
-    died: { en: "23 January 1981, New York", tr: "23 Ocak 1981, New York" }
-    symphonies: { en: "Two (he later suppressed the Second)", tr: "İki (İkinci’yi sonradan geri çekti)" }
-    best_known_for: { en: "*Adagio for Strings*, *Knoxville: Summer of 1915*, the opera *Vanessa*", tr: "*Yaylılar için Adagio*, *Knoxville: 1915 Yazı*, *Vanessa* operası" }
+    born: { en: "9 March 1910, West Chester, Pennsylvania", tr: "9 Mart 1910, West Chester, Pensilvanya", de: "9. März 1910, West Chester, Pennsylvania" }
+    died: { en: "23 January 1981, New York", tr: "23 Ocak 1981, New York", de: "23. Januar 1981, New York" }
+    symphonies: { en: "Two (he later suppressed the Second)", tr: "İki (İkinci’yi sonradan geri çekti)", de: "Zwei (die Zweite zog er später zurück)" }
+    best_known_for: { en: "*Adagio for Strings*, *Knoxville: Summer of 1915*, the opera *Vanessa*", tr: "*Yaylılar için Adagio*, *Knoxville: 1915 Yazı*, *Vanessa* operası", de: "*Adagio for Strings*, *Knoxville: Summer of 1915*, die Oper *Vanessa*" }
   bio:
     en: |-
       Barber was born in 1910 in West Chester, Pennsylvania, the son of a doctor. Music ran in the family: his aunt, Louise Homer, was a leading contralto at the Metropolitan Opera, and her husband, the songwriter Sidney Homer, guided him for more than twenty-five years. He wrote his first piece at seven, and at nine left his mother a note: he was not meant to be an athlete but a composer. At fourteen he entered the new Curtis Institute of Music in Philadelphia, where he studied composition, piano and singing, and where in 1928 he met the Italian composer Gian Carlo Menotti, his partner for more than forty years.
@@ -2124,6 +2136,12 @@
       Başarı erken geldi. Bir süre NBC radyosunda profesyonel bariton olarak da şarkı söyledi. Roma Ödülü onu İtalya’ya götürdü; orada *Tek Bölümlük Senfoni*’sini yazdı. 1938’de Arturo Toscanini’nin radyoda yönettiği *Yaylılar için Adagio* onu ünlü yaptı. Modern müziğin büyük bölümü melodiden uzaklaşırken onun müziği lirik ve büyük ölçüde tonal kaldı. İkinci Dünya Savaşı’nda Ordu Hava Kuvvetleri’nde görev yaptı; 1943’ten itibaren Menotti ile New York’un kuzeyindeki Capricorn adlı evde yaşadı ve en iyi eserlerinin çoğunu, soprano ve orkestra için *Knoxville: 1915 Yazı* da dahil, orada yazdı.
 
       Pulitzer Ödülü’nü iki kez kazandı: *Vanessa* operası (1958) ve New York’taki Lincoln Center’ın açılışı için yazdığı Piyano Konçertosu ile. Yeni Metropolitan Opera binasını 1966’da açan *Antonius ve Kleopatra* operası kötü karşılandı; son yıllarında depresyon ve alkolle boğuştu, daha az yazdı. 23 Ocak 1981’de, 70 yaşında New York’ta kanserden öldü ve doğduğu kasaba West Chester’da toprağa verildi.
+    de: |-
+      Barber wurde 1910 in West Chester, Pennsylvania, als Sohn eines Arztes geboren. Die Musik lag in der Familie: Seine Tante Louise Homer war eine der führenden Altistinnen der Metropolitan Opera, und ihr Mann, der Liederkomponist Sidney Homer, begleitete ihn mehr als fünfundzwanzig Jahre lang als Mentor. Sein erstes Stück schrieb er mit sieben, und mit neun hinterließ er seiner Mutter einen Zettel: Er sei nicht zum Sportler bestimmt, sondern zum Komponisten. Mit vierzehn trat er in das neu gegründete Curtis Institute of Music in Philadelphia ein. Dort studierte er Komposition, Klavier und Gesang, und dort lernte er 1928 den italienischen Komponisten Gian Carlo Menotti kennen, der für mehr als vierzig Jahre sein Lebenspartner wurde.
+
+      Der Erfolg kam früh. Eine Zeit lang sang er auch beruflich als Bariton im Rundfunk der NBC. Ein Rompreis führte ihn nach Italien, wo er seine Sinfonie in einem Satz schrieb, und 1938 dirigierte Arturo Toscanini im Radio sein *Adagio for Strings* und machte ihn damit berühmt. Seine Musik blieb lyrisch und weitgehend tonal, während sich ein großer Teil der modernen Musik von der Melodie abwandte. Im Zweiten Weltkrieg diente er im Army Air Corps, und ab 1943 lebten er und Menotti in Capricorn, einem Haus nördlich von New York. Dort schrieb er viel von seiner besten Musik, darunter *Knoxville: Summer of 1915* für Sopran und Orchester.
+
+      Zweimal erhielt er den Pulitzerpreis: für seine Oper *Vanessa* (1958) und für sein Klavierkonzert, das er zur Eröffnung des Lincoln Center in New York geschrieben hatte. Seine Oper *Antony and Cleopatra*, mit der 1966 das neue Haus der Metropolitan Opera eröffnet wurde, stieß auf wenig Gegenliebe, und in seinen letzten Jahren kämpfte er mit Depressionen und mit dem Alkohol und schrieb weniger. Er starb am 23. Januar 1981 mit 70 Jahren in New York an Krebs und wurde in seiner Heimatstadt West Chester beigesetzt.
   # No safely public-domain portrait: the usable photographs are Carl Van Vechten's (1944, Library of
   # Congress, "PD-Van Vechten": no known US restrictions, but Van Vechten died 1964, so EU/Turkey status
   # rests on the rule of the shorter term, and his estate asks that the photos not be cropped, which the
@@ -3116,20 +3134,23 @@
   birthday_note:
     en: "When Erkin won a place at the Paris Conservatoire, the musicologist Mahmut Ragıp Gazimihal hailed it as a first: a young Turk had got in through the entrance competition."
     tr: "Erkin Paris Konservatuvarı’na girdiğinde müzikolog Mahmut Ragıp Gazimihal bunu bir ilk olarak selamladı: genç bir Türk bu okula ilk kez yarışmayla girmişti."
+    de: "Als Erkin einen Platz am Pariser Conservatoire errang, feierte der Musikwissenschaftler Mahmut Ragıp Gazimihal das als Premiere: Ein junger Türke hatte es über den Aufnahmewettbewerb hineingeschafft."
   birthday_line:
     en: "Born on this day in 1906, in Istanbul."
     tr: "1906’da bugün İstanbul’da doğdu."
+    de: "An diesem Tag im Jahr 1906 in Istanbul geboren."
   died: 1972
   era: modern
   names:
     en: { name: Ulvi Cemal Erkin, short: Erkin }
     tr: { name: Ulvi Cemal Erkin, short: Erkin, short_genitive: Erkin’in }
-  nationality: { en: Turkish, tr: Türk }
+    de: { name: Ulvi Cemal Erkin, short: Erkin, short_genitive: Erkins }
+  nationality: { en: Turkish, tr: Türk, de: türkisch }
   facts:
-    born: { en: "14 March 1906, Istanbul", tr: "14 Mart 1906, İstanbul" }
-    died: { en: "15 September 1972, Ankara", tr: "15 Eylül 1972, Ankara" }
-    symphonies: { en: "Two", tr: "İki" }
-    best_known_for: { en: "*Köçekçe*, Piano Concerto, Violin Concerto", tr: "*Köçekçe*, Piyano Konçertosu, Keman Konçertosu" }
+    born: { en: "14 March 1906, Istanbul", tr: "14 Mart 1906, İstanbul", de: "14. März 1906, Istanbul" }
+    died: { en: "15 September 1972, Ankara", tr: "15 Eylül 1972, Ankara", de: "15. September 1972, Ankara" }
+    symphonies: { en: "Two", tr: "İki", de: "Zwei" }
+    best_known_for: { en: "*Köçekçe*, Piano Concerto, Violin Concerto", tr: "*Köçekçe*, Piyano Konçertosu, Keman Konçertosu", de: "*Köçekçe*, Klavierkonzert, Violinkonzert" }
   bio:
     en: |-
       Erkin was born in Istanbul in 1906, in the last years of the Ottoman Empire. His mother played the piano and his elder brother the violin; he lost his father at the age of seven, and the family went to live with his grandfather. He had piano lessons from childhood and studied at the Galatasaray Lycée. In 1925, at 19, he won a scholarship from the young Republic to study in Paris. There he studied the piano with Isidor Philipp and Camille Decreus at the Conservatoire, harmony and counterpoint with Jean and Noël Gallon, and composition with Nadia Boulanger at the École Normale de Musique.
@@ -3143,12 +3164,18 @@
       1930’da yurda döndü ve Ankara’daki Musiki Muallim Mektebi’nde piyano ve armoni öğretmeni oldu; müzik öğretmeni yetiştiren bu okul 1936’da Ankara Devlet Konservatuvarı’na dönüştü. Ömrünün sonuna kadar, kırk yılı aşkın bir süre burada ders verdi; 1949–1951 arasında okulun müdürlüğünü yaptı ve kuşaklar boyu Türk piyanisti yetiştirdi. 1932’de piyanist Ferhunde Remzi ile evlendi; Ferhunde Erkin, eşinin piyano eserlerinin en önemli yorumcusu oldu. Kasım 1936’da Béla Bartók, Ahmed Adnan Saygun ve Necil Kâzım Akses ile birlikte Adana ve Osmaniye yörelerinde halk ezgisi derlemeye gitti. Saygun, Akses, Cemal Reşit Rey ve Hasan Ferit Alnar ile birlikte “Türk Beşleri”nden sayılır: birkaç yıl arayla doğmuş, Avrupa’nın biçimlerini Türk müziğinin makamlarıyla ve Anadolu halk danslarının aksak ritimleriyle buluşturan besteciler.
 
       Osmanlı eğlencelerinin köçek dansçılarından esinlenen ve Anadolu’nun dört bir yanından dans ezgileriyle örülen *Köçekçe* (1943) bugün de en çok çalınan eseridir. Solistliğini Ferhunde Erkin’in yaptığı Piyano Konçertosu 1943’te bir ulusal beste ödülünü paylaştı; Keman Konçertosu (1946–47) ise ilk kez 1948’de Ankara’daki opera binasının açılışında seslendirildi. Bunların yanı sıra iki senfoni, oda müziği ve piyano eserleri yazdı; eserlerini yurt içinde ve yurt dışında kendisi yönetti. İlk eserlerinde Debussy ile Ravel’in etkisi duyulur; sonra berrak biçimleri, dörtlü ve beşli aralıklara dayanan akorları, Anadolu’dan gelen ezgi ve ritimleriyle kendine özgü bir dil buldu. 1971’de Devlet Sanatçısı unvanını aldı. 15 Eylül 1972’de, hâlâ ders verirken Ankara’da bir kalp krizi sonucu öldü; şehrin Karşıyaka Mezarlığı’nda yatıyor.
+    de: |-
+      Erkin wurde 1906 in Istanbul geboren, in den letzten Jahren des Osmanischen Reiches. Seine Mutter spielte Klavier, sein älterer Bruder Violine; mit sieben verlor er seinen Vater, und die Familie zog zum Großvater. Von Kindheit an erhielt er Klavierunterricht und besuchte das Galatasaray-Gymnasium. 1925, mit 19 Jahren, gewann er ein Stipendium der jungen Republik für ein Studium in Paris. Dort lernte er Klavier bei Isidor Philipp und Camille Decreus am Conservatoire, Harmonielehre und Kontrapunkt bei Jean und Noël Gallon und Komposition bei Nadia Boulanger an der École Normale de Musique.
+
+      1930 kehrte er zurück, um an der Musiki Muallim Mektebi in Ankara Klavier und Harmonielehre zu unterrichten, einer Schule für Musiklehrkräfte, aus der 1936 das Staatliche Konservatorium Ankara wurde. Dort lehrte er für den Rest seines Lebens, mehr als vierzig Jahre lang, war von 1949 bis 1951 Direktor des Konservatoriums und bildete Generationen türkischer Pianistinnen und Pianisten aus. 1932 heiratete er die Pianistin Ferhunde Remzi, die zur führenden Interpretin seiner Klaviermusik wurde. Im November 1936 reiste er mit Béla Bartók, Ahmed Adnan Saygun und Necil Kazım Akses in die Gegend von Adana und Osmaniye, um Volkslieder zu sammeln. Mit Saygun, Akses, Cemal Reşit Rey und Hasan Ferit Alnar wird er zur „Türkischen Fünf“ gezählt: Komponisten, die innerhalb weniger Jahre geboren wurden und europäische Formen mit den Modi der türkischen Musik und den ungleichmäßigen Rhythmen anatolischer Volkstänze verbanden.
+
+      Seine Tanzrhapsodie *Köçekçe* (1943), angeregt von den Köçek-Tänzern osmanischer Vergnügungen und aus Tanzweisen aus ganz Anatolien gebaut, ist bis heute sein meistgespieltes Werk. Sein Klavierkonzert, mit Ferhunde Erkin als Solistin, teilte sich 1943 einen nationalen Kompositionspreis, und sein Violinkonzert (1946–1947) erklang zum ersten Mal 1948 bei der Eröffnung des Opernhauses in Ankara; außerdem schrieb er zwei Sinfonien sowie Kammer- und Klaviermusik und dirigierte seine Werke im In- und Ausland. In seiner frühen Musik ist der Einfluss Debussys und Ravels zu hören; später fand er eine eigene Sprache, mit klaren Formen, Akkorden aus Quarten und Quinten und Melodien und Rhythmen aus Anatolien. 1971 wurde er zum Staatskünstler ernannt. Er starb am 15. September 1972 in Ankara an einem Herzinfarkt, noch immer als Lehrer tätig, und liegt auf dem Karşıyaka-Friedhof der Stadt begraben.
   # Press photograph from the official Ulvi Cemal Erkin website (images/portreler/basin1.jpg), chosen by Oytun
   # on 2026-11-20 instead of the 255 × 395 Wikipedia file. Not freely licensed: shown with credit; ask the site's
   # owners for permission. Photographer and date unknown (late in life, reading a score).
   portrait:
-    artist: { en: Unknown photographer, tr: Fotoğrafçısı bilinmiyor }
-    title: { en: Ulvi Cemal Erkin, tr: Ulvi Cemal Erkin }
+    artist: { en: Unknown photographer, tr: Fotoğrafçısı bilinmiyor, de: "Fotograf unbekannt" }
+    title: { en: Ulvi Cemal Erkin, tr: Ulvi Cemal Erkin, de: "Ulvi Cemal Erkin" }
     year: null
     collection: null
     image_url: http://www.ulvicemalerkin.com/images/portreler/basin1.jpg
@@ -3156,7 +3183,7 @@
     width: 1417
     height: 2125
     license: Press photograph, official Ulvi Cemal Erkin website (ulvicemalerkin.com)
-    credit_line: { en: "Photo: ulvicemalerkin.com", tr: "Fotoğraf: ulvicemalerkin.com" }
+    credit_line: { en: "Photo: ulvicemalerkin.com", tr: "Fotoğraf: ulvicemalerkin.com", de: "Foto: ulvicemalerkin.com" }
     focal_y: 0.25
     hero: { width: 1417, height: 2125, bytes: 314993 }
     thumb: { width: 300, height: 450, bytes: 13554 }
@@ -3299,20 +3326,23 @@
   birthday_note:
     en: "For years Albinoni signed his music “dilettante veneto”, a Venetian amateur: not a beginner, but a gentleman who did not live from music. He dropped the title after his father’s death in 1709."
     tr: "Albinoni yıllarca eserlerini “dilettante veneto”, yani Venedikli amatör diye imzaladı: acemi değil, geçimini müzikten sağlamayan bir beyefendi. Bu sıfatı babasının 1709’daki ölümünden sonra bıraktı."
+    de: "Jahrelang unterzeichnete Albinoni seine Musik mit „dilettante veneto“, venezianischer Liebhaber: kein Anfänger, sondern ein Herr, der nicht von der Musik lebte. Nach dem Tod seines Vaters 1709 legte er den Zusatz ab."
   birthday_line:
     en: "Born on this day in 1671, in Venice."
     tr: "1671’de bugün Venedik’te doğdu."
+    de: "An diesem Tag im Jahr 1671 in Venedig geboren."
   died: 1751
   era: baroque
   names:
     en: { name: Tomaso Albinoni, short: Albinoni }
     tr: { name: Tomaso Albinoni, short: Albinoni, short_genitive: Albinoni’nin }
-  nationality: { en: Italian, tr: İtalyan }
+    de: { name: Tomaso Albinoni, short: Albinoni, short_genitive: Albinonis }
+  nationality: { en: Italian, tr: İtalyan, de: italienisch }
   facts:
-    born: { en: "8 June 1671, Venice", tr: "8 Haziran 1671, Venedik" }
-    died: { en: "17 January 1751, Venice", tr: "17 Ocak 1751, Venedik" }
-    symphonies: { en: "None in the later sense (some early *sinfonie*)", tr: "Sonraki anlamda yok (birkaç erken *sinfonia*)" }
-    best_known_for: { en: "Oboe concertos (Op. 7 and Op. 9), operas; his name on the *Adagio in G minor*, largely by Remo Giazotto", tr: "Obua konçertoları (Op. 7 ve Op. 9), operaları; büyük ölçüde Remo Giazotto’nun eseri olan *Sol minör Adagio*’daki adı" }
+    born: { en: "8 June 1671, Venice", tr: "8 Haziran 1671, Venedik", de: "8. Juni 1671, Venedig" }
+    died: { en: "17 January 1751, Venice", tr: "17 Ocak 1751, Venedik", de: "17. Januar 1751, Venedig" }
+    symphonies: { en: "None in the later sense (some early *sinfonie*)", tr: "Sonraki anlamda yok (birkaç erken *sinfonia*)", de: "Keine im späteren Sinn (einige frühe *sinfonie*)" }
+    best_known_for: { en: "Oboe concertos (Op. 7 and Op. 9), operas; his name on the *Adagio in G minor*, largely by Remo Giazotto", tr: "Obua konçertoları (Op. 7 ve Op. 9), operaları; büyük ölçüde Remo Giazotto’nun eseri olan *Sol minör Adagio*’daki adı", de: "Oboenkonzerte (op. 7 und op. 9), Opern; sein Name auf dem *Adagio g-Moll*, größtenteils von Remo Giazotto" }
   bio:
     en: |-
       Albinoni was born in Venice on 8 June 1671, the eldest son of a wealthy paper merchant who also held the right to make playing cards. He studied the violin and singing, then composition, but as the eldest son he was expected to take over the family business, and for years he signed his music "dilettante": a gentleman who did not live by music. In 1694 he made a double debut. His first opera, *Zenobia, regina de' Palmireni*, was staged in Venice, and his first set of trio sonatas, Op. 1, appeared with a dedication to the Venetian Cardinal Pietro Ottoboni.
@@ -3326,13 +3356,19 @@
       Ününü opera getirdi. Eserleri Venedik, Cenova, Bologna, Mantova, Napoli ve başka kentlerde sahnelendi; sonradan kendi operalarını 81 olarak saydı, çoğu bugün kayıptır. Yanı sıra durmadan çalgı müziği, sonatlar ve konçertolar yazdı; Amsterdamlı yayıncı Estienne Roger bunları basıp İtalya'nın çok ötesinde sattı. *Concerti a cinque*, Op. 7 (1715 dolayları), basılan ilk obua konçertolarından bazılarını içerir; bunlarda obua bir opera aryasındaki ses gibi şarkı söyler. 1705'te Margherita Rimondi ile evlendi; babasının 1709'daki ölümünden sonra işi küçük kardeşlerine bıraktı ve müzikle geçindi. 1722'de ikinci bir konçerto derlemesini, Op. 9'u Bavyera Prens-Seçicisi II. Maximilian Emanuel'e ithaf etti; Maximilian Emanuel onu iki operasını yönetmesi için Münih'e davet etti.
 
       Yaşarken müziği Corelli'ninki ve Vivaldi'ninkiyle karşılaştırılırdı. Bach onun temaları üzerine iki klavye fügü yazdı ve bas çizgilerini armoni öğretmek için kullandı. Müziğinin büyük bölümü İkinci Dünya Savaşı'nda, Dresden'deki Devlet Kütüphanesi yıkıldığında kayboldu; son yılları hakkında çok az şey biliniyor. 17 Ocak 1751'de, 79 yaşında Venedik'te öldü. Bugün adı en çok, müzikolog Remo Giazotto'nun 1958'de Albinoni'ye ait bir parçaya dayandığını söyleyerek yayımladığı *Sol minör Adagio* ile anılır; eser büyük ölçüde Giazotto'nun kendi bestesidir.
+    de: |-
+      Albinoni wurde am 8. Juni 1671 in Venedig geboren, als ältester Sohn eines wohlhabenden Papierhändlers, der auch das Recht besaß, Spielkarten herzustellen. Er lernte Violine und Gesang, dann Komposition; doch als ältester Sohn sollte er das Familiengeschäft übernehmen, und jahrelang unterzeichnete er seine Musik mit „dilettante“: ein Herr, der nicht von der Musik lebte. 1694 gab er ein doppeltes Debüt. Seine erste Oper, *Zenobia, regina de’ Palmireni*, wurde in Venedig aufgeführt, und seine erste Sammlung von Triosonaten, op. 1, erschien mit einer Widmung an den venezianischen Kardinal Pietro Ottoboni.
+
+      Berühmt wurde er durch die Oper. Seine Werke kamen in Venedig, Genua, Bologna, Mantua, Neapel und anderen Städten auf die Bühne, und später zählte er selbst 81 eigene Opern, von denen die meisten heute verloren sind. Daneben entstand ein steter Strom von Instrumentalmusik, Sonaten und Konzerten, die der Amsterdamer Verleger Estienne Roger druckte und weit über Italien hinaus verkaufte. Seine *Concerti a cinque* op. 7 (um 1715) enthielten einige der ersten gedruckten Oboenkonzerte überhaupt; in ihnen singt die Oboe wie eine Stimme in einer Opernarie. 1705 heiratete er Margherita Rimondi, und nach dem Tod seines Vaters 1709 überließ er das Geschäft seinen jüngeren Brüdern und lebte von der Musik. 1722 widmete er eine zweite Konzertsammlung, op. 9, Maximilian II. Emanuel, dem Kurfürsten von Bayern, der ihn nach München einlud, um dort zwei von Albinonis Opern zu leiten.
+
+      Zu Lebzeiten wurde seine Musik mit der Corellis und Vivaldis verglichen. Bach schrieb zwei Fugen für Tasteninstrument über seine Themen und nutzte seine Basslinien im Unterricht der Harmonielehre. Ein großer Teil seiner Musik ging im Zweiten Weltkrieg verloren, als die Sächsische Landesbibliothek in Dresden zerstört wurde, und über seine späteren Jahre ist wenig bekannt. Er starb am 17. Januar 1751 in Venedig, mit 79 Jahren. Heute kennt man seinen Namen vor allem durch das *Adagio g-Moll*, das der Musikwissenschaftler Remo Giazotto 1958 veröffentlichte, nach seinen Angaben auf der Grundlage eines Fragments von Albinoni; es ist größtenteils Giazottos eigenes Werk.
   portrait:
     # Anonymous oil portrait, traditionally identified as Albinoni; no provenance on Commons or Wikidata (Q124453002);
     # a print retailer credits it to the "Italian School", private collection (Bridgeman). The identification is not documented.
     # The only labelled likeness is a posthumous stipple engraving by Pietro Bettelini after Luigi Scotti, in profile with two
     # other composers (File:Albinoni_-_Egizio_-_Colla_by_Pietro_Bettelini.png, 586 × 748), too small and shared for a cover.
-    artist: { en: "Unknown painter", tr: "Bilinmeyen ressam" }
-    title: { en: "Portrait traditionally identified as Tomaso Albinoni", tr: "Tomaso Albinoni olduğu kabul edilen portre" }
+    artist: { en: "Unknown painter", tr: "Bilinmeyen ressam", de: "Maler unbekannt" }
+    title: { en: "Portrait traditionally identified as Tomaso Albinoni", tr: "Tomaso Albinoni olduğu kabul edilen portre", de: "Bildnis, traditionell als Tomaso Albinoni identifiziert" }
     year: "18th century"
     collection: null
     image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Tomaso_Albinoni.jpg

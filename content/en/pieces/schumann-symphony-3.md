@@ -43,7 +43,7 @@ painting:
 ### The big picture
 
 - In September 1850 Robert and Clara Schumann moved to Düsseldorf on the Rhine, where he had become the city's director of music. The welcome was warm and he was in high spirits. He wrote this symphony in about five weeks, in November and December 1850.
-- He visited Cologne and its cathedral, then still unfinished, in late September and again in early November. The fourth movement was first headed "in the character of the accompaniment to a solemn ceremony". It is often linked with the ceremony that made the Archbishop of Cologne a cardinal on 12 November 1850, but Schumann's diary suggests he was not there.
+- He visited Cologne and its cathedral, then still unfinished, in late September and again in early November. The fourth movement was first headed "in the character of the accompaniment to a solemn ceremony". It is often linked with the ceremony in the cathedral on 12 November 1850 that celebrated the Archbishop of Cologne's elevation to cardinal, but Schumann's diary suggests he was not there.
 - He conducted the first performance in Düsseldorf in February 1851, and the audience applauded between the movements. It was the last symphony he composed. It is called No. 3 only because his D minor symphony of 1841 was revised and published later, as No. 4.
 - It has five movements instead of four, and "Rhenish" is not his title: the name goes back to his first biographer, Wilhelm Joseph von Wasielewski. Schumann removed the descriptive headings before publication, wanting listeners to hear the music on its own terms.
 - In one line: a striding, sunlit opening (I), a rolling country dance (II), a quiet interlude (III), a solemn ceremony under high vaults (IV), a festive finale (V).

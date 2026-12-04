@@ -46,8 +46,8 @@ painting:
 ### Genel bakış
 
 - Schumann beşliyi Eylül ve Ekim 1842'de, birkaç hafta içinde, "oda müziği yılı" diye anılan dönemde yazdı. O güne dek neredeyse yalnızca piyano müziği ve şarkı yazmıştı; o yıl üç yaylı dörtlü, bu beşli ve bir piyano dörtlüsü doğdu.
-- Eseri büyük piyanist eşi Clara'ya ithaf etti. Aralık 1842'deki ilk özel seslendirmede piyanoyu Clara çalacaktı, ama hastalandı; zor piyano partisini onun yerine Felix Mendelssohn notadan, ilk görüşte çaldı. Mendelssohn'un önerileri üzerine Schumann iç bölümleri elden geçirdi ve scherzoya ikinci bir [[trio|trio]] ekledi.
-- Halk önündeki ilk seslendirmede, 8 Ocak 1843'te Leipzig Gewandhaus'ta, piyanoyu Clara çaldı ve eseri "görkemli, güç ve tazelik dolu" diye niteledi. Hayatının sonuna dek sık sık çaldı.
+- Eseri büyük piyanist eşi Clara'ya ithaf etti. Aralık 1842'deki özel bir seslendirmede piyanoyu Clara çalacaktı, ama hastalandı; zor piyano partisini onun yerine Felix Mendelssohn notadan, ilk görüşte çaldı. Mendelssohn'un önerileri üzerine Schumann iç bölümleri elden geçirdi ve scherzoya ikinci bir [[trio|trio]] ekledi.
+- Clara günlüğünde eseri "görkemli, güç ve tazelik dolu" diye niteledi. Halk önündeki ilk seslendirmede, 8 Ocak 1843'te Leipzig Gewandhaus'ta, piyanoyu o çaldı ve eseri hayatının sonuna dek sık sık seslendirdi.
 - Başarısı, piyano ile yaylı dörtlüsünü gözde bir birleşim yaptı: Brahms, Dvořák ve daha pek çokları izledi. Piyano kimi zaman yaylılarla sohbet eder, kimi zaman bir orkestranın karşısındaki solist gibi onların karşısına geçer.
 - Tek cümleyle: coşkulu bir açılış (I), içinde bir fırtına saklayan bir cenaze marşı (II), koşan dizilerden bir scherzo (III), kendi temasını birinci bölümünkiyle birleştirerek biten bir final (IV).
 
