@@ -7,8 +7,8 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <script>
-  // Before first paint: a language picked earlier wins over Accept-Language.
-  try { const l = localStorage.getItem("lang"); if (l === "en" || l === "tr" || l === "de") document.documentElement.lang = l; } catch {}
+  // Before first paint: a language picked earlier wins over Accept-Language, but not over an explicit ?locale (App Store links).
+  try { const ok = (l) => l === "en" || l === "tr" || l === "de"; const q = new URLSearchParams(location.search).get("locale"); const l = localStorage.getItem("lang"); if (!ok(q) && ok(l)) document.documentElement.lang = l; } catch {}
   document.documentElement.style.setProperty("--hs", String(Math.min(1, innerWidth / 1440)));  // hero scale (site.js)
 </script>
 <title>DailyClassical · One classical work a day</title>

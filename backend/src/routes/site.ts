@@ -8,7 +8,7 @@ import { requestLocale } from "../lib/locale.js";
 /**
  * dailyclassical.co: the landing page (backend/site, from Claude Design "DailyClassical Landing").
  * GET / sets <html lang> from ?locale or Accept-Language; a language picked on the page
- * (localStorage) wins on the client. Assets under /assets/*.
+ * (localStorage) wins on the client over Accept-Language, not over ?locale. Assets under /assets/*.
  */
 export const site = new Hono();
 
