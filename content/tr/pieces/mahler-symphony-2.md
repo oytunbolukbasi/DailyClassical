@@ -54,7 +54,7 @@ painting:
 - 1888 ile 1894 arasında yazıldı. Birinci bölüm önce ayrı bir cenaze parçası olarak doğdu: *Totenfeier* (Cenaze Töreni). Mahler eserin ilk tam seslendirmesini 13 Aralık 1895'te Berlin'de yönetti.
 - Yıllarca bir son bulamadı. 1894'te şef Hans von Bülow'un cenazesinde Klopstock'un "Die Auferstehung" (Diriliş) ilahisinin bestelenmiş hâlini dinledi. Bu, ona "yıldırım gibi" çarptı. İlk kıtaları korudu, metnin geri kalanını kendisi yazdı.
 - Kadro devasa: soprano ve alto solistler, koro, org, kilise çanları ve gözden uzakta, [[offstage|sahne dışından]] çalan kornolar, trompetler ve davullar.
-- Mahler birinci bölümden sonra beş dakikalık bir ara istedi. Çoğu seslendirmede ara daha kısa tutulur.
+- Mahler birinci bölümden sonra en az beş dakikalık bir ara istedi. Çoğu seslendirmede ara daha kısa tutulur.
 - Tek cümleyle: bir cenaze (I), mutlu günlerin anısı (II), boş bir dönüp dolaşma olarak hayat (III), sade bir dua (IV), dünyanın sonu ve diriliş (V).
 
 ### Bölümler

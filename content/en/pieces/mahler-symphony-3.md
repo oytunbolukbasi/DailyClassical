@@ -150,10 +150,10 @@ painting:
 | Time | What you hear | What is happening |
 | --- | --- | --- |
 | ≈ 0:00 | Low strings rocking between two notes, very softly | Darkness |
-| ≈ 0:45 | The voice enters, low and slow: "O Mensch! Gib acht!" (O man, take heed!) | Nietzsche's poem begins |
+| ≈ 0:45 | The voice enters, low and slow: "O Mensch! Gib Acht!" (O man, take heed!) | Nietzsche's poem begins |
 | ≈ 1:55 | An oboe slides upwards | A night bird. Mahler asks for a [[glissando]] |
 | ≈ 4:50 | A solo violin and horns warm the music a little | The poem turns from pain to joy |
-| ≈ 7:25 | The voice sings its last, long-held line | Joy "wants eternity": the poem's final words |
+| ≈ 7:25 | The voice sings its last, long-held line | Joy "wants deep, deep eternity": the poem's final words |
 | Last seconds | A soft held chord | The angels' song follows without a pause |
 
 ### V. Lustig im Tempo und keck im Ausdruck

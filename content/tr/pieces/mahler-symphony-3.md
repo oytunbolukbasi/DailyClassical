@@ -151,10 +151,10 @@ painting:
 | Zaman | Ne duyuyorsunuz | Ne oluyor |
 | --- | --- | --- |
 | ≈ 0:00 | Pes yaylılar iki nota arasında çok yumuşakça salınır | Karanlık |
-| ≈ 0:45 | Ses alçak ve yavaş girer: "O Mensch! Gib acht!" (Ey insan, dikkat et!) | Nietzsche'nin şiiri başlıyor |
+| ≈ 0:45 | Ses alçak ve yavaş girer: "O Mensch! Gib Acht!" (Ey insan, dikkat et!) | Nietzsche'nin şiiri başlıyor |
 | ≈ 1:55 | Bir obua yukarı doğru kayar | Bir gece kuşu. Mahler burada bir [[glissando|glissando]] ister |
 | ≈ 4:50 | Solo bir keman ve kornolar müziği biraz ısıtır | Şiir acıdan sevince dönüyor |
-| ≈ 7:25 | Ses son, uzun tutulan dizesini söyler | Sevinç "sonsuzluğu ister": şiirin son sözleri |
+| ≈ 7:25 | Ses son, uzun tutulan dizesini söyler | Sevinç "derin, derin sonsuzluğu ister": şiirin son sözleri |
 | Son saniyeler | Yumuşak, tutulan bir akor | Meleklerin şarkısı ara vermeden geliyor |
 
 ### V. Lustig im Tempo und keck im Ausdruck

@@ -53,7 +53,7 @@ painting:
 - Written between 1888 and 1894. The first movement began as a separate funeral piece, *Totenfeier* (Funeral Rites). Mahler conducted the first complete performance in Berlin on 13 December 1895.
 - For years he could not find an ending. At the conductor Hans von Bülow's funeral in 1894 he heard a sung setting of Klopstock's hymn "Die Auferstehung" (The Resurrection). It struck him "like lightning". He kept the first verses and wrote the rest of the text himself.
 - The forces are huge: soprano and alto soloists, a choir, an organ, church bells, and horns, trumpets and drums placed [[offstage]], out of sight.
-- Mahler asked for a pause of five minutes after the first movement. Most performances take a shorter break.
+- Mahler asked for a pause of at least five minutes after the first movement. Most performances take a shorter break.
 - In one line: a funeral (I), a memory of happy days (II), life as an empty whirl (III), a simple prayer (IV), the end of the world and a resurrection (V).
 
 ### Movements
