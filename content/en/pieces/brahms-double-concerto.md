@@ -10,7 +10,7 @@ key: A minor
 year: 1887
 duration_min: 34
 movement_count: 3
-hook: Brahms's last orchestral work, written to make peace with an old friend.
+hook: Brahms's last orchestral work, and a way back to an old friendship.
 reference_recording:
   soloists:
     - { name: David Oistrakh, role: violin }
@@ -50,7 +50,7 @@ painting:
 ### The big picture
 
 - Brahms wrote the concerto in the summer of 1887 at Lake Thun in Switzerland. It was his last work for orchestra. The first performance was in Cologne on 18 October 1887, with the violinist Joseph Joachim, the cellist Robert Hausmann and Brahms conducting.
-- Brahms and Joachim had been friends for more than thirty years, but they fell out when Joachim divorced his wife, Amalie, and Brahms took her side. The concerto was in part a peace offering. Brahms gave Joachim the manuscript inscribed "To him for whom it was written".
+- Brahms and Joachim had been friends for more than thirty years, but they fell out when Joachim divorced his wife, Amalie, and Brahms took her side. The concerto was in part a peace offering. In 1888 Brahms inscribed Joachim's copy of the printed score "To him for whom it was written".
 - Two soloists share the stage, and Brahms makes them sound like partners. They pass phrases back and forth, play in octaves, and sometimes run their scales together so that they sound like one huge string instrument.
 - The early reception was cool; even Clara Schumann found it "not brilliant for the instruments". Today it is a favourite of violin and cello pairs.
 - In one line: a dramatic dialogue that starts with two cadenzas (I), a warm song in octaves (II), a Hungarian-flavoured rondo that ends in A major (III).

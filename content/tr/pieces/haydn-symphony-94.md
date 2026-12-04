@@ -42,7 +42,7 @@ painting:
 
 ### Genel bakış
 
-- Haydn senfoniyi 1791'de, İngiltere'ye yaptığı iki yolculuğun ilkinde Londra'da yazdı. İlk kez 23 Mart 1792'de Hanover Square Rooms'da, Haydn'ın klavyenin başından yönettiği bir konserde çalındı. Londra için yazdığı on iki senfoninin ikincisi.
+- Haydn senfoniyi 1791'de, İngiltere'ye yaptığı iki yolculuğun ilkinde Londra'da yazdı. İlk kez 23 Mart 1792'de Hanover Square Rooms'da, Haydn'ın klavyenin başından yönettiği bir konserde çalındı. Yaygın numaralandırmaya göre Londra için yazdığı on iki senfoninin ikincisi.
 - Ünlü sürpriz yavaş bölümde: sade bir ezgi yumuşakça, sonra daha da yumuşak çalınıyor ve bütün orkestranın timpani darbeli gür bir akoruyla kesiliyor. Almancada eserin adı "davul darbeli" senfoni.
 - Yaygın bir hikâyeye göre Haydn, yavaş bölümlerde uyuklayan dinleyicileri uyandırmak istemişti. Haydn'ın yıllar sonra biyografi yazarı Griesinger'e verdiği açıklama ise başkaydı: dinleyiciyi yeni bir şeyle şaşırtmak istemişti, ki eski öğrencisi Ignaz Pleyel, bir hafta önce başlayan rakip konserleriyle onu gölgede bırakmasın.
 - İlk konserin dinleyicileri yavaş bölümü büyük bir coşkuyla karşıladı. Haydn bu ezgiyi daha sonra *Mevsimler* (1801) oratoryosunda yeniden kullandı; orada bir çiftçi ıslıkla çalıyor.

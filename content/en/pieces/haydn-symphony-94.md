@@ -41,7 +41,7 @@ painting:
 
 ### The big picture
 
-- Haydn wrote the symphony in London in 1791, on the first of his two visits to England. It was first played on 23 March 1792 at the Hanover Square Rooms, with Haydn directing from the keyboard. It is the second of the twelve symphonies he wrote for London.
+- Haydn wrote the symphony in London in 1791, on the first of his two visits to England. It was first played on 23 March 1792 at the Hanover Square Rooms, with Haydn directing from the keyboard. In the standard numbering it is the second of the twelve symphonies he wrote for London.
 - The famous surprise comes in the slow movement: a simple tune is played softly, then even more softly, and is cut off by a loud chord from the whole orchestra with a stroke on the timpani. In German the work is called the symphony "with the drumstroke".
 - A popular story says Haydn wanted to wake up listeners who dozed through slow movements. Haydn's own explanation, given years later to his biographer Griesinger, was that he wanted to surprise the public with something new, so that his former pupil Ignaz Pleyel, whose rival concerts had begun a week earlier, would not outshine him.
 - The premiere audience greeted the slow movement with great enthusiasm. Haydn later reused its tune in his oratorio *The Seasons* (1801), where a ploughman whistles it.

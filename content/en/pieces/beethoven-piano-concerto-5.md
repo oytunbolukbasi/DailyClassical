@@ -147,4 +147,4 @@ painting:
 
 - **The piano in command.** The soloist opens the concerto, leads the bridge into the finale and starts the rondo: this is a concerto in which the piano leads.
 - **Linked movements.** The slow movement does not end; it turns into the finale, with the piano trying out the new theme first.
-- **Far-away keys.** The slow movement is in B major, and in the first movement the piano plays the march in B minor: Beethoven keeps stepping just a half-step away from home.
+- **Far-away keys.** The slow movement is in B major, and in the first movement the piano plays the march in B minor: Beethoven keeps reaching for B, a half-step above B-flat, the dominant of the home key.

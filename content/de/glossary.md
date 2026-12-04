@@ -5,6 +5,7 @@ Definition: ein oder zwei Sätze für das Pop-over.
 
 | Key | Begriff | Kurz | Definition |
 | --- | --- | --- | --- |
+| A cappella | A cappella | Singstimmen allein, ohne Instrumente | Italienisch für „nach Art der Kapelle“: Musik, die allein von Singstimmen gesungen wird, ohne jede Begleitung durch Instrumente. |
 | Allemande | Allemande | Gemäßigter Tanz im Vierertakt, meist der erste einer Suite | Ein Tanz deutscher Herkunft in gemäßigtem Vierertakt, meist der erste Tanz einer barocken Suite, mit einer fließenden Linie rascher Töne. |
 | Aria | Arie | Sologesang in Oper, Oratorium oder Kantate | Ein Gesang für eine Stimme mit Orchester in einer Oper, einem Oratorium oder einer Kantate, bei dem die Handlung innehält und eine Figur ausführlich ein Gefühl ausdrückt. |
 | Arpeggio | Arpeggio | Die Töne eines Akkords, nacheinander gespielt | Die Töne eines Akkords werden nacheinander statt gleichzeitig gespielt. |
@@ -37,6 +38,7 @@ Definition: ein oder zwei Sätze für das Pop-over.
 | Development | Durchführung | Mittelteil der Sonatensatzform, Arbeit an den Themen | Der mittlere Teil der Sonatensatzform, in dem die Themen zerlegt, miteinander verbunden und durch verschiedene Tonarten geführt werden. |
 | Dies irae | Dies irae | Mittelalterlicher Totengesang, ein Sinnbild des Todes | Ein mittelalterlicher Gesang aus der Messe für die Verstorbenen. In der Musik wird er als Sinnbild des Todes zitiert. |
 | Divisi | Divisi | Eine Streichergruppe, in getrennte Stimmen geteilt | Eine Streichergruppe teilt sich in zwei oder mehr Gruppen, und jede spielt eine eigene Stimme. |
+| Dorian mode | Dorischer Modus | Alte Kirchentonart: wie Moll, aber mit erhöhter Sexte | Eine der alten Kirchentonarten, die Tonleiter von D bis D auf den weißen Tasten. Sie klingt wie eine Molltonleiter mit erhöhtem sechstem Ton, was ihr eine ernste, altertümliche Farbe gibt. |
 | Double exposition | Doppelte Exposition | Die Themen zweimal: erst Orchester, dann Solostimme | Im ersten Satz eines klassischen Konzerts werden die Hauptthemen zweimal vorgestellt: zuerst vom Orchester allein, dann von der Solostimme mit dem Orchester, und diesmal führt der Weg in eine neue Tonart. |
 | Double stop | Doppelgriff | Zwei Töne zugleich auf einem Streichinstrument | Der Bogen streicht zwei Saiten zugleich, sodass auf einer Violine oder einem Cello zwei Töne gleichzeitig erklingen. |
 | Drone | Bordun | Ein lang ausgehaltener tiefer Ton, wie beim Dudelsack | Ein oder mehrere tiefe Töne, die unter einer Melodie lange ausgehalten oder wiederholt werden, wie die Bordunpfeifen eines Dudelsacks. |
@@ -60,6 +62,7 @@ Definition: ein oder zwei Sätze für das Pop-over.
 | Homophony | Homophonie | Alle Stimmen im selben Rhythmus | Musik, in der alle Stimmen im selben Rhythmus fortschreiten, als Folge von Akkorden, sodass die Worte eines Chors deutlich zu verstehen sind. Das Gegenteil der Polyphonie. |
 | Idée fixe | Idée fixe | Berlioz’ wiederkehrende Melodie, die für eine Person steht | „Fixe Idee“: Berlioz’ Begriff für eine Melodie, die eine Person darstellt und im ganzen Werk wiederkehrt. |
 | Incidental music | Schauspielmusik | Musik zur Aufführung eines Theaterstücks | Musik, die für die Inszenierung eines Schauspiels komponiert wird: Ouvertüren, Zwischenaktmusiken, Lieder, Tänze und Musik unter einzelnen Szenen. |
+| Keyed trumpet | Klappentrompete | Trompete mit Klappen über Tonlöchern, für alle Töne | Eine Trompete um 1800, deren Rohr Löcher hatte, die wie bei einem Holzblasinstrument mit Klappen verschlossen wurden; so konnte sie eine vollständige chromatische Tonleiter spielen. Bald verdrängten Trompeten mit Ventilen sie. |
 | Krakowiak | Krakowiak | Lebhafter Tanz aus Krakau, mit Akzenten gegen den Schlag | Ein schneller polnischer Volkstanz aus der Gegend um Krakau, im Zweiertakt, mit synkopierten Akzenten, die gegen den Schlag stoßen. |
 | Kujawiak | Kujawiak | Wiegender polnischer Bauerntanz im Dreiertakt | Ein Volkstanz aus der Region Kujawien in Mittelpolen, im Dreiertakt wie die Mazurka, aber langsamer und wiegender. |
 | Leitmotif | Leitmotiv | Wiederkehrendes Thema für eine Figur oder Idee | Ein kurzes Thema, das mit einer Figur, einem Gegenstand oder einer Idee verbunden ist und wiederkehrt, wann immer diese erscheinen oder gemeint sind. Wagner machte das Verfahren berühmt. |
@@ -117,6 +120,7 @@ Definition: ein oder zwei Sätze für das Pop-over.
 | Siciliano | Siciliano | Langsamer, wiegender Tanz im Rhythmus lang-kurz-lang | Ein langsames, wiegendes Stück im 6/8- oder 12/8-Takt mit einem schaukelnden Rhythmus lang-kurz-lang, oft für sanfte oder schwermütige Musik. |
 | Sonata form | Sonatensatzform | Drei Teile: Exposition, Durchführung, Reprise | Ein Aufbau in drei Teilen: Die Themen werden vorgestellt (Exposition), verarbeitet und gegeneinandergestellt (Durchführung) und kehren zurück (Reprise). |
 | Stile antico | Stile antico | Der strenge Kirchenstil des 16. Jahrhunderts | Italienisch für „alter Stil“: der ruhige, strenge Vokalkontrapunkt aus der Zeit Palestrinas, den Barockkomponisten für feierliche Kirchentexte weiter verwendeten, oft in langen Notenwerten, wobei die Instrumente einfach die Singstimmen verdoppeln. |
+| Sturm und Drang | Sturm und Drang | Vorliebe für aufgewühlte, dunkle Musik | Der Name einer deutschen literarischen Bewegung der 1770er-Jahre. In der Musik bezeichnet er den aufgewühlten, oft in Moll stehenden Stil einiger Sinfonien Haydns um 1770. |
 | Suite | Suite | Eine Folge von Tänzen in einer Tonart, als ein Werk gespielt | Eine Folge kontrastierender Sätze, meist Tänze, in derselben Tonart, die als ein Werk gespielt werden. Bach verwendete dafür auch das italienische Wort Partita. |
 | Suspension | Vorhalt | Gehaltener Ton, der reibt und sich abwärts auflöst | Ein Ton wird aus einem Akkord in den nächsten hinübergehalten, wo er sich an der neuen Harmonie reibt, bevor er einen Schritt abwärts an seinen Platz fällt. Ketten von Vorhalten geben der Musik eine süße, schmerzliche Spannung. |
 | Sustain pedal | Haltepedal | Das Klavierpedal, das Töne nach dem Loslassen klingen lässt | Das rechte Pedal des Klaviers. Es hebt die Dämpfer von den Saiten, sodass die Töne weiterklingen, nachdem die Tasten losgelassen wurden, und ineinander verschwimmen. |

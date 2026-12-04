@@ -11,7 +11,7 @@ key: La minör
 year: 1887
 duration_min: 34
 movement_count: 3
-hook: Brahms'ın orkestra için son eseri; eski bir dostla barışmak için yazıldı.
+hook: Brahms'ın orkestra için son eseri; eski bir dostluğa dönüşün de yolu oldu.
 reference_recording:
   soloists:
     - { name: David Oistrakh, role: violin }
@@ -51,7 +51,7 @@ painting:
 ### Genel bakış
 
 - Brahms konçertoyu 1887 yazında İsviçre'deki Thun Gölü kıyısında yazdı. Bu, orkestra için son eseri oldu. İlk seslendirme 18 Ekim 1887'de Köln'de yapıldı; kemanda Joseph Joachim, viyolonselde Robert Hausmann vardı, orkestrayı Brahms yönetti.
-- Brahms ile Joachim otuz yılı aşkın süredir dosttu, ama Joachim eşi Amalie'den boşanırken Brahms Amalie'nin tarafını tutunca araları açıldı. Konçerto kısmen bir barış teklifiydi. Brahms el yazmasını Joachim'e "Kimin için yazıldıysa ona" ithafıyla verdi.
+- Brahms ile Joachim otuz yılı aşkın süredir dosttu, ama Joachim eşi Amalie'den boşanırken Brahms Amalie'nin tarafını tutunca araları açıldı. Konçerto kısmen bir barış teklifiydi. Brahms 1888'de Joachim'in basılı partisyon nüshasına "Kimin için yazıldıysa ona" diye yazdı.
 - Sahneyi iki solist paylaşır ve Brahms onları ortak gibi duyurur. Cümleleri birbirine aktarır, oktavlarla çalar, bazen de gamlarını öyle birleştirirler ki tek ve dev bir yaylı çalgı gibi duyulurlar.
 - İlk tepkiler soğuktu; Clara Schumann bile eseri "çalgılar için parlak değil" buldu. Bugün ise keman ve viyolonsel ikililerinin en sevdiği eserlerden biri.
 - Tek cümleyle: iki kadansla başlayan dramatik bir diyalog (I), oktavlarla söylenen sıcak bir şarkı (II), La majörde biten Macar tadında bir rondo (III).

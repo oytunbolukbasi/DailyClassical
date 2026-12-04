@@ -148,4 +148,4 @@ painting:
 
 - **Yönetim piyanoda.** Konçertoyu solist açar, finale geçişi o yönetir ve rondoyu o başlatır: piyanonun önde olduğu bir konçerto.
 - **Bağlı bölümler.** Yavaş bölüm bitmez; finale dönüşür ve yeni temayı önce piyano dener.
-- **Uzak tonlar.** Yavaş bölüm Si majördedir, birinci bölümde piyano marşı Si minörde çalar: Beethoven evden hep yarım ses ötesine adım atar.
+- **Uzak tonlar.** Yavaş bölüm Si majördedir, birinci bölümde piyano marşı Si minörde çalar: Beethoven hep Si'ye, ana tonun dominantı Si bemolün yarım ses üstüne uzanır.
