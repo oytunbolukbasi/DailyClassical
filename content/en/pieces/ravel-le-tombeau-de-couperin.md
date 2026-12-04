@@ -10,7 +10,7 @@ key: null
 year: 1919
 duration_min: 17
 movement_count: 4
-hook: Four old French dances, light and clear, each one written in memory of a friend killed in the First World War.
+hook: Four light, clear pieces in old French style, each written in memory of friends killed in the First World War.
 reference_recording:
   conductor: André Cluytens
   orchestra: Orchestre de la Société des Concerts du Conservatoire
@@ -158,5 +158,5 @@ painting:
 ### Threads
 
 - **Memory without mourning.** Each piece remembers someone killed in the war, but none is a lament. Ravel's answer was that the dead are sad enough; the music offers them clear, bright dances instead.
-- **Old forms, new harmony.** Prélude, forlane, minuet and rigaudon were all dances of Couperin's time. Ravel keeps their shapes and rhythms and fills them with harmonies of his own day, an early example of [[neoclassicism]].
+- **Old forms, new harmony.** The prelude and the three dances, forlane, minuet and rigaudon, were all forms of Couperin's time. Ravel keeps their shapes and rhythms and fills them with harmonies of his own day, an early example of [[neoclassicism]].
 - **Piano first.** Like much of Ravel's music, the suite exists twice, for piano and for orchestra. In the orchestral version the piano's six pieces become four.

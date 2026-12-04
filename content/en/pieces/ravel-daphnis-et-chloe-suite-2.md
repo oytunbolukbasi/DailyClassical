@@ -83,7 +83,7 @@ painting:
 
 1. Listen to how much is happening under the melody: the rippling never stops. Ravel builds a whole landscape of sound, then lets a tune grow out of it.
 
-**In this recording.** Paul Paray, the French conductor who led the Detroit Symphony Orchestra for ten years from 1952, recorded the suite for Mercury's "Living Presence" series in 1961, in the auditorium of Detroit's Cass Technical High School. On the Spotify album the suite is tracks 4–6, after Debussy's *Nocturnes*.
+**In this recording.** Paul Paray, the French conductor who led the Detroit Symphony Orchestra from 1952 to 1963, recorded the suite for Mercury's "Living Presence" series in 1961, in the auditorium of Detroit's Cass Technical High School. On the Spotify album the suite is tracks 4–6, after Debussy's *Nocturnes*.
 
 ### II. Pantomime
 

@@ -2928,20 +2928,23 @@
   birthday_note:
     en: "In 1922 Falla organised a contest of *cante jondo*, the “deep song” of Andalusian flamenco, in the grounds of the Alhambra, hoping to save an art he feared was dying."
     tr: "Falla 1922’de Elhamra’nın bahçesinde, Endülüs flamenkosunun “derin şarkısı” *cante jondo* için bir yarışma düzenledi; yok olmakta olduğundan korktuğu bir sanatı kurtarmak istiyordu."
+    de: "1922 veranstaltete Falla auf dem Gelände der Alhambra einen Wettbewerb des *cante jondo*, des „tiefen Gesangs“ des andalusischen Flamenco. Er hoffte, eine Kunst zu retten, die er vom Aussterben bedroht sah."
   birthday_line:
     en: "Born on this day in 1876, in Cádiz."
     tr: "1876’da bugün Cádiz’de doğdu."
+    de: "An diesem Tag im Jahr 1876 in Cádiz geboren."
   died: 1946
   era: modern
   names:
     en: { name: Manuel de Falla, short: Falla }
     tr: { name: Manuel de Falla, short: Falla, short_genitive: Falla’nın }
-  nationality: { en: Spanish, tr: İspanyol }
+    de: { name: Manuel de Falla, short: Falla, short_genitive: Fallas }
+  nationality: { en: Spanish, tr: İspanyol, de: spanisch }
   facts:
-    born: { en: "23 November 1876, Cádiz", tr: "23 Kasım 1876, Cádiz" }
-    died: { en: "14 November 1946, Alta Gracia, Argentina", tr: "14 Kasım 1946, Alta Gracia, Arjantin" }
-    symphonies: { en: "None", tr: "Yok" }
-    best_known_for: { en: "*Nights in the Gardens of Spain*, *El amor brujo*, *The Three-Cornered Hat*", tr: "*İspanya Bahçelerinde Geceler*, *El amor brujo*, *Üç Köşeli Şapka*" }
+    born: { en: "23 November 1876, Cádiz", tr: "23 Kasım 1876, Cádiz", de: "23. November 1876, Cádiz" }
+    died: { en: "14 November 1946, Alta Gracia, Argentina", tr: "14 Kasım 1946, Alta Gracia, Arjantin", de: "14. November 1946, Alta Gracia, Argentinien" }
+    symphonies: { en: "None", tr: "Yok", de: "Keine" }
+    best_known_for: { en: "*Nights in the Gardens of Spain*, *El amor brujo*, *The Three-Cornered Hat*", tr: "*İspanya Bahçelerinde Geceler*, *El amor brujo*, *Üç Köşeli Şapka*", de: "*Nächte in spanischen Gärten*, *El amor brujo*, *Der Dreispitz*" }
   bio:
     en: |-
       Falla was born in Cádiz, in the far south of Spain, in 1876. At the Madrid Conservatory he studied the piano with José Tragó and composition with Felipe Pedrell, who encouraged his interest in the music of Andalusia, above all flamenco and *cante jondo*, its "deep song". His one-act opera *La vida breve* won a national competition in 1905, but the promised production at the Teatro Real in Madrid never came.
@@ -2955,11 +2958,17 @@
       1907’de Paris’e taşındı ve orada yedi yıl kaldı. Debussy, Ravel, Paul Dukas, Stravinsky ve İspanyol besteci Isaac Albéniz ile tanıştı; *La vida breve* nihayet 1913’te Nice’te sahnelendi. Birinci Dünya Savaşı çıkınca Madrid’e döndü ve sonraki yıllar en tanınmış eserlerini getirdi: şarkılı bale *El amor brujo* (1915), *İspanya Bahçelerinde Geceler* (1916) ve Sergey Diyagilev’in Rus Baleleri tarafından, dekor ve kostümleri Pablo Picasso’ya ait olarak sahnelenen *Üç Köşeli Şapka*.
 
       1921’den itibaren Granada’da, Elhamra’nın eteklerinde yaşadı. 1922’de genç şair Federico García Lorca ile birlikte eski şarkıları kurtarmak için orada bir *cante jondo* festivali düzenledi; müziği de daha yalın ve daha klasik bir hal aldı: kukla operası *El retablo de maese Pedro* (1923) ve bir Klavsen Konçertosu (1926). Son yirmi yılını hiçbir zaman bitiremediği büyük bir kantat olan *Atlántida*’ya verdi. İspanya İç Savaşı’ndan sonra 1939’da Arjantin’e gitti ve geri dönme tekliflerini geri çevirdi. 14 Kasım 1946’da, 70. doğum gününden dokuz gün önce Alta Gracia’da öldü ve Cádiz Katedrali’nin mahzenine gömüldü.
+    de: |-
+      Falla wurde 1876 in Cádiz im äußersten Süden Spaniens geboren. Am Konservatorium in Madrid studierte er Klavier bei José Tragó und Komposition bei Felipe Pedrell, der sein Interesse an der Musik Andalusiens förderte, vor allem am Flamenco und an dessen „tiefem Gesang“, dem *cante jondo*. Seine einaktige Oper *La vida breve* gewann 1905 einen nationalen Wettbewerb, doch die versprochene Aufführung am Teatro Real in Madrid kam nie zustande.
+
+      1907 zog er nach Paris, wo er sieben Jahre blieb. Dort lernte er Debussy, Ravel, Paul Dukas, Strawinsky und den spanischen Komponisten Isaac Albéniz kennen, und *La vida breve* kam 1913 endlich auf die Bühne, in Nizza. Als der Erste Weltkrieg ausbrach, kehrte er nach Madrid zurück, und die folgenden Jahre brachten seine bekanntesten Werke: das Ballett mit Gesang *El amor brujo* (1915), *Nächte in spanischen Gärten* (1916) und *Der Dreispitz*, den Sergei Djagilews Ballets Russes mit Bühnenbild und Kostümen von Pablo Picasso herausbrachten.
+
+      Ab 1921 lebte er in Granada, unterhalb der Alhambra. 1922 veranstaltete er dort zusammen mit dem jungen Dichter Federico García Lorca ein Festival des *cante jondo*, um die alten Gesänge zu retten, und seine Musik wurde karger und klassischer: die Puppenoper *El retablo de maese Pedro* (1923) und ein Cembalokonzert (1926). Seine letzten zwanzig Jahre widmete er *Atlántida*, einer gewaltigen Kantate, die er nie vollendete. Nach dem Spanischen Bürgerkrieg ging er 1939 nach Argentinien und lehnte alle Angebote zur Rückkehr ab. Er starb am 14. November 1946 in Alta Gracia, neun Tage vor seinem 70. Geburtstag, und wurde in der Krypta der Kathedrale von Cádiz beigesetzt.
   portrait:
-    artist: { en: "Unknown photographer (Archivo Manuel de Falla)", tr: "Fotoğrafçısı bilinmiyor (Archivo Manuel de Falla)" }
-    title: { en: Manuel de Falla, tr: Manuel de Falla }
+    artist: { en: "Unknown photographer (Archivo Manuel de Falla)", tr: "Fotoğrafçısı bilinmiyor (Archivo Manuel de Falla)", de: "Fotograf unbekannt (Archivo Manuel de Falla)" }
+    title: { en: Manuel de Falla, tr: Manuel de Falla, de: "Manuel de Falla" }
     year: null
-    collection: { en: "Archivo Manuel de Falla, Granada", tr: "Archivo Manuel de Falla, Granada" }
+    collection: { en: "Archivo Manuel de Falla, Granada", tr: "Archivo Manuel de Falla, Granada", de: "Archivo Manuel de Falla, Granada" }
     # Released into the public domain by the Archivo Manuel de Falla through the Wikimedia permissions queue
     # (VRT ticket 2013012510007831): {{PD-author|Archivo Manuel de Falla}}. Undated (Falla in hat and bow tie,
     # probably 1920s–30s). Cropped version of File:Manuel_de_Falla_con_bastón.jpg (1378 × 2685, three-quarter length).
@@ -3100,20 +3109,23 @@
   birthday_note:
     en: "Boccherini was a famous cellist. In his *Night Music of the Streets of Madrid* he asks both cellists to lay their instruments across their knees and strum them with their nails, like guitars."
     tr: "Boccherini ünlü bir çellistti. *Madrid Sokaklarının Gece Müziği*’nde iki çellistten de çalgılarını dizlerine yatırıp telleri tırnaklarıyla, gitar gibi tıngırdatmalarını ister."
+    de: "Boccherini war ein berühmter Cellist. In seiner *Musica notturna delle strade di Madrid* verlangt er, dass beide Celli quer über die Knie gelegt und ihre Saiten wie bei einer Gitarre mit den Fingernägeln geschlagen werden."
   birthday_line:
     en: "Born on this day in 1743, in Lucca."
     tr: "1743’te bugün Lucca’da doğdu."
+    de: "An diesem Tag im Jahr 1743 in Lucca geboren."
   died: 1805
   era: classical
   names:
     en: { name: Luigi Boccherini, short: Boccherini }
     tr: { name: Luigi Boccherini, short: Boccherini, short_genitive: Boccherini’nin }
-  nationality: { en: Italian, tr: İtalyan }
+    de: { name: Luigi Boccherini, short: Boccherini, short_genitive: Boccherinis }
+  nationality: { en: Italian, tr: İtalyan, de: italienisch }
   facts:
-    born: { en: "19 February 1743, Lucca", tr: "19 Şubat 1743, Lucca" }
-    died: { en: "28 May 1805, Madrid", tr: "28 Mayıs 1805, Madrid" }
-    symphonies: { en: "About 30", tr: "Yaklaşık 30" }
-    best_known_for: { en: "The Minuet from the String Quintet Op. 11 No. 5, *Musica notturna delle strade di Madrid*, the *Fandango* Guitar Quintet, cello concertos", tr: "Op. 11 No. 5 Yaylı Beşli’den Menuet, *Musica notturna delle strade di Madrid*, *Fandango* Gitarlı Beşli, çello konçertoları" }
+    born: { en: "19 February 1743, Lucca", tr: "19 Şubat 1743, Lucca", de: "19. Februar 1743, Lucca" }
+    died: { en: "28 May 1805, Madrid", tr: "28 Mayıs 1805, Madrid", de: "28. Mai 1805, Madrid" }
+    symphonies: { en: "About 30", tr: "Yaklaşık 30", de: "Etwa 30" }
+    best_known_for: { en: "The Minuet from the String Quintet Op. 11 No. 5, *Musica notturna delle strade di Madrid*, the *Fandango* Guitar Quintet, cello concertos", tr: "Op. 11 No. 5 Yaylı Beşli’den Menuet, *Musica notturna delle strade di Madrid*, *Fandango* Gitarlı Beşli, çello konçertoları", de: "Das Menuett aus dem Streichquintett op. 11 Nr. 5, *Musica notturna delle strade di Madrid*, das Gitarrenquintett *Fandango*, Cellokonzerte" }
   bio:
     en: |-
       Boccherini was born in 1743 in Lucca, in Tuscany, into a family of musicians: his father Leopoldo played the cello and the double bass, and his brother Giovanni Gastone became a dancer and a poet who wrote librettos for Salieri and Haydn. Luigi learnt the cello from his father, studied in Rome as a boy, and at fourteen went with his father to Vienna, where both played in the orchestra of the court theatre. He grew into a celebrated virtuoso, admired for playing high violin parts on the cello at their original pitch.
@@ -3127,16 +3139,22 @@
       1767’de kemancı Filippo Manfredi ile Paris’e gitti; eserleri orada basıldı, ikili Concert Spirituel’de çaldı. 1768’de Madrid’e geçtiler ve Boccherini 1770’ten itibaren Kral III. Carlos’un küçük kardeşi Infante Don Luis’in hizmetine çellist ve besteci olarak girdi. Don Luis 1776’da kendisinden aşağı soydan bir kadınla evlenip saraydan uzak yaşamak zorunda kalınca Boccherini de onun maiyetiyle birlikte Ávila dağlarındaki Arenas de San Pedro’ya gitti. Orada durmadan yazdı; en çok da yaylı dörtlüler ve iki keman, viyola ve iki çello için beşliler. Bu çalgı birleşimini kendine mal etti ve yüzü aşkın beşli yazdı. Başkenti geceleyin anlatan *Musica notturna delle strade di Madrid* 1780 tarihlidir.
 
       Don Luis 1785’te öldü ve Boccherini Madrid’e yerleşti. 1786’dan itibaren, aynı yıl kral olan Prusyalı Friedrich Wilhelm’in yıllık maaşlı bestecisiydi ve ona İspanya’dan yeni eserler gönderdi; sonraki hamileri arasında Benavente-Osuna Kontes-Düşesi ve Fransız büyükelçisi Lucien Bonaparte vardı. Son yılları zor geçti: ikinci eşini ve kızlarından birkaçını kaybetti. 28 Mayıs 1805’te Madrid’de öldü; naaşı 1927’de Lucca’ya götürüldü. En tanınmış eseri Op. 11 No. 5 Yaylı Beşli’sindeki menuettir; eserleri Yves Gérard’ın 1969 tarihli kataloğuna göre numaralanır, "G." numaraları buradan gelir.
+    de: |-
+      Boccherini wurde 1743 in Lucca in der Toskana geboren, in eine Musikerfamilie: Sein Vater Leopoldo spielte Cello und Kontrabass, und sein Bruder Giovanni Gastone wurde Tänzer und Dichter und schrieb Libretti für Salieri und Haydn. Luigi lernte das Cellospiel bei seinem Vater, studierte als Junge in Rom und ging mit vierzehn zusammen mit dem Vater nach Wien, wo beide im Orchester des Hoftheaters spielten. Er wurde ein gefeierter Virtuose; man bewunderte ihn dafür, dass er hohe Violinstimmen in ihrer ursprünglichen Tonhöhe auf dem Cello spielte.
+
+      1767 reiste er mit dem Geiger Filippo Manfredi nach Paris; dort wurde seine Musik gedruckt, und die beiden traten im Concert Spirituel auf. 1768 zogen sie weiter nach Madrid, und ab 1770 diente Boccherini dem Infanten Don Luis, dem jüngeren Bruder König Karls III., als Cellist und Komponist. Als Don Luis 1776 eine Frau niedrigeren Standes heiratete und fern vom Hof leben musste, folgte Boccherini seinem Haushalt nach Arenas de San Pedro in den Bergen von Ávila. Dort schrieb er beständig, vor allem Streichquartette und Quintette für zwei Violinen, Bratsche und zwei Celli, eine Besetzung, die er zu seiner eigenen machte; mehr als hundert solcher Quintette stammen von ihm. *Musica notturna delle strade di Madrid*, ein Bild der Hauptstadt bei Nacht, entstand 1780.
+
+      Don Luis starb 1785, und Boccherini ließ sich in Madrid nieder. Ab 1786 war er mit einer jährlichen Pension Komponist Friedrich Wilhelms von Preußen, der in diesem Jahr König wurde, und schickte ihm neue Werke aus Spanien; zu seinen späteren Förderern gehörten die Gräfin-Herzogin von Benavente-Osuna und Lucien Bonaparte, der französische Botschafter. Seine letzten Jahre waren schwer: Er verlor seine zweite Frau und mehrere seiner Töchter. Er starb am 28. Mai 1805 in Madrid, und 1927 wurden seine sterblichen Überreste nach Lucca überführt. Sein bekanntestes Stück ist das Menuett aus seinem Streichquintett op. 11 Nr. 5; seine Werke sind nach dem Katalog von Yves Gérard aus dem Jahr 1969 nummeriert, daher die „G.“-Nummern.
   portrait:
     # Unknown Italian painter, c. 1764–67, National Gallery of Victoria, Melbourne (1210-5), oil on canvas,
     # 133.8 × 90.7 cm; Everard Studley Miller Bequest, 1961. The NGV lists it under "Italy" without an artist;
     # earlier attributions: Pompeo Batoni, Lorenzo Tiepolo, Sebastiano Ceccarini, Pietro Longhi (NGV essay).
     # Boccherini seated, playing the cello. The Commons file is small (863 × 1280) but is the only life portrait
     # in colour; the colour-adjusted copy File:LBoccheriniFXD.jpg has the same size.
-    artist: { en: "Unknown Italian painter", tr: "Bilinmeyen İtalyan ressam" }
-    title: { en: Luigi Boccherini, tr: Luigi Boccherini }
+    artist: { en: "Unknown Italian painter", tr: "Bilinmeyen İtalyan ressam", de: "Unbekannter italienischer Maler" }
+    title: { en: Luigi Boccherini, tr: Luigi Boccherini, de: "Luigi Boccherini" }
     year: "c. 1764–67"
-    collection: { en: "National Gallery of Victoria, Melbourne", tr: "Victoria Ulusal Galerisi, Melbourne" }
+    collection: { en: "National Gallery of Victoria, Melbourne", tr: "Victoria Ulusal Galerisi, Melbourne", de: "National Gallery of Victoria, Melbourne" }
     image_url: https://commons.wikimedia.org/wiki/Special:FilePath/LBoccherini.jpg
     source_url: https://commons.wikimedia.org/wiki/File:LBoccherini.jpg
     width: 863

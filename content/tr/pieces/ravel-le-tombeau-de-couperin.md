@@ -11,7 +11,7 @@ key: null
 year: 1919
 duration_min: 17
 movement_count: 4
-hook: Hafif ve berrak dört eski Fransız dansı; her biri Birinci Dünya Savaşı'nda ölen bir dostun anısına.
+hook: Eski Fransız üslubunda, hafif ve berrak dört parça; her biri Birinci Dünya Savaşı'nda ölen dostların anısına.
 reference_recording:
   conductor: André Cluytens
   orchestra: Orchestre de la Société des Concerts du Conservatoire
@@ -159,5 +159,5 @@ painting:
 ### Bağlayan ipler
 
 - **Yas tutmadan anmak.** Her parça savaşta ölen birini anar, ama hiçbiri bir ağıt değildir. Ravel'in cevabı, ölülerin zaten yeterince hüzünlü olduğuydu; müzik onlara berrak, parlak danslar sunar.
-- **Eski biçimler, yeni armoni.** Prélude, forlane, menuet ve rigodon, Couperin'in çağının danslarıydı. Ravel onların biçimini ve ritmini korur, içlerini kendi çağının armonileriyle doldurur; [[neoclassicism|neoklasisizmin]] erken bir örneği.
+- **Eski biçimler, yeni armoni.** Prélude ile üç dans, yani forlane, menuet ve rigodon, Couperin'in çağının biçimleriydi. Ravel onların biçimini ve ritmini korur, içlerini kendi çağının armonileriyle doldurur; [[neoclassicism|neoklasisizmin]] erken bir örneği.
 - **Önce piyano.** Ravel'in birçok eseri gibi süit de iki kez vardır: piyano için ve orkestra için. Orkestra versiyonunda piyanonun altı parçası dörde iner.

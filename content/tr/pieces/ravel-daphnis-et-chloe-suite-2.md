@@ -84,7 +84,7 @@ painting:
 
 1. Melodinin altında ne kadar çok şey olduğuna kulak verin: dalgalanma hiç durmaz. Ravel sesten koca bir manzara kurar, sonra bir ezgiyi onun içinden büyütür.
 
-**Bu kayıtta.** Detroit Senfoni Orkestrası'nı 1952'den başlayarak on yıl yöneten Fransız şef Paul Paray, süiti 1961'de Mercury'nin "Living Presence" dizisi için Detroit'teki Cass Technical Lisesi'nin salonunda kaydetti. Spotify albümünde süit, Debussy'nin *Nocturnes*'ünden sonra 4–6 numaralı parçalardır.
+**Bu kayıtta.** Detroit Senfoni Orkestrası'nı 1952'den 1963'e kadar yöneten Fransız şef Paul Paray, süiti 1961'de Mercury'nin "Living Presence" dizisi için Detroit'teki Cass Technical Lisesi'nin salonunda kaydetti. Spotify albümünde süit, Debussy'nin *Nocturnes*'ünden sonra 4–6 numaralı parçalardır.
 
 ### II. Pantomime
 
