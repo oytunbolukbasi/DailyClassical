@@ -3391,20 +3391,23 @@
   birthday_note:
     en: "Lalo’s father, a decorated officer who had fought for Napoleon, did not want his eldest son to become a musician. At sixteen Édouard left home in Lille for Paris to study the violin."
     tr: "Lalo’nun Napolyon için savaşmış, nişanlı bir subay olan babası, büyük oğlunun müzisyen olmasını istemiyordu. Édouard on altı yaşında Lille’deki evinden ayrılıp keman okumak için Paris’e gitti."
+    de: "Lalos Vater, ein mit Orden ausgezeichneter Offizier, der für Napoleon gekämpft hatte, wollte nicht, dass sein ältester Sohn Musiker wurde. Mit sechzehn verließ Édouard sein Elternhaus in Lille und ging nach Paris, um Violine zu studieren."
   birthday_line:
     en: "Born on this day in 1823, in Lille."
     tr: "1823’te bugün Lille’de doğdu."
+    de: "An diesem Tag im Jahr 1823 in Lille geboren."
   died: 1892
   era: romantic
   names:
     en: { name: Édouard Lalo, short: Lalo }
     tr: { name: Édouard Lalo, short: Lalo, short_genitive: Lalo’nun }
-  nationality: { en: French, tr: Fransız }
+    de: { name: Édouard Lalo, short: Lalo, short_genitive: Lalos }
+  nationality: { en: French, tr: Fransız, de: französisch }
   facts:
-    born: { en: "27 January 1823, Lille", tr: "27 Ocak 1823, Lille" }
-    died: { en: "22 April 1892, Paris", tr: "22 Nisan 1892, Paris" }
-    symphonies: { en: "One, in G minor (two early symphonies destroyed); the *Symphonie espagnole* is a violin concerto", tr: "Bir, Sol minör (iki erken senfonisi yok edildi); *İspanyol Senfonisi* bir keman konçertosudur" }
-    best_known_for: { en: "*Symphonie espagnole*, Cello Concerto, the opera *Le roi d’Ys*", tr: "*İspanyol Senfonisi*, Çello Konçertosu, *Le roi d’Ys* operası" }
+    born: { en: "27 January 1823, Lille", tr: "27 Ocak 1823, Lille", de: "27. Januar 1823, Lille" }
+    died: { en: "22 April 1892, Paris", tr: "22 Nisan 1892, Paris", de: "22. April 1892, Paris" }
+    symphonies: { en: "One, in G minor (two early symphonies destroyed); the *Symphonie espagnole* is a violin concerto", tr: "Bir, Sol minör (iki erken senfonisi yok edildi); *İspanyol Senfonisi* bir keman konçertosudur", de: "Eine, g-Moll (zwei frühe Sinfonien vernichtet); die *Symphonie espagnole* ist ein Violinkonzert" }
+    best_known_for: { en: "*Symphonie espagnole*, Cello Concerto, the opera *Le roi d’Ys*", tr: "*İspanyol Senfonisi*, Çello Konçertosu, *Le roi d’Ys* operası", de: "*Symphonie espagnole*, Cellokonzert, die Oper *Le roi d’Ys*" }
   bio:
     en: |-
       Lalo was born in Lille on 27 January 1823. His surname is of Spanish origin, but his family had lived in Flanders and northern France since the 16th century. His father, a decorated officer who had fought for Napoleon, did not want his eldest son to become a musician. Édouard studied at the conservatoire in Lille and at sixteen left home for Paris, where he studied the violin at the Conservatoire with François Habeneck, and composition.
@@ -3418,13 +3421,19 @@
       Yıllarca Paris'te sessiz sedasız yaylı çalgı icracısı ve öğretmen olarak geçindi. Armingaud Dörtlüsü'nün kurucularındandı; önce viyola, sonra ikinci keman çaldı. İlk eserleri şarkılar ve o zamanlar Fransa'da pek az kişinin ilgilendiği oda müziğiydi. Bestelemeyi neredeyse bıraktı; 1866'da *Fiesque* operası bir yarışmada başarısız oldu ve hiç sahnelenmedi. 1865'te Bretanyalı kontralto Julie Besnier de Maligny ile evlenmişti; eşi onu sahne için yazmaya yüreklendirdi.
 
       Başarı geç geldi ve İspanyol kemancı Pablo de Sarasate sayesinde geldi: Sarasate 1874'te Keman Konçertosu'nu, 1875'te *İspanyol Senfonisi*'ni ilk kez seslendirdi. Ardından solistler için başka eserler geldi; bunlar arasında Çello Konçertosu, *Fantaisie norvégienne* ve *Concerto russe* vardır; bir de Sol minör Senfoni. Bir Breton efsanesine dayanan *Le roi d'Ys* operası yıllarca geri çevrildi; Opéra-Comique onu sonunda 7 Mayıs 1888'de sahnelediğinde Lalo 65 yaşındaydı ve opera bir yıl içinde yüzüncü temsiline ulaştı. 22 Nisan 1892'de Paris'te öldü ve Père Lachaise Mezarlığı'na gömüldü.
+    de: |-
+      Lalo wurde am 27. Januar 1823 in Lille geboren. Sein Familienname ist spanischen Ursprungs, doch seine Familie lebte seit dem 16. Jahrhundert in Flandern und im Norden Frankreichs. Sein Vater, ein mit Orden ausgezeichneter Offizier, der für Napoleon gekämpft hatte, wollte nicht, dass der älteste Sohn Musiker wurde. Édouard studierte am Konservatorium in Lille und ging mit sechzehn nach Paris, wo er am Conservatoire bei François Habeneck Violine studierte, außerdem Komposition.
+
+      Jahrelang verdiente er in Paris unauffällig seinen Lebensunterhalt als Streicher und Lehrer. Er gehörte zu den Gründern des Armingaud-Quartetts, in dem er Bratsche und später die zweite Violine spielte, und seine ersten Werke waren Lieder und Kammermusik, für die sich in Frankreich damals kaum jemand interessierte. Beinahe hätte er das Komponieren aufgegeben; 1866 fiel seine Oper *Fiesque* bei einem Wettbewerb durch und wurde nie aufgeführt. 1865 hatte er Julie Besnier de Maligny geheiratet, eine Altistin aus der Bretagne, die ihn ermutigte, für die Bühne zu schreiben.
+
+      Der Erfolg kam spät, durch den spanischen Geiger Pablo de Sarasate, der 1874 Lalos Violinkonzert und 1875 die *Symphonie espagnole* uraufführte. Weitere Werke mit Soloinstrument folgten, darunter das Cellokonzert, die *Fantaisie norvégienne* und das *Concerto russe*, außerdem eine Sinfonie g-Moll. Seine Oper *Le roi d’Ys* nach einer bretonischen Sage wurde jahrelang abgelehnt; als die Opéra-Comique sie am 7. Mai 1888 endlich herausbrachte, war Lalo 65, und binnen eines Jahres erlebte sie ihre hundertste Aufführung. Er starb am 22. April 1892 in Paris und ist auf dem Friedhof Père Lachaise begraben.
   portrait:
     # Albumen print by Pierre Petit (1831–1909), c. 1865; Bibliothèque nationale de France, Est. Lalo 014 (Gallica btv1b8421663h).
     # Head and shoulders, sepia; the face sits in the upper half of the frame.
     artist: Pierre Petit
-    title: { en: Édouard Lalo, tr: Édouard Lalo }
+    title: { en: Édouard Lalo, tr: Édouard Lalo, de: "Édouard Lalo" }
     year: "c. 1865"
-    collection: { en: "Bibliothèque nationale de France, Paris", tr: "Fransa Ulusal Kütüphanesi, Paris" }
+    collection: { en: "Bibliothèque nationale de France, Paris", tr: "Fransa Ulusal Kütüphanesi, Paris", de: "Bibliothèque nationale de France, Paris" }
     image_url: https://commons.wikimedia.org/wiki/Special:FilePath/%C3%89douard_Lalo.jpg
     source_url: https://commons.wikimedia.org/wiki/File:%C3%89douard_Lalo.jpg
     width: 2450

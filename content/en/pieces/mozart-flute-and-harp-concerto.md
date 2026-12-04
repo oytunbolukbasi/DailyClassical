@@ -48,7 +48,7 @@ painting:
 ### The big picture
 
 - Mozart wrote it in Paris in April 1778, during his seven-month stay there. It was commissioned by the Duc de Guînes, an aristocrat and keen amateur flautist, for himself and his daughter Marie-Louise-Philippine, a harpist, who was taking composition lessons from Mozart.
-- In a letter to his father Mozart said the duke played the flute extremely well and the daughter the harp "magnifique". As a composition pupil she disappointed him. The duke never paid for the concerto, and Mozart refused the half fee for the lessons offered through the housekeeper.
+- In a letter to his father Mozart said the duke played the flute extremely well and the daughter the harp "magnifique". As a composition pupil she disappointed him. The duke never paid for the concerto, and Mozart refused the half fee for the lessons offered through the governess.
 - It is Mozart's only concerto with a harp. In his day the harp was not yet a regular member of the orchestra, and pairing it with the flute was unusual.
 - In shape it is close to the [[sinfonia concertante]], a piece for several soloists that was then the fashion in Paris. Mozart left no cadenzas for it; those by the 19th-century composer Carl Reinecke are the most often played, as here.
 - In one line: a bright, courtly first movement (I), a slow song for strings and soloists (II), a dancing finale (III).

@@ -49,7 +49,7 @@ painting:
 ### Genel bakış
 
 - Mozart konçertoyu Nisan 1778'de, Paris'te geçirdiği yedi aylık süre içinde yazdı. Eseri, aristokrat ve hevesli bir amatör flütçü olan Duc de Guînes kendisi ve Mozart'tan kompozisyon dersi alan arpçı kızı Marie-Louise-Philippine için ısmarladı.
-- Mozart babasına yazdığı bir mektupta dükün flütü son derece iyi, kızının ise arpı "magnifique" çaldığını söyledi. Kompozisyon öğrencisi olarak kız onu hayal kırıklığına uğrattı. Dük konçertonun parasını hiç ödemedi; Mozart da dersler için kâhya aracılığıyla önerilen yarım ücreti geri çevirdi.
+- Mozart babasına yazdığı bir mektupta dükün flütü son derece iyi, kızının ise arpı "magnifique" çaldığını söyledi. Kompozisyon öğrencisi olarak kız onu hayal kırıklığına uğrattı. Dük konçertonun parasını hiç ödemedi; Mozart da dersler için mürebbiye aracılığıyla önerilen yarım ücreti geri çevirdi.
 - Mozart'ın arp içeren tek konçertosu. Onun zamanında arp henüz orkestranın düzenli bir üyesi değildi; onu flütle eşleştirmek alışılmadık bir şeydi.
 - Biçim olarak, o sıralar Paris'te moda olan ve birkaç solist için yazılan [[sinfonia concertante]]'ye yakın. Mozart bu eser için kadans bırakmadı; en sık çalınanlar, burada da duyulan, 19. yüzyıl bestecisi Carl Reinecke'ninkiler.
 - Tek cümleyle: parlak, saray zarafetinde bir ilk bölüm (I), yaylılar ve solistler için yavaş bir şarkı (II), dans eden bir final (III).
