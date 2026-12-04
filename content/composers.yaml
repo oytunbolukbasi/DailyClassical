@@ -226,20 +226,23 @@
   birthday_note:
     en: "Berlioz was 26 when the *Symphonie fantastique* was written: a love story told with harps, church bells and a witches’ dance on the old *Dies irae* chant. Nearly two centuries on, it still sounds wild."
     tr: "Berlioz *Fantastik Senfoni*’yi yazdığında 26 yaşındaydı: arplar, kilise çanları ve eski *Dies irae* ilahisi üzerine bir cadı dansıyla anlatılan bir aşk hikâyesi. Aradan neredeyse iki yüzyıl geçti, hâlâ çılgınca duyuluyor."
+    de: "Berlioz war 26, als die *Symphonie fantastique* entstand: eine Liebesgeschichte, erzählt mit Harfen, Kirchenglocken und einem Hexentanz über den alten Gesang des *Dies irae*. Fast zwei Jahrhunderte später klingt das Werk noch immer wild."
   birthday_line:
     en: "Born on this day in 1803, in La Côte-Saint-André."
     tr: "1803’te bugün La Côte-Saint-André’de doğdu."
+    de: "An diesem Tag im Jahr 1803 in La Côte-Saint-André geboren."
   died: 1869
   era: romantic
   names:
     en: { name: Hector Berlioz, short: Berlioz }
     tr: { name: Hector Berlioz, short: Berlioz, short_genitive: Berlioz’un }
-  nationality: { en: French, tr: Fransız }
+    de: { name: Hector Berlioz, short: Berlioz, short_genitive: Berlioz’ }
+  nationality: { en: French, tr: Fransız, de: französisch }
   facts:
-    born: { en: "11 December 1803, La Côte-Saint-André", tr: "11 Aralık 1803, La Côte-Saint-André" }
-    died: { en: "8 March 1869, Paris", tr: "8 Mart 1869, Paris" }
-    symphonies: { en: "Four, starting with the *Fantastique*", tr: "Dört; ilki *Fantastik*" }
-    best_known_for: { en: "*Symphonie fantastique*, *Les Troyens*", tr: "*Fantastik Senfoni*, *Truvalılar*" }
+    born: { en: "11 December 1803, La Côte-Saint-André", tr: "11 Aralık 1803, La Côte-Saint-André", de: "11. Dezember 1803, La Côte-Saint-André" }
+    died: { en: "8 March 1869, Paris", tr: "8 Mart 1869, Paris", de: "8. März 1869, Paris" }
+    symphonies: { en: "Four, starting with the *Fantastique*", tr: "Dört; ilki *Fantastik*", de: "Vier, als erste die *Fantastique*" }
+    best_known_for: { en: "*Symphonie fantastique*, *Les Troyens*", tr: "*Fantastik Senfoni*, *Truvalılar*", de: "*Symphonie fantastique*, *Les Troyens*" }
   bio:
     en: |-
       Berlioz was born in 1803 in La Côte-Saint-André, a small town near Grenoble, where his father was a doctor. He was sent to Paris to study medicine, but he hated the dissecting room and spent his evenings at the opera instead. Against his family's wishes he gave up medicine for music and entered the Paris Conservatoire. Unusually for a composer, he never became a real pianist; his instruments were the flute and the guitar.
@@ -253,11 +256,17 @@
       1827’de İrlandalı oyuncu Harriet Smithson’ı Ophelia ve Juliet rollerinde izledi ve ona takıntılı bir aşkla bağlandı. Bu tutku, 1830 tarihli *Fantastik Senfoni*’ye aktı: Bir sanatçının aşkını, afyonla gelen düşlerini ve kâbus gibi bir cadılar sabbatını anlatan bir [[programme music|programlı müzik]] eseri. Sevgili, eser boyunca geri dönen bir melodiyle, bir [[idée fixe|idée fixe]] ile temsil edilir. Berlioz sonunda Harriet’le tanışıp evlendi, ama evlilikleri mutsuz geçti.
 
       Berlioz sesle ve renkle düşünürdü; orkestrasyon üzerine yazdığı kitap kuşaklar boyunca bestecilere yol gösterdi. Fransa’da çoğu zaman anlaşılmadı ve geçimini büyük ölçüde müzik eleştirmenliğiyle sağladı; Almanya, Rusya ve İngiltere’deki dinleyiciler ise onu orkestra şefi olarak bağırlarına bastı. Destansı operası *Truvalılar* (*Les Troyens*) hayattayken hiçbir zaman eksiksiz sahnelenmedi. 1869’da Paris’te öldü.
+    de: |-
+      Berlioz wurde 1803 in La Côte-Saint-André geboren, einer Kleinstadt bei Grenoble, wo sein Vater Arzt war. Man schickte ihn zum Medizinstudium nach Paris, doch er hasste den Seziersaal und verbrachte seine Abende stattdessen in der Oper. Gegen den Willen seiner Familie gab er die Medizin für die Musik auf und trat in das Pariser Conservatoire ein. Anders als die meisten Komponisten wurde er nie ein richtiger Pianist; seine Instrumente waren die Flöte und die Gitarre.
+
+      1827 sah er die irische Schauspielerin Harriet Smithson als Ophelia und als Julia und verliebte sich besessen in sie. Diese Leidenschaft floss in die *Symphonie fantastique* von 1830, ein Werk der [[programme music|Programmmusik]] über die Liebe eines Künstlers, seine Opiumträume und einen albtraumhaften Hexensabbat; die Geliebte wird darin durch eine wiederkehrende Melodie dargestellt, die [[idée fixe|Idée fixe]]. Berlioz lernte Harriet schließlich tatsächlich kennen und heiratete sie, doch die Ehe war unglücklich.
+
+      Berlioz dachte in Klang und Farbe, und sein Buch über die Instrumentation war über Generationen hinweg eine Schule des Komponierens. In Frankreich wurde er oft missverstanden und verdiente einen großen Teil seines Lebensunterhalts als Musikkritiker, während ihn das Publikum in Deutschland, Russland und England als Dirigenten feierte. Seine epische Oper *Les Troyens* wurde zu seinen Lebzeiten nie vollständig aufgeführt. Er starb 1869 in Paris.
   portrait:
     artist: Gustave Courbet
-    title: { en: Portrait of Hector Berlioz, tr: Hector Berlioz’un Portresi }
+    title: { en: Portrait of Hector Berlioz, tr: Hector Berlioz’un Portresi, de: "Bildnis Hector Berlioz’" }
     year: "1850"
-    collection: { en: "Musée d’Orsay, Paris", tr: "Musée d’Orsay, Paris" }
+    collection: { en: "Musée d’Orsay, Paris", tr: "Musée d’Orsay, Paris", de: "Musée d’Orsay, Paris" }
     image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Gustave_Courbet_-_Portrait_of_Hector_Berlioz_-_WGA05492.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Gustave_Courbet_-_Portrait_of_Hector_Berlioz_-_WGA05492.jpg
     width: 1000
@@ -400,20 +409,23 @@
   birthday_note:
     en: "Dvořák loved trains all life long and is quoted as saying, “I’d give all my symphonies if I could have invented the locomotive.” Luckily for us, nobody took up the offer."
     tr: "Dvořák ömür boyu trenlere bayıldı; “Lokomotifi ben icat edebilseydim, bütün senfonilerimi verirdim” dediği aktarılır. Neyse ki kimse bu teklifi kabul etmedi."
+    de: "Dvořák liebte Eisenbahnen sein Leben lang. Er soll gesagt haben, er würde alle seine Sinfonien hergeben, hätte er nur die Lokomotive erfunden. Zum Glück für uns ging niemand auf das Angebot ein."
   birthday_line:
     en: "Born on this day in 1841, in Nelahozeves."
     tr: "1841’de bugün Nelahozeves’te doğdu."
+    de: "An diesem Tag im Jahr 1841 in Nelahozeves geboren."
   died: 1904
   era: late_romantic
   names:
     en: { name: Antonín Dvořák, short: Dvořák }
     tr: { name: Antonín Dvořák, short: Dvořák, short_genitive: Dvořák’ın }
-  nationality: { en: Czech, tr: Çek }
+    de: { name: Antonín Dvořák, short: Dvořák, short_genitive: Dvořáks }
+  nationality: { en: Czech, tr: Çek, de: tschechisch }
   facts:
-    born: { en: "8 September 1841, Nelahozeves", tr: "8 Eylül 1841, Nelahozeves" }
-    died: { en: "1 May 1904, Prague", tr: "1 Mayıs 1904, Prag" }
-    symphonies: { en: "Nine", tr: "Dokuz" }
-    best_known_for: { en: "*New World* Symphony, Slavonic Dances", tr: "*Yeni Dünya* Senfonisi, Slav Dansları" }
+    born: { en: "8 September 1841, Nelahozeves", tr: "8 Eylül 1841, Nelahozeves", de: "8. September 1841, Nelahozeves" }
+    died: { en: "1 May 1904, Prague", tr: "1 Mayıs 1904, Prag", de: "1. Mai 1904, Prag" }
+    symphonies: { en: "Nine", tr: "Dokuz", de: "Neun" }
+    best_known_for: { en: "*New World* Symphony, Slavonic Dances", tr: "*Yeni Dünya* Senfonisi, Slav Dansları", de: "Sinfonie *Aus der Neuen Welt*, Slawische Tänze" }
   bio:
     en: |-
       Dvořák was born in 1841 in Nelahozeves, a village on the Vltava north of Prague, where his father was a butcher and innkeeper. He was expected to take over the family business, but music won. He studied at the organ school in Prague, then spent years playing the viola in a theatre orchestra, which for a time was conducted by Bedřich Smetana.
@@ -427,11 +439,17 @@
       Tanınması otuzlu yaşlarında geldi. Brahms, ona Avusturya devlet bursu veren jüride yer aldı ve Dvořák’ı kendi yayıncısı Simrock’a önerdi; Simrock 1878’de *Slav Dansları*’nı yayımladı ve eser büyük bir başarı kazandı. Bohemya ve Moravya’nın dans ritimleri ve ezgileriyle dolu müziği onu Avrupa’da, özellikle de dokuz kez ziyaret ettiği İngiltere’de ünlü yaptı.
 
       1892’de Ulusal Müzik Konservatuvarı’nın yöneticisi olarak New York’a gitti. Orada Dokuzuncu Senfonisi *Yeni Dünya’dan*’ı yazdı ve bir yazı Iowa’daki Spillville’de, Çek topluluğunun arasında geçirdi. Memleket hasretiyle 1895’te Bohemya’ya döndü, sonra Prag Konservatuvarı’nın yöneticisi oldu ve *Rusalka* operasını yazdı. 1904’te Prag’da öldü.
+    de: |-
+      Dvořák wurde 1841 in Nelahozeves geboren, einem Dorf an der Moldau nördlich von Prag; sein Vater war Fleischer und Gastwirt. Eigentlich sollte er das Familiengeschäft übernehmen, doch die Musik setzte sich durch. Er besuchte die Orgelschule in Prag und spielte danach jahrelang Bratsche in einem Theaterorchester, das eine Zeit lang Bedřich Smetana leitete.
+
+      Anerkennung fand er erst in seinen Dreißigerjahren. Brahms saß in der Jury, die ihm ein österreichisches Staatsstipendium zusprach, und empfahl Dvořák seinem eigenen Verleger Simrock. Simrock brachte 1878 die *Slawischen Tänze* heraus, mit riesigem Erfolg. Dvořáks Musik voller Tanzrhythmen und Melodien aus Böhmen und Mähren machte ihn in ganz Europa berühmt, besonders in England, das er neunmal besuchte.
+
+      1892 ging er als Direktor des National Conservatory of Music nach New York. Dort schrieb er seine 9. Sinfonie *Aus der Neuen Welt* und verbrachte einen Sommer in der tschechischen Gemeinde von Spillville in Iowa. Das Heimweh trieb ihn 1895 zurück nach Böhmen; später wurde er Direktor des Prager Konservatoriums und schrieb seine Oper *Rusalka*. Er starb 1904 in Prag.
   portrait:
-    artist: { en: Unknown photographer, tr: Fotoğrafçısı bilinmiyor }
-    title: { en: Antonín Dvořák, tr: Antonín Dvořák }
+    artist: { en: Unknown photographer, tr: Fotoğrafçısı bilinmiyor, de: "Fotograf unbekannt" }
+    title: { en: Antonín Dvořák, tr: Antonín Dvořák, de: "Antonín Dvořák" }
     year: "1882"
-    collection: { en: "Bibliothèque nationale de France, Paris", tr: "Bibliothèque nationale de France, Paris" }
+    collection: { en: "Bibliothèque nationale de France, Paris", tr: "Bibliothèque nationale de France, Paris", de: "Bibliothèque nationale de France, Paris" }
     image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Dvorak.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Dvorak.jpg
     width: 2100
@@ -452,20 +470,23 @@
   birthday_note:
     en: "The Fourth Symphony ends with a soprano singing a child’s picture of heaven: a great feast, with angels baking the bread. A gentle way into Mahler’s music on the composer’s birthday."
     tr: "4. Senfoni, bir sopranonun söylediği, çocuk gözüyle bir cennet tasviriyle biter: büyük bir şölen, ekmeği melekler pişirir. Mahler’in doğum gününde müziğine yumuşak bir giriş."
+    de: "Die 4. Sinfonie endet mit einem Sopransolo, das den Himmel mit Kinderaugen ausmalt: ein großes Festmahl, bei dem die Engel das Brot backen. Ein sanfter Einstieg in Mahlers Musik an seinem Geburtstag."
   birthday_line:
     en: "Born on this day in 1860, in Kaliště."
     tr: "1860’ta bugün Kaliště’de doğdu."
+    de: "An diesem Tag im Jahr 1860 in Kalischt geboren."
   died: 1911
   era: late_romantic
   names:
     en: { name: Gustav Mahler, short: Mahler }
     tr: { name: Gustav Mahler, short: Mahler, short_genitive: Mahler’in }
-  nationality: { en: Austrian, tr: Avusturyalı }
+    de: { name: Gustav Mahler, short: Mahler, short_genitive: Mahlers }
+  nationality: { en: Austrian, tr: Avusturyalı, de: österreichisch }
   facts:
-    born: { en: "7 July 1860, Kaliště", tr: "7 Temmuz 1860, Kaliště" }
-    died: { en: "18 May 1911, Vienna", tr: "18 Mayıs 1911, Viyana" }
-    symphonies: { en: "Nine, plus an unfinished Tenth", tr: "Dokuz ve yarım kalmış bir Onuncu" }
-    best_known_for: { en: "Symphonies, song cycles", tr: "Senfonileri, şarkı döngüleri" }
+    born: { en: "7 July 1860, Kaliště", tr: "7 Temmuz 1860, Kaliště", de: "7. Juli 1860, Kalischt" }
+    died: { en: "18 May 1911, Vienna", tr: "18 Mayıs 1911, Viyana", de: "18. Mai 1911, Wien" }
+    symphonies: { en: "Nine, plus an unfinished Tenth", tr: "Dokuz ve yarım kalmış bir Onuncu", de: "Neun, dazu eine unvollendete Zehnte" }
+    best_known_for: { en: "Symphonies, song cycles", tr: "Senfonileri, şarkı döngüleri", de: "Sinfonien, Liederzyklen" }
   bio:
     en: |-
       Mahler was born in 1860 in Kaliště, a village in Bohemia, into a German-speaking Jewish family, and grew up in the nearby town of Jihlava. Many of his parents' fourteen children died young, and death and loss echo all through his music. As a boy he loved folk songs and the military bands of the local barracks, sounds that later found their way into his symphonies. At fifteen he entered the Vienna Conservatory, where he studied piano and composition.
@@ -479,11 +500,17 @@
       Döneminin en büyük orkestra şeflerinden biri oldu. 1897’de Viyana Saray Operası’nın başına geçti; bu görev neredeyse bunu şart koştuğu için kısa süre önce Yahudilikten Katolikliğe geçmişti. Tutkulu bir mükemmeliyetçiydi; titizlikle çalışılmış, taze yorumlarda ısrar etmesi ona hem hayranlar hem de düşmanlar kazandırdı. Operanın çehresini değiştirdiği on yorucu yıl boyunca beste yapmaya ancak yazları, göl kıyılarında ve dağlarda kurduğu küçük çalışma kulübelerinde vakit bulabildi.
 
       Mahler’in Sibelius’a, bir senfoninin dünya gibi olması, her şeyi kucaklaması gerektiğini söylediği anlatılır. Senfonileri devasa yapılardır; halk şarkılarını, marşları, kuş seslerini ve derin bir durgunluk anlarını bir araya getirir. Viyana’dan ayrıldıktan sonra New York’ta Metropolitan Operası’nda ve New York Filarmoni’de şeflik yaptı. 1911’de, 50 yaşında Viyana’da öldü; Onuncu Senfonisi yarım kaldı.
+    de: |-
+      Mahler wurde 1860 in Kalischt, einem Dorf in Böhmen, in eine deutschsprachige jüdische Familie geboren und wuchs in der nahen Stadt Iglau auf. Viele der vierzehn Kinder seiner Eltern starben früh, und Tod und Verlust hallen durch seine ganze Musik. Als Junge liebte er Volkslieder und die Militärkapellen der Kaserne am Ort, Klänge, die später in seine Sinfonien eingingen. Mit fünfzehn kam er an das Wiener Konservatorium und studierte dort Klavier und Komposition.
+
+      Er wurde einer der größten Dirigenten seiner Zeit. 1897 übernahm er die Leitung der Wiener Hofoper; kurz zuvor war er vom Judentum zum Katholizismus übergetreten, wie es das Amt faktisch verlangte. Er war ein unerbittlicher Perfektionist, und seine Forderung nach frischen, peinlich genau geprobten Aufführungen trug ihm Bewunderung und Feindschaft in gleichem Maß ein. Zehn aufreibende Jahre lang erneuerte er das Haus von Grund auf, und er komponierte in den Sommern, in kleinen Komponierhäuschen an Seen und in den Bergen.
+
+      Mahler soll zu Sibelius gesagt haben, eine Sinfonie müsse sein wie die Welt, sie müsse alles umfassen. Seine Sinfonien sind gewaltig; sie verbinden Volkslieder, Märsche, Vogelrufe und Augenblicke tiefer Stille. Nachdem er Wien verlassen hatte, dirigierte er in New York, an der Metropolitan Opera und beim New York Philharmonic. Er starb 1911 in Wien, mit 50 Jahren; seine 10. Sinfonie blieb unvollendet.
   portrait:
     artist: Akseli Gallen-Kallela
-    title: { en: Portrait of Gustav Mahler, tr: Gustav Mahler’in Portresi }
+    title: { en: Portrait of Gustav Mahler, tr: Gustav Mahler’in Portresi, de: "Bildnis Gustav Mahlers" }
     year: "1907"
-    collection: { en: "Serlachius Museums, Mänttä", tr: "Serlachius Müzeleri, Mänttä" }
+    collection: { en: "Serlachius Museums, Mänttä", tr: "Serlachius Müzeleri, Mänttä", de: "Serlachius-Museen, Mänttä" }
     image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Akseli_Gallen-Kallela_-_Portrait_of_Gustav_Mahler_-_G%C3%B6sta_Serlachius_Fine_Arts_Foundation.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Akseli_Gallen-Kallela_-_Portrait_of_Gustav_Mahler_-_G%C3%B6sta_Serlachius_Fine_Arts_Foundation.jpg
     width: 1312
@@ -566,20 +593,23 @@
   birthday_note:
     en: "Shostakovich loved football, qualified as a referee and kept careful notes of matches and scores. The ballet *The Golden Age* even puts a football team on stage."
     tr: "Şostakoviç futbol tutkunuydu: hakemlik belgesi almış, maçları ve skorları özenle not ederdi. *Altın Çağ* balesinde sahneye bir futbol takımı bile çıkar."
+    de: "Schostakowitsch liebte den Fußball, legte die Prüfung als Schiedsrichter ab und führte sorgfältig Buch über Spiele und Ergebnisse. Im Ballett *Das goldene Zeitalter* steht sogar eine Fußballmannschaft auf der Bühne."
   birthday_line:
     en: "Born on this day in 1906, in St Petersburg."
     tr: "1906’da bugün St. Petersburg’da doğdu."
+    de: "An diesem Tag im Jahr 1906 in Sankt Petersburg geboren."
   died: 1975
   era: modern
   names:
     en: { name: Dmitri Shostakovich, short: Shostakovich }
     tr: { name: Dmitri Şostakoviç, short: Şostakoviç, short_genitive: Şostakoviç’in }
-  nationality: { en: Russian, tr: Rus }
+    de: { name: Dmitri Schostakowitsch, short: Schostakowitsch, short_genitive: Schostakowitschs }
+  nationality: { en: Russian, tr: Rus, de: russisch }
   facts:
-    born: { en: "25 September 1906, St Petersburg", tr: "25 Eylül 1906, St. Petersburg" }
-    died: { en: "9 August 1975, Moscow", tr: "9 Ağustos 1975, Moskova" }
-    symphonies: { en: "Fifteen", tr: "On beş" }
-    best_known_for: { en: "Symphonies, string quartets", tr: "Senfonileri, yaylı dörtlüleri" }
+    born: { en: "25 September 1906, St Petersburg", tr: "25 Eylül 1906, St. Petersburg", de: "25. September 1906, Sankt Petersburg" }
+    died: { en: "9 August 1975, Moscow", tr: "9 Ağustos 1975, Moskova", de: "9. August 1975, Moskau" }
+    symphonies: { en: "Fifteen", tr: "On beş", de: "Fünfzehn" }
+    best_known_for: { en: "Symphonies, string quartets", tr: "Senfonileri, yaylı dörtlüleri", de: "Sinfonien, Streichquartette" }
   bio:
     en: |-
       Shostakovich was born in St Petersburg in 1906. After his father died, the teenager helped support the family by playing the piano in cinemas, accompanying silent films. He studied at the Petrograd Conservatory, and his First Symphony, written as a graduation piece when he was 19, made him famous almost overnight; within a few years it was being played in Berlin and in the United States.
@@ -593,12 +623,18 @@
       Hayatı Sovyet siyasetiyle iç içe geçti. 1936’da Komünist Parti’nin gazetesi *Pravda*, *Mtsensk İlçesinin Lady Macbeth’i* operasını “müzik yerine karmaşa” diye yerden yere vurdu; Stalin’in büyük temizliğinin tam ortasında bu tehlikeli bir suçlamaydı. Şostakoviç 1937’de Beşinci Senfonisi’yle yanıt verdi ve eser uzun bir alkışla karşılandı. 1948’de yeniden kınandı ve yıllarca en kişisel eserlerinden bazılarını çekmecede sakladı.
 
       İkinci Dünya Savaşı sırasında Yedinci Senfonisi, *Leningrad*, direnişin simgesi oldu; 1942’de kuşatma altındaki şehrin kendisinde bile seslendirildi. On beş senfoni ve on beş yaylı dörtlü yazdı: bir an acımasızca alaycı, bir sonraki an ıssız bir müzik. Müziğinin ne söylemek istediği bugün hâlâ tartışılıyor; belki de gücünün bir parçası buradan geliyor. 1975’te Moskova’da öldü.
+    de: |-
+      Schostakowitsch wurde 1906 in Sankt Petersburg geboren. Nach dem Tod seines Vaters trug er schon als Jugendlicher zum Unterhalt der Familie bei, indem er im Kino Stummfilme am Klavier begleitete. Er studierte am Petrograder Konservatorium, und seine 1. Sinfonie, die er mit 19 als Abschlussarbeit schrieb, machte ihn fast über Nacht berühmt; binnen weniger Jahre wurde sie in Berlin und in den Vereinigten Staaten gespielt.
+
+      Sein Leben war eng mit der sowjetischen Politik verflochten. 1936 griff die *Prawda*, die Zeitung der Kommunistischen Partei, seine Oper *Lady Macbeth von Mzensk* als „Chaos statt Musik“ an, eine gefährliche Anklage auf dem Höhepunkt der stalinschen Säuberungen. 1937 antwortete er mit seiner 5. Sinfonie, die mit langem Beifall aufgenommen wurde. 1948 wurde er erneut angeprangert, und jahrelang hielt er einige seiner persönlichsten Werke in der Schublade zurück.
+
+      Im Zweiten Weltkrieg wurde seine 7. Sinfonie, die *Leningrader*, zum Symbol des Widerstands; 1942 wurde sie sogar in der belagerten Stadt selbst aufgeführt. Er schrieb fünfzehn Sinfonien und fünfzehn Streichquartette, Musik, die im einen Moment beißend ironisch und im nächsten trostlos sein kann. Bis heute wird darüber gestritten, was seine Musik sagen wollte, und vielleicht macht gerade das einen Teil ihrer Kraft aus. Er starb 1975 in Moskau.
   # No safely public-domain portrait exists (Soviet-era photos are mostly still protected in the US
   # under the URAA), so this is a freely licensed one: CC BY 4.0, attribution only (no share-alike),
   # credited via credit_line wherever it is shown. See content/research/composers-sources.md.
   portrait:
-    artist: { en: Leonid Dorensky, tr: Leonid Dorenski }
-    title: { en: Composer D. D. Shostakovich, tr: Besteci D. D. Şostakoviç }
+    artist: { en: Leonid Dorensky, tr: Leonid Dorenski, de: "Leonid Dorenski" }
+    title: { en: Composer D. D. Shostakovich, tr: Besteci D. D. Şostakoviç, de: "Komponist D. D. Schostakowitsch" }
     year: "1940"
     collection: null
     image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Dmitry_Shostakovich_1940.jpg
@@ -607,7 +643,7 @@
     height: 1045
     license: CC BY 4.0
     license_url: https://creativecommons.org/licenses/by/4.0/
-    credit_line: { en: "Photo: Leonid Dorensky / Moscow Main Archive (mos.ru), CC BY 4.0", tr: "Fotoğraf: Leonid Dorenski / Moskova Ana Arşivi (mos.ru), CC BY 4.0" }
+    credit_line: { en: "Photo: Leonid Dorensky / Moscow Main Archive (mos.ru), CC BY 4.0", tr: "Fotoğraf: Leonid Dorenski / Moskova Ana Arşivi (mos.ru), CC BY 4.0", de: "Foto: Leonid Dorenski / Moskauer Hauptarchiv (mos.ru), CC BY 4.0" }
     focal_y: 0.3
     hero: { width: 1600, height: 1045, bytes: 264090 }
     thumb: { width: 459, height: 300, bytes: 27217 }
@@ -881,20 +917,23 @@
   birthday_note:
     en: "The Chopin family kept this day, though the parish register says 22 February. At 20, Chopin played the E minor Piano Concerto at a farewell concert in Warsaw, weeks before leaving Poland for good."
     tr: "Kilise kaydında 22 Şubat yazsa da Chopin ailesi bu günü kutlardı. Chopin 20 yaşında, Polonya’dan temelli ayrılmadan birkaç hafta önce, Varşova’daki bir veda konserinde Mi minör Piyano Konçertosu’nu çaldı."
+    de: "Die Familie Chopin feierte diesen Tag, obwohl das Kirchenbuch den 22. Februar nennt. Mit 20 Jahren spielte Chopin bei einem Abschiedskonzert in Warschau sein e-Moll-Klavierkonzert, wenige Wochen bevor er Polen für immer verließ."
   birthday_line:
     en: "Born on this day in 1810, in Żelazowa Wola."
     tr: "1810’da bugün Żelazowa Wola’da doğdu."
+    de: "An diesem Tag im Jahr 1810 in Żelazowa Wola geboren."
   died: 1849
   era: romantic
   names:
     en: { name: Frédéric Chopin, short: Chopin }
     tr: { name: Frédéric Chopin, short: Chopin, short_genitive: Chopin’in }
-  nationality: { en: Polish, tr: Polonyalı }
+    de: { name: Frédéric Chopin, short: Chopin, short_genitive: Chopins }
+  nationality: { en: Polish, tr: Polonyalı, de: polnisch }
   facts:
-    born: { en: "1 March 1810, Żelazowa Wola, near Warsaw", tr: "1 Mart 1810, Żelazowa Wola, Varşova yakınları" }
-    died: { en: "17 October 1849, Paris", tr: "17 Ekim 1849, Paris" }
-    symphonies: { en: "None", tr: "Yok" }
-    best_known_for: { en: "Piano music: nocturnes, ballades, études, mazurkas, polonaises", tr: "Piyano eserleri: noktürnler, baladlar, etütler, mazurkalar, polonezler" }
+    born: { en: "1 March 1810, Żelazowa Wola, near Warsaw", tr: "1 Mart 1810, Żelazowa Wola, Varşova yakınları", de: "1. März 1810, Żelazowa Wola bei Warschau" }
+    died: { en: "17 October 1849, Paris", tr: "17 Ekim 1849, Paris", de: "17. Oktober 1849, Paris" }
+    symphonies: { en: "None", tr: "Yok", de: "Keine" }
+    best_known_for: { en: "Piano music: nocturnes, ballades, études, mazurkas, polonaises", tr: "Piyano eserleri: noktürnler, baladlar, etütler, mazurkalar, polonezler", de: "Klaviermusik: Nocturnes, Balladen, Etüden, Mazurken, Polonaisen" }
   bio:
     en: |-
       Chopin was born in 1810 in Żelazowa Wola, a village west of Warsaw, to a French father, Nicolas, who had settled in Poland, and a Polish mother. The family moved to Warsaw when he was a baby, and Polish was spoken at home. He was giving public concerts by the age of seven, and from 1826 he studied composition with Józef Elsner at the Warsaw Conservatory. In November 1830 he left to make his name abroad. A few weeks later the November Uprising broke out at home, and he never saw Poland again.
@@ -908,11 +947,17 @@
       1831’de Paris’e vardı ve hayatının geri kalanını orada geçirdi. Büyük salonları sevmezdi; hayatı boyunca yalnızca otuz kadar halka açık konser verdi. Geçimini ders vererek sağladı, çoğunlukla da özel salonlarda çaldı. 1836’da romancı George Sand’la tanıştı. 1838’den 1847’ye kadar birlikte oldular; zorlu bir kışı Mallorca’da, yazların çoğunu da Sand’ın Nohant’taki kır evinde geçirdiler. Chopin en güzel eserlerinin birçoğunu orada yazdı.
 
       Yazdığı hemen her şeyde piyano var: noktürnler, etütler, baladlar, prelüdler, scherzolar ve memleketini müziğinde yaşatan Polonya dansları, mazurkalar ve polonezler. Sık sık hastalanan Chopin, son Paris konserini Şubat 1848’de verdi ve o yıl Britanya’da turneye çıktı. 17 Ekim 1849’da, 39 yaşında Paris’te öldü; mezarı başında İkinci Piyano Sonatı’nın cenaze marşı çalındı.
+    de: |-
+      Chopin wurde 1810 in Żelazowa Wola geboren, einem Dorf westlich von Warschau, als Sohn des Franzosen Nicolas Chopin, der sich in Polen niedergelassen hatte, und einer Polin. Die Familie zog nach Warschau, als er noch ein Säugling war, und zu Hause sprach man Polnisch. Schon mit sieben Jahren gab er öffentliche Konzerte, und ab 1826 studierte er Komposition bei Józef Elsner am Warschauer Konservatorium. Im November 1830 reiste er ab, um sich im Ausland einen Namen zu machen. Wenige Wochen später brach in der Heimat der Novemberaufstand aus, und er sah Polen nie wieder.
+
+      1831 kam er nach Paris und blieb dort für den Rest seines Lebens. Große Säle mochte er nicht, und er gab nur etwa dreißig öffentliche Konzerte; seinen Lebensunterhalt verdiente er mit Unterricht, und er spielte vor allem in privaten Salons. 1836 lernte er die Schriftstellerin George Sand kennen. Von 1838 bis 1847 waren die beiden ein Paar; sie verbrachten einen schwierigen Winter auf Mallorca und die meisten Sommer auf Sands Landsitz in Nohant, wo er viele seiner schönsten Werke schrieb.
+
+      Fast alles, was er schrieb, ist für das Klavier: Nocturnes, Etüden, Balladen, Préludes, Scherzi und die polnischen Tänze, Mazurken und Polonaisen, mit denen er seine Heimat in seiner Musik bewahrte. Er war oft krank; im Februar 1848 gab er sein letztes Konzert in Paris, und im selben Jahr unternahm er eine Tournee durch Großbritannien. Er starb am 17. Oktober 1849 in Paris, mit 39 Jahren, und an seinem Grab erklang der Trauermarsch aus seiner 2. Klaviersonate.
   portrait:
     artist: Eugène Delacroix
-    title: { en: Frédéric Chopin, tr: Frédéric Chopin }
+    title: { en: Frédéric Chopin, tr: Frédéric Chopin, de: "Frédéric Chopin" }
     year: "1838"
-    collection: { en: "Musée du Louvre, Paris", tr: "Louvre Müzesi, Paris" }
+    collection: { en: "Musée du Louvre, Paris", tr: "Louvre Müzesi, Paris", de: "Musée du Louvre, Paris" }
     image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Fr%C3%A9d%C3%A9ric_Chopin_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1717.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Fr%C3%A9d%C3%A9ric_Chopin_-_Eug%C3%A8ne_Delacroix_-_Mus%C3%A9e_du_Louvre_Peintures_RF_1717.jpg
     width: 4328
@@ -1531,20 +1576,23 @@
   birthday_note:
     en: "Ravel called *Boléro* an experiment in “orchestral tissue without music”: one tune, one rhythm, one long crescendo. It became Ravel’s most famous work, to the composer’s own surprise."
     tr: "Ravel *Bolero*’yu bir deney sayıyor, “müziksiz bir orkestra dokusu” diyordu: tek ezgi, tek ritim, upuzun bir kreşendo. Eser, bestecisini de şaşırtarak Ravel’in en ünlü yapıtı oldu."
+    de: "Ravel nannte den *Boléro* ein Experiment, ein „Orchestergewebe ohne Musik“: eine Melodie, ein Rhythmus, ein einziges langes Crescendo. Zur Überraschung des Komponisten selbst wurde der *Boléro* Ravels berühmtestes Werk."
   birthday_line:
     en: "Born on this day in 1875, in Ciboure."
     tr: "1875’te bugün Ciboure’da doğdu."
+    de: "An diesem Tag im Jahr 1875 in Ciboure geboren."
   died: 1937
   era: modern
   names:
     en: { name: Maurice Ravel, short: Ravel }
     tr: { name: Maurice Ravel, short: Ravel, short_genitive: Ravel’in }
-  nationality: { en: French, tr: Fransız }
+    de: { name: Maurice Ravel, short: Ravel, short_genitive: Ravels }
+  nationality: { en: French, tr: Fransız, de: französisch }
   facts:
-    born: { en: "7 March 1875, Ciboure", tr: "7 Mart 1875, Ciboure" }
-    died: { en: "28 December 1937, Paris", tr: "28 Aralık 1937, Paris" }
-    symphonies: { en: "None", tr: "Yok" }
-    best_known_for: { en: "*Boléro*, *Daphnis et Chloé*, piano music", tr: "*Bolero*, *Daphnis ve Khloe*, piyano eserleri" }
+    born: { en: "7 March 1875, Ciboure", tr: "7 Mart 1875, Ciboure", de: "7. März 1875, Ciboure" }
+    died: { en: "28 December 1937, Paris", tr: "28 Aralık 1937, Paris", de: "28. Dezember 1937, Paris" }
+    symphonies: { en: "None", tr: "Yok", de: "Keine" }
+    best_known_for: { en: "*Boléro*, *Daphnis et Chloé*, piano music", tr: "*Bolero*, *Daphnis ve Khloe*, piyano eserleri", de: "*Boléro*, *Daphnis et Chloé*, Klaviermusik" }
   bio:
     en: |-
       Ravel was born in 1875 in Ciboure, a Basque town in south-west France about eleven miles from the Spanish border. His mother was Basque; his father was an engineer and inventor from near the Swiss border. The family moved to Paris when Maurice was three months old, and he grew up there, studying at the Paris Conservatoire. The conservative establishment never warmed to him: he tried five times for the Prix de Rome, and his elimination in 1905, by then an established composer, caused a public scandal.
@@ -1558,11 +1606,17 @@
       Ağır ve büyük bir özenle çalışırdı; eserlerinin çoğu iki kez vardır, önce piyano için, sonra orkestra için. Orkestrasyonun büyük ustalarından biri oldu: Diaghilev’in Rus Baleleri için yazdığı *Daphnis ve Khloe* (1912) ve Musorgski’nin *Bir Sergiden Tablolar*’ı için yaptığı orkestra düzenlemesi (1922) her orkestranın vitrin eserleridir. 1914’te savaş başlayınca askere gitmekte ısrar etti ve 1915’te, kırk yaşında, ordu kamyonu sürücüsü oldu; geceleri bombardıman altında cephane taşıdı. Piyano süiti *Couperin’in Mezarı*’nın her bölümü, savaşta ölen bir dostunun anısına adanmıştır.
 
       1920’lerde Fransa’nın yaşayan en büyük bestecisi sayılıyordu. 1928’de Kuzey Amerika’da dört aylık bir turneye çıktı ve aynı yıl yazdığı *Bolero*, onu kendisini de şaşırtacak kadar ünlü yaptı. Hiç senfoni yazmadı; ama iki piyano konçertosu, iki opera, baleler, oda müziği ve şarkılar bıraktı. 1930’ların başından itibaren nörolojik bir hastalık, yazma yeteneğini yavaş yavaş elinden aldı. 28 Aralık 1937’de Paris’te, bir beyin ameliyatının ardından, 62 yaşında öldü.
+    de: |-
+      Ravel wurde 1875 in Ciboure geboren, einem baskischen Städtchen im Südwesten Frankreichs, rund 18 Kilometer von der spanischen Grenze entfernt. Seine Mutter war Baskin, sein Vater ein Ingenieur und Erfinder aus der Gegend nahe der Schweizer Grenze. Als Maurice drei Monate alt war, zog die Familie nach Paris; dort wuchs er auf und studierte am Pariser Conservatoire. Das konservative Establishment erwärmte sich nie für ihn: Fünfmal bewarb er sich um den Prix de Rome, und sein Ausscheiden 1905, als er längst ein anerkannter Komponist war, löste einen öffentlichen Skandal aus.
+
+      Er arbeitete langsam und mit großer Sorgfalt, und viele seiner Werke gibt es zweimal, zuerst für Klavier und später für Orchester. Er wurde einer der großen Meister der Orchestrierung: *Daphnis et Chloé* (1912), das er für Djagilews Ballets Russes schrieb, und seine Orchesterfassung von Mussorgskis *Bilder einer Ausstellung* (1922) sind Paradestücke für jedes Orchester. Als 1914 der Krieg kam, bestand er darauf, Dienst zu tun, und 1915 wurde er mit vierzig Jahren Lastwagenfahrer beim Heer; nachts fuhr er unter Beschuss Munition. Seine Klaviersuite *Le Tombeau de Couperin* ehrt Freunde, die im Krieg gefallen waren, jeden mit einem eigenen Satz.
+
+      In den 1920er-Jahren galt er als der bedeutendste lebende Komponist Frankreichs. 1928 reiste er vier Monate lang durch Nordamerika, und im selben Jahr schrieb er den *Boléro*, der ihn berühmter machte als je zuvor, zu seiner eigenen Überraschung. Sinfonien schrieb er keine, wohl aber zwei Klavierkonzerte, zwei Opern, Ballette, Kammermusik und Lieder. Ab Anfang der 1930er-Jahre nahm ihm eine neurologische Erkrankung nach und nach die Fähigkeit zu schreiben. Er starb am 28. Dezember 1937 in Paris nach einer Hirnoperation, im Alter von 62 Jahren.
   portrait:
-    artist: { en: Unknown photographer, tr: Fotoğrafçısı bilinmiyor }
-    title: { en: Maurice Ravel, tr: Maurice Ravel }
+    artist: { en: Unknown photographer, tr: Fotoğrafçısı bilinmiyor, de: "Fotograf unbekannt" }
+    title: { en: Maurice Ravel, tr: Maurice Ravel, de: "Maurice Ravel" }
     year: "1925"
-    collection: { en: "Bibliothèque nationale de France, Paris", tr: "Bibliothèque nationale de France, Paris" }
+    collection: { en: "Bibliothèque nationale de France, Paris", tr: "Bibliothèque nationale de France, Paris", de: "Bibliothèque nationale de France, Paris" }
     image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Maurice_Ravel_1925.jpg
     source_url: https://commons.wikimedia.org/wiki/File:Maurice_Ravel_1925.jpg
     width: 2880

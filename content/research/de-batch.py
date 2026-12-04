@@ -116,7 +116,7 @@ def status():
     if open_waves:
         w = open_waves[0]
         todo = [g["id"] for g in data["groups"] if g["wave"] == w and state(g) in ("todo", "partial")]
-        print(f"→ next wave {w}: launch {' '.join(todo)}   (de-batch.py prompt <group>)")
+        print(f"→ next wave {w}: launch {' '.join(todo)}   (de-batch.py prompt <group>; skip groups whose agents are still running in this session)")
     elif not ready:
         print("✓ all groups published")
 

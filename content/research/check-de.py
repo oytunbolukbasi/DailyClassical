@@ -72,7 +72,10 @@ def check(pid, keys):
         cd, ce = counts(td), counts(te)
         if cd != ce:
             problems.append(f"{hd}: bullets/numbered/table rows {cd}, English {ce}")
+    english_labels = {"**Hauptgedanken**": "**Main ideas**", "**Zusammenfassung.**": "**Summary.**"}
     for label in LABELS:
+        if label in english_labels and english_labels[label] not in en:
+            continue  # the English piece has no such section either
         if label not in de:
             problems.append(f"label missing: {label}")
     for k in re.findall(r"\[\[([^\]|]+)(?:\|[^\]]*)?\]\]", de):
@@ -83,6 +86,12 @@ def check(pid, keys):
     for line in body(de).split("\n"):
         if '"' in line:
             problems.append(f"straight quote in prose: {line.strip()[:80]}")
+    yaml_block = re.search(r"```yaml\n(.*?)```", de, re.S)
+    for line in (yaml_block.group(1).splitlines() if yaml_block else []):
+        m = re.match(r"^\s*[a-z_]+:\s+(.+)$", line)
+        value = re.split(r"\s+#", m.group(1))[0] if m else ""
+        if m and value[0] not in "\"'{[|>#" and ": " in value:
+            problems.append(f"yaml: quote this value (it contains ': '): {line.strip()[:70]}")
     en_key = re.search(r"^key:\s*(.+)$", en, re.M)
     de_key = re.search(r"^key:\s*(.+)$", de, re.M)
     if en_key and de_key:
@@ -94,7 +103,7 @@ def check(pid, keys):
             if note == "B" and not acc:
                 name = "H"
             expect = (name.capitalize() + "-Dur") if mode == "major" else (name.lower() + "-Moll")
-            if dk != expect:
+            if dk.split(" (")[0] != expect:  # "cis-Moll (endet in D-Dur)" keeps the English note
                 problems.append(f"key: {dk!r}, expected {expect!r} for {ek!r}")
     return problems
 
