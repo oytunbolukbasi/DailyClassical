@@ -20,7 +20,7 @@ Purchases are made through the App Store, so refunds are handled by Apple. Reque
 
 ## Your account
 
-An account is optional; it keeps your favourites across devices. To change your password use **Settings › Account › Change password**. To delete your account and its data use **Settings › Account › Delete account**.
+An account is optional; it keeps your favourites across devices. To change your password use **Settings › Account › Change password**. To delete your account and its data use **Settings › Account › Delete account**. If you can no longer use the app, email [hello@dailyclassical.co](mailto:hello@dailyclassical.co) from your account's email address and ask us to delete it; we delete the account, its password and its favourites within 30 days and confirm by email.
 
 ## Listening
 

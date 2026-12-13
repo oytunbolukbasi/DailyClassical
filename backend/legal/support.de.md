@@ -20,7 +20,7 @@ Käufe erfolgen über den App Store, daher wickelt Apple Erstattungen ab. Sie k�
 
 ## Ihr Konto
 
-Ein Konto ist optional; damit bleiben Ihre Favoriten auf all Ihren Geräten erhalten. Ihr Passwort ändern Sie unter **Einstellungen › Konto › Passwort ändern**. Ihr Konto und die zugehörigen Daten löschen Sie unter **Einstellungen › Konto › Konto löschen**.
+Ein Konto ist optional; damit bleiben Ihre Favoriten auf all Ihren Geräten erhalten. Ihr Passwort ändern Sie unter **Einstellungen › Konto › Passwort ändern**. Ihr Konto und die zugehörigen Daten löschen Sie unter **Einstellungen › Konto › Konto löschen**. Wenn Sie die App nicht mehr nutzen können, schreiben Sie von der E-Mail-Adresse Ihres Kontos an [hello@dailyclassical.co](mailto:hello@dailyclassical.co) und bitten Sie um die Löschung; wir löschen das Konto, sein Passwort und seine Favoriten innerhalb von 30 Tagen und bestätigen es per E-Mail.
 
 ## Hören
 

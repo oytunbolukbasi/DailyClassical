@@ -20,7 +20,7 @@ Satın almalar App Store üzerinden yapıldığı için iadeleri Apple yönetir.
 
 ## Hesabınız
 
-Hesap isteğe bağlıdır; favorilerinizi cihazlar arasında korur. Şifrenizi **Ayarlar › Hesap › Şifreyi değiştir**'den değiştirebilir, hesabınızı ve verilerini **Ayarlar › Hesap › Hesabı sil**'den silebilirsiniz.
+Hesap isteğe bağlıdır; favorilerinizi cihazlar arasında korur. Şifrenizi **Ayarlar › Hesap › Şifreyi değiştir**'den değiştirebilir, hesabınızı ve verilerini **Ayarlar › Hesap › Hesabı sil**'den silebilirsiniz. Uygulamayı artık kullanamıyorsanız hesabınızın e-posta adresinden [hello@dailyclassical.co](mailto:hello@dailyclassical.co) adresine yazıp hesabınızın silinmesini isteyin; hesabı, şifresini ve favorilerini 30 gün içinde siler ve e-postayla bildiririz.
 
 ## Dinleme
 
