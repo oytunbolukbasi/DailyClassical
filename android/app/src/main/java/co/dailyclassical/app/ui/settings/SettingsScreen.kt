@@ -104,6 +104,11 @@ fun SettingsScreen(prefs: Prefs, email: String?, onSignIn: () -> Unit, onOpen: (
         if (BuildConfig.DEBUG) {
             Group("Test") {
                 Row_("Günün eseri bildirimi (5 sn)", accent = true) { DailyReminder.ensureChannel(context); DailyReminder.testIn(context, 5) }
+                Row_("Quiz bildirimi (5 sn)", accent = true) { co.dailyclassical.app.reminder.QuizReminder.testIn(context, 5) }
+                Row_("Quiz serisini ve okunan anları sıfırla", accent = true) {
+                    val app = context.applicationContext as co.dailyclassical.app.DailyClassicalApp
+                    app.quiz.resetAll(); app.seruven.resetRead()
+                }
             }
         }
         Box(Modifier.padding(32.dp))
@@ -253,6 +258,7 @@ fun RemindersPage(prefs: Prefs, onBack: () -> Unit) = SettingsPageFrame(stringRe
             context.startActivity(Intent(Settings.ACTION_APP_NOTIFICATION_SETTINGS).putExtra(Settings.EXTRA_APP_PACKAGE, context.packageName))
         }, modifier = Modifier.padding(start = 20.dp)) { Text(stringResource(R.string.settings_open_settings), style = Typography.buttonS, color = p.accent) }
     }
+    co.dailyclassical.app.ui.quiz.QuizReminderGroup()
     if (picking) {
         val m = prefs.reminderMinutes ?: 540
         val state = rememberTimePickerState(m / 60, m % 60, is24Hour = true)

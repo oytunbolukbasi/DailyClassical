@@ -151,6 +151,13 @@ private fun ComposerSheet(ref: Sheet.ComposerPage, content: ContentRepository, o
                         paragraphs.forEach { RichTextView(it) }
                     }
                 }
+                co.dailyclassical.app.ui.seruven.LocalSeruven.current?.let { h ->
+                    co.dailyclassical.app.ui.seruven.SeruvenComposerSection(
+                        content, h.store, ref.id, h.premium,
+                        onOpenStory = { onClose(); h.openStory(it) },
+                        onOpenComposer = { onClose(); h.openComposerJourney(ref.id) },
+                    )
+                }
                 Column(
                     Modifier.padding(top = 28.dp).fillMaxWidth().hairlineTop().padding(top = 20.dp),
                     verticalArrangement = Arrangement.spacedBy(10.dp),

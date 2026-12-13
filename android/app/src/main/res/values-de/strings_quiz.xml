@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Daily Quiz: copied from ios/DailyClassical/Resources/Localizable.xcstrings (quiz.*). -->
+<resources>
+    <string name="quiz_name">Tagesquiz</string>
+    <string name="quiz_intro_meta">5 Fragen · etwa eine Minute</string>
+    <string name="quiz_intro_questions">5 Fragen</string>
+    <string name="quiz_intro_start">Los geht’s</string>
+    <string name="quiz_label_number_date">Quiz Nr. %1$d · %2$s</string>
+    <string name="quiz_label_question">Frage %1$d / %2$d</string>
+    <string name="quiz_label_portrait">Porträt</string>
+    <string name="quiz_label_timeline">Zeitleiste</string>
+    <string name="quiz_label_letter">Wer schrieb diese Zeilen?</string>
+    <string name="quiz_label_myth">Mythos oder Wahrheit?</string>
+    <string name="quiz_label_painting">Gemälde</string>
+    <string name="quiz_label_todays_piece">Aus dem Werk des Tages</string>
+    <string name="quiz_answer_open_piece">%1$s · Werk öffnen ›</string>
+    <string name="quiz_answer_story">Die ganze Geschichte: %1$s ›</string>
+    <string name="quiz_answer_tag_answer">Antwort</string>
+    <string name="quiz_answer_tag_correct">Richtige Antwort</string>
+    <string name="quiz_answer_tag_right">Richtig</string>
+    <string name="quiz_answer_tag_yours">Deine Antwort</string>
+    <string name="quiz_done_score">%1$d / %2$d</string>
+    <string name="quiz_done_subtitle">Komm morgen wieder.</string>
+    <string name="quiz_done_title">Das heutige Quiz ist gelöst.</string>
+    <string name="quiz_error_title">Das Quiz wurde nicht geladen</string>
+    <string name="quiz_error_message">Prüf deine Verbindung und versuch es noch einmal.</string>
+    <string name="quiz_lock_title">Das Schnellquiz gehört zu Premium</string>
+    <string name="quiz_lock_message">Das Tagesquiz bleibt für alle offen. Mit Premium startest du jederzeit eine neue Runde mit fünf Fragen.</string>
+    <string name="quiz_lock_see_premium">Premium ansehen</string>
+    <string name="quiz_lock_not_now">Nicht jetzt</string>
+    <string name="quiz_myth_fact">Wahr</string>
+    <string name="quiz_myth_myth">Wohl ein Mythos</string>
+    <string name="quiz_next_question">Nächste Frage</string>
+    <string name="quiz_next_result">Ergebnis ansehen</string>
+    <string name="quiz_notification_title">Das Tagesquiz ist da</string>
+    <string name="quiz_notification_body">%1$s wartet mit 5 Fragen auf dich. Etwa eine Minute.</string>
+    <string name="quiz_notification_body_generic">5 Fragen warten auf dich. Etwa eine Minute.</string>
+    <string name="quiz_notification_birthday_title">Heute ist %1$s Tag</string>
+    <string name="quiz_notification_birthday_body">Auch das Tagesquiz gehört ihm: 5 Fragen warten auf dich.</string>
+    <string name="quiz_portrait_clue">Hinweis: %1$s</string>
+    <string name="quiz_portrait_guess1">Erster Tipp · du hast 3 Versuche</string>
+    <string name="quiz_portrait_guess2">Zweiter Tipp: Das Porträt ist etwas klarer</string>
+    <string name="quiz_portrait_guess3">Letzter Tipp: fast ganz zu sehen</string>
+    <string name="quiz_progress_accessibility_label">Frage %1$d von %2$d</string>
+    <string name="quiz_quick_label">Premium · 5 Fragen</string>
+    <string name="quiz_quick_title">Schnellquiz</string>
+    <string name="quiz_result_half_note">Porträt im zweiten oder dritten Versuch erkannt; zählt trotzdem.</string>
+    <string name="quiz_result_hook">Morgen: ein neues Werk und fünf neue Fragen.</string>
+    <string name="quiz_result_hook_perfect">Alles richtig. Morgen: ein neues Werk und fünf neue Fragen.</string>
+    <string name="quiz_review_done">Fertig</string>
+    <string name="quiz_rows_answers">Antworten ansehen</string>
+    <string name="quiz_rows_quick">Schnellquiz</string>
+    <string name="quiz_rows_stats">Statistik</string>
+    <string name="quiz_score_accessibility_label">%1$d von %2$d richtig</string>
+    <string name="quiz_stats_title">Statistik</string>
+    <string name="quiz_stats_played">Gelöste Quizze</string>
+    <string name="quiz_stats_rate">Richtig</string>
+    <string name="quiz_stats_current">Aktuelle Serie</string>
+    <string name="quiz_stats_longest">Längste Serie</string>
+    <string name="quiz_stats_week">Letzte 7 Tage</string>
+    <string name="quiz_stats_footer">Serie und Statistik siehst nur du, hier.</string>
+    <string name="quiz_tile_done_accessibility_value">Erledigt</string>
+    <string name="quiz_timeline_confirm">Reihenfolge bestätigen</string>
+    <string name="quiz_timeline_up">Nach oben</string>
+    <string name="quiz_timeline_down">Nach unten</string>
+    <string name="quiz_timeline_hint">Zieh die Zeilen oder nimm die Pfeile.</string>
+    <string name="quiz_timeline_in_place">Stand richtig</string>
+    <string name="quiz_timeline_not_in_place">Stand woanders</string>
+    <string name="quiz_timeline_oldest">Am frühesten</string>
+    <string name="quiz_timeline_newest">Am spätesten</string>
+    <string name="quiz_verdict_answer">Antwort: %1$s</string>
+    <string name="quiz_verdict_right">Richtig.</string>
+    <string name="quiz_verdict_myth">Wohl ein Mythos.</string>
+    <string name="quiz_verdict_fact">Wahr.</string>
+    <string name="quiz_verdict_order_right">Die Reihenfolge stimmt.</string>
+    <string name="quiz_verdict_order_wrong">So ist die richtige Reihenfolge.</string>
+    <string name="quiz_story_myths_title">Mythos oder Wahrheit?</string>
+    <string name="quiz_settings_reminder">Quiz-Erinnerung</string>
+    <string name="quiz_settings_reminders_section">Tagesquiz</string>
+    <string name="quiz_locked_accessibility_label">Premium</string>
+    <plurals name="quiz_stats_days">
+        <item quantity="one">%1$d Tag</item>
+        <item quantity="other">%1$d Tage</item>
+    </plurals>
+    <plurals name="quiz_streak_days">
+        <item quantity="one">Serie: %1$d Tag</item>
+        <item quantity="other">Serie: %1$d Tage</item>
+    </plurals>
+    <plurals name="quiz_done_score_streak">
+        <item quantity="one">%1$d / %2$d · Serie: %3$d Tag</item>
+        <item quantity="other">%1$d / %2$d · Serie: %3$d Tage</item>
+    </plurals>
+    <plurals name="quiz_notification_body_generic_streak">
+        <item quantity="one">5 neue Fragen warten auf dich, und deine Serie von %1$d Tag läuft weiter.</item>
+        <item quantity="other">5 neue Fragen warten auf dich, und deine Serie von %1$d Tagen läuft weiter.</item>
+    </plurals>
+    <plurals name="quiz_notification_body_streak">
+        <item quantity="one">%1$s wartet mit 5 neuen Fragen auf dich, und deine Serie von %2$d Tag läuft weiter.</item>
+        <item quantity="other">%1$s wartet mit 5 neuen Fragen auf dich, und deine Serie von %2$d Tagen läuft weiter.</item>
+    </plurals>
+</resources>

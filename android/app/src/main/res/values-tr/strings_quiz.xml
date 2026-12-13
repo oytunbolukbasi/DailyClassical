@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Daily Quiz: copied from ios/DailyClassical/Resources/Localizable.xcstrings (quiz.*). -->
+<resources>
+    <string name="quiz_name">Günün Quiz’i</string>
+    <string name="quiz_intro_meta">5 soru · yaklaşık 1 dakika</string>
+    <string name="quiz_intro_questions">5 soru</string>
+    <string name="quiz_intro_start">Başla</string>
+    <string name="quiz_label_number_date">Quiz #%1$d · %2$s</string>
+    <string name="quiz_label_question">Soru %1$d / %2$d</string>
+    <string name="quiz_label_portrait">Portre</string>
+    <string name="quiz_label_timeline">Zaman çizgisi</string>
+    <string name="quiz_label_letter">Bu satırları kim yazdı?</string>
+    <string name="quiz_label_myth">Efsane mi, gerçek mi?</string>
+    <string name="quiz_label_painting">Tablo</string>
+    <string name="quiz_label_todays_piece">Bugünün eserinden</string>
+    <string name="quiz_answer_open_piece">%1$s · Eseri aç ›</string>
+    <string name="quiz_answer_story">Hikâyenin tamamı: %1$s ›</string>
+    <string name="quiz_answer_tag_answer">Cevap</string>
+    <string name="quiz_answer_tag_correct">Doğru cevap</string>
+    <string name="quiz_answer_tag_right">Doğru</string>
+    <string name="quiz_answer_tag_yours">Senin cevabın</string>
+    <string name="quiz_done_score">%1$d / %2$d</string>
+    <string name="quiz_done_subtitle">Yarın yine gel.</string>
+    <string name="quiz_done_title">Bugünkü quiz tamam.</string>
+    <string name="quiz_error_title">Quiz yüklenemedi</string>
+    <string name="quiz_error_message">Bağlantını kontrol edip tekrar dene.</string>
+    <string name="quiz_lock_title">Hızlı quiz Premium’da</string>
+    <string name="quiz_lock_message">Günün quiz’i herkese açık kalır. Premium ile istediğin zaman beş soruluk yeni bir tur açabilirsin.</string>
+    <string name="quiz_lock_see_premium">Premium’u gör</string>
+    <string name="quiz_lock_not_now">Şimdi değil</string>
+    <string name="quiz_myth_fact">Gerçek</string>
+    <string name="quiz_myth_myth">Büyük olasılıkla efsane</string>
+    <string name="quiz_next_question">Sonraki soru</string>
+    <string name="quiz_next_result">Sonucu gör</string>
+    <string name="quiz_notification_title">Bugünkü quiz hazır</string>
+    <string name="quiz_notification_body">%1$s 5 soruyla seni bekliyor. Yaklaşık 1 dakika.</string>
+    <string name="quiz_notification_body_generic">5 soru seni bekliyor. Yaklaşık 1 dakika.</string>
+    <string name="quiz_notification_birthday_title">Bugün %1$s günü</string>
+    <string name="quiz_notification_birthday_body">Günün quiz’i de onun: 5 soru seni bekliyor.</string>
+    <string name="quiz_portrait_clue">İpucu: %1$s</string>
+    <string name="quiz_portrait_guess1">İlk tahmin · 3 hakkın var</string>
+    <string name="quiz_portrait_guess2">İkinci tahmin: portre biraz daha açıldı</string>
+    <string name="quiz_portrait_guess3">Son tahmin: portre neredeyse açık</string>
+    <string name="quiz_progress_accessibility_label">Soru %1$d / %2$d</string>
+    <string name="quiz_quick_label">Premium · 5 soru</string>
+    <string name="quiz_quick_title">Hızlı quiz</string>
+    <string name="quiz_result_half_note">Portreyi ikinci ya da üçüncü tahminde buldun; doğru sayılır.</string>
+    <string name="quiz_result_hook">Yarın yeni bir eser ve beş yeni soru.</string>
+    <string name="quiz_result_hook_perfect">Hepsi doğru. Yarın yeni bir eser ve beş yeni soru.</string>
+    <string name="quiz_review_done">Bitti</string>
+    <string name="quiz_rows_answers">Cevaplara bak</string>
+    <string name="quiz_rows_quick">Hızlı quiz</string>
+    <string name="quiz_rows_stats">İstatistikler</string>
+    <string name="quiz_score_accessibility_label">%2$d sorudan %1$d doğru</string>
+    <string name="quiz_stats_title">İstatistikler</string>
+    <string name="quiz_stats_played">Çözülen quiz</string>
+    <string name="quiz_stats_rate">Doğru oranı</string>
+    <string name="quiz_stats_current">Şimdiki seri</string>
+    <string name="quiz_stats_longest">En uzun seri</string>
+    <string name="quiz_stats_week">Son 7 gün</string>
+    <string name="quiz_stats_footer">Seri ve istatistikler yalnızca burada görünür.</string>
+    <string name="quiz_tile_done_accessibility_value">Tamamlandı</string>
+    <string name="quiz_timeline_confirm">Sırayı onayla</string>
+    <string name="quiz_timeline_up">Yukarı taşı</string>
+    <string name="quiz_timeline_down">Aşağı taşı</string>
+    <string name="quiz_timeline_hint">Sürükle ya da okları kullan.</string>
+    <string name="quiz_timeline_in_place">Yerindeydi</string>
+    <string name="quiz_timeline_not_in_place">Başka yerdeydi</string>
+    <string name="quiz_timeline_oldest">En eski</string>
+    <string name="quiz_timeline_newest">En yeni</string>
+    <string name="quiz_verdict_answer">Cevap: %1$s</string>
+    <string name="quiz_verdict_right">Doğru bildin.</string>
+    <string name="quiz_verdict_myth">Büyük olasılıkla efsane.</string>
+    <string name="quiz_verdict_fact">Gerçek.</string>
+    <string name="quiz_verdict_order_right">Sırayı doğru kurdun.</string>
+    <string name="quiz_verdict_order_wrong">Doğru sıra bu.</string>
+    <string name="quiz_story_myths_title">Efsane mi, gerçek mi?</string>
+    <string name="quiz_settings_reminder">Quiz hatırlatması</string>
+    <string name="quiz_settings_reminders_section">Günün quiz’i</string>
+    <string name="quiz_locked_accessibility_label">Premium</string>
+    <plurals name="quiz_stats_days">
+        <item quantity="one">%1$d gün</item>
+        <item quantity="other">%1$d gün</item>
+    </plurals>
+    <plurals name="quiz_streak_days">
+        <item quantity="one">Seri %1$d gün</item>
+        <item quantity="other">Seri %1$d gün</item>
+    </plurals>
+    <plurals name="quiz_done_score_streak">
+        <item quantity="one">%1$d / %2$d · Seri %3$d gün</item>
+        <item quantity="other">%1$d / %2$d · Seri %3$d gün</item>
+    </plurals>
+    <plurals name="quiz_notification_body_generic_streak">
+        <item quantity="one">5 yeni soru seni bekliyor; %1$d günlük serin de sürüyor.</item>
+        <item quantity="other">5 yeni soru seni bekliyor; %1$d günlük serin de sürüyor.</item>
+    </plurals>
+    <plurals name="quiz_notification_body_streak">
+        <item quantity="one">%1$s 5 yeni soruyla seni bekliyor; %2$d günlük serin de sürüyor.</item>
+        <item quantity="other">%1$s 5 yeni soruyla seni bekliyor; %2$d günlük serin de sürüyor.</item>
+    </plurals>
+</resources>

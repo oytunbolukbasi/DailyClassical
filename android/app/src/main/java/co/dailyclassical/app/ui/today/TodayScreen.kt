@@ -75,7 +75,7 @@ import java.util.Locale
 fun TodayScreen(content: ContentRepository, onOpenPiece: (String) -> Unit, onOpenComposer: (String, String) -> Unit) {
     val today by content.today.collectAsState()
     val scope = rememberCoroutineScope()
-    LaunchedEffect(Unit) { if (today !is Load.Loaded) content.reload() }
+    // The first load runs from RootScreen, so a link that opens on another tab still loads the catalog.
     when (val t = today) {
         is Load.Loading -> TodaySkeleton()
         is Load.Failed -> TodayOffline(t.error) { scope.launch { content.reload() } }

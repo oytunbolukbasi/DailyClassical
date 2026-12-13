@@ -14,13 +14,19 @@ class MainActivity : ComponentActivity() {
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
         val app = application as DailyClassicalApp
+        if (savedInstanceState == null) intent?.data?.let { app.deepLink.value = it }
         setContent {
             val dark = when (app.prefs.theme) {
                 "light" -> false
                 "dark" -> true
                 else -> androidx.compose.foundation.isSystemInDarkTheme()
             }
-            DailyClassicalTheme(dark) { RootScreen(app.content, app.prefs, app.session) }
+            DailyClassicalTheme(dark) { RootScreen(app) }
         }
+    }
+
+    override fun onNewIntent(intent: android.content.Intent) {
+        super.onNewIntent(intent)
+        intent.data?.let { (application as DailyClassicalApp).deepLink.value = it }
     }
 }

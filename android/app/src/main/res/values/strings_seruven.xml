@@ -1,0 +1,67 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Bestecinin Serüveni / The Composer's Journey (1.7). Copied verbatim from iOS Localizable.xcstrings (seruven.*). -->
+<resources>
+    <string name="seruven_name">The Composer’s Journey</string>
+    <string name="seruven_intro">Moments from composers’ lives: letters, premieres, turning points. Each one is a few minutes’ read.</string>
+    <string name="seruven_all">See all ›</string>
+    <string name="seruven_featured">Featured moment</string>
+    <string name="seruven_composers">Composers</string>
+    <string name="seruven_composers_all">All composers (%1$d) ›</string>
+    <string name="seruven_composer_all">All %2$s moments ›</string>
+    <plurals name="seruven_composer_meta">
+        <item quantity="one">%d moment</item>
+        <item quantity="other">%d moments</item>
+    </plurals>
+    <!-- seruven.composer.metaRead: %1$s is seruven_composer_meta. -->
+    <string name="seruven_composer_metaRead">%1$s · %2$d read</string>
+    <plurals name="seruven_moments">
+        <item quantity="one">%d moment</item>
+        <item quantity="other">%d moments</item>
+    </plurals>
+    <plurals name="seruven_momentsLink">
+        <item quantity="one">%d moment ›</item>
+        <item quantity="other">%d moments ›</item>
+    </plurals>
+    <string name="seruven_readCount">%1$d read</string>
+    <plurals name="seruven_cards">
+        <item quantity="one">%d card</item>
+        <item quantity="other">%d cards</item>
+    </plurals>
+    <string name="seruven_free">Free</string>
+    <string name="seruven_read">Read</string>
+    <string name="seruven_expanded">Expanded</string>
+    <string name="seruven_collapsed">Collapsed</string>
+    <string name="seruven_myths_title">Myth or fact?</string>
+    <string name="seruven_myths_intro">Famous stories about composers, checked against the sources.</string>
+    <string name="seruven_error_title">This didn’t load</string>
+    <string name="seruven_error_message">Please check your connection and try again.</string>
+    <string name="seruven_bridge_title">This piece’s story</string>
+    <!-- seruven.bridge.meta: %1$s is seruven_cards, %2$s is seruven_bridge_minutes. -->
+    <string name="seruven_bridge_meta">%1$s · about %2$s</string>
+    <plurals name="seruven_bridge_minutes">
+        <item quantity="one">%d minute</item>
+        <item quantity="other">%d minutes</item>
+    </plurals>
+    <string name="seruven_tile_meta">Moments from composers’ lives</string>
+    <string name="seruven_tile_read">Read · %1$s</string>
+    <!-- quiz.tile.done.accessibilityValue, used by the Serüven tile. -->
+    <string name="seruven_tile_done_accessibilityValue">Done</string>
+    <string name="seruven_legend">Legend</string>
+    <string name="seruven_quote_original">Original text</string>
+    <string name="seruven_tapToContinue">Tap to continue</string>
+    <string name="seruven_listen_label">Listen now</string>
+    <string name="seruven_listen_meta">%1$s · About %2$d minutes</string>
+    <string name="seruven_listen_open">Open piece</string>
+    <string name="seruven_sources">Sources</string>
+    <string name="seruven_images">Images</string>
+    <string name="seruven_images_hook">Hook illustration: DailyClassical. Archive images are in the public domain, via Wikimedia Commons, unless noted.</string>
+    <string name="seruven_next_title">Next moment</string>
+    <string name="seruven_nextMyth">Next myth</string>
+    <string name="seruven_next">Next card</string>
+    <string name="seruven_previous">Previous card</string>
+    <string name="seruven_progress">Card %1$d of %2$d</string>
+    <string name="seruven_lock_title">The rest of this moment is in Premium</string>
+    <string name="seruven_lock_message">Each composer’s first moment and every “Myth or fact?” are free. The other moments come with Premium.</string>
+    <string name="seruven_lock_seePremium">See Premium</string>
+    <string name="seruven_lock_back">Back to free moments</string>
+</resources>

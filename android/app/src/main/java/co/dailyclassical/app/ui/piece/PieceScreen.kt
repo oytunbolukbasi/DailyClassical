@@ -228,6 +228,11 @@ private fun PieceContent(
             }
             if (piece.document.threads.isNotEmpty()) Threads(piece)
             RecordingsCard(piece)
+            co.dailyclassical.app.ui.seruven.LocalSeruven.current?.let { h ->
+                co.dailyclassical.app.ui.seruven.SeruvenPieceBridge(
+                    h.content, h.store, piece.id, h.premium, onOpenStory = h.openStory, modifier = Modifier.gutter(),
+                )
+            }
             Sources(piece)
             Spacer(Modifier.height(44.dp))
             Spacer(Modifier.windowInsetsBottomHeight(WindowInsets.navigationBars))

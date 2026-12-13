@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="seruven_name">Lebenswege</string>
+    <string name="seruven_intro">Momente aus dem Leben der Komponisten: Briefe, Uraufführungen, Wendepunkte. Jeder ist eine Lektüre von wenigen Minuten.</string>
+    <string name="seruven_all">Alle ›</string>
+    <string name="seruven_featured">Ausgewählter Moment</string>
+    <string name="seruven_composers">Komponisten</string>
+    <string name="seruven_composers_all">Alle Komponisten (%1$d) ›</string>
+    <string name="seruven_composer_all">Alle Momente von %2$s ›</string>
+    <plurals name="seruven_composer_meta">
+        <item quantity="one">%d Moment</item>
+        <item quantity="other">%d Momente</item>
+    </plurals>
+    <string name="seruven_composer_metaRead">%1$s · %2$d gelesen</string>
+    <plurals name="seruven_moments">
+        <item quantity="one">%d Moment</item>
+        <item quantity="other">%d Momente</item>
+    </plurals>
+    <plurals name="seruven_momentsLink">
+        <item quantity="one">%d Moment ›</item>
+        <item quantity="other">%d Momente ›</item>
+    </plurals>
+    <string name="seruven_readCount">%1$d gelesen</string>
+    <plurals name="seruven_cards">
+        <item quantity="one">%d Karte</item>
+        <item quantity="other">%d Karten</item>
+    </plurals>
+    <string name="seruven_free">Kostenlos</string>
+    <string name="seruven_read">Gelesen</string>
+    <string name="seruven_expanded">Aufgeklappt</string>
+    <string name="seruven_collapsed">Zugeklappt</string>
+    <string name="seruven_myths_title">Mythos oder Wahrheit?</string>
+    <string name="seruven_myths_intro">Bekannte Geschichten über Komponisten, an den Quellen geprüft.</string>
+    <string name="seruven_error_title">Das wurde nicht geladen</string>
+    <string name="seruven_error_message">Bitte prüfen Sie Ihre Verbindung und versuchen Sie es erneut.</string>
+    <string name="seruven_bridge_title">Die Geschichte dieses Werks</string>
+    <string name="seruven_bridge_meta">%1$s · etwa %2$s</string>
+    <plurals name="seruven_bridge_minutes">
+        <item quantity="one">%d Minute</item>
+        <item quantity="other">%d Minuten</item>
+    </plurals>
+    <string name="seruven_tile_meta">Momente aus Komponistenleben</string>
+    <string name="seruven_tile_read">Gelesen · %1$s</string>
+    <string name="seruven_tile_done_accessibilityValue">Erledigt</string>
+    <string name="seruven_legend">Legende</string>
+    <string name="seruven_quote_original">Originaltext</string>
+    <string name="seruven_tapToContinue">Zum Weiterlesen tippen</string>
+    <string name="seruven_listen_label">Jetzt hören</string>
+    <string name="seruven_listen_meta">%1$s · Etwa %2$d Minuten</string>
+    <string name="seruven_listen_open">Werk öffnen</string>
+    <string name="seruven_sources">Quellen</string>
+    <string name="seruven_images">Bilder</string>
+    <string name="seruven_images_hook">Einstiegsillustration: DailyClassical. Archivbilder gemeinfrei über Wikimedia Commons, sofern nicht anders angegeben.</string>
+    <string name="seruven_next_title">Nächster Moment</string>
+    <string name="seruven_nextMyth">Nächster Mythos</string>
+    <string name="seruven_next">Nächste Karte</string>
+    <string name="seruven_previous">Vorherige Karte</string>
+    <string name="seruven_progress">Karte %1$d von %2$d</string>
+    <string name="seruven_lock_title">Der Rest dieses Moments gehört zu Premium</string>
+    <string name="seruven_lock_message">Der erste Moment jedes Komponisten und alle „Mythos oder Wahrheit?“ sind kostenlos. Die übrigen Momente lesen Sie mit Premium.</string>
+    <string name="seruven_lock_seePremium">Premium ansehen</string>
+    <string name="seruven_lock_back">Zurück zu den kostenlosen Momenten</string>
+</resources>

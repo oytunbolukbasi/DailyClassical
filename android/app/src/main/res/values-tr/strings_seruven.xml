@@ -1,0 +1,63 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="seruven_name">Bestecinin Serüveni</string>
+    <string name="seruven_intro">Bestecilerin hayatından anlar: mektuplar, prömiyerler, kırılma noktaları. Her an birkaç dakikalık bir okuma.</string>
+    <string name="seruven_all">Tümü ›</string>
+    <string name="seruven_featured">Öne çıkan an</string>
+    <string name="seruven_composers">Besteciler</string>
+    <string name="seruven_composers_all">Bütün besteciler (%1$d) ›</string>
+    <string name="seruven_composer_all">%1$s tüm anları ›</string>
+    <plurals name="seruven_composer_meta">
+        <item quantity="one">%d an</item>
+        <item quantity="other">%d an</item>
+    </plurals>
+    <string name="seruven_composer_metaRead">%1$s · %2$d okundu</string>
+    <plurals name="seruven_moments">
+        <item quantity="one">%d an</item>
+        <item quantity="other">%d an</item>
+    </plurals>
+    <plurals name="seruven_momentsLink">
+        <item quantity="one">%d an ›</item>
+        <item quantity="other">%d an ›</item>
+    </plurals>
+    <string name="seruven_readCount">%1$d okundu</string>
+    <plurals name="seruven_cards">
+        <item quantity="one">%d kart</item>
+        <item quantity="other">%d kart</item>
+    </plurals>
+    <string name="seruven_free">Ücretsiz</string>
+    <string name="seruven_read">Okundu</string>
+    <string name="seruven_expanded">Açık</string>
+    <string name="seruven_collapsed">Kapalı</string>
+    <string name="seruven_myths_title">Efsane mi, gerçek mi?</string>
+    <string name="seruven_myths_intro">Besteciler hakkında bilinen hikâyeler, kaynaklarla karşılaştırıldı.</string>
+    <string name="seruven_error_title">Yüklenemedi</string>
+    <string name="seruven_error_message">Lütfen bağlantınızı kontrol edip tekrar deneyin.</string>
+    <string name="seruven_bridge_title">Bu eserin hikâyesi</string>
+    <string name="seruven_bridge_meta">%1$s · yaklaşık %2$s</string>
+    <plurals name="seruven_bridge_minutes">
+        <item quantity="one">%d dakika</item>
+        <item quantity="other">%d dakika</item>
+    </plurals>
+    <string name="seruven_tile_meta">Bestecilerin hayatından anlar</string>
+    <string name="seruven_tile_read">Okundu · %1$s</string>
+    <string name="seruven_tile_done_accessibilityValue">Tamamlandı</string>
+    <string name="seruven_legend">Rivayet</string>
+    <string name="seruven_quote_original">Özgün metin</string>
+    <string name="seruven_tapToContinue">Devam etmek için dokunun</string>
+    <string name="seruven_listen_label">Şimdi dinle</string>
+    <string name="seruven_listen_meta">%1$s · Yaklaşık %2$d dakika</string>
+    <string name="seruven_listen_open">Eseri aç</string>
+    <string name="seruven_sources">Kaynaklar</string>
+    <string name="seruven_images">Görseller</string>
+    <string name="seruven_images_hook">Kanca illüstrasyonu: DailyClassical. Arşiv görselleri, aksi belirtilmedikçe kamu malı, Wikimedia Commons aracılığıyla.</string>
+    <string name="seruven_next_title">Sıradaki an</string>
+    <string name="seruven_nextMyth">Sıradaki efsane</string>
+    <string name="seruven_next">Sonraki kart</string>
+    <string name="seruven_previous">Önceki kart</string>
+    <string name="seruven_progress">Kart %1$d / %2$d</string>
+    <string name="seruven_lock_title">Bu anın devamı Premium’da</string>
+    <string name="seruven_lock_message">Her bestecinin ilk anı ve bütün “Efsane mi, gerçek mi?” kartları ücretsiz. Diğer anları Premium ile okuyabilirsiniz.</string>
+    <string name="seruven_lock_seePremium">Premium’u gör</string>
+    <string name="seruven_lock_back">Ücretsiz anlara dön</string>
+</resources>

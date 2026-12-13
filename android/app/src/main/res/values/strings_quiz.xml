@@ -1,0 +1,101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Daily Quiz: copied from ios/DailyClassical/Resources/Localizable.xcstrings (quiz.*). -->
+<resources>
+    <string name="quiz_name">Daily Quiz</string>
+    <string name="quiz_intro_meta">5 questions · about a minute</string>
+    <string name="quiz_intro_questions">5 questions</string>
+    <string name="quiz_intro_start">Start</string>
+    <string name="quiz_label_number_date">Quiz #%1$d · %2$s</string>
+    <string name="quiz_label_question">Question %1$d / %2$d</string>
+    <string name="quiz_label_portrait">Portrait</string>
+    <string name="quiz_label_timeline">Timeline</string>
+    <string name="quiz_label_letter">Who wrote these lines?</string>
+    <string name="quiz_label_myth">Myth or fact?</string>
+    <string name="quiz_label_painting">Painting</string>
+    <string name="quiz_label_todays_piece">From today’s piece</string>
+    <string name="quiz_answer_open_piece">%1$s · Open piece ›</string>
+    <string name="quiz_answer_story">The whole story: %1$s ›</string>
+    <string name="quiz_answer_tag_answer">Answer</string>
+    <string name="quiz_answer_tag_correct">Right answer</string>
+    <string name="quiz_answer_tag_right">Right</string>
+    <string name="quiz_answer_tag_yours">Your answer</string>
+    <string name="quiz_done_score">%1$d / %2$d</string>
+    <string name="quiz_done_subtitle">Come back tomorrow.</string>
+    <string name="quiz_done_title">Today’s quiz is done.</string>
+    <string name="quiz_error_title">The quiz didn’t load</string>
+    <string name="quiz_error_message">Check your connection and try again.</string>
+    <string name="quiz_lock_title">Quick quiz is in Premium</string>
+    <string name="quiz_lock_message">The Daily Quiz stays open to everyone. With Premium you can start a new five-question round any time.</string>
+    <string name="quiz_lock_see_premium">See Premium</string>
+    <string name="quiz_lock_not_now">Not now</string>
+    <string name="quiz_myth_fact">Fact</string>
+    <string name="quiz_myth_myth">Most likely a myth</string>
+    <string name="quiz_next_question">Next question</string>
+    <string name="quiz_next_result">See result</string>
+    <string name="quiz_notification_title">Today’s quiz is ready</string>
+    <string name="quiz_notification_body">%1$s has 5 questions for you. About a minute.</string>
+    <string name="quiz_notification_body_generic">5 questions are waiting for you. About a minute.</string>
+    <string name="quiz_notification_birthday_title">It’s %1$s day</string>
+    <string name="quiz_notification_birthday_body">Today’s quiz is his too: 5 questions are waiting for you.</string>
+    <string name="quiz_portrait_clue">Clue: %1$s</string>
+    <string name="quiz_portrait_guess1">First guess · you have 3 tries</string>
+    <string name="quiz_portrait_guess2">Second guess: the portrait is a little clearer</string>
+    <string name="quiz_portrait_guess3">Last guess: almost clear now</string>
+    <string name="quiz_progress_accessibility_label">Question %1$d of %2$d</string>
+    <string name="quiz_quick_label">Premium · 5 questions</string>
+    <string name="quiz_quick_title">Quick quiz</string>
+    <string name="quiz_result_half_note">Portrait found on the second or third guess; it still counts.</string>
+    <string name="quiz_result_hook">Tomorrow: a new piece and five new questions.</string>
+    <string name="quiz_result_hook_perfect">All right. Tomorrow: a new piece and five new questions.</string>
+    <string name="quiz_review_done">Done</string>
+    <string name="quiz_rows_answers">Review answers</string>
+    <string name="quiz_rows_quick">Quick quiz</string>
+    <string name="quiz_rows_stats">Statistics</string>
+    <string name="quiz_score_accessibility_label">%1$d of %2$d right</string>
+    <string name="quiz_stats_title">Statistics</string>
+    <string name="quiz_stats_played">Quizzes solved</string>
+    <string name="quiz_stats_rate">Correct</string>
+    <string name="quiz_stats_current">Current streak</string>
+    <string name="quiz_stats_longest">Longest streak</string>
+    <string name="quiz_stats_week">Last 7 days</string>
+    <string name="quiz_stats_footer">Your streak and statistics are only shown here.</string>
+    <string name="quiz_tile_done_accessibility_value">Done</string>
+    <string name="quiz_timeline_confirm">Confirm order</string>
+    <string name="quiz_timeline_up">Move up</string>
+    <string name="quiz_timeline_down">Move down</string>
+    <string name="quiz_timeline_hint">Drag, or use the arrows.</string>
+    <string name="quiz_timeline_in_place">You had it here</string>
+    <string name="quiz_timeline_not_in_place">You had it elsewhere</string>
+    <string name="quiz_timeline_oldest">Earliest</string>
+    <string name="quiz_timeline_newest">Latest</string>
+    <string name="quiz_verdict_answer">Answer: %1$s</string>
+    <string name="quiz_verdict_right">You got it.</string>
+    <string name="quiz_verdict_myth">Most likely a myth.</string>
+    <string name="quiz_verdict_fact">Fact.</string>
+    <string name="quiz_verdict_order_right">You got the order right.</string>
+    <string name="quiz_verdict_order_wrong">This is the right order.</string>
+    <string name="quiz_story_myths_title">Myth or fact?</string>
+    <string name="quiz_settings_reminder">Quiz reminder</string>
+    <string name="quiz_settings_reminders_section">Daily Quiz</string>
+    <string name="quiz_locked_accessibility_label">Premium</string>
+    <plurals name="quiz_stats_days">
+        <item quantity="one">%1$d day</item>
+        <item quantity="other">%1$d days</item>
+    </plurals>
+    <plurals name="quiz_streak_days">
+        <item quantity="one">%1$d-day streak</item>
+        <item quantity="other">%1$d-day streak</item>
+    </plurals>
+    <plurals name="quiz_done_score_streak">
+        <item quantity="one">%1$d / %2$d · %3$d-day streak</item>
+        <item quantity="other">%1$d / %2$d · %3$d-day streak</item>
+    </plurals>
+    <plurals name="quiz_notification_body_generic_streak">
+        <item quantity="one">5 new questions are waiting for you, and your %1$d-day streak is still going.</item>
+        <item quantity="other">5 new questions are waiting for you, and your %1$d-day streak is still going.</item>
+    </plurals>
+    <plurals name="quiz_notification_body_streak">
+        <item quantity="one">%1$s has 5 new questions for you, and your %2$d-day streak is still going.</item>
+        <item quantity="other">%1$s has 5 new questions for you, and your %2$d-day streak is still going.</item>
+    </plurals>
+</resources>

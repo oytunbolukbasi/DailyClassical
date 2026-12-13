@@ -1,5 +1,7 @@
 package co.dailyclassical.app.ui
 
+import androidx.lifecycle.repeatOnLifecycle
+
 import androidx.annotation.DrawableRes
 import androidx.annotation.StringRes
 import androidx.compose.animation.animateColorAsState
@@ -96,7 +98,11 @@ sealed interface Route {
 
 /** The four-tab frame from the Android design canvas (N1-Nav); each tab keeps its own stack. */
 @Composable
-fun RootScreen(content: ContentRepository, prefs: co.dailyclassical.app.data.Prefs, session: co.dailyclassical.app.data.Session) {
+fun RootScreen(app: co.dailyclassical.app.DailyClassicalApp) {
+    val content = app.content
+    val prefs = app.prefs
+    val session = app.session
+    val premium = app.premium
     val p = DC.palette
     var tab by rememberSaveable { mutableIntStateOf(0) }
     val stacks = remember { Tab.entries.map { mutableStateListOf<Route>() } }
@@ -111,7 +117,9 @@ fun RootScreen(content: ContentRepository, prefs: co.dailyclassical.app.data.Pre
     BackHandler(enabled = stack.isNotEmpty()) { pop() }
     var sheet by remember { mutableStateOf<Sheet?>(null) }
     val libraryFilters = remember { LibraryFilters() }
-    androidx.compose.runtime.LaunchedEffect(Unit) { content.ensureLanguage() }
+    androidx.compose.runtime.LaunchedEffect(Unit) {
+        if (content.today.value !is co.dailyclassical.app.data.Load.Loaded) content.reload() else content.ensureLanguage()
+    }
     androidx.compose.runtime.LaunchedEffect(Unit) { session.refresh() }
     val user by session.user.collectAsState()
     val favourites by session.favourites.collectAsState()
@@ -129,9 +137,56 @@ fun RootScreen(content: ContentRepository, prefs: co.dailyclassical.app.data.Pre
         }
     }
     val openComposer = { id: String, name: String -> sheet = Sheet.ComposerPage(id, name) }
-    // Today's painting runs under the status bar: light icons there; screens over images set their own.
-    if (stack.isEmpty() || stack.last() is Route.Settings || stack.last() is Route.Glossary) SystemBarIcons(darkIcons = tab != 0 || stack.isNotEmpty())
 
+    // Daily Quiz and Serüven (iOS 1.7): the quiz covers the tab bar, the story viewer covers everything.
+    val discoverNav = remember { co.dailyclassical.app.ui.discover.DiscoverNav() }
+    var quizLaunch by remember { mutableStateOf<co.dailyclassical.app.data.QuizLaunch?>(null) }
+    var story by remember { mutableStateOf<String?>(null) }
+    androidx.compose.runtime.LaunchedEffect(content.language) { app.quiz.reload(content.language) }
+    androidx.compose.runtime.LaunchedEffect(content.language) { app.seruven.reload(content.language) }
+    val lifecycle = androidx.lifecycle.compose.LocalLifecycleOwner.current
+    androidx.compose.runtime.LaunchedEffect(lifecycle) {
+        lifecycle.lifecycle.repeatOnLifecycle(androidx.lifecycle.Lifecycle.State.RESUMED) { app.quiz.refreshIfNewDay(content.language) }
+    }
+    /** A piece opened from the quiz or a story: on Keşfet's stack when Keşfet is showing, otherwise on Today (iOS). */
+    val openPieceFromOverlay = { id: String ->
+        if (tab != Tab.Discover.ordinal) { tab = Tab.Today.ordinal }
+        stacks[tab].add(Route.Piece(id)); Unit
+    }
+    val goToDiscover = {
+        sheet = null; accountSheet = null
+        stacks[Tab.Discover.ordinal].clear(); tab = Tab.Discover.ordinal
+    }
+    val deepLink by app.deepLink.collectAsState()
+    androidx.compose.runtime.LaunchedEffect(deepLink) {
+        val uri = deepLink ?: return@LaunchedEffect
+        app.deepLink.value = null
+        if (uri.scheme != "dailyclassical") return@LaunchedEffect
+        when (uri.host) {
+            "quiz" -> {
+                quizLaunch = null; story = null; goToDiscover()
+                if (co.dailyclassical.app.data.QuizStore.isDone(app, java.time.LocalDate.now().toString())) discoverNav.showQuizDone()
+                else { discoverNav.showRoot(); quizLaunch = co.dailyclassical.app.data.QuizLaunch.Daily }
+            }
+            "seruven" -> {
+                quizLaunch = null; goToDiscover(); discoverNav.showSeruven()
+                story = uri.pathSegments.firstOrNull()
+            }
+            "piece" -> uri.pathSegments.firstOrNull()?.let { quizLaunch = null; story = null; openPieceFromOverlay(it) }
+        }
+    }
+    val seruvenHooks = remember(premium) {
+        co.dailyclassical.app.ui.seruven.SeruvenHooks(
+            content, app.seruven, premium,
+            openStory = { story = it },
+            openComposerJourney = { id -> goToDiscover(); discoverNav.showSeruven(id) },
+        )
+    }
+    // Today's painting runs under the status bar: light icons there; screens over images set their own.
+    if (story == null && quizLaunch != null) SystemBarIcons(darkIcons = true)
+    if (story == null && quizLaunch == null && (stack.isEmpty() || stack.last() is Route.Settings || stack.last() is Route.Glossary)) SystemBarIcons(darkIcons = tab != 0 || stack.isNotEmpty())
+
+    CompositionLocalProvider(co.dailyclassical.app.ui.seruven.LocalSeruven provides seruvenHooks) {
     Column(Modifier.fillMaxSize().background(p.background)) {
         Box(Modifier.weight(1f).fillMaxWidth()) {
             AnimatedContent(
@@ -179,13 +234,35 @@ fun RootScreen(content: ContentRepository, prefs: co.dailyclassical.app.data.Pre
                                 stacks[Tab.Library.ordinal].clear()
                                 tab = Tab.Library.ordinal
                             },
+                            quizStore = app.quiz, seruvenStore = app.seruven, premium = premium, nav = discoverNav,
+                            onOpenQuiz = { quizLaunch = it }, onOpenStory = { story = it },
                         )
                     }
                 } }
             }
         }
         // Hidden on pushed screens, as on iOS (the piece is a reading page).
-        if (stack.isEmpty()) BottomBar(selected = tab, onSelect = { if (it == tab) stack.clear() else tab = it })
+        if (stack.isEmpty()) BottomBar(selected = tab, onSelect = {
+            if (it == tab) { stack.clear(); if (it == Tab.Discover.ordinal) discoverNav.showRoot() } else tab = it
+        })
+    }
+    quizLaunch?.let { launch ->
+        androidx.activity.compose.BackHandler { quizLaunch = null }
+        Box(Modifier.fillMaxSize().background(p.background)) {
+            co.dailyclassical.app.ui.quiz.QuizFlowScreen(
+                content, app.quiz, onClose = { quizLaunch = null },
+                onOpenPiece = { id -> quizLaunch = null; scope.launch { kotlinx.coroutines.delay(350); openPieceFromOverlay(id) } },
+                launch = launch, premium = premium,
+                onOpenStory = { id -> quizLaunch = null; scope.launch { kotlinx.coroutines.delay(450); story = id } },
+            )
+        }
+    }
+    story?.let { id ->
+        co.dailyclassical.app.ui.seruven.StoryViewer(
+            content, app.seruven, id, premium, onClose = { story = null }, onLocked = { story = null },
+            onOpenPiece = { pieceId -> story = null; scope.launch { kotlinx.coroutines.delay(350); openPieceFromOverlay(pieceId) } },
+        )
+    }
     }
     SheetHost(sheet, content, onDismiss = { sheet = null }, onPresent = { sheet = it }, onOpenPiece = { push(Route.Piece(it)) })
     when (val a = accountSheet) {

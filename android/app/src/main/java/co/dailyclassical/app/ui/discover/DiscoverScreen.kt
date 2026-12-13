@@ -92,6 +92,11 @@ internal sealed interface BrowseRoute {
     data class Era(val era: String) : BrowseRoute
     data object Forms : BrowseRoute
     data class Form(val form: String) : BrowseRoute
+    data object Seruven : BrowseRoute
+    data class SeruvenComposer(val id: String) : BrowseRoute
+    data object SeruvenMyths : BrowseRoute
+    data object QuizDone : BrowseRoute
+    data object QuizStats : BrowseRoute
 
     val key: String
         get() = when (this) {
@@ -100,6 +105,11 @@ internal sealed interface BrowseRoute {
             is Era -> "era:$era"
             Forms -> "forms"
             is Form -> "form:$form"
+            Seruven -> "seruven"
+            is SeruvenComposer -> "seruven:$id"
+            SeruvenMyths -> "seruven-myths"
+            QuizDone -> "quiz-done"
+            QuizStats -> "quiz-stats"
         }
 
     companion object {
@@ -109,6 +119,11 @@ internal sealed interface BrowseRoute {
             key == "forms" -> Forms
             key.startsWith("era:") -> Era(key.removePrefix("era:"))
             key.startsWith("form:") -> Form(key.removePrefix("form:"))
+            key == "seruven" -> Seruven
+            key == "seruven-myths" -> SeruvenMyths
+            key.startsWith("seruven:") -> SeruvenComposer(key.removePrefix("seruven:"))
+            key == "quiz-done" -> QuizDone
+            key == "quiz-stats" -> QuizStats
             else -> null
         }
     }
@@ -118,6 +133,15 @@ private val RouteStackSaver = listSaver<SnapshotStateList<BrowseRoute>, String>(
     save = { stack -> stack.map { it.key } },
     restore = { keys -> keys.mapNotNull { BrowseRoute.from(it) }.toMutableStateList() },
 )
+
+/** Lets the host set Keşfet's own stack (composer sheet → Serüven, deep links, the quiz tile). */
+@androidx.compose.runtime.Stable
+class DiscoverNav {
+    internal var request by mutableStateOf<List<String>?>(null)
+    fun showSeruven(composerId: String? = null) { request = listOfNotNull("seruven", composerId?.let { "seruven:$it" }) }
+    fun showQuizDone() { request = listOf("quiz-done") }
+    fun showRoot() { request = emptyList() }
+}
 
 /**
  * Keşfet / Discover (iOS Features/Search/SearchScreen.swift + Browse.swift, Android boards E4 / N2).
@@ -134,6 +158,12 @@ fun DiscoverScreen(
     onOpenTerm: (String) -> Unit,
     onOpenGlossaryList: () -> Unit,
     onFilterLibrary: (LibraryFilter) -> Unit,
+    quizStore: co.dailyclassical.app.data.QuizStore,
+    seruvenStore: co.dailyclassical.app.data.SeruvenStore,
+    premium: Boolean,
+    nav: DiscoverNav,
+    onOpenQuiz: (co.dailyclassical.app.data.QuizLaunch) -> Unit,
+    onOpenStory: (String) -> Unit,
 ) {
     val p = DC.palette
     val stack = rememberSaveable(saver = RouteStackSaver) { mutableListOf<BrowseRoute>().toMutableStateList() }
@@ -155,6 +185,19 @@ fun DiscoverScreen(
     BackHandler(enabled = stack.isNotEmpty() || searching) { if (stack.isNotEmpty()) pop() else endSearch() }
 
     val env = DiscoverEnv(content, onOpenPiece, onOpenComposer, onOpenTerm, onOpenGlossaryList, onFilterLibrary, push, pop)
+    androidx.compose.runtime.LaunchedEffect(nav.request) {
+        val keys = nav.request ?: return@LaunchedEffect
+        stack.clear(); stack.addAll(keys.mapNotNull { BrowseRoute.from(it) })
+        searching = false; query = ""
+        nav.request = null
+    }
+    val tiles: @Composable () -> Unit = {
+        Row(horizontalArrangement = Arrangement.spacedBy(12.dp)) {
+            co.dailyclassical.app.ui.quiz.QuizTile(content, quizStore, onOpenQuiz = { onOpenQuiz(co.dailyclassical.app.data.QuizLaunch.Daily) },
+                onOpenDone = { push(BrowseRoute.QuizDone) }, modifier = Modifier.weight(1f))
+            co.dailyclassical.app.ui.seruven.SeruvenTile(content, seruvenStore, onOpen = { push(BrowseRoute.Seruven) }, modifier = Modifier.weight(1f))
+        }
+    }
 
     Box(Modifier.fillMaxSize().background(p.background)) {
         AnimatedContent(
@@ -176,13 +219,23 @@ fun DiscoverScreen(
                     null -> if (isSearching) {
                         SearchMode(env, query, onQueryChange = { query = it }, onClose = endSearch)
                     } else {
-                        DiscoverHome(env, onStartSearch = { searching = true }, onRecent = { query = it; searching = true })
+                        DiscoverHome(env, tiles, onStartSearch = { searching = true }, onRecent = { query = it; searching = true })
                     }
                     BrowseRoute.Composers -> BrowseComposersPage(env)
                     BrowseRoute.Eras -> BrowseErasPage(env)
                     is BrowseRoute.Era -> BrowseEraPage(env, route.era)
                     BrowseRoute.Forms -> BrowseFormsPage(env)
                     is BrowseRoute.Form -> BrowseFormPage(env, route.form)
+                    BrowseRoute.Seruven -> co.dailyclassical.app.ui.seruven.SeruvenScreen(
+                        content, seruvenStore, premium, onBack = pop, onOpenStory = onOpenStory,
+                        onOpenComposer = { push(BrowseRoute.SeruvenComposer(it)) }, onOpenMyths = { push(BrowseRoute.SeruvenMyths) },
+                    )
+                    is BrowseRoute.SeruvenComposer -> co.dailyclassical.app.ui.seruven.SeruvenComposerScreen(content, seruvenStore, route.id, premium, onBack = pop, onOpenStory = onOpenStory)
+                    BrowseRoute.SeruvenMyths -> co.dailyclassical.app.ui.seruven.SeruvenMythsScreen(content, seruvenStore, premium, onBack = pop, onOpenStory = onOpenStory)
+                    BrowseRoute.QuizDone -> co.dailyclassical.app.ui.quiz.QuizDoneScreen(
+                        quizStore, onBack = pop, onOpenQuiz = onOpenQuiz, onOpenStats = { push(BrowseRoute.QuizStats) }, premium = premium,
+                    )
+                    BrowseRoute.QuizStats -> co.dailyclassical.app.ui.quiz.QuizStatsScreen(quizStore, onBack = pop)
                 }
             }
         }
@@ -204,7 +257,7 @@ internal class DiscoverEnv(
 // MARK: - Home (E4)
 
 @Composable
-private fun DiscoverHome(env: DiscoverEnv, onStartSearch: () -> Unit, onRecent: (String) -> Unit) {
+private fun DiscoverHome(env: DiscoverEnv, tiles: @Composable () -> Unit, onStartSearch: () -> Unit, onRecent: (String) -> Unit) {
     val p = DC.palette
     val content = env.content
     val composers by content.composers.collectAsState()
@@ -217,6 +270,8 @@ private fun DiscoverHome(env: DiscoverEnv, onStartSearch: () -> Unit, onRecent: 
         }
         // The field sits 16 dp from the screen edges (board E4: gutter − 8).
         SearchFieldButton(stringResource(R.string.discover_search_placeholder), Modifier.barGutter().padding(top = 16.dp), onStartSearch)
+        // Daily Quiz and Composer's Journey (iOS 1.7 DiscoverTiles), above the plates.
+        Box(Modifier.gutter().padding(top = 20.dp)) { tiles() }
         Column(Modifier.gutter().padding(top = 24.dp), verticalArrangement = Arrangement.spacedBy(22.dp)) {
             BrowsePlate(
                 images = BrowseArt.composersPlate.map { id ->
