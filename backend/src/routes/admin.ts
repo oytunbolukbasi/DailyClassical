@@ -225,8 +225,10 @@ async function loadDashboard(t: Timings = {}) {
         and coalesce(raw->'event'->>'period_type', '') <> 'TRIAL')::int as monthly,
       (select count(*) from e where type = 'INITIAL_PURCHASE' and raw->'event'->>'period_type' = 'TRIAL')::int as trials,
       (select count(*) from e where type = 'CANCELLATION' and raw->'event'->>'cancel_reason' = 'CUSTOMER_SUPPORT')::int as refunds,
+      -- Refunds (CANCELLATION with cancel_reason CUSTOMER_SUPPORT) carry a negative price, so the sum is net.
       (select sum((raw->'event'->>'price')::numeric) from e
-        where type in ('INITIAL_PURCHASE', 'NON_RENEWING_PURCHASE', 'RENEWAL', 'PRODUCT_CHANGE')
+        where (type in ('INITIAL_PURCHASE', 'NON_RENEWING_PURCHASE', 'RENEWAL', 'PRODUCT_CHANGE')
+            or (type = 'CANCELLATION' and raw->'event'->>'cancel_reason' = 'CUSTOMER_SUPPORT'))
           and raw->'event'->>'price' ~ '^-?[0-9.]+$')::float as revenue,
       -- Epoch ms: this client returns timestamps as text, which Intl.DateTimeFormat rejects.
       (select extract(epoch from max(received_at)) * 1000 from revenuecat_events)::float as last_event_ms,
@@ -497,13 +499,14 @@ async function dashboardView(email: string, linkFilter: LinkFilter, t: Timings =
         ${pctTile("Stickiness (DAU/MAU)", kpi.mau ? kpi.avg_dau_30 / kpi.mau : null, `bağlılık · ortalama DAU ${fmt.format(Math.round(kpi.avg_dau_30 * 10) / 10)}`)}
         ${tile("Toplam kullanıcı", kpi.installs, `son 7 günde ${fmt.format(kpi.new_7d)} yeni`)}
         ${tile("Hesap açan", kpi.accounts, `${fmt.format(kpi.favourites)} favori`)}
-        ${tile("Premium", sales.lifetime + LIFETIME_BEFORE_WEBHOOK + sales.monthly, salesNote(sales))}
+        ${tile("Premium", Math.max(0, sales.lifetime + LIFETIME_BEFORE_WEBHOOK + sales.monthly - sales.refunds),
+          sales.refunds ? `${fmt.format(sales.refunds)} iade düşüldü · ${salesNote(sales)}` : salesNote(sales))}
       </div>
       <div class="card">
         <div class="ct">Günlük aktif kullanıcı, son 30 gün</div>
         ${chart(series)}
       </div>
-      <p class="m small">Kullanıcı: uygulamanın bir kurulumu; test build'leri sayılmaz. Toplam okunma: eser sayfalarının kaç kez açıldığı. Stickiness: ortalama DAU / MAU. Premium: bütün App Store satışları (RevenueCat).</p>
+      <p class="m small">Kullanıcı: uygulamanın bir kurulumu; test build'leri sayılmaz. Toplam okunma: eser sayfalarının kaç kez açıldığı. Stickiness: ortalama DAU / MAU. Premium: bütün App Store satışları (RevenueCat), Apple'ın onayladığı iadeler düşülerek.</p>
     `)}
 
     ${foldPair("quiz", ...engagementSides(engagement, { fmt, dayLabel, tile, chart, num }))}
