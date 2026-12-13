@@ -328,6 +328,41 @@ export const promptEvents = pgTable(
 );
 
 /**
+ * Daily Quiz (1.7), per install, day, kind and quiz: how often a quiz was started and completed, and
+ * the best score of the day (0–5). `kind` is "daily", "archive" (`quiz_number` = the archived quiz's
+ * number) or "quick" (`quiz_number` 0). From POST /v1/events quiz_start / quiz_complete.
+ */
+export const quizActivity = pgTable(
+  "quiz_activity",
+  {
+    installId: uuid("install_id").notNull().references(() => appInstalls.installId, { onDelete: "cascade" }),
+    day: date("day").notNull(),
+    kind: text("kind").notNull(),
+    quizNumber: integer("quiz_number").notNull().default(0),
+    starts: integer("starts").notNull().default(0),
+    completes: integer("completes").notNull().default(0),
+    bestScore: integer("best_score"),
+  },
+  (t) => [primaryKey({ columns: [t.installId, t.day, t.kind, t.quizNumber] }), index("quiz_activity_day_idx").on(t.day)],
+);
+
+/**
+ * Bestecinin Serüveni (1.7), per install, story (moment or myth id) and day: opens and completions
+ * (the last card reached). From POST /v1/events story_open / story_complete.
+ */
+export const storyActivity = pgTable(
+  "story_activity",
+  {
+    installId: uuid("install_id").notNull().references(() => appInstalls.installId, { onDelete: "cascade" }),
+    storyId: text("story_id").notNull(),
+    day: date("day").notNull(),
+    opens: integer("opens").notNull().default(0),
+    completes: integer("completes").notNull().default(0),
+  },
+  (t) => [primaryKey({ columns: [t.installId, t.storyId, t.day] }), index("story_activity_story_idx").on(t.storyId, t.day)],
+);
+
+/**
  * MetricKit crash, hang, launch, CPU and disk-write reports (POST /v1/diagnostics). No install or
  * account id: versions, device model, a few figures and the call stack tree. `signature` groups
  * reports of the same fault (routes/diagnostics.ts). Rows older than 180 days are deleted.

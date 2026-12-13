@@ -19,8 +19,10 @@ import { events } from "./routes/events.js";
 import { legal } from "./routes/legal.js";
 import { contact } from "./routes/contact.js";
 import { push } from "./routes/push.js";
+import { quiz } from "./routes/quiz.js";
 import { resetPage } from "./routes/reset-page.js";
 import { revenuecat } from "./routes/revenuecat.js";
+import { seruven } from "./routes/seruven.js";
 import { site } from "./routes/site.js";
 
 export const app = new Hono();
@@ -60,6 +62,8 @@ app.use("/images/*", async (c, next) => {
 
 app.route("/v1", config);
 app.route("/v1", content);
+app.route("/v1", quiz);
+app.route("/v1", seruven);
 app.route("/v1", account);
 app.route("/v1", events);
 app.route("/v1", diagnostics);

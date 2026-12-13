@@ -49,6 +49,11 @@ const schema = z.object({
   ADMIN_EMAILS: z.string().optional().transform((v) =>
     (v ?? "").split(",").map((e) => e.trim().toLowerCase()).filter(Boolean)),
   /**
+   * Daily Quiz (1.7, routes/quiz.ts): the day of quiz #1, YYYY-MM-DD. Set it to the 1.7 release day
+   * in production; the default only serves development (days before it answer 404 `no_quiz`).
+   */
+  QUIZ_LAUNCH_DATE: z.string().regex(/^\d{4}-\d{2}-\d{2}$/).default("2026-12-01"),
+  /**
    * RevenueCat webhook: the exact Authorization header value set in RevenueCat › Integrations ›
    * Webhooks (routes/revenuecat.ts). Unset = the webhook endpoint answers 404.
    */

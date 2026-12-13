@@ -5,6 +5,7 @@ import { dirname, extname, join, relative } from "node:path";
 import { fileURLToPath } from "node:url";
 import { isMap, parseDocument, type Document } from "yaml";
 import type { ImageManifest, ImageManifestEntry } from "../src/content/repository.js";
+import { seruvenImageJobs } from "../src/content/seruven-build.js";
 import { scheduledPieceIds } from "./scheduled.js";
 
 /**
@@ -51,6 +52,17 @@ import { scheduledPieceIds } from "./scheduled.js";
  * `--only` may be repeated or comma-separated; `paintings/<id>` / `composers/<id>` picks one kind when a
  * piece and a composer share an id; app images are named by their key (`paywall/friedrich-wanderer`).
  * Every other image keeps its files and manifest entry untouched.
+ *
+ * Serüven (1.7, src/content/seruven-build.ts): every hook illustration in
+ * design/quiz-seruven/assets/higgsfield/hooks/*.png plus the pilot files named in
+ * design/quiz-seruven/hooks/done-pilot.json (`seruven/<stem lowercased>`), and every archive image a
+ * content/seruven/*.yaml card names by `image.url` (`seruven/<moment-id>-<url hash>`). hero + thumb
+ * only, served by the API and NOT bundled in the app. An image whose source (file contents or URL) is
+ * unchanged since the last run is skipped, so after new hooks are generated
+ *
+ *     npm run images -- --only seruven
+ *
+ * converts just the new ones (an --only value may also be a whole kind).
  */
 const here = dirname(fileURLToPath(import.meta.url));
 const repo = join(here, "../..");
@@ -61,8 +73,11 @@ const bundleDir = join(repo, "ios/DailyClassical/Resources/Artwork");
 // Painting heroes are bundled only for scheduled pieces (scripts/scheduled.ts); thumbs and every
 // other kind are always bundled.
 const scheduled = scheduledPieceIds(repo);
+/** Kinds served by the API only: never copied into the app, nor listed in its manifest copy. */
+const UNBUNDLED_KINDS = new Set(["seruven"]);
+const unbundled = (key: string) => UNBUNDLED_KINDS.has(key.split("/")[0]!);
 const inBundle = (key: string, v: Variant) =>
-  VARIANTS[v].bundled && !(v === "hero" && key.startsWith("paintings/") && !scheduled.has(key.slice("paintings/".length)));
+  VARIANTS[v].bundled && !unbundled(key) && !(v === "hero" && key.startsWith("paintings/") && !scheduled.has(key.slice("paintings/".length)));
 const toolSource = join(here, "image-tool.swift");
 const toolBinary = join(originalsDir, ".bin/image-tool");
 
@@ -84,8 +99,15 @@ if (argv.includes("--only") && only.size === 0) throw new Error("--only needs an
 const USER_AGENT = "DailyClassical-image-pipeline/1.0 (https://dailyclassical.co)";
 
 type Credit = { credit?: Record<string, string>; licenseUrl?: string };
-/** `kind`: "paintings", "composers", or an app image's kind ("paywall"). `variants`: what to make (default all). */
-type Job = { kind: string; id: string; url: string; doc: Document; path: (string | number)[]; variants?: Variant[] } & Credit;
+/**
+ * `kind`: "paintings", "composers", "seruven" or an app image's kind ("paywall"). `variants`: what to make (default all).
+ * `url`: the manifest `source` (for a local `file`, its repo-relative path); `download`: where to fetch it, if not `url`.
+ * `doc`/`path`: the yaml node that records the derivative facts (none for Serüven).
+ */
+type Job = {
+  kind: string; id: string; url: string; download?: string; file?: string;
+  doc?: Document; path?: (string | number)[]; variants?: Variant[];
+} & Credit;
 
 const load = (file: string) => {
   const path = join(contentDir, file);
@@ -114,10 +136,14 @@ for (const [key, v] of Object.entries((appImages.doc.toJS() ?? {}) as Record<str
   if (v?.image_url) jobs.push({ kind, id, url: v.image_url, doc: appImages.doc, path: [key], variants: ["hero", "thumb"] });
 }
 
-const selected = (job: Job) => only.size === 0 || only.has(job.id) || only.has(`${job.kind}/${job.id}`);
+for (const j of seruvenImageJobs(repo)) {
+  jobs.push({ kind: "seruven", id: j.id, url: j.source, download: j.url, file: j.file, credit: j.credit, licenseUrl: j.licenseUrl, variants: ["hero", "thumb"] });
+}
+
+const selected = (job: Job) => only.size === 0 || only.has(job.id) || only.has(job.kind) || only.has(`${job.kind}/${job.id}`);
 const todo = jobs.filter(selected);
 if (only.size > 0) {
-  const unknown = [...only].filter((o) => !jobs.some((j) => j.id === o || `${j.kind}/${j.id}` === o));
+  const unknown = [...only].filter((o) => !jobs.some((j) => j.id === o || j.kind === o || `${j.kind}/${j.id}` === o));
   if (unknown.length) throw new Error(`--only: no painting or portrait with id ${unknown.join(", ")}`);
 }
 
@@ -132,22 +158,24 @@ if (!existsSync(toolBinary) || statSync(toolBinary).mtimeMs < statSync(toolSourc
 const sleep = (ms: number) => new Promise((r) => setTimeout(r, ms));
 
 async function original(job: Job): Promise<string> {
+  if (job.file) return job.file;
   const dir = join(originalsDir, job.kind);
   mkdirSync(dir, { recursive: true });
   const marker = join(dir, `${job.id}.url`);
   // Exactly `<id>.<ext>`: `<id>.source.jpg` / `<id>.reference.jpg` (colour-match inputs) are not originals.
   const existing = readdirSync(dir).find((f) => f.startsWith(`${job.id}.`) && /^[a-z]+$/i.test(f.slice(job.id.length + 1)) && !f.endsWith(".url"));
-  if (!refresh && existing && existsSync(marker) && readFileSync(marker, "utf8") === job.url) return join(dir, existing);
+  const want = job.download ?? job.url;
+  if (!refresh && existing && existsSync(marker) && readFileSync(marker, "utf8") === want) return join(dir, existing);
 
   for (let attempt = 1; ; attempt++) {
-    const res = await fetch(job.url, { headers: { "User-Agent": USER_AGENT }, redirect: "follow" });
+    const res = await fetch(want, { headers: { "User-Agent": USER_AGENT }, redirect: "follow" });
     if (res.ok) {
       const bytes = Buffer.from(await res.arrayBuffer());
       const ext = (extname(new URL(res.url).pathname) || ".jpg").toLowerCase();
       if (existing) rmSync(join(dir, existing));
       const file = join(dir, `${job.id}${ext}`);
       writeFileSync(file, bytes);
-      writeFileSync(marker, job.url);
+      writeFileSync(marker, want);
       console.log(`↓ ${job.kind}/${job.id}${ext} ${(bytes.length / 1e6).toFixed(1)} MB`);
       await sleep(1000);
       return file;
@@ -156,7 +184,7 @@ async function original(job: Job): Promise<string> {
       await sleep(5000 * attempt);
       continue;
     }
-    throw new Error(`${job.url}: HTTP ${res.status}`);
+    throw new Error(`${want}: HTTP ${res.status}`);
   }
 }
 
@@ -175,16 +203,44 @@ const manifest: ImageManifest = {
 if (only.size > 0 && previous?.version !== 2) throw new Error("--only needs a current manifest: run `npm run images` once first");
 let originalBytes = 0;
 
+/** Serüven sources: the file's hash, or the URL itself. An unchanged source with its files present is skipped. */
+const sourceHash = (job: Job) => (job.file ? createHash("sha256").update(readFileSync(job.file)).digest("hex").slice(0, 16) : job.url);
+const unchanged = (job: Job) => {
+  const prev = previous?.images[`${job.kind}/${job.id}`];
+  return job.kind === "seruven" && !refresh && prev?.source === job.url && prev.sourceHash === sourceHash(job)
+    && (job.variants ?? variants).every((v) => prev[v] && existsSync(join(publicDir, prev[v]!.path)));
+};
+let skipped = 0;
+const failures: string[] = [];
+
 for (const job of todo) {
-  const src = await original(job);
-  originalBytes += statSync(src).size;
+  if (unchanged(job)) {
+    manifest.images[`${job.kind}/${job.id}`] = previous!.images[`${job.kind}/${job.id}`]!;
+    skipped++;
+    continue;
+  }
   const made = job.variants ?? variants;
   const files = made.map((v) => `${job.kind}/${job.id}-${v}.${EXT}`);
   mkdirSync(join(publicDir, job.kind), { recursive: true });
   const specs = made.map((v, i) => `${join(publicDir, files[i]!)}:${VARIANTS[v].short}:${VARIANTS[v].long}:${VARIANTS[v].quality}`);
-  const result = JSON.parse(execFileSync(toolBinary, [src, ...specs], { encoding: "utf8" })) as ToolResult;
+  let result: ToolResult;
+  try {
+    const src = await original(job);
+    originalBytes += statSync(src).size;
+    result = JSON.parse(execFileSync(toolBinary, [src, ...specs], { encoding: "utf8", stdio: ["ignore", "pipe", "pipe"] })) as ToolResult;
+  } catch (e) {
+    // One unusable Serüven archive image (a scan the tool cannot read, a dead link) must not stop the
+    // run: it stays out of the manifest, `npm run content:build` warns and the API serves the original.
+    if (job.kind !== "seruven") throw e;
+    failures.push(`${job.kind}/${job.id} (${job.url}): ${String((e as Error).message).split("\n").find((l) => l.startsWith("image-tool") || l.startsWith("http")) ?? (e as Error).message.split("\n")[0]}`);
+    console.warn(`✗ ${job.kind}/${job.id}: skipped`);
+    continue;
+  }
 
-  const entry = { source: job.url, color: result.color, ...(job.credit && { credit: job.credit }), ...(job.licenseUrl && { licenseUrl: job.licenseUrl }) } as ImageManifestEntry;
+  const entry = {
+    source: job.url, color: result.color, ...(job.credit && { credit: job.credit }), ...(job.licenseUrl && { licenseUrl: job.licenseUrl }),
+    ...(job.kind === "seruven" && { sourceHash: sourceHash(job) }),
+  } as ImageManifestEntry;
   made.forEach((v, i) => {
     const out = result.outputs[i]!;
     const hash = createHash("sha256").update(readFileSync(join(publicDir, files[i]!))).digest("hex").slice(0, 10);
@@ -194,6 +250,7 @@ for (const job of todo) {
 
   // yaml: derivative facts next to the original's; fill the original size when the research left it null.
   const { doc, path } = job;
+  if (doc && path) {
   if (doc.getIn([...path, "width"]) == null) doc.setIn([...path, "width"], result.width);
   if (doc.getIn([...path, "height"]) == null) doc.setIn([...path, "height"], result.height);
   for (const v of made) {
@@ -202,6 +259,7 @@ for (const job of todo) {
     doc.setIn([...path, v], node);
   }
   doc.setIn([...path, "placeholder_color"], result.color);
+  }
   console.log(`✓ ${job.kind}/${job.id}: ${result.width}×${result.height} → ` +
     made.map((v) => `${v} ${entry[v]!.width}×${entry[v]!.height} ${kb(entry[v]!.bytes)}`).join(", ") + `, ${result.color}`);
 }
@@ -225,7 +283,9 @@ for (const key of Object.keys(manifest.images)) {
     copyFileSync(join(publicDir, file.path), dest);
   }
 }
-copyFileSync(manifestPath, join(bundleDir, "manifest.json"));
+// The app's copy lists only what it bundles (no Serüven entries), so it is unchanged by a Serüven-only run.
+const bundled: ImageManifest = { version: 2, images: Object.fromEntries(Object.entries(manifest.images).filter(([key]) => !unbundled(key))) };
+writeFileSync(join(bundleDir, "manifest.json"), `${JSON.stringify(bundled, null, 2)}\n`);
 
 // Remove every derivative the manifest no longer points at (old .jpg renditions, removed images, `full` in the bundle).
 const keep = (root: string, bundled: boolean) => new Set(Object.entries(manifest.images)
@@ -248,9 +308,10 @@ function kb(n: number) { return `${Math.round(n / 1024)} KB`; }
 const all = Object.values(manifest.images);
 const sum = (v: Variant) => all.reduce((s, e) => s + (e[v]?.bytes ?? 0), 0);
 const mb = (n: number) => `${(n / 1e6).toFixed(2)} MB`;
+for (const f of failures) console.warn(`! not converted: ${f}`);
 console.log(
-  `\n${all.length} images${only.size ? ` (${todo.length} regenerated)` : ""}.` +
-  (todo.length ? ` Originals ${(originalBytes / 1e6).toFixed(1)} MB (avg ${kb(originalBytes / todo.length)}).` : "") +
+  `\n${all.length} images${only.size || skipped ? ` (${todo.length - skipped} regenerated, ${skipped} unchanged)` : ""}.` +
+  (todo.length - skipped ? ` Originals ${(originalBytes / 1e6).toFixed(1)} MB (avg ${kb(originalBytes / (todo.length - skipped))}).` : "") +
   variants.map((v) => ` ${v} ${mb(sum(v))} (avg ${kb(sum(v) / all.length)})`).join(",") +
-  `. Bundled (hero + thumb): ${mb(sum("hero") + sum("thumb"))}.`,
+  `. Bundled: ${mb(Object.entries(manifest.images).reduce((n, [key, e]) => n + variants.filter((v) => inBundle(key, v)).reduce((k, v) => k + (e[v]?.bytes ?? 0), 0), 0))}.`,
 );

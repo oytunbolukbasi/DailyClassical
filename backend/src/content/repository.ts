@@ -47,6 +47,8 @@ export type ImageManifestEntry = {
   hero: ImageManifestFile; thumb: ImageManifestFile; full?: ImageManifestFile;
   /** Required attribution per locale and licence deed, for freely licensed (non-PD) images. */
   credit?: Record<string, string>; licenseUrl?: string;
+  /** Serüven images (`seruven/…`): hash of the source file (or its URL), so an unchanged source is skipped. */
+  sourceHash?: string;
 };
 export type ImageManifest = { version: 2; images: Record<string, ImageManifestEntry> };
 
@@ -75,6 +77,17 @@ export function imageFields(key: string, fallback: { imageUrl: string | null; wi
     imageUrl: imageFileUrl(e.hero), thumbUrl: imageFileUrl(e.thumb), fullUrl: e.full ? imageFileUrl(e.full) : imageFileUrl(e.hero),
     width: e.hero.width, height: e.hero.height, placeholderColor: e.color,
   };
+}
+
+/**
+ * Our optimized copy of any manifest image (quiz portraits and paintings, Serüven hooks and archive
+ * images): hero URL + thumb URL, the hero's size and the placeholder colour. Null when the image is
+ * not in the manifest, or when `source` is given and the manifest copy was made from another original.
+ */
+export function manifestImage(key: string, source?: string) {
+  const e = imageManifest.images[key];
+  if (!e || (source !== undefined && e.source !== source)) return null;
+  return { url: imageFileUrl(e.hero), thumbUrl: imageFileUrl(e.thumb), width: e.hero.width, height: e.hero.height, placeholderColor: e.color };
 }
 
 const widgetImagesDir = fileURLToPath(new URL("../../public/images/widget/", import.meta.url));

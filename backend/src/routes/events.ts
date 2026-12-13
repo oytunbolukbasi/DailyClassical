@@ -1,5 +1,6 @@
 import { Hono } from "hono";
 import { z } from "zod";
+import { seruvenData, storyIds } from "../content/seruven.js";
 import { sql } from "../db/client.js";
 import { memo } from "../lib/memo.js";
 import { enforceRateLimit } from "../lib/rate-limit.js";
@@ -10,12 +11,19 @@ import { enforceRateLimit } from "../lib/rate-limit.js";
  * server keeps one row per install and per active day, per piece and day, and per prompt answer
  * and day (db/schema.ts), and the admin page (routes/admin.ts) reads only totals. Rows older than
  * 400 days are deleted.
+ *
+ * 1.7: `quiz_start` / `quiz_complete` with `quizKind` ("daily" | "archive" | "quick"), `quizNumber`
+ * (daily and archive) and `score` (on completion) → quiz_activity; `story_open` / `story_complete`
+ * with `storyId` (a Serüven moment or myth id) → story_activity. For the admin panel's counts of
+ * quizzes solved and stories read (the panel itself comes later).
  */
 export const events = new Hono();
 
 const day = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
 const PROMPT_TYPES = ["rate", "widget"].flatMap((p) => ["shown", "yes", "later"].map((a) => `${p}_prompt_${a}`)) as [string, ...string[]];
 const PROMPT_EVENT = /^(rate|widget)_prompt_(shown|yes|later)$/;
+const QUIZ_TYPES = ["quiz_start", "quiz_complete"] as const;
+const STORY_TYPES = ["story_open", "story_complete"] as const;
 const body = z.object({
   installId: z.uuid(),
   appVersion: z.string().max(20).optional(),
@@ -23,11 +31,17 @@ const body = z.object({
   test: z.boolean().optional(),
   events: z.array(z.object({
     // `<prompt>_prompt_<action>`: the rating card (1.0.1) and the widget tip.
-    type: z.enum(["active", "piece_open", "spotify_tap", ...PROMPT_TYPES]),
+    type: z.enum(["active", "piece_open", "spotify_tap", ...PROMPT_TYPES, ...QUIZ_TYPES, ...STORY_TYPES]),
     day,
     pieceId: z.string().max(100).regex(/^[a-z0-9-]+$/).optional(),
+    quizNumber: z.number().int().min(0).max(100_000).optional(),
+    quizKind: z.enum(["daily", "quick", "archive"]).optional(),
+    // 0–5 for a daily or archive quiz; a quick quiz may have more questions.
+    score: z.number().int().min(0).max(100).optional(),
+    storyId: z.string().max(100).regex(/^[a-z0-9-]+$/).optional(),
   })).min(1).max(100),
 });
+export type EventBody = z.infer<typeof body>;
 
 const RETENTION_DAYS = 400;
 
@@ -41,18 +55,18 @@ function plausible(d: string, now = Date.now()): boolean {
   return Number.isFinite(t) && Math.abs(t - now) <= 3 * 86_400_000;
 }
 
-events.post("/events", async (c) => {
-  await enforceRateLimit(c, "events");
-  const parsed = body.safeParse(await c.req.json().catch(() => null));
-  if (!parsed.success) return c.json({ error: "invalid_request" }, 400);
-  const { installId, appVersion, locale, test, events: list } = parsed.data;
-
-  const pieces = await knownPieces();
+/**
+ * One batch summed per table row. Events with an implausible day, an unknown piece or story, or a
+ * quiz event without its kind (or a daily/archive one without its number) are dropped.
+ */
+export function aggregateEvents(list: EventBody["events"], known: { pieces: ReadonlySet<string>; stories: ReadonlySet<string> }, now = Date.now()) {
   const days = new Set<string>();
   const activity = new Map<string, { pieceId: string; day: string; opens: number; taps: number }>();
   const prompts = new Map<string, { prompt: string; action: string; day: string; count: number }>();
+  const quizzes = new Map<string, { day: string; kind: string; quizNumber: number; starts: number; completes: number; bestScore: number | null }>();
+  const stories = new Map<string, { storyId: string; day: string; opens: number; completes: number }>();
   for (const e of list) {
-    if (!plausible(e.day)) continue;
+    if (!plausible(e.day, now)) continue;
     days.add(e.day);
     const prompt = PROMPT_EVENT.exec(e.type);
     if (prompt) {
@@ -62,13 +76,46 @@ events.post("/events", async (c) => {
       prompts.set(key, row);
       continue;
     }
-    if (e.type === "active" || !e.pieceId || !pieces.has(e.pieceId)) continue;
+    if (e.type === "quiz_start" || e.type === "quiz_complete") {
+      if (!e.quizKind) continue;
+      const quizNumber = e.quizKind === "quick" ? 0 : (e.quizNumber ?? 0);
+      if (e.quizKind !== "quick" && quizNumber < 1) continue;
+      const key = `${e.quizKind}|${quizNumber}|${e.day}`;
+      const row = quizzes.get(key) ?? { day: e.day, kind: e.quizKind, quizNumber, starts: 0, completes: 0, bestScore: null };
+      if (e.type === "quiz_start") row.starts++;
+      else {
+        row.completes++;
+        if (e.score !== undefined) row.bestScore = Math.max(row.bestScore ?? 0, e.score);
+      }
+      quizzes.set(key, row);
+      continue;
+    }
+    if (e.type === "story_open" || e.type === "story_complete") {
+      if (!e.storyId || !known.stories.has(e.storyId)) continue;
+      const key = `${e.storyId}|${e.day}`;
+      const row = stories.get(key) ?? { storyId: e.storyId, day: e.day, opens: 0, completes: 0 };
+      if (e.type === "story_open") row.opens++;
+      else row.completes++;
+      stories.set(key, row);
+      continue;
+    }
+    if (e.type === "active" || !e.pieceId || !known.pieces.has(e.pieceId)) continue;
     const key = `${e.pieceId}|${e.day}`;
     const row = activity.get(key) ?? { pieceId: e.pieceId, day: e.day, opens: 0, taps: 0 };
     if (e.type === "piece_open") row.opens++;
     else row.taps++;
     activity.set(key, row);
   }
+  return { days, activity, prompts, quizzes, stories };
+}
+
+events.post("/events", async (c) => {
+  await enforceRateLimit(c, "events");
+  const parsed = body.safeParse(await c.req.json().catch(() => null));
+  if (!parsed.success) return c.json({ error: "invalid_request" }, 400);
+  const { installId, appVersion, locale, test, events: list } = parsed.data;
+
+  const { days, activity, prompts, quizzes, stories } = aggregateEvents(list, { pieces: await knownPieces(), stories: storyIds(seruvenData().en) });
   if (days.size === 0) return c.body(null, 204);
   const sorted = [...days].sort();
 
@@ -99,6 +146,23 @@ events.post("/events", async (c) => {
         values (${installId}, ${r.prompt}, ${r.action}, ${r.day}, ${r.count})
         on conflict (install_id, prompt, action, day) do update set count = prompt_events.count + excluded.count`;
     }
+    for (const r of quizzes.values()) {
+      await tx`
+        insert into quiz_activity (install_id, day, kind, quiz_number, starts, completes, best_score)
+        values (${installId}, ${r.day}, ${r.kind}, ${r.quizNumber}, ${r.starts}, ${r.completes}, ${r.bestScore})
+        on conflict (install_id, day, kind, quiz_number) do update set
+          starts = quiz_activity.starts + excluded.starts,
+          completes = quiz_activity.completes + excluded.completes,
+          best_score = greatest(quiz_activity.best_score, excluded.best_score)`;
+    }
+    for (const r of stories.values()) {
+      await tx`
+        insert into story_activity (install_id, story_id, day, opens, completes)
+        values (${installId}, ${r.storyId}, ${r.day}, ${r.opens}, ${r.completes})
+        on conflict (install_id, story_id, day) do update set
+          opens = story_activity.opens + excluded.opens,
+          completes = story_activity.completes + excluded.completes`;
+    }
   });
 
   // Retention, now and then rather than on a schedule.
@@ -106,6 +170,8 @@ events.post("/events", async (c) => {
     await sql`delete from app_install_days where day < current_date - ${RETENTION_DAYS}::int`;
     await sql`delete from piece_activity where day < current_date - ${RETENTION_DAYS}::int`;
     await sql`delete from prompt_events where day < current_date - ${RETENTION_DAYS}::int`;
+    await sql`delete from quiz_activity where day < current_date - ${RETENTION_DAYS}::int`;
+    await sql`delete from story_activity where day < current_date - ${RETENTION_DAYS}::int`;
     await sql`delete from app_installs where last_seen < current_date - ${RETENTION_DAYS}::int`;
   }
   return c.body(null, 204);

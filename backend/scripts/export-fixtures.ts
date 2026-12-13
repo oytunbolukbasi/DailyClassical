@@ -1,4 +1,4 @@
-import { existsSync, mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { existsSync, mkdirSync, readdirSync, readFileSync, rmSync, statSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { parse as parseYaml } from "yaml";
@@ -39,7 +39,14 @@ const en = JSON.parse(readFileSync(join(contentDir, "build/en.json"), "utf8")) a
 
 const albumId = (u: string | null) => u?.match(/album\/([A-Za-z0-9]+)/)?.[1] ?? null;
 
-rmSync(out, { recursive: true, force: true });
+// Only the files this script (and export-schedule.ts) writes are replaced: anything else in the folder,
+// e.g. hand-made 1.7 quiz/Serüven fixtures (those live in Resources/FeatureFixtures), is left alone.
+const GENERATED = /^(piece-[a-z0-9-]+|pieces|composers|glossary|schedule)\.json$/;
+for (const locale of existsSync(out) ? readdirSync(out) : []) {
+  const dir = join(out, locale);
+  if (!statSync(dir).isDirectory()) continue;
+  for (const f of readdirSync(dir)) if (GENERATED.test(f)) rmSync(join(dir, f));
+}
 for (const locale of locales) {
   const path = join(contentDir, `build/${locale}.json`);
   if (!existsSync(path)) continue;
