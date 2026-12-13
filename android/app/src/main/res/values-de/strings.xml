@@ -21,4 +21,30 @@
         <item quantity="one">%d Satz</item>
         <item quantity="other">%d Sätze</item>
     </plurals>
+    <string name="piece_in_one_line">Kurz gesagt:</string>
+    <string name="piece_stops_note">Die Zeiten sind ungefähre Angaben und folgen der Referenzaufnahme: %1$s.</string>
+    <string name="piece_meta">%1$s · Etwa %2$s</string>
+    <string name="piece_movement_label">%1$s. Satz</string>
+    <string name="piece_movements_footnote">Die Zeitangaben folgen der Referenzaufnahme: %1$s. Tippen Sie auf eine Zeile, um zu diesem Satz zu springen.</string>
+    <string name="piece_favourite">Zu Favoriten hinzufügen</string>
+    <string name="piece_unfavourite">Aus Favoriten entfernen</string>
+    <string name="piece_glossary">Glossar</string>
+    <string name="piece_view_artwork">Gemälde ansehen</string>
+    <string name="piece_open_spotify">In Spotify öffnen</string>
+    <string name="piece_reference_suffix">%1$s · Referenzaufnahme</string>
+    <string name="piece_section_big_picture">Überblick</string>
+    <string name="piece_section_stops">Hörstationen</string>
+    <string name="piece_section_main_ideas">Hauptgedanken</string>
+    <string name="piece_section_movements">Sätze</string>
+    <string name="piece_section_recordings">Empfohlene Aufnahmen</string>
+    <string name="piece_section_sources">Quellen und Nachweise</string>
+    <string name="piece_section_notice">Hörtipps</string>
+    <string name="piece_section_threads">Rote Fäden</string>
+    <string name="piece_sources_painting">Gemälde: %1$s</string>
+    <string name="piece_sources_painting_pd">Gemälde: %1$s Gemeinfrei.</string>
+    <string name="piece_sources_recording">Aufnahmedaten: Spotify. Zeitangaben nach %1$s.</string>
+    <string name="piece_stop_range">≈ %1$s–%2$s</string>
+    <string name="piece_stop_single">≈ %1$s</string>
+    <string name="piece_switcher_a11y">%1$s. Satz</string>
+    <string name="common_back">Zurück</string>
 </resources>

@@ -22,4 +22,30 @@
         <item quantity="one">%d movement</item>
         <item quantity="other">%d movements</item>
     </plurals>
+    <string name="piece_in_one_line">In one line:</string>
+    <string name="piece_stops_note">Times are approximate and follow the reference recording: %1$s.</string>
+    <string name="piece_meta">%1$s · About %2$s</string>
+    <string name="piece_movement_label">Movement %1$s</string>
+    <string name="piece_movements_footnote">Durations are from the reference recording: %1$s. Tap a row to jump to that movement.</string>
+    <string name="piece_favourite">Add to Favourites</string>
+    <string name="piece_unfavourite">Remove from Favourites</string>
+    <string name="piece_glossary">Glossary</string>
+    <string name="piece_view_artwork">View painting</string>
+    <string name="piece_open_spotify">Open in Spotify</string>
+    <string name="piece_reference_suffix">%1$s · Reference recording</string>
+    <string name="piece_section_big_picture">The big picture</string>
+    <string name="piece_section_stops">Listening stops</string>
+    <string name="piece_section_main_ideas">Main ideas</string>
+    <string name="piece_section_movements">Movements</string>
+    <string name="piece_section_recordings">Recommended recordings</string>
+    <string name="piece_section_sources">Sources and credits</string>
+    <string name="piece_section_notice">Things to notice</string>
+    <string name="piece_section_threads">Threads that tie the piece together</string>
+    <string name="piece_sources_painting">Painting: %1$s</string>
+    <string name="piece_sources_painting_pd">Painting: %1$s Public domain.</string>
+    <string name="piece_sources_recording">Recording data: Spotify. Durations from %1$s.</string>
+    <string name="piece_stop_range">≈ %1$s to %2$s</string>
+    <string name="piece_stop_single">≈ %1$s</string>
+    <string name="piece_switcher_a11y">Movement %1$s</string>
+    <string name="common_back">Back</string>
 </resources>

@@ -21,4 +21,30 @@
         <item quantity="one">%d bölüm</item>
         <item quantity="other">%d bölüm</item>
     </plurals>
+    <string name="piece_in_one_line">Tek cümleyle:</string>
+    <string name="piece_stops_note">Zamanlar yaklaşıktır ve referans kayda göredir: %1$s.</string>
+    <string name="piece_meta">%1$s · Yaklaşık %2$s</string>
+    <string name="piece_movement_label">%1$s. Bölüm</string>
+    <string name="piece_movements_footnote">Süreler referans kayda göredir: %1$s. Bir satıra dokunarak o bölüme geçebilirsiniz.</string>
+    <string name="piece_favourite">Favorilere ekle</string>
+    <string name="piece_unfavourite">Favorilerden çıkar</string>
+    <string name="piece_glossary">Sözlük</string>
+    <string name="piece_view_artwork">Tabloyu görüntüle</string>
+    <string name="piece_open_spotify">Spotify’da aç</string>
+    <string name="piece_reference_suffix">%1$s · Referans kayıt</string>
+    <string name="piece_section_big_picture">Genel bakış</string>
+    <string name="piece_section_stops">Dinleme durakları</string>
+    <string name="piece_section_main_ideas">Ana fikirler</string>
+    <string name="piece_section_movements">Bölümler</string>
+    <string name="piece_section_recordings">Önerilen kayıtlar</string>
+    <string name="piece_section_sources">Kaynaklar ve künye</string>
+    <string name="piece_section_notice">Dikkat edilecekler</string>
+    <string name="piece_section_threads">Eseri bir arada tutan ipler</string>
+    <string name="piece_sources_painting">Tablo: %1$s</string>
+    <string name="piece_sources_painting_pd">Tablo: %1$s Kamu malı.</string>
+    <string name="piece_sources_recording">Kayıt bilgisi: Spotify. Süreler: %1$s.</string>
+    <string name="piece_stop_range">≈ %1$s–%2$s</string>
+    <string name="piece_stop_single">≈ %1$s</string>
+    <string name="piece_switcher_a11y">%1$s. Bölüm</string>
+    <string name="common_back">Geri</string>
 </resources>

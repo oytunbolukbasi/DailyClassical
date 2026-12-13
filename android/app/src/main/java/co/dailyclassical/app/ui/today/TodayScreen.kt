@@ -93,7 +93,11 @@ private fun TodayPager(
     onOpenPiece: (String) -> Unit, onOpenComposer: (String) -> Unit,
 ) {
     val pager = rememberPagerState(initialPage = days.lastIndex) { days.size }
-    LaunchedEffect(days.size) { pager.scrollToPage(days.lastIndex) }
+    // Opens on today when the schedule arrives or grows; coming back from a piece keeps the page.
+    var seenDays by androidx.compose.runtime.saveable.rememberSaveable { mutableIntStateOf(0) }
+    LaunchedEffect(days.size) {
+        if (days.size != seenDays) { if (seenDays != 0) pager.scrollToPage(days.lastIndex); seenDays = days.size }
+    }
     HorizontalPager(pager, Modifier.fillMaxSize(), beyondViewportPageCount = 1, key = { days[it].day }) { i ->
         val day = days[i]
         var piece by remember(day.pieceId) { mutableStateOf(content.cached(day.pieceId) ?: todayPiece.takeIf { it.id == day.pieceId }) }

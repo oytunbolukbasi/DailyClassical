@@ -1,7 +1,6 @@
 package co.dailyclassical.app.data
 
 import kotlinx.serialization.Serializable
-import kotlinx.serialization.json.JsonObject
 
 // Mirrors the API responses in backend/src/content/repository.ts (iOS: Core/Models/Piece.swift).
 // Decoding is lenient: unknown keys are ignored and optional blocks default to null.
@@ -22,9 +21,11 @@ data class Painting(
     val fullUrl: String? = null,
     val placeholderColor: String? = null,
     val creditLine: String? = null,
+    val licenseUrl: String? = null,
     val sourceUrl: String? = null,
     val width: Int? = null,
     val height: Int? = null,
+    val rightsStatus: String = "public_domain",
 )
 
 @Serializable
@@ -33,11 +34,97 @@ data class Recording(
     val role: String,
     val conductor: String? = null,
     val orchestra: String? = null,
+    val soloists: List<Soloist> = emptyList(),
+    val chorus: String? = null,
     val label: String? = null,
     val recordedYear: String? = null,
     val releaseYear: Int? = null,
     val spotifyUrl: String? = null,
+) {
+    @Serializable
+    data class Soloist(val name: String, val role: String = "")
+
+    /** Named before the conductor: a concerto's soloist, a sonata's player (not a symphony's quartet). */
+    val leadSoloists: List<Soloist> get() = if (soloists.size <= 2) soloists else emptyList()
+
+    /** "Teodor Currentzis, musicAeterna" */
+    val performers: String get() = (leadSoloists.map { it.name } + listOfNotNull(conductor, orchestra)).joinToString(", ")
+
+    val displayYear: String? get() = releaseYear?.toString() ?: recordedYear
+
+    /** "Currentzis, musicAeterna (Sony Classical, 2017)"; people by surname unless [fullNames]. */
+    fun citation(fullNames: Boolean = false): String {
+        val name = { n: String -> if (fullNames) n else n.split(" ").last() }
+        val who = (leadSoloists.map { name(it.name) } + listOfNotNull(conductor?.let(name), orchestra)).joinToString(", ")
+        val meta = listOfNotNull(label, displayYear).joinToString(", ")
+        return if (meta.isEmpty()) who else "$who ($meta)"
+    }
+}
+
+@Serializable
+data class PieceDocument(
+    val bigPicture: BigPicture = BigPicture(),
+    val movements: List<Movement> = emptyList(),
+    val threads: List<PieceThread> = emptyList(),
+) {
+    @Serializable
+    data class BigPicture(val facts: List<String> = emptyList(), val inOneLine: String? = null)
+}
+
+@Serializable
+data class Movement(
+    val index: Int,
+    val numeral: String,
+    val heading: String,
+    val title: String? = null,
+    val tempo: String? = null,
+    val key: String? = null,
+    val metre: String? = null,
+    val durationSec: Int? = null,
+    val durationApprox: Boolean = false,
+    val summary: String? = null,
+    val mainIdeas: List<MainIdea> = emptyList(),
+    val stops: List<ListeningStop> = emptyList(),
+    val notice: List<String> = emptyList(),
+    val notes: List<Note> = emptyList(),
+) {
+    /** Its title (Berlioz, Mahler) or tempo marking. */
+    val displayHeading: String get() = title ?: tempo ?: heading
+
+    fun metaLine(includeDuration: Boolean): String {
+        val parts = mutableListOf<String>()
+        if (title != null && tempo != null) parts += tempo
+        key?.let { parts += it }
+        metre?.let { parts += it }
+        if (includeDuration && durationSec != null) parts += clock(durationSec)
+        return parts.joinToString(" · ")
+    }
+}
+
+@Serializable
+data class MainIdea(val name: String? = null, val description: String)
+
+@Serializable
+data class ListeningStop(
+    val startSec: Int? = null,
+    val endSec: Int? = null,
+    val approximate: Boolean = true,
+    val label: String? = null,
+    val hear: String,
+    val happening: String = "",
 )
+
+@Serializable
+data class Note(val title: String, val body: String)
+
+@Serializable
+data class PieceThread(val title: String? = null, val body: String)
+
+/** "4:30", "1:02:05" */
+fun clock(seconds: Int): String {
+    val h = seconds / 3600; val m = (seconds % 3600) / 60; val s = seconds % 60
+    return if (h > 0) "%d:%02d:%02d".format(h, m, s) else "%d:%02d".format(m, s)
+}
 
 @Serializable
 data class Piece(
@@ -54,8 +141,7 @@ data class Piece(
     val movementCount: Int,
     val hook: String,
     val painting: Painting? = null,
-    /** The listening guide; decoded properly with the piece screen (phase 1, step 3). */
-    val document: JsonObject? = null,
+    val document: PieceDocument = PieceDocument(),
     val recordings: List<Recording> = emptyList(),
 ) {
     val referenceRecording: Recording? get() = recordings.firstOrNull { it.role == "reference" }

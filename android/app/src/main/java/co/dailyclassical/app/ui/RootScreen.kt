@@ -47,6 +47,17 @@ import androidx.core.view.WindowCompat
 import co.dailyclassical.app.R
 import co.dailyclassical.app.data.ContentRepository
 import co.dailyclassical.app.ui.today.TodayScreen
+import co.dailyclassical.app.ui.piece.PieceScreen
+import co.dailyclassical.app.ui.piece.ArtworkViewer
+import androidx.activity.compose.BackHandler
+import androidx.compose.animation.AnimatedContent
+import androidx.compose.animation.fadeIn
+import androidx.compose.animation.fadeOut
+import androidx.compose.animation.slideInHorizontally
+import androidx.compose.animation.slideOutHorizontally
+import androidx.compose.animation.togetherWith
+import androidx.compose.runtime.mutableStateListOf
+import androidx.compose.runtime.saveable.rememberSaveableStateHolder
 import co.dailyclassical.app.ui.theme.DC
 import co.dailyclassical.app.ui.theme.Spacing
 import co.dailyclassical.app.ui.theme.Typography
@@ -58,26 +69,64 @@ private enum class Tab(@StringRes val label: Int, @DrawableRes val icon: Int) {
     Settings(R.string.tab_settings, R.drawable.ic_tab_settings),
 }
 
-/** The four-tab frame from the Android design canvas (N1-Nav). */
+/** A pushed screen inside a tab. */
+sealed interface Route {
+    data class Piece(val id: String) : Route
+    data class Artwork(val piece: co.dailyclassical.app.data.Piece) : Route
+}
+
+/** The four-tab frame from the Android design canvas (N1-Nav); each tab keeps its own stack. */
 @Composable
 fun RootScreen(content: ContentRepository) {
     val p = DC.palette
     var tab by rememberSaveable { mutableIntStateOf(0) }
-    val view = LocalView.current
-    val dark = isSystemInDarkTheme()
-    // Light status-bar icons over Today's painting; otherwise they follow the theme.
-    SideEffect {
-        val window = (view.context as? Activity)?.window ?: return@SideEffect
-        WindowCompat.getInsetsController(window, view).isAppearanceLightStatusBars = !dark && tab != 0
+    val stacks = remember { Tab.entries.map { mutableStateListOf<Route>() } }
+    val stack = stacks[tab]
+    // Screens leave composition when covered; this keeps their saveable state (pager page, scroll).
+    val saveable = rememberSaveableStateHolder()
+    val push = { r: Route -> stack.add(r); Unit }
+    val pop = {
+        if (stack.isNotEmpty()) { saveable.removeState("$tab/${stack.size}"); stack.removeAt(stack.lastIndex) }
+        Unit
     }
+    BackHandler(enabled = stack.isNotEmpty()) { pop() }
+    // Today's painting runs under the status bar: light icons there; screens over images set their own.
+    if (stack.isEmpty()) SystemBarIcons(darkIcons = tab != 0)
+
     Column(Modifier.fillMaxSize().background(p.background)) {
         Box(Modifier.weight(1f).fillMaxWidth()) {
-            when (Tab.entries[tab]) {
-                Tab.Today -> TodayScreen(content, onOpenPiece = {}, onOpenComposer = {})
-                else -> Placeholder(stringResource(Tab.entries[tab].label))
+            AnimatedContent(
+                targetState = stack.lastOrNull() to stack.size,
+                transitionSpec = {
+                    val forward = targetState.second > initialState.second
+                    if (forward) (slideInHorizontally(tween(280)) { it / 3 } + fadeIn(tween(200))) togetherWith fadeOut(tween(150))
+                    else fadeIn(tween(200)) togetherWith (slideOutHorizontally(tween(250)) { it / 3 } + fadeOut(tween(200)))
+                },
+                label = "stack",
+            ) { (route, depth) ->
+                saveable.SaveableStateProvider("$tab/$depth") { when (route) {
+                    is Route.Piece -> PieceScreen(route.id, content, onBack = pop, onOpenComposer = {}, onOpenArtwork = { push(Route.Artwork(it)) })
+                    is Route.Artwork -> ArtworkViewer(route.piece, onClose = pop)
+                    null -> when (Tab.entries[tab]) {
+                        Tab.Today -> TodayScreen(content, onOpenPiece = { push(Route.Piece(it)) }, onOpenComposer = {})
+                        else -> Placeholder(stringResource(Tab.entries[tab].label))
+                    }
+                } }
             }
         }
-        BottomBar(selected = tab, onSelect = { tab = it })
+        // Hidden on pushed screens, as on iOS (the piece is a reading page).
+        if (stack.isEmpty()) BottomBar(selected = tab, onSelect = { if (it == tab) stack.clear() else tab = it })
+    }
+}
+
+/** Status-bar icon colour for the screen on top (light icons over paintings). */
+@Composable
+fun SystemBarIcons(darkIcons: Boolean) {
+    val view = LocalView.current
+    val dark = isSystemInDarkTheme()
+    SideEffect {
+        val window = (view.context as? Activity)?.window ?: return@SideEffect
+        WindowCompat.getInsetsController(window, view).isAppearanceLightStatusBars = darkIcons && !dark
     }
 }
 

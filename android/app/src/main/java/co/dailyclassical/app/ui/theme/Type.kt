@@ -41,7 +41,7 @@ object Typography {
     private fun inter(size: Float, line: Float, weight: FontWeight = FontWeight.Normal, tracking: Float = 0f) =
         TextStyle(
             fontFamily = Inter, fontSize = size.sp, lineHeight = line.sp, fontWeight = weight, letterSpacing = tracking.em,
-            fontFeatureSettings = "tnum", lineHeightStyle = centred, platformStyle = noPadding,
+            lineHeightStyle = centred, platformStyle = noPadding,
         )
 
     val display = literata(34f, 37f, tracking = -0.01f)
