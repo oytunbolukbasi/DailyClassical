@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Higgsfield pilotu</title>
+<meta name="claude:search" content="A review sheet of AI-generated ink-and-wash illustrations for a classical music app: four story scenes from Beethoven's life and a caricature mascot in several poses. Images are shown side by side by model so a person can pick the variants to keep. Warm paper background, serif type, image grid.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Literata:ital,opsz,wght@0,7..72,400;0,7..72,600;1,7..72,400&display=swap" rel="stylesheet">
+<style>
+:root{color-scheme:light dark;--bg:light-dark(#F5F2EC,#111010);--card:light-dark(#fff,#1C1A18);--ink:light-dark(#1E1B17,#F0EBE3);--ink2:light-dark(#5E5852,#B3ABA1);--acc:light-dark(#6B4A2B,#D4AE84);--rule:light-dark(#1e1b171f,#f0ebe31f)}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 "Literata",Georgia,serif;overflow-x:clip}
+header,section{max-width:1240px;margin:0 auto;padding:0 20px}
+header{padding-top:40px;padding-bottom:12px}
+h1{font-size:clamp(32px,5vw,48px);line-height:1.05;font-weight:600;margin:0 0 12px}
+h2{font-size:26px;line-height:1.15;font-weight:600;margin:48px 0 6px}
+p{max-width:68ch;margin:0 0 10px;color:var(--ink2)}
+.lead{color:var(--ink);font-size:18px}
+.hero{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px;margin:24px 0 8px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(180px,1fr));gap:14px;margin-top:14px}
+figure{margin:0;background:var(--card);border:0.5px solid var(--rule);border-radius:16px;overflow:hidden}
+figure img{display:block;width:100%;height:auto}
+figcaption{font:13px/1.4 -apple-system,system-ui,sans-serif;color:var(--ink2);padding:8px 12px 10px}
+figcaption b{color:var(--ink);font-weight:600}
+.pick{outline:2px solid var(--acc);outline-offset:-2px}
+.pick figcaption b::after{content:" · öneri";color:var(--acc)}
+.note{font:14px/1.5 -apple-system,system-ui,sans-serif;color:var(--ink2);border-left:2px solid var(--acc);padding:2px 0 2px 12px;margin:10px 0}
+footer{max-width:1240px;margin:56px auto 40px;padding:0 20px;font:13px -apple-system,system-ui,sans-serif;color:var(--ink2)}
+@media(max-width:600px){.hero{grid-template-columns:minmax(0,1fr)}}
+</style>
+</head>
+<body>
+<header>
+<h1>Higgsfield pilotu: Nano Banana 3 kazanıyor</h1>
+<p class="lead">Dört Serüven sahnesi iki modelle, maskot da Nano Banana 3 ile denendi. Stil tuttu; başlık için bırakılan üst alan ve birkaç tarih ayrıntısı düzeltilecek.</p>
+<div class="hero">
+<figure class="pick"><img src="img/A-nano_banana_3-1.jpg" alt="Heiligenstadt 1802: Beethoven mum ışığında masada yazıyor"><figcaption><b>A · Heiligenstadt, 1802</b> Nano Banana 3</figcaption></figure>
+<figure class="pick"><img src="img/M1-4.jpg" alt="Beethoven maskotu: kollar kavuşmuş, elinde tüy kalem, yan bakış"><figcaption><b>Maskot · Bekliyor (M1-4)</b> Nano Banana 3</figcaption></figure>
+</div>
+</header>
+
+<section>
+<h2>Sahneler</h2>
+<p>Her sahne: solda Nano Banana 3 (0,75 kredi), sağda Nano Banana 2.1 (2 kredi). 9:16, 2K.</p>
+<div id="scenes"></div>
+</section>
+
+<section>
+<h2>Maskot denemesi</h2>
+<p>Önce dört "Bekliyor" pozu üretildi; en iyisi (M1-4) karakter referansı olarak diğer pozlara verildi.</p>
+<div class="grid" id="mascot"></div>
+<p class="note">M2 (düşünüyor) ve M3 (doğru) M1-4'e fazla benziyor: tüy kalem çeneye gelmemiş, gözler yukarı bakmıyor. Tarifte poz farkını güçlendirip yeniden üretmek gerekiyor. M4 (yanlış) yeni bir poz olarak iyi.</p>
+</section>
+
+<footer>Kredi: 210 → 181,25 (iki üretim, 25 görsel). Dosyalar: design/quiz-seruven/assets/higgsfield/. Görseller burada 700 px önizleme.</footer>
+
+<script>
+{
+const S=[
+ {id:'A',t:'A · Heiligenstadt Vasiyeti, 1802',n:'Nano Banana 3 en iyi: mum ışığı, kâğıt zemin, üstte başlık alanı. 2.1 kendi çerçevesini çizmiş.',v:['A-nano_banana_3-1','A-nano_banana_3-2','A-nano_banana_2_1-1','A-nano_banana_2_1-2'],p:'A-nano_banana_3-1'},
+ {id:'B',t:'B · Eroica ve Napolyon, 1804',n:'Gazetedeki üç renkli küçük kırmızı istenen tek kırmızıydı; varyantlara göre seçilecek.',v:['B-nano_banana_3-1','B-nano_banana_3-2','B-nano_banana_2_1-1','B-nano_banana_2_1-2'],p:'B-nano_banana_3-1'},
+ {id:'C2',t:'C · 9. Senfoni prömiyeri, 1824 (düzeltilmiş)',n:'Artık Umlauf yönetiyor, Beethoven yanında partisyondan tempo tutuyor. Üst alan karanlık yerine açık kâğıt çıktı ve partisyonlarda nota benzeri işaretler var; 2. varyantta ikinci bir küçük kırmızı var. İlk sürüm (Beethoven yönetirken) en altta, kullanılmayacak.',v:['C2-nano_banana_3-1','C2-nano_banana_3-2'],p:'C2-nano_banana_3-1'},
+ {id:'D',t:'D · Efsane mi, gerçek mi? "Kader kapıyı çalıyor"',n:'Kapıda dört yumruk gölgesi (kısa, kısa, kısa, uzun) ve tek kırmızı olarak zil püskülü: tarif birebir tutmuş.',v:['D-nano_banana_3-1','D-nano_banana_3-2','D-nano_banana_2_1-1','D-nano_banana_2_1-2'],p:'D-nano_banana_3-1'},
+ {id:'C',t:'Eski C · Beethoven yönetirken (tarihsel olarak yanlış)',n:'Kullanılmayacak; karşılaştırma için.',v:['C-nano_banana_3-1','C-nano_banana_3-2','C-nano_banana_2_1-1','C-nano_banana_2_1-2'],p:''}
+];
+const lab=f=>f.includes('2_1')?'Nano Banana 2.1':'Nano Banana 3';
+const fig=(f,p,alt)=>`<figure class="${f===p?'pick':''}"><img loading="lazy" src="img/${f}.jpg" alt="${alt}"><figcaption><b>${f.split('-').pop()==='1'?'Varyant 1':'Varyant 2'}</b> ${lab(f)}</figcaption></figure>`;
+document.getElementById('scenes').innerHTML=S.map(s=>`<h2 style="font-size:20px;margin-top:32px">${s.t}</h2><p>${s.n}</p><div class="grid">${s.v.map(f=>fig(f,s.p,s.t)).join('')}</div>`).join('');
+const M=[['M1-1','Bekliyor 1'],['M1-2','Bekliyor 2'],['M1-3','Bekliyor 3'],['M1-4','Bekliyor 4 · referans'],['M2','Düşünüyor'],['M3','Doğru'],['M4','Yanlış']];
+document.getElementById('mascot').innerHTML=M.map(([f,t])=>`<figure class="${f==='M1-4'?'pick':''}"><img loading="lazy" src="img/${f}.jpg" alt="Beethoven maskotu: ${t}"><figcaption><b>${t}</b> ${f}</figcaption></figure>`).join('');
+}
+</script>
+</body>
+</html>

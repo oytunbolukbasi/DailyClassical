@@ -1,0 +1,957 @@
+{
+ "v": 3,
+ "createdOnFiles": {
+  "v": 1,
+  "at": "2026-12-12T13:10:00Z"
+ },
+ "title": "Quiz ve Serüven: Tur 2 (ekranlar, maskot, illüstrasyon istemleri)",
+ "launch": {
+  "view": "canvas"
+ },
+ "pages": [],
+ "boards": {
+  "Main.dc.html": {
+   "x": 0,
+   "y": 300,
+   "w": 1300,
+   "h": 380,
+   "title": "Keşfet K1 · kart hâlleri · ışık"
+  },
+  "K1-states-dark.dc.html": {
+   "x": 1380,
+   "y": 300,
+   "w": 1300,
+   "h": 380,
+   "title": "Keşfet K1 · kart hâlleri · karanlık"
+  },
+  "K1-a-light.dc.html": {
+   "x": 0,
+   "y": 840,
+   "w": 402,
+   "h": 874,
+   "title": "Keşfet · quiz çözülmedi, Serüven öne çıkan an · ışık",
+   "radius": 48
+  },
+  "K1-a-dark.dc.html": {
+   "x": 482,
+   "y": 840,
+   "w": 402,
+   "h": 874,
+   "title": "Keşfet · quiz çözülmedi, Serüven öne çıkan an · karanlık",
+   "radius": 48
+  },
+  "K1-b-light.dc.html": {
+   "x": 964,
+   "y": 840,
+   "w": 402,
+   "h": 874,
+   "title": "Keşfet · quiz çözüldü 4/5, Serüven okundu · ışık",
+   "radius": 48
+  },
+  "K1-b-dark.dc.html": {
+   "x": 1446,
+   "y": 840,
+   "w": 402,
+   "h": 874,
+   "title": "Keşfet · quiz çözüldü 4/5, Serüven okundu · karanlık",
+   "radius": 48
+  },
+  "K1-c-light.dc.html": {
+   "x": 1928,
+   "y": 840,
+   "w": 402,
+   "h": 874,
+   "title": "Keşfet · seri bugün bitebilir, Serüven kilitli · ışık",
+   "radius": 48
+  },
+  "K1-c-dark.dc.html": {
+   "x": 2410,
+   "y": 840,
+   "w": 402,
+   "h": 874,
+   "title": "Keşfet · seri bugün bitebilir, Serüven kilitli · karanlık",
+   "radius": 48
+  },
+  "K1-EN.dc.html": {
+   "x": 2892,
+   "y": 840,
+   "w": 402,
+   "h": 874,
+   "title": "Discover · EN",
+   "radius": 48
+  },
+  "K1-DE.dc.html": {
+   "x": 3374,
+   "y": 840,
+   "w": 402,
+   "h": 874,
+   "title": "Entdecken · DE uzunluk testi",
+   "radius": 48
+  },
+  "Q0-Intro-light.dc.html": {
+   "x": 0,
+   "y": 2374,
+   "w": 402,
+   "h": 874,
+   "title": "Quiz · giriş · ışık",
+   "radius": 48
+  },
+  "Q0-Intro-dark.dc.html": {
+   "x": 482,
+   "y": 2374,
+   "w": 402,
+   "h": 874,
+   "title": "Quiz · giriş · karanlık",
+   "radius": 48
+  },
+  "Q1-Four-light.dc.html": {
+   "x": 964,
+   "y": 2374,
+   "w": 402,
+   "h": 874,
+   "title": "Soru · dört şık · ışık",
+   "radius": 48
+  },
+  "Q1-Four-dark.dc.html": {
+   "x": 1446,
+   "y": 2374,
+   "w": 402,
+   "h": 874,
+   "title": "Soru · dört şık · karanlık",
+   "radius": 48
+  },
+  "Q2-Portrait-1-light.dc.html": {
+   "x": 1928,
+   "y": 2374,
+   "w": 402,
+   "h": 874,
+   "title": "Soru · portre, ilk tahmin · ışık",
+   "radius": 48
+  },
+  "Q2-Portrait-1-dark.dc.html": {
+   "x": 2410,
+   "y": 2374,
+   "w": 402,
+   "h": 874,
+   "title": "Soru · portre, ilk tahmin · karanlık",
+   "radius": 48
+  },
+  "Q2-Portrait-2-light.dc.html": {
+   "x": 2892,
+   "y": 2374,
+   "w": 402,
+   "h": 874,
+   "title": "Soru · portre, bir yanlıştan sonra · ışık",
+   "radius": 48
+  },
+  "Q2-Portrait-2-dark.dc.html": {
+   "x": 3374,
+   "y": 2374,
+   "w": 402,
+   "h": 874,
+   "title": "Soru · portre, bir yanlıştan sonra · karanlık",
+   "radius": 48
+  },
+  "Q0-EN.dc.html": {
+   "x": 3856,
+   "y": 2374,
+   "w": 402,
+   "h": 874,
+   "title": "Quiz intro · EN",
+   "radius": 48
+  },
+  "Q1-EN.dc.html": {
+   "x": 4338,
+   "y": 2374,
+   "w": 402,
+   "h": 874,
+   "title": "Question · four options · EN",
+   "radius": 48
+  },
+  "Q1-DE.dc.html": {
+   "x": 4820,
+   "y": 2374,
+   "w": 402,
+   "h": 874,
+   "title": "Frage · vier Optionen · DE uzunluk testi",
+   "radius": 48
+  },
+  "Q3-Timeline-light.dc.html": {
+   "x": 0,
+   "y": 3408,
+   "w": 402,
+   "h": 874,
+   "title": "Soru · zaman çizgisi · ışık",
+   "radius": 48
+  },
+  "Q3-Timeline-dark.dc.html": {
+   "x": 482,
+   "y": 3408,
+   "w": 402,
+   "h": 874,
+   "title": "Soru · zaman çizgisi · karanlık",
+   "radius": 48
+  },
+  "Q4-Lines-light.dc.html": {
+   "x": 964,
+   "y": 3408,
+   "w": 402,
+   "h": 874,
+   "title": "Soru · bu satırları kim yazdı? · ışık",
+   "radius": 48
+  },
+  "Q4-Lines-dark.dc.html": {
+   "x": 1446,
+   "y": 3408,
+   "w": 402,
+   "h": 874,
+   "title": "Soru · bu satırları kim yazdı? · karanlık",
+   "radius": 48
+  },
+  "Q5-Myth-light.dc.html": {
+   "x": 1928,
+   "y": 3408,
+   "w": 402,
+   "h": 874,
+   "title": "Soru · efsane mi, gerçek mi? · ışık",
+   "radius": 48
+  },
+  "Q5-Myth-dark.dc.html": {
+   "x": 2410,
+   "y": 3408,
+   "w": 402,
+   "h": 874,
+   "title": "Soru · efsane mi, gerçek mi? · karanlık",
+   "radius": 48
+  },
+  "Q6-Painting-light.dc.html": {
+   "x": 2892,
+   "y": 3408,
+   "w": 402,
+   "h": 874,
+   "title": "Soru · tablo ile eser · ışık",
+   "radius": 48
+  },
+  "Q6-Painting-dark.dc.html": {
+   "x": 3374,
+   "y": 3408,
+   "w": 402,
+   "h": 874,
+   "title": "Soru · tablo ile eser · karanlık",
+   "radius": 48
+  },
+  "A1-Correct-light.dc.html": {
+   "x": 0,
+   "y": 4942,
+   "w": 402,
+   "h": 874,
+   "title": "Cevap anı · doğru · ışık",
+   "radius": 48
+  },
+  "A1-Correct-dark.dc.html": {
+   "x": 482,
+   "y": 4942,
+   "w": 402,
+   "h": 874,
+   "title": "Cevap anı · doğru · karanlık",
+   "radius": 48
+  },
+  "A2-Wrong-locked-light.dc.html": {
+   "x": 964,
+   "y": 4942,
+   "w": 402,
+   "h": 874,
+   "title": "Cevap anı · yanlış, kilitli eser linki (ücretsiz kullanıcı) · ışık",
+   "radius": 48
+  },
+  "A2-Wrong-locked-dark.dc.html": {
+   "x": 1446,
+   "y": 4942,
+   "w": 402,
+   "h": 874,
+   "title": "Cevap anı · yanlış, kilitli eser linki (ücretsiz kullanıcı) · karanlık",
+   "radius": 48
+  },
+  "A3-Myth-light.dc.html": {
+   "x": 1928,
+   "y": 4942,
+   "w": 402,
+   "h": 874,
+   "title": "Cevap anı · büyük olasılıkla efsane · ışık",
+   "radius": 48
+  },
+  "A3-Myth-dark.dc.html": {
+   "x": 2410,
+   "y": 4942,
+   "w": 402,
+   "h": 874,
+   "title": "Cevap anı · büyük olasılıkla efsane · karanlık",
+   "radius": 48
+  },
+  "A4-Timeline-light.dc.html": {
+   "x": 2892,
+   "y": 4942,
+   "w": 402,
+   "h": 874,
+   "title": "Cevap anı · zaman çizgisi · ışık",
+   "radius": 48
+  },
+  "A4-Timeline-dark.dc.html": {
+   "x": 3374,
+   "y": 4942,
+   "w": 402,
+   "h": 874,
+   "title": "Cevap anı · zaman çizgisi · karanlık",
+   "radius": 48
+  },
+  "A1-DE.dc.html": {
+   "x": 3856,
+   "y": 4942,
+   "w": 402,
+   "h": 874,
+   "title": "Antwort · richtig · DE uzunluk testi",
+   "radius": 48
+  },
+  "R1-Result-light.dc.html": {
+   "x": 0,
+   "y": 6476,
+   "w": 402,
+   "h": 874,
+   "title": "Sonuç · 4/5 · ışık",
+   "radius": 48
+  },
+  "R1-Result-dark.dc.html": {
+   "x": 482,
+   "y": 6476,
+   "w": 402,
+   "h": 874,
+   "title": "Sonuç · 4/5 · karanlık",
+   "radius": 48
+  },
+  "R2-Perfect-light.dc.html": {
+   "x": 964,
+   "y": 6476,
+   "w": 402,
+   "h": 874,
+   "title": "Sonuç · 5/5 · ışık",
+   "radius": 48
+  },
+  "R2-Perfect-dark.dc.html": {
+   "x": 1446,
+   "y": 6476,
+   "w": 402,
+   "h": 874,
+   "title": "Sonuç · 5/5 · karanlık",
+   "radius": 48
+  },
+  "R3-Tomorrow-light.dc.html": {
+   "x": 1928,
+   "y": 6476,
+   "w": 402,
+   "h": 874,
+   "title": "Bugünkü quiz tamam, yarın gel · ışık",
+   "radius": 48
+  },
+  "R3-Tomorrow-dark.dc.html": {
+   "x": 2410,
+   "y": 6476,
+   "w": 402,
+   "h": 874,
+   "title": "Bugünkü quiz tamam, yarın gel · karanlık",
+   "radius": 48
+  },
+  "R4-Stats-light.dc.html": {
+   "x": 2892,
+   "y": 6476,
+   "w": 402,
+   "h": 874,
+   "title": "İstatistikler (örnek değerler) · ışık",
+   "radius": 48
+  },
+  "R4-Stats-dark.dc.html": {
+   "x": 3374,
+   "y": 6476,
+   "w": 402,
+   "h": 874,
+   "title": "İstatistikler (örnek değerler) · karanlık",
+   "radius": 48
+  },
+  "R5-Premium-lock-light.dc.html": {
+   "x": 3856,
+   "y": 6476,
+   "w": 402,
+   "h": 874,
+   "title": "Hızlı quiz · Premium kilidi (ücretsiz kullanıcı) · ışık",
+   "radius": 48
+  },
+  "R5-Premium-lock-dark.dc.html": {
+   "x": 4338,
+   "y": 6476,
+   "w": 402,
+   "h": 874,
+   "title": "Hızlı quiz · Premium kilidi (ücretsiz kullanıcı) · karanlık",
+   "radius": 48
+  },
+  "R1-EN.dc.html": {
+   "x": 4820,
+   "y": 6476,
+   "w": 402,
+   "h": 874,
+   "title": "Result · EN",
+   "radius": 48
+  },
+  "SH-Story.dc.html": {
+   "x": 0,
+   "y": 8010,
+   "w": 1080,
+   "h": 1920,
+   "title": "Paylaşım kartı · hikâye 1080 × 1920 · TR"
+  },
+  "SH-Story-dark.dc.html": {
+   "x": 1160,
+   "y": 8010,
+   "w": 1080,
+   "h": 1920,
+   "title": "Paylaşım kartı · hikâye · karanlık"
+  },
+  "SH-Feed.dc.html": {
+   "x": 2320,
+   "y": 8010,
+   "w": 1080,
+   "h": 1350,
+   "title": "Paylaşım kartı · akış 1080 × 1350 · TR"
+  },
+  "SH-Feed-EN.dc.html": {
+   "x": 3480,
+   "y": 8010,
+   "w": 1080,
+   "h": 1350,
+   "title": "Share card · feed · EN"
+  },
+  "V1-Hook-light.dc.html": {
+   "x": 0,
+   "y": 10590,
+   "w": 402,
+   "h": 874,
+   "title": "Hikâye · kanca kartı · ışık",
+   "radius": 48
+  },
+  "V1-Hook-dark.dc.html": {
+   "x": 482,
+   "y": 10590,
+   "w": 402,
+   "h": 874,
+   "title": "Hikâye · kanca kartı · karanlık",
+   "radius": 48
+  },
+  "V2-Narrative-light.dc.html": {
+   "x": 964,
+   "y": 10590,
+   "w": 402,
+   "h": 874,
+   "title": "Hikâye · anlatı kartı, arşiv portresiyle · ışık",
+   "radius": 48
+  },
+  "V2-Narrative-dark.dc.html": {
+   "x": 1446,
+   "y": 10590,
+   "w": 402,
+   "h": 874,
+   "title": "Hikâye · anlatı kartı, arşiv portresiyle · karanlık",
+   "radius": 48
+  },
+  "V2b-Narrative-scan-light.dc.html": {
+   "x": 1928,
+   "y": 10590,
+   "w": 402,
+   "h": 874,
+   "title": "Hikâye · anlatı kartı, el yazması yuvası · ışık",
+   "radius": 48
+  },
+  "V2b-Narrative-scan-dark.dc.html": {
+   "x": 2410,
+   "y": 10590,
+   "w": 402,
+   "h": 874,
+   "title": "Hikâye · anlatı kartı, el yazması yuvası · karanlık",
+   "radius": 48
+  },
+  "V3-Quote-light.dc.html": {
+   "x": 2892,
+   "y": 10590,
+   "w": 402,
+   "h": 874,
+   "title": "Hikâye · alıntı kartı · ışık",
+   "radius": 48
+  },
+  "V3-Quote-dark.dc.html": {
+   "x": 3374,
+   "y": 10590,
+   "w": 402,
+   "h": 874,
+   "title": "Hikâye · alıntı kartı · karanlık",
+   "radius": 48
+  },
+  "V1-EN.dc.html": {
+   "x": 3856,
+   "y": 10590,
+   "w": 402,
+   "h": 874,
+   "title": "Story · hook · EN",
+   "radius": 48
+  },
+  "V1-DE.dc.html": {
+   "x": 4338,
+   "y": 10590,
+   "w": 402,
+   "h": 874,
+   "title": "Story · Hook · DE uzunluk testi",
+   "radius": 48
+  },
+  "V4-Myth-claim-light.dc.html": {
+   "x": 0,
+   "y": 11624,
+   "w": 402,
+   "h": 874,
+   "title": "Hikâye · efsane/gerçek, iddia · ışık",
+   "radius": 48
+  },
+  "V4-Myth-claim-dark.dc.html": {
+   "x": 482,
+   "y": 11624,
+   "w": 402,
+   "h": 874,
+   "title": "Hikâye · efsane/gerçek, iddia · karanlık",
+   "radius": 48
+  },
+  "V4b-Myth-verdict-light.dc.html": {
+   "x": 964,
+   "y": 11624,
+   "w": 402,
+   "h": 874,
+   "title": "Hikâye · efsane/gerçek, hüküm · ışık",
+   "radius": 48
+  },
+  "V4b-Myth-verdict-dark.dc.html": {
+   "x": 1446,
+   "y": 11624,
+   "w": 402,
+   "h": 874,
+   "title": "Hikâye · efsane/gerçek, hüküm · karanlık",
+   "radius": 48
+  },
+  "V5-Listen-light.dc.html": {
+   "x": 1928,
+   "y": 11624,
+   "w": 402,
+   "h": 874,
+   "title": "Hikâye · şimdi dinle · ışık",
+   "radius": 48
+  },
+  "V5-Listen-dark.dc.html": {
+   "x": 2410,
+   "y": 11624,
+   "w": 402,
+   "h": 874,
+   "title": "Hikâye · şimdi dinle · karanlık",
+   "radius": 48
+  },
+  "V6-Sources-light.dc.html": {
+   "x": 2892,
+   "y": 11624,
+   "w": 402,
+   "h": 874,
+   "title": "Hikâye · kaynak kartı · ışık",
+   "radius": 48
+  },
+  "V6-Sources-dark.dc.html": {
+   "x": 3374,
+   "y": 11624,
+   "w": 402,
+   "h": 874,
+   "title": "Hikâye · kaynak kartı · karanlık",
+   "radius": 48
+  },
+  "V7-Locked-light.dc.html": {
+   "x": 3856,
+   "y": 11624,
+   "w": 402,
+   "h": 874,
+   "title": "Hikâye · kilitli an (ücretsiz kullanıcı) · ışık",
+   "radius": 48
+  },
+  "V7-Locked-dark.dc.html": {
+   "x": 4338,
+   "y": 11624,
+   "w": 402,
+   "h": 874,
+   "title": "Hikâye · kilitli an (ücretsiz kullanıcı) · karanlık",
+   "radius": 48
+  },
+  "V5-EN.dc.html": {
+   "x": 4820,
+   "y": 11624,
+   "w": 402,
+   "h": 874,
+   "title": "Story · listen now · EN",
+   "radius": 48
+  },
+  "V5-DE.dc.html": {
+   "x": 5302,
+   "y": 11624,
+   "w": 402,
+   "h": 874,
+   "title": "Story · Jetzt hören · DE uzunluk testi",
+   "radius": 48
+  },
+  "S1-Home-light.dc.html": {
+   "x": 0,
+   "y": 13158,
+   "w": 402,
+   "h": 1960,
+   "title": "Serüven ana sayfası (tam kaydırma) · ışık",
+   "radius": 48
+  },
+  "S1-Home-dark.dc.html": {
+   "x": 482,
+   "y": 13158,
+   "w": 402,
+   "h": 1960,
+   "title": "Serüven ana sayfası (tam kaydırma) · karanlık",
+   "radius": 48
+  },
+  "S1-Home-EN.dc.html": {
+   "x": 964,
+   "y": 13158,
+   "w": 402,
+   "h": 1960,
+   "title": "The Composer’s Journey · home · EN",
+   "radius": 48
+  },
+  "S2-Composer-light.dc.html": {
+   "x": 1446,
+   "y": 13158,
+   "w": 402,
+   "h": 874,
+   "title": "Bestecinin anları (kronolojik) · ışık",
+   "radius": 48
+  },
+  "S2-Composer-dark.dc.html": {
+   "x": 1928,
+   "y": 13158,
+   "w": 402,
+   "h": 874,
+   "title": "Bestecinin anları (kronolojik) · karanlık",
+   "radius": 48
+  },
+  "S3-Composer-sheet-light.dc.html": {
+   "x": 2410,
+   "y": 13158,
+   "w": 402,
+   "h": 874,
+   "title": "Besteci sayfasında Serüven bölümü · ışık",
+   "radius": 48
+  },
+  "S3-Composer-sheet-dark.dc.html": {
+   "x": 2892,
+   "y": 13158,
+   "w": 402,
+   "h": 874,
+   "title": "Besteci sayfasında Serüven bölümü · karanlık",
+   "radius": 48
+  },
+  "S4-Piece-bridge-light.dc.html": {
+   "x": 3374,
+   "y": 13158,
+   "w": 402,
+   "h": 874,
+   "title": "Eser sayfasının sonu: Bu eserin hikâyesi · ışık",
+   "radius": 48
+  },
+  "S4-Piece-bridge-dark.dc.html": {
+   "x": 3856,
+   "y": 13158,
+   "w": 402,
+   "h": 874,
+   "title": "Eser sayfasının sonu: Bu eserin hikâyesi · karanlık",
+   "radius": 48
+  },
+  "M-Poses-light.dc.html": {
+   "x": 0,
+   "y": 15778,
+   "w": 1660,
+   "h": 1130,
+   "title": "Maskot pozları ve hareket · ışık"
+  },
+  "M-Poses-dark.dc.html": {
+   "x": 1740,
+   "y": 15778,
+   "w": 1660,
+   "h": 1130,
+   "title": "Maskot pozları ve hareket · karanlık"
+  },
+  "N1-Collapsed-TR.dc.html": {
+   "x": 0,
+   "y": 17568,
+   "w": 402,
+   "h": 874,
+   "title": "Bildirim · kapalı · TR",
+   "radius": 48
+  },
+  "N1-Collapsed-EN.dc.html": {
+   "x": 482,
+   "y": 17568,
+   "w": 402,
+   "h": 874,
+   "title": "Notification · collapsed · EN",
+   "radius": 48
+  },
+  "N2-Expanded-TR.dc.html": {
+   "x": 964,
+   "y": 17568,
+   "w": 402,
+   "h": 874,
+   "title": "Bildirim · açık · TR",
+   "radius": 48
+  },
+  "N2-Expanded-EN.dc.html": {
+   "x": 1446,
+   "y": 17568,
+   "w": 402,
+   "h": 874,
+   "title": "Notification · expanded · EN",
+   "radius": 48
+  },
+  "N3-Settings-light.dc.html": {
+   "x": 1928,
+   "y": 17568,
+   "w": 402,
+   "h": 874,
+   "title": "Ayarlar › Hatırlatmalar · ışık",
+   "radius": 48
+  },
+  "N3-Settings-dark.dc.html": {
+   "x": 2410,
+   "y": 17568,
+   "w": 402,
+   "h": 874,
+   "title": "Ayarlar › Hatırlatmalar · karanlık",
+   "radius": 48
+  },
+  "N3-Settings-DE.dc.html": {
+   "x": 2892,
+   "y": 17568,
+   "w": 402,
+   "h": 874,
+   "title": "Einstellungen › Erinnerungen · DE uzunluk testi",
+   "radius": 48
+  },
+  "I-Guide.dc.html": {
+   "x": 0,
+   "y": 19102,
+   "w": 1660,
+   "h": 1460,
+   "title": "İllüstrasyon rehberi: stil, palet, kadraj"
+  },
+  "I-Scenes.dc.html": {
+   "x": 1740,
+   "y": 19102,
+   "w": 1660,
+   "h": 1610,
+   "title": "İstemler: pilot sahneler"
+  },
+  "I-Mascot.dc.html": {
+   "x": 3480,
+   "y": 19102,
+   "w": 1660,
+   "h": 1090,
+   "title": "İstemler: maskot pozları"
+  },
+  "Decisions.dc.html": {
+   "x": 0,
+   "y": 21372,
+   "w": 1660,
+   "h": 1320,
+   "title": "Tur 2 ve Tur 3: kararlar, token’lar, sapmalar, açık sorular"
+  }
+ },
+ "order": [
+  "Main.dc.html",
+  "K1-states-dark.dc.html",
+  "K1-a-light.dc.html",
+  "K1-a-dark.dc.html",
+  "K1-b-light.dc.html",
+  "K1-b-dark.dc.html",
+  "K1-c-light.dc.html",
+  "K1-c-dark.dc.html",
+  "K1-EN.dc.html",
+  "K1-DE.dc.html",
+  "Q0-Intro-light.dc.html",
+  "Q0-Intro-dark.dc.html",
+  "Q1-Four-light.dc.html",
+  "Q1-Four-dark.dc.html",
+  "Q2-Portrait-1-light.dc.html",
+  "Q2-Portrait-1-dark.dc.html",
+  "Q2-Portrait-2-light.dc.html",
+  "Q2-Portrait-2-dark.dc.html",
+  "Q0-EN.dc.html",
+  "Q1-EN.dc.html",
+  "Q1-DE.dc.html",
+  "Q3-Timeline-light.dc.html",
+  "Q3-Timeline-dark.dc.html",
+  "Q4-Lines-light.dc.html",
+  "Q4-Lines-dark.dc.html",
+  "Q5-Myth-light.dc.html",
+  "Q5-Myth-dark.dc.html",
+  "Q6-Painting-light.dc.html",
+  "Q6-Painting-dark.dc.html",
+  "A1-Correct-light.dc.html",
+  "A1-Correct-dark.dc.html",
+  "A2-Wrong-locked-light.dc.html",
+  "A2-Wrong-locked-dark.dc.html",
+  "A3-Myth-light.dc.html",
+  "A3-Myth-dark.dc.html",
+  "A4-Timeline-light.dc.html",
+  "A4-Timeline-dark.dc.html",
+  "A1-DE.dc.html",
+  "R1-Result-light.dc.html",
+  "R1-Result-dark.dc.html",
+  "R2-Perfect-light.dc.html",
+  "R2-Perfect-dark.dc.html",
+  "R3-Tomorrow-light.dc.html",
+  "R3-Tomorrow-dark.dc.html",
+  "R4-Stats-light.dc.html",
+  "R4-Stats-dark.dc.html",
+  "R5-Premium-lock-light.dc.html",
+  "R5-Premium-lock-dark.dc.html",
+  "R1-EN.dc.html",
+  "SH-Story.dc.html",
+  "SH-Story-dark.dc.html",
+  "SH-Feed.dc.html",
+  "SH-Feed-EN.dc.html",
+  "V1-Hook-light.dc.html",
+  "V1-Hook-dark.dc.html",
+  "V2-Narrative-light.dc.html",
+  "V2-Narrative-dark.dc.html",
+  "V2b-Narrative-scan-light.dc.html",
+  "V2b-Narrative-scan-dark.dc.html",
+  "V3-Quote-light.dc.html",
+  "V3-Quote-dark.dc.html",
+  "V1-EN.dc.html",
+  "V1-DE.dc.html",
+  "V4-Myth-claim-light.dc.html",
+  "V4-Myth-claim-dark.dc.html",
+  "V4b-Myth-verdict-light.dc.html",
+  "V4b-Myth-verdict-dark.dc.html",
+  "V5-Listen-light.dc.html",
+  "V5-Listen-dark.dc.html",
+  "V6-Sources-light.dc.html",
+  "V6-Sources-dark.dc.html",
+  "V7-Locked-light.dc.html",
+  "V7-Locked-dark.dc.html",
+  "V5-EN.dc.html",
+  "V5-DE.dc.html",
+  "S1-Home-light.dc.html",
+  "S1-Home-dark.dc.html",
+  "S1-Home-EN.dc.html",
+  "S2-Composer-light.dc.html",
+  "S2-Composer-dark.dc.html",
+  "S3-Composer-sheet-light.dc.html",
+  "S3-Composer-sheet-dark.dc.html",
+  "S4-Piece-bridge-light.dc.html",
+  "S4-Piece-bridge-dark.dc.html",
+  "M-Poses-light.dc.html",
+  "M-Poses-dark.dc.html",
+  "N1-Collapsed-TR.dc.html",
+  "N1-Collapsed-EN.dc.html",
+  "N2-Expanded-TR.dc.html",
+  "N2-Expanded-EN.dc.html",
+  "N3-Settings-light.dc.html",
+  "N3-Settings-dark.dc.html",
+  "N3-Settings-DE.dc.html",
+  "I-Guide.dc.html",
+  "I-Scenes.dc.html",
+  "I-Mascot.dc.html",
+  "Decisions.dc.html"
+ ],
+ "notes": {
+  "t1": {
+   "x": 0,
+   "y": 0,
+   "text": "1 · Keşfet: K1, iki kare kart ve bütün hâlleri",
+   "kind": "title1",
+   "maxW": 3776
+  },
+  "t2": {
+   "x": 0,
+   "y": 2074,
+   "text": "2 · Quiz: giriş ve altı soru formatı",
+   "kind": "title1",
+   "maxW": 5222
+  },
+  "t3": {
+   "x": 0,
+   "y": 4642,
+   "text": "3 · Quiz: cevap anı",
+   "kind": "title1",
+   "maxW": 4258
+  },
+  "t4": {
+   "x": 0,
+   "y": 6176,
+   "text": "4 · Quiz: sonuç, yarın gel, istatistik, Premium kilidi",
+   "kind": "title1",
+   "maxW": 5222
+  },
+  "t5": {
+   "x": 0,
+   "y": 7710,
+   "text": "5 · Quiz: paylaşım kartı (spoiler yok, emoji yok)",
+   "kind": "title1",
+   "maxW": 4560
+  },
+  "t6": {
+   "x": 0,
+   "y": 10290,
+   "text": "6 · Bestecinin Serüveni: hikâye görüntüleyici, altı kart tipi",
+   "kind": "title1",
+   "maxW": 5704
+  },
+  "t7": {
+   "x": 0,
+   "y": 12858,
+   "text": "7 · Bestecinin Serüveni: ana sayfa, besteci, köprüler",
+   "kind": "title1",
+   "maxW": 4258
+  },
+  "t8": {
+   "x": 0,
+   "y": 15478,
+   "text": "8 · Maskot: pozlar ve uygulama içi hareket",
+   "kind": "title1",
+   "maxW": 3400
+  },
+  "t9": {
+   "x": 0,
+   "y": 17268,
+   "text": "9 · Bildirim ve Ayarlar",
+   "kind": "title1",
+   "maxW": 3294
+  },
+  "t10": {
+   "x": 0,
+   "y": 18802,
+   "text": "10 · İllüstrasyon rehberi ve görsel model istemleri",
+   "kind": "title1",
+   "maxW": 5140
+  },
+  "t11": {
+   "x": 0,
+   "y": 21072,
+   "text": "11 · Kararlar ve açık sorular",
+   "kind": "title1",
+   "maxW": 1660
+  }
+ },
+ "designSystems": []
+}
