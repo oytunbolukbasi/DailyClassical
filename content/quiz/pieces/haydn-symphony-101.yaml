@@ -1,0 +1,96 @@
+piece: haydn-symphony-101
+questions:
+  - id: haydn-symphony-101-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Haydn’s Symphony No. 101 is known as “The Clock”. Where does the nickname come from?"
+      tr: "Haydn’ın 101. Senfonisi “Saat” diye bilinir. Bu lakap nereden gelir?"
+      de: "Haydns Sinfonie Nr. 101 heißt „Die Uhr“. Woher kommt der Beiname?"
+    options:
+      - { en: "The slow movement’s tick-tock", tr: "Ağır bölümdeki tik tak", de: "Vom Tick-tack im langsamen Satz" }
+      - { en: "It was written for a clockmaker", tr: "Bir saatçi için yazıldı", de: "Sie entstand für einen Uhrmacher" }
+      - { en: "It ends with twelve chimes", tr: "On iki vuruşla biter", de: "Sie endet mit zwölf Schlägen" }
+      - { en: "It was first played at midnight", tr: "İlk kez gece yarısı çalındı", de: "Sie wurde um Mitternacht uraufgeführt" }
+    answer: 0
+    fact:
+      en: "The name is not Haydn’s; a piano arrangement of the slow movement published in Vienna in 1798 was already called “Rondo, Die Uhr”."
+      tr: "Ad Haydn’a ait değil; ağır bölümün 1798’de Viyana’da yayımlanan piyano düzenlemesinin adı zaten “Rondo, Die Uhr” idi."
+      de: "Der Name stammt nicht von Haydn; eine 1798 in Wien erschienene Klavierfassung des langsamen Satzes hieß bereits „Rondo, Die Uhr“."
+    links: [haydn-symphony-101]
+    source: "app: content/en/pieces/haydn-symphony-101.md; content/research/haydn-symphony-101.md"
+  - id: haydn-symphony-101-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the ticking slow movement, which instruments keep the steady tick-tock at the start?"
+      tr: "Tik takan ağır bölümün başında düzenli tik takı hangi çalgılar tutar?"
+      de: "Welche Instrumente halten zu Beginn des tickenden langsamen Satzes das gleichmäßige Tick-tack?"
+    options:
+      - { en: "Bassoons and plucked strings", tr: "Fagotlar ve parmakla çekilen yaylılar", de: "Fagotte und gezupfte Streicher" }
+      - { en: "Timpani and triangle", tr: "Timpani ve üçgen zil", de: "Pauken und Triangel" }
+      - { en: "Horns and trumpets", tr: "Kornolar ve trompetler", de: "Hörner und Trompeten" }
+      - { en: "Flutes and clarinets", tr: "Flütler ve klarnetler", de: "Flöten und Klarinetten" }
+    answer: 0
+    fact:
+      en: "Haydn keeps changing the clock; once he stops it for a whole bar of silence, then restarts it in an unexpected key."
+      tr: "Haydn saati sürekli değiştirir; bir keresinde onu tam bir ölçü sessizlikle durdurur, sonra beklenmedik bir tonda yeniden başlatır."
+      de: "Haydn verändert die Uhr ständig; einmal lässt er sie einen ganzen Takt lang stillstehen und dann in einer unerwarteten Tonart wieder anlaufen."
+    links: [haydn-symphony-101]
+    source: "app: content/en/pieces/haydn-symphony-101.md"
+  - id: haydn-symphony-101-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the minuet’s trio, the strings keep strumming the same chord when the flute’s tune has moved on. What does it sound like?"
+      tr: "Menuetin triosunda flütün ezgisi ilerlediği hâlde yaylılar aynı akoru tıngırdatmayı sürdürür. Neye benzer?"
+      de: "Im Trio des Menuetts schlagen die Streicher weiter denselben Akkord an, obwohl die Flötenmelodie schon weiter ist. Wonach klingt das?"
+    options:
+      - { en: "A village band missing its chord", tr: "Akorunu kaçıran bir köy bandosu", de: "Eine Dorfkapelle verpasst den Wechsel" }
+      - { en: "A music box winding down", tr: "Kurması biten bir müzik kutusu", de: "Eine ablaufende Spieldose" }
+      - { en: "Church bells", tr: "Kilise çanları", de: "Kirchenglocken" }
+      - { en: "Soldiers marching", tr: "Yürüyen askerler", de: "Marschierende Soldaten" }
+    answer: 0
+    fact:
+      en: "Haydn meant the clash; some later editors “corrected” it."
+      tr: "Haydn bu çatışmayı bilerek yazdı; sonraki bazı editörler onu “düzeltti”."
+      de: "Haydn wollte die Reibung; manche späteren Herausgeber „verbesserten“ sie."
+    links: [haydn-symphony-101]
+    source: "app: content/en/pieces/haydn-symphony-101.md"
+  - id: haydn-symphony-101-q4
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Haydn arranged music from the “Clock” Symphony for a real mechanical clock."
+      tr: "Efsane mi, gerçek mi? Haydn “Saat” Senfonisi’nden bir müziği gerçek bir mekanik saat için düzenledi."
+      de: "Mythos oder Wahrheit? Haydn bearbeitete Musik aus der „Uhr“-Sinfonie für eine echte mechanische Uhr."
+    answer: fact
+    verdict:
+      en: "Fact. He arranged the minuet for a musical clock built in 1793 by Father Primitivus Niemecz."
+      tr: "Gerçek. Menueti, Peder Primitivus Niemecz’in 1793’te yaptığı müzikli bir saat için düzenledi."
+      de: "Wahrheit. Er bearbeitete das Menuett für eine Flötenuhr, die Pater Primitivus Niemecz 1793 baute."
+    fact:
+      en: "Niemecz was the librarian at the Esterházy court, where Haydn had worked for decades."
+      tr: "Niemecz, Haydn’ın onlarca yıl çalıştığı Esterházy sarayının kütüphanecisiydi."
+      de: "Niemecz war Bibliothekar am Hof der Esterházy, wo Haydn jahrzehntelang gearbeitet hatte."
+    links: [haydn-symphony-101]
+    source: "app: content/en/pieces/haydn-symphony-101.md; content/research/haydn-symphony-101.md (Henle HN 9069 preface)"
+  - id: haydn-symphony-101-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "The “Clock” Symphony was first played in London on 3 March 1794. In which venue?"
+      tr: "“Saat” Senfonisi ilk kez 3 Mart 1794’te Londra’da çalındı. Hangi salonda?"
+      de: "Die „Uhr“-Sinfonie erklang erstmals am 3. März 1794 in London. Wo?"
+    options:
+      - { en: "Hanover Square Rooms", tr: "Hanover Square Rooms", de: "In den Hanover Square Rooms" }
+      - { en: "King’s Theatre", tr: "King’s Theatre", de: "Im King’s Theatre" }
+      - { en: "Vauxhall Gardens", tr: "Vauxhall Gardens", de: "In den Vauxhall Gardens" }
+      - { en: "Covent Garden", tr: "Covent Garden", de: "In Covent Garden" }
+    answer: 0
+    fact:
+      en: "It was a triumph: the first two movements were encored, and a newspaper wrote that connoisseurs thought it his best work."
+      tr: "Büyük bir zaferdi: ilk iki bölüm yinelendi, bir gazete de uzmanların onu Haydn’ın en iyi eseri saydığını yazdı."
+      de: "Es war ein Triumph: Die ersten beiden Sätze wurden wiederholt, und eine Zeitung schrieb, Kenner hielten sie für sein bestes Werk."
+    links: [haydn-symphony-101]
+    source: "app: content/en/pieces/haydn-symphony-101.md; content/research/haydn-symphony-101.md"

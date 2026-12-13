@@ -1,0 +1,101 @@
+piece: bach-violin-concerto-1
+questions:
+  - id: bach-violin-concerto-1-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In Weimar, around 1713–14, Bach arranged violin concertos by an Italian for keyboard and organ, and learned the form from them. Whose?"
+      tr: "Bach, Weimar’da 1713–14 dolaylarında bir İtalyan’ın keman konçertolarını klavye ve org için düzenledi ve formu onlardan öğrendi. Kimin?"
+      de: "In Weimar bearbeitete Bach um 1713–1714 Violinkonzerte eines Italieners für Tasteninstrument und Orgel und lernte daran die Form. Wessen?"
+    options:
+      - { en: "Antonio Vivaldi", tr: "Antonio Vivaldi", de: "Antonio Vivaldi" }
+      - { en: "Giovanni Battista Pergolesi", tr: "Giovanni Battista Pergolesi", de: "Giovanni Battista Pergolesi" }
+      - { en: "Gioachino Rossini", tr: "Gioachino Rossini", de: "Gioachino Rossini" }
+      - { en: "Luigi Boccherini", tr: "Luigi Boccherini", de: "Luigi Boccherini" }
+    answer: 0
+    fact:
+      en: "This concerto follows the Italian plan, fast–slow–fast with a returning refrain, but Bach weaves band and soloist far more tightly together."
+      tr: "Bu konçerto İtalyan planını izliyor: hızlı–ağır–hızlı ve geri dönen bir nakarat; ama Bach orkestrayla solisti çok daha sıkı örüyor."
+      de: "Das Konzert folgt dem italienischen Plan, schnell–langsam–schnell mit wiederkehrendem Refrain, doch Bach verwebt Ensemble und Solo viel enger."
+    links: [bach-violin-concerto-1]
+    source: "app: content/en/pieces/bach-violin-concerto-1.md (The big picture)"
+
+  - id: bach-violin-concerto-1-q2
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Bach, known as a keyboard player, also played the violin himself."
+      tr: "Efsane mi, gerçek mi? Klavye çalgılarıyla tanınan Bach, kemanı da kendisi çalardı."
+      de: "Mythos oder Wahrheit? Bach, bekannt als Tastenspieler, spielte auch selbst Violine."
+    answer: fact
+    verdict:
+      en: "Fact. His son Carl Philipp Emanuel wrote that he played it “cleanly and penetratingly” until late in life."
+      tr: "Gerçek. Oğlu Carl Philipp Emanuel, babasının ileri yaşlarına dek kemanı “temiz ve delip geçen” bir sesle çaldığını yazdı."
+      de: "Wahrheit. Sein Sohn Carl Philipp Emanuel schrieb, der Vater habe bis ins höhere Alter rein und durchdringend Violine gespielt."
+    fact:
+      en: "Bach later arranged this concerto for harpsichord, a tone lower, in G minor (BWV 1058)."
+      tr: "Bach bu konçertoyu sonradan klavsen için, bir ton aşağıda, Sol minörde düzenledi (BWV 1058)."
+      de: "Später bearbeitete Bach dieses Konzert für Cembalo, einen Ganzton tiefer in g-Moll (BWV 1058)."
+    links: [bach-violin-concerto-1]
+    source: "app: content/en/pieces/bach-violin-concerto-1.md (The big picture)"
+
+  - id: bach-violin-concerto-1-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The finale of Bach’s A minor violin concerto moves in nine quick beats to the bar, grouped in threes. What kind of dance is it?"
+      tr: "Bach’ın La minör keman konçertosunun finali, üçerli gruplanmış dokuz hızlı vuruşla ilerliyor. Ne tür bir dans?"
+      de: "Das Finale von Bachs Violinkonzert a-Moll bewegt sich in neun schnellen Schlägen pro Takt, in Dreiergruppen. Welcher Tanz ist es?"
+    options:
+      - { en: "A jig", tr: "Gigue", de: "Eine Gigue" }
+      - { en: "A minuet", tr: "Menuet", de: "Ein Menuett" }
+      - { en: "A sarabande", tr: "Sarabande", de: "Eine Sarabande" }
+      - { en: "A polonaise", tr: "Polonez", de: "Eine Polonaise" }
+    answer: 0
+    fact:
+      en: "Near the end the violin rocks rapidly between two strings, one of them open, so that a single line seems to shimmer."
+      tr: "Sona doğru keman, biri boş tel olan iki tel arasında hızla gidip geliyor; tek bir çizgi titreşiyormuş gibi duyuluyor."
+      de: "Gegen Ende pendelt die Violine rasch zwischen zwei Saiten, eine davon leer, sodass eine einzige Linie zu flimmern scheint."
+    links: [bach-violin-concerto-1]
+    source: "app: content/en/pieces/bach-violin-concerto-1.md (III. Allegro assai)"
+
+  - id: bach-violin-concerto-1-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In 1841 Felix Mendelssohn passed the score of this concerto to the leader of the Leipzig Gewandhaus Orchestra. Who was he?"
+      tr: "Felix Mendelssohn 1841’de bu konçertonun partisyonunu Leipzig Gewandhaus Orkestrası’nın konsertmaystırına verdi. Kimdi o?"
+      de: "1841 gab Felix Mendelssohn Bartholdy die Partitur dieses Konzerts an den Konzertmeister des Leipziger Gewandhausorchesters. Wer war das?"
+    options:
+      - { en: "Ferdinand David", tr: "Ferdinand David", de: "Ferdinand David" }
+      - { en: "Louis Spohr", tr: "Louis Spohr", de: "Louis Spohr" }
+      - { en: "Niccolò Paganini", tr: "Niccolò Paganini", de: "Niccolò Paganini" }
+      - { en: "Henryk Wieniawski", tr: "Henryk Wieniawski", de: "Henryk Wieniawski" }
+    answer: 0
+    fact:
+      en: "The concerto was first printed in 1852; after its first American performance, in 1860, a critic called it “very heavy and uninspired”."
+      tr: "Konçerto ilk kez 1852’de basıldı; 1860’taki ilk Amerika seslendirmesinden sonra bir eleştirmen onu “çok ağır ve ilhamsız” buldu."
+      de: "Gedruckt wurde das Konzert erstmals 1852; nach der ersten Aufführung in Amerika 1860 nannte es ein Kritiker „sehr schwerfällig und uninspiriert“."
+    links: [bach-violin-concerto-1]
+    source: "app: content/en/pieces/bach-violin-concerto-1.md (The big picture)"
+
+  - id: bach-violin-concerto-1-q5
+    format: painting
+    difficulty: medium
+    image: bach-violin-concerto-1
+    prompt:
+      en: "Venice in festival dress, 1711: the year Vivaldi’s first great set of violin concertos was published. Which Bach piece does it go with in DailyClassical?"
+      tr: "Bayram süsleriyle Venedik, 1711: Vivaldi’nin ilk büyük keman konçertoları dizisinin yayımlandığı yıl. Tablo DailyClassical’da Bach’ın hangi eserine eşlik ediyor?"
+      de: "Venedig im Festschmuck, 1711, im Jahr von Vivaldis erster großer Sammlung von Violinkonzerten. Zu welchem Werk Bachs gehört das Bild in DailyClassical?"
+    options:
+      - { piece: bach-violin-concerto-1, en: "Bach: Violin Concerto No. 1", tr: "Bach: 1. Keman Konçertosu", de: "Bach: Violinkonzert a-Moll" }
+      - { piece: bach-violin-partita-2, en: "Bach: Partita No. 2 for violin", tr: "Bach: Keman için 2. Partita", de: "Bach: Partita Nr. 2 für Violine" }
+      - { piece: bach-cello-suite-1, en: "Bach: Cello Suite No. 1", tr: "Bach: 1. Çello Süiti", de: "Bach: Cellosuite Nr. 1" }
+      - { piece: bach-mass-in-b-minor, en: "Bach: Mass in B minor", tr: "Bach: Si minör Missa", de: "Bach: Messe h-Moll" }
+    answer: 0
+    fact:
+      en: "Luca Carlevarijs painted the regatta on the Grand Canal held in honour of Frederick IV, King of Denmark."
+      tr: "Luca Carlevarijs, Danimarka Kralı IV. Frederik onuruna Büyük Kanal’da düzenlenen kürek yarışını resmetti."
+      de: "Luca Carlevarijs malte die Regatta auf dem Canal Grande zu Ehren Friedrichs IV., Königs von Dänemark."
+    links: [bach-violin-concerto-1]
+    source: "app: content/en/pieces/bach-violin-concerto-1.md (painting, pairing_note)"

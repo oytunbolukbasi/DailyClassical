@@ -1,0 +1,146 @@
+# Generated from content/drafts/seruven/dukas.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: dukas
+moments:
+- id: dukas-b
+  letter: B
+  free: false
+  year: 1907
+  title:
+    en: Ariane opens the doors
+    tr: Ariane kapıları açıyor
+    de: Ariane öffnet die Türen
+  place:
+    en: Opéra-Comique, Paris · 10 May 1907
+    tr: Opéra-Comique, Paris · 10 Mayıs 1907
+    de: Opéra-Comique, Paris · 10. Mai 1907
+  hook_image: dukas-B
+  cards:
+  - kind: hook
+    text:
+      en: Five years after she lost the role of Mélisande in this theatre, Georgette Leblanc takes its stage as Ariane, in an opera by Debussy’s friend Paul Dukas.
+      tr: Georgette Leblanc, bu tiyatroda Mélisande rolünü kaybetmesinden beş yıl sonra aynı sahneye Ariane olarak çıkıyor. Opera, Debussy’nin dostu Paul Dukas’ın.
+      de: Fünf Jahre nachdem ihr in diesem Theater die Rolle der Mélisande entgangen ist, betritt Georgette Leblanc seine Bühne als Ariane – in einer Oper von Debussys Freund Paul Dukas.
+    status: D
+  - kind: text
+    text:
+      en: The play was by Maurice Maeterlinck, Leblanc’s partner. He had first kept it for Edvard Grieg; when Grieg gave it up, he offered it to Dukas. Dukas worked on the score from 1899 to 1906, seven years for one opera.
+      tr: 'Oyun, Leblanc’ın hayat arkadaşı Maurice Maeterlinck’indi. Maeterlinck onu önce Edvard Grieg’e ayırmış, Grieg vazgeçince Dukas’a önermişti. Dukas partisyon üzerinde 1899’dan 1906’ya kadar çalıştı: tek bir opera için yedi yıl.'
+      de: 'Das Stück stammte von Maurice Maeterlinck, Leblancs Lebensgefährten. Er hatte es zuerst Edvard Grieg zugedacht; als Grieg das Projekt aufgab, bot er es Dukas an. Dukas arbeitete von 1899 bis 1906 an der Partitur: sieben Jahre für eine einzige Oper.'
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Georgette_Leblanc_Le_Th%C3%A9atre_1903.jpg
+      credit: Georgette Leblanc, Le Théâtre, 1903
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Maeterlinck already bore a grudge. In 1902 he had wanted Leblanc as Mélisande in Debussy’s Pelléas. When the part went to Mary Garden, he wrote to Le Figaro that he hoped the opera would fail at once.
+      tr: Maeterlinck’in zaten bir öfkesi vardı. 1902’de Debussy’nin *Pelléas et Mélisande*’ında Mélisande’ı Leblanc’ın söylemesini istemişti. Rol Mary Garden’a verilince *Le Figaro*’ya yazıp operanın hemen başarısız olmasını dilediğini söyledi.
+      de: Maeterlinck war ohnehin verbittert. 1902 hatte er Leblanc als Mélisande in Debussys *Pelléas et Mélisande* sehen wollen. Als die Partie an Mary Garden ging, schrieb er an den *Figaro*, er wünsche der Oper einen raschen Misserfolg.
+    status: D
+  - kind: text
+    text:
+      en: In Ariane, Bluebeard’s new wife opens the forbidden doors and finds his five earlier wives, alive, in the dark. One of them is called Mélisande, and at her first mention Dukas borrowed three bars from his friend’s Pelléas.
+      tr: "*Ariane et Barbe-bleue*’de Mavisakal’ın yeni karısı yasak kapıları açar ve önceki beş karıyı karanlıkta, sağ olarak bulur. Bunlardan birinin adı Mélisande’dır; Dukas, onun adı ilk geçtiğinde dostunun *Pelléas*’ından üç ölçü ödünç aldı."
+      de: In *Ariane et Barbe-bleue* öffnet Blaubarts neue Frau die verbotenen Türen und findet seine fünf früheren Frauen lebend im Dunkeln. Eine von ihnen heißt Mélisande, und bei ihrer ersten Erwähnung übernahm Dukas drei Takte aus dem *Pelléas* seines Freundes.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Ariane_et_Barbe-Bleue_-_2me_Acte._(Final)_-_estampe_-_btv1b8436609j.jpg
+      credit: Ariane et Barbe-Bleue, Act 2 finale, Durand print, 1910, BnF
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Ariane frees them and leads them towards the light. At the end she leaves the castle and asks them to come with her. None of them does. They stay with Bluebeard, and Ariane walks out with only her nurse.
+      tr: Ariane onları kurtarır ve ışığa doğru götürür. Sonunda şatodan ayrılırken onları da yanında gelmeye çağırır. Hiçbiri gelmez. Mavisakal’ın yanında kalırlar; Ariane yalnızca dadısıyla çıkıp gider.
+      de: Ariane befreit sie und führt sie ins Licht. Am Ende verlässt sie die Burg und lädt die Frauen ein, mit ihr zu kommen. Keine folgt ihr. Sie bleiben bei Blaubart, und Ariane geht, nur mit ihrer Amme.
+    status: D
+  - kind: text
+    text:
+      en: 'Dukas spelled out the point himself: people prefer a captivity they know to the uncertainty of freedom, and nobody can be set free by someone else. One can only free oneself.'
+      tr: 'Dukas, eserin anlamını kendisi açıkça söyledi: İnsanlar özgürlüğün belirsizliğine, alıştıkları bir esareti yeğler; kimse bir başkası tarafından kurtarılamaz. İnsan ancak kendi kendini kurtarabilir.'
+      de: 'Dukas sprach die Pointe selbst aus: Die Menschen ziehen eine vertraute Gefangenschaft der Ungewissheit der Freiheit vor, und niemand kann von einem anderen befreit werden. Befreien kann man sich nur selbst.'
+    status: P
+  - kind: text
+    text:
+      en: In April 1908 Alexander von Zemlinsky conducted it in Vienna, and Schoenberg, Berg and Webern in the audience admired it. In 1911 Toscanini brought it to the Metropolitan Opera in New York. Later it was rarely staged.
+      tr: Nisan 1908’de Alexander von Zemlinsky eseri Viyana’da yönetti; dinleyiciler arasındaki Schoenberg, Berg ve Webern ona hayran kaldı. 1911’de Toscanini onu New York’taki Metropolitan Operası’na taşıdı. Sonraki yıllarda ise nadiren sahnelendi.
+      de: Im April 1908 dirigierte Alexander von Zemlinsky das Werk in Wien; Schönberg, Berg und Webern saßen im Publikum und bewunderten es. 1911 brachte Toscanini es an die Metropolitan Opera in New York. Später wurde es nur noch selten gespielt.
+    status: D
+  - kind: listen
+    piece: dukas-the-sorcerers-apprentice
+    text:
+      en: Ariane opens doors she was told to leave shut. Ten years earlier, Dukas’s apprentice had tried a spell he was never meant to use.
+      tr: Ariane, kapalı kalması istenen kapıları açar. On yıl önce Dukas’ın çırağı da kullanmaması gereken bir büyüyü denemişti.
+      de: Ariane öffnet Türen, die verschlossen bleiben sollten. Zehn Jahre zuvor hatte Dukas’ Zauberlehrling einen Spruch gewagt, den er nie hätte benutzen dürfen.
+    status: D
+  - kind: sources
+    items:
+    - Maurice Maeterlinck, *Ariane et Barbe-bleue* (1899)
+    - Paul Dukas, *Ariane et Barbe-bleue*, Opéra-Comique, 10 May 1907
+    - Maeterlinck, letter to *Le Figaro*, 13 April 1902
+- id: dukas-a
+  letter: A
+  free: true
+  year: 1935
+  title:
+    en: The scores in the fire
+    tr: Ateşteki partisyonlar
+    de: Die Partituren im Feuer
+  place:
+    en: Paris · early 1935
+    tr: Paris · 1935 başları
+    de: Paris · Anfang 1935
+  hook_image: dukas-A
+  cards:
+  - kind: hook
+    text:
+      en: A friend asks Paul Dukas where his unpublished scores are. Dukas, sixty-nine, is said to have answered that he had burned them all.
+      tr: Bir dostu, Paul Dukas’a yayımlanmamış partisyonlarının nerede olduğunu soruyor. Altmış dokuz yaşındaki Dukas’ın, hepsini yaktığını söylediği anlatılır.
+      de: Ein Freund fragt Paul Dukas, wo seine unveröffentlichten Partituren seien. Dukas, neunundsechzig, soll geantwortet haben, er habe sie alle verbrannt.
+    status: P
+  - kind: text
+    text:
+      en: 'Almost forty years earlier, in 1897, a ten-minute scherzo after Goethe had made him famous: The Sorcerer’s Apprentice. It became so popular that it overshadowed everything else he wrote, and in time its success came to irritate him.'
+      tr: 'Bundan neredeyse kırk yıl önce, 1897’de, Goethe’den esinlenen on dakikalık bir scherzo onu ünlü yapmıştı: *Büyücünün Çırağı*. Eser öyle sevildi ki yazdığı her şeyi gölgede bıraktı; zamanla bu başarı onu sinirlendirmeye başladı.'
+      de: 'Fast vierzig Jahre zuvor, 1897, hatte ihn ein zehnminütiges Scherzo nach Goethe berühmt gemacht: *Der Zauberlehrling*. Es wurde so beliebt, dass es alles andere überstrahlte, was er schrieb, und mit der Zeit begann ihn dieser Erfolg zu ärgern.'
+    status: D
+  - kind: text
+    text:
+      en: He was his own harshest critic. He gave up projects, rewrote, and let very little go. After an opera, Ariane et Barbe-bleue (1907), and a ballet, La Péri (1912), he published almost nothing large again. He is said to have nearly burned La Péri, too.
+      tr: En sert eleştirmeni kendisiydi. Projelerden vazgeçiyor, yeniden yazıyor, elinden çok az şey çıkarıyordu. *Ariane ve Mavisakal* operasından (1907) ve *La Péri* balesinden (1912) sonra neredeyse hiç büyük eser yayımlamadı. *La Péri*’yi de az kalsın yakacağı anlatılır.
+      de: Er war sein eigener strengster Kritiker. Er gab Projekte auf, schrieb um und ließ nur wenig aus der Hand. Nach der Oper *Ariane et Barbe-bleue* (1907) und dem Ballett *La Péri* (1912) veröffentlichte er kaum noch Großes. Auch *La Péri* soll er beinahe verbrannt haben.
+    status: P
+  - kind: text
+    text:
+      en: After 1912 came only short pieces, among them a piano lament in 1920 for his friend Debussy. For years there was talk of a second symphony, a violin sonata, an opera on Shakespeare’s The Tempest. None of them ever appeared.
+      tr: 1912’den sonra yalnızca kısa parçalar geldi; aralarında 1920’de dostu Debussy için yazdığı bir piyano ağıtı da vardı. Yıllarca ikinci bir senfoniden, bir keman sonatından, Shakespeare’in *Fırtına*’sı üzerine bir operadan söz edildi. Hiçbiri ortaya çıkmadı.
+      de: Nach 1912 entstanden nur noch kurze Stücke, darunter 1920 eine Klavierklage für seinen Freund Debussy. Jahrelang war von einer zweiten Sinfonie die Rede, von einer Violinsonate, einer Oper nach Shakespeares *Sturm*. Keines dieser Werke erschien je.
+    status: D
+  - kind: text
+    text:
+      en: Instead he taught. From 1927 he led a composition class at the Paris Conservatoire and taught at the École Normale. Olivier Messiaen, Maurice Duruflé and Joaquín Rodrigo were among his students. His aim, he said, was to help them sound like themselves.
+      tr: Bunun yerine ders verdi. 1927’den itibaren Paris Konservatuvarı’nda kompozisyon sınıfını yönetti, École Normale’de de ders verdi. Olivier Messiaen, Maurice Duruflé ve Joaquín Rodrigo öğrencileri arasındaydı. Amacının, onların kendi seslerini bulmasına yardım etmek olduğunu söylüyordu.
+      de: Stattdessen unterrichtete er. Ab 1927 leitete er eine Kompositionsklasse am Pariser Conservatoire und lehrte an der École Normale. Olivier Messiaen, Maurice Duruflé und Joaquín Rodrigo gehörten zu seinen Schülern. Sein Ziel, sagte er, sei es, ihnen zu helfen, nach sich selbst zu klingen.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Dukas_composition_class.jpg
+      credit: Dukas’s composition class at the Conservatoire, 1929 (Messiaen seated far right, Duruflé at the piano end)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'He published only thirteen works in his life. Did he really burn the rest? Not everything: scenarios, sketches and a typed libretto survive among his papers. How much music went into the fire, nobody knows.'
+      tr: 'Hayatı boyunca yalnızca on üç eser yayımladı. Gerisini gerçekten yaktı mı? Hepsini değil: Kâğıtları arasında senaryolar, eskizler ve daktiloyla yazılmış bir libretto kaldı. Ateşe ne kadar müzik gittiğini kimse bilmiyor.'
+      de: 'Zu Lebzeiten veröffentlichte er nur dreizehn Werke. Hat er den Rest wirklich verbrannt? Nicht alles: Szenarien, Skizzen und ein maschinengeschriebenes Libretto sind in seinem Nachlass erhalten. Wie viel Musik ins Feuer ging, weiß niemand.'
+    status: P
+  - kind: listen
+    piece: dukas-the-sorcerers-apprentice
+    text:
+      en: Dukas died in Paris on 17 May 1935. The piece he could never take back is about an apprentice who starts a spell and cannot stop it.
+      tr: Dukas 17 Mayıs 1935’te Paris’te öldü. Bir türlü geri alamadığı eser, bir büyüyü başlatıp durduramayan bir çırağı anlatıyor.
+      de: Dukas starb am 17. Mai 1935 in Paris. Das Werk, das er nie zurücknehmen konnte, erzählt von einem Lehrling, der einen Zauber beginnt und ihn nicht mehr anhalten kann.
+    status: D
+  - kind: sources
+    items:
+    - Laura Watson, “Dukas’s ‘Victory’”, *The Musical Times* (2010)
+    - Simon-Pierre Perret and Marie-Laure Ragot, *Paul Dukas* (2007)
+    - Paul Dukas, *L’Apprenti sorcier* (1897)

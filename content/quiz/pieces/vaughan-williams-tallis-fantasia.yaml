@@ -1,0 +1,100 @@
+piece: vaughan-williams-tallis-fantasia
+questions:
+  - id: vaughan-williams-tallis-fantasia-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The Tallis Fantasia is built on a tune Thomas Tallis wrote in 1567. What kind of piece was the original?"
+      tr: "Tallis Fantezisi, Thomas Tallis’in 1567’de yazdığı bir ezgi üzerine kuruludur. Özgün eser neydi?"
+      de: "Die Tallis-Fantasie beruht auf einer Melodie, die Thomas Tallis 1567 schrieb. Was war das Original?"
+    options:
+      - { en: "A tune for a book of psalms", tr: "Bir mezmur kitabı için ezgi", de: "Eine Weise für einen Psalter" }
+      - { en: "A lute song for the queen", tr: "Kraliçe için bir ud şarkısı", de: "Ein Lautenlied für die Königin" }
+      - { en: "A dance for the Tudor court", tr: "Tudor sarayı için bir dans", de: "Ein Tanz für den Tudor-Hof" }
+      - { en: "A motet for forty voices", tr: "Kırk ses için bir motet", de: "Eine Motette für vierzig Stimmen" }
+    answer: 0
+    fact:
+      en: "Vaughan Williams found the tune while editing The English Hymnal in 1906, four years before the Fantasia."
+      tr: "Vaughan Williams ezgiyi 1906’da, Fantezi’den dört yıl önce, The English Hymnal’ı yayına hazırlarken buldu."
+      de: "Vaughan Williams stieß 1906, vier Jahre vor der Fantasie, auf die Melodie, als er The English Hymnal herausgab."
+    links: [vaughan-williams-tallis-fantasia]
+    source: "app: content/en/pieces/vaughan-williams-tallis-fantasia.md (The big picture)"
+
+  - id: vaughan-williams-tallis-fantasia-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Vaughan Williams splits the players of the Tallis Fantasia into three groups that answer each other. What are they?"
+      tr: "Vaughan Williams Tallis Fantezisi’nde çalgıcıları birbirine yanıt veren üç gruba ayırır. Bunlar nedir?"
+      de: "Vaughan Williams teilt die Spieler der Tallis-Fantasie in drei Gruppen, die einander antworten. Welche?"
+    options:
+      - { en: "Two string orchestras and a quartet", tr: "İki yaylı orkestra ve bir dörtlü", de: "Zwei Streichorchester und ein Quartett" }
+      - { en: "Strings, organ and choir", tr: "Yaylılar, org ve koro", de: "Streicher, Orgel und Chor" }
+      - { en: "Strings, brass and timpani", tr: "Yaylılar, bakırlar ve timpani", de: "Streicher, Blech und Pauken" }
+      - { en: "Three equal choirs of voices", tr: "Üç eşit ses korosu", de: "Drei gleiche Vokalchöre" }
+    answer: 0
+    fact:
+      en: "The second orchestra is smaller and softer, so it often sounds as if it were further away."
+      tr: "İkinci orkestra daha küçük ve daha yumuşaktır; bu yüzden çoğu zaman daha uzaktaymış gibi duyulur."
+      de: "Das zweite Orchester ist kleiner und leiser und klingt deshalb oft, als stünde es weiter weg."
+    links: [vaughan-williams-tallis-fantasia]
+    source: "app: content/en/pieces/vaughan-williams-tallis-fantasia.md (Things to notice; Threads); content/research/vaughan-williams-tallis-fantasia.md (Scoring)"
+
+  - id: vaughan-williams-tallis-fantasia-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Vaughan Williams conducted the first performance of the Tallis Fantasia in 1910. Where?"
+      tr: "Vaughan Williams, Tallis Fantezisi’nin ilk seslendirilişini 1910’da yönetti. Nerede?"
+      de: "Vaughan Williams dirigierte 1910 die Uraufführung der Tallis-Fantasie. Wo?"
+    options:
+      - { en: "Gloucester Cathedral", tr: "Gloucester Katedrali", de: "Kathedrale von Gloucester" }
+      - { en: "Westminster Abbey", tr: "Westminster Abbey", de: "Westminster Abbey" }
+      - { en: "St Paul’s Cathedral", tr: "St. Paul Katedrali", de: "St Paul’s Cathedral" }
+      - { en: "Queen’s Hall, London", tr: "Queen’s Hall, Londra", de: "Queen’s Hall, London" }
+    answer: 0
+    fact:
+      en: "The second half of that concert was Elgar’s The Dream of Gerontius."
+      tr: "O konserin ikinci yarısında Elgar’ın Gerontius’un Rüyası vardı."
+      de: "In der zweiten Hälfte dieses Konzerts erklang Elgars The Dream of Gerontius."
+    links: [vaughan-williams-tallis-fantasia]
+    source: "app: content/en/pieces/vaughan-williams-tallis-fantasia.md (The big picture)"
+
+  - id: vaughan-williams-tallis-fantasia-q4
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? At the premiere, the cathedral’s organist called the Fantasia “a queer, mad work by an odd fellow from Chelsea”."
+      tr: "Efsane mi, gerçek mi? İlk seslendirilişte katedralin orgcusu Fantezi için “Chelsea’li tuhaf bir adamın tuhaf, çılgın bir işi” dedi."
+      de: "Mythos oder Wahrheit? Bei der Uraufführung nannte der Organist der Kathedrale die Fantasie „ein sonderbares, verrücktes Stück von einem komischen Kauz aus Chelsea“."
+    answer: fact
+    verdict:
+      en: "Fact. The press, though, was generally warm."
+      tr: "Gerçek. Basın ise eseri genel olarak sıcak karşıladı."
+      de: "Wahrheit. Die Presse nahm das Werk allerdings überwiegend freundlich auf."
+    fact:
+      en: "Vaughan Williams revised the Fantasia in 1913 and 1919, making it shorter each time."
+      tr: "Vaughan Williams Fantezi’yi 1913’te ve 1919’da elden geçirdi ve her seferinde kısalttı."
+      de: "Vaughan Williams überarbeitete die Fantasie 1913 und 1919 und kürzte sie jedes Mal."
+    links: [vaughan-williams-tallis-fantasia]
+    source: "app: content/en/pieces/vaughan-williams-tallis-fantasia.md (The big picture); content/research/vaughan-williams-tallis-fantasia.md (Herbert Brewer)"
+
+  - id: vaughan-williams-tallis-fantasia-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Tallis’s tune is in an old mode that sounds neither major nor minor. Which one?"
+      tr: "Tallis’in ezgisi ne majör ne minör gibi duyulan eski bir moddadır. Hangisi?"
+      de: "Tallis’ Melodie steht in einem alten Modus, der weder nach Dur noch nach Moll klingt. In welchem?"
+    options:
+      - { en: "Phrygian", tr: "Frig", de: "Phrygisch" }
+      - { en: "Lydian", tr: "Lidya", de: "Lydisch" }
+      - { en: "Mixolydian", tr: "Miksolidya", de: "Mixolydisch" }
+      - { en: "Ionian", tr: "İyon", de: "Ionisch" }
+    answer: 0
+    fact:
+      en: "The Times critic at the premiere was never quite sure whether he was hearing something very old or very new."
+      tr: "İlk seslendirilişteki The Times eleştirmeni, çok eski bir şey mi yoksa çok yeni bir şey mi dinlediğinden hiç emin olamadığını yazdı."
+      de: "Der Kritiker der Times war sich bei der Uraufführung nie ganz sicher, ob er etwas sehr Altes oder sehr Neues hörte."
+    links: [vaughan-williams-tallis-fantasia]
+    source: "app: content/en/pieces/vaughan-williams-tallis-fantasia.md (The big picture; Threads)"

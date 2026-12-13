@@ -1,0 +1,609 @@
+topic: timelines
+questions:
+  - id: timelines-q1
+    format: timeline
+    difficulty: friendly
+    prompt:
+      en: "Put these Beethoven works in the order he wrote them, earliest first."
+      tr: "Beethoven’ın bu eserlerini yazılış sırasına koy, en eskisi başta."
+      de: "Bring diese Werke Beethovens in die Reihenfolge ihrer Entstehung, das früheste zuerst."
+    items:
+      - { en: "Piano Sonata No. 8, “Pathétique”", tr: "8. Piyano Sonatı, “Patetik”", de: "Klaviersonate Nr. 8 „Pathétique“", year: 1798, piece: beethoven-piano-sonata-8 }
+      - { en: "Symphony No. 3, “Eroica”", tr: "3. Senfoni, “Eroica”", de: "Sinfonie Nr. 3 „Eroica“", year: 1804, piece: beethoven-symphony-3 }
+      - { en: "Symphony No. 7", tr: "7. Senfoni", de: "Sinfonie Nr. 7", year: 1812, piece: beethoven-symphony-7 }
+      - { en: "Symphony No. 9, “Choral”", tr: "9. Senfoni, “Koral”", de: "Sinfonie Nr. 9", year: 1824, piece: beethoven-symphony-9 }
+    fact:
+      en: "Between the first two came the Heiligenstadt Testament of 1802, the letter to his brothers in which Beethoven faced his growing deafness."
+      tr: "İlk ikisinin arasında 1802’nin Heiligenstadt Vasiyeti var: Beethoven’ın artan sağırlığıyla yüzleştiği, kardeşlerine yazdığı mektup."
+      de: "Zwischen den ersten beiden liegt das Heiligenstädter Testament von 1802, der Brief an seine Brüder, in dem sich Beethoven seiner zunehmenden Taubheit stellte."
+    links: [beethoven-piano-sonata-8, beethoven-symphony-3, beethoven-symphony-7, beethoven-symphony-9]
+    source: "app: piece files (year:); content/composers.yaml (beethoven bio)"
+
+  - id: timelines-q2
+    format: timeline
+    difficulty: hard
+    prompt:
+      en: "Put these Beethoven works in the order he wrote them, earliest first."
+      tr: "Beethoven’ın bu eserlerini yazılış sırasına koy, en eskisi başta."
+      de: "Bring diese Werke Beethovens in die Reihenfolge ihrer Entstehung, das früheste zuerst."
+    items:
+      - { en: "Violin Sonata No. 5, “Spring”", tr: "5. Keman Sonatı, “Bahar”", de: "Violinsonate Nr. 5 „Frühlingssonate“", year: 1801, piece: beethoven-violin-sonata-5 }
+      - { en: "Violin Sonata No. 9, “Kreutzer”", tr: "9. Keman Sonatı, “Kreutzer”", de: "Violinsonate Nr. 9 „Kreutzer-Sonate“", year: 1803, piece: beethoven-violin-sonata-9 }
+      - { en: "Piano Sonata No. 23, “Appassionata”", tr: "23. Piyano Sonatı, “Appassionata”", de: "Klaviersonate Nr. 23 „Appassionata“", year: 1805, piece: beethoven-piano-sonata-23 }
+      - { en: "Piano Trio, “Archduke”", tr: "Piyano Triosu, “Arşidük”", de: "Klaviertrio „Erzherzog-Trio“", year: 1811, piece: beethoven-piano-trio-7 }
+    fact:
+      en: "The “Archduke” Trio is the piece Beethoven played at his last public concert as a pianist."
+      tr: "“Arşidük” Triosu, Beethoven’ın piyanist olarak çıktığı son halka açık konserde çaldığı eserdir."
+      de: "Das „Erzherzog-Trio“ spielte Beethoven bei seinem letzten öffentlichen Konzert als Pianist."
+    links: [beethoven-violin-sonata-5, beethoven-violin-sonata-9, beethoven-piano-sonata-23, beethoven-piano-trio-7]
+    source: "app: piece files (year:); content/en/pieces/beethoven-piano-trio-7.md (hook)"
+
+  - id: timelines-q3
+    format: timeline
+    difficulty: friendly
+    prompt:
+      en: "Put these Mozart works in the order he wrote them, earliest first."
+      tr: "Mozart’ın bu eserlerini yazılış sırasına koy, en eskisi başta."
+      de: "Bring diese Werke Mozarts in die Reihenfolge ihrer Entstehung, das früheste zuerst."
+    items:
+      - { en: "Violin Concerto No. 5, “Turkish”", tr: "5. Keman Konçertosu, “Türk”", de: "Violinkonzert Nr. 5 „Türkisches“", year: 1775, piece: mozart-violin-concerto-5 }
+      - { en: "Piano Concerto No. 20", tr: "20. Piyano Konçertosu", de: "Klavierkonzert Nr. 20", year: 1785, piece: mozart-piano-concerto-20 }
+      - { en: "Eine kleine Nachtmusik", tr: "Eine kleine Nachtmusik", de: "Eine kleine Nachtmusik", year: 1787, piece: mozart-eine-kleine-nachtmusik }
+      - { en: "Requiem", tr: "Requiem", de: "Requiem", year: 1791, piece: mozart-requiem }
+    fact:
+      en: "Mozart finished Eine kleine Nachtmusik in the summer he was writing Don Giovanni."
+      tr: "Mozart, Eine kleine Nachtmusik’i Don Giovanni’yi yazdığı yaz bitirdi."
+      de: "Mozart vollendete „Eine kleine Nachtmusik“ in dem Sommer, in dem er an Don Giovanni schrieb."
+    links: [mozart-violin-concerto-5, mozart-piano-concerto-20, mozart-eine-kleine-nachtmusik, mozart-requiem]
+    source: "app: piece files (year:); content/en/pieces/mozart-eine-kleine-nachtmusik.md (hook)"
+
+  - id: timelines-q4
+    format: timeline
+    difficulty: hard
+    prompt:
+      en: "Put these early Mozart works in the order he wrote them, earliest first."
+      tr: "Mozart’ın bu erken dönem eserlerini yazılış sırasına koy, en eskisi başta."
+      de: "Bring diese frühen Werke Mozarts in die Reihenfolge ihrer Entstehung, das früheste zuerst."
+    items:
+      - { en: "Violin Concerto No. 5, “Turkish”", tr: "5. Keman Konçertosu, “Türk”", de: "Violinkonzert Nr. 5 „Türkisches“", year: 1775, piece: mozart-violin-concerto-5 }
+      - { en: "Oboe Concerto", tr: "Obua Konçertosu", de: "Oboenkonzert", year: 1777, piece: mozart-oboe-concerto }
+      - { en: "Concerto for Flute and Harp", tr: "Flüt ve Arp için Konçerto", de: "Konzert für Flöte und Harfe", year: 1778, piece: mozart-flute-and-harp-concerto }
+      - { en: "Sinfonia concertante, K. 364", tr: "Sinfonia Concertante, K. 364", de: "Sinfonia concertante KV 364", year: 1779, piece: mozart-sinfonia-concertante-k364 }
+    fact:
+      en: "The Oboe Concerto was lost for over a century, hiding in plain sight as a flute concerto."
+      tr: "Obua Konçertosu yüz yılı aşkın süre kayıptı; meğer gözler önünde, bir flüt konçertosu olarak duruyormuş."
+      de: "Das Oboenkonzert galt über ein Jahrhundert als verschollen und versteckte sich dabei vor aller Augen als Flötenkonzert."
+    links: [mozart-violin-concerto-5, mozart-oboe-concerto, mozart-flute-and-harp-concerto, mozart-sinfonia-concertante-k364]
+    source: "app: piece files (year:); content/en/pieces/mozart-oboe-concerto.md (hook)"
+
+  - id: timelines-q5
+    format: timeline
+    difficulty: medium
+    prompt:
+      en: "Put these Haydn works in the order he wrote them, earliest first."
+      tr: "Haydn’ın bu eserlerini yazılış sırasına koy, en eskisi başta."
+      de: "Bring diese Werke Haydns in die Reihenfolge ihrer Entstehung, das früheste zuerst."
+    items:
+      - { en: "Symphony No. 45, “Farewell”", tr: "45. Senfoni, “Veda”", de: "Sinfonie Nr. 45 „Abschiedssinfonie“", year: 1772, piece: haydn-symphony-45 }
+      - { en: "String Quartet, “The Joke”", tr: "Yaylı Dörtlü, “Şaka”", de: "Streichquartett „Der Scherz“", year: 1781, piece: haydn-string-quartet-op-33-2 }
+      - { en: "Symphony No. 94, “Surprise”", tr: "94. Senfoni, “Sürpriz”", de: "Sinfonie Nr. 94 „Mit dem Paukenschlag“", year: 1791, piece: haydn-symphony-94 }
+      - { en: "Symphony No. 104, “London”", tr: "104. Senfoni, “Londra”", de: "Sinfonie Nr. 104 „London“", year: 1795, piece: haydn-symphony-104 }
+    fact:
+      en: "The “Farewell” was a request for leave written into music: the players stop and walk out one by one."
+      tr: "“Veda”, müziğe dökülmüş bir izin dilekçesiydi: çalgıcılar birer birer susup çıkıp gider."
+      de: "Die „Abschiedssinfonie“ war eine in Musik gesetzte Bitte um Urlaub: Die Musiker hören einer nach dem anderen auf und gehen."
+    links: [haydn-symphony-45, haydn-string-quartet-op-33-2, haydn-symphony-94, haydn-symphony-104]
+    source: "app: piece files (year:); content/en/pieces/haydn-symphony-45.md (hook)"
+
+  - id: timelines-q6
+    format: timeline
+    difficulty: hard
+    prompt:
+      en: "Put these works from Haydn’s last years in the order he wrote them, earliest first."
+      tr: "Haydn’ın son yıllarından bu eserleri yazılış sırasına koy, en eskisi başta."
+      de: "Bring diese Werke aus Haydns letzten Jahren in die Reihenfolge ihrer Entstehung, das früheste zuerst."
+    items:
+      - { en: "Symphony No. 94, “Surprise”", tr: "94. Senfoni, “Sürpriz”", de: "Sinfonie Nr. 94 „Mit dem Paukenschlag“", year: 1791, piece: haydn-symphony-94 }
+      - { en: "Symphony No. 101, “The Clock”", tr: "101. Senfoni, “Saat”", de: "Sinfonie Nr. 101 „Die Uhr“", year: 1794, piece: haydn-symphony-101 }
+      - { en: "Trumpet Concerto", tr: "Trompet Konçertosu", de: "Trompetenkonzert", year: 1796, piece: haydn-trumpet-concerto }
+      - { en: "String Quartet Op. 76 No. 3, “Emperor”", tr: "Yaylı Dörtlü, Op. 76 No. 3, “İmparator”", de: "Kaiserquartett op. 76 Nr. 3", year: 1797, piece: haydn-string-quartet-op-76-3 }
+    fact:
+      en: "Haydn wrote the Trumpet Concerto for a new kind of trumpet that could play every note."
+      tr: "Haydn Trompet Konçertosu’nu her notayı çalabilen yeni bir trompet türü için yazdı."
+      de: "Haydn schrieb das Trompetenkonzert für einen neuen Trompetentyp, auf dem sich jeder Ton spielen ließ."
+    links: [haydn-symphony-94, haydn-symphony-101, haydn-trumpet-concerto, haydn-string-quartet-op-76-3]
+    source: "app: piece files (year:); content/en/pieces/haydn-trumpet-concerto.md (hook)"
+
+  - id: timelines-q7
+    format: timeline
+    difficulty: friendly
+    prompt:
+      en: "Put these Brahms works in the order he wrote them, earliest first."
+      tr: "Brahms’ın bu eserlerini yazılış sırasına koy, en eskisi başta."
+      de: "Bring diese Werke von Brahms in die Reihenfolge ihrer Entstehung, das früheste zuerst."
+    items:
+      - { en: "Piano Concerto No. 1", tr: "1. Piyano Konçertosu", de: "Klavierkonzert Nr. 1", year: 1858, piece: brahms-piano-concerto-1 }
+      - { en: "A German Requiem", tr: "Ein deutsches Requiem", de: "Ein deutsches Requiem", year: 1868, piece: brahms-ein-deutsches-requiem }
+      - { en: "Symphony No. 1", tr: "1. Senfoni", de: "Sinfonie Nr. 1", year: 1876, piece: brahms-symphony-1 }
+      - { en: "Symphony No. 4", tr: "4. Senfoni", de: "Sinfonie Nr. 4", year: 1885, piece: brahms-symphony-4 }
+    fact:
+      en: "Brahms worked on his First Symphony for about twenty years, all too aware of Beethoven looking over his shoulder."
+      tr: "Brahms 1. Senfoni üzerinde yaklaşık yirmi yıl çalıştı; Beethoven’ın omzunun üzerinden baktığını fazlasıyla hissediyordu."
+      de: "Brahms arbeitete rund zwanzig Jahre an seiner 1. Sinfonie und spürte dabei ständig Beethovens Blick über der Schulter."
+    links: [brahms-piano-concerto-1, brahms-ein-deutsches-requiem, brahms-symphony-1, brahms-symphony-4]
+    source: "app: piece files (year:); content/composers.yaml (brahms bio)"
+
+  - id: timelines-q8
+    format: timeline
+    difficulty: friendly
+    prompt:
+      en: "Put these Tchaikovsky works in the order he wrote them, earliest first."
+      tr: "Çaykovski’nin bu eserlerini yazılış sırasına koy, en eskisi başta."
+      de: "Bring diese Werke Tschaikowskys in die Reihenfolge ihrer Entstehung, das früheste zuerst."
+    items:
+      - { en: "Piano Concerto No. 1", tr: "1. Piyano Konçertosu", de: "Klavierkonzert Nr. 1", year: 1875, piece: tchaikovsky-piano-concerto-1 }
+      - { en: "Violin Concerto", tr: "Keman Konçertosu", de: "Violinkonzert", year: 1878, piece: tchaikovsky-violin-concerto }
+      - { en: "The Year 1812, Festival Overture", tr: "1812 Yılı, Şenlik Uvertürü", de: "Das Jahr 1812, Feierliche Ouvertüre", year: 1880, piece: tchaikovsky-1812-overture }
+      - { en: "Symphony No. 6, “Pathétique”", tr: "6. Senfoni, “Patetik”", de: "Sinfonie Nr. 6 „Pathétique“", year: 1893, piece: tchaikovsky-symphony-6 }
+    fact:
+      en: "Tchaikovsky died in St Petersburg nine days after conducting the premiere of the “Pathétique”."
+      tr: "Çaykovski, “Patetik”in ilk seslendirmesini yönettikten dokuz gün sonra St. Petersburg’da öldü."
+      de: "Tschaikowsky starb in Sankt Petersburg neun Tage, nachdem er die Uraufführung der „Pathétique“ dirigiert hatte."
+    links: [tchaikovsky-piano-concerto-1, tchaikovsky-violin-concerto, tchaikovsky-1812-overture, tchaikovsky-symphony-6]
+    source: "app: piece files (year:); content/composers.yaml (tchaikovsky bio)"
+
+  - id: timelines-q9
+    format: timeline
+    difficulty: medium
+    prompt:
+      en: "Put these Mahler works in the order he wrote them, earliest first."
+      tr: "Mahler’in bu eserlerini yazılış sırasına koy, en eskisi başta."
+      de: "Bring diese Werke Mahlers in die Reihenfolge ihrer Entstehung, das früheste zuerst."
+    items:
+      - { en: "Symphony No. 1", tr: "1. Senfoni", de: "Sinfonie Nr. 1", year: 1888, piece: mahler-symphony-1 }
+      - { en: "Symphony No. 4", tr: "4. Senfoni", de: "Sinfonie Nr. 4", year: 1900, piece: mahler-symphony-4 }
+      - { en: "Symphony No. 6, “Tragic”", tr: "6. Senfoni, “Trajik”", de: "Sinfonie Nr. 6 „Tragische“", year: 1904, piece: mahler-symphony-6 }
+      - { en: "Das Lied von der Erde", tr: "Das Lied von der Erde", de: "Das Lied von der Erde", year: 1909, piece: mahler-das-lied-von-der-erde }
+    fact:
+      en: "Mahler died in Vienna in 1911, aged 50, leaving his Tenth Symphony unfinished."
+      tr: "Mahler 1911’de, 50 yaşında Viyana’da öldü; 10. Senfonisi yarım kaldı."
+      de: "Mahler starb 1911 mit 50 Jahren in Wien; seine 10. Sinfonie blieb unvollendet."
+    links: [mahler-symphony-1, mahler-symphony-4, mahler-symphony-6, mahler-das-lied-von-der-erde]
+    source: "app: piece files (year:); content/composers.yaml (mahler bio)"
+
+  - id: timelines-q10
+    format: timeline
+    difficulty: medium
+    prompt:
+      en: "Put these Schubert works in the order he wrote them, earliest first."
+      tr: "Schubert’in bu eserlerini yazılış sırasına koy, en eskisi başta."
+      de: "Bring diese Werke Schuberts in die Reihenfolge ihrer Entstehung, das früheste zuerst."
+    items:
+      - { en: "Symphony No. 5", tr: "5. Senfoni", de: "Sinfonie Nr. 5", year: 1816, piece: schubert-symphony-5 }
+      - { en: "“Trout” Quintet", tr: "“Alabalık” Beşlisi", de: "„Forellenquintett“", year: 1819, piece: schubert-piano-quintet-trout }
+      - { en: "Symphony No. 8, “Unfinished”", tr: "8. Senfoni, “Bitmemiş”", de: "Sinfonie Nr. 8 „Unvollendete“", year: 1822, piece: schubert-symphony-8 }
+      - { en: "String Quintet", tr: "Yaylı Beşlisi", de: "Streichquintett", year: 1828, piece: schubert-string-quintet }
+    fact:
+      en: "Schubert died in 1828, aged just 31; much of his greatest music was performed in public only years later."
+      tr: "Schubert 1828’de, henüz 31 yaşında öldü; en büyük eserlerinin çoğu halk önünde ancak yıllar sonra çalındı."
+      de: "Schubert starb 1828 mit nur 31 Jahren; viele seiner größten Werke wurden erst Jahre später öffentlich aufgeführt."
+    links: [schubert-symphony-5, schubert-piano-quintet-trout, schubert-symphony-8, schubert-string-quintet]
+    source: "app: piece files (year:); content/composers.yaml (schubert bio)"
+
+  - id: timelines-q11
+    format: timeline
+    difficulty: medium
+    prompt:
+      en: "Put these Sibelius works in the order he wrote them, earliest first."
+      tr: "Sibelius’un bu eserlerini yazılış sırasına koy, en eskisi başta."
+      de: "Bring diese Werke von Sibelius in die Reihenfolge ihrer Entstehung, das früheste zuerst."
+    items:
+      - { en: "Finlandia", tr: "Finlandia", de: "Finlandia", year: 1900, piece: sibelius-finlandia }
+      - { en: "Symphony No. 2", tr: "2. Senfoni", de: "Sinfonie Nr. 2", year: 1902, piece: sibelius-symphony-2 }
+      - { en: "Violin Concerto", tr: "Keman Konçertosu", de: "Violinkonzert", year: 1905, piece: sibelius-violin-concerto }
+      - { en: "Symphony No. 7", tr: "7. Senfoni", de: "Sinfonie Nr. 7", year: 1924, piece: sibelius-symphony-7 }
+    fact:
+      en: "After Tapiola and his music for The Tempest, Sibelius published almost nothing more: the “silence of Järvenpää”."
+      tr: "Sibelius, Tapiola’dan ve Fırtına için yazdığı müzikten sonra neredeyse hiçbir şey yayımlamadı: “Järvenpää sessizliği”."
+      de: "Nach Tapiola und seiner Musik zu Der Sturm veröffentlichte Sibelius fast nichts mehr: das „Schweigen von Järvenpää“."
+    links: [sibelius-finlandia, sibelius-symphony-2, sibelius-violin-concerto, sibelius-symphony-7]
+    source: "app: piece files (year:); content/composers.yaml (sibelius bio)"
+
+  - id: timelines-q12
+    format: timeline
+    difficulty: friendly
+    prompt:
+      en: "Put these Shostakovich works in the order he wrote them, earliest first."
+      tr: "Şostakoviç’in bu eserlerini yazılış sırasına koy, en eskisi başta."
+      de: "Bring diese Werke von Schostakowitsch in die Reihenfolge ihrer Entstehung, das früheste zuerst."
+    items:
+      - { en: "Symphony No. 5", tr: "5. Senfoni", de: "Sinfonie Nr. 5", year: 1937, piece: shostakovich-symphony-5 }
+      - { en: "Symphony No. 7, “Leningrad”", tr: "7. Senfoni, “Leningrad”", de: "Sinfonie Nr. 7 „Leningrader“", year: 1941, piece: shostakovich-symphony-7 }
+      - { en: "Symphony No. 10", tr: "10. Senfoni", de: "Sinfonie Nr. 10", year: 1953, piece: shostakovich-symphony-10 }
+      - { en: "String Quartet No. 8", tr: "8. Yaylı Dörtlü", de: "Streichquartett Nr. 8", year: 1960, piece: shostakovich-string-quartet-8 }
+    fact:
+      en: "Shostakovich wrote fifteen symphonies and fifteen string quartets."
+      tr: "Şostakoviç on beş senfoni ve on beş yaylı dörtlü yazdı."
+      de: "Schostakowitsch schrieb fünfzehn Sinfonien und fünfzehn Streichquartette."
+    links: [shostakovich-symphony-5, shostakovich-symphony-7, shostakovich-symphony-10, shostakovich-string-quartet-8]
+    source: "app: piece files (year:); content/composers.yaml (shostakovich bio)"
+
+  - id: timelines-q13
+    format: timeline
+    difficulty: friendly
+    prompt:
+      en: "Put these Rachmaninoff works in the order he wrote them, earliest first."
+      tr: "Rahmaninov’un bu eserlerini yazılış sırasına koy, en eskisi başta."
+      de: "Bring diese Werke Rachmaninows in die Reihenfolge ihrer Entstehung, das früheste zuerst."
+    items:
+      - { en: "Piano Concerto No. 2", tr: "2. Piyano Konçertosu", de: "Klavierkonzert Nr. 2", year: 1901, piece: rachmaninoff-piano-concerto-2 }
+      - { en: "Symphony No. 2", tr: "2. Senfoni", de: "Sinfonie Nr. 2", year: 1907, piece: rachmaninoff-symphony-2 }
+      - { en: "Piano Concerto No. 3", tr: "3. Piyano Konçertosu", de: "Klavierkonzert Nr. 3", year: 1909, piece: rachmaninoff-piano-concerto-3 }
+      - { en: "Symphonic Dances", tr: "Senfonik Danslar", de: "Sinfonische Tänze", year: 1940, piece: rachmaninoff-symphonic-dances }
+    fact:
+      en: "The Second Piano Concerto brought Rachmaninoff back after three silent years that followed the failed premiere of his First Symphony."
+      tr: "2. Piyano Konçertosu, 1. Senfoni’nin başarısız ilk seslendirmesinin ardından gelen üç sessiz yılın sonunda Rahmaninov’u geri getirdi."
+      de: "Das 2. Klavierkonzert holte Rachmaninow aus drei stummen Jahren zurück, die auf die gescheiterte Uraufführung seiner 1. Sinfonie gefolgt waren."
+    links: [rachmaninoff-piano-concerto-2, rachmaninoff-symphony-2, rachmaninoff-piano-concerto-3, rachmaninoff-symphonic-dances]
+    source: "app: piece files (year:); content/composers.yaml (rachmaninoff bio)"
+
+  - id: timelines-q14
+    format: timeline
+    difficulty: friendly
+    prompt:
+      en: "Put these works in the order they were written, earliest first."
+      tr: "Bu eserleri yazılış sırasına koy, en eskisi başta."
+      de: "Bring diese Werke in die Reihenfolge ihrer Entstehung, das früheste zuerst."
+    items:
+      - { en: "Bach: Brandenburg Concerto No. 5", tr: "Bach: 5. Brandenburg Konçertosu", de: "Bach: Brandenburgisches Konzert Nr. 5", year: 1721, piece: bach-brandenburg-concerto-5 }
+      - { en: "Mozart: Symphony No. 40", tr: "Mozart: 40. Senfoni", de: "Mozart: Sinfonie Nr. 40", year: 1788, piece: mozart-symphony-40 }
+      - { en: "Beethoven: Symphony No. 5", tr: "Beethoven: 5. Senfoni", de: "Beethoven: Sinfonie Nr. 5", year: 1808, piece: beethoven-symphony-5 }
+      - { en: "Brahms: Symphony No. 1", tr: "Brahms: 1. Senfoni", de: "Brahms: Sinfonie Nr. 1", year: 1876, piece: brahms-symphony-1 }
+    fact:
+      en: "Mozart wrote his last three symphonies within a few weeks in the summer of 1788."
+      tr: "Mozart son üç senfonisini 1788 yazında birkaç hafta içinde yazdı."
+      de: "Mozart schrieb seine letzten drei Sinfonien im Sommer 1788 innerhalb weniger Wochen."
+    links: [bach-brandenburg-concerto-5, mozart-symphony-40, beethoven-symphony-5, brahms-symphony-1]
+    source: "app: piece files (year:); content/composers.yaml (mozart bio)"
+
+  - id: timelines-q15
+    format: timeline
+    difficulty: medium
+    prompt:
+      en: "Put these violin concertos in the order they were written, earliest first."
+      tr: "Bu keman konçertolarını yazılış sırasına koy, en eskisi başta."
+      de: "Bring diese Violinkonzerte in die Reihenfolge ihrer Entstehung, das früheste zuerst."
+    items:
+      - { en: "Mendelssohn: Violin Concerto", tr: "Mendelssohn: Keman Konçertosu", de: "Mendelssohn: Violinkonzert", year: 1844, piece: mendelssohn-violin-concerto }
+      - { en: "Bruch: Violin Concerto No. 1", tr: "Bruch: 1. Keman Konçertosu", de: "Bruch: Violinkonzert Nr. 1", year: 1867, piece: bruch-violin-concerto-1 }
+      - { en: "Tchaikovsky: Violin Concerto", tr: "Çaykovski: Keman Konçertosu", de: "Tschaikowsky: Violinkonzert", year: 1878, piece: tchaikovsky-violin-concerto }
+      - { en: "Sibelius: Violin Concerto", tr: "Sibelius: Keman Konçertosu", de: "Sibelius: Violinkonzert", year: 1905, piece: sibelius-violin-concerto }
+    fact:
+      en: "Bruch’s First Violin Concerto eclipsed everything else he wrote, which exasperated him."
+      tr: "Bruch’un 1. Keman Konçertosu yazdığı her şeyi gölgede bıraktı; bu da onu çileden çıkardı."
+      de: "Bruchs 1. Violinkonzert stellte alles andere, was er schrieb, in den Schatten, und das ärgerte ihn sehr."
+    links: [mendelssohn-violin-concerto, bruch-violin-concerto-1, tchaikovsky-violin-concerto, sibelius-violin-concerto]
+    source: "app: piece files (year:); content/composers.yaml (bruch bio)"
+
+  - id: timelines-q16
+    format: timeline
+    difficulty: medium
+    prompt:
+      en: "Put these piano concertos in the order they were written, earliest first."
+      tr: "Bu piyano konçertolarını yazılış sırasına koy, en eskisi başta."
+      de: "Bring diese Klavierkonzerte in die Reihenfolge ihrer Entstehung, das früheste zuerst."
+    items:
+      - { en: "Mozart: Piano Concerto No. 20", tr: "Mozart: 20. Piyano Konçertosu", de: "Mozart: Klavierkonzert Nr. 20", year: 1785, piece: mozart-piano-concerto-20 }
+      - { en: "Chopin: Piano Concerto No. 1", tr: "Chopin: 1. Piyano Konçertosu", de: "Chopin: Klavierkonzert Nr. 1", year: 1830, piece: chopin-piano-concerto-1 }
+      - { en: "Grieg: Piano Concerto", tr: "Grieg: Piyano Konçertosu", de: "Grieg: Klavierkonzert", year: 1868, piece: grieg-piano-concerto }
+      - { en: "Rachmaninoff: Piano Concerto No. 2", tr: "Rahmaninov: 2. Piyano Konçertosu", de: "Rachmaninow: Klavierkonzert Nr. 2", year: 1901, piece: rachmaninoff-piano-concerto-2 }
+    fact:
+      en: "Grieg wrote his Piano Concerto the year after he married his cousin, the soprano Nina Hagerup, and it made his name across Europe."
+      tr: "Grieg Piyano Konçertosu’nu kuzeni soprano Nina Hagerup’la evlendikten bir yıl sonra yazdı; eser adını bütün Avrupa’ya duyurdu."
+      de: "Grieg schrieb das Klavierkonzert ein Jahr nach der Heirat mit seiner Cousine, der Sopranistin Nina Hagerup; es machte ihn in ganz Europa bekannt."
+    links: [mozart-piano-concerto-20, chopin-piano-concerto-1, grieg-piano-concerto, rachmaninoff-piano-concerto-2]
+    source: "app: piece files (year:); content/composers.yaml (grieg bio)"
+
+  - id: timelines-q17
+    format: timeline
+    difficulty: friendly
+    prompt:
+      en: "Put these French orchestral works in the order they were written, earliest first."
+      tr: "Bu Fransız orkestra eserlerini yazılış sırasına koy, en eskisi başta."
+      de: "Bring diese französischen Orchesterwerke in die Reihenfolge ihrer Entstehung, das früheste zuerst."
+    items:
+      - { en: "Berlioz: Symphonie fantastique", tr: "Berlioz: Fantastik Senfoni", de: "Berlioz: Symphonie fantastique", year: 1830, piece: berlioz-symphonie-fantastique }
+      - { en: "Saint-Saëns: Danse macabre", tr: "Saint-Saëns: Danse macabre", de: "Saint-Saëns: Danse macabre", year: 1874, piece: saint-saens-danse-macabre }
+      - { en: "Debussy: La mer", tr: "Debussy: Deniz (La mer)", de: "Debussy: La Mer", year: 1905, piece: debussy-la-mer }
+      - { en: "Ravel: Boléro", tr: "Ravel: Bolero", de: "Ravel: Boléro", year: 1928, piece: ravel-bolero }
+    fact:
+      en: "Ravel wrote Boléro in 1928, the year he toured North America for four months."
+      tr: "Ravel Bolero’yu 1928’de, dört ay süren Kuzey Amerika turnesini yaptığı yıl yazdı."
+      de: "Ravel schrieb den Boléro 1928, im Jahr seiner viermonatigen Tournee durch Nordamerika."
+    links: [berlioz-symphonie-fantastique, saint-saens-danse-macabre, debussy-la-mer, ravel-bolero]
+    source: "app: piece files (year:); content/composers.yaml (ravel bio)"
+
+  - id: timelines-q18
+    format: timeline
+    difficulty: hard
+    prompt:
+      en: "Put these Russian works in the order they were written, earliest first."
+      tr: "Bu Rus eserlerini yazılış sırasına koy, en eskisi başta."
+      de: "Bring diese russischen Werke in die Reihenfolge ihrer Entstehung, das früheste zuerst."
+    items:
+      - { en: "Tchaikovsky: 1812 Overture", tr: "Çaykovski: 1812 Yılı Uvertürü", de: "Tschaikowsky: Das Jahr 1812", year: 1880, piece: tchaikovsky-1812-overture }
+      - { en: "Borodin: String Quartet No. 2", tr: "Borodin: 2. Yaylı Dörtlü", de: "Borodin: Streichquartett Nr. 2", year: 1881, piece: borodin-string-quartet-2 }
+      - { en: "Rimsky-Korsakov: Capriccio espagnol", tr: "Rimski-Korsakov: İspanyol Kapriçyosu", de: "Rimski-Korsakow: Capriccio espagnol", year: 1887, piece: rimsky-korsakov-capriccio-espagnol }
+      - { en: "Rimsky-Korsakov: Scheherazade", tr: "Rimski-Korsakov: Şehrazat", de: "Rimski-Korsakow: Scheherazade", year: 1888, piece: rimsky-korsakov-scheherazade }
+    fact:
+      en: "Rimsky-Korsakov wrote Scheherazade and the Russian Easter Festival Overture in the same summer of 1888."
+      tr: "Rimski-Korsakov, Şehrazat’ı ve Rus Paskalya Uvertürü’nü aynı yaz, 1888’de yazdı."
+      de: "Rimski-Korsakow schrieb Scheherazade und die Ouvertüre Russische Ostern im selben Sommer 1888."
+    links: [tchaikovsky-1812-overture, borodin-string-quartet-2, rimsky-korsakov-capriccio-espagnol, rimsky-korsakov-scheherazade]
+    source: "app: piece files (year:); content/composers.yaml (rimsky-korsakov bio)"
+
+  - id: timelines-q19
+    format: timeline
+    difficulty: medium
+    prompt:
+      en: "Put these Russian works in the order they were written, earliest first."
+      tr: "Bu Rus eserlerini yazılış sırasına koy, en eskisi başta."
+      de: "Bring diese russischen Werke in die Reihenfolge ihrer Entstehung, das früheste zuerst."
+    items:
+      - { en: "Borodin: Polovtsian Dances", tr: "Borodin: Polovets Dansları", de: "Borodin: Polowetzer Tänze", year: 1879, piece: borodin-polovtsian-dances }
+      - { en: "Rimsky-Korsakov: Scheherazade", tr: "Rimski-Korsakov: Şehrazat", de: "Rimski-Korsakow: Scheherazade", year: 1888, piece: rimsky-korsakov-scheherazade }
+      - { en: "Rachmaninoff: Piano Concerto No. 2", tr: "Rahmaninov: 2. Piyano Konçertosu", de: "Rachmaninow: Klavierkonzert Nr. 2", year: 1901, piece: rachmaninoff-piano-concerto-2 }
+      - { en: "Prokofiev: “Classical” Symphony", tr: "Prokofyev: “Klasik” Senfoni", de: "Prokofjew: „Symphonie classique“", year: 1917, piece: prokofiev-symphony-1 }
+    fact:
+      en: "Prokofiev wrote his “Classical” Symphony in 1917, a summer of revolution, as Haydn might have written it."
+      tr: "Prokofyev “Klasik” Senfoni’yi 1917’de, bir devrim yazında, Haydn o yıl yaşasa nasıl yazardıysa öyle yazdı."
+      de: "Prokofjew schrieb die „Symphonie classique“ 1917, in einem Revolutionssommer, so wie Haydn sie damals hätte schreiben können."
+    links: [borodin-polovtsian-dances, rimsky-korsakov-scheherazade, rachmaninoff-piano-concerto-2, prokofiev-symphony-1]
+    source: "app: piece files (year:); content/en/pieces/prokofiev-symphony-1.md (hook)"
+
+  - id: timelines-q20
+    format: timeline
+    difficulty: medium
+    prompt:
+      en: "Put these English works in the order they were written, earliest first."
+      tr: "Bu İngiliz eserlerini yazılış sırasına koy, en eskisi başta."
+      de: "Bring diese englischen Werke in die Reihenfolge ihrer Entstehung, das früheste zuerst."
+    items:
+      - { en: "Elgar: Serenade for Strings", tr: "Elgar: Yaylı Çalgılar Serenadı", de: "Elgar: Serenade für Streichorchester", year: 1892, piece: elgar-serenade-for-strings }
+      - { en: "Vaughan Williams: Tallis Fantasia", tr: "Vaughan Williams: Tallis Fantezisi", de: "Vaughan Williams: Tallis-Fantasie", year: 1910, piece: vaughan-williams-tallis-fantasia }
+      - { en: "Holst: The Planets", tr: "Holst: Gezegenler", de: "Holst: Die Planeten", year: 1916, piece: holst-the-planets }
+      - { en: "Elgar: Cello Concerto", tr: "Elgar: Viyolonsel Konçertosu", de: "Elgar: Cellokonzert", year: 1919, piece: elgar-cello-concerto }
+    fact:
+      en: "Holst met Vaughan Williams in 1895, and he became Holst’s lifelong friend and closest critic."
+      tr: "Holst, Vaughan Williams’la 1895’te tanıştı; Vaughan Williams onun ömür boyu dostu ve en yakın eleştirmeni oldu."
+      de: "Holst lernte Vaughan Williams 1895 kennen; er wurde sein lebenslanger Freund und engster Kritiker."
+    links: [elgar-serenade-for-strings, vaughan-williams-tallis-fantasia, holst-the-planets, elgar-cello-concerto]
+    source: "app: piece files (year:); content/composers.yaml (holst bio)"
+
+  - id: timelines-q21
+    format: timeline
+    difficulty: medium
+    prompt:
+      en: "Put these 20th-century works in the order they were written, earliest first."
+      tr: "Bu 20. yüzyıl eserlerini yazılış sırasına koy, en eskisi başta."
+      de: "Bring diese Werke des 20. Jahrhunderts in die Reihenfolge ihrer Entstehung, das früheste zuerst."
+    items:
+      - { en: "Ravel: Piano Concerto in G", tr: "Ravel: Sol majör Piyano Konçertosu", de: "Ravel: Klavierkonzert G-Dur", year: 1931, piece: ravel-piano-concerto-g }
+      - { en: "Barber: Adagio for Strings", tr: "Barber: Yaylılar için Adagio", de: "Barber: Adagio for Strings", year: 1936, piece: barber-adagio-for-strings }
+      - { en: "Rodrigo: Concierto de Aranjuez", tr: "Rodrigo: Concierto de Aranjuez", de: "Rodrigo: Concierto de Aranjuez", year: 1939, piece: rodrigo-concierto-de-aranjuez }
+      - { en: "Bartók: Concerto for Orchestra", tr: "Bartók: Orkestra için Konçerto", de: "Bartók: Konzert für Orchester", year: 1943, piece: bartok-concerto-for-orchestra }
+    fact:
+      en: "Bartók’s Concerto for Orchestra came from a commission by Serge Koussevitzky and became his most popular work."
+      tr: "Bartók’un Orkestra için Konçerto’su Serge Koussevitzky’nin siparişiyle doğdu ve en sevilen eseri oldu."
+      de: "Bartóks Konzert für Orchester entstand im Auftrag von Serge Koussevitzky und wurde sein beliebtestes Werk."
+    links: [ravel-piano-concerto-g, barber-adagio-for-strings, rodrigo-concierto-de-aranjuez, bartok-concerto-for-orchestra]
+    source: "app: piece files (year:); content/composers.yaml (bartok bio)"
+
+  - id: timelines-q22
+    format: timeline
+    difficulty: friendly
+    prompt:
+      en: "Put these violin works in the order they were written, earliest first."
+      tr: "Bu keman eserlerini yazılış sırasına koy, en eskisi başta."
+      de: "Bring diese Werke für Violine in die Reihenfolge ihrer Entstehung, das früheste zuerst."
+    items:
+      - { en: "Beethoven: Violin Concerto", tr: "Beethoven: Keman Konçertosu", de: "Beethoven: Violinkonzert", year: 1806, piece: beethoven-violin-concerto }
+      - { en: "Lalo: Symphonie espagnole", tr: "Lalo: İspanyol Senfonisi", de: "Lalo: Symphonie espagnole", year: 1874, piece: lalo-symphonie-espagnole }
+      - { en: "Elgar: Violin Concerto", tr: "Elgar: Keman Konçertosu", de: "Elgar: Violinkonzert", year: 1910, piece: elgar-violin-concerto }
+      - { en: "Erkin: Violin Concerto", tr: "Erkin: Keman Konçertosu", de: "Erkin: Violinkonzert", year: 1947, piece: erkin-violin-concerto }
+    fact:
+      en: "Erkin’s Violin Concerto follows the classical European mould but ends with a dance from the Black Sea coast."
+      tr: "Erkin’in Keman Konçertosu klasik Avrupa kalıbını izler ama Karadeniz kıyısından bir dansla biter."
+      de: "Erkins Violinkonzert folgt dem klassischen europäischen Muster, endet aber mit einem Tanz von der Schwarzmeerküste."
+    links: [beethoven-violin-concerto, lalo-symphonie-espagnole, elgar-violin-concerto, erkin-violin-concerto]
+    source: "app: piece files (year:); content/en/pieces/erkin-violin-concerto.md (hook)"
+
+  - id: timelines-q23
+    format: timeline
+    difficulty: medium
+    prompt:
+      en: "Put these sacred works in the order they were written, earliest first."
+      tr: "Bu dinî eserleri yazılış sırasına koy, en eskisi başta."
+      de: "Bring diese geistlichen Werke in die Reihenfolge ihrer Entstehung, das früheste zuerst."
+    items:
+      - { en: "Handel: Dixit Dominus", tr: "Händel: Dixit Dominus", de: "Händel: Dixit Dominus", year: 1707, piece: handel-dixit-dominus }
+      - { en: "Pergolesi: Stabat Mater", tr: "Pergolesi: Stabat Mater", de: "Pergolesi: Stabat Mater", year: 1736, piece: pergolesi-stabat-mater }
+      - { en: "Bach: Mass in B minor", tr: "Bach: Si minör Missa", de: "Bach: Messe h-Moll", year: 1749, piece: bach-mass-in-b-minor }
+      - { en: "Mozart: Requiem", tr: "Mozart: Requiem", de: "Mozart: Requiem", year: 1791, piece: mozart-requiem }
+    fact:
+      en: "Pergolesi wrote his Stabat Mater at the Franciscan monastery at Pozzuoli, where he died aged 26."
+      tr: "Pergolesi Stabat Mater’ı Pozzuoli’deki Fransisken manastırında yazdı ve orada 26 yaşında öldü."
+      de: "Pergolesi schrieb sein Stabat Mater im Franziskanerkloster von Pozzuoli, wo er mit 26 Jahren starb."
+    links: [handel-dixit-dominus, pergolesi-stabat-mater, bach-mass-in-b-minor, mozart-requiem]
+    source: "app: piece files (year:); content/composers.yaml (pergolesi bio)"
+
+  - id: timelines-q24
+    format: timeline
+    difficulty: hard
+    prompt:
+      en: "Put these Romantic works in the order they were written, earliest first."
+      tr: "Bu romantik dönem eserlerini yazılış sırasına koy, en eskisi başta."
+      de: "Bring diese Werke der Romantik in die Reihenfolge ihrer Entstehung, das früheste zuerst."
+    items:
+      - { en: "Wagner: Tristan Prelude", tr: "Wagner: Tristan Prelüdü", de: "Wagner: Tristan-Vorspiel", year: 1859, piece: wagner-tristan-prelude-and-liebestod }
+      - { en: "Bruch: Violin Concerto No. 1", tr: "Bruch: 1. Keman Konçertosu", de: "Bruch: Violinkonzert Nr. 1", year: 1867, piece: bruch-violin-concerto-1 }
+      - { en: "Brahms: A German Requiem", tr: "Brahms: Ein deutsches Requiem", de: "Brahms: Ein deutsches Requiem", year: 1868, piece: brahms-ein-deutsches-requiem }
+      - { en: "Wagner: Siegfried Idyll", tr: "Wagner: Siegfried İdili", de: "Wagner: Siegfried-Idyll", year: 1870, piece: wagner-siegfried-idyll }
+    fact:
+      en: "The Siegfried Idyll was a secret birthday present, first played on a staircase to wake Cosima Wagner on Christmas morning."
+      tr: "Siegfried İdili gizli bir doğum günü armağanıydı; ilk kez Noel sabahı Cosima Wagner’i uyandırmak için bir merdivende çalındı."
+      de: "Das Siegfried-Idyll war ein heimliches Geburtstagsgeschenk und erklang zuerst auf einer Treppe, um Cosima Wagner am Weihnachtsmorgen zu wecken."
+    links: [wagner-tristan-prelude-and-liebestod, bruch-violin-concerto-1, brahms-ein-deutsches-requiem, wagner-siegfried-idyll]
+    source: "app: piece files (year:); content/en/pieces/wagner-siegfried-idyll.md (hook)"
+
+  - id: timelines-q25
+    format: timeline
+    difficulty: friendly
+    prompt:
+      en: "Sort these composers by year of birth, earliest first."
+      tr: "Bu bestecileri doğum yılına göre sırala, en erken doğan başta."
+      de: "Ordne diese Komponisten nach ihrem Geburtsjahr, den frühesten zuerst."
+    items:
+      - { en: "Johann Sebastian Bach", tr: "Johann Sebastian Bach", de: "Johann Sebastian Bach", year: 1685, composer: bach }
+      - { en: "Wolfgang Amadeus Mozart", tr: "Wolfgang Amadeus Mozart", de: "Wolfgang Amadeus Mozart", year: 1756, composer: mozart }
+      - { en: "Ludwig van Beethoven", tr: "Ludwig van Beethoven", de: "Ludwig van Beethoven", year: 1770, composer: beethoven }
+      - { en: "Johannes Brahms", tr: "Johannes Brahms", de: "Johannes Brahms", year: 1833, composer: brahms }
+    fact:
+      en: "Bach and Handel were born in the same year, 1685: Bach in Eisenach, Handel in Halle."
+      tr: "Bach ile Händel aynı yıl, 1685’te doğdu: Bach Eisenach’ta, Händel Halle’de."
+      de: "Bach und Händel wurden im selben Jahr geboren, 1685: Bach in Eisenach, Händel in Halle."
+    links: []
+    source: "app: content/composers.yaml (born/died)"
+
+  - id: timelines-q26
+    format: timeline
+    difficulty: hard
+    prompt:
+      en: "Sort these composers by year of birth, earliest first."
+      tr: "Bu bestecileri doğum yılına göre sırala, en erken doğan başta."
+      de: "Ordne diese Komponisten nach ihrem Geburtsjahr, den frühesten zuerst."
+    items:
+      - { en: "Franz Schubert", tr: "Franz Schubert", de: "Franz Schubert", year: 1797, composer: schubert }
+      - { en: "Felix Mendelssohn", tr: "Felix Mendelssohn", de: "Felix Mendelssohn Bartholdy", year: 1809, composer: mendelssohn }
+      - { en: "Franz Liszt", tr: "Franz Liszt", de: "Franz Liszt", year: 1811, composer: liszt }
+      - { en: "Richard Wagner", tr: "Richard Wagner", de: "Richard Wagner", year: 1813, composer: wagner }
+    fact:
+      en: "Liszt’s daughter Cosima later married Richard Wagner."
+      tr: "Liszt’in kızı Cosima sonradan Richard Wagner’le evlendi."
+      de: "Liszts Tochter Cosima heiratete später Richard Wagner."
+    links: []
+    source: "app: content/composers.yaml (born/died; liszt bio)"
+
+  - id: timelines-q27
+    format: timeline
+    difficulty: medium
+    prompt:
+      en: "Sort these French composers by year of birth, earliest first."
+      tr: "Bu Fransız bestecileri doğum yılına göre sırala, en erken doğan başta."
+      de: "Ordne diese französischen Komponisten nach ihrem Geburtsjahr, den frühesten zuerst."
+    items:
+      - { en: "Hector Berlioz", tr: "Hector Berlioz", de: "Hector Berlioz", year: 1803, composer: berlioz }
+      - { en: "Camille Saint-Saëns", tr: "Camille Saint-Saëns", de: "Camille Saint-Saëns", year: 1835, composer: saint-saens }
+      - { en: "Claude Debussy", tr: "Claude Debussy", de: "Claude Debussy", year: 1862, composer: debussy }
+      - { en: "Maurice Ravel", tr: "Maurice Ravel", de: "Maurice Ravel", year: 1875, composer: ravel }
+    fact:
+      en: "Saint-Saëns died in Algiers in 1921, aged 86: three years after Debussy."
+      tr: "Saint-Saëns 1921’de, 86 yaşında Cezayir’de öldü: Debussy’den üç yıl sonra."
+      de: "Saint-Saëns starb 1921 mit 86 Jahren in Algier, drei Jahre nach Debussy."
+    links: []
+    source: "app: content/composers.yaml (born/died)"
+
+  - id: timelines-q28
+    format: timeline
+    difficulty: medium
+    prompt:
+      en: "Sort these composers by year of birth, earliest first."
+      tr: "Bu bestecileri doğum yılına göre sırala, en erken doğan başta."
+      de: "Ordne diese Komponisten nach ihrem Geburtsjahr, den frühesten zuerst."
+    items:
+      - { en: "Joseph Haydn", tr: "Joseph Haydn", de: "Joseph Haydn", year: 1732, composer: haydn }
+      - { en: "Luigi Boccherini", tr: "Luigi Boccherini", de: "Luigi Boccherini", year: 1743, composer: boccherini }
+      - { en: "Antonio Salieri", tr: "Antonio Salieri", de: "Antonio Salieri", year: 1750, composer: salieri }
+      - { en: "Wolfgang Amadeus Mozart", tr: "Wolfgang Amadeus Mozart", de: "Wolfgang Amadeus Mozart", year: 1756, composer: mozart }
+    fact:
+      en: "Salieri’s pupils included Beethoven, Schubert and the young Liszt, and he taught most of them for nothing."
+      tr: "Salieri’nin öğrencileri arasında Beethoven, Schubert ve genç Liszt vardı; çoğuna parasız ders verdi."
+      de: "Zu Salieris Schülern gehörten Beethoven, Schubert und der junge Liszt; die meisten unterrichtete er umsonst."
+    links: []
+    source: "app: content/composers.yaml (born/died; salieri bio)"
+
+  - id: timelines-q29
+    format: timeline
+    difficulty: medium
+    prompt:
+      en: "Sort these composers by year of birth, earliest first."
+      tr: "Bu bestecileri doğum yılına göre sırala, en erken doğan başta."
+      de: "Ordne diese Komponisten nach ihrem Geburtsjahr, den frühesten zuerst."
+    items:
+      - { en: "Jean Sibelius", tr: "Jean Sibelius", de: "Jean Sibelius", year: 1865, composer: sibelius }
+      - { en: "Sergei Rachmaninoff", tr: "Sergey Rahmaninov", de: "Sergei Rachmaninow", year: 1873, composer: rachmaninoff }
+      - { en: "Igor Stravinsky", tr: "İgor Stravinski", de: "Igor Strawinsky", year: 1882, composer: stravinsky }
+      - { en: "George Gershwin", tr: "George Gershwin", de: "George Gershwin", year: 1898, composer: gershwin }
+    fact:
+      en: "Stravinsky outlived the other three: he died in New York in 1971 and was buried in Venice."
+      tr: "Stravinski diğer üçünden uzun yaşadı: 1971’de New York’ta öldü ve Venedik’te toprağa verildi."
+      de: "Strawinsky überlebte die anderen drei: Er starb 1971 in New York und wurde in Venedig begraben."
+    links: []
+    source: "app: content/composers.yaml (born/died)"
+
+  - id: timelines-q30
+    format: timeline
+    difficulty: medium
+    prompt:
+      en: "Sort these composers by year of birth, earliest first."
+      tr: "Bu bestecileri doğum yılına göre sırala, en erken doğan başta."
+      de: "Ordne diese Komponisten nach ihrem Geburtsjahr, den frühesten zuerst."
+    items:
+      - { en: "Antonín Dvořák", tr: "Antonín Dvořák", de: "Antonín Dvořák", year: 1841, composer: dvorak }
+      - { en: "Béla Bartók", tr: "Béla Bartók", de: "Béla Bartók", year: 1881, composer: bartok }
+      - { en: "Ulvi Cemal Erkin", tr: "Ulvi Cemal Erkin", de: "Ulvi Cemal Erkin", year: 1906, composer: erkin }
+      - { en: "Samuel Barber", tr: "Samuel Barber", de: "Samuel Barber", year: 1910, composer: barber }
+    fact:
+      en: "In November 1936 Erkin travelled with Bartók to collect folk songs around Adana and Osmaniye."
+      tr: "Kasım 1936’da Erkin, Bartók’la birlikte Adana ve Osmaniye çevresinde halk ezgileri derlemeye gitti."
+      de: "Im November 1936 reiste Erkin mit Bartók in die Gegend von Adana und Osmaniye, um Volkslieder zu sammeln."
+    links: []
+    source: "app: content/composers.yaml (born/died; erkin bio)"
+
+  - id: timelines-q31
+    format: timeline
+    difficulty: friendly
+    prompt:
+      en: "Sort these composers by year of death, earliest first."
+      tr: "Bu bestecileri ölüm yılına göre sırala, en erken öleni başta."
+      de: "Ordne diese Komponisten nach ihrem Todesjahr, den frühesten zuerst."
+    items:
+      - { en: "Johann Sebastian Bach", tr: "Johann Sebastian Bach", de: "Johann Sebastian Bach", year: 1750, composer: bach }
+      - { en: "Wolfgang Amadeus Mozart", tr: "Wolfgang Amadeus Mozart", de: "Wolfgang Amadeus Mozart", year: 1791, composer: mozart }
+      - { en: "Frédéric Chopin", tr: "Frédéric Chopin", de: "Frédéric Chopin", year: 1849, composer: chopin }
+      - { en: "Johannes Brahms", tr: "Johannes Brahms", de: "Johannes Brahms", year: 1897, composer: brahms }
+    fact:
+      en: "Brahms died in Vienna in 1897, less than a year after Clara Schumann."
+      tr: "Brahms 1897’de Viyana’da öldü; Clara Schumann’ın ölümünün üzerinden bir yıl bile geçmemişti."
+      de: "Brahms starb 1897 in Wien, weniger als ein Jahr nach Clara Schumann."
+    links: []
+    source: "app: content/composers.yaml (born/died; brahms bio)"
+
+  - id: timelines-q32
+    format: timeline
+    difficulty: hard
+    prompt:
+      en: "Sort these composers by year of death, earliest first."
+      tr: "Bu bestecileri ölüm yılına göre sırala, en erken öleni başta."
+      de: "Ordne diese Komponisten nach ihrem Todesjahr, den frühesten zuerst."
+    items:
+      - { en: "Franz Schubert", tr: "Franz Schubert", de: "Franz Schubert", year: 1828, composer: schubert }
+      - { en: "Felix Mendelssohn", tr: "Felix Mendelssohn", de: "Felix Mendelssohn Bartholdy", year: 1847, composer: mendelssohn }
+      - { en: "Frédéric Chopin", tr: "Frédéric Chopin", de: "Frédéric Chopin", year: 1849, composer: chopin }
+      - { en: "Robert Schumann", tr: "Robert Schumann", de: "Robert Schumann", year: 1856, composer: schumann }
+    fact:
+      en: "Mendelssohn died in November 1847, less than six months after his sister Fanny."
+      tr: "Mendelssohn Kasım 1847’de öldü; ablası Fanny’nin ölümünün üzerinden altı ay bile geçmemişti."
+      de: "Mendelssohn starb im November 1847, keine sechs Monate nach seiner Schwester Fanny."
+    links: []
+    source: "app: content/composers.yaml (born/died; mendelssohn bio)"

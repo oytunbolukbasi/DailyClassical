@@ -1,0 +1,102 @@
+piece: saint-saens-cello-concerto-1
+questions:
+  - id: saint-saens-cello-concerto-1-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "How does Saint-Saëns’s Cello Concerto No. 1 begin?"
+      tr: "Saint-Saëns’ın 1. Viyolonsel Konçertosu nasıl başlıyor?"
+      de: "Wie beginnt das Cellokonzert Nr. 1 von Saint-Saëns?"
+    options:
+      - { en: "One chord, then the cello plunges in", tr: "Tek akor, ardından viyolonsel dalıyor", de: "Ein Akkord, dann stürmt das Cello los" }
+      - { en: A long orchestral introduction, tr: Uzun bir orkestra girişi, de: Eine lange Orchestereinleitung }
+      - { en: A cello cadenza alone, tr: Tek başına bir viyolonsel kadansı, de: Eine Kadenz des Cellos allein }
+      - { en: A slow horn call, tr: Ağır bir korno çağrısı, de: Ein langsamer Hornruf }
+    answer: 0
+    fact:
+      en: "The orchestra is kept light, so the cello is heard clearly in every register; it has been a favourite of cellists ever since."
+      tr: "Orkestra hafif tutuluyor, böylece viyolonsel her registerde açıkça duyuluyor; eser o günden beri viyolonselcilerin gözdesi."
+      de: "Das Orchester bleibt leicht, sodass das Cello in jeder Lage klar zu hören ist; seither ist das Konzert ein Liebling der Cellisten."
+    links: [saint-saens-cello-concerto-1]
+    source: "app: content/en/pieces/saint-saens-cello-concerto-1.md (The big picture); content/research/saint-saens-cello-concerto-1.md §4"
+
+  - id: saint-saens-cello-concerto-1-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "How is Saint-Saëns’s Cello Concerto No. 1, under twenty minutes long, laid out?"
+      tr: "Yirmi dakikadan kısa süren Saint-Saëns’ın 1. Viyolonsel Konçertosu nasıl kurulmuş?"
+      de: "Wie ist das keine zwanzig Minuten lange Cellokonzert Nr. 1 von Saint-Saëns angelegt?"
+    options:
+      - { en: One movement in three sections, tr: Üç kısımlı tek bir bölüm, de: Ein Satz in drei Abschnitten }
+      - { en: Three separate movements, tr: Ayrı ayrı üç bölüm, de: Drei getrennte Sätze }
+      - { en: Four movements, tr: Dört bölüm, de: Vier Sätze }
+      - { en: A theme and variations, tr: Tema ve çeşitlemeler, de: Thema mit Variationen }
+    answer: 0
+    fact:
+      en: "Fast, then a gentle dance, then fast again, all without a pause: a plan that recalls the one-movement works of his friend Liszt."
+      tr: "Hızlı, sonra yumuşak bir dans, sonra yine hızlı, hepsi ara vermeden: bu plan dostu Liszt’in tek bölümlük eserlerini hatırlatıyor."
+      de: "Schnell, dann ein sanfter Tanz, dann wieder schnell, alles ohne Pause: Der Plan erinnert an die einsätzigen Werke seines Freundes Liszt."
+    links: [saint-saens-cello-concerto-1]
+    source: "app: content/en/pieces/saint-saens-cello-concerto-1.md (The big picture; Threads)"
+
+  - id: saint-saens-cello-concerto-1-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the middle section of Saint-Saëns’s Cello Concerto No. 1, muted strings play a delicate, old-fashioned dance. Which dance?"
+      tr: "Saint-Saëns’ın 1. Viyolonsel Konçertosu’nun orta kısmında surdinli yaylılar narin, eski usul bir dans çalıyor. Hangi dans?"
+      de: "Im Mittelteil des Cellokonzerts Nr. 1 von Saint-Saëns spielen gedämpfte Streicher einen zarten, altmodischen Tanz. Welchen?"
+    options:
+      - { en: Minuet, tr: Menuet, de: Menuett }
+      - { en: Waltz, tr: Vals, de: Walzer }
+      - { en: Tarantella, tr: Tarantella, de: Tarantella }
+      - { en: Polonaise, tr: Polonez, de: Polonaise }
+    answer: 0
+    fact:
+      en: "Above the dance the cello sings a long line of its own; at the end the concerto turns from A minor to a bright A major."
+      tr: "Dansın üzerinde viyolonsel kendine ait uzun bir çizgi söylüyor; sonda konçerto La minörden parlak bir La majöre dönüyor."
+      de: "Über dem Tanz singt das Cello eine eigene lange Linie; am Ende wendet sich das Konzert von a-Moll in ein helles A-Dur."
+    links: [saint-saens-cello-concerto-1]
+    source: "app: content/en/pieces/saint-saens-cello-concerto-1.md (Summary; Main ideas)"
+
+  - id: saint-saens-cello-concerto-1-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Saint-Saëns wrote his Cello Concerto No. 1 in 1872 for a French cellist who also built instruments. Who?"
+      tr: "Saint-Saëns 1. Viyolonsel Konçertosu’nu 1872’de, çalgı da yapan Fransız bir viyolonselci için yazdı. Kimdi?"
+      de: "Saint-Saëns schrieb sein Cellokonzert Nr. 1 im Jahr 1872 für einen französischen Cellisten, der auch Instrumente baute. Für wen?"
+    options:
+      - { en: Auguste Tolbecque, tr: Auguste Tolbecque, de: Auguste Tolbecque }
+      - { en: Pablo Casals, tr: Pablo Casals, de: Pablo Casals }
+      - { en: David Popper, tr: David Popper, de: David Popper }
+      - { en: Paul Tortelier, tr: Paul Tortelier, de: Paul Tortelier }
+    answer: 0
+    fact:
+      en: "Tolbecque played the premiere in 1873 at a Paris Conservatoire concert, a sign that the French musical establishment had accepted Saint-Saëns."
+      tr: "Tolbecque prömiyeri 1873’te Paris Konservatuvarı’nın bir konserinde çaldı; bu, Fransız müzik çevrelerinin Saint-Saëns’ı kabul ettiğinin işaretiydi."
+      de: "Tolbecque spielte die Uraufführung 1873 in einem Konzert des Pariser Conservatoire, ein Zeichen, dass das französische Musikleben Saint-Saëns anerkannt hatte."
+    links: [saint-saens-cello-concerto-1]
+    source: "app: content/en/pieces/saint-saens-cello-concerto-1.md (The big picture); content/research/saint-saens-cello-concerto-1.md §4"
+
+  - id: saint-saens-cello-concerto-1-q5
+    format: painting
+    difficulty: medium
+    image: saint-saens-cello-concerto-1
+    prompt:
+      en: "Monet painted this sunrise at Le Havre around November 1872, the month a French composer finished a concerto. Which piece does it go with in DailyClassical?"
+      tr: "Monet bu gün doğumunu Kasım 1872 dolaylarında Le Havre’da, Fransız bir bestecinin bir konçertoyu bitirdiği ay resmetti. Tablo DailyClassical’da hangi esere eşlik ediyor?"
+      de: "Monet malte diesen Sonnenaufgang um November 1872 in Le Havre, im Monat, in dem ein französischer Komponist ein Konzert vollendete. Zu welchem Werk gehört er in DailyClassical?"
+    options:
+      - { en: "Saint-Saëns: Cello Concerto No. 1", tr: "Saint-Saëns: 1. Viyolonsel Konçertosu", de: "Saint-Saëns: Cellokonzert Nr. 1" }
+      - { en: "Ravel: Boléro", tr: "Ravel: Bolero", de: "Ravel: Boléro" }
+      - { en: "Respighi: Pines of Rome", tr: "Respighi: Roma’nın Çamları", de: "Respighi: Pinien von Rom" }
+      - { en: "Rachmaninoff: Symphonic Dances", tr: "Rahmaninov: Senfonik Danslar", de: "Rachmaninow: Sinfonische Tänze" }
+    answer: 0
+    fact:
+      en: "The painting is Impression, Sunrise: a morning sun breaking through the mist, set down quickly and in one sweep, like the concerto."
+      tr: "Tablo İzlenim, Gün Doğumu: sisi delen bir sabah güneşi, tıpkı konçerto gibi hızla ve tek solukta resmedilmiş."
+      de: "Das Bild ist Impression, Sonnenaufgang: eine Morgensonne, die durch den Dunst bricht, rasch und in einem Zug hingesetzt, wie das Konzert."
+    links: [saint-saens-cello-concerto-1]
+    source: "app: content/en/pieces/saint-saens-cello-concerto-1.md (painting, pairing_note)"

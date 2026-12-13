@@ -1,0 +1,97 @@
+piece: mahler-symphony-1
+questions:
+  - id: mahler-symphony-1-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The third movement of Mahler’s First turns a children’s round into a funeral march in the minor. Which round?"
+      tr: "Mahler’in 1. Senfonisi’nin üçüncü bölümü bir çocuk kanonunu minörde bir cenaze marşına çevirir. Hangi kanon?"
+      de: "Der dritte Satz von Mahlers Erster macht aus einem Kinderkanon einen Trauermarsch in Moll. Aus welchem?"
+    options:
+      - { en: "Frère Jacques", tr: "Frère Jacques", de: "Bruder Jakob" }
+      - { en: "London Bridge Is Falling Down", tr: "London Bridge Is Falling Down", de: "London Bridge Is Falling Down" }
+      - { en: "Row, Row, Row Your Boat", tr: "Row, Row, Row Your Boat", de: "Row, Row, Row Your Boat" }
+      - { en: "Twinkle, Twinkle, Little Star", tr: "Twinkle, Twinkle, Little Star", de: "Morgen kommt der Weihnachtsmann" }
+    answer: 0
+    fact:
+      en: "It is first played by a solo double bass, high in its range, where it sounds thin and uneasy: a march both sad and absurd."
+      tr: "Ezgiyi önce solo bir kontrbas, kendi registerinin tizinde çalar; ses ince ve tedirgindir: hem hüzünlü hem saçma bir marş."
+      de: "Zuerst spielt ihn ein Solo-Kontrabass in hoher Lage, wo er dünn und unsicher klingt: ein Marsch, traurig und absurd zugleich."
+    links: [mahler-symphony-1]
+    source: "app: content/en/pieces/mahler-symphony-1.md"
+  - id: mahler-symphony-1-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Out of the hushed opening of Mahler’s First come sounds of nature. Which bird does a clarinet imitate?"
+      tr: "Mahler’in 1. Senfonisi’nin fısıltılı açılışından doğa sesleri yükselir. Klarnet hangi kuşu taklit eder?"
+      de: "Aus dem leisen Beginn von Mahlers Erster steigen Naturlaute auf. Welchen Vogel ahmt eine Klarinette nach?"
+    options:
+      - { en: "Cuckoo", tr: "Guguk kuşu", de: "Den Kuckuck" }
+      - { en: "Nightingale", tr: "Bülbül", de: "Die Nachtigall" }
+      - { en: "Owl", tr: "Baykuş", de: "Die Eule" }
+      - { en: "Lark", tr: "Tarla kuşu", de: "Die Lerche" }
+    answer: 0
+    fact:
+      en: "The symphony opens on one note, A, held by the strings across seven octaves, the highest violins playing ghostly harmonics."
+      tr: "Senfoni, yaylıların yedi oktav boyunca tuttuğu tek bir notayla, La ile açılır; en tiz kemanlar hayalet gibi armonikler çalar."
+      de: "Die Sinfonie beginnt mit einem einzigen Ton, A, den die Streicher über sieben Oktaven halten; die höchsten Violinen spielen geisterhafte Flageoletts."
+    links: [mahler-symphony-1]
+    source: "app: content/en/pieces/mahler-symphony-1.md"
+  - id: mahler-symphony-1-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The cheerful walking tune of the first movement is borrowed. Where does it come from?"
+      tr: "Birinci bölümün neşeli yürüyüş ezgisi ödünç alınmıştır. Nereden gelir?"
+      de: "Die heitere Wandermelodie des ersten Satzes ist entlehnt. Woher stammt sie?"
+    options:
+      - { en: "One of Mahler’s own songs", tr: "Mahler’in kendi şarkılarından biri", de: "Aus einem Lied Mahlers selbst" }
+      - { en: "An Austrian folk dance", tr: "Bir Avusturya halk dansı", de: "Aus einem österreichischen Volkstanz" }
+      - { en: "A Bruckner symphony", tr: "Bir Bruckner senfonisi", de: "Aus einer Bruckner-Sinfonie" }
+      - { en: "A Viennese hymn", tr: "Bir Viyana ilahisi", de: "Aus einem Wiener Kirchenlied" }
+    answer: 0
+    fact:
+      en: "It is the tune of “Ging heut’ Morgen übers Feld”, from his Songs of a Wayfarer; the third movement quotes another song from the cycle."
+      tr: "Bu, “Gezgin Şarkıları” döngüsündeki “Ging heut’ Morgen übers Feld” şarkısının ezgisi; üçüncü bölüm aynı döngüden başka bir şarkıyı alıntılar."
+      de: "Es ist die Melodie von „Ging heut’ Morgen übers Feld“ aus den Liedern eines fahrenden Gesellen; der dritte Satz zitiert ein weiteres Lied daraus."
+    links: [mahler-symphony-1]
+    source: "app: content/en/pieces/mahler-symphony-1.md"
+  - id: mahler-symphony-1-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "For a Hamburg performance in 1893, Mahler gave the symphony a title, after a novel by Jean Paul. Which?"
+      tr: "Mahler 1893’teki bir Hamburg konseri için senfoniye Jean Paul’ün bir romanından bir ad verdi. Hangisi?"
+      de: "Für eine Hamburger Aufführung 1893 gab Mahler der Sinfonie einen Titel nach einem Roman von Jean Paul. Welchen?"
+    options:
+      - { en: "Titan", tr: "Titan", de: "Titan" }
+      - { en: "Wanderer", tr: "Gezgin", de: "Wanderer" }
+      - { en: "Faust", tr: "Faust", de: "Faust" }
+      - { en: "Spring", tr: "İlkbahar", de: "Frühling" }
+    answer: 0
+    fact:
+      en: "He later dropped the title, the programme and an extra movement, Blumine; the four-movement symphony was published in 1899."
+      tr: "Sonradan adı, programı ve fazladan bir bölümü, Blumine’yi çıkardı; dört bölümlü senfoni 1899’da yayımlandı."
+      de: "Später strich er Titel, Programm und einen zusätzlichen Satz, Blumine; die viersätzige Sinfonie erschien 1899."
+    links: [mahler-symphony-1]
+    source: "app: content/en/pieces/mahler-symphony-1.md"
+  - id: mahler-symphony-1-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Mahler’s First was premiered in 1889, presented as a “symphonic poem” in two parts. In which city?"
+      tr: "Mahler’in 1. Senfonisi 1889’da iki bölümlü bir “senfonik şiir” olarak ilk kez seslendirildi. Hangi şehirde?"
+      de: "Mahlers Erste wurde 1889 als „sinfonische Dichtung“ in zwei Teilen uraufgeführt. In welcher Stadt?"
+    options:
+      - { en: "Budapest", tr: "Budapeşte", de: "Budapest" }
+      - { en: "Vienna", tr: "Viyana", de: "Wien" }
+      - { en: "Leipzig", tr: "Leipzig", de: "Leipzig" }
+      - { en: "Prague", tr: "Prag", de: "Prag" }
+    answer: 0
+    fact:
+      en: "It was not well received. Mahler had written most of it in Leipzig, aged 27, where he was second conductor at the opera."
+      tr: "İyi karşılanmadı. Mahler eserin çoğunu 27 yaşında, operada ikinci şef olduğu Leipzig’de yazmıştı."
+      de: "Sie wurde schlecht aufgenommen. Mahler hatte sie größtenteils mit 27 in Leipzig geschrieben, wo er zweiter Kapellmeister an der Oper war."
+    links: [mahler-symphony-1]
+    source: "app: content/en/pieces/mahler-symphony-1.md; content/research/mahler-symphony-1.md"

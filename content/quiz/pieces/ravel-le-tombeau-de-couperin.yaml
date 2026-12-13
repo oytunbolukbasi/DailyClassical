@@ -1,0 +1,100 @@
+piece: ravel-le-tombeau-de-couperin
+questions:
+  - id: ravel-le-tombeau-de-couperin-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Which instrument is the star of Ravel’s orchestral Le tombeau de Couperin, opening it with a stream of quick, rippling notes?"
+      tr: "Ravel’in Couperin’in Mezarı’nın orkestra versiyonunun yıldızı olan ve eseri hızlı, dalgalanan notalardan bir akışla açan çalgı hangisi?"
+      de: "Welches Instrument ist der Star in Ravels Orchesterfassung von Le Tombeau de Couperin und eröffnet sie mit einem Strom perlender Töne?"
+    options:
+      - { en: Oboe, tr: Obua, de: Oboe }
+      - { en: Flute, tr: Flüt, de: Flöte }
+      - { en: Harp, tr: Arp, de: Harfe }
+      - { en: Trumpet, tr: Trompet, de: Trompete }
+    answer: 0
+    fact:
+      en: "The Prélude hardly stops for three minutes and is a famous test for orchestral oboists."
+      tr: "Prélude üç dakika boyunca neredeyse hiç durmuyor; orkestra obuacıları için ünlü bir sınav."
+      de: "Das Prélude hält drei Minuten lang kaum inne und ist eine berühmte Bewährungsprobe für Orchesteroboisten."
+    links: [ravel-le-tombeau-de-couperin]
+    source: "app: content/en/pieces/ravel-le-tombeau-de-couperin.md (The big picture; I. Prélude)"
+
+  - id: ravel-le-tombeau-de-couperin-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Each movement of Ravel’s Le tombeau de Couperin is dedicated to the memory of someone. Of whom?"
+      tr: "Ravel’in Couperin’in Mezarı’nın her bölümü birinin anısına adanmış. Kimlerin?"
+      de: "Jeder Satz von Ravels Le Tombeau de Couperin ist dem Andenken an jemanden gewidmet. An wen?"
+    options:
+      - { en: Friends killed in the war, tr: Savaşta ölen dostlarının, de: An gefallene Freunde }
+      - { en: The kings of France, tr: Fransa krallarının, de: An Frankreichs Könige }
+      - { en: His former teachers, tr: Eski hocalarının, de: An seine früheren Lehrer }
+      - { en: Composers of Couperin’s time, tr: Couperin dönemi bestecilerinin, de: An Komponisten aus Couperins Zeit }
+    answer: 0
+    fact:
+      en: "A tombeau, literally a tomb, was a piece written in memory of someone, a custom of French composers in the 17th century."
+      tr: "Tombeau, sözcük anlamıyla “mezar”, 17. yüzyıl Fransız bestecilerinin birinin anısına yazdığı parçaların adıydı."
+      de: "Ein Tombeau, wörtlich ein Grabmal, war ein Stück zum Gedenken an einen Menschen, ein Brauch französischer Komponisten im 17. Jahrhundert."
+    links: [ravel-le-tombeau-de-couperin]
+    source: "app: content/en/pieces/ravel-le-tombeau-de-couperin.md (The big picture)"
+
+  - id: ravel-le-tombeau-de-couperin-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Ravel orchestrated all six pieces of his piano suite Le tombeau de Couperin."
+      tr: "Efsane mi, gerçek mi? Ravel, Couperin’in Mezarı piyano süitinin altı parçasının hepsini orkestraya uyarladı."
+      de: "Mythos oder Wahrheit? Ravel orchestrierte alle sechs Stücke seiner Klaviersuite Le Tombeau de Couperin."
+    answer: myth
+    verdict:
+      en: "Myth. In 1919 he orchestrated four of the six, leaving out the Fugue and the Toccata."
+      tr: "Efsane. 1919’da altı parçanın dördünü orkestraya uyarladı; Füg’ü ve Toccata’yı dışarıda bıraktı."
+      de: "Mythos. 1919 orchestrierte er vier der sechs Stücke; die Fuge und die Toccata ließ er weg."
+    fact:
+      en: "He wrote the piano suite between 1914 and 1917, the years he served in the war as an army lorry driver."
+      tr: "Piyano süitini 1914–1917 arasında, savaşta ordu kamyonu sürücüsü olarak görev yaptığı yıllarda yazdı."
+      de: "Die Klaviersuite schrieb er zwischen 1914 und 1917, in den Jahren, in denen er im Krieg als Lastwagenfahrer beim Heer diente."
+    links: [ravel-le-tombeau-de-couperin]
+    source: "app: content/en/pieces/ravel-le-tombeau-de-couperin.md (The big picture; Threads)"
+
+  - id: ravel-le-tombeau-de-couperin-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "François Couperin, “the Great”, whose name is in Ravel’s title, was harpsichordist to which king?"
+      tr: "Ravel’in eserinin adında geçen “Büyük” lakaplı François Couperin hangi kralın klavsenistiydi?"
+      de: "François Couperin, „der Große“, dessen Name in Ravels Titel steht, war Cembalist welches Königs?"
+    options:
+      - { en: Louis XIV, tr: XIV. Louis, de: Ludwig XIV. }
+      - { en: Louis XVI, tr: XVI. Louis, de: Ludwig XVI. }
+      - { en: Henri IV, tr: IV. Henri, de: Heinrich IV. }
+      - { en: Napoleon I, tr: I. Napolyon, de: Napoleon I. }
+    answer: 0
+    fact:
+      en: "Ravel said he meant less a tribute to Couperin himself than to French music of that age: its dances, its ornaments, its clarity."
+      tr: "Ravel, eserin Couperin’in kendisinden çok o çağın Fransız müziğine, danslarına, süslemelerine ve berraklığına bir saygı olduğunu söylüyordu."
+      de: "Ravel sagte, er habe weniger Couperin selbst ehren wollen als die französische Musik jener Zeit: ihre Tänze, ihre Verzierungen, ihre Klarheit."
+    links: [ravel-le-tombeau-de-couperin]
+    source: "app: content/en/pieces/ravel-le-tombeau-de-couperin.md (The big picture)"
+
+  - id: ravel-le-tombeau-de-couperin-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Critics found the suite too cheerful for a memorial. Ravel replied: “The dead are sad enough, in their eternal …” what?"
+      tr: "Eleştirmenler süiti bir anma için fazla neşeli buldu. Ravel şöyle cevap verdi: “Ölüler, sonsuz … yeterince hüzünlüler.” Boşluğa ne gelir?"
+      de: "Die Kritik fand die Suite für ein Gedenkwerk zu heiter. Ravel antwortete: „Die Toten sind traurig genug in ihrem ewigen …“ – was?"
+    options:
+      - { en: Silence, tr: Sessizliklerinde, de: Schweigen }
+      - { en: Sleep, tr: Uykularında, de: Schlaf }
+      - { en: Night, tr: Gecelerinde, de: Nacht }
+      - { en: Rest, tr: Huzurlarında, de: Ruhe }
+    answer: 0
+    fact:
+      en: "The last piece remembers two brothers, Ravel’s childhood friends, who were killed by the same shell in November 1914."
+      tr: "Son parça, Ravel’in çocukluk arkadaşı olan ve Kasım 1914’te aynı mermiyle ölen iki kardeşin anısına."
+      de: "Das letzte Stück erinnert an zwei Brüder, Kindheitsfreunde Ravels, die im November 1914 von derselben Granate getötet wurden."
+    links: [ravel-le-tombeau-de-couperin]
+    source: "app: content/en/pieces/ravel-le-tombeau-de-couperin.md (The big picture; IV. Rigaudon)"

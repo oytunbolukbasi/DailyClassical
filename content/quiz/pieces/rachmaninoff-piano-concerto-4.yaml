@@ -1,0 +1,100 @@
+piece: rachmaninoff-piano-concerto-4
+questions:
+  - id: rachmaninoff-piano-concerto-4-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Rachmaninoff dedicated his Fourth Piano Concerto to a friend and fellow Russian exile. Who?"
+      tr: "Rahmaninov 4. Piyano Konçertosu’nu bir dostuna, kendisi gibi sürgündeki bir Rus’a ithaf etti. Kime?"
+      de: "Rachmaninow widmete sein Klavierkonzert Nr. 4 einem Freund, der wie er im Exil lebte. Wem?"
+    options:
+      - { en: Nikolai Medtner, tr: Nikolay Medtner, de: Nikolai Medtner }
+      - { en: Igor Stravinsky, tr: İgor Stravinski, de: Igor Strawinsky }
+      - { en: Alexander Scriabin, tr: Aleksandr Skriyabin, de: Alexander Skrjabin }
+      - { en: Sergei Prokofiev, tr: Sergey Prokofyev, de: Sergei Prokofjew }
+    answer: 0
+    fact:
+      en: "Medtner returned the favour: the next year he dedicated his own Second Piano Concerto to Rachmaninoff."
+      tr: "Medtner de karşılık verdi: ertesi yıl kendi 2. Piyano Konçertosu’nu Rahmaninov’a ithaf etti."
+      de: "Medtner erwiderte die Geste: Im Jahr darauf widmete er sein eigenes 2. Klavierkonzert Rachmaninow."
+    links: [rachmaninoff-piano-concerto-4]
+    source: "app: content/en/pieces/rachmaninoff-piano-concerto-4.md (The big picture; Threads)"
+
+  - id: rachmaninoff-piano-concerto-4-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Rachmaninoff joked that his Fourth Concerto was so long it would have to be performed on several evenings, like which work?"
+      tr: "Rahmaninov şakayla, 4. Konçerto’sunun öyle uzun olduğunu ve birkaç akşama yayılarak çalınması gerekeceğini yazdı. Hangi eser gibi?"
+      de: "Rachmaninow scherzte, sein 4. Konzert sei so lang, dass man es an mehreren Abenden aufführen müsse. Wie welches Werk?"
+    options:
+      - { en: Wagner’s The Ring, tr: Wagner’in Nibelung Yüzüğü, de: Wagners Ring }
+      - { en: Bach’s St Matthew Passion, tr: Bach’ın Aziz Matta Pasyonu, de: Bachs Matthäus-Passion }
+      - { en: Handel’s Messiah, tr: Händel’in Mesih’i, de: Händels Messias }
+      - { en: Beethoven’s Ninth, tr: Beethoven’ın Dokuzuncu’su, de: Beethovens Neunte }
+    answer: 0
+    fact:
+      en: "He wrote this to Nikolai Medtner in September 1926, the year he took off from touring to finish the concerto."
+      tr: "Bunu Eylül 1926’da Nikolay Medtner’e yazdı; konçertoyu bitirmek için turnelere ara verdiği yıldı."
+      de: "Das schrieb er im September 1926 an Nikolai Medtner, in dem Jahr, in dem er die Tourneen ruhen ließ, um das Konzert zu vollenden."
+    links: [rachmaninoff-piano-concerto-4]
+    source: "app: content/en/pieces/rachmaninoff-piano-concerto-4.md (The big picture); content/research/rachmaninoff-piano-concerto-4.md §4 (letter of 8 September 1926)"
+
+  - id: rachmaninoff-piano-concerto-4-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In which city, his new home in exile, did Rachmaninoff write most of his Fourth Piano Concerto?"
+      tr: "Rahmaninov 4. Piyano Konçertosu’nun büyük kısmını sürgündeki yeni yuvası olan hangi şehirde yazdı?"
+      de: "In welcher Stadt, seiner neuen Heimat im Exil, schrieb Rachmaninow den größten Teil seines Klavierkonzerts Nr. 4?"
+    options:
+      - { en: New York, tr: New York, de: New York }
+      - { en: Paris, tr: Paris, de: Paris }
+      - { en: Berlin, tr: Berlin, de: Berlin }
+      - { en: London, tr: Londra, de: London }
+    answer: 0
+    fact:
+      en: "Rachmaninoff loved American jazz bands and pianists, and many listeners hear their influence here, especially in the slow movement."
+      tr: "Rahmaninov Amerikan caz orkestralarını ve piyanistlerini çok severdi; pek çok dinleyici onların etkisini burada, özellikle ağır bölümde duyar."
+      de: "Rachmaninow liebte amerikanische Jazzbands und das Jazzklavier; viele hören deren Einfluss hier, besonders im langsamen Satz."
+    links: [rachmaninoff-piano-concerto-4]
+    source: "app: content/en/pieces/rachmaninoff-piano-concerto-4.md (The big picture; Threads)"
+
+  - id: rachmaninoff-piano-concerto-4-q4
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? The premiere of Rachmaninoff’s Fourth Piano Concerto in Philadelphia in 1927 was a triumph with the critics."
+      tr: "Efsane mi, gerçek mi? Rahmaninov’un 4. Piyano Konçertosu 1927’de Philadelphia’daki prömiyerinde eleştirmenlerden övgü topladı."
+      de: "Mythos oder Wahrheit? Die Uraufführung von Rachmaninows Klavierkonzert Nr. 4 in Philadelphia 1927 war ein Triumph bei der Kritik."
+    answer: myth
+    verdict:
+      en: "Myth. The critics were scathing, and Rachmaninoff went on to cut and revise the concerto."
+      tr: "Efsane. Eleştirmenler eseri yerden yere vurdu; Rahmaninov da konçertoyu kısaltıp yeniden elden geçirdi."
+      de: "Mythos. Die Kritik war vernichtend, und Rachmaninow kürzte und überarbeitete das Konzert."
+    fact:
+      en: "He cut it from 1,016 bars to 902 in 1928 and to 824 in 1941; the uncut original was published only in 2000."
+      tr: "Eseri 1928’de 1.016 ölçüden 902’ye, 1941’de 824’e indirdi; kesintisiz özgün hâli ancak 2000’de yayımlandı."
+      de: "Er kürzte es 1928 von 1.016 auf 902 Takte und 1941 auf 824; die ungekürzte Urfassung erschien erst 2000."
+    links: [rachmaninoff-piano-concerto-4]
+    source: "app: content/en/pieces/rachmaninoff-piano-concerto-4.md (The big picture; Threads); content/research/rachmaninoff-piano-concerto-4.md §4"
+
+  - id: rachmaninoff-piano-concerto-4-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "In the finale of the Fourth Concerto, a quiet episode in D-flat major brings a simple, gentle tune. Which instrument plays it?"
+      tr: "4. Konçerto’nun finalinde Re bemol majörde sakin bir bölüm, sade ve yumuşak bir ezgi getiriyor. Bu ezgiyi hangi çalgı çalıyor?"
+      de: "Im Finale des 4. Konzerts bringt eine ruhige Episode in Des-Dur eine schlichte, sanfte Melodie. Welches Instrument spielt sie?"
+    options:
+      - { en: Horn, tr: Korno, de: Horn }
+      - { en: Oboe, tr: Obua, de: Oboe }
+      - { en: Trumpet, tr: Trompet, de: Trompete }
+      - { en: Cello, tr: Viyolonsel, de: Violoncello }
+    answer: 0
+    fact:
+      en: "The slow movement’s close reuses music from a piano étude Rachmaninoff wrote in 1911 and never published."
+      tr: "Ağır bölümün kapanışı, Rahmaninov’un 1911’de yazıp hiç yayımlamadığı bir piyano etüdünün müziğini yeniden kullanıyor."
+      de: "Der Schluss des langsamen Satzes greift Musik aus einer Klavieretüde auf, die Rachmaninow 1911 schrieb und nie veröffentlichte."
+    links: [rachmaninoff-piano-concerto-4]
+    source: "app: content/en/pieces/rachmaninoff-piano-concerto-4.md (III. Allegro vivace; II. Largo); content/research/rachmaninoff-piano-concerto-4.md §4"

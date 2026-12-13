@@ -1,0 +1,156 @@
+# Generated from content/drafts/seruven/vivaldi.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: vivaldi
+moments:
+- id: vivaldi-b
+  letter: B
+  free: false
+  year: 1737
+  title:
+    en: "“By my own choice”"
+    tr: "“Kendi isteğimle”"
+    de: "„Aus eigenem Entschluss“"
+  place:
+    en: Venice · 16 November 1737
+    tr: Venedik · 16 Kasım 1737
+    de: Venedig · 16. November 1737
+  hook_image: vivaldi-B
+  cards:
+  - kind: hook
+    text:
+      en: The Pope’s envoy summons Vivaldi and forbids him to come to Ferrara. That same day he writes one of the few letters in which he speaks about himself.
+      tr: Papa’nın elçisi Vivaldi’yi çağırtıp Ferrara’ya gelmesini yasaklıyor. Vivaldi aynı gün, kendinden söz ettiği ender mektuplarından birini yazıyor.
+      de: Der päpstliche Nuntius bestellt Vivaldi zu sich und verbietet ihm, nach Ferrara zu kommen. Am selben Tag schreibt Vivaldi einen der wenigen Briefe, in denen er von sich selbst spricht.
+    status: D
+  - kind: text
+    text:
+      en: Vivaldi, fifty-nine, was preparing an opera season in Ferrara, a city then ruled by the Pope, with the help of a local patron, Marquis Guido Bentivoglio. He had signed contracts worth six thousand ducats and already paid out over a hundred gold zecchini.
+      tr: Elli dokuz yaşındaki Vivaldi, o sırada Papa’nın yönetimindeki Ferrara’da, yerel hamisi Markiz Guido Bentivoglio’nun desteğiyle bir opera sezonu hazırlıyordu. Altı bin dukalık sözleşmeler imzalamış, şimdiden cebinden yüzü aşkın altın zecchino çıkmıştı.
+      de: Der neunundfünfzigjährige Vivaldi bereitete in Ferrara, das damals dem Papst unterstand, mit Hilfe des Marchese Guido Bentivoglio eine Opernsaison vor. Er hatte Verträge über sechstausend Dukaten unterschrieben und schon mehr als hundert Zechinen ausgegeben.
+    status: D
+  - kind: text
+    text:
+      en: 'The order came in the name of Ferrara’s archbishop, Cardinal Tommaso Ruffo, and gave two reasons: Vivaldi was a priest who did not say Mass, and he was friends with the singer Anna Girò, his leading lady, who travelled with him together with her sister.'
+      tr: 'Yasak, Ferrara Başpiskoposu Kardinal Tommaso Ruffo adına verilmişti ve iki gerekçesi vardı: Vivaldi ayin yönetmeyen bir rahipti ve başrol şarkıcısı Anna Girò’yla dosttu; Girò, kız kardeşiyle birlikte onunla yolculuk ediyordu.'
+      de: 'Das Verbot erging im Namen des Erzbischofs von Ferrara, Kardinal Tommaso Ruffo, und nannte zwei Gründe: Vivaldi sei ein Priester, der keine Messe lese, und er sei mit der Sängerin Anna Girò befreundet, seiner Primadonna, die mit ihrer Schwester an seiner Seite reiste.'
+    status: D
+  - kind: quote
+    text:
+      en: "“For twenty-five years I have not said Mass, and I never will again, not because of any ban or order … but by my own choice.”"
+      tr: "“Yirmi beş yıldır ayin yönetmiyorum ve bir daha asla yönetmeyeceğim; bir yasak ya da emir yüzünden değil … kendi tercihimle.”"
+      de: "„Seit fünfundzwanzig Jahren lese ich keine Messe mehr und werde sie nie wieder lesen, nicht wegen eines Verbots oder Befehls … sondern aus eigenem Entschluss.“"
+    original: "“Sono 25 anni che io non dico messa né mai più la dirò, non per divieto ò comando […] mà per mia elezione”"
+    attribution:
+      en: Vivaldi to Marquis Guido Bentivoglio, Venice, 16 November 1737
+      tr: Vivaldi’den Markiz Guido Bentivoglio’ya, Venedik, 16 Kasım 1737
+      de: Vivaldi an Marchese Guido Bentivoglio, Venedig, 16. November 1737
+    status: D
+  - kind: text
+    text:
+      en: The reason, he wrote, was an illness he had had since birth, a “tightness of the chest”. As a new priest he had three times left the altar before Mass was over. He rarely went out, and never on foot.
+      tr: 'Nedeni, diye yazdı, doğuştan çektiği bir hastalıktı: bir “göğüs darlığı”. Rahip olduğu ilk yıl üç kez ayini bitiremeden sunaktan ayrılmıştı. Evden pek çıkmıyordu, yürüyerek ise asla.'
+      de: Der Grund, schrieb er, sei ein Leiden, das er seit seiner Geburt habe, eine „Enge der Brust“. Als junger Priester habe er dreimal den Altar verlassen, bevor die Messe zu Ende war. Er gehe kaum aus, und nie zu Fuß.
+    status: P
+  - kind: text
+    text:
+      en: As for the Girò sisters, he protested, they had travelled with him to many cities of Europe for fourteen years, everyone admired their honesty, and they went to their devotions every week. He himself had been master at the Pietà for thirty years, “without scandal”.
+      tr: 'Girò kardeşlere gelince, diye itiraz etti: On dört yıldır onunla Avrupa’nın pek çok şehrine gitmişlerdi, herkes onların namusuna hayrandı ve her hafta ibadetlerini aksatmıyorlardı. Kendisi de otuz yıldır Pietà’nın hocasıydı, “skandalsız”.'
+      de: Die Schwestern Girò, beteuerte er, reisten seit vierzehn Jahren mit ihm durch viele Städte Europas; alle bewunderten ihre Ehrbarkeit, und jede Woche verrichteten sie ihre Andacht. Er selbst sei seit dreißig Jahren Maestro an der Pietà, „ohne Skandale“.
+    status: D
+  - kind: text
+    text:
+      en: Kept out of the city, he went on working for Ferrara from Venice. In 1739 the theatre there turned down his *Farnace*, which he had revised for it, with instructions in the score for singers he could not rehearse himself.
+      tr: Şehre giremeyen Vivaldi, Ferrara için Venedik’ten çalışmayı sürdürdü. 1739’da oradaki tiyatro, onun Ferrara için elden geçirdiği *Farnace*’ı geri çevirdi. Partisyonda, kendisinin prova yaptıramayacağı şarkıcılar için yönergeler vardı.
+      de: Da er die Stadt nicht betreten durfte, arbeitete er von Venedig aus weiter für Ferrara. 1739 lehnte das dortige Theater seinen *Farnace* ab, den er eigens für Ferrara überarbeitet hatte, mit Anweisungen in der Partitur für Sängerinnen und Sänger, die er nicht selbst proben konnte.
+    status: P
+  - kind: text
+    text:
+      en: The score survived, though only two of its three acts have been found. On 30 December 2021, almost three centuries late, Ferrara’s municipal theatre staged the opera at last.
+      tr: Partisyon günümüze ulaştı, ancak üç perdesinden yalnızca ikisi bulunabildi. 30 Aralık 2021’de, neredeyse üç yüzyıl gecikmeyle, Ferrara’nın belediye tiyatrosu operayı sonunda sahneledi.
+      de: Die Partitur blieb erhalten, doch nur zwei ihrer drei Akte sind gefunden worden. Am 30. Dezember 2021, fast drei Jahrhunderte zu spät, brachte das Stadttheater von Ferrara die Oper endlich auf die Bühne.
+    status: D
+  - kind: listen
+    piece: vivaldi-four-seasons-winter
+    text:
+      en: For *Farnace* Vivaldi had turned the shivering opening of *Winter* into an aria of icy fear, “Gelido in ogni vena”. Hear where it came from.
+      tr: Vivaldi, *Kış*’ın titreyen girişini *Farnace* için buz gibi bir korkunun aryasına, “Gelido in ogni vena”ya dönüştürmüştü. Kaynağını dinleyin.
+      de: Für *Farnace* hatte Vivaldi den frierenden Beginn des *Winters* in eine Arie eisiger Angst verwandelt, „Gelido in ogni vena“. Hören Sie, woher sie stammt.
+    status: D
+  - kind: sources
+    items:
+    - Vivaldi to Guido Bentivoglio, 16 November 1737, first printed by Federigo Stefani (1871)
+    - Giuseppe Gullo, “Antonio Vivaldi’s Chronic Illness”, *Studi vivaldiani* 22 (2022)
+    - Michael Talbot, *Vivaldi* (1978
+    - 1993)
+- id: vivaldi-a
+  letter: A
+  free: true
+  year: 1740
+  title:
+    en: The emperor who died too soon
+    tr: Çok erken ölen imparator
+    de: Der Kaiser, der zu früh starb
+  place:
+    en: Vienna · 1740
+    tr: Viyana · 1740
+    de: Wien · 1740
+  hook_image: vivaldi-A
+  cards:
+  - kind: hook
+    text:
+      en: A Venetian priest of sixty-two arrives in the imperial city with his music. He is counting on an emperor who once admired him.
+      tr: Altmış iki yaşında Venedikli bir rahip, notalarıyla imparatorluk başkentine geliyor. Bir zamanlar kendisine hayran olan bir imparatora güveniyor.
+      de: Ein zweiundsechzigjähriger venezianischer Priester kommt mit seinen Noten in die Kaiserstadt. Er setzt auf einen Kaiser, der ihn einst bewundert hat.
+    status: P
+  - kind: text
+    text:
+      en: Twelve years earlier, in September 1728, Vivaldi had met Emperor Charles VI near Trieste, where the emperor had come to see a new harbour being built. Charles made him a knight, gave him gifts and, it seems, invited him to Vienna.
+      tr: On iki yıl önce, Eylül 1728’de Vivaldi, İmparator VI. Karl’la Trieste yakınlarında karşılaşmıştı. İmparator oraya yapımı süren yeni limanı görmeye gelmişti. Karl, Vivaldi’ye şövalyelik unvanı verdi, hediyeler sundu ve anlaşılan onu Viyana’ya davet etti.
+      de: Zwölf Jahre zuvor, im September 1728, war Vivaldi Kaiser Karl VI. bei Triest begegnet; der Kaiser besichtigte dort den Bau eines neuen Hafens. Karl schlug ihn zum Ritter, beschenkte ihn und lud ihn offenbar nach Wien ein.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Johann_Gottfried_Auerbach_-_Kaiser_Karl_VI._-_11234_-_Österreichische_Galerie_Belvedere.jpg
+      credit: Johann Gottfried Auerbach, Kaiser Karl VI., oil, c. 1730, Österreichische Galerie Belvedere, inv. 11234 (CC BY-SA 4.0)
+      license_url: https://creativecommons.org/licenses/by-sa/4.0/
+  - kind: text
+    text:
+      en: 'The Venetian writer Abbé Antonio Conti passed on the gossip in a letter: the emperor had talked music with Vivaldi at length, and was said to have spoken more to him in two weeks than to his ministers in two years.'
+      tr: Venedikli yazar Abbé Antonio Conti, dolaşan sözleri bir mektubunda aktardı. Yazdığına göre imparator Vivaldi’yle uzun uzun müzik konuşmuştu; söylentiye bakılırsa iki haftada onunla, bakanlarıyla iki yılda konuştuğundan daha çok konuşmuştu.
+      de: Der venezianische Gelehrte Abbé Antonio Conti gab das Gerede in einem Brief weiter. Der Kaiser habe lange mit Vivaldi über Musik gesprochen; man erzähle, er habe in zwei Wochen mehr mit ihm geredet als mit seinen Ministern in zwei Jahren.
+    status: P
+  - kind: text
+    text:
+      en: By 1740 Venice had grown tired of his operas. In April the governors of the Pietà, the home for abandoned girls where he had taught for decades, noted that he was about to leave the city. They bought twenty of his concertos.
+      tr: 1740’a gelindiğinde Venedik onun operalarından bıkmıştı. Nisan ayında, onlarca yıl ders verdiği terk edilmiş kız çocukları yurdu Pietà’nın yöneticileri, Vivaldi’nin şehirden ayrılmak üzere olduğunu kayda geçirdi. Ondan yirmi konçerto satın aldılar.
+      de: Um 1740 war Venedig seiner Opern überdrüssig. Im April hielten die Vorsteher der Pietà, des Heims für ausgesetzte Mädchen, an dem er jahrzehntelang unterrichtet hatte, fest, dass er die Stadt bald verlassen werde. Sie kauften ihm zwanzig Konzerte ab.
+    status: D
+  - kind: text
+    text:
+      en: On 20 October 1740 Charles VI died, and the patron Vivaldi had come for was gone. Vivaldi himself died the next summer, in the night of 27 to 28 July 1741, in rented rooms near the Kärntnertor theatre. He was sixty-three.
+      tr: 20 Ekim 1740’ta VI. Karl öldü; Vivaldi’nin uğruna yola çıktığı hami artık yoktu. Vivaldi de ertesi yaz, 27’yi 28 Temmuz 1741’e bağlayan gece, Kärntnertor tiyatrosunun yakınında kiraladığı odalarda öldü. Altmış üç yaşındaydı.
+      de: Am 20. Oktober 1740 starb Karl VI., und der Gönner, um dessentwillen Vivaldi gekommen war, lebte nicht mehr. Vivaldi selbst starb im folgenden Sommer, in der Nacht vom 27. auf den 28. Juli 1741, in gemieteten Zimmern nahe dem Kärntnertortheater. Er war dreiundsechzig.
+    status: D
+  - kind: text
+    text:
+      en: 'He was buried the same day in the hospital cemetery beside the Karlskirche: a simple funeral, with the smallest peal of bells and no music, but not a pauper’s. A cherished story has the boy Haydn singing there; the records rule it out.'
+      tr: 'Aynı gün Karlskirche’nin yanındaki hastane mezarlığına gömüldü: Sade bir cenaze, en küçük çan takımı çalındı, müzik yapılmadı; yine de bir yoksul gömüsü değildi. Sevilen bir hikâyeye göre küçük Haydn cenazede şarkı söylemişti; kayıtlar buna izin vermiyor.'
+      de: 'Er wurde noch am selben Tag auf dem Spitaler Gottesacker neben der Karlskirche beigesetzt: ein schlichtes Begräbnis mit dem kleinsten Geläut und ohne Musik, aber kein Armenbegräbnis. Eine beliebte Geschichte lässt den jungen Haydn dabei singen; die Akten schließen das aus.'
+    status: L
+  - kind: text
+    text:
+      en: Almost two centuries of near silence followed. In 1926 a Salesian college in Piedmont asked the Turin library to value some old volumes. They were full of Vivaldi’s manuscripts. Two businessmen bought them for the library, in memory of their young sons.
+      tr: Ardından yaklaşık iki yüzyıllık bir sessizlik geldi. 1926’da Piemonte’deki bir Salezyen okulu, Torino kütüphanesinden birkaç eski cildin değerini biçmesini istedi. Ciltler Vivaldi’nin el yazması notalarıyla doluydu. İki iş insanı, küçük yaşta kaybettikleri oğullarının anısına bu notaları kütüphane için satın aldı.
+      de: Fast zwei Jahrhunderte lang wurde es still um ihn. 1926 bat ein Salesianerkolleg im Piemont die Turiner Bibliothek, einige alte Bände zu schätzen. Sie waren voller Handschriften Vivaldis. Zwei Turiner Geschäftsleute kauften sie für die Bibliothek, zum Andenken an ihre früh verstorbenen Söhne.
+    status: D
+  - kind: listen
+    piece: vivaldi-four-seasons-winter
+    text:
+      en: His fame today rests above all on four concertos published in 1725. In the last, a violin shivers in the wind, warms itself by the fire and slips on the ice.
+      tr: Bugünkü ünü her şeyden önce 1725’te yayımladığı dört konçertoya dayanıyor. Bunların sonuncusunda bir keman rüzgârda titriyor, ateşin başında ısınıyor ve buzda kayıyor.
+      de: Sein heutiger Ruhm beruht vor allem auf vier Konzerten, die er 1725 veröffentlichte. Im letzten zittert eine Violine im Wind, wärmt sich am Feuer und rutscht auf dem Eis aus.
+    status: D
+  - kind: sources
+    items:
+    - Michael Talbot, “Antonio Vivaldi”, *Grove Music Online*
+    - 'Walter Kolneder, *Antonio Vivaldi: Documents of His Life and Works* (1982)'
+    - Biblioteca Nazionale Universitaria di Torino, Foà and Giordano collections

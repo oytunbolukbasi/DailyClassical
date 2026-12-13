@@ -1,0 +1,100 @@
+piece: mozart-piano-concerto-20
+questions:
+  - id: mozart-piano-concerto-20-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Which younger composer admired Mozart’s D minor Piano Concerto, kept it in his repertoire and wrote the cadenzas most often played today?"
+      tr: "Hangi genç besteci Mozart’ın Re minör Piyano Konçertosu’na hayrandı, onu repertuvarında tuttu ve bugün en sık çalınan kadansları yazdı?"
+      de: "Welcher jüngere Komponist bewunderte Mozarts d-Moll-Klavierkonzert, behielt es im Repertoire und schrieb die heute meistgespielten Kadenzen?"
+    options:
+      - { en: Ludwig van Beethoven, tr: Ludwig van Beethoven, de: Ludwig van Beethoven }
+      - { en: Franz Schubert, tr: Franz Schubert, de: Franz Schubert }
+      - { en: Frédéric Chopin, tr: Frédéric Chopin, de: Frédéric Chopin }
+      - { en: Felix Mendelssohn, tr: Felix Mendelssohn, de: Felix Mendelssohn Bartholdy }
+    answer: 0
+    fact:
+      en: "Mozart’s own cadenzas are lost; Brahms and Clara Schumann wrote cadenzas for it too."
+      tr: "Mozart’ın kendi kadansları kayıp; Brahms ve Clara Schumann da bu konçerto için kadans yazdı."
+      de: "Mozarts eigene Kadenzen sind verloren; auch Brahms und Clara Schumann schrieben Kadenzen dazu."
+    links: [mozart-piano-concerto-20]
+    source: "app: content/en/pieces/mozart-piano-concerto-20.md (The big picture)"
+
+  - id: mozart-piano-concerto-20-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "How does Mozart’s Piano Concerto No. 20 begin?"
+      tr: "Mozart’ın 20. Piyano Konçertosu nasıl başlar?"
+      de: "Wie beginnt Mozarts Klavierkonzert Nr. 20?"
+    options:
+      - { en: "With a quiet, uneasy murmur", tr: "Sessiz, tedirgin bir mırıltıyla", de: "Mit einem leisen, unruhigen Murmeln" }
+      - { en: With a loud trumpet fanfare, tr: Gür bir trompet fanfarıyla, de: Mit einer lauten Trompetenfanfare }
+      - { en: With the piano alone, tr: Tek başına piyanoyla, de: Mit dem Klavier allein }
+      - { en: With a slow woodwind hymn, tr: Yavaş bir tahta üflemeli ilahisiyle, de: Mit einem langsamen Bläserchoral }
+    answer: 0
+    fact:
+      en: "When the piano finally enters, it does not repeat the orchestra’s music but brings a lonely theme of its own."
+      tr: "Piyano sonunda girdiğinde orkestranın müziğini tekrarlamaz; kendine ait yalnız bir tema getirir."
+      de: "Als das Klavier endlich einsetzt, wiederholt es nicht die Musik des Orchesters, sondern bringt ein eigenes, einsames Thema."
+    links: [mozart-piano-concerto-20]
+    source: "app: content/en/pieces/mozart-piano-concerto-20.md (I. Allegro)"
+
+  - id: mozart-piano-concerto-20-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Mozart had plenty of time to rehearse the D minor concerto before its premiere."
+      tr: "Efsane mi, gerçek mi? Mozart, Re minör konçertoyu ilk seslendirmeden önce prova etmek için bol vakit buldu."
+      de: "Mythos oder Wahrheit? Mozart hatte vor der Uraufführung des d-Moll-Konzerts reichlich Zeit zum Proben."
+    answer: myth
+    verdict:
+      en: "Myth. His father wrote that the copyist was still at work on the parts, and there was no time to play the rondo through."
+      tr: "Efsane. Babası, kopistin partiler üzerinde hâlâ çalıştığını ve rondoyu bir kez baştan sona çalmaya vakit kalmadığını yazdı."
+      de: "Mythos. Sein Vater schrieb, der Kopist sei noch mit den Stimmen beschäftigt gewesen, und für das Rondo blieb keine Zeit zum Durchspielen."
+    fact:
+      en: "Mozart played it for the first time on 11 February 1785, in the concert hall of the Mehlgrube on Vienna’s Neuer Markt."
+      tr: "Mozart eseri ilk kez 11 Şubat 1785’te, Viyana’da Neuer Markt’taki Mehlgrube binasının konser salonunda çaldı."
+      de: "Zum ersten Mal spielte Mozart es am 11. Februar 1785 im Konzertsaal der Mehlgrube am Wiener Neuen Markt."
+    links: [mozart-piano-concerto-20]
+    source: "app: content/en/pieces/mozart-piano-concerto-20.md (The big picture)"
+
+  - id: mozart-piano-concerto-20-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "No. 20 is one of only two Mozart piano concertos in a minor key. Which is the other?"
+      tr: "20. Konçerto, Mozart’ın minör tondaki yalnızca iki piyano konçertosundan biri. Öteki hangisi?"
+      de: "Die Nr. 20 ist eines von nur zwei Klavierkonzerten Mozarts in Moll. Welches ist das andere?"
+    options:
+      - { piece: mozart-piano-concerto-24, en: No. 24 in C minor, tr: Do minör 24. Konçerto, de: Nr. 24 c-Moll }
+      - { piece: mozart-piano-concerto-21, en: No. 21 in C major, tr: Do majör 21. Konçerto, de: Nr. 21 C-Dur }
+      - { piece: mozart-piano-concerto-23, en: No. 23 in A major, tr: La majör 23. Konçerto, de: Nr. 23 A-Dur }
+      - { en: No. 27 in B-flat major, tr: Si bemol majör 27. Konçerto, de: Nr. 27 B-Dur }
+    answer: 0
+    fact:
+      en: "Some of Mozart’s darkest music is in D minor: the Queen of the Night’s vengeance aria, parts of Don Giovanni, the Requiem."
+      tr: "Mozart’ın en karanlık müziklerinden bazıları Re minördedir: Gece Kraliçesi’nin intikam aryası, Don Giovanni’nin bazı bölümleri, Requiem."
+      de: "Manches von Mozarts dunkelster Musik steht in d-Moll: die Rachearie der Königin der Nacht, Teile des Don Giovanni, das Requiem."
+    links: [mozart-piano-concerto-20, mozart-piano-concerto-24]
+    source: "app: content/en/pieces/mozart-piano-concerto-20.md (The big picture)"
+
+  - id: mozart-piano-concerto-20-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "After a fierce chase in D minor, how does the finale of Mozart’s Piano Concerto No. 20 end?"
+      tr: "Re minörde sert bir kovalamacadan sonra, Mozart’ın 20. Piyano Konçertosu’nun finali nasıl biter?"
+      de: "Wie endet das Finale von Mozarts Klavierkonzert Nr. 20 nach einer heftigen Jagd in d-Moll?"
+    options:
+      - { en: It turns to bright D major, tr: Parlak Re majöre döner, de: Es wendet sich nach hellem D-Dur }
+      - { en: It fades out softly in D minor, tr: Re minörde yavaşça söner, de: Es verklingt leise in d-Moll }
+      - { en: It crashes to a halt in D minor, tr: Re minörde bir gürlemeyle durur, de: Es bricht in d-Moll krachend ab }
+      - { en: It slows into a funeral march, tr: Yavaşlayıp cenaze marşına döner, de: Es mündet in einen Trauermarsch }
+    answer: 0
+    fact:
+      en: "DailyClassical pairs the concerto with Henry Fuseli’s The Nightmare, painted in 1781, the year Mozart settled in Vienna."
+      tr: "DailyClassical konçertoyu, Mozart’ın Viyana’ya yerleştiği 1781’de yapılmış Henry Fuseli tablosu Kâbus ile eşleştiriyor."
+      de: "DailyClassical verbindet das Konzert mit Henry Fuselis Der Nachtmahr, gemalt 1781, im Jahr, in dem sich Mozart in Wien niederließ."
+    links: [mozart-piano-concerto-20]
+    source: "app: content/en/pieces/mozart-piano-concerto-20.md (III; Threads; painting)"

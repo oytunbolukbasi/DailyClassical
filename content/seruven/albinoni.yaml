@@ -1,0 +1,72 @@
+# Generated from content/drafts/seruven/albinoni.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: albinoni
+moments:
+- id: albinoni-a
+  letter: A
+  free: true
+  year: 1694
+  title:
+    en: The gentleman amateur
+    tr: Beyefendi amatör
+    de: Der vornehme Liebhaber
+  place:
+    en: Venice · 1694
+    tr: Venedik · 1694
+    de: Venedig · 1694
+  hook_image: albinoni-A
+  cards:
+  - kind: hook
+    text:
+      en: A merchant’s son of twenty-two sees his first opera on stage and his first music in print. He signs himself an amateur.
+      tr: Yirmi iki yaşında bir tüccar oğlu, ilk operasını sahnede, ilk eserlerini basılmış olarak görüyor. Kendini “amatör” diye imzalıyor.
+      de: Ein zweiundzwanzigjähriger Kaufmannssohn erlebt seine erste Oper auf der Bühne und seine ersten Noten im Druck. Er unterschreibt als Liebhaber.
+    status: D
+  - kind: text
+    text:
+      en: Tomaso Albinoni was the eldest son of Antonio, a rich Venetian paper merchant who also held the right to make playing cards. As the eldest, he was meant to take over the shops. He studied the violin and singing on the side.
+      tr: Tomaso Albinoni, zengin bir Venedikli kâğıt tüccarı olan ve oyun kâğıdı üretme hakkını da elinde tutan Antonio’nun en büyük oğluydu. En büyük oğul olarak dükkânları onun devralması bekleniyordu. Bir yandan da keman ve şan çalıştı.
+      de: Tomaso Albinoni war der älteste Sohn Antonios, eines reichen venezianischen Papierhändlers, der auch das Recht besaß, Spielkarten herzustellen. Als Ältester sollte er die Läden übernehmen. Nebenher lernte er Violine und Gesang.
+    status: P
+  - kind: text
+    text:
+      en: 'On his title pages he called himself “dilettante veneto”, a Venetian amateur: a gentleman who made music without living from it. In his day the word had no hint of the second-rate. His first sonatas were dedicated to Cardinal Pietro Ottoboni.'
+      tr: 'Basılı eserlerinin kapağında kendini “dilettante veneto”, yani Venedikli bir amatör diye tanıtıyordu: Müzikle uğraşan ama geçimini müzikten sağlamayan bir beyefendi. O dönemde bu sözcükte hiçbir küçümseme yoktu. İlk sonatlarını Kardinal Pietro Ottoboni’ye ithaf etti.'
+      de: 'Auf seinen Titelblättern nannte er sich „dilettante veneto“, ein venezianischer Liebhaber: ein Herr, der Musik machte, ohne davon zu leben. Damals hatte das Wort nichts Zweitklassiges. Seine ersten Sonaten widmete er Kardinal Pietro Ottoboni.'
+    status: D
+  - kind: text
+    text:
+      en: Opera was his great love. In 1705 he married Margherita Rimondi, a soprano, and they had six children. When his father died in 1709, he left the business to his younger brothers and lived from music alone.
+      tr: En büyük tutkusu operaydı. 1705’te soprano Margherita Rimondi’yle evlendi; altı çocukları oldu. Babası 1709’da ölünce işi küçük kardeşlerine bıraktı ve yalnızca müzikten geçinmeye başladı.
+      de: Seine große Liebe galt der Oper. 1705 heiratete er die Sopranistin Margherita Rimondi; das Paar bekam sechs Kinder. Als sein Vater 1709 starb, überließ er das Geschäft den jüngeren Brüdern und lebte fortan allein von der Musik.
+    status: P
+  - kind: text
+    text:
+      en: His concertos travelled further than he did. Around 1715 the Amsterdam publisher Estienne Roger printed his Op. 7, with some of the first oboe concertos ever published. In Germany, Johann Sebastian Bach wrote keyboard fugues on his themes.
+      tr: Konçertoları ondan çok daha uzaklara gitti. 1715 dolaylarında Amsterdamlı yayıncı Estienne Roger onun 7. opusunu bastı; içinde şimdiye kadar yayımlanmış ilk obua konçertolarından bazıları vardı. Almanya’da Johann Sebastian Bach, onun temaları üzerine klavye füğleri yazdı.
+      de: Seine Konzerte kamen weiter herum als er selbst. Um 1715 druckte der Amsterdamer Verleger Estienne Roger sein Opus 7, darunter einige der ersten Oboenkonzerte, die je erschienen. In Deutschland schrieb Johann Sebastian Bach Fugen für Tasteninstrumente über seine Themen.
+    status: D
+  - kind: text
+    text:
+      en: In 1722 the Elector of Bavaria, to whom he had dedicated his Op. 9, invited him to Munich to direct two operas for a princely wedding. One account adds that a man touring Germany under Albinoni’s name fled when the real one arrived.
+      tr: 1722’de, 9. opusunu ithaf ettiği Bavyera Prens Seçmeni, onu bir prens düğünü için iki operasını yönetmeye Münih’e davet etti. Bir anlatıma göre o sırada Almanya’yı Albinoni adıyla dolaşan biri, gerçek Albinoni gelince ortadan kayboldu.
+      de: 1722 lud ihn der Kurfürst von Bayern, dem er sein Opus 9 gewidmet hatte, nach München ein, um zu einer fürstlichen Hochzeit zwei seiner Opern zu leiten. Einem Bericht zufolge machte sich ein Mann, der unter Albinonis Namen durch Deutschland reiste, bei der Ankunft des echten Albinoni davon.
+    status: P
+  - kind: text
+    text:
+      en: He kept writing operas until 1740, more than eighty by his own count, and then fell silent. He died in Venice in January 1751, aged seventy-nine. Today his name is best known from an Adagio that is mostly someone else’s work.
+      tr: 1740’a kadar opera yazmayı sürdürdü, kendi hesabına göre seksenden fazla; sonra sustu. Ocak 1751’de, yetmiş dokuz yaşında Venedik’te öldü. Bugün adı en çok, büyük ölçüde başkasının eseri olan bir Adagio’yla biliniyor.
+      de: Bis 1740 schrieb er Opern, nach eigener Zählung mehr als achtzig; dann verstummte er. Er starb im Januar 1751 in Venedig, mit neunundsiebzig Jahren. Heute kennt man seinen Namen vor allem durch ein Adagio, das größtenteils von jemand anderem stammt.
+    status: D
+  - kind: listen
+    piece: albinoni-concerto-op-7-3
+    text:
+      en: For the real Albinoni, try one of his Op. 7 concertos, in which the soloist waits and then sings like a voice in an opera aria. Here the oboe part is played on the trumpet.
+      tr: 'Gerçek Albinoni için 7. opustaki konçertolarından birini deneyin: Solist önce bekliyor, sonra bir opera aryasındaki ses gibi şarkı söylüyor. Bu kayıtta obua partisini trompet çalıyor.'
+      de: 'Den echten Albinoni hört man in einem seiner Konzerte aus Opus 7: Das Soloinstrument wartet und singt dann wie eine Stimme in einer Opernarie. Hier spielt eine Trompete die Oboenpartie.'
+    status: D
+  - kind: sources
+    items:
+    - 'Michael Talbot, *Tomaso Albinoni: The Venetian Composer and His World* (1990)'
+    - Remo Giazotto, *Tomaso Albinoni* (1945)
+    - Riccardo Nielsen, “Albinoni, Tomaso”, *Dizionario biografico degli italiani* (1960)

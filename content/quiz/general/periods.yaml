@@ -1,0 +1,640 @@
+topic: periods
+questions:
+  - id: periods-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Which era does DailyClassical sum up as “ornate melody over a steady bass”, the age of the concerto, the suite and the fugue?"
+      tr: "DailyClassical hangi dönemi “kesintisiz bir basın üzerinde süslü ezgiler”, konçertonun, süitin ve fügün çağı diye özetliyor?"
+      de: "Welche Epoche fasst DailyClassical als „verzierte Melodien über einem stetigen Bass“ zusammen, als Zeitalter von Konzert, Suite und Fuge?"
+    options:
+      - { en: "Baroque era", tr: "Barok dönem", de: "Barock" }
+      - { en: "Renaissance", tr: "Rönesans", de: "Renaissance" }
+      - { en: "Classical era", tr: "Klasik dönem", de: "Klassik" }
+      - { en: "Romantic era", tr: "Romantik dönem", de: "Romantik" }
+    answer: 0
+    fact:
+      en: "That steady bass is the continuo: a cello or bassoon on the bass line, with a harpsichord, organ or lute filling in the chords."
+      tr: "O kesintisiz bas, continuo’dur: Bas çizgisini bir viyolonsel ya da fagot çalar, akorları bir klavsen, org ya da lavta doldurur."
+      de: "Dieser stetige Bass ist der Continuo: Cello oder Fagott spielen die Basslinie, Cembalo, Orgel oder Laute füllen die Akkorde."
+    links: []
+    source: "app: ios/strings/browse.json (era.line.baroque); content/en/glossary.md (Continuo)"
+
+  - id: periods-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In which era, says DailyClassical, did the symphony, the string quartet and the piano sonata take their lasting shape?"
+      tr: "DailyClassical’a göre senfoni, yaylı dörtlü ve piyano sonatı hangi dönemde kalıcı biçimini aldı?"
+      de: "In welcher Epoche fanden Sinfonie, Streichquartett und Klaviersonate laut DailyClassical ihre bleibende Gestalt?"
+    options:
+      - { en: "Classical era", tr: "Klasik dönem", de: "Klassik" }
+      - { en: "Baroque era", tr: "Barok dönem", de: "Barock" }
+      - { en: "Romantic era", tr: "Romantik dönem", de: "Romantik" }
+      - { en: "20th century", tr: "20. yüzyıl", de: "20. Jahrhundert" }
+    answer: 0
+    fact:
+      en: "Haydn, music director to the Esterházy princes for almost thirty years, made the symphony and the string quartet central forms of the style."
+      tr: "Esterházy prenslerinin müziğini neredeyse otuz yıl yöneten Haydn, senfoniyi ve yaylı dörtlüyü bu üslubun merkezine yerleştirdi."
+      de: "Haydn, fast dreißig Jahre lang Kapellmeister der Fürsten Esterházy, machte Sinfonie und Streichquartett zu zentralen Gattungen dieses Stils."
+    links: []
+    source: "app: ios/strings/browse.json (era.line.classical); content/composers.yaml (haydn bio)"
+
+  - id: periods-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Music for voices, woven from many independent lines, much of it written for the church. Which era does DailyClassical describe this way?"
+      tr: "Birbirinden bağımsız seslerin örüldüğü vokal müzik; önemli bir kısmı kilise için yazıldı. DailyClassical hangi dönemi böyle anlatıyor?"
+      de: "Musik für Singstimmen, aus vielen eigenständigen Linien gewoben, vieles davon für die Kirche. Welche Epoche beschreibt DailyClassical so?"
+    options:
+      - { en: "Renaissance", tr: "Rönesans", de: "Renaissance" }
+      - { en: "Baroque era", tr: "Barok dönem", de: "Barock" }
+      - { en: "Classical era", tr: "Klasik dönem", de: "Klassik" }
+      - { en: "Late Romantic era", tr: "Geç Romantik dönem", de: "Spätromantik" }
+    answer: 0
+    fact:
+      en: "Palestrina’s Missa Papae Marcelli, from 1567, sets every word of the Mass for six voices without instruments."
+      tr: "Palestrina’nın 1567 tarihli Missa Papae Marcelli’si, Missa’nın her sözcüğünü çalgısız altı ses için besteler."
+      de: "Palestrinas Missa Papae Marcelli von 1567 vertont jedes Wort der Messe für sechs Stimmen ohne Instrumente."
+    links: [palestrina-missa-papae-marcelli]
+    source: "app: ios/strings/browse.json (era.line.renaissance); content/en/pieces/palestrina-missa-papae-marcelli.md (hook, year)"
+
+  - id: periods-q4
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "“Feeling comes first. Music tells stories, paints landscapes and becomes more personal.” Which era does DailyClassical describe this way?"
+      tr: "“Önce duygu gelir. Müzik hikâye anlatır, manzara çizer, daha kişisel bir dile bürünür.” DailyClassical hangi dönemi böyle anlatıyor?"
+      de: "„Das Gefühl steht an erster Stelle. Musik erzählt Geschichten, malt Landschaften und wird persönlicher.“ Welche Epoche beschreibt DailyClassical so?"
+    options:
+      - { en: "Romantic era", tr: "Romantik dönem", de: "Romantik" }
+      - { en: "Classical era", tr: "Klasik dönem", de: "Klassik" }
+      - { en: "Baroque era", tr: "Barok dönem", de: "Barock" }
+      - { en: "Renaissance", tr: "Rönesans", de: "Renaissance" }
+    answer: 0
+    fact:
+      en: "Berlioz’s Symphonie fantastique of 1830 tells the story of an artist’s obsession, with one melody standing for the woman he loves."
+      tr: "Berlioz’un 1830 tarihli Fantastik Senfoni’si bir sanatçının saplantısını anlatır; tek bir melodi sevdiği kadını temsil eder."
+      de: "Berlioz’ Symphonie fantastique von 1830 erzählt von der Besessenheit eines Künstlers; eine einzige Melodie steht für die geliebte Frau."
+    links: [berlioz-symphonie-fantastique]
+    source: "app: ios/strings/browse.json (era.line.romantic); content/en/pieces/berlioz-symphonie-fantastique.md"
+
+  - id: periods-q5
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "“No single style. New rhythms and harmonies; folk music and jazz enter the concert hall.” Which era does DailyClassical describe this way?"
+      tr: "“Tek bir üslup yok. Yeni ritimler ve armoniler; halk müziği ve caz konser salonuna girer.” DailyClassical hangi dönemi böyle anlatıyor?"
+      de: "„Kein einheitlicher Stil. Neue Rhythmen und Harmonien; Volksmusik und Jazz ziehen in den Konzertsaal ein.“ Welche Epoche beschreibt DailyClassical so?"
+    options:
+      - { en: "20th century", tr: "20. yüzyıl", de: "20. Jahrhundert" }
+      - { en: "Late Romantic era", tr: "Geç Romantik dönem", de: "Spätromantik" }
+      - { en: "Romantic era", tr: "Romantik dönem", de: "Romantik" }
+      - { en: "Classical era", tr: "Klasik dönem", de: "Klassik" }
+    answer: 0
+    fact:
+      en: "Gershwin’s Rhapsody in Blue, first heard in 1924, opens with a jazzy clarinet glissando that began, the story goes, as a joke in rehearsal."
+      tr: "Gershwin’in ilk kez 1924’te duyulan Rhapsody in Blue’su, anlatılana göre provada bir şaka olarak doğan cazlı bir klarnet glissandosuyla açılır."
+      de: "Gershwins Rhapsody in Blue, 1924 uraufgeführt, beginnt mit einem jazzigen Klarinettenglissando, das angeblich in einer Probe als Scherz entstand."
+    links: [gershwin-rhapsody-in-blue]
+    source: "app: ios/strings/browse.json (era.line.modern); content/composers.yaml (gershwin birthday_note); content/en/pieces/gershwin-rhapsody-in-blue.md"
+
+  - id: periods-q6
+    format: four
+    difficulty: medium
+    prompt:
+      en: "DailyClassical dates the Baroque era roughly to which years?"
+      tr: "DailyClassical Barok dönemi kabaca hangi yıllara tarihliyor?"
+      de: "Auf welche Jahre datiert DailyClassical den Barock ungefähr?"
+    options:
+      - { en: "c. 1600–1750", tr: "y. 1600–1750", de: "ca. 1600–1750" }
+      - { en: "c. 1400–1600", tr: "y. 1400–1600", de: "ca. 1400–1600" }
+      - { en: "c. 1750–1820", tr: "y. 1750–1820", de: "ca. 1750–1820" }
+      - { en: "c. 1820–1900", tr: "y. 1820–1900", de: "ca. 1820–1900" }
+    answer: 0
+    fact:
+      en: "Bach died in 1750; Handel, born in the same year as Bach, lived on in London until 1759."
+      tr: "Bach 1750’de öldü; Bach’la aynı yıl doğan Händel ise 1759’a kadar Londra’da yaşadı."
+      de: "Bach starb 1750; Händel, im selben Jahr wie Bach geboren, lebte noch bis 1759 in London."
+    links: []
+    source: "app: ios/strings/browse.json (era.dates.baroque); content/composers.yaml (bach, handel)"
+
+  - id: periods-q7
+    format: four
+    difficulty: medium
+    prompt:
+      en: "DailyClassical dates the Classical era roughly to which years?"
+      tr: "DailyClassical Klasik dönemi kabaca hangi yıllara tarihliyor?"
+      de: "Auf welche Jahre datiert DailyClassical die Klassik ungefähr?"
+    options:
+      - { en: "c. 1750–1820", tr: "y. 1750–1820", de: "ca. 1750–1820" }
+      - { en: "c. 1600–1750", tr: "y. 1600–1750", de: "ca. 1600–1750" }
+      - { en: "c. 1820–1900", tr: "y. 1820–1900", de: "ca. 1820–1900" }
+      - { en: "c. 1850–1910", tr: "y. 1850–1910", de: "ca. 1850–1910" }
+    answer: 0
+    fact:
+      en: "Mozart wrote his last three symphonies, Nos. 39, 40 and 41, within about six weeks in the summer of 1788."
+      tr: "Mozart son üç senfonisini, 39, 40 ve 41 numaraları, 1788 yazında yaklaşık altı hafta içinde yazdı."
+      de: "Mozart schrieb seine letzten drei Sinfonien, Nr. 39, 40 und 41, im Sommer 1788 innerhalb von etwa sechs Wochen."
+    links: [mozart-symphony-40, mozart-symphony-41]
+    source: "app: ios/strings/browse.json (era.dates.classical); content/en/pieces/mozart-symphony-40.md (The big picture)"
+
+  - id: periods-q8
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Allegri’s Miserere dates from 1638, but Allegri was born in 1582. Under which era does DailyClassical file him?"
+      tr: "Allegri’nin Miserere’si 1638 tarihli, ama Allegri 1582’de doğdu. DailyClassical onu hangi döneme yerleştiriyor?"
+      de: "Allegris Miserere stammt von 1638, Allegri selbst wurde aber 1582 geboren. Welcher Epoche ordnet ihn DailyClassical zu?"
+    options:
+      - { en: "Renaissance", tr: "Rönesans", de: "Renaissance" }
+      - { en: "Baroque era", tr: "Barok dönem", de: "Barock" }
+      - { en: "Classical era", tr: "Klasik dönem", de: "Klassik" }
+      - { en: "Romantic era", tr: "Romantik dönem", de: "Romantik" }
+    answer: 0
+    fact:
+      en: "The Pope’s choir sang the Miserere in the Sistine Chapel during Holy Week for generations."
+      tr: "Papa’nın korosu Miserere’yi kuşaklar boyunca Paskalya’dan önceki Kutsal Hafta’da Sistina Şapeli’nde söyledi."
+      de: "Der päpstliche Chor sang das Miserere über Generationen in der Karwoche in der Sixtinischen Kapelle."
+    links: [allegri-miserere]
+    source: "app: content/composers.yaml (allegri: era renaissance, born 1582); content/en/pieces/allegri-miserere.md (year, pairing_note)"
+
+  - id: periods-q9
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Four Italian composers. Which one does DailyClassical place in the Classical era rather than the Baroque?"
+      tr: "Dört İtalyan besteci. DailyClassical hangisini Barok değil, Klasik döneme yerleştiriyor?"
+      de: "Vier italienische Komponisten. Welchen ordnet DailyClassical der Klassik statt dem Barock zu?"
+    options:
+      - { en: "Boccherini", tr: "Boccherini", de: "Boccherini" }
+      - { en: "Albinoni", tr: "Albinoni", de: "Albinoni" }
+      - { en: "Pergolesi", tr: "Pergolesi", de: "Pergolesi" }
+      - { en: "Corelli", tr: "Corelli", de: "Corelli" }
+    answer: 0
+    fact:
+      en: "Boccherini, a star cellist, spent most of his life in Spain and wrote more than a hundred quintets with two cellos."
+      tr: "Usta bir viyolonselci olan Boccherini hayatının çoğunu İspanya’da geçirdi ve iki viyolonselli yüzden fazla beşli yazdı."
+      de: "Boccherini, ein gefeierter Cellist, verbrachte den größten Teil seines Lebens in Spanien und schrieb über hundert Quintette mit zwei Celli."
+    links: [boccherini-musica-notturna]
+    source: "app: content/composers.yaml (era; boccherini bio)"
+
+  - id: periods-q10
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Which of these composers does DailyClassical place in the Late Romantic era?"
+      tr: "DailyClassical bu bestecilerden hangisini Geç Romantik döneme yerleştiriyor?"
+      de: "Welchen dieser Komponisten ordnet DailyClassical der Spätromantik zu?"
+    options:
+      - { en: "Bruckner", tr: "Bruckner", de: "Bruckner" }
+      - { en: "Brahms", tr: "Brahms", de: "Brahms" }
+      - { en: "Schumann", tr: "Schumann", de: "Schumann" }
+      - { en: "Wagner", tr: "Wagner", de: "Wagner" }
+    answer: 0
+    fact:
+      en: "Bruckner was born in 1824, nine years before Brahms, yet DailyClassical files Brahms under the Romantic era."
+      tr: "Bruckner 1824’te, Brahms’tan dokuz yıl önce doğdu; yine de DailyClassical Brahms’ı Romantik döneme yerleştiriyor."
+      de: "Bruckner wurde 1824 geboren, neun Jahre vor Brahms, und doch ordnet DailyClassical Brahms der Romantik zu."
+    links: []
+    source: "app: content/composers.yaml (era, born)"
+
+  - id: periods-q11
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Four French composers. Which one does DailyClassical file under the 20th century rather than the Late Romantic era?"
+      tr: "Dört Fransız besteci. DailyClassical hangisini Geç Romantik dönem yerine 20. yüzyıla yerleştiriyor?"
+      de: "Vier französische Komponisten. Welchen ordnet DailyClassical dem 20. Jahrhundert statt der Spätromantik zu?"
+    options:
+      - { en: "Ravel", tr: "Ravel", de: "Ravel" }
+      - { en: "Debussy", tr: "Debussy", de: "Debussy" }
+      - { en: "Fauré", tr: "Fauré", de: "Fauré" }
+      - { en: "Dukas", tr: "Dukas", de: "Dukas" }
+    answer: 0
+    fact:
+      en: "Ravel was born in 1875; Dukas, ten years older, sits with Debussy and Fauré among the Late Romantics."
+      tr: "Ravel 1875’te doğdu; ondan on yaş büyük Dukas ise Debussy ve Fauré ile birlikte Geç Romantikler arasında."
+      de: "Ravel wurde 1875 geboren; der zehn Jahre ältere Dukas steht mit Debussy und Fauré bei den Spätromantikern."
+    links: []
+    source: "app: content/composers.yaml (era, born)"
+
+  - id: periods-q12
+    format: timeline
+    difficulty: friendly
+    prompt:
+      en: "Put these eras in order, earliest first."
+      tr: "Bu dönemleri en eskiden başlayarak sırala."
+      de: "Bring diese Epochen in die richtige Reihenfolge, die früheste zuerst."
+    items:
+      - { en: "Renaissance", tr: "Rönesans", de: "Renaissance", year: 1400 }
+      - { en: "Baroque era", tr: "Barok dönem", de: "Barock", year: 1600 }
+      - { en: "Classical era", tr: "Klasik dönem", de: "Klassik", year: 1750 }
+      - { en: "Romantic era", tr: "Romantik dönem", de: "Romantik", year: 1820 }
+    fact:
+      en: "After these come DailyClassical’s Late Romantic era, from about 1850, and the 20th century, from 1900 onwards."
+      tr: "Bunlardan sonra DailyClassical’da y. 1850’den başlayan Geç Romantik dönem ve 1900’den sonraki 20. yüzyıl gelir."
+      de: "Danach folgen in DailyClassical die Spätromantik, ab etwa 1850, und das 20. Jahrhundert, ab 1900."
+    links: []
+    source: "app: ios/strings/browse.json (era.dates.*)"
+
+  - id: periods-q13
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Sonata form has three stages. What is the middle one, where the themes are broken up and pushed through different keys?"
+      tr: "Sonat formunun üç evresi var. Temaların parçalanıp farklı tonlardan geçirildiği orta evre hangisi?"
+      de: "Die Sonatensatzform hat drei Teile. Wie heißt der mittlere, in dem die Themen zerlegt und durch verschiedene Tonarten geführt werden?"
+    options:
+      - { en: "Development", tr: "Gelişme", de: "Durchführung" }
+      - { en: "Exposition", tr: "Serim", de: "Exposition" }
+      - { en: "Recapitulation", tr: "Yeniden serim", de: "Reprise" }
+      - { en: "Coda", tr: "Koda", de: "Coda" }
+    answer: 0
+    fact:
+      en: "The first stage, the exposition, introduces the main themes and is often repeated."
+      tr: "İlk evre olan serim, ana temaları tanıtır ve çoğu zaman tekrarlanır."
+      de: "Der erste Teil, die Exposition, stellt die Hauptthemen vor und wird oft wiederholt."
+    links: []
+    source: "app: content/en/glossary.md (Sonata form, Development, Exposition)"
+
+  - id: periods-q14
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In the first movement of a Classical concerto, the main themes are presented twice. By whom, and in what order?"
+      tr: "Klasik bir konçertonun ilk bölümünde ana temalar iki kez sunulur. Kimler tarafından, hangi sırayla?"
+      de: "Im ersten Satz eines klassischen Konzerts werden die Hauptthemen zweimal vorgestellt. Von wem, in welcher Reihenfolge?"
+    options:
+      - { en: "Orchestra, then soloist", tr: "Önce orkestra, sonra solist", de: "Erst Orchester, dann Solist" }
+      - { en: "Soloist, then orchestra", tr: "Önce solist, sonra orkestra", de: "Erst Solist, dann Orchester" }
+      - { en: "Soloist alone, twice", tr: "İki kez de yalnız solist", de: "Zweimal der Solist allein" }
+      - { en: "Strings, then winds", tr: "Önce yaylılar, sonra nefesliler", de: "Erst Streicher, dann Bläser" }
+    answer: 0
+    fact:
+      en: "This is the double exposition; the second time round, with the soloist, the music moves on to a new key."
+      tr: "Buna çifte serim denir; ikinci seferde, solistle birlikte, müzik yeni bir tona geçer."
+      de: "Das ist die doppelte Exposition; beim zweiten Mal, mit dem Solisten, wendet sich die Musik in eine neue Tonart."
+    links: []
+    source: "app: content/en/glossary.md (Double exposition)"
+
+  - id: periods-q15
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In a Baroque concerto, what is the passage the whole ensemble plays at the start and brings back between the soloist’s episodes?"
+      tr: "Barok bir konçertoda bütün topluluğun başta çaldığı ve solistin bölümleri arasında geri getirdiği pasaja ne denir?"
+      de: "Wie heißt im Barockkonzert der Abschnitt, den das ganze Ensemble zu Beginn spielt und zwischen den Soloepisoden wiederbringt?"
+    options:
+      - { en: "Ritornello", tr: "Ritornello", de: "Ritornell" }
+      - { en: "Cadenza", tr: "Kadans", de: "Kadenz" }
+      - { en: "Coda", tr: "Koda", de: "Coda" }
+      - { en: "Trio", tr: "Trio", de: "Trio" }
+    answer: 0
+    fact:
+      en: "When it returns, the ritornello is often shortened or heard in a new key."
+      tr: "Ritornello geri geldiğinde çoğu zaman kısalmış ya da yeni bir tonda duyulur."
+      de: "Wenn das Ritornell wiederkehrt, ist es oft verkürzt oder erklingt in einer neuen Tonart."
+    links: []
+    source: "app: content/en/glossary.md (Ritornello)"
+
+  - id: periods-q16
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In a concerto grosso, the small group of soloists is called the concertino. What is the full string orchestra called?"
+      tr: "Bir concerto grosso’da küçük solist grubuna concertino denir. Tam yaylı orkestraya ne denir?"
+      de: "Im Concerto grosso heißt die kleine Solistengruppe Concertino. Wie heißt das volle Streichorchester?"
+    options:
+      - { en: "Ripieno", tr: "Ripieno", de: "Ripieno" }
+      - { en: "Continuo", tr: "Continuo", de: "Continuo" }
+      - { en: "Ritornello", tr: "Ritornello", de: "Ritornell" }
+      - { en: "Obbligato", tr: "Obligato", de: "Obligato" }
+    answer: 0
+    fact:
+      en: "Bach’s six Brandenburg Concertos each use a different group of soloists."
+      tr: "Bach’ın altı Brandenburg Konçertosu’nun her biri farklı bir solist grubu kullanır."
+      de: "Jedes von Bachs sechs Brandenburgischen Konzerten setzt eine andere Gruppe von Solisten ein."
+    links: [bach-brandenburg-concerto-5]
+    source: "app: content/en/glossary.md (Concerto grosso); content/en/pieces/bach-brandenburg-concerto-5.md (The big picture)"
+
+  - id: periods-q17
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In a Classical symphony, which elegant dance in three beats usually serves as the third movement?"
+      tr: "Klasik bir senfonide genellikle üçüncü bölüm olarak hangi zarif, üç vuruşlu dans yer alır?"
+      de: "Welcher elegante Tanz im Dreiertakt bildet in einer klassischen Sinfonie meist den dritten Satz?"
+    options:
+      - { en: "Minuet", tr: "Menuet", de: "Menuett" }
+      - { en: "Sarabande", tr: "Sarabande", de: "Sarabande" }
+      - { en: "Gigue", tr: "Gigue", de: "Gigue" }
+      - { en: "Polonaise", tr: "Polonez", de: "Polonaise" }
+    answer: 0
+    fact:
+      en: "Its contrasting middle section, usually gentler, is called the trio."
+      tr: "Genellikle daha yumuşak olan, karşıtlık oluşturan orta kısmına trio denir."
+      de: "Sein kontrastierender, meist sanfterer Mittelteil heißt Trio."
+    links: []
+    source: "app: content/en/glossary.md (Minuet, Trio)"
+
+  - id: periods-q18
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In many 19th-century symphonies the minuet gives way to a faster, more energetic third movement. What is it usually called?"
+      tr: "19. yüzyılın birçok senfonisinde menuetin yerini daha hızlı, daha enerjik bir üçüncü bölüm alır. Genellikle adı nedir?"
+      de: "In vielen Sinfonien des 19. Jahrhunderts weicht das Menuett einem schnelleren, energischeren dritten Satz. Wie heißt er meist?"
+    options:
+      - { en: "Scherzo", tr: "Scherzo", de: "Scherzo" }
+      - { en: "Romance", tr: "Romans", de: "Romanze" }
+      - { en: "Nocturne", tr: "Noktürn", de: "Nocturne" }
+      - { en: "Chorale", tr: "Koral", de: "Choral" }
+    answer: 0
+    fact:
+      en: "Scherzo is Italian for “joke”, though the mood is often far from funny."
+      tr: "Scherzo İtalyanca “şaka” demektir, ama havası çoğu zaman hiç de komik değildir."
+      de: "Scherzo ist italienisch für „Scherz“, auch wenn die Stimmung oft alles andere als lustig ist."
+    links: []
+    source: "app: content/en/glossary.md (Scherzo)"
+
+  - id: periods-q19
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Which fast dance, descended from the British jig, usually ends a Baroque suite?"
+      tr: "İngiliz jig’inden türeyen hangi hızlı dans genellikle Barok bir süiti bitirir?"
+      de: "Welcher schnelle Tanz, ein Nachfahre des britischen Jig, beschließt meist eine barocke Suite?"
+    options:
+      - { en: "Gigue", tr: "Gigue", de: "Gigue" }
+      - { en: "Allemande", tr: "Allemande", de: "Allemande" }
+      - { en: "Sarabande", tr: "Sarabande", de: "Sarabande" }
+      - { en: "Courante", tr: "Courante", de: "Courante" }
+    answer: 0
+    fact:
+      en: "The allemande, in a moderate four, is usually the first dance of the suite."
+      tr: "Dört vuruşlu, orta hızdaki allemande ise genellikle süitin ilk dansıdır."
+      de: "Die Allemande im gemäßigten Vierertakt ist meist der erste Tanz der Suite."
+    links: []
+    source: "app: content/en/glossary.md (Gigue, Allemande, Suite)"
+
+  - id: periods-q20
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "What happens in a fugue?"
+      tr: "Bir fügde ne olur?"
+      de: "Was passiert in einer Fuge?"
+    options:
+      - { en: "One tune enters voice by voice", tr: "Bir ezgi sesten sese girer", de: "Ein Thema setzt Stimme für Stimme ein" }
+      - { en: "A main theme returns between episodes", tr: "Ana tema bölümler arasında döner", de: "Ein Thema kehrt zwischen Episoden wieder" }
+      - { en: "A short bass line repeats throughout", tr: "Kısa bir bas çizgisi hep yinelenir", de: "Eine kurze Basslinie wiederholt sich" }
+      - { en: "Two keys sound at the same time", tr: "Aynı anda iki ton duyulur", de: "Zwei Tonarten erklingen zugleich" }
+    answer: 0
+    fact:
+      en: "A passage that only starts like a fugue and then moves on is called a fugato."
+      tr: "Füg gibi başlayıp sonra başka yöne giden bir pasaja fugato denir."
+      de: "Ein Abschnitt, der nur wie eine Fuge beginnt und dann weitergeht, heißt Fugato."
+    links: []
+    source: "app: content/en/glossary.md (Fugue, Fugato, Rondo, Ground bass, Bitonality)"
+
+  - id: periods-q21
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Which form brings one main theme back again and again, with contrasting episodes in between?"
+      tr: "Hangi form tek bir ana temayı, aralarına karşıt bölümler koyarak tekrar tekrar geri getirir?"
+      de: "Welche Form bringt ein Hauptthema immer wieder zurück, mit kontrastierenden Episoden dazwischen?"
+    options:
+      - { en: "Rondo", tr: "Rondo", de: "Rondo" }
+      - { en: "Fugue", tr: "Füg", de: "Fuge" }
+      - { en: "Canon", tr: "Kanon", de: "Kanon" }
+      - { en: "Sonatina", tr: "Sonatin", de: "Sonatine" }
+    answer: 0
+    fact:
+      en: "Beethoven’s “Pathétique” Sonata has two: the famous slow movement and the restless C minor finale."
+      tr: "Beethoven’ın “Patetik” Sonatı’nda iki tane var: ünlü ağır bölüm ve huzursuz Do minör final."
+      de: "Beethovens „Pathétique“ hat gleich zwei: den berühmten langsamen Satz und das unruhige Finale in c-Moll."
+    links: [beethoven-piano-sonata-8]
+    source: "app: content/en/glossary.md (Rondo); content/en/pieces/beethoven-piano-sonata-8.md (II, III)"
+
+  - id: periods-q22
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Which composer pioneered the symphonic poem, a one-movement orchestral piece that tells a story or paints a scene?"
+      tr: "Bir hikâye anlatan ya da bir sahne çizen tek bölümlük orkestra eseri senfonik şiirin öncüsü hangi besteci?"
+      de: "Welcher Komponist war Wegbereiter der sinfonischen Dichtung, eines einsätzigen Orchesterwerks, das eine Geschichte erzählt?"
+    options:
+      - { en: "Liszt", tr: "Liszt", de: "Liszt" }
+      - { en: "Brahms", tr: "Brahms", de: "Brahms" }
+      - { en: "Haydn", tr: "Haydn", de: "Haydn" }
+      - { en: "Schubert", tr: "Schubert", de: "Schubert" }
+    answer: 0
+    fact:
+      en: "Smetana’s Vltava and Saint-Saëns’s Danse macabre, both from 1874, are symphonic poems."
+      tr: "Smetana’nın Vltava’sı ve Saint-Saëns’ın Danse macabre’ı, ikisi de 1874 tarihli, birer senfonik şiir."
+      de: "Smetanas Moldau und Saint-Saëns’ Danse macabre, beide von 1874, sind sinfonische Dichtungen."
+    links: [liszt-les-preludes, smetana-vltava, saint-saens-danse-macabre]
+    source: "app: content/en/glossary.md (Symphonic poem); content/en/pieces/smetana-vltava.md; content/en/pieces/saint-saens-danse-macabre.md"
+
+  - id: periods-q23
+    format: four
+    difficulty: medium
+    prompt:
+      en: "What do you call an overture written for the concert hall, not to open an opera or a play?"
+      tr: "Bir operayı ya da oyunu açmak için değil, konser salonu için yazılmış uvertüre ne denir?"
+      de: "Wie nennt man eine Ouvertüre, die für den Konzertsaal geschrieben ist und keine Oper und kein Schauspiel eröffnet?"
+    options:
+      - { en: "Concert overture", tr: "Konser uvertürü", de: "Konzertouvertüre" }
+      - { en: "French overture", tr: "Fransız uvertürü", de: "Französische Ouvertüre" }
+      - { en: "Entr’acte", tr: "Antrakt", de: "Entr’acte" }
+      - { en: "Incidental music", tr: "Sahne müziği", de: "Schauspielmusik" }
+    answer: 0
+    fact:
+      en: "Mendelssohn wrote his concert overture on A Midsummer Night’s Dream in 1826, at the age of 17."
+      tr: "Mendelssohn Bir Yaz Gecesi Rüyası konser uvertürünü 1826’da, 17 yaşındayken yazdı."
+      de: "Mendelssohn schrieb seine Konzertouvertüre zum Sommernachtstraum 1826, mit 17 Jahren."
+    links: [mendelssohn-midsummer-nights-dream-overture, mendelssohn-hebrides-overture]
+    source: "app: content/en/glossary.md (Concert overture); content/en/pieces/mendelssohn-midsummer-nights-dream-overture.md (year); content/composers.yaml (mendelssohn born 1809)"
+
+  - id: periods-q24
+    format: four
+    difficulty: medium
+    prompt:
+      en: "A slow, grand opening in jerky dotted rhythms, then a quick section with the instruments entering one by one. What is this?"
+      tr: "Kesik kesik noktalı ritimlerle ağır, görkemli bir giriş, ardından çalgıların tek tek girdiği hızlı bir bölüm. Bunun adı ne?"
+      de: "Eine langsame, prächtige Einleitung in punktierten Rhythmen, dann ein schneller Teil mit nacheinander einsetzenden Instrumenten. Was ist das?"
+    options:
+      - { en: "French overture", tr: "Fransız uvertürü", de: "Französische Ouvertüre" }
+      - { en: "Concert overture", tr: "Konser uvertürü", de: "Konzertouvertüre" }
+      - { en: "Pastorale", tr: "Pastoral", de: "Pastorale" }
+      - { en: "Passacaglia", tr: "Passacaglia", de: "Passacaglia" }
+    answer: 0
+    fact:
+      en: "Bach’s orchestral suites open with one, followed by a string of dances, in imitation of French court music."
+      tr: "Bach’ın orkestra süitleri Fransız saray müziğini taklit ederek böyle bir uvertürle açılır, ardından danslar gelir."
+      de: "Bachs Orchestersuiten beginnen mit einer solchen Ouvertüre, gefolgt von einer Reihe von Tänzen, nach französischem Hofvorbild."
+    links: [bach-orchestral-suite-2, bach-orchestral-suite-3]
+    source: "app: content/en/glossary.md (French overture); content/en/pieces/bach-orchestral-suite-3.md (The big picture)"
+
+  - id: periods-q25
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The sinfonia concertante, a work for several soloists and orchestra, was all the rage in the 1770s in which city?"
+      tr: "Birkaç solist ve orkestra için yazılan sinfonia concertante, 1770’lerde hangi şehirde çok modaydı?"
+      de: "Die Sinfonia concertante, ein Werk für mehrere Solisten und Orchester, war in den 1770er-Jahren in welcher Stadt große Mode?"
+    options:
+      - { en: "Paris", tr: "Paris", de: "Paris" }
+      - { en: "Vienna", tr: "Viyana", de: "Wien" }
+      - { en: "London", tr: "Londra", de: "London" }
+      - { en: "Venice", tr: "Venedik", de: "Venedig" }
+    answer: 0
+    fact:
+      en: "As the name suggests, it sits halfway between a symphony and a concerto."
+      tr: "Adından da anlaşılacağı gibi, senfoniyle konçerto arasında bir yerde durur."
+      de: "Wie der Name sagt, steht sie auf halbem Weg zwischen Sinfonie und Konzert."
+    links: [mozart-sinfonia-concertante-k364]
+    source: "app: content/en/glossary.md (Sinfonia concertante)"
+
+  - id: periods-q26
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Which early 20th-century trend borrowed the forms and lightness of 18th-century music, while keeping modern harmonies?"
+      tr: "20. yüzyıl başındaki hangi akım, modern armonileri korurken 18. yüzyıl müziğinin formlarını ve hafifliğini ödünç aldı?"
+      de: "Welche Strömung des frühen 20. Jahrhunderts übernahm Formen und Leichtigkeit der Musik des 18. Jahrhunderts, bei moderner Harmonik?"
+    options:
+      - { en: "Neoclassicism", tr: "Neoklasisizm", de: "Neoklassizismus" }
+      - { en: "Sturm und Drang", tr: "Sturm und Drang", de: "Sturm und Drang" }
+      - { en: "Stile antico", tr: "Stile antico", de: "Stile antico" }
+      - { en: "Twelve-tone technique", tr: "On iki ton tekniği", de: "Zwölftontechnik" }
+    answer: 0
+    fact:
+      en: "Prokofiev wrote his “Classical” Symphony of 1917 as Haydn might have done had he lived in Prokofiev’s day."
+      tr: "Prokofyev 1917 tarihli “Klasik” Senfoni’sini, Haydn onun zamanında yaşasaydı nasıl yazardıysa öyle yazdı."
+      de: "Prokofjew schrieb seine „Symphonie classique“ von 1917 so, wie Haydn es getan hätte, hätte er zu Prokofjews Zeit gelebt."
+    links: [prokofiev-symphony-1]
+    source: "app: content/en/glossary.md (Neoclassicism); content/en/pieces/prokofiev-symphony-1.md (The big picture)"
+
+  - id: periods-q27
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Which German name, borrowed from a literary movement, describes the agitated, often minor-key style of some Haydn symphonies around 1770?"
+      tr: "Bir edebiyat akımından ödünç alınan hangi Almanca ad, Haydn’ın 1770 dolaylarındaki bazı senfonilerinin çalkantılı, çoğu minör üslubunu anlatır?"
+      de: "Welcher deutsche Name, entlehnt von einer literarischen Bewegung, bezeichnet den erregten, oft molligen Stil einiger Haydn-Sinfonien um 1770?"
+    options:
+      - { en: "Sturm und Drang", tr: "Sturm und Drang", de: "Sturm und Drang" }
+      - { en: "Neoclassicism", tr: "Neoklasisizm", de: "Neoklassizismus" }
+      - { en: "Stile antico", tr: "Stile antico", de: "Stile antico" }
+      - { en: "Idée fixe", tr: "İdée fixe", de: "Idée fixe" }
+    answer: 0
+    fact:
+      en: "Haydn’s “Farewell” Symphony in F-sharp minor, from 1772, belongs to these years."
+      tr: "Haydn’ın 1772 tarihli, Fa diyez minör “Veda” Senfonisi bu yıllardan."
+      de: "Haydns „Abschiedssinfonie“ in fis-Moll von 1772 stammt aus diesen Jahren."
+    links: [haydn-symphony-45]
+    source: "app: content/en/glossary.md (Sturm und Drang); content/en/pieces/haydn-symphony-45.md (year, key)"
+
+  - id: periods-q28
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Who devised the twelve-tone technique in the early 1920s, building pieces from a “row” of all twelve notes?"
+      tr: "1920’lerin başında, eserleri on iki notanın hepsinden oluşan bir “dizi”den kuran on iki ton tekniğini kim geliştirdi?"
+      de: "Wer entwickelte Anfang der 1920er-Jahre die Zwölftontechnik, die Stücke aus einer „Reihe“ aller zwölf Töne baut?"
+    options:
+      - { en: "Schoenberg", tr: "Schönberg", de: "Schönberg" }
+      - { en: "Debussy", tr: "Debussy", de: "Debussy" }
+      - { en: "Stravinsky", tr: "Stravinski", de: "Strawinsky" }
+      - { en: "Ravel", tr: "Ravel", de: "Ravel" }
+    answer: 0
+    fact:
+      en: "The row is used forwards, backwards, upside down and transposed, so that no note is favoured."
+      tr: "Dizi düz, geriye doğru, ters çevrilmiş ve aktarılmış olarak kullanılır; böylece hiçbir nota öne çıkmaz."
+      de: "Die Reihe erscheint vorwärts, rückwärts, umgekehrt und transponiert, sodass kein Ton bevorzugt wird."
+    links: [schoenberg-verklarte-nacht]
+    source: "app: content/en/glossary.md (Twelve-tone technique)"
+
+  - id: periods-q29
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Baroque composers kept the strict church counterpoint of one older master’s time for solemn texts: the stile antico. Whose time?"
+      tr: "Barok besteciler ağırbaşlı metinler için daha eski bir ustanın zamanındaki katı kilise kontrpuanını sürdürdü: stile antico. Kimin zamanı?"
+      de: "Barockkomponisten pflegten für feierliche Texte den strengen Kirchenkontrapunkt aus der Zeit eines älteren Meisters: den Stile antico. Wessen Zeit?"
+    options:
+      - { en: "Palestrina", tr: "Palestrina", de: "Palestrina" }
+      - { en: "Vivaldi", tr: "Vivaldi", de: "Vivaldi" }
+      - { en: "Corelli", tr: "Corelli", de: "Corelli" }
+      - { en: "Haydn", tr: "Haydn", de: "Haydn" }
+    answer: 0
+    fact:
+      en: "Bach used it in his Mass in B minor, with the instruments simply doubling the voices, as in the second Kyrie."
+      tr: "Bach onu Si minör Missa’da, örneğin ikinci Kyrie’de, çalgılar yalnızca sesleri ikilerken kullandı."
+      de: "Bach verwendete ihn in der h-Moll-Messe, etwa im zweiten Kyrie, wobei die Instrumente einfach die Stimmen verdoppeln."
+    links: [bach-mass-in-b-minor, palestrina-missa-papae-marcelli]
+    source: "app: content/en/glossary.md (Stile antico); content/en/pieces/bach-mass-in-b-minor.md (Kyrie II)"
+
+  - id: periods-q30
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "A setting of the Mass has five fixed sung texts. Which one comes first?"
+      tr: "Bir Missa’nın beş sabit, şarkıyla söylenen metni vardır. Hangisi ilk sırada gelir?"
+      de: "Eine Messvertonung hat fünf feste gesungene Texte. Welcher steht am Anfang?"
+    options:
+      - { en: "Kyrie", tr: "Kyrie", de: "Kyrie" }
+      - { en: "Gloria", tr: "Gloria", de: "Gloria" }
+      - { en: "Credo", tr: "Credo", de: "Credo" }
+      - { en: "Agnus Dei", tr: "Agnus Dei", de: "Agnus Dei" }
+    answer: 0
+    fact:
+      en: "The Sanctus, with the Benedictus, comes fourth, and the Agnus Dei closes the Mass."
+      tr: "Benedictus’la birlikte Sanctus dördüncü sırada gelir, Agnus Dei ise Missa’yı kapatır."
+      de: "Das Sanctus mit dem Benedictus steht an vierter Stelle, das Agnus Dei beschließt die Messe."
+    links: []
+    source: "app: content/en/glossary.md (Mass)"
+
+  - id: periods-q31
+    format: four
+    difficulty: medium
+    prompt:
+      en: "A Requiem leaves out two joyful parts of the ordinary Mass. One is the Credo. Which is the other?"
+      tr: "Bir Requiem, sıradan Missa’nın iki neşeli kısmını dışarıda bırakır. Biri Credo. Öbürü hangisi?"
+      de: "Ein Requiem lässt zwei freudige Teile der gewöhnlichen Messe weg. Einer ist das Credo. Welcher ist der andere?"
+    options:
+      - { en: "Gloria", tr: "Gloria", de: "Gloria" }
+      - { en: "Kyrie", tr: "Kyrie", de: "Kyrie" }
+      - { en: "Sanctus", tr: "Sanctus", de: "Sanctus" }
+      - { en: "Agnus Dei", tr: "Agnus Dei", de: "Agnus Dei" }
+    answer: 0
+    fact:
+      en: "The Requiem is named after its first words, “Requiem aeternam”: “eternal rest”."
+      tr: "Requiem, adını ilk sözcüklerinden alır: “Requiem aeternam”, yani “sonsuz huzur”."
+      de: "Das Requiem ist nach seinen ersten Worten benannt, „Requiem aeternam“: „ewige Ruhe“."
+    links: [mozart-requiem, faure-requiem]
+    source: "app: content/en/glossary.md (Requiem)"
+
+  - id: periods-q32
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "What is a motet?"
+      tr: "Motet nedir?"
+      de: "Was ist eine Motette?"
+    options:
+      - { en: "A sacred choral piece in Latin", tr: "Latince dinî bir koro eseri", de: "Ein geistliches Chorwerk auf Latein" }
+      - { en: "A solo song in an opera", tr: "Operada bir solo şarkı", de: "Ein Sologesang in einer Oper" }
+      - { en: "A German art song with piano", tr: "Piyanolu bir Alman sanat şarkısı", de: "Ein deutsches Kunstlied mit Klavier" }
+      - { en: "A set of dances in one key", tr: "Aynı tonda bir dans dizisi", de: "Eine Folge von Tänzen in einer Tonart" }
+    answer: 0
+    fact:
+      en: "Usually sung without instruments, it was one of the main forms of Renaissance church music."
+      tr: "Genellikle çalgısız söylenen motet, Rönesans kilise müziğinin başlıca formlarından biriydi."
+      de: "Meist ohne Instrumente gesungen, war sie eine der wichtigsten Formen der Kirchenmusik der Renaissance."
+    links: [tallis-spem-in-alium]
+    source: "app: content/en/glossary.md (Motet, Aria, Lied, Suite)"

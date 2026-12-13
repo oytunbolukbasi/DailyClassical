@@ -1,0 +1,102 @@
+piece: chopin-piano-concerto-1
+questions:
+  - id: chopin-piano-concerto-1-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Chopin played his E minor Piano Concerto on 11 October 1830, at one of his farewell concerts before leaving home. Where?"
+      tr: "Chopin Mi minör Piyano Konçertosu’nu 11 Ekim 1830’da, yurdundan ayrılmadan önceki veda konserlerinden birinde çaldı. Nerede?"
+      de: "Chopin spielte sein Klavierkonzert e-Moll am 11. Oktober 1830 in einem seiner Abschiedskonzerte vor der Abreise. Wo?"
+    options:
+      - { en: "Kärntnertortheater, Vienna", tr: "Kärntnertor Tiyatrosu, Viyana", de: "Kärntnertortheater, Wien" }
+      - { en: "Salle Pleyel, Paris", tr: "Salle Pleyel, Paris", de: "Salle Pleyel, Paris" }
+      - { en: "National Theatre, Warsaw", tr: "Ulusal Tiyatro, Varşova", de: "Nationaltheater, Warschau" }
+      - { en: "Gewandhaus, Leipzig", tr: "Gewandhaus, Leipzig", de: "Gewandhaus, Leipzig" }
+    answer: 2
+    fact:
+      en: "A local paper counted about 700 listeners; three weeks later Chopin left Poland, and he never returned."
+      tr: "Yerel bir gazete yaklaşık 700 dinleyici saydı; üç hafta sonra Chopin Polonya’dan ayrıldı ve bir daha hiç dönmedi."
+      de: "Eine Warschauer Zeitung zählte rund 700 Menschen im Publikum; drei Wochen später verließ Chopin Polen und kehrte nie zurück."
+    links: [chopin-piano-concerto-1]
+    source: "app: content/en/pieces/chopin-piano-concerto-1.md (The big picture); content/research/chopin-piano-concerto-1.md §4"
+
+  - id: chopin-piano-concerto-1-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The finale of Chopin’s First Piano Concerto borrows the rhythm of a lively dance from Kraków. Which one?"
+      tr: "Chopin’in 1. Piyano Konçertosu’nun finali, Krakov’dan canlı bir dansın ritmini ödünç alır. Hangisinin?"
+      de: "Das Finale von Chopins 1. Klavierkonzert übernimmt den Rhythmus eines lebhaften Tanzes aus Krakau. Welches?"
+    options:
+      - { en: "Polonaise", tr: "Polonez", de: "Polonaise" }
+      - { en: "Krakowiak", tr: "Krakowiak", de: "Krakowiak" }
+      - { en: "Mazurka", tr: "Mazurka", de: "Mazurka" }
+      - { en: "Oberek", tr: "Oberek", de: "Oberek" }
+    answer: 1
+    fact:
+      en: "Tap along with the rondo tune and you feel a kick on the second half of the beat, not the first: that off-beat kick is the krakowiak."
+      tr: "Rondo ezgisine eşlik edip tempo tutarsan vurgunun vuruşun ilk yarısına değil ikinci yarısına düştüğünü hissedersin: krakowiak’ı yapan bu vurgudur."
+      de: "Klopf beim Rondothema mit, und du spürst den Akzent auf der zweiten Hälfte des Schlags statt auf der ersten: Das ist der Krakowiak."
+    links: [chopin-piano-concerto-1]
+    source: "app: content/en/pieces/chopin-piano-concerto-1.md (The big picture; III. Rondo); content/research/chopin-piano-concerto-1.md §4"
+
+  - id: chopin-piano-concerto-1-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Chopin told his friend Tytus Woyciechowski that the concerto’s slow movement was “a kind of reverie…” When and where?"
+      tr: "Chopin arkadaşı Tytus Woyciechowski’ye konçertonun yavaş bölümünün “bir tür hayal” olduğunu yazdı. Ne zaman, nerede bir hayal?"
+      de: "Chopin schrieb seinem Freund Tytus Woyciechowski, der langsame Satz des Konzerts sei „eine Art Träumerei“. Wann und wo?"
+    options:
+      - { en: "By the fire on a winter night", tr: "Bir kış gecesi, ateşin başında", de: "Am Kamin in einer Winternacht" }
+      - { en: "In moonlight on a spring evening", tr: "Bir bahar akşamı, ay ışığında", de: "In einer mondhellen Frühlingsnacht" }
+      - { en: "At dawn after a summer storm", tr: "Bir yaz fırtınasından sonra, şafakta", de: "Im Morgengrauen nach einem Gewitter" }
+      - { en: "In a garden on an autumn morning", tr: "Bir sonbahar sabahı, bir bahçede", de: "In einem Garten an einem Herbstmorgen" }
+    answer: 1
+    fact:
+      en: "The movement is close to the piano nocturnes for which Chopin became famous."
+      tr: "Bu bölüm, Chopin’i ünlü yapacak piyano noktürnlerine çok yakındır."
+      de: "Der Satz ist eng verwandt mit den Nocturnes für Klavier, mit denen Chopin berühmt wurde."
+    links: [chopin-piano-concerto-1]
+    source: "app: content/en/pieces/chopin-piano-concerto-1.md (The big picture; II. Romance); content/research/chopin-piano-concerto-1.md §4"
+
+  - id: chopin-piano-concerto-1-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Throughout the Romance, the strings play in a special way that veils their sound and leaves the piano as the only clear voice. How?"
+      tr: "Romans boyunca yaylılar seslerini örten, piyanoyu tek net ses olarak bırakan özel bir biçimde çalar. Nasıl?"
+      de: "In der ganzen Romanze spielen die Streicher auf besondere Weise, die ihren Klang verschleiert und das Klavier als einzige klare Stimme lässt. Wie?"
+    options:
+      - { en: "Muted", tr: "Sordinli", de: "Mit Dämpfer" }
+      - { en: "Plucked with the fingers", tr: "Parmakla çekerek", de: "Mit den Fingern gezupft" }
+      - { en: "With the wood of the bow", tr: "Yayın tahtasıyla", de: "Mit dem Holz des Bogens" }
+      - { en: "In harmonics, very high", tr: "Flajoleler halinde, çok tizde", de: "In Flageoletttönen, sehr hoch" }
+    answer: 0
+    fact:
+      en: "When the Romance melody comes back after the restless middle section, the tune is the same, but the piano decorates it anew."
+      tr: "Romansın ezgisi huzursuz orta kısımdan sonra geri döndüğünde ezgi aynıdır, ama piyano onu yeniden süsler."
+      de: "Wenn die Melodie der Romanze nach dem unruhigen Mittelteil zurückkehrt, bleibt sie dieselbe, doch das Klavier verziert sie neu."
+    links: [chopin-piano-concerto-1]
+    source: "app: content/en/pieces/chopin-piano-concerto-1.md (II. Romance); content/research/chopin-piano-concerto-1.md §4"
+
+  - id: chopin-piano-concerto-1-q5
+    format: painting
+    difficulty: medium
+    image: chopin-piano-concerto-1
+    prompt:
+      en: "Still water, a white villa and a rainbow after rain, in a park on the edge of Warsaw. Which piano concerto does this go with in DailyClassical?"
+      tr: "Durgun su, beyaz bir villa ve yağmur sonrası bir gökkuşağı; Varşova’nın kıyısında bir park. DailyClassical’da hangi piyano konçertosuna eşlik ediyor?"
+      de: "Stilles Wasser, eine weiße Villa und ein Regenbogen nach dem Regen, in einem Park am Rand Warschaus. Zu welchem Klavierkonzert gehört das Bild in DailyClassical?"
+    options:
+      - { en: "Grieg – Piano Concerto in A minor", tr: "Grieg – La minör Piyano Konçertosu", de: "Grieg – Klavierkonzert a-Moll", piece: grieg-piano-concerto }
+      - { en: "Brahms – Piano Concerto No. 1 in D minor", tr: "Brahms – Re minör 1. Piyano Konçertosu", de: "Brahms – Klavierkonzert Nr. 1 d-Moll", piece: brahms-piano-concerto-1 }
+      - { en: "Schumann – Piano Concerto in A minor", tr: "Schumann – La minör Piyano Konçertosu", de: "Schumann – Klavierkonzert a-Moll", piece: schumann-piano-concerto }
+      - { en: "Chopin – Piano Concerto No. 1 in E minor", tr: "Chopin – Mi minör 1. Piyano Konçertosu", de: "Chopin – Klavierkonzert Nr. 1 e-Moll", piece: chopin-piano-concerto-1 }
+    answer: 3
+    fact:
+      en: "Wincenty Kasprzycki painted *View of Morysinek* in 1834; Morysinek is a park by the Wilanów palace, on the southern edge of Warsaw."
+      tr: "Wincenty Kasprzycki *Morysinek Manzarası*’nı 1834’te yaptı; Morysinek, Varşova’nın güney ucunda, Wilanów sarayının yanında bir parktır."
+      de: "Wincenty Kasprzycki malte die *Ansicht von Morysinek* 1834; Morysinek ist ein Park beim Schloss Wilanów, am südlichen Rand Warschaus."
+    links: [chopin-piano-concerto-1]
+    source: "app: content/en/pieces/chopin-piano-concerto-1.md (painting, pairing_note); content/research/chopin-piano-concerto-1.md §3"

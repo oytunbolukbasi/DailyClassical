@@ -1,0 +1,100 @@
+piece: rimsky-korsakov-scheherazade
+questions:
+  - id: rimsky-korsakov-scheherazade-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In Rimsky-Korsakov’s Scheherazade, the storyteller herself has a voice in the orchestra. Which solo instrument?"
+      tr: "Rimski-Korsakov’un Şehrazat’ında masalcının kendisi orkestrada bir sese sahip. Hangi solo çalgı?"
+      de: "In Rimski-Korsakows Scheherazade hat die Erzählerin selbst eine Stimme im Orchester. Welches Soloinstrument?"
+    options:
+      - { en: Violin, tr: Keman, de: Violine }
+      - { en: Flute, tr: Flüt, de: Flöte }
+      - { en: Oboe, tr: Obua, de: Oboe }
+      - { en: Cello, tr: Viyolonsel, de: Violoncello }
+    answer: 0
+    fact:
+      en: "The Sultan has a theme too: a heavy phrase played in unison by low brass and strings, which opens the piece."
+      tr: "Sultan’ın da bir teması var: pes bakırların ve yaylıların unison çaldığı, eseri açan ağır bir cümle."
+      de: "Auch der Sultan hat ein Thema: eine schwere Phrase, die tiefes Blech und Streicher im Unisono spielen und mit der das Werk beginnt."
+    links: [rimsky-korsakov-scheherazade]
+    source: "app: content/en/pieces/rimsky-korsakov-scheherazade.md (The big picture; I. The Sea and Sinbad’s Ship)"
+
+  - id: rimsky-korsakov-scheherazade-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the story printed in the score of Scheherazade, how does Scheherazade save her life from the Sultan?"
+      tr: "Şehrazat’ın partisyonuna basılı öyküde Şehrazat, Sultan’dan hayatını nasıl kurtarıyor?"
+      de: "Wie rettet Scheherazade in der Geschichte, die in der Partitur abgedruckt ist, ihr Leben vor dem Sultan?"
+    options:
+      - { en: She tells him a story every night, tr: Her gece ona bir masal anlatarak, de: Jede Nacht erzählt sie eine Geschichte }
+      - { en: She sings to him every night, tr: Her gece ona şarkı söyleyerek, de: Sie singt ihm jede Nacht vor }
+      - { en: She escapes by ship, tr: Gemiyle kaçarak, de: Sie flieht mit einem Schiff }
+      - { en: She wins a game of chess, tr: Bir satranç oyununu kazanarak, de: Sie gewinnt eine Partie Schach }
+    answer: 0
+    fact:
+      en: "She keeps it up for a thousand and one nights, until the Sultan gives up his vow to have each new wife killed."
+      tr: "Bunu binbir gece sürdürüyor; sonunda Sultan her yeni karısını öldürtme yemininden vazgeçiyor."
+      de: "Sie tut es tausendundeine Nacht lang, bis der Sultan seinen Schwur aufgibt, jede neue Ehefrau töten zu lassen."
+    links: [rimsky-korsakov-scheherazade]
+    source: "app: content/en/pieces/rimsky-korsakov-scheherazade.md (The big picture)"
+
+  - id: rimsky-korsakov-scheherazade-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "As a young man Rimsky-Korsakov spent almost three years at sea, which shows in Scheherazade. What was his job then?"
+      tr: "Rimski-Korsakov gençliğinde neredeyse üç yılını denizde geçirdi ve bu Şehrazat’ta hissediliyor. O zamanki mesleği neydi?"
+      de: "Als junger Mann war Rimski-Korsakow fast drei Jahre auf See, und das hört man in Scheherazade. Welchen Beruf hatte er damals?"
+    options:
+      - { en: Naval officer, tr: Deniz subayı, de: Marineoffizier }
+      - { en: Ship’s doctor, tr: Gemi doktoru, de: Schiffsarzt }
+      - { en: Merchant, tr: Tüccar, de: Kaufmann }
+      - { en: Diplomat, tr: Diplomat, de: Diplomat }
+    answer: 0
+    fact:
+      en: "The sea fills the first and last movements: in the first, the Sultan’s own theme becomes the swell of the waves."
+      tr: "Birinci ve son bölümü deniz dolduruyor: birinci bölümde Sultan’ın kendi teması dalgaların kabarmasına dönüşüyor."
+      de: "Das Meer erfüllt den ersten und den letzten Satz: Im ersten wird das Thema des Sultans selbst zur Dünung der Wellen."
+    links: [rimsky-korsakov-scheherazade]
+    source: "app: content/en/pieces/rimsky-korsakov-scheherazade.md (The big picture; I. The Sea and Sinbad’s Ship)"
+
+  - id: rimsky-korsakov-scheherazade-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In the second movement of Scheherazade, a playful solo instrument tells the tale of the Kalendar Prince. Which?"
+      tr: "Şehrazat’ın ikinci bölümünde oyunbaz bir solo çalgı Kalender Prens’in öyküsünü anlatıyor. Hangisi?"
+      de: "Im zweiten Satz von Scheherazade erzählt ein verspieltes Soloinstrument die Geschichte des Kalender-Prinzen. Welches?"
+    options:
+      - { en: Bassoon, tr: Fagot, de: Fagott }
+      - { en: Piccolo, tr: Pikolo, de: Piccoloflöte }
+      - { en: Harp, tr: Arp, de: Harfe }
+      - { en: Viola, tr: Viyola, de: Bratsche }
+    answer: 0
+    fact:
+      en: "A kalendar was a wandering dervish; after the bassoon, other instruments retell his tale until the brass break in with a call to arms."
+      tr: "Kalender gezgin bir dervişti; fagottan sonra başka çalgılar öyküyü yeniden anlatıyor, ta ki bakırlar bir savaş çağrısıyla araya girene dek."
+      de: "Ein Kalender war ein wandernder Derwisch; nach dem Fagott erzählen andere Instrumente die Geschichte nach, bis das Blech mit einem Ruf zu den Waffen dazwischenfährt."
+    links: [rimsky-korsakov-scheherazade]
+    source: "app: content/en/pieces/rimsky-korsakov-scheherazade.md (II. The Story of the Kalendar Prince)"
+
+  - id: rimsky-korsakov-scheherazade-q5
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Rimsky-Korsakov withdrew the descriptive titles he had given the four movements of Scheherazade."
+      tr: "Efsane mi, gerçek mi? Rimski-Korsakov, Şehrazat’ın dört bölümüne verdiği betimleyici başlıkları geri çekti."
+      de: "Mythos oder Wahrheit? Rimski-Korsakow zog die beschreibenden Titel zurück, die er den vier Sätzen von Scheherazade gegeben hatte."
+    answer: fact
+    verdict:
+      en: "Fact. He wanted listeners to hear one Eastern fairy tale full of wonders, not four separate pictures. The titles are still used."
+      tr: "Gerçek. Dinleyicinin dört ayrı tablo değil, harikalarla dolu tek bir Doğu masalı duymasını istiyordu. Başlıklar yine de kullanılıyor."
+      de: "Wahrheit. Er wollte, dass man ein einziges orientalisches Märchen voller Wunder hört, nicht vier getrennte Bilder. Die Titel sind bis heute gebräuchlich."
+    fact:
+      en: "He wrote Scheherazade in the summer of 1888 at a country house south of St Petersburg; the score is dated 4 June to 7 August."
+      tr: "Şehrazat’ı 1888 yazında St. Petersburg’un güneyindeki bir yazlıkta yazdı; partisyon 4 Haziran ile 7 Ağustos arasında tarihli."
+      de: "Er schrieb Scheherazade im Sommer 1888 in einem Landhaus südlich von Sankt Petersburg; die Partitur ist vom 4. Juni bis 7. August datiert."
+    links: [rimsky-korsakov-scheherazade]
+    source: "app: content/en/pieces/rimsky-korsakov-scheherazade.md (The big picture); content/research/rimsky-korsakov-scheherazade.md §4"

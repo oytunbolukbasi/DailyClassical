@@ -1,0 +1,100 @@
+piece: wagner-tristan-prelude-and-liebestod
+questions:
+  - id: wagner-tristan-prelude-and-liebestod-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The first chord of Tristan und Isolde, the Tristan chord, does not resolve the way the ear expects. When does it finally resolve?"
+      tr: "Tristan ve Isolde’nin ilk akoru, Tristan akoru, kulağın beklediği gibi çözülmez. Sonunda ne zaman çözülür?"
+      de: "Der erste Akkord von Tristan und Isolde, der Tristan-Akkord, löst sich nicht so auf, wie das Ohr es erwartet. Wann endlich?"
+    options:
+      - { en: "At the very end of the opera", tr: "Operanın en sonunda", de: "Ganz am Schluss der Oper" }
+      - { en: "At the end of the Prelude", tr: "Prelüdün sonunda", de: "Am Ende des Vorspiels" }
+      - { en: "When Tristan drinks the potion", tr: "Tristan iksiri içtiğinde", de: "Als Tristan den Trank trinkt" }
+      - { en: "In the middle of Act II", tr: "2. perdenin ortasında", de: "Mitten im 2. Aufzug" }
+    answer: 0
+    fact:
+      en: "Wagner was reading Schopenhauer, for whom desire is endless and never satisfied."
+      tr: "Wagner o yıllarda arzunun sonsuz olduğunu ve hiç doymadığını söyleyen Schopenhauer’u okuyordu."
+      de: "Wagner las damals Schopenhauer, für den das Begehren endlos ist und nie gestillt wird."
+    links: [wagner-tristan-prelude-and-liebestod]
+    source: "app: content/en/pieces/wagner-tristan-prelude-and-liebestod.md (The big picture; Threads)"
+
+  - id: wagner-tristan-prelude-and-liebestod-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Which instruments open the Tristan Prelude with a short rising phrase, before the woodwinds answer with the Tristan chord?"
+      tr: "Tristan Prelüdü’nü, tahta üflemeliler Tristan akoruyla yanıt vermeden önce kısa, yükselen bir cümleyle hangi çalgılar açar?"
+      de: "Welche Instrumente eröffnen das Tristan-Vorspiel mit einer kurzen aufsteigenden Phrase, bevor die Holzbläser mit dem Tristan-Akkord antworten?"
+    options:
+      - { en: "The cellos", tr: "Çellolar", de: "Die Celli" }
+      - { en: "The violins", tr: "Kemanlar", de: "Die Violinen" }
+      - { en: "The horns", tr: "Kornolar", de: "Die Hörner" }
+      - { en: "The harps", tr: "Arplar", de: "Die Harfen" }
+    answer: 0
+    fact:
+      en: "Wagner marked the Prelude “Langsam und schmachtend”: slow and languishing."
+      tr: "Wagner prelüdün başına “Langsam und schmachtend”, yani yavaş ve özlem içinde, yazdı."
+      de: "Wagner überschrieb das Vorspiel mit „Langsam und schmachtend“."
+    links: [wagner-tristan-prelude-and-liebestod]
+    source: "app: content/en/pieces/wagner-tristan-prelude-and-liebestod.md (I. Prelude)"
+
+  - id: wagner-tristan-prelude-and-liebestod-q3
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Wagner himself gave the name “Liebestod” to Isolde’s final scene."
+      tr: "Efsane mi, gerçek mi? “Liebestod” adını Isolde’nin son sahnesine Wagner’in kendisi verdi."
+      de: "Mythos oder Wahrheit? Wagner selbst gab Isoldes Schlussszene den Namen „Liebestod“."
+    answer: myth
+    verdict:
+      en: "Myth. Wagner called the Prelude “Liebestod” and the ending “Transfiguration”."
+      tr: "Efsane. Wagner prelüde “Liebestod”, sona ise “Verklärung” (yüceliş) adını verdi."
+      de: "Mythos. Wagner nannte das Vorspiel „Liebestod“ und den Schluss „Verklärung“."
+    fact:
+      en: "The name stuck to the ending after Liszt used it for his piano version in 1867."
+      tr: "Bu ad, Liszt’in 1867’deki piyano uyarlamasında kullanmasından sonra son sahneye yapıştı."
+      de: "Der Name blieb am Schluss haften, nachdem Liszt ihn 1867 für seine Klavierfassung verwendet hatte."
+    links: [wagner-tristan-prelude-and-liebestod]
+    source: "app: content/en/pieces/wagner-tristan-prelude-and-liebestod.md (The big picture); content/research/wagner-tristan-prelude-and-liebestod.md (facts table)"
+
+  - id: wagner-tristan-prelude-and-liebestod-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "While composing Tristan und Isolde, Wagner was in love with the wife of his patron. Who was she?"
+      tr: "Wagner Tristan ve Isolde’yi bestelerken hamisinin karısına âşıktı. Kimdi o?"
+      de: "Während der Arbeit an Tristan und Isolde liebte Wagner die Frau seines Gönners. Wer war sie?"
+    options:
+      - { en: "Mathilde Wesendonck", tr: "Mathilde Wesendonck", de: "Mathilde Wesendonck" }
+      - { en: "Cosima Wagner", tr: "Cosima Wagner", de: "Cosima Wagner" }
+      - { en: "Clara Schumann", tr: "Clara Schumann", de: "Clara Schumann" }
+      - { en: "Marie d’Agoult", tr: "Marie d’Agoult", de: "Marie d’Agoult" }
+    answer: 0
+    fact:
+      en: "Wagner composed the opera between 1857 and 1859 in Zurich, Venice and Lucerne."
+      tr: "Wagner operayı 1857 ile 1859 arasında Zürih’te, Venedik’te ve Luzern’de besteledi."
+      de: "Wagner komponierte die Oper zwischen 1857 und 1859 in Zürich, Venedig und Luzern."
+    links: [wagner-tristan-prelude-and-liebestod]
+    source: "app: content/en/pieces/wagner-tristan-prelude-and-liebestod.md (The big picture)"
+
+  - id: wagner-tristan-prelude-and-liebestod-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Tristan und Isolde was first staged on 10 June 1865. In which city?"
+      tr: "Tristan ve Isolde ilk kez 10 Haziran 1865’te sahnelendi. Hangi şehirde?"
+      de: "Tristan und Isolde wurde am 10. Juni 1865 uraufgeführt. In welcher Stadt?"
+    options:
+      - { en: "Munich", tr: "Münih", de: "München" }
+      - { en: "Bayreuth", tr: "Bayreuth", de: "Bayreuth" }
+      - { en: "Dresden", tr: "Dresden", de: "Dresden" }
+      - { en: "Vienna", tr: "Viyana", de: "Wien" }
+    answer: 0
+    fact:
+      en: "The opera ends with Isolde’s words “unbewusst – höchste Lust”: unconscious, highest bliss."
+      tr: "Opera, Isolde’nin “unbewusst – höchste Lust” sözleriyle biter: bilinçsiz, en yüce haz."
+      de: "Die Oper endet mit Isoldes Worten „unbewusst – höchste Lust!“"
+    links: [wagner-tristan-prelude-and-liebestod]
+    source: "app: content/en/pieces/wagner-tristan-prelude-and-liebestod.md (The big picture; II. Liebestod)"

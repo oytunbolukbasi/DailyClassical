@@ -1,0 +1,100 @@
+piece: mozart-horn-concerto-4
+questions:
+  - id: mozart-horn-concerto-4-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Mozart wrote his horn concertos for a friend he had known since childhood in Salzburg. Who?"
+      tr: "Mozart korno konçertolarını Salzburg’daki çocukluğundan beri tanıdığı bir dostu için yazdı. Kimdi?"
+      de: "Mozart schrieb seine Hornkonzerte für einen Freund, den er seit seiner Kindheit in Salzburg kannte. Für wen?"
+    options:
+      - { en: Joseph Leutgeb, tr: Joseph Leutgeb, de: Joseph Leutgeb }
+      - { en: Anton Stadler, tr: Anton Stadler, de: Anton Stadler }
+      - { en: Friedrich Ramm, tr: Friedrich Ramm, de: Friedrich Ramm }
+      - { en: Giuseppe Ferlendis, tr: Giuseppe Ferlendis, de: Giuseppe Ferlendis }
+    answer: 0
+    fact:
+      en: "Mozart entered this one in his catalogue as “a Waldhorn concerto for Leitgeb”; Waldhorn, “forest horn”, is the German name of the instrument."
+      tr: "Mozart bu konçertoyu kataloğuna “Leitgeb için bir Waldhorn konçertosu” diye kaydetti; Waldhorn, “orman kornosu”, çalgının Almanca adıdır."
+      de: "Mozart trug dieses Konzert als „Ein Waldhorn konzert für den Leitgeb“ in sein Werkverzeichnis ein."
+    links: [mozart-horn-concerto-4]
+    source: "app: content/en/pieces/mozart-horn-concerto-4.md (The big picture)"
+
+  - id: mozart-horn-concerto-4-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Mozart’s score of Horn Concerto No. 4 is famous for being written in several colours of ink. How many?"
+      tr: "Mozart’ın 4. Korno Konçertosu partisyonu birkaç renk mürekkeple yazılmış olmasıyla ünlüdür. Kaç renk?"
+      de: "Mozarts Partitur des Hornkonzerts Nr. 4 ist berühmt, weil sie mit Tinte in mehreren Farben geschrieben ist. In wie vielen?"
+    options:
+      - { en: Two, tr: İki, de: Zwei }
+      - { en: Three, tr: Üç, de: Drei }
+      - { en: Four, tr: Dört, de: Vier }
+      - { en: Seven, tr: Yedi, de: Sieben }
+    answer: 2
+    fact:
+      en: "Red, green, blue and black were long read as a joke, but scholars suggest they coded how loudly or softly to play."
+      tr: "Kırmızı, yeşil, mavi ve siyah uzun süre bir şaka sanıldı; ama araştırmacılar renklerin ne kadar yüksek ya da alçak sesle çalınacağını gösterdiğini öne sürüyor."
+      de: "Rot, Grün, Blau und Schwarz galten lange als Scherz; die Forschung vermutet aber, dass die Farben angeben, wie laut oder leise zu spielen ist."
+    links: [mozart-horn-concerto-4]
+    source: "app: content/en/pieces/mozart-horn-concerto-4.md (The big picture); content/research/mozart-horn-concerto-4.md §4"
+
+  - id: mozart-horn-concerto-4-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The finale’s galloping tune in six-time calls up the horn’s old life. In which activity?"
+      tr: "Finalin altı zamanlı, dörtnala giden ezgisi kornonun eski hayatını hatırlatır. Hangi uğraşta?"
+      de: "Die galoppierende Melodie des Finales im Sechsertakt beschwört das frühere Leben des Horns herauf. Bei welcher Tätigkeit?"
+    options:
+      - { en: Hunting, tr: Av, de: Jagd }
+      - { en: Military parades, tr: Askerî geçit törenleri, de: Militärparaden }
+      - { en: Church services, tr: Kilise ayinleri, de: Gottesdienste }
+      - { en: Sea voyages, tr: Deniz yolculukları, de: Seereisen }
+    answer: 0
+    fact:
+      en: "It is one of Mozart’s best-known tunes; in 1963 Flanders and Swann set it to comic words as “Ill Wind”."
+      tr: "Mozart’ın en tanınan ezgilerinden biridir; 1963’te Flanders ve Swann onu “Ill Wind” adıyla güldürü sözlerine uyarladı."
+      de: "Sie gehört zu Mozarts bekanntesten Melodien; 1963 unterlegten ihr Flanders und Swann als „Ill Wind“ einen komischen Text."
+    links: [mozart-horn-concerto-4]
+    source: "app: content/en/pieces/mozart-horn-concerto-4.md (III. Rondo)"
+
+  - id: mozart-horn-concerto-4-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Leutgeb’s natural horn had no valves. How did he play the notes that his lips alone could not produce?"
+      tr: "Leutgeb’in doğal kornosunda piston yoktu. Yalnızca dudakla çıkaramadığı notaları nasıl çalıyordu?"
+      de: "Leutgebs Naturhorn hatte keine Ventile. Wie spielte er die Töne, die er mit den Lippen allein nicht erzeugen konnte?"
+    options:
+      - { en: Moving his hand in the bell, tr: Elini kalağın içinde oynatarak, de: Mit der Hand im Schallbecher }
+      - { en: Pressing keys on the tube, tr: Borudaki klapelere basarak, de: Mit Klappen am Rohr }
+      - { en: Using a trombone-like slide, tr: Trombon gibi bir sürgüyle, de: Mit einem Zug wie bei der Posaune }
+      - { en: Humming into the horn, tr: Kornoya mırıldanarak, de: Durch Summen ins Horn }
+    answer: 0
+    fact:
+      en: "Hand-stopping also muffles those notes, so Mozart’s runs and song-like lines asked a great deal of the player."
+      tr: "Elle kapatmak bu notaları boğuklaştırır da; bu yüzden Mozart’ın hızlı pasajları ve şarkı gibi çizgileri çalgıcıdan çok şey istiyordu."
+      de: "Die Hand dämpft diese Töne zugleich, und so verlangten Mozarts Läufe und gesangliche Linien dem Spieler viel ab."
+    links: [mozart-horn-concerto-4]
+    source: "app: content/en/pieces/mozart-horn-concerto-4.md (The big picture)"
+
+  - id: mozart-horn-concerto-4-q5
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Horn Concerto No. 4 was the fourth horn concerto Mozart wrote."
+      tr: "Efsane mi, gerçek mi? 4. Korno Konçertosu, Mozart’ın yazdığı dördüncü korno konçertosudur."
+      de: "Mythos oder Wahrheit? Das Hornkonzert Nr. 4 war das vierte Hornkonzert, das Mozart schrieb."
+    answer: myth
+    verdict:
+      en: "Myth. The number is a publisher’s; the concerto known as No. 1 was really the last, left unfinished in 1791."
+      tr: "Efsane. Numara bir yayıncıya ait; 1. diye bilinen konçerto aslında sonuncusuydu ve 1791’de yarım kaldı."
+      de: "Mythos. Die Zählung stammt von einem Verlag; das als Nr. 1 bekannte Konzert war das letzte und blieb 1791 unvollendet."
+    fact:
+      en: "Mozart’s manuscript of No. 4 survives only in part: the whole first movement is missing."
+      tr: "Mozart’ın 4. Konçerto el yazması ancak kısmen günümüze ulaştı: ilk bölümün tamamı kayıp."
+      de: "Mozarts Manuskript der Nr. 4 ist nur zum Teil erhalten: Der ganze erste Satz fehlt."
+    links: [mozart-horn-concerto-4]
+    source: "app: content/en/pieces/mozart-horn-concerto-4.md (The big picture)"

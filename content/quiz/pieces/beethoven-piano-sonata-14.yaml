@@ -1,0 +1,101 @@
+piece: beethoven-piano-sonata-14
+questions:
+  - id: beethoven-piano-sonata-14-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "“Moonlight” is not Beethoven’s word. Who compared the sonata’s first movement to moonlight on water, in the 1820s?"
+      tr: "“Ay Işığı” Beethoven’ın sözü değil. 1820’lerde sonatın ilk bölümünü su üzerindeki ay ışığına kim benzetti?"
+      de: "„Mondschein“ ist nicht Beethovens Wort. Wer verglich den ersten Satz der Sonate in den 1820er-Jahren mit Mondlicht auf dem Wasser?"
+    options:
+      - { en: "The critic Ludwig Rellstab", tr: "Eleştirmen Ludwig Rellstab", de: "Der Kritiker Ludwig Rellstab" }
+      - { en: "His pupil Carl Czerny", tr: "Öğrencisi Carl Czerny", de: "Sein Schüler Carl Czerny" }
+      - { en: "The pianist Franz Liszt", tr: "Piyanist Franz Liszt", de: "Der Pianist Franz Liszt" }
+      - { en: "His secretary Anton Schindler", tr: "Sekreteri Anton Schindler", de: "Sein Sekretär Anton Schindler" }
+    answer: 0
+    fact:
+      en: "By the late 1830s publishers in German and English were using the name."
+      tr: "1830’ların sonunda Almanca ve İngilizce yayın yapan yayıncılar bu adı kullanıyordu."
+      de: "Ende der 1830er-Jahre verwendeten deutsche und englische Verlage den Namen."
+    links: [beethoven-piano-sonata-14]
+    source: "app: content/en/pieces/beethoven-piano-sonata-14.md (The big picture)"
+
+  - id: beethoven-piano-sonata-14-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Beethoven gave the “Moonlight” Sonata a heading of his own. Which?"
+      tr: "Beethoven “Ay Işığı” Sonatı’na kendisi bir başlık koydu. Hangisi?"
+      de: "Beethoven gab der „Mondscheinsonate“ eine eigene Überschrift. Welche?"
+    options:
+      - { en: "Sonata quasi una fantasia", tr: "Sonata quasi una fantasia", de: "Sonata quasi una fantasia" }
+      - { en: "Grande sonate pathétique", tr: "Grande sonate pathétique", de: "Grande sonate pathétique" }
+      - { en: "Sonata appassionata", tr: "Sonata appassionata", de: "Sonata appassionata" }
+      - { en: "Sonata facile", tr: "Sonata facile", de: "Sonata facile" }
+    answer: 0
+    fact:
+      en: "“A sonata in the manner of a fantasy”: instead of a fast opening, it begins slowly and quietly and saves its weight for the finale."
+      tr: "“Fantezi tarzında bir sonat”: Hızlı bir açılış yerine ağır ve sessiz başlıyor, ağırlığını finale saklıyor."
+      de: "„Sonate in der Art einer Fantasie“: Statt schnell beginnt sie langsam und leise und spart ihr Gewicht für das Finale auf."
+    links: [beethoven-piano-sonata-14]
+    source: "app: content/en/pieces/beethoven-piano-sonata-14.md (The big picture)"
+
+  - id: beethoven-piano-sonata-14-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Beethoven dedicated the “Moonlight” Sonata to a young piano pupil. Who?"
+      tr: "Beethoven “Ay Işığı” Sonatı’nı genç bir piyano öğrencisine ithaf etti. Kime?"
+      de: "Beethoven widmete die „Mondscheinsonate“ einer jungen Klavierschülerin. Wem?"
+    options:
+      - { en: "Countess Giulietta Guicciardi", tr: "Kontes Giulietta Guicciardi", de: "Gräfin Giulietta Guicciardi" }
+      - { en: "Countess Therese Brunsvik", tr: "Kontes Therese Brunsvik", de: "Gräfin Therese Brunsvik" }
+      - { en: "Archduke Rudolf", tr: "Arşidük Rudolf", de: "Erzherzog Rudolf" }
+      - { en: "Countess Anna Maria Erdődy", tr: "Kontes Anna Maria Erdődy", de: "Gräfin Anna Maria Erdődy" }
+    answer: 0
+    fact:
+      en: "The sonata’s fame wore on Beethoven: he is said to have told his pupil Carl Czerny that he had written better things."
+      tr: "Sonatın ünü Beethoven’ı yordu; öğrencisi Carl Czerny’ye daha iyi şeyler yazdığını söylediği anlatılır."
+      de: "Der Ruhm der Sonate wurde Beethoven lästig: Seinem Schüler Carl Czerny soll er gesagt haben, er habe Besseres geschrieben."
+    links: [beethoven-piano-sonata-14]
+    source: "app: content/en/pieces/beethoven-piano-sonata-14.md (The big picture)"
+
+  - id: beethoven-piano-sonata-14-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Over the first movement Beethoven wrote “senza sordino”, without dampers. What does that ask the pianist to do?"
+      tr: "Beethoven ilk bölümün başına “senza sordino”, yani susturucusuz, yazdı. Bu, piyaniste ne yapmasını söylüyor?"
+      de: "Über den ersten Satz schrieb Beethoven „senza sordino“, ohne Dämpfer. Was verlangt das vom Pianisten?"
+    options:
+      - { en: "Hold the sustain pedal down", tr: "Uzatma pedalına basılı tutmasını", de: "Das Haltepedal gedrückt halten" }
+      - { en: "Play with the lid closed", tr: "Kapağı kapalı çalmasını", de: "Mit geschlossenem Deckel spielen" }
+      - { en: "Leave out all ornaments", tr: "Hiç süsleme yapmamasını", de: "Alle Verzierungen weglassen" }
+      - { en: "Play everything very loudly", tr: "Her şeyi çok gür çalmasını", de: "Alles sehr laut spielen" }
+    answer: 0
+    fact:
+      en: "Modern pianos ring longer than Beethoven’s did, so pianists change the pedal more often than the score suggests."
+      tr: "Modern piyanolar Beethoven’ınkilerden daha uzun tınlıyor; bu yüzden piyanistler pedalı partisyonun önerdiğinden daha sık değiştiriyor."
+      de: "Moderne Flügel klingen länger nach als Beethovens Instrumente, deshalb wechseln Pianistinnen und Pianisten das Pedal öfter, als die Noten nahelegen."
+    links: [beethoven-piano-sonata-14]
+    source: "app: content/en/pieces/beethoven-piano-sonata-14.md (The big picture; Threads)"
+
+  - id: beethoven-piano-sonata-14-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "All three movements of the “Moonlight” stay on the keynote C-sharp. In which key is the middle movement written?"
+      tr: "“Ay Işığı”nın üç bölümü de Do diyez temel sesinde kalıyor. Orta bölüm hangi tonda yazılmış?"
+      de: "Alle drei Sätze der „Mondscheinsonate“ bleiben auf dem Grundton Cis. In welcher Tonart ist der Mittelsatz notiert?"
+    options:
+      - { en: "D-flat major", tr: "Re bemol majör", de: "Des-Dur" }
+      - { en: "C-sharp minor", tr: "Do diyez minör", de: "cis-Moll" }
+      - { en: "E major", tr: "Mi majör", de: "E-Dur" }
+      - { en: "A major", tr: "La majör", de: "A-Dur" }
+    answer: 0
+    fact:
+      en: "D-flat sounds the same as C-sharp; the story goes that Franz Liszt called this short movement “a flower between two abysses”."
+      tr: "Re bemol, Do diyez ile aynı sesi veriyor; anlatılana göre Franz Liszt bu kısa bölüme “iki uçurum arasında bir çiçek” demiş."
+      de: "Des klingt wie Cis; Franz Liszt soll diesen kurzen Satz „eine Blume zwischen zwei Abgründen“ genannt haben."
+    links: [beethoven-piano-sonata-14]
+    source: "app: content/en/pieces/beethoven-piano-sonata-14.md (Threads; II. Allegretto)"

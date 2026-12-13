@@ -1,0 +1,100 @@
+piece: rachmaninoff-piano-concerto-3
+questions:
+  - id: rachmaninoff-piano-concerto-3-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Rachmaninoff finished his Third Piano Concerto just before his first American tour in 1909. How did he practise it on the voyage?"
+      tr: "Rahmaninov 3. Piyano Konçertosu’nu 1909’daki ilk Amerika turnesinden hemen önce bitirdi. Yolculukta eseri nasıl çalıştı?"
+      de: "Rachmaninow vollendete sein Klavierkonzert Nr. 3 kurz vor seiner ersten Amerika-Tournee 1909. Wie übte er es auf der Überfahrt?"
+    options:
+      - { en: On a silent keyboard, tr: Sessiz bir klavyede, de: Auf einer stummen Klaviatur }
+      - { en: On the ship’s grand piano, tr: Gemideki kuyruklu piyanoda, de: Am Flügel des Schiffs }
+      - { en: On a borrowed harpsichord, tr: Ödünç alınmış bir klavsende, de: Auf einem geliehenen Cembalo }
+      - { en: He did not practise at all, tr: Hiç çalışmadı, de: Er übte gar nicht }
+    answer: 0
+    fact:
+      en: "He wrote the concerto for that tour and finished it on 23 September 1909, so there was no time to practise at home."
+      tr: "Konçertoyu bu turne için yazmış ve 23 Eylül 1909’da bitirmişti; evde çalışmaya vakit kalmamıştı."
+      de: "Er schrieb das Konzert für diese Tournee und vollendete es am 23. September 1909; zu Hause blieb keine Zeit zum Üben."
+    links: [rachmaninoff-piano-concerto-3]
+    source: "app: content/en/pieces/rachmaninoff-piano-concerto-3.md (The big picture); content/research/rachmaninoff-piano-concerto-3.md §4"
+
+  - id: rachmaninoff-piano-concerto-3-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Which 1996 film made Rachmaninoff’s Third Piano Concerto famous all over again?"
+      tr: "Rahmaninov’un 3. Piyano Konçertosu’nu 1996’da yeniden ünlü yapan film hangisi?"
+      de: "Welcher Film von 1996 machte Rachmaninows Klavierkonzert Nr. 3 ein zweites Mal berühmt?"
+    options:
+      - { en: Shine, tr: Shine, de: Shine }
+      - { en: Amadeus, tr: Amadeus, de: Amadeus }
+      - { en: The Piano, tr: Piyano, de: Das Piano }
+      - { en: The Pianist, tr: Piyanist, de: Der Pianist }
+    answer: 0
+    fact:
+      en: "Rachmaninoff preferred this concerto to his Second, which he found “uncomfortable to play”."
+      tr: "Rahmaninov bu konçertoyu, “çalması rahatsız” bulduğu İkinci’ye tercih ederdi."
+      de: "Rachmaninow zog dieses Konzert seinem 2. vor, das er „unbequem zu spielen“ fand."
+    links: [rachmaninoff-piano-concerto-3]
+    source: "app: content/en/pieces/rachmaninoff-piano-concerto-3.md (The big picture)"
+
+  - id: rachmaninoff-piano-concerto-3-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "How does the piano make its first entry in Rachmaninoff’s Third Piano Concerto?"
+      tr: "Rahmaninov’un 3. Piyano Konçertosu’nda piyano ilk kez nasıl giriyor?"
+      de: "Wie setzt das Klavier in Rachmaninows Klavierkonzert Nr. 3 zum ersten Mal ein?"
+    options:
+      - { en: "A plain, chant-like melody", tr: "Sade, ilahi gibi bir melodiyle", de: "Mit einer schlichten Melodie" }
+      - { en: Thunderous chords, tr: Gök gürültüsü gibi akorlarla, de: Mit donnernden Akkorden }
+      - { en: A long solo cadenza, tr: Uzun bir solo kadansla, de: Mit einer langen Kadenz }
+      - { en: Fast runs up and down, tr: Hızlı inişli çıkışlı koşularla, de: Mit schnellen Läufen }
+    answer: 0
+    fact:
+      en: "Rachmaninoff said the melody simply wrote itself; the scholar Joseph Yasser traced it to a model in Russian church chant."
+      tr: "Rahmaninov melodinin kendiliğinden yazıldığını söyledi; araştırmacı Joseph Yasser ise onu bir kilise ilahisi modeline dayandırdı."
+      de: "Rachmaninow sagte, die Melodie habe sich von selbst geschrieben; der Musikforscher Joseph Yasser führte sie auf ein liturgisches Vorbild zurück."
+    links: [rachmaninoff-piano-concerto-3]
+    source: "app: content/en/pieces/rachmaninoff-piano-concerto-3.md (I. Allegro ma non tanto; Threads); content/research/rachmaninoff-piano-concerto-3.md §4"
+
+  - id: rachmaninoff-piano-concerto-3-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Two months after the New York premiere, Rachmaninoff played his Third Concerto again under a famous composer-conductor. Who?"
+      tr: "New York prömiyerinden iki ay sonra Rahmaninov 3. Konçerto’yu ünlü bir besteci-şefin yönetiminde yeniden çaldı. Kim?"
+      de: "Zwei Monate nach der Uraufführung in New York spielte Rachmaninow sein 3. Konzert erneut unter einem berühmten Komponisten und Dirigenten. Wem?"
+    options:
+      - { en: Gustav Mahler, tr: Gustav Mahler, de: Gustav Mahler }
+      - { en: Richard Strauss, tr: Richard Strauss, de: Richard Strauss }
+      - { en: Claude Debussy, tr: Claude Debussy, de: Claude Debussy }
+      - { en: Edward Elgar, tr: Edward Elgar, de: Edward Elgar }
+    answer: 0
+    fact:
+      en: "Rachmaninoff remembered how Mahler rehearsed every detail, long past the scheduled hour."
+      tr: "Rahmaninov, Mahler’in her ayrıntıyı öngörülen saati çoktan aşarak nasıl çalıştırdığını hep hatırladı."
+      de: "Rachmaninow erinnerte sich, wie Mahler jede Einzelheit probte, weit über die angesetzte Zeit hinaus."
+    links: [rachmaninoff-piano-concerto-3]
+    source: "app: content/en/pieces/rachmaninoff-piano-concerto-3.md (The big picture); content/research/rachmaninoff-piano-concerto-3.md §4"
+
+  - id: rachmaninoff-piano-concerto-3-q5
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Josef Hofmann, the pianist to whom Rachmaninoff dedicated his Third Concerto, made it famous."
+      tr: "Efsane mi, gerçek mi? Rahmaninov’un 3. Konçerto’yu ithaf ettiği piyanist Josef Hofmann, eseri ünlü yaptı."
+      de: "Mythos oder Wahrheit? Josef Hofmann, dem Rachmaninow sein 3. Konzert widmete, machte es berühmt."
+    answer: myth
+    verdict:
+      en: "Myth. Hofmann never played it in public; Vladimir Horowitz made it famous with his recording of 1930."
+      tr: "Efsane. Hofmann eseri hiç konserde çalmadı; onu 1930 tarihli kaydıyla Vladimir Horowitz ünlü yaptı."
+      de: "Mythos. Hofmann spielte es nie öffentlich; berühmt machte es Vladimir Horowitz mit seiner Aufnahme von 1930."
+    fact:
+      en: "For decades most pianists took the cuts Rachmaninoff allowed; today the concerto is usually played complete."
+      tr: "Onlarca yıl piyanistlerin çoğu Rahmaninov’un izin verdiği kesintileri uyguladı; bugün konçerto genellikle tam çalınıyor."
+      de: "Jahrzehntelang nutzten die meisten Pianisten die Striche, die Rachmaninow erlaubte; heute wird das Konzert meist vollständig gespielt."
+    links: [rachmaninoff-piano-concerto-3]
+    source: "app: content/en/pieces/rachmaninoff-piano-concerto-3.md (The big picture; Threads); content/research/rachmaninoff-piano-concerto-3.md §4"

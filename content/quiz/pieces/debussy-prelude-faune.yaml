@@ -1,0 +1,100 @@
+piece: debussy-prelude-faune
+questions:
+  - id: debussy-prelude-faune-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Debussy’s *Prélude à l’après-midi d’un faune* answers a poem. Who wrote it?"
+      tr: "Debussy’nin *Bir Faunun Öğleden Sonrasına Prelüd*’ü bir şiire yanıt verir. Şiir kimin?"
+      de: "Debussys *Prélude à l’après-midi d’un faune* antwortet auf ein Gedicht. Wer schrieb es?"
+    options:
+      - { en: "Paul Verlaine", tr: "Paul Verlaine", de: "Paul Verlaine" }
+      - { en: "Charles Baudelaire", tr: "Charles Baudelaire", de: "Charles Baudelaire" }
+      - { en: "Stéphane Mallarmé", tr: "Stéphane Mallarmé", de: "Stéphane Mallarmé" }
+      - { en: "Arthur Rimbaud", tr: "Arthur Rimbaud", de: "Arthur Rimbaud" }
+    answer: 2
+    fact:
+      en: "In the poem a faun, half man and half goat, wakes on a hot Sicilian afternoon, plays his pipes and dreams of two nymphs."
+      tr: "Şiirde yarı insan yarı keçi bir faun, Sicilya’da sıcak bir öğleden sonra uyanır, kavalını çalar ve iki periyi düşler."
+      de: "Im Gedicht erwacht ein Faun, halb Mensch, halb Bock, an einem heißen sizilianischen Nachmittag, spielt auf seiner Hirtenflöte und träumt von zwei Nymphen."
+    links: [debussy-prelude-faune]
+    source: "app: content/en/pieces/debussy-prelude-faune.md (The big picture); content/research/debussy-prelude-faune.md §4"
+
+  - id: debussy-prelude-faune-q2
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? After hearing Debussy’s *Prélude*, Mallarmé wrote to him that the music went further than his poem."
+      tr: "Efsane mi, gerçek mi? Mallarmé, Debussy’nin *Prelüd*’ünü dinledikten sonra ona müziğin kendi şiirinden daha ileri gittiğini yazdı."
+      de: "Mythos oder Wahrheit? Nachdem Mallarmé Debussys *Prélude* gehört hatte, schrieb er ihm, die Musik gehe weiter als sein Gedicht."
+    answer: fact
+    verdict:
+      en: "Fact. He had doubted that music could add anything, then wrote that it went further, into nostalgia and light."
+      tr: "Gerçek. Müziğin dizelerine bir şey katabileceğinden kuşkuluydu; sonra müziğin daha ileri, özleme ve ışığa uzandığını yazdı."
+      de: "Wahrheit. Er hatte bezweifelt, dass Musik etwas hinzufügen könne, und schrieb dann, sie gehe weiter, in die Wehmut und ins Licht."
+    fact:
+      en: "Debussy called his music “a very free illustration” of the poem: a succession of scenes and desires, not a story told in order."
+      tr: "Debussy müziğini şiirin “çok serbest bir resmi” diye tanımladı: sırayla anlatılan bir öykü değil, birbirini izleyen sahneler ve arzular."
+      de: "Debussy nannte seine Musik „eine sehr freie Illustration“ des Gedichts: eine Folge von Szenen und Sehnsüchten, keine der Reihe nach erzählte Geschichte."
+    links: [debussy-prelude-faune]
+    source: "app: content/en/pieces/debussy-prelude-faune.md (The big picture); content/research/debussy-prelude-faune.md §4"
+
+  - id: debussy-prelude-faune-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Which instrument opens the *Prélude* alone, with a slow, curling melody that slides down and back up?"
+      tr: "*Prelüd*’ü, aşağı kayıp geri tırmanan ağır, kıvrımlı bir ezgiyle tek başına hangi çalgı açar?"
+      de: "Welches Instrument eröffnet das *Prélude* allein, mit einer langsamen, sich windenden Melodie, die abwärts gleitet und wieder hinaufsteigt?"
+    options:
+      - { en: "Oboe", tr: "Obua", de: "Oboe" }
+      - { en: "Clarinet", tr: "Klarnet", de: "Klarinette" }
+      - { en: "Cor anglais", tr: "İngiliz kornosu", de: "Englischhorn" }
+      - { en: "Flute", tr: "Flüt", de: "Flöte" }
+    answer: 3
+    fact:
+      en: "At the first performance, in Paris on 22 December 1894, the solo was played by Georges Barrère."
+      tr: "22 Aralık 1894’te Paris’teki ilk seslendirmede soloyu Georges Barrère çaldı."
+      de: "Bei der Uraufführung am 22. Dezember 1894 in Paris spielte Georges Barrère das Solo."
+    links: [debussy-prelude-faune]
+    source: "app: content/en/pieces/debussy-prelude-faune.md (The big picture; I. Très modéré); content/research/debussy-prelude-faune.md §4"
+
+  - id: debussy-prelude-faune-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Debussy’s orchestra for the *Prélude* is small and soft. Which delicate percussion does it include?"
+      tr: "Debussy’nin *Prelüd* için kullandığı orkestra küçük ve yumuşaktır. Hangi narin vurmalı çalgıyı içerir?"
+      de: "Debussys Orchester für das *Prélude* ist klein und leise. Welches zarte Schlaginstrument gehört dazu?"
+    options:
+      - { en: "Two antique cymbals", tr: "İki antik zil", de: "Zwei antike Zimbeln" }
+      - { en: "A triangle", tr: "Bir üçgen", de: "Ein Triangel" }
+      - { en: "Tubular bells", tr: "Borulu çanlar", de: "Röhrenglocken" }
+      - { en: "A glockenspiel", tr: "Bir glockenspiel", de: "Ein Glockenspiel" }
+    answer: 0
+    fact:
+      en: "There are no trumpets, trombones or timpani, and the single climax lasts only a few seconds."
+      tr: "Orkestrada trompet, trombon ya da timpani yoktur; eserin tek doruk noktası da yalnızca birkaç saniye sürer."
+      de: "Trompeten, Posaunen und Pauken fehlen ganz, und der einzige Höhepunkt dauert nur wenige Sekunden."
+    links: [debussy-prelude-faune]
+    source: "app: content/en/pieces/debussy-prelude-faune.md (The big picture; I. Très modéré, Things to notice); content/research/debussy-prelude-faune.md §4"
+
+  - id: debussy-prelude-faune-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In 1912 the *Prélude* became a ballet for the Ballets Russes, and its frankly sensual ending caused a scandal. Who made the ballet?"
+      tr: "*Prelüd* 1912’de Rus Baleleri için bir baleye dönüştü ve açıkça şehvetli finali skandala yol açtı. Baleyi kim yaptı?"
+      de: "1912 wurde das *Prélude* zu einem Ballett für die Ballets Russes, dessen offen sinnlicher Schluss einen Skandal auslöste. Wer schuf das Ballett?"
+    options:
+      - { en: "Michel Fokine", tr: "Michel Fokine", de: "Michel Fokine" }
+      - { en: "Vaslav Nijinsky", tr: "Vaslav Nijinski", de: "Vaslav Nijinsky" }
+      - { en: "George Balanchine", tr: "George Balanchine", de: "George Balanchine" }
+      - { en: "Léonide Massine", tr: "Léonide Massine", de: "Léonide Massine" }
+    answer: 1
+    fact:
+      en: "Pierre Boulez, who conducts DailyClassical’s recording, said the faun’s flute brought new breath to the art of music."
+      tr: "DailyClassical’daki kaydı yöneten Pierre Boulez, faunun flütünün müzik sanatına yeni bir soluk getirdiğini söyledi."
+      de: "Pierre Boulez, der Dirigent der Aufnahme in DailyClassical, sagte, mit der Flöte des Fauns sei ein neuer Atem in die Musik gekommen."
+    links: [debussy-prelude-faune]
+    source: "app: content/en/pieces/debussy-prelude-faune.md (The big picture); content/research/debussy-prelude-faune.md §4"

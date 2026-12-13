@@ -1,0 +1,98 @@
+piece: shostakovich-string-quartet-8
+questions:
+  - id: shostakovich-string-quartet-8-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Every movement of the String Quartet No. 8 is built on four notes, D–E-flat–C–B, called DSCH. What do they spell?"
+      tr: "8. Yaylı Dörtlü’nün her bölümü dört nota üzerine kurulu: Re–Mi bemol–Do–Si, yani DSCH. Bu notalar neyi yazıyor?"
+      de: "Jeder Satz des Streichquartetts Nr. 8 beruht auf vier Tönen, D–Es–C–H, genannt DSCH. Was buchstabieren sie?"
+    options:
+      - { en: His own initials, tr: Kendi baş harflerini, de: Seine eigenen Initialen }
+      - { en: The name of his wife, tr: Karısının adını, de: Den Namen seiner Frau }
+      - { en: The word Dresden, tr: Dresden kelimesini, de: Das Wort Dresden }
+      - { en: The date he finished it, tr: Bitirdiği tarihi, de: Das Datum der Vollendung }
+    answer: 0
+    fact:
+      en: "In German spelling, E-flat is “Es” (S) and B is “H”, so the notes read D. Sch., for Dmitri Schostakowitsch."
+      tr: "Almanca yazımda Mi bemol “Es” (S), Si de “H” olduğu için notalar D. Sch. diye okunuyor: Dmitri Schostakowitsch."
+      de: "In deutscher Notenschrift ergeben Es (S) und H die Buchstabenfolge D. Sch.: Dmitri Schostakowitsch."
+    links: [shostakovich-string-quartet-8]
+    source: "app: content/en/pieces/shostakovich-string-quartet-8.md (The big picture); content/research/shostakovich-string-quartet-8.md (DSCH motif)"
+  - id: shostakovich-string-quartet-8-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "How long did Shostakovich take to write his String Quartet No. 8 in July 1960?"
+      tr: "Şostakoviç 8. Yaylı Dörtlü’yü Temmuz 1960’ta ne kadar sürede yazdı?"
+      de: "Wie lange brauchte Schostakowitsch im Juli 1960 für sein Streichquartett Nr. 8?"
+    options:
+      - { en: Three days, tr: Üç gün, de: Drei Tage }
+      - { en: Three weeks, tr: Üç hafta, de: Drei Wochen }
+      - { en: Three months, tr: Üç ay, de: Drei Monate }
+      - { en: Three years, tr: Üç yıl, de: Drei Jahre }
+    answer: 0
+    fact:
+      en: "He wrote it at Gohrisch, near Dresden, where he had gone to write music for a film about the bombing of the city."
+      tr: "Dörtlüyü Dresden yakınlarındaki Gohrisch’te yazdı; oraya kentin bombalanmasını anlatan bir filmin müziği için gitmişti."
+      de: "Er schrieb es in Gohrisch bei Dresden, wohin er gereist war, um Musik für einen Film über die Bombardierung der Stadt zu schreiben."
+    links: [shostakovich-string-quartet-8]
+    source: "app: content/en/pieces/shostakovich-string-quartet-8.md (The big picture); content/research/shostakovich-string-quartet-8.md"
+  - id: shostakovich-string-quartet-8-q3
+    format: painting
+    difficulty: friendly
+    image: shostakovich-string-quartet-8
+    prompt:
+      en: "A great church lies in ruins after a bombardment. Which Shostakovich piece does this painting go with in DailyClassical?"
+      tr: "Büyük bir kilise bir bombardımandan sonra yıkıntı hâlinde. DailyClassical’da bu tablo Şostakoviç’in hangi eseriyle eşleşiyor?"
+      de: "Eine große Kirche liegt nach einer Beschießung in Trümmern. Zu welchem Werk von Schostakowitsch gehört das Bild in DailyClassical?"
+    options:
+      - { piece: shostakovich-symphony-5, en: Symphony No. 5, tr: 5. Senfoni, de: Sinfonie Nr. 5 }
+      - { piece: shostakovich-symphony-7, en: "Symphony No. 7, “Leningrad”", tr: "7. Senfoni, “Leningrad”", de: "Sinfonie Nr. 7 „Leningrader“" }
+      - { piece: shostakovich-string-quartet-8, en: String Quartet No. 8, tr: 8. Yaylı Dörtlü, de: Streichquartett Nr. 8 }
+      - { piece: shostakovich-piano-concerto-2, en: Piano Concerto No. 2, tr: 2. Piyano Konçertosu, de: Klavierkonzert Nr. 2 }
+    answer: 2
+    fact:
+      en: "Bellotto painted Dresden’s Kreuzkirche, ruined in 1760; exactly two hundred years later Shostakovich wrote this quartet near the city."
+      tr: "Bellotto, 1760’ta yıkılan Dresden Kreuzkirche’sini resmetti; tam iki yüz yıl sonra Şostakoviç bu dörtlüyü kentin yakınında yazdı."
+      de: "Bellotto malte die 1760 zerstörte Dresdner Kreuzkirche; genau zweihundert Jahre später schrieb Schostakowitsch das Quartett nahe der Stadt."
+    links: [shostakovich-string-quartet-8]
+    source: "app: content/en/pieces/shostakovich-string-quartet-8.md (painting, pairing_note); content/paintings.yaml"
+  - id: shostakovich-string-quartet-8-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "To whom is the printed score of the String Quartet No. 8 dedicated?"
+      tr: "8. Yaylı Dörtlü’nün basılı partisyonu kime ithaf edilmiş?"
+      de: "Wem ist die gedruckte Partitur des Streichquartetts Nr. 8 gewidmet?"
+    options:
+      - { en: The Borodin Quartet, tr: Borodin Dörtlüsü’ne, de: Dem Borodin-Quartett }
+      - { en: The victims of fascism and war, tr: Faşizmin ve savaşın kurbanlarına, de: Den Opfern von Faschismus und Krieg }
+      - { en: His son Maxim, tr: Oğlu Maxim’e, de: Seinem Sohn Maxim }
+      - { en: The city of Dresden, tr: Dresden kentine, de: Der Stadt Dresden }
+    answer: 1
+    fact:
+      en: "To his friend Isaak Glikman he wrote, bitterly, that he had written it in memory of its author."
+      tr: "Arkadaşı Isaak Glikman’a acı bir dille, eseri yazarının anısına yazdığını söyledi."
+      de: "Seinem Freund Isaak Glikman schrieb er bitter, er habe es dem Andenken seines Autors gewidmet."
+    links: [shostakovich-string-quartet-8]
+    source: "app: content/en/pieces/shostakovich-string-quartet-8.md (The big picture); content/research/shostakovich-string-quartet-8.md"
+  - id: shostakovich-string-quartet-8-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The fourth movement quotes a love song from the Shostakovich opera that brought down Stalin’s anger on him in 1936. Which opera?"
+      tr: "Dördüncü bölüm, Şostakoviç’in 1936’da Stalin’in öfkesini üzerine çeken operasından bir aşk şarkısı alıntılıyor. Hangi opera?"
+      de: "Der vierte Satz zitiert einen Liebesgesang aus der Oper, die Schostakowitsch 1936 Stalins Zorn eintrug. Welche Oper?"
+    options:
+      - { en: The Nose, tr: Burun, de: Die Nase }
+      - { en: Lady Macbeth of the Mtsensk District, tr: Mtsensk İlçesinin Lady Macbeth’i, de: Lady Macbeth von Mzensk }
+      - { en: The Gamblers, tr: Kumarbazlar, de: Die Spieler }
+      - { en: "Moscow, Cheryomushki", tr: "Moskova, Çeryomuşki", de: "Moskau, Tscherjomuschki" }
+    answer: 1
+    fact:
+      en: "The story goes that when the Borodin Quartet played the work to him, he wept, and the players quietly packed up and left."
+      tr: "Anlatılana göre Borodin Dörtlüsü eseri ona çaldığında ağladı; çalıcılar da sessizce eşyalarını toplayıp çıktılar."
+      de: "Der Überlieferung nach weinte er, als das Borodin-Quartett ihm das Werk vorspielte, und die Musiker packten leise ein und gingen."
+    links: [shostakovich-string-quartet-8, shostakovich-symphony-5]
+    source: "app: content/en/pieces/shostakovich-string-quartet-8.md (IV. Summary, The big picture); content/research/shostakovich-string-quartet-8.md"

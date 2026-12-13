@@ -1,0 +1,100 @@
+piece: vivaldi-four-seasons-summer
+questions:
+  - id: vivaldi-four-seasons-summer-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In Vivaldi’s Summer, the solo violin breaks out of the weary heat with fast, repeated two-note calls. Which bird is it?"
+      tr: "Vivaldi’nin Yaz’ında solo keman, bitkin sıcağın içinden hızlı, yinelenen iki notalı çağrılarla fırlar. Hangi kuş bu?"
+      de: "In Vivaldis Sommer bricht die Solovioline mit schnellen, wiederholten Zweitonrufen aus der matten Hitze aus. Welcher Vogel ist das?"
+    options:
+      - { en: "The cuckoo", tr: "Guguk kuşu", de: "Der Kuckuck" }
+      - { en: "The nightingale", tr: "Bülbül", de: "Die Nachtigall" }
+      - { en: "The lark", tr: "Tarlakuşu", de: "Die Lerche" }
+      - { en: "The owl", tr: "Baykuş", de: "Die Eule" }
+    answer: 0
+    fact:
+      en: "After the cuckoo come the turtledove and the goldfinch, each painted by the solo violin."
+      tr: "Guguk kuşunun ardından kumru ve saka kuşu gelir; her birini solo keman resmeder."
+      de: "Nach dem Kuckuck folgen Turteltaube und Stieglitz, jeder von der Solovioline gemalt."
+    links: [vivaldi-four-seasons-summer]
+    source: "app: content/en/pieces/vivaldi-four-seasons-summer.md (I. Allegro non molto)"
+
+  - id: vivaldi-four-seasons-summer-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the finale of Summer the storm breaks at last. What does the hail beat down?"
+      tr: "Yaz’ın finalinde fırtına sonunda patlar. Dolu neyi yere yatırır?"
+      de: "Im Finale des Sommers bricht das Unwetter endlich los. Was schlägt der Hagel nieder?"
+    options:
+      - { en: "The corn", tr: "Ekinleri", de: "Das Korn" }
+      - { en: "The vines", tr: "Asmaları", de: "Die Reben" }
+      - { en: "The shepherd’s hut", tr: "Çobanın kulübesini", de: "Die Hütte des Hirten" }
+      - { en: "The olive trees", tr: "Zeytin ağaçlarını", de: "Die Olivenbäume" }
+    answer: 0
+    fact:
+      en: "Fast, even repetition on one note, the strings’ tremolo, is Vivaldi’s sound for heavy rain and hail."
+      tr: "Tek bir notanın hızlı, düzenli tekrarı, yani yaylıların tremolosu, Vivaldi’nin sağanak yağmur ve dolu sesidir."
+      de: "Schnelle, gleichmäßige Wiederholung eines Tons, das Tremolo der Streicher, ist Vivaldis Klang für Platzregen und Hagel."
+    links: [vivaldi-four-seasons-summer]
+    source: "app: content/en/pieces/vivaldi-four-seasons-summer.md (The big picture; III. Presto)"
+
+  - id: vivaldi-four-seasons-summer-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Summer is the only one of Vivaldi’s Four Seasons with all three movements in the same minor key."
+      tr: "Efsane mi, gerçek mi? Yaz, Vivaldi’nin Dört Mevsim’inde üç bölümü de aynı minör tonda olan tek konçertodur."
+      de: "Mythos oder Wahrheit? Der Sommer ist das einzige Konzert der Vier Jahreszeiten, dessen drei Sätze alle in derselben Molltonart stehen."
+    answer: fact
+    verdict:
+      en: "Fact. All three movements are in G minor, and the tension rises from start to finish."
+      tr: "Gerçek. Üç bölüm de Sol minördedir ve gerilim baştan sona artar."
+      de: "Wahrheit. Alle drei Sätze stehen in g-Moll, und die Spannung steigt vom Anfang bis zum Schluss."
+    fact:
+      en: "Over the weary opening phrases Vivaldi wrote “languor caused by the heat”."
+      tr: "Vivaldi bitkin açılış cümlelerinin üstüne “sıcağın verdiği bitkinlik” yazdı."
+      de: "Über die matten Anfangsphrasen schrieb Vivaldi „Ermattung durch die Hitze“."
+    links: [vivaldi-four-seasons-summer]
+    source: "app: content/en/pieces/vivaldi-four-seasons-summer.md (The big picture; I, Main ideas); content/research/vivaldi-four-seasons-summer.md (keys)"
+
+  - id: vivaldi-four-seasons-summer-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In the slow movement of Summer, the shepherd fears the thunder. What else keeps him from resting?"
+      tr: "Yaz’ın yavaş bölümünde çoban gök gürültüsünden korkar. Onu dinlenmekten alıkoyan başka ne vardır?"
+      de: "Im langsamen Satz des Sommers fürchtet der Hirte den Donner. Was raubt ihm außerdem die Ruhe?"
+    options:
+      - { en: "Swarms of flies and gnats", tr: "Sinek ve tatarcık sürüleri", de: "Schwärme von Fliegen und Mücken" }
+      - { en: "His barking dog", tr: "Havlayan köpeği", de: "Sein bellender Hund" }
+      - { en: "Bells from a distant church", tr: "Uzak bir kilisenin çanları", de: "Glocken einer fernen Kirche" }
+      - { en: "Dancing nymphs", tr: "Dans eden periler", de: "Tanzende Nymphen" }
+    answer: 0
+    fact:
+      en: "The movement’s title holds the contrast: Adagio e piano, slow and soft, against Presto e forte, fast and loud."
+      tr: "Karşıtlık bölümün başlığında yazılı: Adagio e piano, yavaş ve yumuşak; Presto e forte, hızlı ve gür."
+      de: "Der Kontrast steht schon in der Satzbezeichnung: Adagio e piano, langsam und leise, gegen Presto e forte, schnell und laut."
+    links: [vivaldi-four-seasons-summer]
+    source: "app: content/en/pieces/vivaldi-four-seasons-summer.md (II. Adagio e piano – Presto e forte)"
+
+  - id: vivaldi-four-seasons-summer-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Halfway through the first movement of Summer, gentle breezes are swept aside by a sudden wind. Which one?"
+      tr: "Yaz’ın ilk bölümünün ortasında hafif esintileri ani bir rüzgâr süpürüp götürür. Hangisi?"
+      de: "Mitten im ersten Satz des Sommers fegt ein plötzlicher Wind die sanften Brisen beiseite. Welcher?"
+    options:
+      - { en: "The north wind", tr: "Kuzey rüzgârı", de: "Der Nordwind" }
+      - { en: "The south wind", tr: "Güney rüzgârı", de: "Der Südwind" }
+      - { en: "The east wind", tr: "Doğu rüzgârı", de: "Der Ostwind" }
+      - { en: "The sea breeze", tr: "Deniz meltemi", de: "Die Meeresbrise" }
+    answer: 0
+    fact:
+      en: "The north wind becomes a second, violent refrain that has the last word in the movement."
+      tr: "Kuzey rüzgârı ikinci, şiddetli bir nakarata dönüşür ve bölümde son sözü o söyler."
+      de: "Der Nordwind wird zu einem zweiten, heftigen Refrain, der im Satz das letzte Wort behält."
+    links: [vivaldi-four-seasons-summer]
+    source: "app: content/en/pieces/vivaldi-four-seasons-summer.md (The big picture; I, Listening stops)"

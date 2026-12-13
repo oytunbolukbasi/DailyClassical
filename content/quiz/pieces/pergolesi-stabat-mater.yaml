@@ -1,0 +1,100 @@
+piece: pergolesi-stabat-mater
+questions:
+  - id: pergolesi-stabat-mater-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Pergolesi’s Stabat Mater needs only two singers, with strings and continuo. Which two voices?"
+      tr: "Pergolesi’nin Stabat Mater’i yaylılar ve continuo eşliğinde yalnızca iki şarkıcı istiyor. Hangi iki ses?"
+      de: "Pergolesis Stabat Mater braucht nur zwei Singstimmen, dazu Streicher und Continuo. Welche beiden?"
+    options:
+      - { en: Soprano and alto, tr: Soprano ve alto, de: Sopran und Alt }
+      - { en: Soprano and tenor, tr: Soprano ve tenor, de: Sopran und Tenor }
+      - { en: Tenor and bass, tr: Tenor ve bas, de: Tenor und Bass }
+      - { en: Alto and bass, tr: Alto ve bas, de: Alt und Bass }
+    answer: 0
+    fact:
+      en: "The work has twelve numbers, and duets alternate with solo arias for each of the two voices."
+      tr: "Eser on iki parçadan oluşuyor; düetler, iki sesin her birine ayrılmış solo aryalarla art arda geliyor."
+      de: "Das Werk hat zwölf Nummern; Duette wechseln mit Solo-Arien für jede der beiden Stimmen ab."
+    links: [pergolesi-stabat-mater]
+    source: "app: content/en/pieces/pergolesi-stabat-mater.md (The big picture; Movements)"
+
+  - id: pergolesi-stabat-mater-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Pergolesi wrote his Stabat Mater in the last weeks of his life, in 1736. How old was he when he died?"
+      tr: "Pergolesi Stabat Mater’i 1736’da, hayatının son haftalarında yazdı. Öldüğünde kaç yaşındaydı?"
+      de: "Pergolesi schrieb sein Stabat Mater 1736 in den letzten Wochen seines Lebens. Wie alt war er, als er starb?"
+    options:
+      - { en: "26", tr: "26", de: "26" }
+      - { en: "35", tr: "35", de: "35" }
+      - { en: "44", tr: "44", de: "44" }
+      - { en: "61", tr: "61", de: "61" }
+    answer: 0
+    fact:
+      en: "Ill with tuberculosis, he wrote it at the Franciscan monastery in Pozzuoli, near Naples, and died there in March 1736."
+      tr: "Veremle boğuşan Pergolesi eseri Napoli yakınlarındaki Pozzuoli’de bir Fransisken manastırında yazdı ve Mart 1736’da orada öldü."
+      de: "An Tuberkulose erkrankt, schrieb er es im Franziskanerkloster von Pozzuoli bei Neapel und starb dort im März 1736."
+    links: [pergolesi-stabat-mater]
+    source: "app: content/en/pieces/pergolesi-stabat-mater.md (The big picture); content/research/pergolesi-stabat-mater.md §4"
+
+  - id: pergolesi-stabat-mater-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Pergolesi finished the last page of his Stabat Mater on his deathbed."
+      tr: "Efsane mi, gerçek mi? Pergolesi, Stabat Mater’in son sayfasını ölüm döşeğinde bitirdi."
+      de: "Mythos oder Wahrheit? Pergolesi vollendete die letzte Seite seines Stabat Mater auf dem Sterbebett."
+    answer: myth
+    verdict:
+      en: "Myth. He did write it in his last weeks, but the deathbed scene is a legend."
+      tr: "Efsane. Eseri gerçekten son haftalarında yazdı, ama ölüm döşeği sahnesi bir efsane."
+      de: "Mythos. Er schrieb es zwar in seinen letzten Wochen, doch die Szene am Sterbebett ist eine Legende."
+    fact:
+      en: "Pergolesi’s own handwritten score survives: it is kept at the abbey of Monte Cassino."
+      tr: "Pergolesi’nin kendi elinden çıkma partisyon günümüze ulaştı: Monte Cassino Manastırı’nda korunuyor."
+      de: "Pergolesis eigenhändige Partitur ist erhalten: Sie liegt in der Abtei Montecassino."
+    links: [pergolesi-stabat-mater]
+    source: "app: content/en/pieces/pergolesi-stabat-mater.md (The big picture); content/research/pergolesi-stabat-mater.md §4"
+
+  - id: pergolesi-stabat-mater-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In 1774 Padre Martini found the Stabat Mater too close in style to one of Pergolesi’s comic operas. Which one?"
+      tr: "Padre Martini 1774’te Stabat Mater’i üslupça Pergolesi’nin komik operalarından birine fazla yakın buldu. Hangisi?"
+      de: "1774 fand Padre Martini das Stabat Mater zu nah am Stil einer komischen Oper Pergolesis. Welcher?"
+    options:
+      - { en: La serva padrona, tr: La serva padrona, de: La serva padrona }
+      - { en: The Barber of Seville, tr: Sevil Berberi, de: Der Barbier von Sevilla }
+      - { en: Così fan tutte, tr: Così fan tutte, de: Così fan tutte }
+      - { en: Don Pasquale, tr: Don Pasquale, de: Don Pasquale }
+    answer: 0
+    fact:
+      en: "The light, operatic style also made it hugely popular: it was the most often printed piece of music of the 18th century."
+      tr: "Hafif, operaya özgü üslup esere büyük bir sevgi de kazandırdı: 18. yüzyılın en çok basılan müzik eseri oldu."
+      de: "Der leichte Opernstil machte das Werk zugleich ungeheuer beliebt: Es war das meistgedruckte Musikstück des 18. Jahrhunderts."
+    links: [pergolesi-stabat-mater]
+    source: "app: content/en/pieces/pergolesi-stabat-mater.md (The big picture); content/research/pergolesi-stabat-mater.md §4"
+
+  - id: pergolesi-stabat-mater-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Which composer reworked Pergolesi’s Stabat Mater to a German version of Psalm 51?"
+      tr: "Hangi besteci Pergolesi’nin Stabat Mater’ini 51. Mezmur’un Almanca bir uyarlamasıyla yeniden işledi?"
+      de: "Welcher Komponist unterlegte Pergolesis Stabat Mater eine deutsche Nachdichtung von Psalm 51?"
+    options:
+      - { en: Johann Sebastian Bach, tr: Johann Sebastian Bach, de: Johann Sebastian Bach }
+      - { en: George Frideric Handel, tr: Georg Friedrich Händel, de: Georg Friedrich Händel }
+      - { en: Georg Philipp Telemann, tr: Georg Philipp Telemann, de: Georg Philipp Telemann }
+      - { en: Wolfgang Amadeus Mozart, tr: Wolfgang Amadeus Mozart, de: Wolfgang Amadeus Mozart }
+    answer: 0
+    fact:
+      en: "Bach’s version is called Tilge, Höchster, meine Sünden; Rousseau called Pergolesi’s opening “the most perfect and touching duet”."
+      tr: "Bach’ın uyarlamasının adı Tilge, Höchster, meine Sünden; Rousseau ise Pergolesi’nin açılışını “en kusursuz ve en dokunaklı düet” diye niteledi."
+      de: "Bachs Fassung heißt „Tilge, Höchster, meine Sünden“; Rousseau nannte Pergolesis Eröffnung „das vollkommenste und rührendste Duett“."
+    links: [pergolesi-stabat-mater]
+    source: "app: content/en/pieces/pergolesi-stabat-mater.md (The big picture); content/research/pergolesi-stabat-mater.md §4"

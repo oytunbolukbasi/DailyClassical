@@ -1,0 +1,100 @@
+piece: beethoven-violin-concerto
+questions:
+  - id: beethoven-violin-concerto-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "How does Beethoven’s Violin Concerto begin?"
+      tr: "Beethoven’ın Keman Konçertosu nasıl başlar?"
+      de: "Wie beginnt Beethovens Violinkonzert?"
+    options:
+      - { en: Five soft timpani strokes, tr: Beş yumuşak timpani vuruşuyla, de: Mit fünf leisen Paukenschlägen }
+      - { en: The violin alone, tr: Tek başına kemanla, de: Mit der Violine allein }
+      - { en: A loud chord for everyone, tr: Bütün orkestranın gür bir akoruyla, de: Mit einem lauten Tutti-Akkord }
+      - { en: A horn call, tr: Bir korno çağrısıyla, de: Mit einem Hornruf }
+    answer: 0
+    fact:
+      en: "The five even beats return all through the first movement, moving from the timpani to the strings, woodwinds and trumpets."
+      tr: "Beş eşit vuruş birinci bölüm boyunca geri döner; timpaniden yaylılara, tahta üflemelilere ve trompetlere geçer."
+      de: "Die fünf gleichmäßigen Schläge kehren im ganzen ersten Satz wieder und wandern von den Pauken zu Streichern, Holzbläsern und Trompeten."
+    links: [beethoven-violin-concerto]
+    source: "app: content/en/pieces/beethoven-violin-concerto.md (I. Allegro ma non troppo; Things to notice); content/research/beethoven-violin-concerto.md"
+
+  - id: beethoven-violin-concerto-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Beethoven wrote the concerto in 1806 for a leading Viennese violinist, who gave the premiere. Who?"
+      tr: "Beethoven konçertoyu 1806’da Viyana’nın önde gelen bir kemancısı için yazdı; ilk seslendirmeyi de o yaptı. Kim?"
+      de: "Beethoven schrieb das Konzert 1806 für einen führenden Wiener Geiger, der es auch uraufführte. Wer war es?"
+    options:
+      - { en: Franz Clement, tr: Franz Clement, de: Franz Clement }
+      - { en: Joseph Joachim, tr: Joseph Joachim, de: Joseph Joachim }
+      - { en: Rodolphe Kreutzer, tr: Rodolphe Kreutzer, de: Rodolphe Kreutzer }
+      - { en: Niccolò Paganini, tr: Niccolò Paganini, de: Niccolò Paganini }
+    answer: 0
+    fact:
+      en: "Beethoven is believed to have finished the solo part so late that Clement had to play some of it at sight."
+      tr: "Beethoven’ın solo partiyi o kadar geç bitirdiği sanılır ki Clement’in bir kısmını deşifre çalmak zorunda kaldığı anlatılır."
+      de: "Beethoven soll die Solostimme so spät fertiggestellt haben, dass Clement einen Teil davon vom Blatt spielen musste."
+    links: [beethoven-violin-concerto]
+    source: "app: content/en/pieces/beethoven-violin-concerto.md (The big picture); content/research/beethoven-violin-concerto.md §4"
+
+  - id: beethoven-violin-concerto-q3
+    format: four
+    difficulty: medium
+    prompt:
+      en: "After a failed premiere the concerto was rarely played for almost forty years. Who revived it in 1844, aged twelve?"
+      tr: "Başarısız bir ilk seslendirmeden sonra konçerto neredeyse kırk yıl pek çalınmadı. 1844’te on iki yaşındayken onu kim yeniden canlandırdı?"
+      de: "Nach einer missglückten Uraufführung wurde das Konzert fast vierzig Jahre kaum gespielt. Wer holte es 1844 mit zwölf Jahren zurück?"
+    options:
+      - { en: Joseph Joachim, tr: Joseph Joachim, de: Joseph Joachim }
+      - { en: Niccolò Paganini, tr: Niccolò Paganini, de: Niccolò Paganini }
+      - { en: Louis Spohr, tr: Louis Spohr, de: Louis Spohr }
+      - { en: Henri Vieuxtemps, tr: Henri Vieuxtemps, de: Henri Vieuxtemps }
+    answer: 0
+    fact:
+      en: "He played it in London with Felix Mendelssohn conducting, and it soon became one of the central works for the violin."
+      tr: "Eseri Londra’da Felix Mendelssohn’un yönetiminde çaldı; konçerto kısa sürede keman repertuvarının temel eserlerinden biri oldu."
+      de: "Er spielte es in London unter der Leitung von Felix Mendelssohn Bartholdy, und bald gehörte es zu den zentralen Werken für die Violine."
+    links: [beethoven-violin-concerto]
+    source: "app: content/en/pieces/beethoven-violin-concerto.md (The big picture); content/research/beethoven-violin-concerto.md §4"
+
+  - id: beethoven-violin-concerto-q4
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? In Beethoven’s own cadenza for the first movement, the timpani join the soloist."
+      tr: "Efsane mi, gerçek mi? Beethoven’ın birinci bölüm için yazdığı kendi kadansında timpani de solistle birlikte çalar."
+      de: "Mythos oder Wahrheit? In Beethovens eigener Kadenz zum ersten Satz spielen die Pauken mit der Solostimme zusammen."
+    answer: fact
+    verdict:
+      en: "Fact. He wrote it for his piano version of the concerto; the drum beats the opening rhythm under the soloist."
+      tr: "Gerçek. Kadansı konçertonun piyano versiyonu için yazdı; davul, solistin altında açılıştaki ritmi vurur."
+      de: "Wahrheit. Er schrieb sie für die Klavierfassung des Konzerts; die Pauke schlägt unter dem Solo den Rhythmus des Beginns."
+    fact:
+      en: "Many violinists play Fritz Kreisler’s cadenzas instead; the guide’s recording uses Beethoven’s, adapted for violin."
+      tr: "Birçok kemancı bunun yerine Fritz Kreisler’in kadanslarını çalar; rehberdeki kayıtta Beethoven’ınkiler, keman için uyarlanmış olarak çalınıyor."
+      de: "Viele Geigerinnen und Geiger spielen stattdessen die Kadenzen von Fritz Kreisler; die Aufnahme im Werkführer nutzt Beethovens, für Violine eingerichtet."
+    links: [beethoven-violin-concerto]
+    source: "app: content/en/pieces/beethoven-violin-concerto.md (The big picture; I, stop ≈ 20:00–23:40; In this recording); content/research/beethoven-violin-concerto.md §1, §4"
+
+  - id: beethoven-violin-concerto-q5
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "How does the slow movement lead into the finale?"
+      tr: "Yavaş bölüm finale nasıl bağlanır?"
+      de: "Wie geht der langsame Satz ins Finale über?"
+    options:
+      - { en: A short violin solo runs straight in, tr: Kısa bir keman solosu doğrudan bağlar, de: Ein kurzes Violinsolo leitet direkt über }
+      - { en: A long pause for retuning, tr: Akort için uzun bir ara verilir, de: Eine lange Pause zum Stimmen }
+      - { en: The orchestra replays the opening, tr: Orkestra açılışı yeniden çalar, de: Das Orchester wiederholt den Beginn }
+      - { en: A brass chorale, tr: Bakırlardan bir koral, de: Ein Blechbläserchoral }
+    answer: 0
+    fact:
+      en: "The finale is a rondo on a hunting-song tune, played first low on the violin and then shouted back by the orchestra."
+      tr: "Final, av şarkısı gibi bir ezgi üzerine bir rondodur; ezgiyi önce keman pes seste çalar, sonra orkestra gürültüyle karşılık verir."
+      de: "Das Finale ist ein Rondo über eine Jagdweise, die zuerst tief auf der Violine erklingt und dann vom Orchester laut beantwortet wird."
+    links: [beethoven-violin-concerto]
+    source: "app: content/en/pieces/beethoven-violin-concerto.md (II. Larghetto, last stop; III. Rondo: Allegro)"

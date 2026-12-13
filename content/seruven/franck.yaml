@@ -1,0 +1,129 @@
+# Generated from content/drafts/seruven/franck.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: franck
+moments:
+- id: franck-a
+  letter: A
+  free: true
+  year: 1848
+  title:
+    en: A wedding over the barricade
+    tr: Barikatın üzerinden bir düğün
+    de: Eine Hochzeit über die Barrikade
+  place:
+    en: Paris · 22 February 1848
+    tr: Paris · 22 Şubat 1848
+    de: Paris · 22. Februar 1848
+  hook_image: franck-A
+  cards:
+  - kind: hook
+    text:
+      en: Revolution is breaking out in the streets. A young piano teacher and his bride have to climb over a barricade to reach their wedding.
+      tr: Sokaklarda devrim patlak veriyor. Genç bir piyano öğretmeniyle gelini, nikâhlarına yetişmek için bir barikatın üstünden aşmak zorunda.
+      de: In den Straßen bricht die Revolution aus. Ein junger Klavierlehrer und seine Braut müssen über eine Barrikade klettern, um zu ihrer Hochzeit zu gelangen.
+    status: P
+  - kind: text
+    text:
+      en: César Franck, born in Liège, had been pushed as a child prodigy by a hard, domineering father. The family moved to Paris in 1835, and in 1842 his father took him out of the Conservatoire to earn money as a pianist and composer.
+      tr: Liège’de doğan César Franck’ı sert ve buyurgan babası, çocukluğundan beri bir harika çocuk olarak sahneye itmişti. Aile 1835’te Paris’e taşındı; babası 1842’de onu Konservatuvar’dan alıp piyanist ve besteci olarak para kazanmaya yöneltti.
+      de: César Franck, in Lüttich geboren, war von einem harten, herrischen Vater als Wunderkind vorangetrieben worden. 1835 zog die Familie nach Paris, und 1842 nahm ihn der Vater vom Conservatoire, damit er als Pianist und Komponist Geld verdiente.
+    status: D
+  - kind: text
+    text:
+      en: In Paris he fell in love with one of his piano pupils, Félicité Saillot, whose parents acted at the Comédie-Française under the name Desmousseaux. His father opposed the match. Finding a song dedicated to her among his son’s papers, he tore it up.
+      tr: Franck Paris’te piyano öğrencilerinden Félicité Saillot’ya âşık oldu. Kızın anne babası, Comédie-Française’de Desmousseaux adıyla oynayan oyunculardı. Babası bu birlikteliğe karşı çıktı; oğlunun kâğıtları arasında kıza ithaf edilmiş bir şarkı bulunca onu yırttı.
+      de: In Paris verliebte er sich in eine seiner Klavierschülerinnen, Félicité Saillot, deren Eltern unter dem Namen Desmousseaux an der Comédie-Française spielten. Der Vater war gegen die Verbindung. Als er unter den Papieren des Sohnes ein ihr gewidmetes Lied fand, zerriss er es.
+    status: D
+  - kind: text
+    text:
+      en: Soon afterwards Franck walked out of his parents’ house for good, taking only what he could carry. From then on he signed himself simply César Franck. He wanted, his biographer Léon Vallas wrote, to become a new person.
+      tr: Kısa süre sonra Franck, yalnızca taşıyabildiklerini alarak ana baba evini temelli terk etti. O günden sonra imzasını yalnızca César Franck olarak attı. Biyografi yazarı Léon Vallas’a göre yeni bir insan olmak istiyordu.
+      de: Bald darauf verließ Franck das Elternhaus für immer und nahm nur mit, was er tragen konnte. Fortan unterschrieb er nur noch mit César Franck. Er habe, so sein Biograph Léon Vallas, ein neuer Mensch werden wollen.
+    status: D
+  - kind: text
+    text:
+      en: The wedding at Notre-Dame-de-Lorette fell on the first day of the February Revolution. According to his pupil Vincent d’Indy, the wedding party had to climb a barricade, and the insurgents behind it gladly helped them across.
+      tr: Notre-Dame-de-Lorette’teki nikâh, Şubat Devrimi’nin ilk gününe denk geldi. Öğrencisi Vincent d’Indy’ye göre düğün alayı bir barikatı aşmak zorunda kaldı; barikatın arkasındaki isyancılar da onlara seve seve yardım etti.
+      de: Die Trauung in Notre-Dame-de-Lorette fiel auf den ersten Tag der Februarrevolution. Nach dem Bericht seines Schülers Vincent d’Indy musste die Hochzeitsgesellschaft über eine Barrikade steigen, und die Aufständischen dahinter halfen bereitwillig hinüber.
+    status: P
+  - kind: text
+    text:
+      en: 'His parents came to the ceremony after all. Franck settled into a life of lessons and church posts. D’Indy says he kept one rule: an hour or two every day, whatever happened, for composing or reading, “keeping time for thought”.'
+      tr: 'Ailesi sonunda nikâha geldi. Franck derslerle ve kilise görevleriyle geçen bir hayata yerleşti. D’Indy’ye göre tek bir kuralı vardı: Ne olursa olsun her gün bir iki saati beste yapmaya ya da okumaya, “düşünceye zaman ayırmaya” vermek.'
+      de: 'Die Eltern kamen am Ende doch zur Trauung. Franck richtete sich in einem Leben aus Unterricht und Kirchenämtern ein. D’Indy zufolge hielt er an einer Regel fest: jeden Tag, was auch geschah, ein oder zwei Stunden für das Komponieren oder Lesen, um sich „Zeit zum Denken“ freizuhalten.'
+    status: P
+  - kind: listen
+    piece: franck-violin-sonata
+    text:
+      en: 'Thirty-eight years later Franck wrote a wedding present of his own: a violin sonata for Eugène Ysaÿe, played to the guests on the wedding day after a hurried rehearsal.'
+      tr: 'Otuz sekiz yıl sonra Franck da bir düğün hediyesi yazdı: Eugène Ysaÿe için, düğün günü aceleyle yapılan bir provadan sonra konuklara çalınan bir keman sonatı.'
+      de: 'Achtunddreißig Jahre später schrieb Franck selbst ein Hochzeitsgeschenk: eine Violinsonate für Eugène Ysaÿe, die nach einer hastigen Probe am Hochzeitstag vor den Gästen erklang.'
+    status: D
+  - kind: sources
+    items:
+    - Vincent d’Indy, *César Franck* (1906)
+    - Léon Vallas, *César Franck* (1951)
+    - Laurence Davies, *César Franck and His Circle* (1970)
+- id: franck-b
+  letter: B
+  free: false
+  year: 1889
+  title:
+    en: The last year
+    tr: Son yıl
+    de: Das letzte Jahr
+  place:
+    en: Salle Pleyel, Paris · 19 April 1890
+    tr: Salle Pleyel, Paris · 19 Nisan 1890
+    de: Salle Pleyel, Paris · 19. April 1890
+  hook_image: franck-B
+  cards:
+  - kind: hook
+    text:
+      en: César Franck, organist and teacher, hears his new string quartet played in public for the first time. He is sixty-seven.
+      tr: Orgcu ve öğretmen César Franck, yeni yaylı çalgılar dörtlüsünü ilk kez bir konserde dinliyor. Altmış yedi yaşında.
+      de: César Franck, Organist und Lehrer, hört sein neues Streichquartett zum ersten Mal in einem Konzert. Er ist siebenundsechzig.
+    status: D
+  - kind: text
+    text:
+      en: Success had always come slowly to him. In February 1889 his Symphony in D minor was played at the Conservatoire, against the wishes of much of its orchestra. The audience was icy, the critics baffled. Asked what it meant, Franck said it was simply music.
+      tr: Başarı ona hep geç gelmişti. Şubat 1889’da Re minör Senfoni’si, orkestranın önemli bir kısmının isteksizliğine rağmen Konservatuvar’da çalındı. Dinleyiciler buz gibiydi, eleştirmenler şaşkındı. Ne anlattığı sorulduğunda Franck bunun yalnızca müzik olduğunu söyledi.
+      de: Erfolg hatte sich bei ihm immer nur langsam eingestellt. Im Februar 1889 erklang seine Sinfonie d-Moll im Conservatoire, gegen den Willen eines großen Teils des Orchesters. Das Publikum blieb eisig, die Kritik ratlos. Gefragt, was sie bedeute, sagte Franck, sie sei einfach Musik.
+    status: P
+  - kind: text
+    text:
+      en: 'The quartet had cost him months of work; he wrote the first movement at least three times. At its premiere, at a concert of the Société nationale de musique, it was greeted with thunderous applause: the first unqualified public success of his life.'
+      tr: 'Dörtlü ona aylarca emek harcatmıştı; ilk bölümü en az üç kez yazmıştı. Société nationale de musique’in konserindeki ilk seslendirmesi gök gürültüsü gibi alkışlarla karşılandı: Hayatında dinleyiciler önünde kazandığı ilk tartışmasız başarıydı.'
+      de: 'Das Quartett hatte ihn Monate gekostet; den ersten Satz schrieb er mindestens dreimal. Bei der Uraufführung in einem Konzert der Société nationale de musique brach donnernder Beifall los: der erste uneingeschränkte Publikumserfolg seines Lebens.'
+    status: D
+  - kind: text
+    text:
+      en: That July, Franck was riding in a cab when a horse-drawn tram struck it. He hit his head and fainted briefly, but seemed unhurt. In the weeks that followed, though, walking began to hurt, and little by little he withdrew from rehearsals and lessons.
+      tr: O temmuz, Franck’ın bindiği faytona atlı bir tramvay çarptı. Başını vurdu ve kısa bir süre bayıldı, ama bir şeyi yok gibiydi. Ne var ki sonraki haftalarda yürümek canını acıtmaya başladı; provalardan ve derslerden yavaş yavaş çekildi.
+      de: Im Juli saß Franck in einer Droschke, als eine Pferdebahn sie rammte. Er schlug mit dem Kopf auf und war kurz ohnmächtig, schien aber unverletzt. In den folgenden Wochen bereitete ihm das Gehen jedoch Schmerzen, und nach und nach zog er sich von Proben und Unterricht zurück.
+    status: P
+  - kind: text
+    text:
+      en: He spent his holiday at Nemours, south of Paris, and worked. There, in August and September, he finished three large pieces for organ, the *Trois Chorals*. His biographer Léon Vallas called them a kind of musical last will.
+      tr: Tatilini Paris’in güneyindeki Nemours’da geçirdi ve çalıştı. Ağustos ve eylülde orada üç büyük org eserini, *Trois Chorals*’ı bitirdi. Biyografi yazarı Léon Vallas onları bir tür müzikal vasiyetname saydı.
+      de: Die Ferien verbrachte er in Nemours südlich von Paris, und er arbeitete. Dort vollendete er im August und September drei große Orgelwerke, die *Trois Chorals*. Sein Biograph Léon Vallas nannte sie eine Art musikalisches Testament.
+    status: D
+  - kind: text
+    text:
+      en: In October, back at the Conservatoire, he caught a cold that turned into pleurisy. He died on 8 November 1890. Whether the accident played a part is still debated. At the graveside the composer Emmanuel Chabrier gave the farewell address.
+      tr: Ekimde Konservatuvar’a döndüğünde üşüttü; soğuk algınlığı plöreziye dönüştü. 8 Kasım 1890’da öldü. Kazanın bunda payı olup olmadığı hâlâ tartışılıyor. Mezarı başında veda konuşmasını besteci Emmanuel Chabrier yaptı.
+      de: Im Oktober, zurück am Conservatoire, zog er sich eine Erkältung zu, aus der eine Rippenfellentzündung wurde. Er starb am 8. November 1890. Ob der Unfall dazu beitrug, ist bis heute umstritten. Am Grab sprach der Komponist Emmanuel Chabrier die Abschiedsworte.
+    status: D
+  - kind: listen
+    piece: franck-violin-sonata
+    text:
+      en: Like the quartet, the Violin Sonata that Franck wrote four years earlier brings its themes back from one movement to the next.
+      tr: Tıpkı dörtlü gibi, Franck’ın dört yıl önce yazdığı Keman Sonatı da temalarını bir bölümden ötekine geri getirir.
+      de: Wie das Quartett lässt auch die Violinsonate, die Franck vier Jahre zuvor schrieb, ihre Themen von Satz zu Satz wiederkehren.
+    status: D
+  - kind: sources
+    items:
+    - Vincent d’Indy, *César Franck* (1906)
+    - Léon Vallas, *César Franck* (1951)
+    - 'R. J. Stove, *César Franck: His Life and Times* (2012)'
+    - "*Le Ménestrel* (1890)"

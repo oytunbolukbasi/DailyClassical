@@ -1,0 +1,96 @@
+piece: schumann-piano-quintet
+questions:
+  - id: schumann-piano-quintet-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Schumann wrote his Piano Quintet in 1842. What is that year of his life often called?"
+      tr: "Schumann Piyano Beşlisi’ni 1842’de yazdı. Hayatının bu yılı genellikle nasıl anılır?"
+      de: "Schumann schrieb sein Klavierquintett 1842. Wie nennt man dieses Jahr in seinem Leben oft?"
+    options:
+      - { en: His year of song, tr: Şarkı yılı, de: Sein Liederjahr }
+      - { en: His year of chamber music, tr: Oda müziği yılı, de: Sein Kammermusikjahr }
+      - { en: His year of symphonies, tr: Senfoni yılı, de: Sein Sinfoniejahr }
+      - { en: His year of opera, tr: Opera yılı, de: Sein Opernjahr }
+    answer: 1
+    fact:
+      en: "Until then he had written almost nothing but piano music and songs; 1842 brought three string quartets, this quintet and a piano quartet."
+      tr: "O zamana kadar neredeyse yalnızca piyano müziği ve şarkı yazmıştı; 1842 üç yaylı dörtlü, bu beşli ve bir piyano dörtlüsü getirdi."
+      de: "Bis dahin hatte er fast nur Klaviermusik und Lieder geschrieben; 1842 entstanden drei Streichquartette, dieses Quintett und ein Klavierquartett."
+    links: [schumann-piano-quintet]
+    source: "app: content/en/pieces/schumann-piano-quintet.md (The big picture); content/research/schumann-piano-quintet.md"
+  - id: schumann-piano-quintet-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The quintet’s second movement, a funeral march, became the main theme of a 1982 film. Who directed it?"
+      tr: "Beşlinin ikinci bölümü olan cenaze marşı, 1982 yapımı bir filmin ana teması oldu. Filmin yönetmeni kim?"
+      de: "Der zweite Satz des Quintetts, ein Trauermarsch, wurde zum Hauptthema eines Films von 1982. Wer führte Regie?"
+    options:
+      - { en: Federico Fellini, tr: Federico Fellini, de: Federico Fellini }
+      - { en: Stanley Kubrick, tr: Stanley Kubrick, de: Stanley Kubrick }
+      - { en: Ingmar Bergman, tr: Ingmar Bergman, de: Ingmar Bergman }
+      - { en: Andrei Tarkovsky, tr: Andrey Tarkovski, de: Andrei Tarkowski }
+    answer: 2
+    fact:
+      en: "The film was “Fanny and Alexander”; in the quintet, the march keeps coming back, each time a little changed."
+      tr: "Film “Fanny ve Alexander”dı; beşlide marş her dönüşünde biraz değişerek tekrar tekrar geliyor."
+      de: "Der Film war „Fanny und Alexander“; im Quintett kehrt der Marsch immer wieder, jedes Mal ein wenig verändert."
+    links: [schumann-piano-quintet]
+    source: "app: content/en/pieces/schumann-piano-quintet.md (II. Summary); content/research/schumann-piano-quintet.md"
+  - id: schumann-piano-quintet-q3
+    format: four
+    difficulty: medium
+    prompt:
+      en: "At a private performance in December 1842, Clara Schumann fell ill. Which composer sight-read the difficult piano part instead?"
+      tr: "Aralık 1842’deki özel bir seslendirmede Clara Schumann hastalandı. Zor piyano partisini onun yerine ilk görüşte hangi besteci çaldı?"
+      de: "Bei einer privaten Aufführung im Dezember 1842 war Clara Schumann krank. Welcher Komponist spielte den schweren Klavierpart vom Blatt?"
+    options:
+      - { en: Franz Liszt, tr: Franz Liszt, de: Franz Liszt }
+      - { en: Felix Mendelssohn, tr: Felix Mendelssohn, de: Felix Mendelssohn Bartholdy }
+      - { en: Frédéric Chopin, tr: Frédéric Chopin, de: Frédéric Chopin }
+      - { en: Johannes Brahms, tr: Johannes Brahms, de: Johannes Brahms }
+    answer: 1
+    fact:
+      en: "His suggestions led Schumann to revise the inner movements, adding a second trio to the scherzo."
+      tr: "Onun önerileri üzerine Schumann iç bölümleri gözden geçirdi ve scherzoya ikinci bir trio ekledi."
+      de: "Auf seine Anregung überarbeitete Schumann die Mittelsätze und fügte dem Scherzo ein zweites Trio hinzu."
+    links: [schumann-piano-quintet]
+    source: "app: content/en/pieces/schumann-piano-quintet.md (The big picture); content/research/schumann-piano-quintet.md"
+  - id: schumann-piano-quintet-q4
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Schumann dedicated his Piano Quintet to his wife, the pianist Clara Schumann."
+      tr: "Efsane mi, gerçek mi? Schumann Piyano Beşlisi’ni karısı, piyanist Clara Schumann’a ithaf etti."
+      de: "Mythos oder Wahrheit? Schumann widmete sein Klavierquintett seiner Frau, der Pianistin Clara Schumann."
+    answer: fact
+    verdict:
+      en: "Fact. It was written for Clara and dedicated to her."
+      tr: "Gerçek. Beşli Clara için yazıldı ve ona ithaf edildi."
+      de: "Wahrheit. Das Quintett wurde für Clara geschrieben und ihr gewidmet."
+    fact:
+      en: "She played it at the first public performance, at the Leipzig Gewandhaus on 8 January 1843, and kept it in her concerts for decades."
+      tr: "İlk halka açık seslendirmede, 8 Ocak 1843’te Leipzig Gewandhaus’ta eseri o çaldı ve onlarca yıl konserlerinde çalmayı sürdürdü."
+      de: "Sie spielte es bei der ersten öffentlichen Aufführung am 8. Januar 1843 im Leipziger Gewandhaus und behielt es jahrzehntelang im Repertoire."
+    links: [schumann-piano-quintet]
+    source: "app: content/en/pieces/schumann-piano-quintet.md (The big picture, Threads); content/research/schumann-piano-quintet.md"
+  - id: schumann-piano-quintet-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The quintet is in E-flat major, but its finale starts in a different key and stays away from home for a long time. Which key?"
+      tr: "Beşli Mi bemol majör, ama finali başka bir tonda başlıyor ve uzun süre ana tona dönmüyor. Hangi ton?"
+      de: "Das Quintett steht in Es-Dur, doch das Finale beginnt in einer anderen Tonart und bleibt lange fern der Heimat. In welcher?"
+    options:
+      - { en: G minor, tr: Sol minör, de: g-Moll }
+      - { en: D major, tr: Re majör, de: D-Dur }
+      - { en: A minor, tr: La minör, de: a-Moll }
+      - { en: F-sharp major, tr: Fa diyez majör, de: Fis-Dur }
+    answer: 0
+    fact:
+      en: "In the closing minutes Schumann combines the finale’s theme with the first movement’s opening theme in a grand double fugato."
+      tr: "Son dakikalarda Schumann finalin temasını birinci bölümün açılış temasıyla büyük bir çifte fugato içinde birleştiriyor."
+      de: "In den letzten Minuten verbindet Schumann das Thema des Finales mit dem Anfangsthema des ersten Satzes in einem großen Doppelfugato."
+    links: [schumann-piano-quintet]
+    source: "app: content/en/pieces/schumann-piano-quintet.md (IV. Summary); content/research/schumann-piano-quintet.md"

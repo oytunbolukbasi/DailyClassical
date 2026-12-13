@@ -1,0 +1,101 @@
+piece: debussy-string-quartet
+questions:
+  - id: debussy-string-quartet-q1
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Debussy meant to dedicate his String Quartet to a friend and fellow composer, who had doubts about the work. Who was he?"
+      tr: "Debussy Yaylı Dörtlü’sünü, esere çekinceyle bakan bir dostuna, besteci bir arkadaşına ithaf etmeyi düşünüyordu. Kimdi?"
+      de: "Debussy wollte sein Streichquartett einem Freund und Komponistenkollegen widmen, der Zweifel an dem Werk hatte. Wer war es?"
+    options:
+      - { en: "Gabriel Fauré", tr: "Gabriel Fauré", de: "Gabriel Fauré" }
+      - { en: "Erik Satie", tr: "Erik Satie", de: "Erik Satie" }
+      - { en: "Vincent d’Indy", tr: "Vincent d’Indy", de: "Vincent d’Indy" }
+      - { en: "Ernest Chausson", tr: "Ernest Chausson", de: "Ernest Chausson" }
+    answer: 3
+    fact:
+      en: "Debussy began a second quartet to answer his friend’s doubts, but their friendship broke off and it was never finished."
+      tr: "Debussy dostunun kuşkularına yanıt olarak ikinci bir dörtlüye başladı, ama dostlukları koptu ve o dörtlü hiç bitmedi."
+      de: "Als Antwort auf die Zweifel des Freundes begann Debussy ein zweites Quartett, doch die Freundschaft zerbrach, und es wurde nie vollendet."
+    links: [debussy-string-quartet]
+    source: "app: content/en/pieces/debussy-string-quartet.md (The big picture); content/research/debussy-string-quartet.md §4"
+
+  - id: debussy-string-quartet-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the scherzo of Debussy’s String Quartet, one instrument plays the theme again and again with the bow while the others pluck. Which?"
+      tr: "Debussy’nin Yaylı Dörtlü’sünün scherzo’sunda bir çalgı temayı yayla tekrar tekrar çalar, ötekiler parmakla çeker. Hangisi?"
+      de: "Im Scherzo von Debussys Streichquartett spielt ein Instrument das Thema immer wieder mit dem Bogen, während die anderen zupfen. Welches?"
+    options:
+      - { en: "First violin", tr: "Birinci keman", de: "Erste Violine" }
+      - { en: "Viola", tr: "Viyola", de: "Bratsche" }
+      - { en: "Cello", tr: "Çello", de: "Violoncello" }
+      - { en: "Second violin", tr: "İkinci keman", de: "Zweite Violine" }
+    answer: 1
+    fact:
+      en: "Manuel de Falla heard in this movement one of the most beautiful Andalusian dances ever written."
+      tr: "Manuel de Falla bu bölümde yazılmış en güzel Endülüs danslarından birini duydu."
+      de: "Manuel de Falla hörte in diesem Satz einen der schönsten andalusischen Tänze, die je geschrieben wurden."
+    links: [debussy-string-quartet]
+    source: "app: content/en/pieces/debussy-string-quartet.md (II. Assez vif et bien rythmé); content/research/debussy-string-quartet.md §4"
+
+  - id: debussy-string-quartet-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The whole quartet grows from one short theme that returns, transformed, in every movement. What is this technique called?"
+      tr: "Bütün dörtlü, her bölümde dönüşerek geri gelen tek bir kısa temadan büyür. Bu tekniğin adı ne?"
+      de: "Das ganze Quartett wächst aus einem kurzen Thema, das in jedem Satz verwandelt wiederkehrt. Wie heißt dieses Verfahren?"
+    options:
+      - { en: "Fugue", tr: "Füg", de: "Fuge" }
+      - { en: "Rondo form", tr: "Rondo formu", de: "Rondoform" }
+      - { en: "Cyclic form", tr: "Döngüsel form", de: "Zyklische Form" }
+      - { en: "Twelve-tone technique", tr: "On iki ton tekniği", de: "Zwölftontechnik" }
+    answer: 2
+    fact:
+      en: "It is the only work Debussy ever published with an opus number: Op. 10."
+      tr: "Debussy’nin opus numarasıyla yayımladığı tek eserdir: Op. 10."
+      de: "Es ist das einzige Werk, das Debussy je mit einer Opuszahl veröffentlichte: op. 10."
+    links: [debussy-string-quartet]
+    source: "app: content/en/pieces/debussy-string-quartet.md (The big picture; Threads); content/research/debussy-string-quartet.md §4"
+
+  - id: debussy-string-quartet-q4
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? About ten years after Debussy’s quartet, Ravel modelled his own string quartet on it."
+      tr: "Efsane mi, gerçek mi? Debussy’nin dörtlüsünden yaklaşık on yıl sonra Ravel kendi yaylı dörtlüsünü onu örnek alarak yazdı."
+      de: "Mythos oder Wahrheit? Etwa zehn Jahre nach Debussys Quartett nahm Ravel es sich für sein eigenes Streichquartett zum Vorbild."
+    answer: fact
+    verdict:
+      en: "Fact. Critics in 1893 were puzzled, but ten years later Ravel took it as his model."
+      tr: "Gerçek. 1893’te eleştirmenler şaşırmıştı, ama on yıl sonra Ravel onu kendine örnek aldı."
+      de: "Wahrheit. 1893 waren die Kritiker ratlos, doch zehn Jahre später diente es Ravel als Vorbild."
+    fact:
+      en: "After an early performance, one Belgian critic called the quartet more of a hallucination than a dream."
+      tr: "İlk seslendirmelerden birinin ardından Belçikalı bir eleştirmen dörtlüye düşten çok bir sanrı dedi."
+      de: "Nach einer frühen Aufführung nannte ein belgischer Kritiker das Quartett eher eine Halluzination als einen Traum."
+    links: [debussy-string-quartet, ravel-string-quartet]
+    source: "app: content/en/pieces/debussy-string-quartet.md (The big picture; Threads); content/research/debussy-string-quartet.md §4"
+
+  - id: debussy-string-quartet-q5
+    format: painting
+    difficulty: medium
+    image: debussy-string-quartet
+    prompt:
+      en: "One cathedral façade, painted more than thirty times in changing light. This Monet goes with a string quartet in DailyClassical. Which one?"
+      tr: "Bir katedral cephesi, değişen ışıkta otuzu aşkın kez boyanmış. Bu Monet tablosu DailyClassical’da bir yaylı dörtlüye eşlik ediyor. Hangisine?"
+      de: "Eine Kathedralenfassade, mehr als dreißigmal in wechselndem Licht gemalt. Dieses Bild von Monet gehört in DailyClassical zu einem Streichquartett. Zu welchem?"
+    options:
+      - { en: "Ravel – String Quartet in F major", tr: "Ravel – Fa majör Yaylı Dörtlü", de: "Ravel – Streichquartett F-Dur", piece: ravel-string-quartet }
+      - { en: "Borodin – String Quartet No. 2", tr: "Borodin – 2. Yaylı Dörtlü", de: "Borodin – Streichquartett Nr. 2", piece: borodin-string-quartet-2 }
+      - { en: "Debussy – String Quartet in G minor", tr: "Debussy – Sol minör Yaylı Dörtlü", de: "Debussy – Streichquartett g-Moll", piece: debussy-string-quartet }
+      - { en: "Dvořák – String Quartet No. 12", tr: "Dvořák – 12. Yaylı Dörtlü", de: "Dvořák – Streichquartett Nr. 12", piece: dvorak-string-quartet-12 }
+    answer: 2
+    fact:
+      en: "The Ysaÿe Quartet, led by the Belgian violinist Eugène Ysaÿe, gave the first performance in Paris on 29 December 1893."
+      tr: "İlk seslendirmeyi Belçikalı kemancı Eugène Ysaÿe’nin yönettiği Ysaÿe Dörtlüsü, 29 Aralık 1893’te Paris’te yaptı."
+      de: "Das Ysaÿe-Quartett mit dem belgischen Geiger Eugène Ysaÿe an der ersten Violine spielte die Uraufführung am 29. Dezember 1893 in Paris."
+    links: [debussy-string-quartet]
+    source: "app: content/en/pieces/debussy-string-quartet.md (painting, pairing_note; The big picture); content/research/debussy-string-quartet.md §3–4"

@@ -1,0 +1,100 @@
+piece: brahms-ein-deutsches-requiem
+questions:
+  - id: brahms-ein-deutsches-requiem-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "A requiem is usually the Latin Mass for the dead. Where did Brahms take the words of Ein deutsches Requiem from?"
+      tr: "Requiem genellikle ölüler için Latince okunan ayindir. Brahms, Ein deutsches Requiem’in sözlerini nereden aldı?"
+      de: "Ein Requiem ist gewöhnlich die lateinische Totenmesse. Woher nahm Brahms die Worte für Ein deutsches Requiem?"
+    options:
+      - { en: "Luther’s German Bible", tr: "Luther’in Almanca İncil’i", de: "Luthers deutsche Bibel" }
+      - { en: "The Latin Mass for the dead", tr: "Latince ölüler ayini", de: "Die lateinische Totenmesse" }
+      - { en: "Poems by Goethe", tr: "Goethe’nin şiirleri", de: "Gedichte von Goethe" }
+      - { en: "Poems by Friedrich Rückert", tr: "Friedrich Rückert’in şiirleri", de: "Gedichte von Friedrich Rückert" }
+    answer: 0
+    fact:
+      en: "Brahms said he would gladly have called it “a human Requiem”: the word “German” refers only to the language."
+      tr: "Brahms esere seve seve “bir insan Requiem’i” diyebileceğini söyledi: “Alman” sözcüğü yalnızca dili anlatır."
+      de: "Brahms schrieb, dass er „recht gern auch das ‚Deutsch‘ fortließe und einfach den ‚Menschen‘ setzte“; „Deutsch“ meint nur die Sprache."
+    links: [brahms-ein-deutsches-requiem]
+    source: "app: content/en/pieces/brahms-ein-deutsches-requiem.md (The big picture); content/research/brahms-ein-deutsches-requiem.md"
+
+  - id: brahms-ein-deutsches-requiem-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The first movement, “Blessed are they that mourn”, has a low, warm sound because one section of the orchestra is left out. Which one?"
+      tr: "“Ne mutlu yas tutanlara” diye başlayan ilk bölümün sesi pes ve sıcaktır, çünkü orkestranın bir grubu hiç çalmaz. Hangisi?"
+      de: "Der erste Satz, „Selig sind, die da Leid tragen“, klingt tief und warm, weil eine Gruppe des Orchesters ganz fehlt. Welche?"
+    options:
+      - { en: Violins, tr: Kemanlar, de: Violinen }
+      - { en: Violas, tr: Viyolalar, de: Bratschen }
+      - { en: Cellos, tr: Viyolonseller, de: Celli }
+      - { en: Horns, tr: Kornolar, de: Hörner }
+    answer: 0
+    fact:
+      en: "The harp is first heard only in the movement’s last minute, and it returns at the very end of the whole work."
+      tr: "Arp ilk kez ancak bu bölümün son dakikasında duyulur ve bütün eserin en sonunda yeniden döner."
+      de: "Die Harfe erklingt erst in der letzten Minute dieses Satzes zum ersten Mal und kehrt ganz am Ende des Werks zurück."
+    links: [brahms-ein-deutsches-requiem]
+    source: "app: content/en/pieces/brahms-ein-deutsches-requiem.md (I; VII); content/research/brahms-ein-deutsches-requiem.md (no violins in I; harps at the close of I and VII)"
+
+  - id: brahms-ein-deutsches-requiem-q3
+    format: four
+    difficulty: medium
+    prompt:
+      en: "On Good Friday 1868 Brahms conducted the first full performance of six movements, and it made his name. Where?"
+      tr: "Brahms, 1868’in Kutsal Cuma günü altı bölümün ilk tam seslendirmesini yönetti ve adını duyurdu. Nerede?"
+      de: "Am Karfreitag 1868 dirigierte Brahms die erste vollständige Aufführung der sechs Sätze, und sie machte ihn berühmt. Wo?"
+    options:
+      - { en: "Bremen Cathedral", tr: "Bremen Katedrali", de: "Bremer Dom" }
+      - { en: "St Stephen’s Cathedral, Vienna", tr: "Aziz Stefan Katedrali, Viyana", de: "Stephansdom, Wien" }
+      - { en: "St Thomas Church, Leipzig", tr: "Aziz Thomas Kilisesi, Leipzig", de: "Thomaskirche, Leipzig" }
+      - { en: "St Michael’s Church, Hamburg", tr: "Aziz Mikail Kilisesi, Hamburg", de: "Michaeliskirche, Hamburg" }
+    answer: 0
+    fact:
+      en: "Vienna had heard the first three movements on 1 December 1867, and that performance went badly."
+      tr: "Viyana ilk üç bölümü 1 Aralık 1867’de duymuştu ve o seslendirme kötü geçmişti."
+      de: "In Wien waren die ersten drei Sätze schon am 1. Dezember 1867 erklungen, und diese Aufführung ging schief."
+    links: [brahms-ein-deutsches-requiem]
+    source: "app: content/en/pieces/brahms-ein-deutsches-requiem.md (The big picture); content/research/brahms-ein-deutsches-requiem.md"
+
+  - id: brahms-ein-deutsches-requiem-q4
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "After the 1868 premiere Brahms added a new fifth movement, “Ye now therefore have sorrow”. Which solo voice sings it?"
+      tr: "Brahms, 1868’deki ilk seslendirmeden sonra esere yeni bir beşinci bölüm ekledi: “Şimdi kederlisiniz”. Onu hangi solo ses söyler?"
+      de: "Nach der Uraufführung 1868 fügte Brahms einen neuen fünften Satz hinzu, „Ihr habt nun Traurigkeit“. Welche Solostimme singt ihn?"
+    options:
+      - { en: Soprano, tr: Soprano, de: Sopran }
+      - { en: Baritone, tr: Bariton, de: Bariton }
+      - { en: Tenor, tr: Tenor, de: Tenor }
+      - { en: Alto, tr: Alto, de: Alt }
+    answer: 0
+    fact:
+      en: "Beneath her the choir sings “I will comfort you, as one whom his mother comforteth”; Brahms’s mother had died in 1865."
+      tr: "Altında koro “Annesinin teselli ettiği biri gibi, ben de sizi teselli edeceğim” diye söyler; Brahms’ın annesi 1865’te ölmüştü."
+      de: "Unter ihr singt der Chor: „Ich will euch trösten, wie einen seine Mutter tröstet“; Brahms’ Mutter war 1865 gestorben."
+    links: [brahms-ein-deutsches-requiem]
+    source: "app: content/en/pieces/brahms-ein-deutsches-requiem.md (The big picture; V); content/de/pieces/brahms-ein-deutsches-requiem.md (Luther wording); content/research/brahms-ein-deutsches-requiem.md"
+
+  - id: brahms-ein-deutsches-requiem-q5
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? When Bremen Cathedral’s music director asked Brahms to add words about Christ’s redeeming death, he agreed."
+      tr: "Efsane mi, gerçek mi? Bremen Katedrali’nin müzik direktörü İsa’nın kurtarıcı ölümüne dair sözler eklemesini isteyince Brahms kabul etti."
+      de: "Mythos oder Wahrheit? Als der Musikdirektor des Bremer Doms Worte über Christi Erlösungstod verlangte, gab Brahms nach."
+    answer: myth
+    verdict:
+      en: "Myth. He refused: the Requiem never mentions Christ’s death and redemption."
+      tr: "Efsane. Reddetti: Requiem’de İsa’nın ölümünden ve kurtuluştan hiç söz edilmez."
+      de: "Mythos. Er lehnte ab: Das Requiem erwähnt Christi Tod und die Erlösung nirgends."
+    fact:
+      en: "The first and the last word of the work are the same: “selig”, “blessed”."
+      tr: "Eserin ilk ve son sözcüğü aynıdır: “selig”, yani “ne mutlu”."
+      de: "Das erste und das letzte Wort des Werks sind dieselben: „selig“."
+    links: [brahms-ein-deutsches-requiem]
+    source: "app: content/en/pieces/brahms-ein-deutsches-requiem.md (Threads; VII); content/research/brahms-ein-deutsches-requiem.md (Reinthaler)"

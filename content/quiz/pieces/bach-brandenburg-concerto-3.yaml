@@ -1,0 +1,102 @@
+piece: bach-brandenburg-concerto-3
+questions:
+  - id: bach-brandenburg-concerto-3-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Brandenburg Concerto No. 3 is written for three equal teams of three players. Which instruments make up the teams?"
+      tr: "3. Brandenburg Konçertosu, üçer kişilik üç eşit takım için yazılmış. Takımları hangi çalgılar oluşturuyor?"
+      de: "Das Brandenburgische Konzert Nr. 3 ist für drei gleich starke Gruppen zu je drei Spielern geschrieben. Welche Instrumente?"
+    options:
+      - { en: "Violins, violas, cellos", tr: "Keman, viyola, viyolonsel", de: "Violinen, Bratschen, Celli" }
+      - { en: "Flutes, oboes, bassoons", tr: "Flüt, obua, fagot", de: "Flöten, Oboen, Fagotte" }
+      - { en: "Trumpets, horns, trombones", tr: "Trompet, korno, trombon", de: "Trompeten, Hörner, Posaunen" }
+      - { en: "Violins, oboes, recorders", tr: "Keman, obua, blokflüt", de: "Violinen, Oboen, Blockflöten" }
+    answer: 0
+    fact:
+      en: "There is no soloist: any of the nine players may step forward with the tune for a moment, over a bass line and harpsichord."
+      tr: "Bir solist yok: Dokuz çalgıcıdan herhangi biri, bas çizgisi ve klavsenin üzerinde ezgiyle bir an öne çıkabiliyor."
+      de: "Ein Solo gibt es nicht: Jeder der neun Spieler kann für einen Moment mit der Melodie hervortreten, über Bass und Cembalo."
+    links: [bach-brandenburg-concerto-3]
+    source: "app: content/en/pieces/bach-brandenburg-concerto-3.md (The big picture, Threads)"
+
+  - id: bach-brandenburg-concerto-3-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The middle movement of Brandenburg Concerto No. 3 is famous for being almost empty. What did Bach write there?"
+      tr: "3. Brandenburg Konçertosu’nun orta bölümü neredeyse boş olmasıyla ünlü. Bach oraya ne yazdı?"
+      de: "Der Mittelsatz des Brandenburgischen Konzerts Nr. 3 ist berühmt, weil er fast leer ist. Was schrieb Bach dort hin?"
+    options:
+      - { en: "One bar with two chords", tr: "İki akorluk tek bir ölçü", de: "Einen Takt mit zwei Akkorden" }
+      - { en: "A single held note", tr: "Uzatılan tek bir nota", de: "Einen einzigen gehaltenen Ton" }
+      - { en: "The word “Improvise”", tr: "“Doğaçla” sözcüğü", de: "Das Wort „Improvisieren“" }
+      - { en: "Nothing at all", tr: "Hiçbir şey", de: "Gar nichts" }
+    answer: 0
+    fact:
+      en: "Every ensemble fills the gap its own way; in DailyClassical’s recording Trevor Pinnock uses a slow movement from Bach’s violin sonata BWV 1019a."
+      tr: "Her topluluk bu boşluğu kendince dolduruyor; DailyClassical’daki kayıtta Trevor Pinnock, Bach’ın BWV 1019a keman sonatından bir ağır bölüm çalıyor."
+      de: "Jedes Ensemble füllt die Lücke auf eigene Weise; in der Aufnahme in DailyClassical spielt Trevor Pinnock einen langsamen Satz aus Bachs Violinsonate BWV 1019a."
+    links: [bach-brandenburg-concerto-3]
+    source: "app: content/en/pieces/bach-brandenburg-concerto-3.md (The big picture; II. Adagio)"
+
+  - id: bach-brandenburg-concerto-3-q3
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Bach called his set simply “Six concertos for several instruments”. Where does the name “Brandenburg” come from?"
+      tr: "Bach bu diziye yalnızca “Birkaç çalgı için altı konçerto” demişti. “Brandenburg” adı nereden geliyor?"
+      de: "Bach nannte die Sammlung schlicht „Sechs Konzerte für mehrere Instrumente“. Woher stammt der Name „Brandenburgisch“?"
+    options:
+      - { en: "The margrave he sent them to", tr: "Eserleri gönderdiği uç beyi", de: "Vom Markgrafen, dem er sie schickte" }
+      - { en: "The town of their premiere", tr: "İlk seslendirildikleri kasaba", de: "Vom Ort der Uraufführung" }
+      - { en: "Bach’s publisher", tr: "Bach’ın yayıncısı", de: "Von Bachs Verleger" }
+      - { en: "The orchestra that played them", tr: "Onları çalan orkestra", de: "Vom Orchester, das sie spielte" }
+    answer: 0
+    fact:
+      en: "Bach copied them out in his own hand and sent them to Christian Ludwig, Margrave of Brandenburg-Schwedt, with a French dedication dated 24 March 1721."
+      tr: "Bach konçertoları kendi eliyle temize çekti ve 24 Mart 1721 tarihli Fransızca bir ithafla Brandenburg-Schwedt Uç Beyi Christian Ludwig’e gönderdi."
+      de: "Bach schrieb sie eigenhändig ab und schickte sie mit einer französischen Widmung vom 24. März 1721 an Christian Ludwig, Markgraf von Brandenburg-Schwedt."
+    links: [bach-brandenburg-concerto-3]
+    source: "app: content/en/pieces/bach-brandenburg-concerto-3.md (The big picture)"
+
+  - id: bach-brandenburg-concerto-3-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In 1729 Bach reused the first movement of Brandenburg No. 3, with added oboes and horns. As the opening of what?"
+      tr: "Bach 1729’da 3. Brandenburg’un ilk bölümünü obua ve kornolar ekleyerek yeniden kullandı. Neyin açılışı olarak?"
+      de: "1729 verwendete Bach den ersten Satz des 3. Brandenburgischen Konzerts erneut, mit Oboen und Hörnern. Als Beginn wovon?"
+    options:
+      - { en: "A church cantata", tr: "Bir kilise kantatı", de: "Einer Kirchenkantate" }
+      - { en: "An opera", tr: "Bir opera", de: "Einer Oper" }
+      - { en: "An organ concerto", tr: "Bir org konçertosu", de: "Eines Orgelkonzerts" }
+      - { en: "The Mass in B minor", tr: "Si minör Missa", de: "Der Messe h-Moll" }
+    answer: 0
+    fact:
+      en: "It became the Sinfonia of the cantata “Ich liebe den Höchsten von ganzem Gemüte”, BWV 174; No. 3 is the shortest of the six concertos."
+      tr: "Bölüm, “Ich liebe den Höchsten von ganzem Gemüte” (BWV 174) kantatının sinfoniası oldu; 3. Konçerto altı konçertonun en kısası."
+      de: "Er wurde zur Sinfonia der Kantate „Ich liebe den Höchsten von ganzem Gemüte“ BWV 174; Nr. 3 ist das kürzeste der sechs Konzerte."
+    links: [bach-brandenburg-concerto-3]
+    source: "app: content/en/pieces/bach-brandenburg-concerto-3.md (The big picture)"
+
+  - id: bach-brandenburg-concerto-3-q5
+    format: painting
+    difficulty: friendly
+    image: bach-brandenburg-concerto-3
+    prompt:
+      en: "Three string players crowd round one table of music in a Venetian drawing room. Which piece does this painting go with in DailyClassical?"
+      tr: "Venedik’te bir salonda üç yaylı çalgıcı tek bir nota masasının başına toplanmış. Tablo DailyClassical’da hangi esere eşlik ediyor?"
+      de: "Drei Streicher drängen sich in einem venezianischen Salon um ein Notenpult. Zu welchem Werk gehört das Bild in DailyClassical?"
+    options:
+      - { piece: bach-brandenburg-concerto-3, en: "Bach: Brandenburg Concerto No. 3", tr: "Bach: 3. Brandenburg Konçertosu", de: "Bach: Brandenburgisches Konzert Nr. 3" }
+      - { piece: corelli-concerto-grosso-op-6-8, en: "Corelli: Christmas Concerto", tr: "Corelli: Noel Konçertosu", de: "Corelli: Weihnachtskonzert" }
+      - { piece: vivaldi-four-seasons-spring, en: "Vivaldi: The Four Seasons, Spring", tr: "Vivaldi: Dört Mevsim, İlkbahar", de: "Vivaldi: Die vier Jahreszeiten, Frühling" }
+      - { piece: pachelbel-canon, en: "Pachelbel: Canon and Gigue", tr: "Pachelbel: Kanon ve Gigue", de: "Pachelbel: Kanon und Gigue" }
+    answer: 0
+    fact:
+      en: "Pietro Longhi painted The Little Concert in 1741, two decades after Bach’s concerto for strings in groups of three."
+      tr: "Pietro Longhi “Küçük Konser”i 1741’de, Bach’ın üçlü gruplar hâlindeki yaylılar için yazdığı konçertodan yirmi yıl sonra yaptı."
+      de: "Pietro Longhi malte „Das kleine Konzert“ 1741, zwei Jahrzehnte nach Bachs Konzert für Streicher in Dreiergruppen."
+    links: [bach-brandenburg-concerto-3]
+    source: "app: content/en/pieces/bach-brandenburg-concerto-3.md (painting, pairing_note)"

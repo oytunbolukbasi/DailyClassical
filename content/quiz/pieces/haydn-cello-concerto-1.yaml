@@ -1,0 +1,97 @@
+piece: haydn-cello-concerto-1
+questions:
+  - id: haydn-cello-concerto-1-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "For two centuries this concerto was known only from its opening theme in Haydn’s catalogue. Where was a copy found in 1961?"
+      tr: "Bu konçerto iki yüzyıl boyunca yalnızca Haydn’ın kataloğundaki açılış temasından biliniyordu. 1961’de bir kopyası nerede bulundu?"
+      de: "Zwei Jahrhunderte lang kannte man dieses Konzert nur durch sein Anfangsthema in Haydns Werkverzeichnis. Wo fand man 1961 eine Abschrift?"
+    options:
+      - { en: "Prague", tr: "Prag", de: "In Prag" }
+      - { en: "Vienna", tr: "Viyana", de: "In Wien" }
+      - { en: "Budapest", tr: "Budapeşte", de: "In Budapest" }
+      - { en: "London", tr: "Londra", de: "In London" }
+    answer: 0
+    fact:
+      en: "The musicologist Oldřich Pulkert found it in the National Museum. A few doubts were raised, but most experts accept it as Haydn’s."
+      tr: "Kopyayı müzikolog Oldřich Pulkert Ulusal Müze’de buldu. Bazı kuşkular dile getirildi ama uzmanların çoğu eseri Haydn’ın kabul ediyor."
+      de: "Der Musikwissenschaftler Oldřich Pulkert fand sie im Nationalmuseum. Es gab einige Zweifel, doch die meisten Fachleute halten das Werk für echt."
+    links: [haydn-cello-concerto-1]
+    source: "app: content/en/pieces/haydn-cello-concerto-1.md; content/research/haydn-cello-concerto-1.md"
+  - id: haydn-cello-concerto-1-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Haydn wrote this concerto in the early 1760s for a friend. Who was he?"
+      tr: "Haydn bu konçertoyu 1760’ların başında bir dostu için yazdı. Kimdi bu dost?"
+      de: "Haydn schrieb dieses Konzert Anfang der 1760er-Jahre für einen Freund. Wer war das?"
+    options:
+      - { en: "The cellist in his prince’s orchestra", tr: "Prensinin orkestrasındaki viyolonselci", de: "Der Cellist im Orchester seines Fürsten" }
+      - { en: "His younger brother Michael", tr: "Küçük kardeşi Michael", de: "Sein jüngerer Bruder Michael" }
+      - { en: "Prince Esterházy himself", tr: "Prens Esterházy’nin kendisi", de: "Fürst Esterházy selbst" }
+      - { en: "A visiting London cellist", tr: "Londra’dan gelen bir viyolonselci", de: "Ein Cellist aus London zu Gast" }
+    answer: 0
+    fact:
+      en: "His name was Joseph Franz Weigl, and the solo part is full of what he did well: chords, fast repeated notes, very high passages."
+      tr: "Adı Joseph Franz Weigl’di; solo partisi onun iyi yaptığı şeylerle dolu: akorlar, hızlı tekrar eden notalar, çok tiz pasajlar."
+      de: "Er hieß Joseph Franz Weigl, und der Solopart steckt voller Dinge, die er gut konnte: Akkorde, schnelle Tonwiederholungen, sehr hohe Passagen."
+    links: [haydn-cello-concerto-1]
+    source: "app: content/en/pieces/haydn-cello-concerto-1.md"
+  - id: haydn-cello-concerto-1-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In all three movements the cello makes the same kind of entry, Haydn’s signature in this concerto. What is it?"
+      tr: "Viyolonsel üç bölümün üçünde de aynı biçimde girer; bu, Haydn’ın bu konçertodaki imzasıdır. Nasıl girer?"
+      de: "In allen drei Sätzen setzt das Cello auf dieselbe Art ein, Haydns Markenzeichen in diesem Konzert. Wie?"
+    options:
+      - { en: "On a single long, held note", tr: "Tek, uzun tutulan bir notayla", de: "Mit einem einzigen langen Ton" }
+      - { en: "With a solo cadenza", tr: "Solo bir kadansla", de: "Mit einer Solokadenz" }
+      - { en: "With plucked chords", tr: "Parmakla çekilen akorlarla", de: "Mit gezupften Akkorden" }
+      - { en: "Alone, before the orchestra", tr: "Orkestradan önce, tek başına", de: "Allein, noch vor dem Orchester" }
+    answer: 0
+    fact:
+      en: "The last of these long-note entries, in the finale, is on a piercing high G."
+      tr: "Bu uzun nota girişlerinin sonuncusu, finalde, keskin ve tiz bir Sol notasıdır."
+      de: "Der letzte dieser Einsätze mit langem Ton, im Finale, liegt auf einem durchdringend hohen G."
+    links: [haydn-cello-concerto-1]
+    source: "app: content/en/pieces/haydn-cello-concerto-1.md"
+  - id: haydn-cello-concerto-1-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In the slow movement, part of Haydn’s small orchestra falls silent and only the strings accompany the cello. Who drops out?"
+      tr: "Ağır bölümde Haydn’ın küçük orkestrasının bir kısmı susar ve viyolonsele yalnızca yaylılar eşlik eder. Kimler susar?"
+      de: "Im langsamen Satz verstummt ein Teil von Haydns kleinem Orchester, und nur die Streicher begleiten das Cello. Wer pausiert?"
+    options:
+      - { en: "Oboes and horns", tr: "Obualar ve kornolar", de: "Oboen und Hörner" }
+      - { en: "Flutes and bassoons", tr: "Flütler ve fagotlar", de: "Flöten und Fagotte" }
+      - { en: "Trumpets and timpani", tr: "Trompetler ve timpani", de: "Trompeten und Pauken" }
+      - { en: "Clarinets and horns", tr: "Klarnetler ve kornolar", de: "Klarinetten und Hörner" }
+    answer: 0
+    fact:
+      en: "The whole orchestra is just strings, two oboes and two horns, and the form still looks back to the Baroque concerto."
+      tr: "Orkestranın tamamı yaylılar, iki obua ve iki kornodan oluşur; form hâlâ Barok konçertoya bakar."
+      de: "Das ganze Orchester besteht nur aus Streichern, zwei Oboen und zwei Hörnern, und die Form blickt noch auf das Barockkonzert zurück."
+    links: [haydn-cello-concerto-1]
+    source: "app: content/en/pieces/haydn-cello-concerto-1.md"
+  - id: haydn-cello-concerto-1-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Who was the soloist at the concerto’s first modern performance, in 1962?"
+      tr: "Konçertonun 1962’deki ilk modern seslendirmesinde solist kimdi?"
+      de: "Wer spielte 1962 bei der ersten Aufführung des Konzerts in neuerer Zeit das Solo?"
+    options:
+      - { en: "Miloš Sádlo", tr: "Miloš Sádlo", de: "Miloš Sádlo" }
+      - { en: "Mstislav Rostropovich", tr: "Mstislav Rostropoviç", de: "Mstislaw Rostropowitsch" }
+      - { en: "Pablo Casals", tr: "Pablo Casals", de: "Pablo Casals" }
+      - { en: "Jacqueline du Pré", tr: "Jacqueline du Pré", de: "Jacqueline du Pré" }
+    answer: 0
+    fact:
+      en: "Charles Mackerras conducted the Czechoslovak Radio Symphony Orchestra; Rostropovich and du Pré recorded the concerto soon after."
+      tr: "Çekoslovak Radyo Senfoni Orkestrası’nı Charles Mackerras yönetti; Rostropoviç ve du Pré konçertoyu kısa süre sonra kaydetti."
+      de: "Charles Mackerras dirigierte das Tschechoslowakische Rundfunk-Sinfonieorchester; Rostropowitsch und du Pré nahmen das Konzert bald danach auf."
+    links: [haydn-cello-concerto-1]
+    source: "app: content/en/pieces/haydn-cello-concerto-1.md; content/research/haydn-cello-concerto-1.md"

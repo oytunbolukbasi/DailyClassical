@@ -1,0 +1,101 @@
+piece: beethoven-symphony-6
+questions:
+  - id: beethoven-symphony-6-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The “Pastoral” Symphony breaks with the usual plan of a symphony. How many movements does it have?"
+      tr: "“Pastoral” Senfoni bir senfoninin alışılmış planının dışına çıkar. Kaç bölümü var?"
+      de: "Die „Pastorale“ weicht vom üblichen Plan einer Sinfonie ab. Wie viele Sätze hat sie?"
+    options:
+      - { en: Five, tr: Beş, de: Fünf }
+      - { en: Four, tr: Dört, de: Vier }
+      - { en: Three, tr: Üç, de: Drei }
+      - { en: Six, tr: Altı, de: Sechs }
+    answer: 0
+    fact:
+      en: "The last three run together without a pause: a village dance is cut short by a storm, and the storm clears into a song of thanks."
+      tr: "Son üçü ara vermeden birbirine bağlanır: bir köy dansını fırtına keser, fırtına da dağılıp bir şükran şarkısına açılır."
+      de: "Die letzten drei gehen ohne Pause ineinander über: Ein Dorftanz wird vom Gewitter abgebrochen, und danach klart es zu einem Dankgesang auf."
+    links: [beethoven-symphony-6]
+    source: "app: content/en/pieces/beethoven-symphony-6.md (The big picture); content/research/beethoven-symphony-6.md §4"
+
+  - id: beethoven-symphony-6-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Near the end of the “Scene by the brook”, three birds sing. Which instruments play the cuckoo?"
+      tr: "“Dere kenarında” bölümünün sonuna doğru üç kuş öter. Guguk kuşunu hangi çalgılar çalar?"
+      de: "Gegen Ende der „Szene am Bach“ singen drei Vögel. Welche Instrumente spielen den Kuckuck?"
+    options:
+      - { en: Two clarinets, tr: İki klarnet, de: Zwei Klarinetten }
+      - { en: A flute, tr: Bir flüt, de: Eine Flöte }
+      - { en: An oboe, tr: Bir obua, de: Eine Oboe }
+      - { en: Two horns, tr: İki korno, de: Zwei Hörner }
+    answer: 0
+    fact:
+      en: "Beethoven wrote the birds’ names into the score: the flute is a nightingale and the oboe a quail."
+      tr: "Beethoven kuşların adlarını partisyona yazdı: flüt bülbül, obua bıldırcındır."
+      de: "Beethoven schrieb die Namen der Vögel in die Partitur: Die Flöte ist die Nachtigall, die Oboe die Wachtel."
+    links: [beethoven-symphony-6]
+    source: "app: content/en/pieces/beethoven-symphony-6.md (II. Scene by the brook); content/research/beethoven-symphony-6.md §4"
+
+  - id: beethoven-symphony-6-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the thunderstorm, an instrument that has been silent all symphony plays the thunder. Which one?"
+      tr: "Fırtına bölümünde, senfoni boyunca susmuş bir çalgı gök gürültüsünü çalar. Hangisi?"
+      de: "Im Gewitter spielt ein Instrument, das bis dahin geschwiegen hat, den Donner. Welches?"
+    options:
+      - { en: Timpani, tr: Timpani, de: Pauken }
+      - { en: Bass drum, tr: Büyük davul, de: Große Trommel }
+      - { en: Tuba, tr: Tuba, de: Tuba }
+      - { en: Cymbals, tr: Ziller, de: Becken }
+    answer: 0
+    fact:
+      en: "A piccolo shrieks like lightning above the storm; it plays only in this movement, as do the timpani."
+      tr: "Fırtınanın üstünde bir pikolo şimşek gibi çığlık atar; timpaniler gibi o da yalnızca bu bölümde çalar."
+      de: "Über dem Gewitter gellt eine Piccoloflöte wie ein Blitz; wie die Pauken spielt sie nur in diesem Satz."
+    links: [beethoven-symphony-6]
+    source: "app: content/en/pieces/beethoven-symphony-6.md (IV. Thunderstorm, Threads); content/research/beethoven-symphony-6.md §4"
+
+  - id: beethoven-symphony-6-q4
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Beethoven presented the “Pastoral” as a faithful painting of country scenes in sound."
+      tr: "Efsane mi, gerçek mi? Beethoven “Pastoral”ı kır manzaralarının seslerle yapılmış birebir bir resmi olarak sundu."
+      de: "Mythos oder Wahrheit? Beethoven stellte die „Pastorale“ als getreues Gemälde ländlicher Szenen in Tönen vor."
+    answer: myth
+    verdict:
+      en: "Myth. The programme of the premiere called it “more the expression of feeling than painting”."
+      tr: "Efsane. İlk seslendirmenin programında “resimden çok duygunun ifadesi” diye tanıtıldı."
+      de: "Mythos. Im Programm der Uraufführung hieß es: „Mehr Ausdruck der Empfindung als Malerei“."
+    fact:
+      en: "It was first heard on 22 December 1808 in a four-hour concert that also introduced the Fifth Symphony."
+      tr: "İlk kez 22 Aralık 1808’de, Beşinci Senfoni’nin de ilk kez çalındığı dört saatlik bir konserde duyuldu."
+      de: "Die „Pastorale“ erklang erstmals am 22. Dezember 1808 in einem vierstündigen Konzert, in dem auch die Fünfte uraufgeführt wurde."
+    links: [beethoven-symphony-6, beethoven-symphony-5]
+    source: "app: content/en/pieces/beethoven-symphony-6.md (The big picture); content/research/beethoven-symphony-6.md §4"
+
+  - id: beethoven-symphony-6-q5
+    format: painting
+    difficulty: medium
+    image: beethoven-symphony-6
+    prompt:
+      en: "This painting goes with one of Beethoven’s symphonies in DailyClassical. Which one?"
+      tr: "Bu tablo DailyClassical’da Beethoven’ın senfonilerinden birine eşlik ediyor. Hangisine?"
+      de: "Dieses Gemälde gehört in DailyClassical zu einer von Beethovens Sinfonien. Zu welcher?"
+    options:
+      - { en: "Symphony No. 6, “Pastoral”", tr: "6. Senfoni, “Pastoral”", de: "Sinfonie Nr. 6 „Pastorale“" }
+      - { en: "Symphony No. 3, “Eroica”", tr: "3. Senfoni, “Eroica”", de: "Sinfonie Nr. 3 „Eroica“" }
+      - { en: Symphony No. 5, tr: 5. Senfoni, de: Sinfonie Nr. 5 }
+      - { en: Symphony No. 9, tr: 9. Senfoni, de: Sinfonie Nr. 9 }
+    answer: 0
+    fact:
+      en: "Joseph Anton Koch, an Austrian contemporary of Beethoven, painted a herdsman piping as a rainbow spans the valley after a storm."
+      tr: "Beethoven’ın Avusturyalı çağdaşı Joseph Anton Koch, fırtınadan sonra vadiye gökkuşağı gerilirken kaval çalan bir çobanı resmetti."
+      de: "Joseph Anton Koch, ein österreichischer Zeitgenosse Beethovens, malte einen Hirten, der Flöte spielt, während sich nach dem Gewitter ein Regenbogen über das Tal spannt."
+    links: [beethoven-symphony-6]
+    source: "app: content/en/pieces/beethoven-symphony-6.md (painting, pairing_note); content/paintings.yaml; content/research/beethoven-symphony-6.md §3"

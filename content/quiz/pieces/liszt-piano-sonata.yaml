@@ -1,0 +1,96 @@
+piece: liszt-piano-sonata
+questions:
+  - id: liszt-piano-sonata-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Liszt dedicated his Piano Sonata in B minor to a composer who had dedicated his Fantasie in C to Liszt. Who?"
+      tr: "Liszt Si minör Piyano Sonatı’nı, Do majör Fantezi’sini kendisine ithaf etmiş bir besteciye ithaf etti. Kime?"
+      de: "Liszt widmete seine Klaviersonate h-Moll einem Komponisten, der ihm seine Fantasie C-Dur gewidmet hatte. Wem?"
+    options:
+      - { en: "Robert Schumann", tr: "Robert Schumann", de: "Robert Schumann" }
+      - { en: "Frédéric Chopin", tr: "Frédéric Chopin", de: "Frédéric Chopin" }
+      - { en: "Richard Wagner", tr: "Richard Wagner", de: "Richard Wagner" }
+      - { en: "Hector Berlioz", tr: "Hector Berlioz", de: "Hector Berlioz" }
+    answer: 0
+    fact:
+      en: "When the printed copy reached Schumann’s house in May 1854, he had already been taken to the asylum at Endenich."
+      tr: "Basılı nüsha Mayıs 1854’te Schumann’ın evine ulaştığında, Schumann Endenich’teki akıl hastanesine çoktan yatırılmıştı."
+      de: "Als das gedruckte Exemplar im Mai 1854 in Schumanns Haus eintraf, war er bereits in die Heilanstalt Endenich gebracht worden."
+    links: [liszt-piano-sonata]
+    source: "app: content/en/pieces/liszt-piano-sonata.md"
+  - id: liszt-piano-sonata-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "How is Liszt’s half-hour Piano Sonata in B minor laid out?"
+      tr: "Liszt’in yarım saatlik Si minör Piyano Sonatı nasıl düzenlenmiştir?"
+      de: "Wie ist Liszts halbstündige Klaviersonate h-Moll aufgebaut?"
+    options:
+      - { en: "One unbroken movement", tr: "Kesintisiz tek bir bölüm", de: "Ein einziger, durchgehender Satz" }
+      - { en: "Four separate movements", tr: "Dört ayrı bölüm", de: "Vier getrennte Sätze" }
+      - { en: "Three movements", tr: "Üç bölüm", de: "Drei Sätze" }
+      - { en: "A theme and twelve variations", tr: "Bir tema ve on iki varyasyon", de: "Thema mit zwölf Variationen" }
+    answer: 0
+    fact:
+      en: "It still holds a whole sonata inside it: a fast opening, a slow middle, a quick fugue that works like a scherzo, and a finale."
+      tr: "Yine de içinde koca bir sonat taşır: hızlı bir açılış, ağır bir orta kısım, scherzo işlevi gören hızlı bir füg ve bir final."
+      de: "Trotzdem steckt eine ganze Sonate darin: ein schneller Beginn, ein langsamer Mittelteil, eine rasche Fuge in der Rolle eines Scherzos und ein Finale."
+    links: [liszt-piano-sonata]
+    source: "app: content/en/pieces/liszt-piano-sonata.md"
+  - id: liszt-piano-sonata-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "One of the sonata’s ideas is a single note repeated low in the bass, then a quick, mocking turn. What did Liszt call it?"
+      tr: "Sonatın fikirlerinden biri basın derinlerinde tekrarlanan tek bir nota ve ardından hızlı, alaycı bir dönüş. Liszt buna ne dedi?"
+      de: "Einer der Gedanken der Sonate ist ein tief im Bass wiederholter Ton mit einer schnellen, spöttischen Wendung. Wie nannte Liszt ihn?"
+    options:
+      - { en: "Hammer blow", tr: "Çekiç darbesi", de: "Hammerschlag" }
+      - { en: "Heartbeat", tr: "Kalp atışı", de: "Herzschlag" }
+      - { en: "Fate knocking", tr: "Kaderin kapıyı çalışı", de: "Schicksalsklopfen" }
+      - { en: "Death knell", tr: "Ölüm çanı", de: "Totenglocke" }
+    answer: 0
+    fact:
+      en: "The same notes later turn into a slow love song, and at the very end into a soft knock under quiet chords."
+      tr: "Aynı notalar sonra ağır bir aşk şarkısına, en sonda da sessiz akorların altında yumuşak bir tıkırtıya dönüşür."
+      de: "Dieselben Töne werden später zu einem langsamen Liebeslied und ganz am Ende zu einem leisen Klopfen unter stillen Akkorden."
+    links: [liszt-piano-sonata]
+    source: "app: content/en/pieces/liszt-piano-sonata.md"
+  - id: liszt-piano-sonata-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The critic Eduard Hanslick was hostile. He wrote that anyone who heard the sonata and found it beautiful was… what?"
+      tr: "Eleştirmen Eduard Hanslick acımasızdı. Sonatı dinleyip güzel bulan herkes için ne yazdı?"
+      de: "Der Kritiker Eduard Hanslick war feindselig. Was schrieb er über alle, die die Sonate hörten und schön fanden?"
+    options:
+      - { en: "Beyond help", tr: "Artık kurtulamaz", de: "Ihnen sei nicht zu helfen" }
+      - { en: "Ahead of their time", tr: "Çağının ötesinde", de: "Sie seien ihrer Zeit voraus" }
+      - { en: "A friend of Liszt’s", tr: "Liszt’in dostu", de: "Sie seien Freunde Liszts" }
+      - { en: "Too polite to say so", tr: "Söyleyemeyecek kadar kibar", de: "Sie seien bloß höflich" }
+    answer: 0
+    fact:
+      en: "Hans von Bülow gave the first public performance, in Berlin in January 1857. Today it is one of the summits of the piano repertoire."
+      tr: "İlk halka açık seslendirmeyi Hans von Bülow Ocak 1857’de Berlin’de yaptı. Eser bugün piyano repertuvarının doruklarından biri."
+      de: "Die erste öffentliche Aufführung gab Hans von Bülow im Januar 1857 in Berlin. Heute gilt die Sonate als Gipfel des Klavierrepertoires."
+    links: [liszt-piano-sonata]
+    source: "app: content/en/pieces/liszt-piano-sonata.md"
+  - id: liszt-piano-sonata-q5
+    format: myth
+    difficulty: hard
+    prompt:
+      en: "Myth or fact? Liszt first wrote a loud ending for the sonata, then crossed it out and gave it its quiet close."
+      tr: "Efsane mi, gerçek mi? Liszt sonata önce gürültülü bir son yazdı, sonra onu karalayıp sessiz bir kapanış verdi."
+      de: "Mythos oder Wahrheit? Liszt schrieb für die Sonate zuerst einen lauten Schluss, strich ihn dann und gab ihr ein leises Ende."
+    answer: fact
+    verdict:
+      en: "Fact. The manuscript has a crossed-out loud ending; the sonata now ends with the falling scale and soft, low notes."
+      tr: "Gerçek. El yazmasında üstü çizilmiş gürültülü bir son var; sonat şimdi inen gam ve yumuşak, pes notalarla biter."
+      de: "Wahrheit. Die Handschrift enthält einen gestrichenen lauten Schluss; heute endet die Sonate mit der fallenden Tonleiter und leisen tiefen Tönen."
+    fact:
+      en: "The story goes that the young Brahms fell asleep when Liszt played him the sonata in 1853."
+      tr: "Anlatılana göre genç Brahms, Liszt sonatı 1853’te ona çaldığında uyuyakalmıştı."
+      de: "Der Überlieferung nach schlief der junge Brahms ein, als Liszt ihm die Sonate 1853 vorspielte."
+    links: [liszt-piano-sonata]
+    source: "app: content/en/pieces/liszt-piano-sonata.md; content/research/liszt-piano-sonata.md (Wikipedia, citing Walker)"

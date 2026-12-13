@@ -1,0 +1,96 @@
+piece: smetana-vltava
+questions:
+  - id: smetana-vltava-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Smetana wrote the programme of “Vltava” himself. How does the river begin?"
+      tr: "Smetana “Vltava”nın programını kendisi yazdı. Nehir nasıl başlıyor?"
+      de: "Smetana schrieb das Programm der „Moldau“ selbst. Wie beginnt der Fluss?"
+    options:
+      - { en: "As two springs, one cold, one warm", tr: "Biri soğuk, biri ılık iki kaynak olarak", de: "Als zwei Quellen, kalt und warm" }
+      - { en: As a melting glacier, tr: Eriyen bir buzul olarak, de: Als schmelzender Gletscher }
+      - { en: As a mountain lake, tr: Bir dağ gölü olarak, de: Als Bergsee }
+      - { en: As a waterfall, tr: Bir şelale olarak, de: Als Wasserfall }
+    answer: 0
+    fact:
+      en: "The springs are painted by quick, rippling notes in two flutes, then two clarinets, with single plucked notes like drops."
+      tr: "Kaynakları önce iki flütün, sonra iki klarnetin hızlı, dalgalanan notaları anlatıyor; parmakla çekilen tek tük notalar damla gibi düşüyor."
+      de: "Die Quellen malen rasche, perlende Töne zweier Flöten, dann zweier Klarinetten, dazu einzelne gezupfte Töne wie Tropfen."
+    links: [smetana-vltava]
+    source: "app: content/en/pieces/smetana-vltava.md (The big picture, stops); content/research/smetana-vltava.md"
+  - id: smetana-vltava-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "“Vltava” is one of a cycle of symphonic poems called “Má vlast” (“My Country”). How many poems are in the cycle?"
+      tr: "“Vltava”, “Má vlast” (“Vatanım”) adlı bir senfonik şiirler dizisinin parçası. Dizide kaç şiir var?"
+      de: "„Die Moldau“ gehört zu einem Zyklus sinfonischer Dichtungen namens „Má vlast“ („Mein Vaterland“). Wie viele Dichtungen umfasst er?"
+    options:
+      - { en: Three, tr: Üç, de: Drei }
+      - { en: Four, tr: Dört, de: Vier }
+      - { en: Six, tr: Altı, de: Sechs }
+      - { en: Nine, tr: Dokuz, de: Neun }
+    answer: 2
+    fact:
+      en: "Since 1952 the Prague Spring festival has opened every 12 May, the anniversary of Smetana’s death, with the complete “Má vlast”."
+      tr: "Prag Baharı festivali 1952’den beri her yıl Smetana’nın ölüm yıldönümü olan 12 Mayıs’ta “Má vlast”ın tamamıyla açılıyor."
+      de: "Seit 1952 wird das Festival Prager Frühling jedes Jahr am 12. Mai, Smetanas Todestag, mit dem vollständigen „Má vlast“ eröffnet."
+    links: [smetana-vltava]
+    source: "app: content/en/pieces/smetana-vltava.md (The big picture, Threads); content/research/smetana-vltava.md"
+  - id: smetana-vltava-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "On its way, the river flows past a scene from the banks set to a polka. Which scene?"
+      tr: "Nehir yol boyunca kıyıda polka eşliğinde geçen bir sahnenin önünden akıyor. Hangi sahne?"
+      de: "Unterwegs fließt der Fluss an einer Uferszene vorbei, die als Polka erklingt. Welche Szene?"
+    options:
+      - { en: A forest hunt, tr: Bir orman avı, de: Eine Waldjagd }
+      - { en: A village wedding, tr: Bir köy düğünü, de: Eine Bauernhochzeit }
+      - { en: A royal coronation, tr: Bir taç giyme töreni, de: Eine Königskrönung }
+      - { en: A market fair, tr: Bir pazar panayırı, de: Ein Jahrmarkt }
+    answer: 1
+    fact:
+      en: "The St John’s Rapids that the river later crashes through no longer exist: a dam submerged them in the 1940s and 1950s."
+      tr: "Nehrin daha sonra içinden gürleyerek geçtiği Aziz Yuhanna Akıntıları artık yok: 1940’lar ve 1950’lerde bir baraj onları sular altında bıraktı."
+      de: "Die St.-Johann-Stromschnellen, durch die der Fluss später braust, gibt es nicht mehr: Ein Staudamm versenkte sie in den 1940er- und 1950er-Jahren."
+    links: [smetana-vltava]
+    source: "app: content/en/pieces/smetana-vltava.md (The big picture, Summary); content/research/smetana-vltava.md (de.wikipedia, Die Moldau: rapids submerged)"
+  - id: smetana-vltava-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The great river tune comes from an old melody known as “La Mantovana”. Which national anthem shares that ancestor?"
+      tr: "Büyük nehir ezgisi “La Mantovana” diye bilinen eski bir melodiden geliyor. Hangi ulusal marş da aynı kökten geliyor?"
+      de: "Die große Flussmelodie stammt von einer alten Weise namens „La Mantovana“ ab. Welche Nationalhymne hat denselben Ursprung?"
+    options:
+      - { en: Israel’s “Hatikvah”, tr: İsrail’in “Hatikvah”ı, de: Israels „Hatikva“ }
+      - { en: Poland’s “Mazurek Dąbrowskiego”, tr: Polonya’nın “Mazurek Dąbrowskiego”su, de: Polens „Mazurek Dąbrowskiego“ }
+      - { en: Finland’s “Maamme”, tr: Finlandiya’nın “Maamme”si, de: Finnlands „Maamme“ }
+      - { en: Austria’s federal anthem, tr: Avusturya’nın federal marşı, de: Österreichs Bundeshymne }
+    answer: 0
+    fact:
+      en: "The same old melody also lies behind a Czech folk song."
+      tr: "Aynı eski melodi bir Çek halk şarkısının da kökeninde."
+      de: "Auf dieselbe alte Weise geht auch ein tschechisches Volkslied zurück."
+    links: [smetana-vltava]
+    source: "app: content/en/pieces/smetana-vltava.md (The big picture); content/research/smetana-vltava.md"
+  - id: smetana-vltava-q5
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Smetana was already completely deaf when he wrote “Vltava”."
+      tr: "Efsane mi, gerçek mi? Smetana “Vltava”yı yazarken artık tamamen sağırdı."
+      de: "Mythos oder Wahrheit? Smetana war bereits völlig taub, als er „Die Moldau“ schrieb."
+    answer: fact
+    verdict:
+      en: "Fact. He went completely deaf in October 1874 and wrote “Vltava” a few weeks later, in November and December."
+      tr: "Gerçek. Ekim 1874’te tamamen sağır oldu ve “Vltava”yı birkaç hafta sonra, kasım ve aralıkta yazdı."
+      de: "Wahrheit. Im Oktober 1874 ertaubte er völlig und schrieb „Die Moldau“ wenige Wochen später, im November und Dezember."
+    fact:
+      en: "It was first performed in Prague on 4 April 1875, conducted by Adolf Čech."
+      tr: "Eser ilk kez 4 Nisan 1875’te Prag’da, Adolf Čech yönetiminde seslendirildi."
+      de: "Uraufgeführt wurde sie am 4. April 1875 in Prag unter der Leitung von Adolf Čech."
+    links: [smetana-vltava, smetana-string-quartet-1]
+    source: "app: content/en/pieces/smetana-vltava.md (The big picture); content/research/smetana-vltava.md"

@@ -1,0 +1,96 @@
+piece: mahler-symphony-3
+questions:
+  - id: mahler-symphony-3-q1
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Mahler’s Third is the longest symphony in the standard repertoire."
+      tr: "Efsane mi, gerçek mi? Mahler’in 3. Senfonisi standart repertuvardaki en uzun senfonidir."
+      de: "Mythos oder Wahrheit? Mahlers Dritte ist die längste Sinfonie des gängigen Repertoires."
+    answer: fact
+    verdict:
+      en: "Fact. Its first movement alone lasts over half an hour."
+      tr: "Gerçek. Yalnızca birinci bölümü yarım saatten uzun sürer."
+      de: "Wahrheit. Allein der erste Satz dauert über eine halbe Stunde."
+    fact:
+      en: "Mahler wrote it mainly in the summers of 1895 and 1896, in a small composing hut at Steinbach on Lake Attersee."
+      tr: "Mahler eseri büyük ölçüde 1895 ve 1896 yazlarında, Attersee Gölü kıyısındaki Steinbach’ta küçük bir beste kulübesinde yazdı."
+      de: "Mahler schrieb sie vor allem in den Sommern 1895 und 1896 in einem kleinen Komponierhäuschen in Steinbach am Attersee."
+    links: [mahler-symphony-3]
+    source: "app: content/en/pieces/mahler-symphony-3.md; content/research/mahler-symphony-3.md"
+  - id: mahler-symphony-3-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Twice in the third movement, an instrument plays from far away, like a coach passing through the forest. Which?"
+      tr: "Üçüncü bölümde iki kez bir çalgı uzaktan, ormandan geçen bir posta arabası gibi çalar. Hangisi?"
+      de: "Im dritten Satz spielt zweimal ein Instrument aus der Ferne, wie eine Kutsche, die durch den Wald fährt. Welches?"
+    options:
+      - { en: "Posthorn", tr: "Posta borusu", de: "Posthorn" }
+      - { en: "Alphorn", tr: "Alp borusu", de: "Alphorn" }
+      - { en: "Bagpipe", tr: "Gayda", de: "Dudelsack" }
+      - { en: "Shepherd’s pipe", tr: "Çoban kavalı", de: "Hirtenflöte" }
+    answer: 0
+    fact:
+      en: "Mahler’s private title for this movement was “What the animals in the forest tell me”; it is built on an early song of his."
+      tr: "Mahler’in bu bölüm için koyduğu özel başlık “Ormandaki hayvanların bana anlattıkları”ydı; bölüm onun gençlik dönemi şarkılarından birine dayanır."
+      de: "Mahlers privater Titel für diesen Satz lautete „Was mir die Tiere im Walde erzählen“; er beruht auf einem frühen Lied Mahlers."
+    links: [mahler-symphony-3]
+    source: "app: content/en/pieces/mahler-symphony-3.md"
+  - id: mahler-symphony-3-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the fourth movement, a contralto sings the “Midnight Song” from Thus Spoke Zarathustra. Who wrote the words?"
+      tr: "Dördüncü bölümde bir kontralto Böyle Buyurdu Zerdüşt’teki “Gece Yarısı Şarkısı”nı söyler. Sözler kimin?"
+      de: "Im vierten Satz singt eine Altstimme das „Mitternachtslied“ aus Also sprach Zarathustra. Von wem stammt der Text?"
+    options:
+      - { en: "Friedrich Nietzsche", tr: "Friedrich Nietzsche", de: "Friedrich Nietzsche" }
+      - { en: "Arthur Schopenhauer", tr: "Arthur Schopenhauer", de: "Arthur Schopenhauer" }
+      - { en: "Johann Wolfgang von Goethe", tr: "Johann Wolfgang von Goethe", de: "Johann Wolfgang von Goethe" }
+      - { en: "Friedrich Schiller", tr: "Friedrich Schiller", de: "Friedrich Schiller" }
+    answer: 0
+    fact:
+      en: "The song says the world is deep and its pain is deep, but joy is deeper still and wants eternity."
+      tr: "Şarkı der ki dünya derindir, acısı derindir, ama sevinç daha da derindir ve sonsuzluğu ister."
+      de: "Das Lied sagt, die Welt ist tief und ihr Weh ist tief, doch Lust ist tiefer noch und will Ewigkeit."
+    links: [mahler-symphony-3]
+    source: "app: content/en/pieces/mahler-symphony-3.md"
+  - id: mahler-symphony-3-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In the fifth movement, “What the angels tell me”, what do the boys’ voices imitate?"
+      tr: "Beşinci bölüm “Meleklerin bana anlattıkları”nda oğlan sesleri neyi taklit eder?"
+      de: "Was ahmen die Knabenstimmen im fünften Satz, „Was mir die Engel erzählen“, nach?"
+    options:
+      - { en: "Church bells", tr: "Kilise çanlarını", de: "Kirchenglocken" }
+      - { en: "Birdsong", tr: "Kuş seslerini", de: "Vogelgesang" }
+      - { en: "Harps", tr: "Arpları", de: "Harfen" }
+      - { en: "A cuckoo", tr: "Bir guguk kuşunu", de: "Einen Kuckuck" }
+    answer: 0
+    fact:
+      en: "The women sing a folk poem from Des Knaben Wunderhorn about three angels; the contralto sings a weeping sinner promised heaven."
+      tr: "Kadınlar Des Knaben Wunderhorn’dan üç melek üzerine bir halk şiiri söyler; kontralto ağlayan ve cennet vaat edilen bir günahkârı seslendirir."
+      de: "Die Frauen singen ein Gedicht aus Des Knaben Wunderhorn über drei Engel; die Altstimme singt die Klage eines Menschen, der gesündigt hat, weint und dem der Himmel verheißen wird."
+    links: [mahler-symphony-3]
+    source: "app: content/en/pieces/mahler-symphony-3.md"
+  - id: mahler-symphony-3-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Mahler’s Third opens with a bold, striding call for horns in unison. How many horns?"
+      tr: "Mahler’in 3. Senfonisi kornoların unison çaldığı cesur, adımlayan bir çağrıyla açılır. Kaç korno?"
+      de: "Mahlers Dritte beginnt mit einem kühnen, ausschreitenden Ruf der Hörner im Unisono. Wie viele Hörner?"
+    options:
+      - { en: "Eight", tr: "Sekiz", de: "Acht" }
+      - { en: "Four", tr: "Dört", de: "Vier" }
+      - { en: "Six", tr: "Altı", de: "Sechs" }
+      - { en: "Twelve", tr: "On iki", de: "Zwölf" }
+    answer: 0
+    fact:
+      en: "The call is close in rhythm and shape to the main theme of the finale of Brahms’s First Symphony."
+      tr: "Bu çağrı ritim ve biçim olarak Brahms’ın 1. Senfonisi’nin finalindeki ana temaya çok yakındır."
+      de: "Der Ruf ähnelt in Rhythmus und Kontur dem Hauptthema im Finale von Brahms’ 1. Sinfonie."
+    links: [mahler-symphony-3]
+    source: "app: content/en/pieces/mahler-symphony-3.md; content/research/mahler-symphony-3.md (Wikipedia, Symphony No. 3 (Mahler))"

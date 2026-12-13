@@ -1,0 +1,96 @@
+piece: shostakovich-symphony-5
+questions:
+  - id: shostakovich-symphony-5-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In January 1936, a newspaper attacked Shostakovich’s music under the heading “Muddle Instead of Music”. Which newspaper?"
+      tr: "Ocak 1936’da bir gazete Şostakoviç’in müziğine “Müzik Yerine Karmaşa” başlıklı bir yazıyla saldırdı. Hangi gazete?"
+      de: "Im Januar 1936 griff eine Zeitung Schostakowitschs Musik unter der Überschrift „Chaos statt Musik“ an. Welche Zeitung?"
+    options:
+      - { en: Izvestia, tr: İzvestiya, de: Iswestija }
+      - { en: Pravda, tr: Pravda, de: Prawda }
+      - { en: Trud, tr: Trud, de: Trud }
+      - { en: Krasnaya Zvezda, tr: Krasnaya Zvezda, de: Krasnaja Swesda }
+    answer: 1
+    fact:
+      en: "The target was his opera “Lady Macbeth of the Mtsensk District”; in Stalin’s Soviet Union the attack put his career and life in danger."
+      tr: "Hedef, operası “Mtsensk İlçesinin Lady Macbeth’i” idi; Stalin’in Sovyetler Birliği’nde bu saldırı kariyerini ve hayatını tehlikeye attı."
+      de: "Ziel war seine Oper „Lady Macbeth von Mzensk“; in Stalins Sowjetunion brachte der Angriff seine Laufbahn und sein Leben in Gefahr."
+    links: [shostakovich-symphony-5, shostakovich-string-quartet-8]
+    source: "app: content/en/pieces/shostakovich-symphony-5.md (The big picture); content/en/pieces/shostakovich-string-quartet-8.md (IV); content/research/composers-sources.md (Shostakovich); https://en.wikipedia.org/wiki/Muddle_Instead_of_Music"
+  - id: shostakovich-symphony-5-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the slow third movement of Shostakovich’s Fifth, one whole section of the orchestra stays silent throughout. Which?"
+      tr: "Şostakoviç’in 5. Senfonisi’nin ağır üçüncü bölümünde orkestranın bütün bir grubu baştan sona susuyor. Hangisi?"
+      de: "Im langsamen dritten Satz von Schostakowitschs Fünfter schweigt eine ganze Gruppe des Orchesters durchgehend. Welche?"
+    options:
+      - { en: The strings, tr: Yaylılar, de: Die Streicher }
+      - { en: The woodwind, tr: Tahta üflemeliler, de: Die Holzbläser }
+      - { en: The brass, tr: Bakır üflemeliler, de: Das Blech }
+      - { en: The harps, tr: Arplar, de: Die Harfen }
+    answer: 2
+    fact:
+      en: "The strings, by contrast, are divided into eight separate parts."
+      tr: "Yaylılar ise tam tersine sekiz ayrı partiye bölünmüş."
+      de: "Die Streicher dagegen sind in acht getrennte Stimmen geteilt."
+    links: [shostakovich-symphony-5]
+    source: "app: content/en/pieces/shostakovich-symphony-5.md (III. Summary, Threads)"
+  - id: shostakovich-symphony-5-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? At the premiere of Shostakovich’s Fifth in 1937, people wept during the slow movement."
+      tr: "Efsane mi, gerçek mi? Şostakoviç’in 5. Senfonisi’nin 1937’deki ilk seslendirmesinde dinleyiciler yavaş bölümde ağladı."
+      de: "Mythos oder Wahrheit? Bei der Uraufführung von Schostakowitschs Fünfter 1937 weinten Menschen im langsamen Satz."
+    answer: fact
+    verdict:
+      en: "Fact. The premiere was a sensation, and the ovation reportedly lasted half an hour."
+      tr: "Gerçek. İlk seslendirme büyük olay oldu; alkışın yarım saat sürdüğü anlatılır."
+      de: "Wahrheit. Die Uraufführung war eine Sensation, der Beifall soll eine halbe Stunde gedauert haben."
+    fact:
+      en: "Evgeny Mravinsky conducted the first performance in Leningrad on 21 November 1937."
+      tr: "İlk seslendirmeyi 21 Kasım 1937’de Leningrad’da Yevgeni Mravinski yönetti."
+      de: "Jewgeni Mrawinski dirigierte die Uraufführung am 21. November 1937 in Leningrad."
+    links: [shostakovich-symphony-5]
+    source: "app: content/en/pieces/shostakovich-symphony-5.md (The big picture)"
+  - id: shostakovich-symphony-5-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Shostakovich wrote his Fifth Symphony between April and July 1937, at the height of what?"
+      tr: "Şostakoviç 5. Senfoni’yi Nisan–Temmuz 1937 arasında yazdı. Neyin doruğundaydı bu?"
+      de: "Schostakowitsch schrieb seine Fünfte zwischen April und Juli 1937, auf dem Höhepunkt von was?"
+    options:
+      - { en: The Siege of Leningrad, tr: Leningrad Kuşatması, de: Der Belagerung Leningrads }
+      - { en: The Great Terror, tr: Büyük Terör, de: Des Großen Terrors }
+      - { en: The October Revolution, tr: Ekim Devrimi, de: Der Oktoberrevolution }
+      - { en: The Khrushchev Thaw, tr: Kruşçev Çözülmesi, de: Des Tauwetters unter Chruschtschow }
+    answer: 1
+    fact:
+      en: "The symphony restored Shostakovich to official favour."
+      tr: "Senfoni, Şostakoviç’in resmî çevrelerin gözüne yeniden girmesini sağladı."
+      de: "Mit der Sinfonie gewann Schostakowitsch die Gunst der Obrigkeit zurück."
+    links: [shostakovich-symphony-5]
+    source: "app: content/en/pieces/shostakovich-symphony-5.md (The big picture)"
+  - id: shostakovich-symphony-5-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Shostakovich’s Fifth begins in D minor. In which key does the finale reach its blazing ending?"
+      tr: "Şostakoviç’in 5. Senfonisi Re minörde başlıyor. Final, parlak sonuna hangi tonda ulaşıyor?"
+      de: "Schostakowitschs Fünfte beginnt in d-Moll. In welcher Tonart erreicht das Finale seinen strahlenden Schluss?"
+    options:
+      - { en: D major, tr: Re majör, de: D-Dur }
+      - { en: F-sharp minor, tr: Fa diyez minör, de: fis-Moll }
+      - { en: A minor, tr: La minör, de: a-Moll }
+      - { en: C major, tr: Do majör, de: C-Dur }
+    answer: 0
+    fact:
+      en: "Listeners have argued ever since whether that triumphant ending is a real victory or the sound of being forced to cheer."
+      tr: "Dinleyiciler o günden beri bu zafer finalinin gerçek bir zafer mi, yoksa zorla sevinmenin sesi mi olduğunu tartışıyor."
+      de: "Seitdem streitet man, ob dieser triumphale Schluss ein echter Sieg ist oder der Klang erzwungenen Jubels."
+    links: [shostakovich-symphony-5]
+    source: "app: content/en/pieces/shostakovich-symphony-5.md (hook, The big picture, IV)"

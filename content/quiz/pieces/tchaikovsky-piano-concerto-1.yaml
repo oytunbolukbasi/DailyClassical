@@ -1,0 +1,100 @@
+piece: tchaikovsky-piano-concerto-1
+questions:
+  - id: tchaikovsky-piano-concerto-1-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "On Christmas Eve 1874 Tchaikovsky played his First Piano Concerto to a colleague, who tore it apart. Who was it?"
+      tr: "Çaykovski 1874 Noel arifesinde 1. Piyano Konçertosu’nu bir meslektaşına çaldı; o da eseri yerden yere vurdu. Kimdi bu?"
+      de: "Am Heiligabend 1874 spielte Tschaikowsky sein 1. Klavierkonzert einem Kollegen vor, der es verriss. Wer war es?"
+    options:
+      - { en: "Nikolai Rubinstein", tr: "Nikolay Rubinstein", de: "Nikolai Rubinstein" }
+      - { en: "Hans von Bülow", tr: "Hans von Bülow", de: "Hans von Bülow" }
+      - { en: "Nikolai Rimsky-Korsakov", tr: "Nikolay Rimski-Korsakov", de: "Nikolai Rimski-Korsakow" }
+      - { en: "Kirill Kondrashin", tr: "Kirill Kondraşin", de: "Kirill Kondraschin" }
+    answer: 0
+    fact:
+      en: "Tchaikovsky said he refused to change a single note, and Rubinstein later became one of the concerto’s champions."
+      tr: "Çaykovski tek bir notayı bile değiştirmeyi reddettiğini anlatır; Rubinstein sonradan konçertonun en büyük savunucularından biri oldu."
+      de: "Tschaikowsky weigerte sich nach eigener Darstellung, auch nur eine Note zu ändern; später setzte sich Rubinstein selbst für das Konzert ein."
+    links: [tchaikovsky-piano-concerto-1]
+    source: "app: content/en/pieces/tchaikovsky-piano-concerto-1.md (The big picture); content/research/tchaikovsky-piano-concerto-1.md (facts table)"
+
+  - id: tchaikovsky-piano-concerto-1-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Tchaikovsky’s First Piano Concerto had its premiere far from Russia, in 1875. In which city?"
+      tr: "Çaykovski’nin 1. Piyano Konçertosu ilk kez 1875’te, Rusya’dan çok uzakta seslendirildi. Hangi şehirde?"
+      de: "Tschaikowskys 1. Klavierkonzert wurde 1875 fern von Russland uraufgeführt. In welcher Stadt?"
+    options:
+      - { en: "Boston", tr: "Boston", de: "Boston" }
+      - { en: "Paris", tr: "Paris", de: "Paris" }
+      - { en: "Leipzig", tr: "Leipzig", de: "Leipzig" }
+      - { en: "London", tr: "Londra", de: "London" }
+    answer: 0
+    fact:
+      en: "The soloist was the German pianist Hans von Bülow, to whom Tchaikovsky dedicated the concerto."
+      tr: "Solist, Çaykovski’nin konçertoyu ithaf ettiği Alman piyanist Hans von Bülow’du."
+      de: "Solist war der deutsche Pianist Hans von Bülow, dem Tschaikowsky das Konzert gewidmet hatte."
+    links: [tchaikovsky-piano-concerto-1]
+    source: "app: content/en/pieces/tchaikovsky-piano-concerto-1.md (The big picture)"
+
+  - id: tchaikovsky-piano-concerto-1-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? The famous big tune from the opening of Tchaikovsky’s First Piano Concerto comes back in the finale."
+      tr: "Efsane mi, gerçek mi? Çaykovski’nin 1. Piyano Konçertosu’nun ünlü açılış ezgisi finalde geri gelir."
+      de: "Mythos oder Wahrheit? Die berühmte große Melodie vom Beginn von Tschaikowskys 1. Klavierkonzert kehrt im Finale wieder."
+    answer: myth
+    verdict:
+      en: "Myth. It is heard only three times, all in the first three minutes, and then never again."
+      tr: "Efsane. Yalnızca üç kez, hepsi ilk üç dakikada duyulur ve bir daha hiç gelmez."
+      de: "Mythos. Sie erklingt nur dreimal, alles in den ersten drei Minuten, und danach nie wieder."
+    fact:
+      en: "Analysts have found shapes of that vanished tune hidden in the themes of all three movements."
+      tr: "Analistler, kaybolan bu ezginin izlerini üç bölümün temalarının hepsinde bulmuştur."
+      de: "Fachleute haben Umrisse dieser verschwundenen Melodie in den Themen aller drei Sätze entdeckt."
+    links: [tchaikovsky-piano-concerto-1]
+    source: "app: content/en/pieces/tchaikovsky-piano-concerto-1.md (I, Things to notice; Threads)"
+
+  - id: tchaikovsky-piano-concerto-1-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The jumpy main tune of the first movement is a folk song. Where did Tchaikovsky hear it?"
+      tr: "Birinci bölümün seken ana ezgisi bir halk şarkısıdır. Çaykovski onu nerede duydu?"
+      de: "Die sprunghafte Hauptmelodie des ersten Satzes ist ein Volkslied. Wo hatte Tschaikowsky es gehört?"
+    options:
+      - { en: "From blind musicians at a market", tr: "Pazarda kör çalgıcılardan", de: "Von blinden Musikanten auf dem Markt" }
+      - { en: "From a church choir in Kyiv", tr: "Kiev’de bir kilise korosundan", de: "Von einem Kirchenchor in Kiew" }
+      - { en: "From his nanny as a child", tr: "Çocukken dadısından", de: "Als Kind von seinem Kindermädchen" }
+      - { en: "From soldiers on the march", tr: "Yürüyüşteki askerlerden", de: "Von Soldaten auf dem Marsch" }
+    answer: 0
+    fact:
+      en: "The slow movement borrows a French song whose words mean “One must have fun, dance and laugh”."
+      tr: "Yavaş bölüm, sözleri “İnsan eğlenmeli, dans etmeli, gülmeli” anlamına gelen bir Fransız şarkısını ödünç alır."
+      de: "Der langsame Satz borgt sich ein französisches Lied, dessen Text „Man muss sich vergnügen, tanzen und lachen“ bedeutet."
+    links: [tchaikovsky-piano-concerto-1]
+    source: "app: content/en/pieces/tchaikovsky-piano-concerto-1.md (The big picture: market in Kamianka, Ukraine; II. Main ideas)"
+
+  - id: tchaikovsky-piano-concerto-1-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Kirill Kondrashin, Argerich’s conductor in DailyClassical’s recording, had conducted this concerto in Moscow in 1958 for which prize-winning pianist?"
+      tr: "DailyClassical’daki kayıtta Argerich’e eşlik eden Kirill Kondraşin, 1958’de Moskova’da bu konçertoyu hangi ödüllü piyanist için yönetmişti?"
+      de: "Kirill Kondraschin, Argerichs Dirigent in der Aufnahme in DailyClassical, hatte dieses Konzert 1958 in Moskau mit welchem Preisträger dirigiert?"
+    options:
+      - { en: "Van Cliburn", tr: "Van Cliburn", de: "Van Cliburn" }
+      - { en: "Vladimir Horowitz", tr: "Vladimir Horowitz", de: "Vladimir Horowitz" }
+      - { en: "Sviatoslav Richter", tr: "Sviatoslav Richter", de: "Sviatoslav Richter" }
+      - { en: "Glenn Gould", tr: "Glenn Gould", de: "Glenn Gould" }
+    answer: 0
+    fact:
+      en: "Kondrashin died in 1981, and Philips first released this 1980 Munich concert in 1982 as a tribute to him."
+      tr: "Kondraşin 1981’de öldü; Philips 1980’deki bu Münih konserini ilk kez 1982’de ona saygı olarak yayımladı."
+      de: "Kondraschin starb 1981; Philips veröffentlichte diesen Münchner Konzertmitschnitt von 1980 erstmals 1982 als Hommage an ihn."
+    links: [tchaikovsky-piano-concerto-1]
+    source: "app: content/en/pieces/tchaikovsky-piano-concerto-1.md (In this recording); content/research/tchaikovsky-piano-concerto-1.md (Kondrashin)"

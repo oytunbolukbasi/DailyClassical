@@ -1,0 +1,97 @@
+piece: schubert-symphony-8
+questions:
+  - id: schubert-symphony-8-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "How many complete movements does Schubert’s “Unfinished” Symphony have?"
+      tr: "Schubert’in “Bitmemiş” Senfonisi’nin kaç tamamlanmış bölümü var?"
+      de: "Wie viele vollständige Sätze hat Schuberts „Unvollendete“?"
+    options:
+      - { en: One, tr: Bir, de: Einen }
+      - { en: Two, tr: İki, de: Zwei }
+      - { en: Three, tr: Üç, de: Drei }
+      - { en: Four, tr: Dört, de: Vier }
+    answer: 1
+    fact:
+      en: "Both movements are in triple time and at a similar pace, yet they feel like night and day."
+      tr: "İki bölüm de üç zamanlı ve benzer hızda; yine de gece ile gündüz kadar farklı hissettiriyorlar."
+      de: "Beide Sätze stehen im Dreiertakt und in ähnlichem Tempo und wirken doch wie Tag und Nacht."
+    links: [schubert-symphony-8]
+    source: "app: content/en/pieces/schubert-symphony-8.md (The big picture)"
+  - id: schubert-symphony-8-q2
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Nobody knows why Schubert stopped work on the “Unfinished” Symphony."
+      tr: "Efsane mi, gerçek mi? Schubert’in “Bitmemiş” Senfoni üzerindeki çalışmayı neden bıraktığını kimse bilmiyor."
+      de: "Mythos oder Wahrheit? Niemand weiß, warum Schubert die Arbeit an der „Unvollendeten“ abbrach."
+    answer: fact
+    verdict:
+      en: "Fact. He wrote two movements in 1822, sketched a third, then stopped, and no reason is known."
+      tr: "Gerçek. 1822’de iki bölüm yazdı, üçüncüsünün taslağını çıkardı, sonra bıraktı; nedeni bilinmiyor."
+      de: "Wahrheit. Er schrieb 1822 zwei Sätze, skizzierte einen dritten und hörte dann auf; der Grund ist unbekannt."
+    fact:
+      en: "The manuscript then sat with a friend of Schubert’s for decades."
+      tr: "El yazması sonra onlarca yıl Schubert’in bir arkadaşında kaldı."
+      de: "Die Handschrift lag danach jahrzehntelang bei einem Freund Schuberts."
+    links: [schubert-symphony-8]
+    source: "app: content/en/pieces/schubert-symphony-8.md (The big picture)"
+  - id: schubert-symphony-8-q3
+    format: painting
+    difficulty: friendly
+    image: schubert-symphony-8
+    prompt:
+      en: "Which Schubert piece does this painting go with in DailyClassical?"
+      tr: "DailyClassical’da bu tablo Schubert’in hangi eseriyle eşleşiyor?"
+      de: "Zu welchem Werk von Schubert gehört dieses Gemälde in DailyClassical?"
+    options:
+      - { piece: schubert-symphony-5, en: Symphony No. 5, tr: 5. Senfoni, de: Sinfonie Nr. 5 }
+      - { piece: schubert-symphony-8, en: "Symphony No. 8, “Unfinished”", tr: "8. Senfoni, “Bitmemiş”", de: "Sinfonie Nr. 8 „Unvollendete“" }
+      - { piece: schubert-symphony-9, en: "Symphony No. 9, “The Great”", tr: "9. Senfoni, “Büyük”", de: "Sinfonie Nr. 9 „Große“" }
+      - { piece: schubert-piano-quintet-trout, en: "“Trout” Quintet", tr: "“Alabalık” Beşlisi", de: "„Forellenquintett“" }
+    answer: 1
+    fact:
+      en: "Caspar David Friedrich’s “The Abbey in the Oakwood” (1809–1810) shows a ruin, more moving for being incomplete."
+      tr: "Caspar David Friedrich’in “Meşe Ormanındaki Manastır” (1809–1810) tablosu, yarım kaldığı için daha da dokunaklı bir yıkıntıyı gösteriyor."
+      de: "Caspar David Friedrichs „Abtei im Eichwald“ (1809–1810) zeigt eine Ruine, die gerade als Bruchstück berührt."
+    links: [schubert-symphony-8]
+    source: "app: content/en/pieces/schubert-symphony-8.md (painting, pairing_note); content/paintings.yaml"
+  - id: schubert-symphony-8-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Schubert wrote the “Unfinished” in 1822. When was it first performed?"
+      tr: "Schubert “Bitmemiş”i 1822’de yazdı. Eser ilk kez ne zaman seslendirildi?"
+      de: "Schubert schrieb die „Unvollendete“ 1822. Wann wurde sie uraufgeführt?"
+    options:
+      - { en: "1823", tr: "1823", de: "1823" }
+      - { en: "1839", tr: "1839", de: "1839" }
+      - { en: "1865", tr: "1865", de: "1865" }
+      - { en: "1899", tr: "1899", de: "1899" }
+    answer: 2
+    fact:
+      en: "The premiere on 17 December 1865 came 37 years after Schubert’s death."
+      tr: "17 Aralık 1865’teki ilk seslendirme, Schubert’in ölümünden 37 yıl sonraydı."
+      de: "Die Uraufführung am 17. Dezember 1865 fand 37 Jahre nach Schuberts Tod statt."
+    links: [schubert-symphony-8]
+    source: "app: content/en/pieces/schubert-symphony-8.md (The big picture)"
+  - id: schubert-symphony-8-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The “Unfinished” begins in B minor. In which key is its second movement?"
+      tr: "“Bitmemiş” Si minörde başlıyor. İkinci bölümü hangi tonda?"
+      de: "Die „Unvollendete“ beginnt in h-Moll. In welcher Tonart steht ihr zweiter Satz?"
+    options:
+      - { en: B major, tr: Si majör, de: H-Dur }
+      - { en: D minor, tr: Re minör, de: d-Moll }
+      - { en: E major, tr: Mi majör, de: E-Dur }
+      - { en: G major, tr: Sol majör, de: G-Dur }
+    answer: 2
+    fact:
+      en: "The second movement ends in a calm that feels final, which is why the symphony seems whole despite its name."
+      tr: "İkinci bölüm kesinlik hissi veren bir dinginlikle bitiyor; bu yüzden senfoni adına rağmen bütün gibi duyuluyor."
+      de: "Der zweite Satz endet in einer Ruhe, die endgültig wirkt; deshalb klingt die Sinfonie trotz ihres Namens vollständig."
+    links: [schubert-symphony-8]
+    source: "app: content/en/pieces/schubert-symphony-8.md (Movements, Threads)"

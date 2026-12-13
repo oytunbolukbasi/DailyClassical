@@ -1,0 +1,138 @@
+# Generated from content/drafts/seruven/respighi.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: respighi
+moments:
+- id: respighi-a
+  letter: A
+  free: true
+  year: 1918
+  title:
+    en: The fountains come back
+    tr: Çeşmeler geri dönüyor
+    de: Die Brunnen kehren zurück
+  place:
+    en: Milan · February 1918
+    tr: Milano · Şubat 1918
+    de: Mailand · Februar 1918
+  hook_image: respighi-A
+  cards:
+  - kind: hook
+    text:
+      en: Arturo Toscanini conducts a piece that failed in Rome the year before. Its composer, by one account, expected it to fail again and stayed away.
+      tr: Arturo Toscanini, bir yıl önce Roma’da başarısız olmuş bir eseri yönetiyor. Bir anlatıma göre bestecisi yine başarısız olacağını düşünmüş ve gelmemiş.
+      de: Arturo Toscanini dirigiert ein Stück, das im Jahr zuvor in Rom durchgefallen ist. Sein Komponist, so heißt es, rechnete mit einem neuen Misserfolg und blieb fern.
+    status: P
+  - kind: text
+    text:
+      en: Ottorino Respighi, from Bologna, had moved to Rome in 1913 to teach composition. In 1916 he finished a tone poem about four of the city’s fountains, each seen at a different hour, from dawn to sunset.
+      tr: Bolonyalı Ottorino Respighi, 1913’te kompozisyon öğretmek için Roma’ya taşınmıştı. 1916’da, şehrin dört çeşmesini günün dört ayrı saatinde, şafaktan gün batımına dek anlatan bir senfonik şiiri tamamladı.
+      de: Ottorino Respighi aus Bologna war 1913 nach Rom gezogen, um Komposition zu unterrichten. 1916 vollendete er eine Tondichtung über vier Brunnen der Stadt, jeden zu einer anderen Tageszeit, von der Morgendämmerung bis zum Sonnenuntergang.
+    status: D
+  - kind: text
+    text:
+      en: 'It was meant to be heard in Rome late in 1916, but that concert broke off: the audience protested against Wagner on the same programme. Italy was at war with Germany and Austria. The premiere came in March 1917, under Antonio Guarnieri.'
+      tr: 'Eserin 1916 sonunda Roma’da seslendirilmesi gerekiyordu, ama konser yarıda kaldı: Dinleyiciler aynı programdaki Wagner’i protesto etti. İtalya, Almanya ve Avusturya’yla savaştaydı. İlk seslendirme Mart 1917’de, Antonio Guarnieri’nin yönetiminde yapıldı.'
+      de: 'Es sollte Ende 1916 in Rom erklingen, doch das Konzert wurde abgebrochen: Das Publikum protestierte gegen Wagner im selben Programm. Italien lag mit Deutschland und Österreich im Krieg. Die Uraufführung kam im März 1917 unter Antonio Guarnieri.'
+    status: P
+  - kind: text
+    text:
+      en: The reception was mild. Respighi was disheartened and put the score away. When Toscanini, early in 1918, asked him for a new work for a series of concerts in Milan, he offered the Fountains, reluctantly. It had been played only once.
+      tr: Eser ılık karşılandı. Respighi’nin cesareti kırıldı ve partisyonu bir kenara kaldırdı. Toscanini 1918 başında Milano’daki bir konser dizisi için ondan yeni bir eser isteyince, *Roma Çeşmeleri*’ni isteksizce verdi. Eser yalnızca bir kez çalınmıştı.
+      de: Die Aufnahme war lau. Respighi war entmutigt und legte die Partitur beiseite. Als Toscanini ihn Anfang 1918 um ein neues Werk für eine Konzertreihe in Mailand bat, bot er widerstrebend die *Fontane* an. Gespielt worden war das Stück erst ein einziges Mal.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Ottorino_Respighi,_Ferruccio_Busoni,_Arrigo_Serato,_Ernesto_Consolo,_Chiarina_Fino-Savio_(1917)_-_Archivio_storico_Ricordi_FOTO003272.jpg
+      credit: Respighi in Zurich, 1917, with Busoni and others. Archivio Storico Ricordi
+      license_url: https://creativecommons.org/licenses/by-sa/4.0/
+  - kind: text
+    text:
+      en: In Milan it was a triumph. Ricordi published the score that year; in February 1919 it reached New York. Respighi was suddenly famous far beyond Italy, and Toscanini stayed a champion of his music, if not always an easy friend.
+      tr: Milano’da eser büyük bir zafer kazandı. Ricordi partisyonu aynı yıl yayımladı; Şubat 1919’da eser New York’a ulaştı. Respighi birden İtalya’nın çok ötesinde ünlenmişti. Toscanini de müziğinin savunucusu olarak kaldı; her zaman kolay bir dost olmasa da.
+      de: In Mailand wurde es ein Triumph. Ricordi veröffentlichte die Partitur im selben Jahr; im Februar 1919 erklang sie in New York. Respighi war plötzlich weit über Italien hinaus berühmt, und Toscanini blieb ein Fürsprecher seiner Musik, wenn auch nicht immer ein bequemer Freund.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Toscanini_LCCN2014711807.jpg
+      credit: Bain News Service, Toscanini, 1920
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: listen
+    piece: respighi-pines-of-rome
+    text:
+      en: 'Six years later Respighi turned from Rome’s fountains to its pines: the two sights of the city, he said, that spoke to him most. Toscanini conducted the sequel’s American premiere in 1926.'
+      tr: Altı yıl sonra Respighi, Roma’nın çeşmelerinden çamlarına döndü; kendi söylediğine göre şehirde hayal gücüne en çok seslenen bu ikisiydi. Bu devam eserinin Amerika’daki ilk seslendirmesini 1926’da Toscanini yönetti.
+      de: Sechs Jahre später wandte sich Respighi von Roms Brunnen den Pinien zu – nach seinen Worten den beiden Dingen der Stadt, die ihn am meisten ansprachen. Die amerikanische Erstaufführung dieser Fortsetzung dirigierte 1926 Toscanini.
+    status: D
+  - kind: sources
+    items:
+    - Ottorino Respighi, preface to *Fontane di Roma* (Ricordi, 1918)
+    - Elsa Respighi, *Ottorino Respighi* (1954)
+    - Harvey Sachs, *Toscanini* (1978)
+- id: respighi-b
+  letter: B
+  free: false
+  year: 1919
+  title:
+    en: Rossini’s toy shop
+    tr: Rossini’nin oyuncakçı dükkânı
+    de: Rossinis Spielzeugladen
+  place:
+    en: Alhambra Theatre, London · 5 June 1919
+    tr: Alhambra Tiyatrosu, Londra · 5 Haziran 1919
+    de: Alhambra Theatre, London · 5. Juni 1919
+  hook_image: respighi-B
+  cards:
+  - kind: hook
+    text:
+      en: The Ballets Russes open a new ballet about dolls that come to life in a toy shop. The tunes are Rossini’s, written for fun in his old age. The orchestra is Respighi’s.
+      tr: Rus Baleleri, bir oyuncakçı dükkânında canlanan bebekleri anlatan yeni bir bale sahneliyor. Ezgiler Rossini’nin, yaşlılığında eğlencesine yazdıkları. Orkestra ise Respighi’nin.
+      de: Die Ballets Russes zeigen ein neues Ballett über Puppen, die in einem Spielzeugladen lebendig werden. Die Melodien stammen von Rossini, im Alter zum Vergnügen geschrieben. Das Orchester gehört Respighi.
+    status: D
+  - kind: text
+    text:
+      en: Rossini wrote his last opera at thirty-seven. In his final years, at home in Passy near Paris, he wrote some 150 small pieces for his salon and called them Sins of Old Age. They stayed in unpublished albums for years.
+      tr: Rossini son operasını otuz yedi yaşında yazmıştı. Hayatının son yıllarında Paris yakınlarındaki Passy’de, evindeki toplantılar için 150 kadar küçük parça yazdı ve onlara *Yaşlılık Günahları* adını verdi. Bu parçalar yıllarca yayımlanmamış albümlerde kaldı.
+      de: Seine letzte Oper hatte Rossini mit siebenunddreißig geschrieben. In seinen letzten Jahren schrieb er zu Hause in Passy bei Paris rund 150 kleine Stücke für seinen Salon und nannte sie *Alterssünden*. Sie blieben lange in unveröffentlichten Alben.
+    status: D
+  - kind: text
+    text:
+      en: Respighi loved forgotten old Italian music and knew the albums. As Léonide Massine told it, Respighi brought the score to Sergei Diaghilev in Rome, and Diaghilev played the pieces through at the piano for Massine and Respighi.
+      tr: Respighi unutulmuş eski İtalyan müziğini çok seviyordu ve bu albümleri tanıyordu. Léonide Massine’in anlattığına göre Respighi partisyonu Roma’da Sergey Diyagilev’e getirdi; Diyagilev de parçaları Massine ve Respighi için piyanoda baştan sona çaldı.
+      de: Respighi liebte vergessene alte italienische Musik und kannte die Alben. Nach Léonide Massines Erinnerung brachte Respighi die Noten in Rom zu Sergei Diaghilew, und Diaghilew spielte Massine und Respighi die Stücke am Klavier vor.
+    status: P
+  - kind: text
+    text:
+      en: Respighi was paid 1,500 lire. He kept Rossini’s harmonies and phrasing, and gave the little piano tunes the colours of a full orchestra. The painter André Derain designed the shop; Massine made the dances.
+      tr: Respighi’ye 1.500 liret ödendi. Rossini’nin armonilerini ve cümlelerini olduğu gibi korudu, küçük piyano ezgilerine büyük bir orkestranın renklerini giydirdi. Dükkânı ressam André Derain tasarladı; dansları Massine yarattı.
+      de: Respighi erhielt 1.500 Lire. Er behielt Rossinis Harmonien und Phrasierung bei und gab den kleinen Klavierstücken die Farben eines großen Orchesters. Der Maler André Derain entwarf den Laden, Massine schuf die Tänze.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:La_boutique_fantasque_-_(maquette_de_d%C3%A9cor_d%27Andr%C3%A9_Derain_(portant_c%C3%B4t%C3%A9_cour))_-_btv1b7002907h.jpg
+      credit: André Derain, set model for La Boutique fantasque (BnF)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: In the story, two families, one American, one Russian, each buy one of a pair of can-can dolls who are in love. At night the toys come alive and hide the lovers. Next morning the toys drive the angry customers out of the shop.
+      tr: Hikâyede biri Amerikalı, biri Rus iki aile, birbirine âşık iki kankan bebeğinden birer tanesini satın alır. Gece oyuncaklar canlanır ve âşıkları saklar. Ertesi sabah oyuncaklar öfkeli müşterileri dükkândan kovar.
+      de: In der Handlung kaufen zwei Familien, eine amerikanische und eine russische, je eine von zwei Cancan-Puppen, die sich lieben. Nachts erwachen die Spielzeuge und verstecken das Paar. Am nächsten Morgen jagen sie die empörten Kunden aus dem Laden.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:La_boutique_fantasque_-_(L%C3%A9onide_Massine_(le_danseur_de_can-can))_-_btv1b70029849_(1_of_3).jpg
+      credit: Foulsham & Banfield, Massine as the can-can dancer, London, 1919
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Massine and Lydia Lopokova danced the can-can pair, and the first night was packed with artists. The ballet became a lasting favourite, and Respighi’s score soon had a life of its own in the concert hall, as a suite.
+      tr: Kankan çiftini Massine ile Lidiya Lopokova dans etti; ilk gece salon sanatçılarla doluydu. Bale uzun ömürlü bir gözde oldu; Respighi’nin müziği de kısa sürede bir süit olarak konser salonlarında kendi yolunu buldu.
+      de: Massine und Lydia Lopokowa tanzten das Cancan-Paar, und die Premiere war voller Künstler. Das Ballett blieb lange ein Publikumsliebling, und Respighis Musik führte bald als Suite ein eigenes Leben im Konzertsaal.
+    status: D
+  - kind: listen
+    piece: respighi-pines-of-rome
+    text:
+      en: 'Five years later Respighi painted Rome again with the full orchestra, and added a gramophone record of a real nightingale: Pines of Rome.'
+      tr: 'Beş yıl sonra Respighi, Roma’yı yine bütün orkestrayla resmetti ve partisyona gerçek bir bülbülün gramofon kaydını ekledi: *Roma’nın Çamları*.'
+      de: 'Fünf Jahre später malte Respighi Rom erneut mit dem ganzen Orchester und fügte die Schallplatte einer echten Nachtigall hinzu: *Pinien von Rom*.'
+    status: D
+  - kind: sources
+    items:
+    - Gioachino Rossini, *Péchés de vieillesse* (1857–1868)
+    - Léonide Massine, *My Life in Ballet* (1968)
+    - Cyril W. Beaumont, *The Diaghilev Ballet in London* (1940)

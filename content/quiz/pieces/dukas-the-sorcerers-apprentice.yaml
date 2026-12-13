@@ -1,0 +1,100 @@
+piece: dukas-the-sorcerers-apprentice
+questions:
+  - id: dukas-the-sorcerers-apprentice-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Dukas’s *The Sorcerer’s Apprentice* follows a ballad written in 1797. Who wrote it?"
+      tr: "Dukas’ın *Büyücünün Çırağı* 1797’de yazılmış bir baladı izler. Baladı kim yazdı?"
+      de: "Dukas’ *Der Zauberlehrling* folgt einer Ballade aus dem Jahr 1797. Wer schrieb sie?"
+    options:
+      - { en: "Friedrich Schiller", tr: "Friedrich Schiller", de: "Friedrich Schiller" }
+      - { en: "Heinrich Heine", tr: "Heinrich Heine", de: "Heinrich Heine" }
+      - { en: "Johann Wolfgang von Goethe", tr: "Johann Wolfgang von Goethe", de: "Johann Wolfgang von Goethe" }
+      - { en: "Hans Christian Andersen", tr: "Hans Christian Andersen", de: "Hans Christian Andersen" }
+    answer: 2
+    fact:
+      en: "Dukas wrote his piece exactly a century later and conducted the first performance himself, in Paris on 18 May 1897."
+      tr: "Dukas eserini tam bir yüzyıl sonra yazdı ve ilk seslendirmeyi 18 Mayıs 1897’de Paris’te kendisi yönetti."
+      de: "Dukas schrieb sein Stück genau ein Jahrhundert später und dirigierte die Uraufführung am 18. Mai 1897 in Paris selbst."
+    links: [dukas-the-sorcerers-apprentice]
+    source: "app: content/en/pieces/dukas-the-sorcerers-apprentice.md (The big picture); content/research/dukas-the-sorcerers-apprentice.md §3"
+
+  - id: dukas-the-sorcerers-apprentice-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In Dukas’s piece, which instruments first play the perky tune of the broom at work?"
+      tr: "Dukas’ın eserinde, işe koyulan süpürgenin kıvrak ezgisini ilk kez hangi çalgılar çalar?"
+      de: "Welche Instrumente spielen in Dukas’ Stück zuerst die kecke Melodie des arbeitenden Besens?"
+    options:
+      - { en: "Bassoons", tr: "Fagotlar", de: "Fagotte" }
+      - { en: "Trumpets", tr: "Trompetler", de: "Trompeten" }
+      - { en: "Violins", tr: "Kemanlar", de: "Violinen" }
+      - { en: "Flutes", tr: "Flütler", de: "Flöten" }
+    answer: 0
+    fact:
+      en: "After the axe falls, the broken scraps of the tune come back to life in the lowest woodwinds, bassoon and bass clarinet."
+      tr: "Balta indikten sonra ezginin kırık parçaları en pes tahta üflemelilerde, fagot ve bas klarnette yeniden canlanır."
+      de: "Nachdem das Beil gefallen ist, erwachen die Bruchstücke der Melodie in den tiefsten Holzbläsern wieder zum Leben, in Fagott und Bassklarinette."
+    links: [dukas-the-sorcerers-apprentice]
+    source: "app: content/en/pieces/dukas-the-sorcerers-apprentice.md (The big picture; I. listening stops ≈ 1:50 and ≈ 6:00); content/research/dukas-the-sorcerers-apprentice.md §3"
+
+  - id: dukas-the-sorcerers-apprentice-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In 1940 Walt Disney used Dukas’s piece in a film, with Mickey Mouse as the apprentice. Which film?"
+      tr: "1940’ta Walt Disney, Dukas’ın eserini çırağı Mickey Mouse’un oynadığı bir filmde kullandı. Hangi film?"
+      de: "1940 verwendete Walt Disney Dukas’ Stück in einem Film, mit Micky Maus als Zauberlehrling. In welchem?"
+    options:
+      - { en: "Pinocchio", tr: "Pinokyo", de: "Pinocchio" }
+      - { en: "Dumbo", tr: "Dumbo", de: "Dumbo" }
+      - { en: "Bambi", tr: "Bambi", de: "Bambi" }
+      - { en: "Fantasia", tr: "Fantasia", de: "Fantasia" }
+    answer: 3
+    fact:
+      en: "Leopold Stokowski conducted; in 1999 James Levine, who conducts DailyClassical’s recording, led the new music for *Fantasia 2000*."
+      tr: "Şef Leopold Stokowski’ydi; DailyClassical’daki kaydın şefi James Levine ise 1999’da *Fantasia 2000*’in yeni müziklerini yönetti."
+      de: "Es dirigierte Leopold Stokowski; James Levine, der Dirigent der Aufnahme in DailyClassical, leitete 1999 die neue Musik für *Fantasia 2000*."
+    links: [dukas-the-sorcerers-apprentice]
+    source: "app: content/en/pieces/dukas-the-sorcerers-apprentice.md (The big picture; In this recording); content/research/dukas-the-sorcerers-apprentice.md §3"
+
+  - id: dukas-the-sorcerers-apprentice-q4
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Goethe invented the story of the sorcerer’s apprentice."
+      tr: "Efsane mi, gerçek mi? Büyücünün çırağının öyküsünü Goethe icat etti."
+      de: "Mythos oder Wahrheit? Die Geschichte vom Zauberlehrling hat Goethe erfunden."
+    answer: myth
+    verdict:
+      en: "Myth. Around AD 150 the Greek writer Lucian told it, with a pestle instead of a broom."
+      tr: "Efsane. MS 150 dolaylarında Yunan yazar Lukianos onu süpürge yerine bir havan tokmağıyla anlatmıştı."
+      de: "Mythos. Um 150 n. Chr. erzählte sie der griechische Schriftsteller Lukian, mit einem Stößel statt eines Besens."
+    fact:
+      en: "The piece became by far Dukas’s best-known work, and in time its popularity came to irritate him."
+      tr: "Eser Dukas’ın açık ara en tanınmış eseri oldu; bu ün zamanla onu sinirlendirdi."
+      de: "Das Stück wurde mit Abstand Dukas’ bekanntestes Werk, und seine Beliebtheit ärgerte ihn mit der Zeit."
+    links: [dukas-the-sorcerers-apprentice]
+    source: "app: content/en/pieces/dukas-the-sorcerers-apprentice.md (The big picture); content/research/dukas-the-sorcerers-apprentice.md §3"
+
+  - id: dukas-the-sorcerers-apprentice-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The spell in *The Sorcerer’s Apprentice* is a loud call in a jerky, dotted rhythm, played with mutes so that it snarls. Which section plays it?"
+      tr: "*Büyücünün Çırağı*’nda büyü, kesik kesik, noktalı ritimde gürültülü bir çağrıdır; sordinle çalındığı için hırıldar. Onu hangi grup çalar?"
+      de: "Der Zauberspruch in *Der Zauberlehrling* ist ein lauter Ruf in ruckartigem, punktiertem Rhythmus, gedämpft gespielt, sodass er knurrt. Welche Gruppe spielt ihn?"
+    options:
+      - { en: "Woodwinds", tr: "Tahta üflemeliler", de: "Holzbläser" }
+      - { en: "Strings", tr: "Yaylılar", de: "Streicher" }
+      - { en: "Brass", tr: "Bakır üflemeliler", de: "Blechbläser" }
+      - { en: "Percussion", tr: "Vurmalılar", de: "Schlagzeug" }
+    answer: 2
+    fact:
+      en: "The same call rings out once more at full strength when the master returns and breaks the spell."
+      tr: "Aynı çağrı, usta dönüp büyüyü bozduğunda son bir kez tüm gücüyle çınlar."
+      de: "Derselbe Ruf erklingt noch einmal mit voller Kraft, wenn der Meister zurückkehrt und den Zauber bricht."
+    links: [dukas-the-sorcerers-apprentice]
+    source: "app: content/en/pieces/dukas-the-sorcerers-apprentice.md (I. Main ideas; listening stops ≈ 1:10 and ≈ 8:55); content/research/dukas-the-sorcerers-apprentice.md §3"

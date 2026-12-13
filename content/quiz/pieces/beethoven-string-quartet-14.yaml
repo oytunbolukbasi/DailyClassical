@@ -1,0 +1,100 @@
+piece: beethoven-string-quartet-14
+questions:
+  - id: beethoven-string-quartet-14-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Beethoven’s String Quartet No. 14 is played without a break from start to finish. How many movements does it have?"
+      tr: "Beethoven’ın 14. Yaylı Dörtlüsü baştan sona ara vermeden çalınır. Kaç bölümü var?"
+      de: "Beethovens Streichquartett Nr. 14 wird von Anfang bis Ende ohne Pause gespielt. Wie viele Sätze hat es?"
+    options:
+      - { en: Seven, tr: Yedi, de: Sieben }
+      - { en: Four, tr: Dört, de: Vier }
+      - { en: Five, tr: Beş, de: Fünf }
+      - { en: Six, tr: Altı, de: Sechs }
+    answer: 0
+    fact:
+      en: "When the violinist Karl Holz asked when the players could tune, Beethoven allowed only a short pause after the fifth movement."
+      tr: "Kemancı Karl Holz çalgıcıların ne zaman akort edebileceğini sorunca Beethoven yalnızca beşinci bölümden sonra kısa bir molaya izin verdi."
+      de: "Als der Geiger Karl Holz fragte, wann die Spieler stimmen dürften, erlaubte Beethoven nur eine kurze Pause nach dem fünften Satz."
+    links: [beethoven-string-quartet-14]
+    source: "app: content/en/pieces/beethoven-string-quartet-14.md (The big picture); content/research/beethoven-string-quartet-14.md"
+
+  - id: beethoven-string-quartet-14-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The quartet opens with one sad tune taken up by each instrument in turn and woven against itself. What kind of movement is it?"
+      tr: "Dörtlü, çalgıların sırayla devraldığı ve kendi kendisiyle örülen tek bir hüzünlü ezgiyle açılır. Bu nasıl bir bölüm?"
+      de: "Das Quartett beginnt mit einem traurigen Thema, das jedes Instrument nacheinander aufnimmt und mit sich selbst verwebt. Was für ein Satz ist das?"
+    options:
+      - { en: A slow fugue, tr: Yavaş bir füg, de: Eine langsame Fuge }
+      - { en: A theme and variations, tr: Tema ve varyasyonlar, de: Thema mit Variationen }
+      - { en: A scherzo, tr: Bir scherzo, de: Ein Scherzo }
+      - { en: A funeral march, tr: Bir cenaze marşı, de: Ein Trauermarsch }
+    answer: 0
+    fact:
+      en: "Richard Wagner called this fugue the most melancholy music ever written."
+      tr: "Richard Wagner bu fügü şimdiye dek yazılmış en hüzünlü müzik diye anmıştı."
+      de: "Richard Wagner nannte diese Fuge die schwermütigste Musik, die je geschrieben wurde."
+    links: [beethoven-string-quartet-14]
+    source: "app: content/en/pieces/beethoven-string-quartet-14.md (I); content/research/beethoven-string-quartet-14.md"
+
+  - id: beethoven-string-quartet-14-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "On the copy he sent his publisher, Beethoven joked about how the quartet had been made. What did he write?"
+      tr: "Beethoven yayıncısına gönderdiği nüshaya dörtlünün nasıl yapıldığına dair bir şaka yazdı. Ne yazdı?"
+      de: "Auf die Abschrift für seinen Verleger schrieb Beethoven einen Scherz darüber, wie das Quartett entstanden sei. Was schrieb er?"
+    options:
+      - { en: Put together from pilferings, tr: Şuradan buradan aşırıldı, de: Aus allerlei zusammengestohlen }
+      - { en: Written in a single night, tr: Tek bir gecede yazıldı, de: In einer einzigen Nacht geschrieben }
+      - { en: Composed by his nephew, tr: Yeğeni tarafından bestelendi, de: Von seinem Neffen komponiert }
+      - { en: An exercise for beginners, tr: Yeni başlayanlar için alıştırma, de: Eine Übung für Anfänger }
+    answer: 0
+    fact:
+      en: "When the worried publisher, Schott, asked about it, Beethoven replied that the quartet was in fact brand new."
+      tr: "Kaygılanan yayıncı Schott bunu sorunca Beethoven dörtlünün aslında yepyeni olduğunu söyledi."
+      de: "Als der besorgte Verleger Schott nachfragte, antwortete Beethoven, das Quartett sei in Wahrheit ganz neu."
+    links: [beethoven-string-quartet-14]
+    source: "app: content/en/pieces/beethoven-string-quartet-14.md (The big picture); content/research/beethoven-string-quartet-14.md (note on the Schott copy)"
+
+  - id: beethoven-string-quartet-14-q4
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Beethoven attended a performance of his Quartet No. 14 shortly before he died."
+      tr: "Efsane mi, gerçek mi? Beethoven ölmeden kısa süre önce 14. Dörtlüsü’nün bir seslendirmesinde bulundu."
+      de: "Mythos oder Wahrheit? Beethoven war kurz vor seinem Tod bei einer Aufführung seines Quartetts Nr. 14 dabei."
+    answer: myth
+    verdict:
+      en: "Myth. He never heard it played; it was printed only after his death in 1827."
+      tr: "Efsane. Dörtlünün çalındığını hiç duymadı; eser ancak 1827’deki ölümünden sonra basıldı."
+      de: "Mythos. Er hat das Werk nie gehört; es erschien erst nach seinem Tod 1827 im Druck."
+    fact:
+      en: "Holz later recalled that in November 1828, days before his own death, Franz Schubert asked to hear it."
+      tr: "Holz’un sonradan anlattığına göre Franz Schubert, Kasım 1828’de, kendi ölümünden birkaç gün önce bu dörtlüyü dinlemek istedi."
+      de: "Holz erinnerte sich später, dass Franz Schubert im November 1828, wenige Tage vor seinem eigenen Tod, das Quartett hören wollte."
+    links: [beethoven-string-quartet-14]
+    source: "app: content/en/pieces/beethoven-string-quartet-14.md (The big picture); content/research/beethoven-string-quartet-14.md"
+
+  - id: beethoven-string-quartet-14-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Beethoven dedicated the quartet to Baron von Stutterheim, an army officer who had helped his family. Whom had he helped?"
+      tr: "Beethoven dörtlüyü, ailesine yardım etmiş bir subay olan Baron von Stutterheim’a ithaf etti. Subay kime yardım etmişti?"
+      de: "Beethoven widmete das Quartett Freiherrn von Stutterheim, einem Offizier, der seiner Familie geholfen hatte. Wem hatte er geholfen?"
+    options:
+      - { en: His nephew Karl, tr: Yeğeni Karl’a, de: Seinem Neffen Karl }
+      - { en: His brother Johann, tr: Kardeşi Johann’a, de: Seinem Bruder Johann }
+      - { en: His pupil Ferdinand Ries, tr: Öğrencisi Ferdinand Ries’e, de: Seinem Schüler Ferdinand Ries }
+      - { en: The violinist Karl Holz, tr: Kemancı Karl Holz’a, de: Dem Geiger Karl Holz }
+    answer: 0
+    fact:
+      en: "According to Holz, Beethoven later called this the greatest of his quartets."
+      tr: "Holz’a göre Beethoven daha sonra bu eseri dörtlülerinin en büyüğü olarak anmış."
+      de: "Nach dem Bericht von Holz nannte Beethoven dieses Werk später das größte seiner Quartette."
+    links: [beethoven-string-quartet-14]
+    source: "app: content/en/pieces/beethoven-string-quartet-14.md (The big picture); content/research/beethoven-string-quartet-14.md"

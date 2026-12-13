@@ -1,0 +1,100 @@
+piece: pachelbel-canon
+questions:
+  - id: pachelbel-canon-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In Pachelbel’s Canon, the bass plays the same eight notes over and over without change. How many times?"
+      tr: "Pachelbel’in Kanon’unda bas aynı sekiz notayı hiç değiştirmeden tekrar tekrar çalıyor. Kaç kez?"
+      de: "In Pachelbels Kanon spielt der Bass immer wieder dieselben acht Töne, ohne jede Änderung. Wie oft?"
+    options:
+      - { en: "28 times", tr: "28 kez", de: "28-mal" }
+      - { en: "8 times", tr: "8 kez", de: "8-mal" }
+      - { en: "12 times", tr: "12 kez", de: "12-mal" }
+      - { en: "64 times", tr: "64 kez", de: "64-mal" }
+    answer: 0
+    fact:
+      en: "Above the bass, each violin enters two bars after the one before, with exactly the same music: a strict round."
+      tr: "Basın üstünde her keman bir öncekinden iki ölçü sonra, birebir aynı müzikle giriyor: katı bir kanon."
+      de: "Über dem Bass setzt jede Violine zwei Takte nach der vorigen ein, mit genau derselben Musik: ein strenger Kanon."
+    links: [pachelbel-canon]
+    source: "app: content/en/pieces/pachelbel-canon.md (The big picture); content/research/pachelbel-canon.md (Facts)"
+
+  - id: pachelbel-canon-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Pachelbel’s Canon is written for three of the same instrument, plus continuo. Which instrument?"
+      tr: "Pachelbel’in Kanon’u continuo’ya ek olarak aynı çalgıdan üç tane için yazılmış. Hangi çalgı?"
+      de: "Pachelbels Kanon ist für drei gleiche Instrumente und Continuo geschrieben. Welches Instrument?"
+    options:
+      - { en: Violin, tr: Keman, de: Violine }
+      - { en: Recorder, tr: Blok flüt, de: Blockflöte }
+      - { en: Trumpet, tr: Trompet, de: Trompete }
+      - { en: Oboe, tr: Obua, de: Oboe }
+    answer: 0
+    fact:
+      en: "Nobody knows when or why Pachelbel wrote it: the only surviving source is a copy made around 1840, now in Berlin."
+      tr: "Pachelbel’in eseri ne zaman ve neden yazdığını kimse bilmiyor: günümüze ulaşan tek kaynak, 1840 dolaylarında yapılmış ve bugün Berlin’de bulunan bir kopya."
+      de: "Wann und wozu Pachelbel das Stück schrieb, weiß niemand: Die einzige erhaltene Quelle ist eine Abschrift von etwa 1840, heute in Berlin."
+    links: [pachelbel-canon]
+    source: "app: content/en/pieces/pachelbel-canon.md (The big picture)"
+
+  - id: pachelbel-canon-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Pachelbel paired his Canon with a quick dance that is usually left out today. Which dance?"
+      tr: "Pachelbel, Kanon’u bugün genellikle atlanan hızlı bir dansla eşleştirmişti. Hangi dans?"
+      de: "Pachelbel ließ auf seinen Kanon einen schnellen Tanz folgen, der heute meist wegfällt. Welchen?"
+    options:
+      - { en: Gigue, tr: Gigue, de: Gigue }
+      - { en: Minuet, tr: Menuet, de: Menuett }
+      - { en: Sarabande, tr: Sarabande, de: Sarabande }
+      - { en: Polonaise, tr: Polonez, de: Polonaise }
+    answer: 0
+    fact:
+      en: "The gigue has no repeating bass: the violins chase each other like a small fugue, and it is over in about a minute and a half."
+      tr: "Gigue’de yinelenen bir bas yok: kemanlar küçük bir füg gibi birbirini kovalıyor ve dans bir buçuk dakika kadar sürüyor."
+      de: "Die Gigue hat keinen wiederkehrenden Bass: Die Violinen jagen einander wie in einer kleinen Fuge, nach etwa anderthalb Minuten ist sie vorbei."
+    links: [pachelbel-canon]
+    source: "app: content/en/pieces/pachelbel-canon.md (II. Gigue; Threads)"
+
+  - id: pachelbel-canon-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Forgotten for two centuries, the Canon became world-famous after a slow, lush recording. When was it made?"
+      tr: "İki yüzyıl unutulan Kanon, yavaş ve dolgun bir kaydın ardından dünyaca ünlendi. Bu kayıt ne zaman yapıldı?"
+      de: "Zwei Jahrhunderte lang vergessen, wurde der Kanon durch eine langsame, üppige Aufnahme weltberühmt. Wann entstand sie?"
+    options:
+      - { en: "1968", tr: "1968", de: "1968" }
+      - { en: "1919", tr: "1919", de: "1919" }
+      - { en: "1938", tr: "1938", de: "1938" }
+      - { en: "1985", tr: "1985", de: "1985" }
+    answer: 0
+    fact:
+      en: "The recording was by Jean-François Paillard’s chamber orchestra; the music itself had first been printed only in 1919."
+      tr: "Kayıt Jean-François Paillard’ın oda orkestrasınındı; eserin kendisi ilk kez ancak 1919’da basılmıştı."
+      de: "Die Aufnahme stammte vom Kammerorchester Jean-François Paillards; gedruckt worden war das Werk erst 1919."
+    links: [pachelbel-canon]
+    source: "app: content/en/pieces/pachelbel-canon.md (The big picture); content/research/pachelbel-canon.md (Facts)"
+
+  - id: pachelbel-canon-q5
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? We know Pachelbel wrote his Canon for the wedding of Johann Christoph Bach, Johann Sebastian’s eldest brother."
+      tr: "Efsane mi, gerçek mi? Pachelbel’in Kanon’u Johann Sebastian’ın ağabeyi Johann Christoph Bach’ın düğünü için yazdığını biliyoruz."
+      de: "Mythos oder Wahrheit? Man weiß, dass Pachelbel seinen Kanon für die Hochzeit Johann Christoph Bachs schrieb, des ältesten Bruders von Johann Sebastian."
+    answer: myth
+    verdict:
+      en: "Myth. One scholar suggested the 1694 wedding, but it is only a guess; nobody knows when or why the Canon was written."
+      tr: "Efsane. Bir araştırmacı 1694’teki düğünü öne sürdü, ama bu yalnızca bir tahmin; Kanon’un ne zaman ve neden yazıldığını kimse bilmiyor."
+      de: "Mythos. Ein Musikwissenschaftler schlug die Hochzeit von 1694 vor, doch das ist nur eine Vermutung; wann und wozu der Kanon entstand, weiß niemand."
+    fact:
+      en: "Pachelbel was a close friend of the Bach family; from 1695 he was organist of St Sebaldus Church in his home town, Nuremberg."
+      tr: "Pachelbel Bach ailesinin yakın dostuydu; 1695’ten itibaren memleketi Nürnberg’de St. Sebaldus Kilisesi’nin orgcusuydu."
+      de: "Pachelbel war mit der Familie Bach eng befreundet; ab 1695 war er Organist an St. Sebald in seiner Heimatstadt Nürnberg."
+    links: [pachelbel-canon]
+    source: "app: content/en/pieces/pachelbel-canon.md (The big picture); content/research/pachelbel-canon.md (Facts)"

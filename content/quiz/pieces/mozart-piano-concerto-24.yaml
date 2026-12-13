@@ -1,0 +1,100 @@
+piece: mozart-piano-concerto-24
+questions:
+  - id: mozart-piano-concerto-24-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Mozart finished his C minor Piano Concerto, K. 491, while completing an opera catalogued as K. 492. Which opera?"
+      tr: "Mozart Do minör Piyano Konçertosu’nu (K. 491), kataloğunda K. 492 numaralı bir operayı bitirirken tamamladı. Hangi opera?"
+      de: "Mozart vollendete sein c-Moll-Klavierkonzert KV 491, während er eine Oper abschloss, die im Verzeichnis KV 492 trägt. Welche?"
+    options:
+      - { en: The Marriage of Figaro, tr: Figaro’nun Düğünü, de: Die Hochzeit des Figaro }
+      - { en: Don Giovanni, tr: Don Giovanni, de: Don Giovanni }
+      - { en: The Magic Flute, tr: Sihirli Flüt, de: Die Zauberflöte }
+      - { en: Così fan tutte, tr: Così fan tutte, de: Così fan tutte }
+    answer: 0
+    fact:
+      en: "The comic opera is almost all in major keys; beside it, the concerto is one of only two Mozart piano concertos in a minor key."
+      tr: "Komik opera neredeyse tümüyle majör tonlarda; konçerto ise Mozart’ın minör tondaki yalnızca iki piyano konçertosundan biri."
+      de: "Die komische Oper steht fast ganz in Dur; das Konzert daneben ist eines von nur zwei Klavierkonzerten Mozarts in Moll."
+    links: [mozart-piano-concerto-24, mozart-piano-concerto-20]
+    source: "app: content/en/pieces/mozart-piano-concerto-24.md (The big picture)"
+
+  - id: mozart-piano-concerto-24-q2
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Like the D minor No. 20, Mozart’s C minor Piano Concerto ends in a bright major key."
+      tr: "Efsane mi, gerçek mi? Re minör 20. Konçerto gibi, Mozart’ın Do minör Piyano Konçertosu da parlak bir majör tonda biter."
+      de: "Mythos oder Wahrheit? Wie das d-Moll-Konzert Nr. 20 endet auch Mozarts c-Moll-Klavierkonzert in hellem Dur."
+    answer: myth
+    verdict:
+      en: "Myth. Its finale stays in C minor, dark to the last chord."
+      tr: "Efsane. Finali Do minörde kalır, son akoruna dek karanlıktır."
+      de: "Mythos. Das Finale bleibt in c-Moll, dunkel bis zum letzten Akkord."
+    fact:
+      en: "The finale is a theme with eight variations; two of them turn to the major for a moment, like an escape, before the minor returns."
+      tr: "Final bir tema ve sekiz varyasyondan oluşur; ikisi bir an majöre döner, bir kaçış gibi, sonra minör geri gelir."
+      de: "Das Finale ist ein Thema mit acht Variationen; zwei wenden sich kurz nach Dur, wie eine Flucht, dann kehrt Moll zurück."
+    links: [mozart-piano-concerto-24, mozart-piano-concerto-20]
+    source: "app: content/en/pieces/mozart-piano-concerto-24.md (III. Allegretto; Things to notice; Threads)"
+
+  - id: mozart-piano-concerto-24-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "What is special about the orchestra of Mozart’s C minor Piano Concerto?"
+      tr: "Mozart’ın Do minör Piyano Konçertosu’nun orkestrasının özelliği ne?"
+      de: "Was ist am Orchester von Mozarts c-Moll-Klavierkonzert besonders?"
+    options:
+      - { en: The largest in any Mozart concerto, tr: Mozart konçertolarının en büyüğü, de: Das größte aller Mozart-Konzerte }
+      - { en: Strings only, tr: Yalnızca yaylılar, de: Nur Streicher }
+      - { en: No wind instruments at all, tr: Hiç nefesli çalgı yok, de: Gar keine Bläser }
+      - { en: A choir joins at the end, tr: Sonda bir koro katılır, de: Am Ende singt ein Chor }
+    answer: 0
+    fact:
+      en: "It has both oboes and clarinets, plus trumpets and drums, and the winds often push the strings aside to take the lead."
+      tr: "Hem obualar hem klarnetler, ayrıca trompetler ve davullar var; üflemeliler sık sık yaylıları kenara itip öne çıkıyor."
+      de: "Es hat Oboen und Klarinetten zugleich, dazu Trompeten und Pauken, und oft drängen die Bläser die Streicher beiseite."
+    links: [mozart-piano-concerto-24]
+    source: "app: content/en/pieces/mozart-piano-concerto-24.md (The big picture)"
+
+  - id: mozart-piano-concerto-24-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Mozart’s manuscript of the C minor concerto gives only the outline of some piano runs. Where is it kept today?"
+      tr: "Mozart’ın Do minör konçerto el yazmasında bazı piyano koşularının yalnızca ana hatları var. Bugün nerede saklanıyor?"
+      de: "Mozarts Handschrift des c-Moll-Konzerts gibt manche Klavierläufe nur im Umriss an. Wo liegt sie heute?"
+    options:
+      - { en: "Royal College of Music, London", tr: "Royal College of Music, Londra", de: "Royal College of Music, London" }
+      - { en: "The Mozarteum, Salzburg", tr: "Mozarteum, Salzburg", de: "Mozarteum, Salzburg" }
+      - { en: "The Morgan Library, New York", tr: "Morgan Library, New York", de: "Morgan Library, New York" }
+      - { en: "The Burgtheater archive, Vienna", tr: "Burgtheater arşivi, Viyana", de: "Archiv des Burgtheaters, Wien" }
+    answer: 0
+    fact:
+      en: "Mozart filled in the missing notes as he played, so every pianist still has to complete parts of the solo."
+      tr: "Mozart eksik notaları çalarken dolduruyordu; bu yüzden her piyanist solonun bazı yerlerini bugün de kendisi tamamlamak zorunda."
+      de: "Mozart füllte die fehlenden Töne beim Spielen aus; bis heute muss jeder Pianist Teile des Solos selbst ergänzen."
+    links: [mozart-piano-concerto-24]
+    source: "app: content/en/pieces/mozart-piano-concerto-24.md (The big picture; Threads)"
+
+  - id: mozart-piano-concerto-24-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "By a later account, which composer told a colleague after hearing this concerto that they would never be able to do anything like it?"
+      tr: "Sonradan aktarılan bir anlatıya göre, bu konçertoyu dinledikten sonra bir meslektaşına böyle bir şeyi asla yapamayacaklarını söyleyen besteci kimdi?"
+      de: "Welcher Komponist sagte nach einem späteren Bericht, nachdem er dieses Konzert gehört hatte, zu einem Kollegen, sie würden nie etwas Derartiges zustande bringen?"
+    options:
+      - { en: Ludwig van Beethoven, tr: Ludwig van Beethoven, de: Ludwig van Beethoven }
+      - { en: Joseph Haydn, tr: Joseph Haydn, de: Joseph Haydn }
+      - { en: Franz Schubert, tr: Franz Schubert, de: Franz Schubert }
+      - { en: Antonio Salieri, tr: Antonio Salieri, de: Antonio Salieri }
+    answer: 0
+    fact:
+      en: "Brahms later wrote a cadenza for it."
+      tr: "Brahms da bu konçerto için bir kadans yazdı."
+      de: "Auch Brahms schrieb eine Kadenz zu diesem Konzert."
+    links: [mozart-piano-concerto-24]
+    source: "app: content/en/pieces/mozart-piano-concerto-24.md (The big picture)"

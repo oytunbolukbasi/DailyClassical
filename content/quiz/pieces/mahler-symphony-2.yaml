@@ -1,0 +1,97 @@
+piece: mahler-symphony-2
+questions:
+  - id: mahler-symphony-2-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "What did Mahler ask for after the first movement of his “Resurrection” Symphony?"
+      tr: "Mahler “Diriliş” Senfonisi’nin birinci bölümünden sonra ne istedi?"
+      de: "Was verlangte Mahler nach dem ersten Satz seiner „Auferstehungssinfonie“?"
+    options:
+      - { en: "A pause of at least five minutes", tr: "En az beş dakikalık bir ara", de: "Mindestens fünf Minuten Pause" }
+      - { en: "No pause at all", tr: "Hiç ara verilmemesini", de: "Überhaupt keine Pause" }
+      - { en: "Applause from the audience", tr: "Dinleyicilerin alkışlamasını", de: "Beifall des Publikums" }
+      - { en: "The choir to enter the stage", tr: "Koronun sahneye çıkmasını", de: "Den Auftritt des Chors" }
+    answer: 0
+    fact:
+      en: "Most performances take a shorter break. The first movement began as a separate funeral piece, Totenfeier (Funeral Rites)."
+      tr: "Çoğu seslendirmede ara daha kısa tutulur. Birinci bölüm ayrı bir cenaze parçası, Totenfeier (Cenaze Töreni) olarak doğmuştu."
+      de: "Die meisten Aufführungen machen eine kürzere Pause. Der erste Satz entstand als eigenes Trauerstück, Totenfeier."
+    links: [mahler-symphony-2]
+    source: "app: content/en/pieces/mahler-symphony-2.md"
+  - id: mahler-symphony-2-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "For years Mahler could not find an ending for this symphony. Where did the idea finally strike him “like lightning”?"
+      tr: "Mahler yıllarca bu senfoniye bir son bulamadı. Fikir sonunda ona nerede “yıldırım gibi” çarptı?"
+      de: "Jahrelang fand Mahler keinen Schluss für diese Sinfonie. Wo traf ihn die Idee schließlich „wie ein Blitz“?"
+    options:
+      - { en: "At a funeral", tr: "Bir cenazede", de: "Bei einer Trauerfeier" }
+      - { en: "In a dream", tr: "Bir rüyada", de: "In einem Traum" }
+      - { en: "On a mountain walk", tr: "Bir dağ yürüyüşünde", de: "Auf einer Bergwanderung" }
+      - { en: "At an Easter Mass", tr: "Bir Paskalya ayininde", de: "In einer Ostermesse" }
+    answer: 0
+    fact:
+      en: "At Hans von Bülow’s funeral in 1894 he heard Klopstock’s hymn “Die Auferstehung”; he kept its first verses and wrote the rest himself."
+      tr: "1894’te Hans von Bülow’un cenazesinde Klopstock’un “Die Auferstehung” ilahisini duydu; ilk kıtaları korudu, gerisini kendisi yazdı."
+      de: "Bei der Trauerfeier für Hans von Bülow 1894 hörte er Klopstocks Hymne „Die Auferstehung“; er behielt die ersten Strophen und schrieb den Rest selbst."
+    links: [mahler-symphony-2]
+    source: "app: content/en/pieces/mahler-symphony-2.md"
+  - id: mahler-symphony-2-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The scherzo is based on Mahler’s song about Saint Anthony preaching. To whom does he preach?"
+      tr: "Scherzo, Mahler’in vaaz veren Aziz Antonius üzerine şarkısına dayanır. Aziz kime vaaz verir?"
+      de: "Das Scherzo beruht auf Mahlers Lied über die Predigt des heiligen Antonius. Wem predigt er?"
+    options:
+      - { en: "The fishes", tr: "Balıklara", de: "Den Fischen" }
+      - { en: "The birds", tr: "Kuşlara", de: "Den Vögeln" }
+      - { en: "The wolves", tr: "Kurtlara", de: "Den Wölfen" }
+      - { en: "The sheep", tr: "Koyunlara", de: "Den Schafen" }
+    answer: 0
+    fact:
+      en: "The fishes listen, nod and swim off unchanged; under the humour lies a view of life as pointless motion."
+      tr: "Balıklar dinler, başını sallar ve hiç değişmeden yüzüp gider; mizahın altında hayatı anlamsız bir devinim olarak gören bir bakış yatar."
+      de: "Die Fische hören zu, nicken und schwimmen unverändert davon; unter dem Humor liegt ein Blick auf das Leben als sinnlose Bewegung."
+    links: [mahler-symphony-2]
+    source: "app: content/en/pieces/mahler-symphony-2.md"
+  - id: mahler-symphony-2-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Which old chant for the dead appears in the first movement and again in the finale, where the resurrection theme answers it?"
+      tr: "Ölüler için hangi eski ilahi birinci bölümde ve finalde duyulur; finalde ona diriliş teması cevap verir?"
+      de: "Welcher alte Gesang für die Toten erscheint im ersten Satz und wieder im Finale, wo das Auferstehungsthema ihm antwortet?"
+    options:
+      - { en: "Dies irae", tr: "Dies irae", de: "Dies irae" }
+      - { en: "Ave Maria", tr: "Ave Maria", de: "Ave Maria" }
+      - { en: "Te Deum", tr: "Te Deum", de: "Te Deum" }
+      - { en: "Salve Regina", tr: "Salve Regina", de: "Salve Regina" }
+    answer: 0
+    fact:
+      en: "The symphony starts in C minor, at a graveside, and ends in E-flat major with choir, organ and bells."
+      tr: "Senfoni bir mezar başında, Do minörde başlar ve koro, org ve çanlarla Mi bemol majörde biter."
+      de: "Die Sinfonie beginnt in c-Moll an einem Grab und endet in Es-Dur mit Chor, Orgel und Glocken."
+    links: [mahler-symphony-2]
+    source: "app: content/en/pieces/mahler-symphony-2.md; content/research/mahler-symphony-2.md"
+  - id: mahler-symphony-2-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "At a Berlin performance of this symphony in 1905, the 20-year-old Otto Klemperer was given a job. What was it?"
+      tr: "1905’te bu senfoninin Berlin’deki bir seslendirmesinde 20 yaşındaki Otto Klemperer’e bir görev verildi. Neydi?"
+      de: "Bei einer Berliner Aufführung dieser Sinfonie 1905 erhielt der 20-jährige Otto Klemperer eine Aufgabe. Welche?"
+    options:
+      - { en: "Leading the offstage band", tr: "Sahne dışı bandoyu yönetmek", de: "Das Fernorchester leiten" }
+      - { en: "Playing the organ", tr: "Org çalmak", de: "Die Orgel spielen" }
+      - { en: "Ringing the bells", tr: "Çanları çalmak", de: "Die Glocken läuten" }
+      - { en: "Training the choir", tr: "Koroyu çalıştırmak", de: "Den Chor einstudieren" }
+    answer: 0
+    fact:
+      en: "He met Mahler there and later got his first conducting post on Mahler’s recommendation."
+      tr: "Mahler’le orada tanıştı ve sonradan ilk şeflik görevini Mahler’in tavsiyesiyle aldı."
+      de: "Dort lernte er Mahler kennen und erhielt später auf dessen Empfehlung seine erste Dirigentenstelle."
+    links: [mahler-symphony-2]
+    source: "app: content/en/pieces/mahler-symphony-2.md; content/research/mahler-symphony-2.md (Wikipedia, Otto Klemperer)"

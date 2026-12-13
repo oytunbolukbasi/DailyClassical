@@ -1,0 +1,144 @@
+# Generated from content/drafts/seruven/smetana.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: smetana
+moments:
+- id: smetana-a
+  letter: A
+  free: true
+  year: 1848
+  title:
+    en: A letter to Liszt
+    tr: Liszt’e bir mektup
+    de: Ein Brief an Liszt
+  place:
+    en: Prague · spring 1848
+    tr: Prag · 1848 baharı
+    de: Prag · Frühjahr 1848
+  hook_image: smetana-A
+  cards:
+  - kind: hook
+    text:
+      en: A young piano teacher sends six pieces to Franz Liszt, whom he has never met. He also asks him for money.
+      tr: Genç bir piyano öğretmeni, hiç tanışmadığı Franz Liszt’e altı piyano parçası gönderiyor. Ondan bir de para istiyor.
+      de: Ein junger Klavierlehrer schickt Franz Liszt, den er nie getroffen hat, sechs Klavierstücke. Und er bittet ihn um Geld.
+    status: P
+  - kind: text
+    text:
+      en: Bedřich Smetana, a brewer’s son from Bohemia, was still a teenager when Liszt’s recitals in Prague convinced him that only music would do. In his diary he hoped to become “a Mozart in composition and a Liszt in technique”.
+      tr: Bohemyalı bir bira üreticisinin oğlu olan Bedřich Smetana henüz bir gençken, Liszt’in Prag’daki resitalleri onu hayatını müziğe adamaya ikna etti. Günlüğüne bestecilikte bir Mozart, teknikte bir Liszt olmayı umduğunu yazdı.
+      de: Bedřich Smetana, Sohn eines Bierbrauers aus Böhmen, war noch ein Jugendlicher, als ihn Liszts Klavierabende in Prag überzeugten, dass für ihn nur die Musik in Frage kam. Im Tagebuch hoffte er, einmal in der Komposition ein Mozart und in der Technik ein Liszt zu werden.
+    status: P
+  - kind: text
+    text:
+      en: From 1844 he studied composition with Josef Proksch and earned his keep as music teacher to the children of Count Thun. In 1847 he left the post for a concert tour of western Bohemia. It drew so little interest that he gave it up.
+      tr: 1844’ten itibaren Josef Proksch’tan kompozisyon dersi aldı; geçimini Kont Thun’un çocuklarına müzik öğretmenliği yaparak sağladı. 1847’de bu işi bırakıp Batı Bohemya’da bir konser turnesine çıktı. Turne öyle az ilgi gördü ki yarıda bıraktı.
+      de: Ab 1844 lernte er Komposition bei Josef Proksch und verdiente sein Brot als Musiklehrer der Kinder des Grafen Thun. 1847 gab er die Stelle für eine Konzertreise durch Westböhmen auf. Sie fand so wenig Zuspruch, dass er sie abbrach.
+    status: D
+  - kind: text
+    text:
+      en: 'Back in Prague he lived on private pupils. Early in 1848 he finished a set of *Six Characteristic Pieces* for piano and wrote to Liszt: would he accept the dedication, recommend the pieces to a publisher, and lend him 400 florins?'
+      tr: 'Prag’a dönünce özel derslerle geçindi. 1848’in başlarında piyano için *Altı Karakteristik Parça*’yı bitirdi ve Liszt’e yazdı: İthafı kabul eder miydi, parçaları bir yayıncıya önerir miydi, ona 400 florin borç verebilir miydi?'
+      de: 'Zurück in Prag lebte er von Privatschülern. Anfang 1848 vollendete er die *Six morceaux caractéristiques* für Klavier und schrieb an Liszt: ob er die Widmung annehme, die Stücke einem Verleger empfehle und ihm 400 Gulden leihe.'
+    status: D
+  - kind: text
+    text:
+      en: With the money he hoped to open a piano school of his own. Liszt answered warmly. He accepted the dedication and promised to find a publisher, but he sent no money. A few years later the pieces appeared in Leipzig as Smetana’s Opus 1.
+      tr: 'Bu parayla kendi piyano okulunu açmayı umuyordu. Liszt sıcak bir cevap verdi: İthafı kabul etti, bir yayıncı bulacağına söz verdi; ama para göndermedi. Birkaç yıl sonra parçalar Leipzig’de Smetana’nın 1 numaralı opusu olarak yayımlandı.'
+      de: Mit dem Geld wollte er eine eigene Klavierschule eröffnen. Liszt antwortete herzlich, nahm die Widmung an und versprach, einen Verleger zu suchen. Geld schickte er nicht. Einige Jahre später erschienen die Stücke in Leipzig als Smetanas op. 1.
+    status: P
+  - kind: text
+    text:
+      en: Smetana opened his school anyway. In June he had helped to man the barricades on the Charles Bridge during the Prague uprising. In late August 1848 his Piano Institute began with twelve pupils, and a year later he married Kateřina Kolářová.
+      tr: Smetana okulunu yine de açtı. Haziranda, Prag ayaklanması sırasında Karl Köprüsü’ndeki barikatlarda nöbet tutmuştu. 1848 ağustosunun sonunda Piyano Enstitüsü on iki öğrenciyle derslere başladı; bir yıl sonra Kateřina Kolářová’yla evlendi.
+      de: Smetana eröffnete seine Schule trotzdem. Im Juni hatte er während des Prager Aufstands auf der Karlsbrücke Barrikaden besetzt. Ende August 1848 begann sein Klavierinstitut mit zwölf Schülerinnen und Schülern; ein Jahr später heiratete er Kateřina Kolářová.
+    status: D
+  - kind: text
+    text:
+      en: The letter began a friendship that lasted the rest of their lives. Liszt praised the pieces warmly. In 1857, on his way back to his post in Gothenburg, Smetana visited him in Weimar and came away with new courage.
+      tr: Mektup, ömürlerinin sonuna kadar sürecek bir dostluğun başlangıcı oldu. Liszt parçaları içtenlikle övdü. 1857’de Göteborg’daki görevine dönerken Weimar’da Liszt’i ziyaret eden Smetana, oradan yeni bir cesaretle ayrıldı.
+      de: Mit dem Brief begann eine Freundschaft, die ein Leben lang hielt. Liszt lobte die Stücke sehr. 1857 besuchte Smetana ihn auf der Rückreise zu seiner Stelle in Göteborg in Weimar und schöpfte dort neuen Mut.
+    status: D
+  - kind: listen
+    piece: smetana-string-quartet-1
+    text:
+      en: 'Almost thirty years later, deaf, Smetana looked back on that young man in a string quartet: his love of art, and his longing “for something I could not express”.'
+      tr: 'Neredeyse otuz yıl sonra, artık sağır olan Smetana bir yaylı çalgılar dörtlüsünde o genç adama geri baktı: Sanat sevgisine ve “dile getiremediğim bir şeye” duyduğu özleme.'
+      de: 'Fast dreißig Jahre später blickte der ertaubte Smetana in einem Streichquartett auf diesen jungen Mann zurück: auf seine Liebe zur Kunst und seine Sehnsucht nach etwas, das er nicht in Worte fassen konnte.'
+    status: D
+  - kind: sources
+    items:
+    - Brian Large, *Smetana* (1970)
+    - Marta Ottlová and others, “Smetana, Bedřich”, *Grove Music Online*
+    - Smetana Museum, Prague, work catalogue
+- id: smetana-b
+  letter: B
+  free: false
+  year: 1856
+  title:
+    en: Five years in Sweden
+    tr: İsveç’te beş yıl
+    de: Fünf Jahre in Schweden
+  place:
+    en: Gothenburg, Sweden · October 1856
+    tr: Göteborg, İsveç · Ekim 1856
+    de: Göteborg, Schweden · Oktober 1856
+  hook_image: smetana-B
+  cards:
+  - kind: hook
+    text:
+      en: A Czech pianist arrives in a foreign port to teach. In Prague he has lost three small daughters in two years. He is thirty-two.
+      tr: Çek bir piyanist, ders vermek için yabancı bir liman kentine geliyor. Prag’da iki yıl içinde üç küçük kızını kaybetti. Otuz iki yaşında.
+      de: Ein tschechischer Pianist kommt in eine fremde Hafenstadt, um zu unterrichten. In Prag hat er in zwei Jahren drei kleine Töchter verloren. Er ist zweiunddreißig.
+    status: D
+  - kind: text
+    text:
+      en: 'Bedřich Smetana had married Kateřina Kolářová in 1849, and they had four daughters. Between 1854 and 1856 three of them died: Gabriela of tuberculosis, Bedřiška of scarlet fever at four, then the baby Kateřina. Only Žofie survived.'
+      tr: 'Bedřich Smetana 1849’da Kateřina Kolářová’yla evlenmişti; dört kızları olmuştu. 1854 ile 1856 arasında üçü öldü: Gabriela veremden, Bedřiška dört yaşında kızıldan, ardından bebek Kateřina. Yalnızca Žofie hayatta kaldı.'
+      de: 'Bedřich Smetana hatte 1849 Kateřina Kolářová geheiratet; das Paar bekam vier Töchter. Zwischen 1854 und 1856 starben drei von ihnen: Gabriela an Tuberkulose, Bedřiška mit vier Jahren an Scharlach, dann die kleine Kateřina. Nur Žofie überlebte.'
+    status: D
+  - kind: text
+    text:
+      en: On 11 October 1856 he left, writing to his parents that Prague had not wanted to recognise him, so he had left it. Five days later a Gothenburg paper announced that a pianist, F. Smetana, had come to give lessons.
+      tr: 11 Ekim 1856’da yola çıktı; annesiyle babasına, Prag onu tanımak istemediği için oradan ayrıldığını yazdı. Beş gün sonra bir Göteborg gazetesi, F. Smetana adında bir piyanistin ders vermek üzere şehre geldiğini duyurdu.
+      de: Am 11. Oktober 1856 reiste er ab und schrieb den Eltern, Prag habe ihn nicht anerkennen wollen, darum habe er es verlassen. Fünf Tage später meldete eine Göteborger Zeitung, ein Pianist namens F. Smetana sei zum Unterrichten angekommen.
+    status: D
+  - kind: text
+    text:
+      en: 'Sweden welcomed him. He opened a music institute, taught the daughters of wealthy families and conducted the city’s Harmonic Society in Mozart, Haydn and Mendelssohn. Yet he never felt at home: he found the climate hard and the musical life thin.'
+      tr: 'İsveç onu iyi karşıladı. Bir müzik enstitüsü açtı, varlıklı ailelerin kızlarına ders verdi, şehrin Harmoni Derneği’ni yöneterek Mozart, Haydn ve Mendelssohn seslendirdi. Yine de kendini hiç evinde hissetmedi: İklimi ağır, müzik hayatını cılız buluyordu.'
+      de: 'Schweden nahm ihn freundlich auf. Er eröffnete ein Musikinstitut, unterrichtete die Töchter wohlhabender Familien und dirigierte die Harmonische Gesellschaft der Stadt in Werken von Mozart, Haydn und Mendelssohn. Heimisch wurde er nie: Das Klima fand er schwer, das Musikleben dürftig.'
+    status: P
+  - kind: text
+    text:
+      en: 'In Gothenburg he wrote his first symphonic poems, the new form Liszt had created: *Richard III*, after Shakespeare, *Wallenstein’s Camp*, after Schiller, and *Hakon Jarl*, after Oehlenschläger. None of them was played in Gothenburg while he lived there.'
+      tr: 'Göteborg’da ilk senfonik şiirlerini, Liszt’in yarattığı bu yeni biçimde yazdı: Shakespeare’den *III. Richard*, Schiller’den *Wallenstein’ın Ordugâhı* ve Oehlenschläger’den *Hakon Jarl*. Hiçbiri, o orada yaşadığı sürece Göteborg’da çalınmadı.'
+      de: 'In Göteborg schrieb er seine ersten Sinfonischen Dichtungen, in der neuen Form, die Liszt geschaffen hatte: *Richard III.* nach Shakespeare, *Wallensteins Lager* nach Schiller und *Hakon Jarl* nach Oehlenschläger. Keine von ihnen erklang in Göteborg, solange er dort lebte.'
+    status: D
+  - kind: text
+    text:
+      en: His wife Kateřina had tuberculosis, and in the spring of 1859 her strength gave out. The family set off for home. On 19 April, in Dresden, she died, so quietly, he wrote, that only the sudden stillness made him notice.
+      tr: Eşi Kateřina veremdi; 1859 baharında gücü tükendi. Aile eve dönmek için yola çıktı. Kateřina 19 Nisan’da Dresden’de öldü; Smetana’nın yazdığına göre öyle sessizce ki, ancak birden çöken sessizlik onu fark ettirdi.
+      de: Seine Frau Kateřina war an Tuberkulose erkrankt, und im Frühjahr 1859 verließen sie die Kräfte. Die Familie machte sich auf den Heimweg. Am 19. April starb Kateřina in Dresden, so leise, schrieb Smetana, dass ihn erst die plötzliche Stille aufmerksam machte.
+    status: D
+  - kind: text
+    text:
+      en: A year later he married again, and in 1861 he went home for good. When he conducted his Swedish symphonic poems in Prague in January 1862, the response was cool. A prophet, he remarked, is without honour in his own land.
+      tr: Bir yıl sonra yeniden evlendi ve 1861’de kesin olarak memleketine döndü. Ocak 1862’de İsveç’te yazdığı senfonik şiirleri Prag’da yönettiğinde ilgi soğuktu. Smetana, kimsenin kendi memleketinde peygamber olmadığını söyledi.
+      de: Ein Jahr später heiratete er erneut, und 1861 kehrte er endgültig heim. Als er im Januar 1862 in Prag seine in Schweden entstandenen Sinfonischen Dichtungen dirigierte, blieb das Echo kühl. Der Prophet, bemerkte er, gelte nichts im eigenen Land.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:WRupp-BedrichAndBettinaSmetana.jpg
+      credit: Wilhelm Rupp, Smetana with Bettina, 1860
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: listen
+    piece: smetana-vltava
+    text:
+      en: Sixteen years after *Richard III* came the most famous of his symphonic poems. Some Swedes hear their song “Ack Värmeland, du sköna” in its river tune; its likelier ancestor is an older European melody.
+      tr: "*III. Richard*’dan on altı yıl sonra en ünlü senfonik şiiri geldi. Bazı İsveçliler nehir ezgisinde kendi şarkıları “Ack Värmeland, du sköna”yı duyar; ezginin asıl atası büyük olasılıkla daha eski bir Avrupa melodisi."
+      de: Sechzehn Jahre nach *Richard III.* entstand seine berühmteste Sinfonische Dichtung. Manche in Schweden hören in ihrer Flussmelodie das Lied „Ack Värmeland, du sköna“; wahrscheinlicher stammt sie von einer älteren europäischen Weise ab.
+    status: D
+  - kind: sources
+    items:
+    - Brian Large, *Smetana* (1970)
+    - John Clapham, *Smetana* (1972)
+    - Anders Carlsson, “Bedřich Smetana”, Swedish Musical Heritage (2016)

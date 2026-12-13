@@ -1,0 +1,147 @@
+# Generated from content/drafts/seruven/rossini.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: rossini
+moments:
+- id: rossini-a
+  letter: A
+  free: true
+  year: 1816
+  title:
+    en: The first night of the Barber
+    tr: "*Sevil Berberi*’nin ilk gecesi"
+    de: Die Premiere des *Barbiers*
+  place:
+    en: Rome · 20 February 1816
+    tr: Roma · 20 Şubat 1816
+    de: Rom · 20. Februar 1816
+  hook_image: rossini-A
+  cards:
+  - kind: hook
+    text:
+      en: At the Teatro Argentina a new comic opera begins. Its composer, 23, sits at the keyboard. Part of the audience has come to see it fail.
+      tr: Teatro Argentina’da yeni bir komik opera başlıyor. 23 yaşındaki bestecisi klavyenin başında oturuyor. Seyircilerin bir kısmı operanın batışını görmeye gelmiş.
+      de: Im Teatro Argentina beginnt eine neue komische Oper. Ihr Komponist, 23 Jahre alt, sitzt am Tasteninstrument. Ein Teil des Publikums ist gekommen, um sie scheitern zu sehen.
+    status: D
+  - kind: text
+    text:
+      en: Gioachino Rossini, already famous in Italy, had chosen a story that the respected Giovanni Paisiello had set to music in 1782. To avoid offence, the new opera was billed as *Almaviva, or the Useless Precaution*. Paisiello’s admirers were not appeased.
+      tr: İtalya’da zaten ünlü olan Gioachino Rossini, saygın besteci Giovanni Paisiello’nun 1782’de müziğe uyarladığı bir hikâyeyi seçmişti. Kimseyi gücendirmemek için yeni opera *Almaviva ya da Boşuna Önlem* adıyla duyuruldu. Paisiello’nun hayranları yine de yatışmadı.
+      de: Gioachino Rossini, in Italien schon berühmt, hatte einen Stoff gewählt, den der angesehene Giovanni Paisiello 1782 vertont hatte. Um niemanden zu kränken, kündigte man die neue Oper als *Almaviva oder Die nutzlose Vorsicht* an. Paisiellos Anhänger ließen sich davon nicht besänftigen.
+    status: D
+  - kind: text
+    text:
+      en: 'He had written it fast: in thirteen days, said Stendhal; in about a fortnight, his English biographer concluded in 1869; musicologists today say under three weeks. The overture was not even new. He had used it in two earlier operas.'
+      tr: 'Operayı hızla yazmıştı: Stendhal’e göre on üç günde, İngiliz biyografi yazarının 1869’daki hesabına göre iki hafta kadar sürede; bugünkü müzikologlara göre üç haftadan kısa bir sürede. Uvertür yeni bile değildi; Rossini onu daha önce iki operasında kullanmıştı.'
+      de: 'Er hatte sie in großer Eile geschrieben: in dreizehn Tagen, sagte Stendhal; in etwa vierzehn Tagen, meinte 1869 sein englischer Biograph; in knapp drei Wochen, sagt die heutige Forschung. Nicht einmal die Ouvertüre war neu. Rossini hatte sie schon in zwei früheren Opern verwendet.'
+    status: D
+  - kind: text
+    text:
+      en: The first Rosina, Geltrude Righetti-Giorgi, described the night in 1823. The tenor Manuel García sang a Spanish song of his own under the balcony; a guitar string broke, and “laughter and hisses were heard from all parts of the house”.
+      tr: İlk Rosina, Geltrude Righetti-Giorgi, o geceyi 1823’te anlattı. Tenor Manuel García balkonun altında kendi düzenlediği bir İspanyol şarkısı söyledi; gitarın teli koptu ve salonun her yanından kahkahalar ve ıslıklar yükseldi.
+      de: Die erste Rosina, Geltrude Righetti-Giorgi, beschrieb den Abend 1823. Der Tenor Manuel García sang unter dem Balkon ein eigenes spanisches Lied; eine Gitarrensaite riss, und aus dem ganzen Saal kamen Gelächter und Pfiffe.
+    status: P
+  - kind: text
+    text:
+      en: The Basilio stumbled over an open trapdoor and fell. At the start of the first-act finale a cat walked onto the stage, “with the usual effect”. Rossini, she wrote, turned to the audience, shrugged his shoulders, and began to applaud.
+      tr: Basilio’yu oynayan şarkıcı açık kalmış bir kapağa takılıp düştü. Birinci perdenin finali başlarken sahneye bir kedi çıktı; etkisi tahmin edilebilir. Righetti-Giorgi’ye göre Rossini seyircilere döndü, omuz silkti ve alkışlamaya başladı.
+      de: Der Sänger des Basilio stolperte über eine offene Versenkung und stürzte. Zu Beginn des ersten Finales lief eine Katze über die Bühne, mit der zu erwartenden Wirkung. Rossini, so schrieb sie, wandte sich zum Publikum, zuckte mit den Schultern und begann zu applaudieren.
+    status: P
+  - kind: text
+    text:
+      en: Friends who went to console him found him fast asleep. For the second night he claimed to be ill, so as not to sit at the keyboard. This time Rome listened, and the opera began its journey round the world as *The Barber of Seville*.
+      tr: Onu teselli etmeye giden dostları, Rossini’yi mışıl mışıl uyurken buldu. İkinci gece klavyenin başına oturmamak için hasta numarası yaptı. Bu kez Roma dinledi ve opera *Sevil Berberi* adıyla dünya turuna başladı.
+      de: Freunde, die ihn trösten wollten, fanden ihn tief schlafend. Am zweiten Abend gab er sich krank, um nicht am Instrument sitzen zu müssen. Diesmal hörte Rom zu, und die Oper begann als *Der Barbier von Sevilla* ihren Weg um die Welt.
+    status: P
+  - kind: listen
+    piece: rossini-william-tell-overture
+    text:
+      en: Thirteen years later, in Paris, he wrote his last opera, and opened it with this overture.
+      tr: On üç yıl sonra Paris’te son operasını yazdı ve onu bu uvertürle açtı.
+      de: Dreizehn Jahre später schrieb er in Paris seine letzte Oper und eröffnete sie mit dieser Ouvertüre.
+    status: D
+  - kind: sources
+    items:
+    - Geltrude Righetti-Giorgi, *Cenni di una donna già cantante sopra il maestro Rossini* (1823), in H. Sutherland Edwards, *The Life of Rossini* (1869)
+    - Wikipedia, “The Barber of Seville”
+- id: rossini-b
+  letter: B
+  free: false
+  year: 1822
+  title:
+    en: A visit to Beethoven
+    tr: Beethoven’a bir ziyaret
+    de: Ein Besuch bei Beethoven
+  place:
+    en: Vienna · 1822
+    tr: Viyana · 1822
+    de: Wien · 1822
+  hook_image: rossini-B
+  cards:
+  - kind: hook
+    text:
+      en: Rossini, thirty and the talk of the city, climbs a steep, dark staircase to meet Beethoven. He will tell the story for the rest of his life.
+      tr: Otuz yaşındaki, şehrin dilinden düşmeyen Rossini, Beethoven’la tanışmak için dik ve karanlık bir merdiveni tırmanıyor. Bu hikâyeyi ömrünün sonuna kadar anlatacak.
+      de: Rossini, dreißig und das Stadtgespräch, steigt eine steile, dunkle Treppe hinauf, um Beethoven zu begegnen. Er wird die Geschichte sein Leben lang erzählen.
+    status: P
+  - kind: text
+    text:
+      en: That spring the impresario Domenico Barbaia brought his Naples company to Vienna with Rossini’s operas, and the city caught what was called Rossini fever. Beethoven’s secretary Anton Schindler, less pleased, called it “an idolatrous orgy”.
+      tr: O ilkbahar impresaryo Domenico Barbaia Napoli topluluğunu Rossini operalarıyla Viyana’ya getirdi ve şehir “Rossini ateşi” denen şeye yakalandı. Beethoven’ın sekreteri Anton Schindler ise memnun değildi; buna “putperest bir cümbüş” dedi.
+      de: In jenem Frühjahr brachte der Impresario Domenico Barbaia seine neapolitanische Truppe mit Rossinis Opern nach Wien, und die Stadt erfasste das sogenannte Rossini-Fieber. Beethovens Sekretär Anton Schindler, weniger erfreut, nannte es „eine götzendienerische Orgie“.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Rossini-by-Friedrich_Lieder-1822.jpg
+      credit: Friedrich Lieder, Gioachino Rossini, 1822
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'Rossini already admired Beethoven’s quartets, and in Vienna he heard the *Eroica* for the first time. “This music overwhelmed me,” he said. A first try through the publisher Artaria failed: Beethoven was ill. Then the old Italian poet Giuseppe Carpani persuaded him.'
+      tr: 'Rossini, Beethoven’ın dörtlülerine zaten hayrandı; Viyana’da *Eroica*’yı ilk kez dinledi. “Bu müzik beni altüst etti,” diyecekti. Yayıncı Artaria aracılığıyla yapılan ilk deneme sonuçsuz kaldı: Beethoven hastaydı. Sonra yaşlı İtalyan şair Giuseppe Carpani onu ikna etti.'
+      de: 'Rossini bewunderte Beethovens Quartette schon, und in Wien hörte er zum ersten Mal die *Eroica*. „Diese Musik erschütterte mich“, sagte er. Ein erster Versuch über den Verleger Artaria scheiterte: Beethoven war krank. Dann überredete ihn der alte italienische Dichter Giuseppe Carpani.'
+    status: P
+  - kind: text
+    text:
+      en: 'Rossini remembered a garret under the roof, its ceiling split by cracks the rain must have poured through, and Beethoven bent over printer’s proofs. Michotte added a note: the flat was respectable; Rossini had climbed to the study up a back stair.'
+      tr: 'Rossini çatı altında bir tavan arası hatırlıyordu; tavanı, yağmurun boşandığı belli olan çatlaklarla yarılmıştı. Beethoven basılı bir partisyonun provalarına eğilmişti. Michotte bir not düştü: Daire aslında düzgündü; Rossini çalışma odasına arka merdivenden çıkmıştı.'
+      de: 'Rossini erinnerte sich an eine Dachkammer, deren Decke von Rissen durchzogen war, durch die wohl der Regen strömte, und an Beethoven, über die Druckfahnen einer Partitur gebeugt. Michotte setzte eine Anmerkung dazu: Die Wohnung war ordentlich; Rossini war über eine Hintertreppe ins Arbeitszimmer gestiegen.'
+    status: P
+  - kind: quote
+    text:
+      en: "“Ah, Rossini, you are the composer of the *Barber of Seville*? I congratulate you; it is an excellent opera buffa … Never try to do anything but opera buffa.”"
+      tr: "“Ah, Rossini, *Sevil Berberi*’nin bestecisi siz misiniz? Sizi kutlarım; mükemmel bir opera buffa … Opera buffa’dan başka bir şey yapmaya asla kalkışmayın.”"
+      de: "„Ah, Rossini, Sie sind der Komponist des *Barbiere di Siviglia*? Ich gratuliere Ihnen; das ist eine ausgezeichnete Opera buffa … Versuchen Sie nie etwas anderes als die Opera buffa.“"
+    original: "«Ah ! Rossini, c’est vous l’auteur del Barbiere di Seviglia ? Je vous en félicite ; c’est un excellent opéra buffa […] Ne cherchez jamais à faire autre chose que l’opéra buffa»"
+    attribution:
+      en: Beethoven, as Rossini remembered it
+      tr: Beethoven, Rossini’nin hatırladığı biçimiyle
+      de: Beethoven, wie Rossini sich erinnerte
+    status: P
+  - kind: text
+    text:
+      en: 'Beethoven, nearly deaf, answered what Carpani wrote down for him. Italians, he said, lacked the training for serious opera. At the door he repeated: “Above all, make lots of *Barbers*.” Going down the stairs, Rossini wept.'
+      tr: 'Neredeyse sağır olan Beethoven, Carpani’nin kâğıda yazdıklarını yanıtladı. İtalyanların ciddi opera için yeterli müzik bilgisi olmadığını söyledi. Kapıda tekrarladı: “Her şeyden önce, bol bol *Berber* yazın.” Rossini merdivenlerden inerken ağladı.'
+      de: 'Beethoven, fast taub, antwortete auf das, was Carpani ihm aufschrieb. Den Italienern, sagte er, fehle für die ernste Oper das musikalische Rüstzeug. An der Tür wiederholte er: „Machen Sie vor allem viele *Barbiere*.“ Auf der Treppe nach unten weinte Rossini.'
+    status: P
+  - kind: text
+    text:
+      en: 'That evening, at a dinner given by Prince Metternich, Rossini proposed a subscription to give Beethoven a secure income. No one took it up. He was told Beethoven could not be helped: he changed lodgings every six months and servants every six weeks.'
+      tr: 'O akşam Prens Metternich’in verdiği bir yemekte Rossini, Beethoven’a güvenli bir gelir sağlamak için bağış toplanmasını önerdi. Kimse destek vermedi. Ona Beethoven’a yardım edilemeyeceği söylendi: Altı ayda bir ev, altı haftada bir hizmetçi değiştiriyordu.'
+      de: 'Am selben Abend schlug Rossini bei einem Diner des Fürsten Metternich eine Subskription vor, um Beethoven ein sicheres Einkommen zu verschaffen. Niemand griff den Vorschlag auf. Man sagte ihm, Beethoven sei nicht zu helfen: Er wechsle alle sechs Monate die Wohnung und alle sechs Wochen die Dienstboten.'
+    status: P
+  - kind: text
+    text:
+      en: Rossini told the story to Wagner in Paris in 1860, and the Belgian Edmond Michotte, who was in the room, wrote it down. Details may have grown over thirty-eight years. The advice did not change his course.
+      tr: Rossini bu hikâyeyi 1860’ta Paris’te Wagner’e anlattı; odada bulunan Belçikalı Edmond Michotte da yazıya geçirdi. Otuz sekiz yılda ayrıntılar büyümüş olabilir. Tavsiye ise Rossini’nin yolunu değiştirmedi.
+      de: Rossini erzählte die Geschichte 1860 in Paris Richard Wagner, und der Belgier Edmond Michotte, der dabei war, schrieb sie auf. In achtunddreißig Jahren mögen Einzelheiten gewachsen sein. Seinen Weg änderte der Rat nicht.
+    status: D
+  - kind: listen
+    piece: rossini-william-tell-overture
+    text:
+      en: Seven years after the visit he wrote a vast serious opera for Paris, his longest, and then no more operas at all.
+      tr: Ziyaretten yedi yıl sonra Paris için en uzun eseri olan büyük bir ciddi opera yazdı; sonra da hiç opera yazmadı.
+      de: Sieben Jahre nach dem Besuch schrieb er für Paris eine gewaltige ernste Oper, seine längste, danach überhaupt keine Oper mehr.
+    status: D
+  - kind: sources
+    items:
+    - 'Edmond Michotte, *Souvenirs personnels: La visite de R. Wagner à Rossini (Paris 1860)* (Brussels, 1906)'
+    - Wikipedia, “Gioachino Rossini”

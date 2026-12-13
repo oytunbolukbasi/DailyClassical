@@ -1,0 +1,97 @@
+piece: haydn-string-quartet-op-76-4
+questions:
+  - id: haydn-string-quartet-op-76-4-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Haydn’s Op. 76 No. 4 is nicknamed “Sunrise”. Where does the name come from?"
+      tr: "Haydn’ın Op. 76 No. 4’ünün lakabı “Gündoğumu”. Bu ad nereden geliyor?"
+      de: "Haydns op. 76 Nr. 4 trägt den Beinamen „Sonnenaufgang“. Woher kommt der Name?"
+    options:
+      - { en: "A violin line rising over a held chord", tr: "Tutulan akor üstünde yükselen keman", de: "Eine Geigenlinie über liegendem Akkord" }
+      - { en: "Haydn wrote it at dawn", tr: "Haydn onu şafakta yazdı", de: "Haydn schrieb es im Morgengrauen" }
+      - { en: "A rooster call in the finale", tr: "Finaldeki bir horoz ötüşü", de: "Ein Hahnenschrei im Finale" }
+      - { en: "It was first played at sunrise", tr: "İlk kez gündoğumunda çalındı", de: "Es wurde bei Sonnenaufgang uraufgeführt" }
+    answer: 0
+    fact:
+      en: "The name is not Haydn’s: in the opening, the three lower instruments hold a soft chord while the first violin rises slowly above it."
+      tr: "Ad Haydn’a ait değil: açılışta alttaki üç çalgı yumuşak bir akor tutarken birinci keman onun üzerinde ağır ağır yükselir."
+      de: "Der Name stammt nicht von Haydn: Zu Beginn halten die drei tieferen Instrumente einen leisen Akkord, über dem die erste Violine langsam aufsteigt."
+    links: [haydn-string-quartet-op-76-4]
+    source: "app: content/en/pieces/haydn-string-quartet-op-76-4.md"
+  - id: haydn-string-quartet-op-76-4-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In 1797 Haydn was also working on an oratorio whose most famous moment is a sudden blaze of light. Which one?"
+      tr: "Haydn 1797’de, en ünlü anı ani bir ışık patlaması olan bir oratoryo üzerinde de çalışıyordu. Hangisi?"
+      de: "1797 arbeitete Haydn auch an einem Oratorium, dessen berühmtester Moment ein plötzlich aufstrahlendes Licht ist. An welchem?"
+    options:
+      - { en: "The Creation", tr: "Yaratılış", de: "Die Schöpfung" }
+      - { en: "The Seasons", tr: "Mevsimler", de: "Die Jahreszeiten" }
+      - { en: "Messiah", tr: "Mesih", de: "Der Messias" }
+      - { en: "Elijah", tr: "İlyas", de: "Elias" }
+    answer: 0
+    fact:
+      en: "Some listeners hear the quartet’s opening as a gentler sunrise of the same kind."
+      tr: "Kimi dinleyiciler dörtlünün açılışını aynı türden, daha yumuşak bir gündoğumu olarak duyar."
+      de: "Manche hören im Beginn des Quartetts einen sanfteren Sonnenaufgang derselben Art."
+    links: [haydn-string-quartet-op-76-4]
+    source: "app: content/en/pieces/haydn-string-quartet-op-76-4.md"
+  - id: haydn-string-quartet-op-76-4-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "At the end of the minuet, the music does not stop before the trio. What carries you across?"
+      tr: "Menuetin sonunda müzik triodan önce durmaz. Seni karşıya ne taşır?"
+      de: "Am Ende des Menuetts hält die Musik vor dem Trio nicht an. Was trägt dich hinüber?"
+    options:
+      - { en: "A single held low note", tr: "Tutulan tek bir pes nota", de: "Ein einziger liegender tiefer Ton" }
+      - { en: "A drum roll", tr: "Bir trampet tremolosu", de: "Ein Trommelwirbel" }
+      - { en: "A short cello cadenza", tr: "Kısa bir viyolonsel kadansı", de: "Eine kurze Cellokadenz" }
+      - { en: "A plucked chord", tr: "Parmakla çekilen bir akor", de: "Ein gezupfter Akkord" }
+    answer: 0
+    fact:
+      en: "In the trio a folk-like tune then floats over a drone, like a bagpipe."
+      tr: "Trioda ardından halk ezgisi tadında bir melodi, gayda gibi bir dem sesinin üzerinde süzülür."
+      de: "Im Trio schwebt dann eine volkstümliche Melodie über einem Bordun, wie bei einem Dudelsack."
+    links: [haydn-string-quartet-op-76-4]
+    source: "app: content/en/pieces/haydn-string-quartet-op-76-4.md; content/research/haydn-string-quartet-op-76-4.md"
+  - id: haydn-string-quartet-op-76-4-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In Germany the “Sunrise” was once also named after a Wagner opera, whose march its opening tune recalled. Which opera?"
+      tr: "Almanya’da “Gündoğumu” bir zamanlar bir Wagner operasının adıyla da anıldı, çünkü açılış ezgisi o operadaki bir marşı hatırlatıyordu. Hangi opera?"
+      de: "In Deutschland hieß der „Sonnenaufgang“ früher auch nach einer Wagner-Oper, an deren Marsch die Anfangsmelodie erinnerte. Nach welcher?"
+    options:
+      - { en: "Tannhäuser", tr: "Tannhäuser", de: "Tannhäuser" }
+      - { en: "Lohengrin", tr: "Lohengrin", de: "Lohengrin" }
+      - { en: "Parsifal", tr: "Parsifal", de: "Parsifal" }
+      - { en: "Tristan und Isolde", tr: "Tristan und Isolde", de: "Tristan und Isolde" }
+    answer: 0
+    fact:
+      en: "Wagner’s opera was written about half a century after Haydn’s quartet."
+      tr: "Wagner’in operası Haydn’ın dörtlüsünden yaklaşık yarım yüzyıl sonra yazıldı."
+      de: "Wagners Oper entstand etwa ein halbes Jahrhundert nach Haydns Quartett."
+    links: [haydn-string-quartet-op-76-4]
+    source: "app: content/en/pieces/haydn-string-quartet-op-76-4.md; content/research/haydn-string-quartet-op-76-4.md"
+  - id: haydn-string-quartet-op-76-4-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Later in the first movement, the long line moves down to another player and winds downwards under the held chord. Which instrument?"
+      tr: "Birinci bölümün ilerisinde uzun çizgi başka bir çalgıya iner ve tutulan akorun altında aşağı doğru kıvrılır. Hangi çalgı?"
+      de: "Später im ersten Satz wandert die lange Linie nach unten zu einem anderen Instrument und windet sich unter dem liegenden Akkord abwärts. Zu welchem?"
+    options:
+      - { en: "Cello", tr: "Viyolonsel", de: "Cello" }
+      - { en: "Viola", tr: "Viyola", de: "Bratsche" }
+      - { en: "Second violin", tr: "İkinci keman", de: "Zweite Violine" }
+      - { en: "First violin, an octave lower", tr: "Bir oktav pesten birinci keman", de: "Erste Violine, eine Oktave tiefer" }
+    answer: 0
+    fact:
+      en: "The finale lets go of all this stillness: Haydn writes two separate speed-ups, so the last minute feels like a dance getting out of hand."
+      tr: "Final bütün bu durgunluğu bırakır: Haydn iki ayrı hızlanma yazar, son dakika kontrolden çıkan bir dans gibi gelir."
+      de: "Das Finale lässt alle Ruhe hinter sich: Haydn schreibt zwei Beschleunigungen, sodass die letzte Minute wie ein außer Rand geratener Tanz wirkt."
+    links: [haydn-string-quartet-op-76-4]
+    source: "app: content/en/pieces/haydn-string-quartet-op-76-4.md; content/research/haydn-string-quartet-op-76-4.md"

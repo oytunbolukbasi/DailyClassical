@@ -1,0 +1,153 @@
+# Generated from content/drafts/seruven/holst.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: holst
+moments:
+- id: holst-a
+  letter: A
+  free: true
+  year: 1918
+  title:
+    en: A parting present
+    tr: Bir veda armağanı
+    de: Ein Abschiedsgeschenk
+  place:
+    en: London · Sunday 29 September 1918
+    tr: Londra · 29 Eylül 1918, pazar
+    de: London · Sonntag, 29. September 1918
+  hook_image: holst-A
+  cards:
+  - kind: hook
+    text:
+      en: A friend has hired the Queen’s Hall and its orchestra for one morning, as a farewell gift. Gustav Holst, 44, will hear an orchestra play his Planets for the first time.
+      tr: Bir dostu, veda armağanı olarak Queen’s Hall’u ve orkestrasını bir sabahlığına kiralamış. 44 yaşındaki Gustav Holst, *Gezegenler*’i ilk kez bir orkestradan dinleyecek.
+      de: Ein Freund hat die Queen’s Hall samt Orchester für einen Vormittag gemietet, als Abschiedsgeschenk. Gustav Holst, 44, wird seine *Planeten* zum ersten Mal von einem Orchester hören.
+    status: D
+  - kind: text
+    text:
+      en: When war broke out in 1914, Holst tried to enlist and was rejected as unfit. He went on teaching at St Paul’s Girls’ School and Morley College, and in his spare hours wrote seven pieces about the planets as astrologers see them.
+      tr: 1914’te savaş başladığında Holst gönüllü yazılmak istedi, ama askerliğe elverişsiz bulundu. St Paul’s Kız Okulu’nda ve Morley College’da öğretmenliği sürdürdü; boş saatlerinde de gezegenleri astrologların gördüğü gibi anlatan yedi parça yazdı.
+      de: Als 1914 der Krieg ausbrach, wollte Holst sich melden und wurde als untauglich abgewiesen. Er unterrichtete weiter an der St Paul’s Girls’ School und am Morley College und schrieb in seinen freien Stunden sieben Stücke über die Planeten, wie Astrologen sie sehen.
+    status: D
+  - kind: text
+    text:
+      en: In 1918 the YMCA offered him work in the Near East, organising music for British soldiers waiting to go home. His surname looked too German for the post, so that September he dropped the “von” by deed poll.
+      tr: 1918’de YMCA ona Yakın Doğu’da, eve dönmeyi bekleyen İngiliz askerleri için müzik etkinlikleri düzenleme görevi önerdi. Soyadı bu iş için fazla Alman görünüyordu; o eylül, resmî bir belgeyle adından “von”u çıkardı.
+      de: '1918 bot ihm der CVJM (YMCA) eine Stelle im Nahen Osten an: Musik für britische Soldaten, die auf die Heimkehr warteten. Sein Nachname wirkte für den Posten zu deutsch, also legte er im September per Erklärung das „von“ ab.'
+    status: D
+  - kind: text
+    text:
+      en: 'Before he left, his friend the composer Balfour Gardiner gave him a “parting present”: the hall and the Queen’s Hall Orchestra for a Sunday morning. Adrian Boult, just twenty-nine, agreed to conduct at short notice.'
+      tr: 'Yola çıkmadan önce dostu, besteci Balfour Gardiner, ona bir “veda armağanı” verdi: Bir pazar sabahı için salonu ve Queen’s Hall Orkestrası’nı. Henüz yirmi dokuz yaşındaki Adrian Boult, kısa sürede hazırlanıp yönetmeyi kabul etti.'
+      de: 'Vor seiner Abreise machte ihm sein Freund, der Komponist Balfour Gardiner, ein „Abschiedsgeschenk“: den Saal und das Queen’s Hall Orchestra für einen Sonntagvormittag. Adrian Boult, gerade neunundzwanzig, übernahm kurzfristig die Leitung.'
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Balfour_Gardiner_Portrait_1912.png
+      credit: Russell & Sons, Balfour Gardiner, 1912
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: The players saw the difficult score only about two hours before the performance. Girls from St Paul’s and students from Morley College sang the hidden chorus at the end of Neptune. Some 250 invited guests listened in the half-empty hall.
+      tr: Müzisyenler zorlu partisyonu konserden ancak iki saat kadar önce gördü. Neptün’ün sonundaki görünmeyen koroyu St Paul’s’un kızları ve Morley College öğrencileri söyledi. Yarı boş salonda davetli 250 kadar konuk dinliyordu.
+      de: Die Musiker sahen die schwierige Partitur erst etwa zwei Stunden vor der Aufführung. Den unsichtbaren Chor am Ende von Neptun sangen Schülerinnen von St Paul’s und Studierende des Morley College. Rund 250 geladene Gäste hörten im halb leeren Saal zu.
+    status: D
+  - kind: text
+    text:
+      en: 'His daughter Imogen later passed on a story from that morning: during Jupiter, the women cleaning the corridors put down their brushes and began to dance. She was eleven then; it is a family story, not a report.'
+      tr: 'Kızı Imogen sonradan o sabaha dair bir hikâye aktardı: Jüpiter çalınırken koridorları temizleyen kadınlar fırçalarını bırakıp dans etmeye başlamış. Imogen o zaman on bir yaşındaydı; bu bir tanıklık değil, bir aile hikâyesi.'
+      de: 'Seine Tochter Imogen erzählte später eine Geschichte von jenem Vormittag: Bei Jupiter hätten die Putzfrauen in den Gängen ihre Bürsten hingelegt und zu tanzen begonnen. Sie war damals elf; es ist eine Familiengeschichte, kein Bericht.'
+    status: L
+  - kind: text
+    text:
+      en: Soon afterwards Holst sailed for Salonica. Boult brought five of the movements to the public in February 1919; the first complete public performance came in November 1920. Fame followed, and Holst, who disliked it, never quite made his peace with it.
+      tr: Kısa süre sonra Holst, Selanik’e doğru yola çıktı. Boult, Şubat 1919’da bölümlerden beşini halka dinletti; eserin halka açık ilk eksiksiz seslendirmesi Kasım 1920’de yapıldı. Ardından ün geldi; ünü sevmeyen Holst onunla hiçbir zaman tam barışamadı.
+      de: Bald darauf reiste Holst nach Saloniki. Boult brachte im Februar 1919 fünf der Sätze vor das Publikum; die erste vollständige öffentliche Aufführung folgte im November 1920. Dann kam der Ruhm, und Holst, der ihn nicht mochte, fand nie ganz Frieden damit.
+    status: D
+  - kind: listen
+    piece: holst-the-planets
+    text:
+      en: 'Seven planets, from the war machine of Mars to the voices that fade away in Neptune: the music an orchestra first met two hours before playing it.'
+      tr: 'Mars’ın savaş makinesinden Neptün’de uzaklaşıp kaybolan seslere yedi gezegen: Bir orkestranın çalmadan iki saat önce ilk kez gördüğü müzik.'
+      de: 'Sieben Planeten, von der Kriegsmaschine des Mars bis zu den Stimmen, die im Neptun verklingen: die Musik, die ein Orchester zwei Stunden vor dem Spielen zum ersten Mal sah.'
+    status: D
+  - kind: sources
+    items:
+    - 'Imogen Holst, *Gustav Holst: A Biography* (1938)'
+    - Adrian Boult, *My Own Trumpet* (1973)
+    - 'Michael Short, *Gustav Holst: The Man and His Music* (1990)'
+- id: holst-b
+  letter: B
+  free: false
+  year: 1927
+  title:
+    en: A walk on Egdon Heath
+    tr: Egdon Fundalığı’nda bir yürüyüş
+    de: Ein Gang über Egdon Heath
+  place:
+    en: Dorset · summer 1927
+    tr: Dorset · 1927 yazı
+    de: Dorset · Sommer 1927
+  hook_image: holst-B
+  cards:
+  - kind: hook
+    text:
+      en: Thomas Hardy, eighty-seven, takes a visitor out by car to the heath of his novels. Gustav Holst, fifty-two, has walked much of the way here from Bristol.
+      tr: Seksen yedi yaşındaki Thomas Hardy, bir konuğunu arabayla romanlarının fundalığına götürüyor. Elli iki yaşındaki Gustav Holst, buraya kadar yolun çoğunu Bristol’dan yürüyerek gelmiş.
+      de: Thomas Hardy, siebenundachtzig, fährt mit einem Besucher hinaus in die Heide seiner Romane. Gustav Holst, zweiundfünfzig, ist einen großen Teil des Weges von Bristol hierher zu Fuß gegangen.
+    status: P
+  - kind: text
+    text:
+      en: Holst had loved Hardy’s writing for years and had set his poems. In 1927 the New York Symphony Orchestra commissioned a symphony from him. Instead he wrote a tone poem on the opening chapter of Hardy’s The Return of the Native.
+      tr: Holst, Hardy’nin yazdıklarını yıllardır seviyordu ve şiirlerini bestelemişti. 1927’de New York Senfoni Orkestrası ondan bir senfoni ısmarladı. Holst bunun yerine Hardy’nin *The Return of the Native* (Yerlinin Dönüşü) romanının ilk bölümü üzerine bir senfonik şiir yazdı.
+      de: Holst liebte Hardys Bücher seit Jahren und hatte seine Gedichte vertont. 1927 bestellte das New York Symphony Orchestra bei ihm eine Sinfonie. Stattdessen schrieb er eine Tondichtung über das erste Kapitel von Hardys Roman *The Return of the Native*.
+    status: D
+  - kind: text
+    text:
+      en: That chapter describes Egdon Heath, a vast, dark stretch of Dorset moorland. Holst wrote to Hardy to say he was coming and that he hoped to dedicate the piece to him. Hardy accepted with pleasure.
+      tr: O bölüm, Dorset’te uçsuz bucaksız, karanlık bir fundalık olan Egdon Heath’i anlatır. Holst, Hardy’ye geleceğini ve eseri ona ithaf etmek istediğini yazdı. Hardy bunu memnuniyetle kabul etti.
+      de: Dieses Kapitel beschreibt Egdon Heath, eine weite, dunkle Heidelandschaft in Dorset. Holst schrieb Hardy, er werde kommen und wolle ihm das Stück widmen. Hardy nahm die Widmung gern an.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Thomas_Hardy_(1923_portrait).jpg
+      credit: Reginald Grenville Eves, Thomas Hardy, 1923, National Portrait Gallery, London
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: After lunch, Hardy took him out by motor car and showed him the real places behind the novels, Rainbarrow among them. He was sorry Holst was seeing the heath in summer, and asked him to come back in November.
+      tr: Öğle yemeğinden sonra Hardy onu arabayla gezdirdi ve romanlarının ardındaki gerçek yerleri gösterdi; Rainbarrow da bunlardan biriydi. Holst’un fundalığı yazın görmesine üzüldü ve kasımda yeniden gelmesini istedi.
+      de: Nach dem Mittagessen fuhr Hardy mit ihm hinaus und zeigte ihm die wirklichen Orte hinter den Romanen, darunter Rainbarrow. Es tat ihm leid, dass Holst die Heide im Sommer sah, und er bat ihn, im November wiederzukommen.
+    status: P
+  - kind: quote
+    text:
+      en: "“A place perfectly accordant with man’s nature – neither ghastly, hateful, nor ugly; neither commonplace, unmeaning, nor tame; but, like man, slighted and enduring.”"
+      tr: "“İnsanın doğasıyla tam bir uyum içinde bir yer: ne korkunç, ne iğrenç, ne çirkin; ne sıradan, ne anlamsız, ne evcil; ama insan gibi hor görülmüş ve dayanıklı.”"
+      de: "„Ein Ort, ganz im Einklang mit dem Wesen des Menschen – weder grausig noch hassenswert noch hässlich; weder gewöhnlich noch nichtssagend noch zahm; sondern wie der Mensch: missachtet und ausdauernd.“"
+    original: "“A place perfectly accordant with man’s nature – neither ghastly, hateful, nor ugly; neither commonplace, unmeaning, nor tame; but, like man, slighted and enduring.”"
+    attribution:
+      en: 'Thomas Hardy, *The Return of the Native* (1878): the lines Holst printed at the head of his score'
+      tr: Thomas Hardy, *The Return of the Native* (1878); Holst’un partisyonunun başına koyduğu satırlar
+      de: Thomas Hardy, *The Return of the Native* (1878); die Zeilen, die Holst seiner Partitur voranstellte
+    status: D
+  - kind: text
+    text:
+      en: Hardy died on 11 January 1928. A month later, on 12 February, Walter Damrosch conducted the premiere of Egdon Heath in New York; the next day Holst conducted it in Cheltenham. The applause was respectful rather than warm.
+      tr: Hardy 11 Ocak 1928’de öldü. Bir ay sonra, 12 Şubat’ta, Walter Damrosch *Egdon Heath*’in ilk seslendirmesini New York’ta yönetti; ertesi gün Holst eseri Cheltenham’da yönetti. Alkışlar coşkulu değil, saygılıydı.
+      de: Hardy starb am 11. Januar 1928. Einen Monat später, am 12. Februar, dirigierte Walter Damrosch in New York die Uraufführung von *Egdon Heath*; am Tag darauf leitete Holst das Werk in Cheltenham. Der Beifall war eher respektvoll als herzlich.
+    status: D
+  - kind: text
+    text:
+      en: Holst did not mind. He thought Egdon Heath the most perfectly realised thing he had written, and Vaughan Williams agreed with him. It is still heard far less often than the work that had made him famous.
+      tr: Holst buna aldırmadı. *Egdon Heath*’i yazdığı en kusursuz eser sayıyordu; Vaughan Williams da aynı fikirdeydi. Eser bugün bile, onu ünlü yapan yapıttan çok daha seyrek çalınıyor.
+      de: Holst störte das nicht. Er hielt *Egdon Heath* für sein vollkommenstes Werk, und Vaughan Williams sah es ebenso. Bis heute erklingt es weit seltener als das Werk, das ihn berühmt gemacht hatte.
+    status: D
+  - kind: listen
+    piece: holst-the-planets
+    text:
+      en: 'The piece the world still wanted from him was the one he had finished ten years before: The Planets.'
+      tr: 'Dünyanın ondan hâlâ beklediği eser, on yıl önce bitirdiği yapıttı: *Gezegenler*.'
+      de: 'Das Werk, das die Welt noch immer von ihm hören wollte, war das zehn Jahre zuvor vollendete: *Die Planeten*.'
+    status: D
+  - kind: sources
+    items:
+    - Thomas Hardy, *The Return of the Native* (1878)
+    - Gustav Holst, letter on his visit to Hardy (1927), in *Thomas Hardy Remembered*, ed. Martin Ray (2007)
+    - reviews in *The Times* and *The Manchester Guardian*, February 1928

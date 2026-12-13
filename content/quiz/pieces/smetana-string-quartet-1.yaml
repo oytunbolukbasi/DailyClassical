@@ -1,0 +1,96 @@
+piece: smetana-string-quartet-1
+questions:
+  - id: smetana-string-quartet-1-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Near the end of Smetana’s quartet “From My Life”, the first violin holds a long, piercing high E. What does it portray?"
+      tr: "Smetana’nın “Hayatımdan” dörtlüsünün sonuna doğru birinci keman uzun, delici, tiz bir Mi notası tutuyor. Neyi anlatıyor?"
+      de: "Gegen Ende von Smetanas Quartett „Aus meinem Leben“ hält die erste Violine ein langes, schneidend hohes E. Was stellt es dar?"
+    options:
+      - { en: "The ringing that began his deafness", tr: "Sağırlığını başlatan çınlamayı", de: "Das Pfeifen, das seine Taubheit ankündigte" }
+      - { en: "A train whistle in the night", tr: "Gecede bir tren düdüğünü", de: "Einen Zugpfiff in der Nacht" }
+      - { en: "A lark singing at dawn", tr: "Şafakta öten bir tarlakuşunu", de: "Eine Lerche im Morgengrauen" }
+      - { en: "A church bell in Prague", tr: "Prag’da bir kilise çanını", de: "Eine Kirchenglocke in Prag" }
+    answer: 0
+    fact:
+      en: "In 1874 a whistling in his ears announced his deafness; within months Smetana could hear nothing at all."
+      tr: "1874’te kulaklarındaki bir çınlama sağırlığının habercisi oldu; birkaç ay içinde Smetana hiçbir şey duyamaz hâle geldi."
+      de: "1874 kündigte ein Pfeifen in den Ohren seine Taubheit an; binnen Monaten hörte Smetana gar nichts mehr."
+    links: [smetana-string-quartet-1]
+    source: "app: content/en/pieces/smetana-string-quartet-1.md (The big picture, IV); content/research/smetana-string-quartet-1.md"
+  - id: smetana-string-quartet-1-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The second movement of “From My Life” takes Smetana back to the dances of his youth. Which Czech dance is it?"
+      tr: "“Hayatımdan”ın ikinci bölümü Smetana’yı gençliğinin danslarına götürüyor. Hangi Çek dansı bu?"
+      de: "Der zweite Satz von „Aus meinem Leben“ führt Smetana zurück zu den Tänzen seiner Jugend. Welcher tschechische Tanz ist es?"
+    options:
+      - { en: "Polka", tr: "Polka", de: "Polka" }
+      - { en: "Mazurka", tr: "Mazurka", de: "Mazurka" }
+      - { en: "Waltz", tr: "Vals", de: "Walzer" }
+      - { en: "Tarantella", tr: "Tarantella", de: "Tarantella" }
+    answer: 0
+    fact:
+      en: "As a young man Smetana wrote dance music and was known as a passionate dancer, among country people and in elegant salons."
+      tr: "Smetana gençken dans müziği yazdı; hem köylüler arasında hem de şık salonlarda tutkulu bir dansçı olarak bilinirdi."
+      de: "Als junger Mann schrieb Smetana Tanzmusik und galt als leidenschaftlicher Tänzer, bei Landleuten wie in eleganten Salons."
+    links: [smetana-string-quartet-1]
+    source: "app: content/en/pieces/smetana-string-quartet-1.md (II. Summary); content/research/smetana-string-quartet-1.md"
+  - id: smetana-string-quartet-1-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? When “From My Life” was first tried out privately in Prague, Antonín Dvořák played the viola."
+      tr: "Efsane mi, gerçek mi? “Hayatımdan” Prag’da ilk kez özel olarak denendiğinde viyolayı Antonín Dvořák çaldı."
+      de: "Mythos oder Wahrheit? Als „Aus meinem Leben“ in Prag erstmals privat erprobt wurde, spielte Antonín Dvořák die Bratsche."
+    answer: fact
+    verdict:
+      en: "Fact. Players at first found the quartet too difficult, and Dvořák was at the viola for the private run-through."
+      tr: "Gerçek. Çalıcılar dörtlüyü önce fazla zor bulmuştu; özel denemede viyolada Dvořák vardı."
+      de: "Wahrheit. Die Musiker fanden das Quartett zunächst zu schwer; beim privaten Durchspielen saß Dvořák an der Bratsche."
+    fact:
+      en: "The first public performance came on 29 March 1879, at the Konvikt hall in Prague."
+      tr: "İlk halka açık seslendirme 29 Mart 1879’da Prag’daki Konvikt salonunda yapıldı."
+      de: "Die öffentliche Uraufführung fand am 29. März 1879 im Prager Konvikt-Saal statt."
+    links: [smetana-string-quartet-1]
+    source: "app: content/en/pieces/smetana-string-quartet-1.md (The big picture); content/research/smetana-string-quartet-1.md"
+  - id: smetana-string-quartet-1-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Smetana called the slow third movement a memory of his first love. Who was it for?"
+      tr: "Smetana ağır üçüncü bölümü ilk aşkının bir anısı olarak tanımladı. Kimin içindi?"
+      de: "Smetana nannte den langsamen dritten Satz eine Erinnerung an seine erste Liebe. Wem galt er?"
+    options:
+      - { en: "His eldest daughter", tr: "En büyük kızı", de: "Seiner ältesten Tochter" }
+      - { en: "His first wife, Kateřina", tr: "İlk eşi Kateřina", de: "Seiner ersten Frau Kateřina" }
+      - { en: "A singer at the theatre", tr: "Tiyatrodaki bir şarkıcı", de: "Einer Sängerin am Theater" }
+      - { en: "His mother", tr: "Annesi", de: "Seiner Mutter" }
+    answer: 1
+    fact:
+      en: "Kateřina Kolářová died in 1859; in the movement a cello solo opens before the first violin sings the main melody."
+      tr: "Kateřina Kolářová 1859’da öldü; bölümde önce bir viyolonsel solosu duyuluyor, ardından ana melodiyi birinci keman söylüyor."
+      de: "Kateřina Kolářová starb 1859; im Satz eröffnet ein Cellosolo, dann singt die erste Violine die Hauptmelodie."
+    links: [smetana-string-quartet-1]
+    source: "app: content/en/pieces/smetana-string-quartet-1.md (III. Summary); content/research/smetana-string-quartet-1.md"
+  - id: smetana-string-quartet-1-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The quartet opens with a passionate solo that Smetana called “the call of fate into the struggle of life”. Which instrument plays it?"
+      tr: "Dörtlü, Smetana’nın “hayatın mücadelesine kaderin çağrısı” dediği tutkulu bir soloyla açılıyor. Hangi çalgı çalıyor?"
+      de: "Das Quartett beginnt mit einem leidenschaftlichen Solo, das Smetana „den Ruf des Schicksals in den Kampf des Lebens“ nannte. Welches Instrument?"
+    options:
+      - { en: "First violin", tr: "Birinci keman", de: "Erste Violine" }
+      - { en: "Second violin", tr: "İkinci keman", de: "Zweite Violine" }
+      - { en: "Viola", tr: "Viyola", de: "Bratsche" }
+      - { en: "Cello", tr: "Viyolonsel", de: "Cello" }
+    answer: 2
+    fact:
+      en: "Smetana called the quartet a private piece: “four instruments conversing among themselves” about what tormented him."
+      tr: "Smetana dörtlüyü kişisel bir eser olarak gördü: kendisine acı veren şeyler üzerine “kendi aralarında konuşan dört çalgı”."
+      de: "Smetana nannte das Quartett ein privates Stück: „vier Instrumente, die sich untereinander unterhalten“ über das, was ihn quälte."
+    links: [smetana-string-quartet-1]
+    source: "app: content/en/pieces/smetana-string-quartet-1.md (The big picture, I); content/research/smetana-string-quartet-1.md"

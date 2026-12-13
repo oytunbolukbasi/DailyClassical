@@ -1,0 +1,100 @@
+piece: beethoven-piano-sonata-32
+questions:
+  - id: beethoven-piano-sonata-32-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "How many movements does Beethoven’s last piano sonata, Op. 111, have?"
+      tr: "Beethoven’ın son piyano sonatı Op. 111 kaç bölümden oluşuyor?"
+      de: "Wie viele Sätze hat Beethovens letzte Klaviersonate op. 111?"
+    options:
+      - { en: "Two", tr: "İki", de: "Zwei" }
+      - { en: "Three", tr: "Üç", de: "Drei" }
+      - { en: "Four", tr: "Dört", de: "Vier" }
+      - { en: "One", tr: "Bir", de: "Einen" }
+    answer: 0
+    fact:
+      en: "Anton Schindler claimed Beethoven said he had no time for a third; the sketches suggest he dropped the idea himself."
+      tr: "Anton Schindler, Beethoven’ın üçüncü bölüme vakti olmadığını söylediğini iddia etti; eskizler ise fikirden kendisinin vazgeçtiğini gösteriyor."
+      de: "Anton Schindler behauptete, Beethoven habe für einen dritten Satz keine Zeit gehabt; die Skizzen deuten darauf, dass er die Idee selbst verwarf."
+    links: [beethoven-piano-sonata-32]
+    source: "app: content/en/pieces/beethoven-piano-sonata-32.md (The big picture)"
+
+  - id: beethoven-piano-sonata-32-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "After a stormy Allegro in C minor, what is the long second movement of Op. 111?"
+      tr: "Do minör fırtınalı bir Allegro’dan sonra, Op. 111’in uzun ikinci bölümü nedir?"
+      de: "Was folgt in op. 111 auf das stürmische Allegro in c-Moll als langer zweiter Satz?"
+    options:
+      - { en: "Slow variations in C major", tr: "Do majörde ağır varyasyonlar", de: "Langsame Variationen in C-Dur" }
+      - { en: "A fugue in C minor", tr: "Do minörde bir füg", de: "Eine Fuge in c-Moll" }
+      - { en: "A funeral march", tr: "Bir cenaze marşı", de: "Ein Trauermarsch" }
+      - { en: "A minuet and trio", tr: "Bir menuet ve trio", de: "Menuett und Trio" }
+    answer: 0
+    fact:
+      en: "The theme’s slow pulse never changes, yet the music speeds up by dividing each beat ever more finely, and ends at the top of the keyboard."
+      tr: "Temanın ağır nabzı hiç değişmiyor, ama müzik her vuruşu giderek daha ince bölerek hızlanıyor ve klavyenin en tizinde bitiyor."
+      de: "Der langsame Puls des Themas bleibt gleich, doch die Musik wird schneller, indem sie jeden Schlag immer feiner teilt, und endet ganz oben auf der Tastatur."
+    links: [beethoven-piano-sonata-32]
+    source: "app: content/en/pieces/beethoven-piano-sonata-32.md (The big picture; Threads)"
+
+  - id: beethoven-piano-sonata-32-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Beethoven’s contemporaries hailed Op. 111 at once as the crown of his sonatas."
+      tr: "Efsane mi, gerçek mi? Beethoven’ın çağdaşları Op. 111’i hemen onun sonatlarının zirvesi olarak selamladı."
+      de: "Mythos oder Wahrheit? Beethovens Zeitgenossen feierten op. 111 sofort als Krönung seiner Sonaten."
+    answer: myth
+    verdict:
+      en: "Myth. Contemporaries largely ignored it; leading pianists took it up only in the second half of the 19th century."
+      tr: "Efsane. Çağdaşları onu büyük ölçüde görmezden geldi; önde gelen piyanistler esere ancak 19. yüzyılın ikinci yarısında sahip çıktı."
+      de: "Mythos. Die Zeitgenossen beachteten sie kaum; führende Pianistinnen und Pianisten nahmen sie erst in der zweiten Hälfte des 19. Jahrhunderts auf."
+    fact:
+      en: "It is the last of three sonatas Beethoven planned together, Opp. 109, 110 and 111, and is dedicated to Archduke Rudolf."
+      tr: "Beethoven’ın birlikte tasarladığı üç sonatın (Op. 109, 110 ve 111) sonuncusu; Arşidük Rudolf’a ithaf edildi."
+      de: "Sie ist die letzte von drei Sonaten, die Beethoven zusammen plante, op. 109, 110 und 111, und Erzherzog Rudolf gewidmet."
+    links: [beethoven-piano-sonata-32]
+    source: "app: content/en/pieces/beethoven-piano-sonata-32.md (The big picture)"
+
+  - id: beethoven-piano-sonata-32-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In which Thomas Mann novel does a music teacher lecture on why Op. 111 needs no third movement?"
+      tr: "Thomas Mann’ın hangi romanında bir müzik öğretmeni Op. 111’in neden üçüncü bölüme ihtiyacı olmadığını anlatan bir konferans veriyor?"
+      de: "In welchem Roman von Thomas Mann hält ein Musiklehrer einen Vortrag darüber, warum op. 111 keinen dritten Satz braucht?"
+    options:
+      - { en: "Doctor Faustus", tr: "Doktor Faustus", de: "Doktor Faustus" }
+      - { en: "The Magic Mountain", tr: "Büyülü Dağ", de: "Der Zauberberg" }
+      - { en: "Buddenbrooks", tr: "Buddenbrooklar", de: "Buddenbrooks" }
+      - { en: "Death in Venice", tr: "Venedik’te Ölüm", de: "Der Tod in Venedig" }
+    answer: 0
+    fact:
+      en: "After this ending, the teacher says, there could be no return."
+      tr: "Öğretmene göre bu sondan sonra geri dönüş olamazdı."
+      de: "Nach diesem Ende, sagt der Lehrer, könne es kein Zurück geben: „Ein Wiederkommen – nach dieser Trennung? Unmöglich!“"
+    links: [beethoven-piano-sonata-32]
+    source: "app: content/en/pieces/beethoven-piano-sonata-32.md (The big picture); German wording from content/de/pieces/beethoven-piano-sonata-32.md"
+
+  - id: beethoven-piano-sonata-32-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "After Op. 111 Beethoven never wrote another piano sonata. Which large piano work did he still go on to write?"
+      tr: "Beethoven Op. 111’den sonra bir daha piyano sonatı yazmadı. Ama hangi büyük piyano eserini yine de yazdı?"
+      de: "Nach op. 111 schrieb Beethoven keine Klaviersonate mehr. Welches große Klavierwerk entstand danach noch?"
+    options:
+      - { en: "The Diabelli Variations", tr: "Diabelli Varyasyonları", de: "Die Diabelli-Variationen" }
+      - { en: "The Eroica Variations", tr: "Eroica Varyasyonları", de: "Die Eroica-Variationen" }
+      - { en: "The “Hammerklavier” Sonata", tr: "“Hammerklavier” Sonatı", de: "Die „Hammerklavier“-Sonate" }
+      - { en: "The Choral Fantasy", tr: "Koral Fantezi", de: "Die Chorfantasie" }
+    answer: 0
+    fact:
+      en: "He also wrote more Bagatelles; and in Op. 111 the first movement digs into the piano’s lowest notes while the second ends at its very top."
+      tr: "Bagatelleler de yazdı; Op. 111’de ise ilk bölüm piyanonun en pes seslerine iniyor, ikincisi en tizinde bitiyor."
+      de: "Auch weitere Bagatellen entstanden; in op. 111 gräbt sich der erste Satz in die tiefsten Töne, der zweite endet ganz oben."
+    links: [beethoven-piano-sonata-32]
+    source: "app: content/en/pieces/beethoven-piano-sonata-32.md (Threads)"

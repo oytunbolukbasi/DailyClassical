@@ -1,0 +1,101 @@
+piece: dvorak-symphony-7
+questions:
+  - id: dvorak-symphony-7-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In 1884 a London institution made Dvořák an honorary member and asked him for a new symphony. Which one?"
+      tr: "1884’te Londra’daki bir kurum Dvořák’ı onursal üye seçti ve ondan yeni bir senfoni istedi. Hangisi?"
+      de: "1884 ernannte eine Londoner Institution Dvořák zum Ehrenmitglied und bat ihn um eine neue Sinfonie. Welche?"
+    options:
+      - { en: "The Royal Academy of Music", tr: "Kraliyet Müzik Akademisi", de: "Royal Academy of Music" }
+      - { en: "The Philharmonic Society", tr: "Londra Filarmoni Derneği", de: "Philharmonic Society" }
+      - { en: "The Royal Choral Society", tr: "Kraliyet Koro Derneği", de: "Royal Choral Society" }
+      - { en: "The Crystal Palace Company", tr: "Crystal Palace Şirketi", de: "Crystal Palace Company" }
+    answer: 1
+    fact:
+      en: "The same society had once commissioned Beethoven’s Ninth, so Dvořák was in grand company."
+      tr: "Aynı dernek bir zamanlar Beethoven’ın Dokuzuncu Senfoni’sini ısmarlamıştı; Dvořák büyük bir geleneğin içine adım atıyordu."
+      de: "Dieselbe Gesellschaft hatte einst Beethovens Neunte in Auftrag gegeben; Dvořák befand sich also in bester Gesellschaft."
+    links: [dvorak-symphony-7]
+    source: "app: content/en/pieces/dvorak-symphony-7.md (The big picture); content/research/dvorak-symphony-7.md §4"
+
+  - id: dvorak-symphony-7-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Just before writing the Seventh, Dvořák heard and admired another composer’s new Third Symphony. Whose?"
+      tr: "Dvořák Yedinci’yi yazmadan kısa süre önce başka bir bestecinin yeni Üçüncü Senfoni’sini dinleyip beğenmişti. Kimin?"
+      de: "Kurz bevor er die Siebte schrieb, hörte und bewunderte Dvořák die neue 3. Sinfonie eines anderen Komponisten. Von wem?"
+    options:
+      - { en: "Bruckner", tr: "Bruckner", de: "Bruckner" }
+      - { en: "Tchaikovsky", tr: "Çaykovski", de: "Tschaikowsky" }
+      - { en: "Saint-Saëns", tr: "Saint-Saëns", de: "Saint-Saëns" }
+      - { en: "Brahms", tr: "Brahms", de: "Brahms" }
+    answer: 3
+    fact:
+      en: "He aimed for a work on the scale of Brahms and Beethoven, and wrote that it must be capable of stirring the world."
+      tr: "Brahms ve Beethoven çapında bir eser hedefledi ve bu senfoninin dünyayı sarsabilecek güçte olması gerektiğini yazdı."
+      de: "Ihm schwebte ein Werk vom Format eines Brahms oder Beethoven vor, und er schrieb, es müsse imstande sein, die Welt zu bewegen."
+    links: [dvorak-symphony-7]
+    source: "app: content/en/pieces/dvorak-symphony-7.md (The big picture); content/research/dvorak-symphony-7.md §4"
+
+  - id: dvorak-symphony-7-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Like the works that made Dvořák famous, the Seventh is full of Slavonic folk tunes."
+      tr: "Efsane mi, gerçek mi? Dvořák’ı ünlü yapan eserler gibi Yedinci Senfoni de Slav halk ezgileriyle dolu."
+      de: "Mythos oder Wahrheit? Wie die Werke, die Dvořák berühmt machten, steckt auch die Siebte voller slawischer Volksweisen."
+    answer: myth
+    verdict:
+      en: "Myth. It is darker than almost anything he wrote and leaves out the folk tunes he was known for."
+      tr: "Efsane. Yazdığı hemen her şeyden daha karanlık ve tanındığı halk ezgilerini dışarıda bırakıyor."
+      de: "Mythos. Sie ist dunkler als fast alles, was er schrieb, und verzichtet auf die Volksweisen, für die er bekannt war."
+    fact:
+      en: "Bohemia still breaks through in the scherzo, a fierce dance in the spirit of a Czech furiant, its beat tugging between two and three."
+      tr: "Bohemya yine de scherzoda kendini gösterir: bir Çek furiantının ruhunu taşıyan sert bir dans; vuruşu ikiyle üç arasında çekişir."
+      de: "Böhmen bricht trotzdem im Scherzo durch, einem wilden Tanz im Geist des tschechischen Furiants, dessen Schlag zwischen zwei und drei schwankt."
+    links: [dvorak-symphony-7]
+    source: "app: content/en/pieces/dvorak-symphony-7.md (The big picture; III. Scherzo; Threads); content/research/dvorak-symphony-7.md §4"
+
+  - id: dvorak-symphony-7-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Dvořák’s publisher Simrock first printed the Seventh under a different number. Which?"
+      tr: "Dvořák’ın yayıncısı Simrock Yedinci Senfoni’yi ilk kez farklı bir numarayla bastı. Hangi numarayla?"
+      de: "Dvořáks Verleger Simrock druckte die Siebte zunächst unter einer anderen Nummer. Unter welcher?"
+    options:
+      - { en: "No. 2", tr: "2. Senfoni", de: "Nr. 2" }
+      - { en: "No. 3", tr: "3. Senfoni", de: "Nr. 3" }
+      - { en: "No. 4", tr: "4. Senfoni", de: "Nr. 4" }
+      - { en: "No. 5", tr: "5. Senfoni", de: "Nr. 5" }
+    answer: 0
+    fact:
+      en: "It came out only after long arguments about the fee and about printing Dvořák’s first name in Czech."
+      tr: "Eser ancak ücret ve Dvořák’ın adının Çekçe basılması üzerine uzun tartışmaların ardından yayımlandı."
+      de: "Sie erschien erst nach langem Streit über das Honorar und darüber, ob Dvořáks Vorname tschechisch gedruckt werden sollte."
+    links: [dvorak-symphony-7]
+    source: "app: content/en/pieces/dvorak-symphony-7.md (The big picture; In this recording); content/research/dvorak-symphony-7.md §4"
+
+  - id: dvorak-symphony-7-q5
+    format: painting
+    difficulty: medium
+    image: dvorak-symphony-7
+    prompt:
+      en: "This steam train pulling into a smoky city station goes with a symphony in DailyClassical. Which one?"
+      tr: "Dumanlı bir şehir garına giren bu buharlı tren, DailyClassical’da bir senfoniye eşlik ediyor. Hangisine?"
+      de: "Dieser Dampfzug, der in einen verrauchten Großstadtbahnhof einfährt, gehört in DailyClassical zu einer Sinfonie. Zu welcher?"
+    options:
+      - { en: "Brahms – Symphony No. 3 in F major", tr: "Brahms – Fa majör 3. Senfoni", de: "Brahms – Sinfonie Nr. 3 F-Dur", piece: brahms-symphony-3 }
+      - { en: "Schumann – Symphony No. 4 in D minor", tr: "Schumann – Re minör 4. Senfoni", de: "Schumann – Sinfonie Nr. 4 d-Moll", piece: schumann-symphony-4 }
+      - { en: "Dvořák – Symphony No. 7 in D minor", tr: "Dvořák – Re minör 7. Senfoni", de: "Dvořák – Sinfonie Nr. 7 d-Moll", piece: dvorak-symphony-7 }
+      - { en: "Tchaikovsky – Symphony No. 5 in E minor", tr: "Çaykovski – Mi minör 5. Senfoni", de: "Tschaikowsky – Sinfonie Nr. 5 e-Moll", piece: tchaikovsky-symphony-5 }
+    answer: 2
+    fact:
+      en: "Monet painted it in 1877; Dvořák wrote in his score that the main theme came to him as the festive train from Pest arrived in Prague."
+      tr: "Monet tabloyu 1877’de yaptı; Dvořák da partisyona, ana temanın Peşte’den gelen bayram treni Prag’a girerken aklına geldiğini yazdı."
+      de: "Monet malte das Bild 1877; Dvořák vermerkte in der Partitur, das Hauptthema sei ihm eingefallen, als der Festzug aus Pest in Prag ankam."
+    links: [dvorak-symphony-7]
+    source: "app: content/en/pieces/dvorak-symphony-7.md (painting, pairing_note; The big picture); content/research/dvorak-symphony-7.md §3–4"

@@ -1,0 +1,100 @@
+piece: mendelssohn-octet
+questions:
+  - id: mendelssohn-octet-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Mendelssohn finished his Octet in Berlin on 15 October 1825. How old was he?"
+      tr: "Mendelssohn Okteti 15 Ekim 1825’te Berlin’de bitirdi. Kaç yaşındaydı?"
+      de: "Mendelssohn vollendete sein Oktett am 15. Oktober 1825 in Berlin. Wie alt war er?"
+    options:
+      - { en: "12", tr: "12", de: "12" }
+      - { en: "16", tr: "16", de: "16" }
+      - { en: "22", tr: "22", de: "22" }
+      - { en: "29", tr: "29", de: "29" }
+    answer: 1
+    fact:
+      en: "He gave the score to his friend and violin teacher Eduard Rietz as a birthday present."
+      tr: "Partisyonu arkadaşı ve keman öğretmeni Eduard Rietz’e doğum günü hediyesi olarak verdi."
+      de: "Die Partitur schenkte er seinem Freund und Geigenlehrer Eduard Rietz zum Geburtstag."
+    links: [mendelssohn-octet]
+    source: "app: content/en/pieces/mendelssohn-octet.md (The big picture)"
+
+  - id: mendelssohn-octet-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Which eight instruments play Mendelssohn’s Octet?"
+      tr: "Mendelssohn’un Oktetini hangi sekiz çalgı çalar?"
+      de: "Welche acht Instrumente spielen Mendelssohns Oktett?"
+    options:
+      - { en: "4 violins, 2 violas, 2 cellos", tr: "4 keman, 2 viyola, 2 viyolonsel", de: "4 Violinen, 2 Bratschen, 2 Celli" }
+      - { en: "String quartet and wind quartet", tr: "Yaylı ve nefesli dörtlüsü", de: "Streich- und Bläserquartett" }
+      - { en: "6 violins and 2 cellos", tr: "6 keman ve 2 viyolonsel", de: "6 Violinen und 2 Celli" }
+      - { en: "4 violins, 2 cellos, 2 basses", tr: "4 keman, 2 viyolonsel, 2 kontrbas", de: "4 Violinen, 2 Celli, 2 Kontrabässe" }
+    answer: 0
+    fact:
+      en: "Mendelssohn wrote in the score that the eight must play “in symphonic orchestral style”, with sharper louds and softs than usual."
+      tr: "Mendelssohn partisyona sekiz çalgının “senfonik, orkestral bir üslupla” ve alışılmıştan keskin gürlük farklarıyla çalınması gerektiğini yazdı."
+      de: "Mendelssohn vermerkte in der Partitur, das Werk sei im Stil eines sinfonischen Orchesters zu spielen, Piano und Forte schärfer abgesetzt als gewöhnlich."
+    links: [mendelssohn-octet]
+    source: "app: content/en/pieces/mendelssohn-octet.md (The big picture)"
+
+  - id: mendelssohn-octet-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The Octet’s whispering scherzo is thought to have been inspired by a scene of spirits and fairies. From which work?"
+      tr: "Oktetin fısıltılı scherzosunun ruhlar ve perilerle dolu bir sahneden esinlendiği düşünülür. Hangi eserden?"
+      de: "Das wispernde Scherzo des Oktetts soll von einer Szene voller Geister und Elfen angeregt sein. Aus welchem Werk?"
+    options:
+      - { en: Goethe’s Faust, tr: Goethe’nin Faust’u, de: Goethes Faust }
+      - { en: Shakespeare’s The Tempest, tr: Shakespeare’in Fırtına’sı, de: Shakespeares Der Sturm }
+      - { en: Schiller’s William Tell, tr: Schiller’in Wilhelm Tell’i, de: Schillers Wilhelm Tell }
+      - { en: Homer’s Odyssey, tr: Homeros’un Odysseia’sı, de: Homers Odyssee }
+    answer: 0
+    fact:
+      en: "Mendelssohn later orchestrated the scherzo and used it in place of the minuet of his First Symphony."
+      tr: "Mendelssohn sonradan bu scherzoyu orkestraya uyarladı ve 1. Senfonisi’nin menüeti yerine kullandı."
+      de: "Später bearbeitete Mendelssohn das Scherzo für Orchester und setzte es anstelle des Menuetts in seine 1. Sinfonie."
+    links: [mendelssohn-octet]
+    source: "app: content/en/pieces/mendelssohn-octet.md (The big picture; III)"
+
+  - id: mendelssohn-octet-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "A broad, hymn-like phrase in the finale recalls a famous chorus. Which one?"
+      tr: "Finaldeki geniş, ilahi gibi bir cümle ünlü bir koroyu hatırlatır. Hangisini?"
+      de: "Eine breite, hymnische Phrase im Finale erinnert an einen berühmten Chor. An welchen?"
+    options:
+      - { en: Handel’s “Hallelujah” Chorus, tr: Händel’in “Hallelujah” korosu, de: Händels Halleluja-Chor }
+      - { en: Beethoven’s “Ode to Joy”, tr: Beethoven’ın “Neşeye Övgü”sü, de: Beethovens „Ode an die Freude“ }
+      - { en: Mozart’s “Dies irae”, tr: Mozart’ın “Dies irae”sı, de: Mozarts „Dies irae“ }
+      - { en: Haydn’s “The Heavens Are Telling”, tr: Haydn’ın “Gökler Anlatıyor”u, de: Haydns „Die Himmel erzählen“ }
+    answer: 0
+    fact:
+      en: "The finale starts in the depths: the second cello sets off alone, and the others enter one by one until all eight are racing."
+      tr: "Final derinlerden başlar: ikinci viyolonsel tek başına yola çıkar, diğerleri tek tek katılır ve sonunda sekizi birden koşar."
+      de: "Das Finale beginnt in der Tiefe: Das zweite Cello setzt allein ein, die anderen folgen nacheinander, bis alle acht dahinjagen."
+    links: [mendelssohn-octet]
+    source: "app: content/en/pieces/mendelssohn-octet.md (IV. Presto)"
+
+  - id: mendelssohn-octet-q5
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Music from the Octet’s scherzo comes back in its finale."
+      tr: "Efsane mi, gerçek mi? Oktetin scherzosundaki müzik finalde geri gelir."
+      de: "Mythos oder Wahrheit? Musik aus dem Scherzo des Oktetts kehrt im Finale wieder."
+    answer: fact
+    verdict:
+      en: "Fact. The flickering scherzo theme slips back in, then is swept into the race."
+      tr: "Gerçek. Scherzonun titrek teması yeniden belirir, sonra yarışın içine sürüklenir."
+      de: "Wahrheit. Das huschende Scherzothema taucht wieder auf und wird gleich in den Wettlauf hineingerissen."
+    fact:
+      en: "The next year Mendelssohn wrote his A Midsummer Night’s Dream overture, with the same fairy lightness."
+      tr: "Ertesi yıl Mendelssohn aynı peri hafifliğiyle Bir Yaz Gecesi Rüyası uvertürünü yazdı."
+      de: "Im Jahr darauf schrieb Mendelssohn die Ouvertüre zu Ein Sommernachtstraum, mit derselben Elfenleichtigkeit."
+    links: [mendelssohn-octet, mendelssohn-midsummer-nights-dream-overture]
+    source: "app: content/en/pieces/mendelssohn-octet.md (The big picture; IV; Threads)"

@@ -1,0 +1,100 @@
+piece: rodrigo-concierto-de-aranjuez
+questions:
+  - id: rodrigo-concierto-de-aranjuez-q1
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Joaquín Rodrigo, who wrote the best-loved guitar concerto, was himself a fine guitarist."
+      tr: "Efsane mi, gerçek mi? En sevilen gitar konçertosunu yazan Joaquín Rodrigo, kendisi de iyi bir gitaristti."
+      de: "Mythos oder Wahrheit? Joaquín Rodrigo, der das beliebteste Gitarrenkonzert schrieb, war selbst ein guter Gitarrist."
+    answer: myth
+    verdict:
+      en: "Myth. Rodrigo was a pianist and did not play the guitar; he had been almost completely blind since the age of three."
+      tr: "Efsane. Rodrigo piyanistti, gitar çalmazdı; üç yaşından beri neredeyse tamamen görmüyordu."
+      de: "Mythos. Rodrigo war Pianist und spielte nicht Gitarre; seit seinem dritten Lebensjahr war er fast völlig blind."
+    fact:
+      en: "He dedicated the concerto to the guitarist Regino Sainz de la Maza, who gave the premiere in Barcelona in November 1940."
+      tr: "Konçertoyu gitarist Regino Sainz de la Maza’ya ithaf etti; ilk seslendirmeyi de o, Kasım 1940’ta Barselona’da yaptı."
+      de: "Er widmete das Konzert dem Gitarristen Regino Sainz de la Maza, der es im November 1940 in Barcelona uraufführte."
+    links: [rodrigo-concierto-de-aranjuez]
+    source: "app: content/en/pieces/rodrigo-concierto-de-aranjuez.md (The big picture); content/research/rodrigo-concierto-de-aranjuez.md §4"
+
+  - id: rodrigo-concierto-de-aranjuez-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the famous slow movement of the Concierto de Aranjuez, which instrument first sings the sad melody, over soft guitar chords?"
+      tr: "Concierto de Aranjuez’in ünlü ağır bölümünde, yumuşak gitar akorları üzerinde hüzünlü melodiyi ilk kez hangi çalgı söylüyor?"
+      de: "Welches Instrument singt im berühmten langsamen Satz des Concierto de Aranjuez zuerst die traurige Melodie, über leisen Gitarrenakkorden?"
+    options:
+      - { en: Cor anglais, tr: İngiliz kornosu, de: Englischhorn }
+      - { en: Clarinet, tr: Klarnet, de: Klarinette }
+      - { en: Flute, tr: Flüt, de: Flöte }
+      - { en: Trumpet, tr: Trompet, de: Trompete }
+    answer: 0
+    fact:
+      en: "It became one of the best-known melodies of the 20th century; Miles Davis and Gil Evans recorded it on Sketches of Spain (1960)."
+      tr: "20. yüzyılın en tanınan melodilerinden biri oldu; Miles Davis ile Gil Evans onu Sketches of Spain (1960) albümünde kaydetti."
+      de: "Sie wurde zu einer der bekanntesten Melodien des 20. Jahrhunderts; Miles Davis und Gil Evans spielten sie für Sketches of Spain (1960) ein."
+    links: [rodrigo-concierto-de-aranjuez]
+    source: "app: content/en/pieces/rodrigo-concierto-de-aranjuez.md (II. Adagio; The big picture)"
+
+  - id: rodrigo-concierto-de-aranjuez-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The Concierto de Aranjuez is named after a place in Spain. What is Aranjuez?"
+      tr: "Concierto de Aranjuez adını İspanya’daki bir yerden alıyor. Aranjuez nedir?"
+      de: "Das Concierto de Aranjuez ist nach einem Ort in Spanien benannt. Was ist Aranjuez?"
+    options:
+      - { en: A royal palace and its gardens, tr: Bir kraliyet sarayı ve bahçeleri, de: Ein Königspalast mit Gärten }
+      - { en: A mountain pass in Andalusia, tr: Endülüs’te bir dağ geçidi, de: Ein Gebirgspass in Andalusien }
+      - { en: A fishing village in Galicia, tr: Galiçya’da bir balıkçı köyü, de: Ein Fischerdorf in Galicien }
+      - { en: A cathedral in Seville, tr: Sevilla’da bir katedral, de: Eine Kathedrale in Sevilla }
+    answer: 0
+    fact:
+      en: "Rodrigo said the concerto should capture “the fragrance of magnolias, the singing of birds, and the gushing of fountains” there."
+      tr: "Rodrigo konçertonun oradaki “manolyaların kokusunu, kuşların ötüşünü ve fışkıran çeşmeleri” yakalaması gerektiğini söyledi."
+      de: "Rodrigo sagte, das Konzert solle dort „den Duft der Magnolien, den Gesang der Vögel und das Sprudeln der Brunnen“ einfangen."
+    links: [rodrigo-concierto-de-aranjuez]
+    source: "app: content/en/pieces/rodrigo-concierto-de-aranjuez.md (The big picture)"
+
+  - id: rodrigo-concierto-de-aranjuez-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The guitar is a quiet instrument, so Rodrigo left two groups out of the orchestra entirely. Which?"
+      tr: "Gitar sesi kısık bir çalgı; bu yüzden Rodrigo orkestradan iki grubu tümüyle çıkardı. Hangileri?"
+      de: "Die Gitarre ist ein leises Instrument, deshalb ließ Rodrigo zwei Gruppen ganz aus dem Orchester weg. Welche?"
+    options:
+      - { en: Trombones and percussion, tr: Trombonlar ve vurmalılar, de: Posaunen und Schlagzeug }
+      - { en: Horns and trumpets, tr: Kornolar ve trompetler, de: Hörner und Trompeten }
+      - { en: Flutes and oboes, tr: Flütler ve obualar, de: Flöten und Oboen }
+      - { en: Violas and cellos, tr: Viyolalar ve viyolonseller, de: Bratschen und Celli }
+    answer: 0
+    fact:
+      en: "Rodrigo also often thins the orchestra down to a few instruments, so that the guitar is never drowned."
+      tr: "Rodrigo gitar hiç bastırılmasın diye orkestrayı sık sık birkaç çalgıya kadar da inceltiyor."
+      de: "Oft dünnt Rodrigo das Orchester zudem auf wenige Instrumente aus, damit die Gitarre nie untergeht."
+    links: [rodrigo-concierto-de-aranjuez]
+    source: "app: content/en/pieces/rodrigo-concierto-de-aranjuez.md (The big picture; Threads); content/research/rodrigo-concierto-de-aranjuez.md §4"
+
+  - id: rodrigo-concierto-de-aranjuez-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Rodrigo’s wife, the pianist Victoria Kamhi, wrote late in life about what inspired the Adagio. In which city was she born?"
+      tr: "Rodrigo’nun eşi piyanist Victoria Kamhi, ileri yaşında Adagio’ya neyin ilham verdiğini yazdı. Kamhi hangi şehirde doğmuştu?"
+      de: "Rodrigos Frau, die Pianistin Victoria Kamhi, schrieb spät im Leben darüber, was den Adagio-Satz anregte. In welcher Stadt war sie geboren?"
+    options:
+      - { en: Istanbul, tr: İstanbul, de: Istanbul }
+      - { en: Madrid, tr: Madrid, de: Madrid }
+      - { en: Paris, tr: Paris, de: Paris }
+      - { en: Vienna, tr: Viyana, de: Wien }
+    answer: 0
+    fact:
+      en: "She wrote that it recalled their honeymoon and Rodrigo’s grief when she lost their first pregnancy; for years the couple had said nothing."
+      tr: "Bölümün balayılarının mutlu günlerini ve ilk hamileliğini kaybettiğinde Rodrigo’nun acısını anlattığını yazdı; çift yıllarca bu konuda susmuştu."
+      de: "Sie schrieb, der Satz erinnere an ihre Hochzeitsreise und an Rodrigos Schmerz über ihre Fehlgeburt; jahrelang hatte das Paar geschwiegen."
+    links: [rodrigo-concierto-de-aranjuez]
+    source: "app: content/en/pieces/rodrigo-concierto-de-aranjuez.md (The big picture); content/research/rodrigo-concierto-de-aranjuez.md §4"

@@ -1,0 +1,349 @@
+# Generated from content/drafts/seruven/shostakovich.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: shostakovich
+moments:
+- id: shostakovich-a
+  letter: A
+  free: true
+  year: 1925
+  title:
+    en: The cinema pianist
+    tr: Sinema piyanisti
+    de: Der Kinopianist
+  place:
+    en: Leningrad · mid-1920s
+    tr: Leningrad · 1920’lerin ortası
+    de: Leningrad · Mitte der 1920er-Jahre
+  hook_image: shostakovich-A
+  cards:
+  - kind: hook
+    text:
+      en: A thin student in round glasses sits at a cinema piano, playing along to silent films, evening after evening.
+      tr: Yuvarlak gözlüklü, zayıf bir öğrenci bir sinemanın piyanosunda oturmuş, akşamdan akşama sessiz filmlere eşlik ediyor.
+      de: Ein schmaler Student mit runder Brille sitzt im Kino am Klavier und begleitet Abend für Abend Stummfilme.
+    status: D
+  - kind: text
+    text:
+      en: Dmitri Shostakovich entered the Petrograd Conservatory in 1919, at thirteen. In 1922 his father died, leaving his mother and two sisters with almost nothing. The next year Dmitri himself fell ill with tuberculosis of the lymph glands.
+      tr: Dmitri Şostakoviç 1919’da, on üç yaşında Petrograd Konservatuvarı’na girdi. 1922’de babası öldü; annesi ve iki kız kardeşi neredeyse hiçbir şeysiz kaldı. Ertesi yıl Dmitri’nin kendisi de lenf bezi tüberkülozuna yakalandı.
+      de: Dmitri Schostakowitsch trat 1919 mit dreizehn Jahren in das Petrograder Konservatorium ein. 1922 starb sein Vater, und die Mutter und die beiden Schwestern standen fast mittellos da. Im Jahr darauf erkrankte Dmitri selbst an Tuberkulose der Lymphknoten.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Dmitri_Shostakovich_1914.jpg
+      credit: Photograph of Shostakovich as a child, 1914 (age 8)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: After an operation and months in a Crimean sanatorium, he had to earn money. From about 1924 he worked as a cinema pianist, improvising for hours to whatever was on screen, among other places at the Piccadilly on Nevsky Prospekt.
+      tr: Bir ameliyat ve Kırım’daki bir sanatoryumda geçen birkaç aydan sonra para kazanması gerekiyordu. 1924 dolaylarından itibaren sinemada piyanist olarak çalıştı; perdede ne varsa ona saatlerce doğaçlama eşlik etti. Çalıştığı yerlerden biri Nevski Prospekt’teki Piccadilly sinemasıydı.
+      de: Nach einer Operation und Monaten in einem Sanatorium auf der Krim musste er Geld verdienen. Ab etwa 1924 arbeitete er als Kinopianist und improvisierte stundenlang zu allem, was über die Leinwand lief, unter anderem im Piccadilly am Newski-Prospekt.
+    status: P
+  - kind: text
+    text:
+      en: 'He disliked the job. He complained that it cost him time, health and energy, and he came home late at night, worn out. Yet listeners have heard the cinema in his music ever since: sudden cuts, chases, slapstick, brash marches.'
+      tr: 'Bu işi sevmiyordu. Zamanını, sağlığını ve enerjisini aldığından yakınıyor, gece geç saatlerde bitkin halde eve dönüyordu. Yine de dinleyiciler o günden bu yana müziğinde sinemayı duyar: Ani kesmeler, kovalamacalar, slapstick güldürüler, gürültülü marşlar.'
+      de: 'Er mochte die Arbeit nicht. Sie koste ihn Zeit, Gesundheit und Kraft, klagte er, und spät in der Nacht kam er erschöpft nach Hause. Doch Hörerinnen und Hörer erkennen das Kino seither in seiner Musik: harte Schnitte, Verfolgungsjagden, Slapstick, lärmende Märsche.'
+    status: P
+  - kind: text
+    text:
+      en: In 1924–25 he wrote a symphony as his graduation piece, in Maximilian Steinberg’s composition class. Alexander Glazunov, the Conservatory’s director, who had followed the boy since he arrived at thirteen, helped arrange its first performance.
+      tr: 1924–25’te, Maximilian Steinberg’in kompozisyon sınıfında mezuniyet eseri olarak bir senfoni yazdı. Konservatuvarın müdürü Aleksandr Glazunov, on üç yaşında okula geldiğinden beri bu çocuğu izliyordu; senfoninin ilk seslendirmesinin ayarlanmasına yardım etti.
+      de: 1924–1925 schrieb er in der Kompositionsklasse von Maximilian Steinberg eine Sinfonie als Abschlussarbeit. Alexander Glasunow, der Direktor des Konservatoriums, hatte den Jungen seit dessen Ankunft mit dreizehn Jahren im Blick und half, die Uraufführung zu ermöglichen.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Dmitrij_Dmitrijevi%C4%8D_%C5%A0ostakovi%C4%8D_(%D0%94%D0%BC%D0%B8%CC%81%D1%82%D1%80%D0%B8%D0%B9_%D0%94%D0%BC%D0%B8%CC%81%D1%82%D1%80%D0%B8%D0%B5%D0%B2%D0%B8%D1%87_%D0%A8%D0%BE%D1%81%D1%82%D0%B0%D0%BA%D0%BE%CC%81%D0%B2%D0%B8%D1%87).jpg
+      credit: The 1925 photograph
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: On 12 May 1926 Nikolai Malko conducted it with the Leningrad Philharmonic. The audience demanded the scherzo again. Shostakovich was nineteen. For the rest of his life, it is said, he kept 12 May as a second birthday.
+      tr: 12 Mayıs 1926’da Nikolay Malko senfoniyi Leningrad Filarmoni Orkestrası’yla yönetti. Dinleyiciler scherzo bölümünü bir kez daha istedi. Şostakoviç on dokuz yaşındaydı. Anlatıldığına göre ömrünün sonuna dek 12 Mayıs’ı ikinci doğum günü saydı.
+      de: Am 12. Mai 1926 dirigierte Nikolai Malko die Sinfonie mit den Leningrader Philharmonikern. Das Publikum verlangte das Scherzo noch einmal. Schostakowitsch war neunzehn. Sein Leben lang, so heißt es, feierte er den 12. Mai als zweiten Geburtstag.
+    status: P
+  - kind: text
+    text:
+      en: Within three years the symphony was played in Berlin under Bruno Walter and in Philadelphia under Leopold Stokowski. The cinema pianist from Leningrad had become an international name, and the cinema years were over.
+      tr: Üç yıl içinde senfoni Berlin’de Bruno Walter, Philadelphia’da Leopold Stokowski yönetiminde çalındı. Leningradlı sinema piyanisti artık uluslararası bir isimdi; sinema yılları geride kalmıştı.
+      de: Binnen drei Jahren erklang die Sinfonie in Berlin unter Bruno Walter und in Philadelphia unter Leopold Stokowski. Aus dem Kinopianisten aus Leningrad war ein international bekannter Name geworden, und die Kinojahre lagen hinter ihm.
+    status: P
+  - kind: listen
+    piece: shostakovich-piano-concerto-2
+    text:
+      en: 'Thirty-one years later he wrote a concerto for another graduation: his son Maxim’s, who played it on his own nineteenth birthday.'
+      tr: 'Otuz bir yıl sonra bir başka mezuniyet için bir konçerto yazdı: Oğlu Maksim’inki için. Maksim onu kendi on dokuzuncu doğum gününde çaldı.'
+      de: 'Einunddreißig Jahre später schrieb er ein Konzert für einen anderen Studienabschluss: den seines Sohnes Maxim, der es an seinem eigenen 19. Geburtstag spielte.'
+    status: D
+  - kind: sources
+    items:
+    - 'Laurel E. Fay, *Shostakovich: A Life* (2000)'
+    - Marina Frolova-Walker, “Shostakovich’s Piano Music”, Gresham College lecture (2021)
+    - Wikipedia, “Symphony No. 1 (Shostakovich)”
+- id: shostakovich-b
+  letter: B
+  free: false
+  year: 1936
+  title:
+    en: "“Muddle instead of music”"
+    tr: "“Müzik yerine karmaşa”"
+    de: "„Chaos statt Musik“"
+  place:
+    en: Moscow, Bolshoi Theatre · 26 January 1936
+    tr: Moskova, Bolşoy Tiyatrosu · 26 Ocak 1936
+    de: Moskau, Bolschoi-Theater · 26. Januar 1936
+  hook_image: shostakovich-B
+  cards:
+  - kind: hook
+    text:
+      en: Stalin is in the audience for Shostakovich’s opera *Lady Macbeth of the Mtsensk District*. He leaves before the end.
+      tr: Stalin, Şostakoviç’in *Mtsensk İlçesinin Lady Macbeth’i* operasını izliyor. Opera bitmeden salondan ayrılıyor.
+      de: Stalin sitzt im Publikum von Schostakowitschs Oper *Lady Macbeth von Mzensk*. Er geht vor dem Ende.
+    status: P
+  - kind: text
+    text:
+      en: The opera had been a hit for two years, in Leningrad, Moscow and abroad. That evening Shostakovich, 29, was called to the theatre. Stalin watched from his box with Molotov, Mikoyan and Zhdanov.
+      tr: Opera iki yıldır Leningrad’da, Moskova’da ve yurt dışında büyük ilgi görüyordu. O akşam 29 yaşındaki Şostakoviç tiyatroya çağrıldı. Stalin, Molotov, Mikoyan ve Jdanov’la birlikte locasından izliyordu.
+      de: Die Oper war seit zwei Jahren ein Erfolg, in Leningrad, in Moskau und im Ausland. An diesem Abend wurde Schostakowitsch, 29, ins Theater gerufen. Stalin verfolgte die Aufführung mit Molotow, Mikojan und Schdanow aus seiner Loge.
+    status: P
+  - kind: text
+    text:
+      en: At the end the audience called him out, and he took a bow. Then, as he wrote to a friend, he picked up his briefcase and went to the station with a heavy heart, to catch a train north for a concert tour.
+      tr: Sonunda seyirciler onu sahneye çağırdı, o da eğilerek selamladı. Sonra bir dostuna yazdığı gibi, ağır bir yürekle çantasını alıp istasyona gitti. Kuzeye, bir konser turnesine gidecek trene binecekti.
+      de: Am Schluss rief ihn das Publikum heraus, und er verbeugte sich. Dann nahm er, wie er einem Freund schrieb, schweren Herzens seine Aktentasche und fuhr zum Bahnhof, um mit dem Zug nach Norden auf Konzertreise zu gehen.
+    status: P
+  - kind: text
+    text:
+      en: On 28 January, in Arkhangelsk, he opened *Pravda*. An unsigned editorial, “Muddle Instead of Music”, tore the opera apart and warned that this could “end very badly”. Unsigned meant it spoke for the Party.
+      tr: 28 Ocak’ta Arhangelsk’te *Pravda*’yı açtı. İmzasız bir başyazı, “Müzik Yerine Karmaşa”, operayı yerden yere vuruyor ve bunun “çok kötü bitebileceği” uyarısını yapıyordu. İmzasız olması, yazının Parti adına konuştuğu anlamına geliyordu.
+      de: 'Am 28. Januar schlug er in Archangelsk die *Prawda* auf. Ein ungezeichneter Leitartikel, „Chaos statt Musik“, verriss die Oper und warnte, das könne „sehr schlimm enden“. Ohne Unterschrift hieß: Hier sprach die Partei.'
+    status: D
+  - kind: text
+    text:
+      en: The Great Terror was beginning. Within two years his patron, Marshal Tukhachevsky, had been shot, and his brother-in-law and mother-in-law sent to the camps. Shostakovich kept working on a vast new symphony, his Fourth.
+      tr: Büyük Terör başlıyordu. İki yıl içinde hamisi Mareşal Tuhaçevski kurşuna dizildi; eniştesi ve kayınvalidesi kamplara gönderildi. Şostakoviç ise büyük bir yeni senfoni, Dördüncüsü üzerinde çalışmayı sürdürdü.
+      de: Der Große Terror begann. Binnen zwei Jahren war sein Förderer, Marschall Tuchatschewski, erschossen, sein Schwager und seine Schwiegermutter waren in Lager verbannt. Schostakowitsch arbeitete weiter an einer gewaltigen neuen Sinfonie, seiner Vierten.
+    status: D
+  - kind: text
+    text:
+      en: In December 1936 the Leningrad Philharmonic rehearsed the Fourth. Then the premiere was called off. Officially, the composer had withdrawn it. His friend Isaak Glikman later wrote that the orchestra’s director, under pressure, had talked him into it.
+      tr: Aralık 1936’da Leningrad Filarmoni Orkestrası Dördüncü Senfoni’nin provalarını yaptı. Sonra prömiyer iptal edildi. Resmî açıklamaya göre besteci eseri geri çekmişti. Dostu İsaak Glikman ise sonradan, orkestranın müdürünün baskı altında onu buna ikna ettiğini yazdı.
+      de: Im Dezember 1936 probten die Leningrader Philharmoniker die Vierte. Dann wurde die Uraufführung abgesagt. Offiziell hatte der Komponist das Werk zurückgezogen. Sein Freund Isaak Glikman schrieb später, der Direktor des Orchesters habe ihn unter Druck dazu überredet.
+    status: D
+  - kind: text
+    text:
+      en: The Fourth was first heard on 30 December 1961, under Kirill Kondrashin in Moscow, twenty-five years late. By then the symphony he wrote next had long since made his peace with the authorities, at least on the surface.
+      tr: Dördüncü Senfoni ilk kez 30 Aralık 1961’de Moskova’da, Kirill Kondraşin yönetiminde, yirmi beş yıl gecikmeyle dinlendi. O zamana dek ardından yazdığı senfoni, en azından görünürde, onu yönetimle çoktan barıştırmıştı.
+      de: Die Vierte erklang erst am 30. Dezember 1961 unter Kirill Kondraschin in Moskau, fünfundzwanzig Jahre zu spät. Bis dahin hatte ihn die Sinfonie, die er als nächste schrieb, längst mit der Obrigkeit ausgesöhnt, zumindest dem Anschein nach.
+    status: D
+  - kind: listen
+    piece: shostakovich-symphony-5
+    text:
+      en: 'His answer came in November 1937: a Fifth Symphony that ended in triumph, or in something that sounded like it.'
+      tr: 'Yanıtı Kasım 1937’de geldi: Zaferle biten bir Beşinci Senfoni. Ya da zafere benzeyen bir şeyle.'
+      de: 'Seine Antwort kam im November 1937: eine 5. Sinfonie, die im Triumph endet, oder in etwas, das so klingt.'
+    status: D
+  - kind: sources
+    items:
+    - "“Muddle Instead of Music”, *Pravda*, 28 January 1936"
+    - Isaak Glikman, *Story of a Friendship* (2001)
+    - 'Laurel E. Fay, *Shostakovich: A Life* (2000)'
+- id: shostakovich-c
+  letter: C
+  free: false
+  year: 1941
+  title:
+    en: Fireman Shostakovich
+    tr: İtfaiyeci Şostakoviç
+    de: Feuerwehrmann Schostakowitsch
+  place:
+    en: Leningrad · summer 1941
+    tr: Leningrad · 1941 yazı
+    de: Leningrad · Sommer 1941
+  hook_image: shostakovich-C
+  cards:
+  - kind: hook
+    text:
+      en: Turned down by the army for his poor eyesight, Shostakovich, 34, joins the fire brigade on the Conservatory roof.
+      tr: Gözleri bozuk olduğu için orduya alınmayan 34 yaşındaki Şostakoviç, Konservatuvar’ın çatısında görev yapan yangın ekibine katılıyor.
+      de: Wegen seiner schlechten Augen von der Armee abgewiesen, schließt sich Schostakowitsch, 34, der Feuerwehr auf dem Dach des Konservatoriums an.
+    status: D
+  - kind: text
+    text:
+      en: Germany invaded the Soviet Union on 22 June 1941. Shostakovich applied to join the army and was turned down because of his eyesight; one account says he tried more than once. With other Conservatory staff he dug trenches instead.
+      tr: Almanya 22 Haziran 1941’de Sovyetler Birliği’ni işgal etti. Şostakoviç orduya katılmak için başvurdu, gözleri yüzünden geri çevrildi; bir anlatıma göre birden fazla kez denedi. Bunun yerine Konservatuvar’ın öbür çalışanlarıyla birlikte siper kazdı.
+      de: Am 22. Juni 1941 überfiel Deutschland die Sowjetunion. Schostakowitsch meldete sich zur Armee und wurde wegen seiner Augen abgewiesen; einem Bericht zufolge versuchte er es mehrmals. Stattdessen hob er mit anderen Angehörigen des Konservatoriums Schützengräben aus.
+    status: P
+  - kind: text
+    text:
+      en: He also joined the Conservatory’s volunteer fire brigade, which was to put out incendiary bombs on the roof. Photographers came. Pictures of the composer in a fireman’s helmet went round the Soviet press and soon the world.
+      tr: Konservatuvar’ın gönüllü yangın ekibine de katıldı; ekibin görevi çatıya düşen yangın bombalarını söndürmekti. Fotoğrafçılar geldi. Bestecinin itfaiyeci miğferli fotoğrafları önce Sovyet basınında, kısa sürede bütün dünyada dolaştı.
+      de: Außerdem trat er der freiwilligen Feuerwehr des Konservatoriums bei, die Brandbomben auf dem Dach löschen sollte. Fotografen kamen. Bilder des Komponisten mit Feuerwehrhelm gingen durch die sowjetische Presse und bald um die Welt.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Fireman_shostakovich.jpg
+      credit: Shostakovich in the Conservatory fire brigade, 1941
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'How much fire-fighting he actually did is unclear: one account says the Conservatory kept finding other work for its most valuable teacher. Meanwhile, at home, he was writing a new symphony as the siege closed round the city.'
+      tr: 'Gerçekte ne kadar yangın söndürdüğü belli değil: Bir anlatıma göre Konservatuvar, en değerli hocasına hep başka işler buluyordu. Bu arada, kuşatma şehrin çevresinde daralırken o evde yeni bir senfoni yazıyordu.'
+      de: Wie viele Brände er tatsächlich löschte, ist unklar; einem Bericht zufolge fand das Konservatorium für seinen wertvollsten Lehrer immer wieder andere Aufgaben. Zu Hause schrieb er unterdessen an einer neuen Sinfonie, während sich der Belagerungsring um die Stadt schloss.
+    status: P
+  - kind: text
+    text:
+      en: In September he spoke on Leningrad radio, telling listeners he had just finished two movements. In October he and his family were evacuated; he finished the symphony that December in Kuybyshev, far to the east.
+      tr: Eylülde Leningrad radyosunda konuştu ve dinleyicilere iki bölümü yeni bitirdiğini söyledi. Ekimde ailesiyle birlikte şehirden tahliye edildi; senfoniyi o aralık ayında, çok doğudaki Kuybişev’de tamamladı.
+      de: Im September sprach er im Leningrader Rundfunk und erzählte, er habe gerade zwei Sätze vollendet. Im Oktober wurde er mit seiner Familie evakuiert; die Sinfonie beendete er im Dezember im fernen Kuibyschew.
+    status: D
+  - kind: text
+    text:
+      en: The photographs travelled further than he did. On 20 July 1942, the day after Toscanini’s broadcast of the new symphony, *Time* magazine put “Fireman Shostakovich” on its cover, in a golden helmet.
+      tr: Fotoğraflar ondan çok daha uzağa gitti. 20 Temmuz 1942’de, Toscanini’nin yeni senfoniyi radyoda yönetmesinin ertesi günü, *Time* dergisi “İtfaiyeci Şostakoviç”i altın rengi bir miğferle kapağına taşıdı.
+      de: Die Fotos kamen weiter herum als er selbst. Am 20. Juli 1942, einen Tag nach Toscaninis Rundfunkaufführung der neuen Sinfonie, brachte das Magazin *Time* den „Feuerwehrmann Schostakowitsch“ mit goldenem Helm auf die Titelseite.
+    status: D
+  - kind: listen
+    piece: shostakovich-symphony-7
+    text:
+      en: Begun in those weeks in Leningrad, the symphony was played in the besieged city on 9 August 1942 by a starving orchestra.
+      tr: O haftalarda Leningrad’da başlanan senfoni, 9 Ağustos 1942’de kuşatma altındaki şehirde, aç bir orkestra tarafından çalındı.
+      de: In jenen Wochen in Leningrad begonnen, wurde die Sinfonie am 9. August 1942 in der belagerten Stadt von einem hungernden Orchester gespielt.
+    status: D
+  - kind: sources
+    items:
+    - "*Time*, 20 July 1942"
+    - Georg Predota, “Fireman Shostakovich”, Interlude (2015)
+    - Anna Aslanyan, “Fireman Shostakovich”, *London Review of Books* blog (2016)
+- id: shostakovich-d
+  letter: D
+  free: false
+  year: 1949
+  title:
+    en: A phone call, and a hall in New York
+    tr: Bir telefon ve New York’ta bir salon
+    de: Ein Anruf und ein Saal in New York
+  place:
+    en: New York, Waldorf-Astoria · March 1949
+    tr: New York, Waldorf-Astoria · Mart 1949
+    de: New York, Waldorf-Astoria · März 1949
+  hook_image: shostakovich-D
+  cards:
+  - kind: hook
+    text:
+      en: Shostakovich, 42, sits on the stage of a peace congress. A year earlier, at home, much of his music was banned.
+      tr: 42 yaşındaki Şostakoviç bir barış kongresinin kürsüsünde oturuyor. Bir yıl önce, kendi ülkesinde müziğinin büyük kısmı yasaklanmıştı.
+      de: Schostakowitsch, 42, sitzt auf dem Podium eines Friedenskongresses. Ein Jahr zuvor war in der Heimat ein großer Teil seiner Musik verboten worden.
+    status: D
+  - kind: text
+    text:
+      en: In February 1948 a Party resolution condemned “formalism” in music. Shostakovich was named, with Prokofiev and others. He lost his teaching posts in Moscow and Leningrad, and many of his works vanished from concert programmes.
+      tr: Şubat 1948’de bir Parti kararı müzikte “biçimcilik”i mahkûm etti. Prokofyev ve başkalarıyla birlikte Şostakoviç’in de adı geçiyordu. Moskova ve Leningrad’daki hocalık görevlerini yitirdi; eserlerinin çoğu konser programlarından silindi.
+      de: Im Februar 1948 verurteilte ein Parteibeschluss den „Formalismus“ in der Musik. Schostakowitsch wurde genannt, zusammen mit Prokofjew und anderen. Er verlor seine Lehrämter in Moskau und Leningrad, und viele seiner Werke verschwanden aus den Konzertprogrammen.
+    status: D
+  - kind: text
+    text:
+      en: The theatre director Yuri Lyubimov later recalled that Shostakovich expected to be arrested in those years, and waited at night on the landing by the lift, so that his family would not be woken if they came.
+      tr: 'Tiyatro yönetmeni Yuri Lyubimov sonradan, Şostakoviç’in o yıllarda tutuklanmayı beklediğini anlattı: Gelirlerse ailesi uyanmasın diye geceleri asansörün önündeki sahanlıkta bekliyormuş.'
+      de: Der Theaterregisseur Juri Ljubimow erinnerte sich später, Schostakowitsch habe in jenen Jahren mit seiner Verhaftung gerechnet und nachts auf dem Treppenabsatz am Aufzug gewartet, damit seine Familie nicht geweckt würde, falls man ihn holte.
+    status: P
+  - kind: text
+    text:
+      en: In March 1949 the telephone rang. By the account of his widow and most biographers, it was Stalin himself, asking him to go to New York. Shostakovich said he was unwell, and that his music was banned at home.
+      tr: Mart 1949’da telefon çaldı. Eşinin ve biyografi yazarlarının çoğunun anlattığına göre arayan bizzat Stalin’di; New York’a gitmesini istiyordu. Şostakoviç rahatsız olduğunu ve müziğinin kendi ülkesinde yasak olduğunu söyledi.
+      de: Im März 1949 klingelte das Telefon. Nach dem Bericht seiner Witwe und den meisten Biographien war Stalin selbst am Apparat und bat ihn, nach New York zu reisen. Schostakowitsch sagte, er sei krank und seine Musik sei in der Heimat verboten.
+    status: P
+  - kind: text
+    text:
+      en: The ban was lifted almost at once, and he flew to America with the Soviet delegation. At the Waldorf-Astoria he began his speech in a nervous, shaky voice; then someone else read it to the end in English.
+      tr: Yasak neredeyse hemen kaldırıldı ve Şostakoviç Sovyet heyetiyle Amerika’ya uçtu. Waldorf-Astoria’da konuşmasına gergin, titrek bir sesle başladı; sonra metni bir başkası İngilizce olarak sonuna kadar okudu.
+      de: Das Verbot wurde fast sofort aufgehoben, und er flog mit der sowjetischen Delegation nach Amerika. Im Waldorf-Astoria begann er seine Rede mit nervöser, zittriger Stimme; dann las ein anderer sie auf Englisch zu Ende.
+    status: P
+  - kind: text
+    text:
+      en: At one session the composer Nicolas Nabokov, who had left Russia after the revolution, asked him whether he agreed with *Pravda*’s attacks on Stravinsky. Shostakovich answered that he did.
+      tr: Bir oturumda, devrimden sonra Rusya’dan ayrılmış olan besteci Nicolas Nabokov, *Pravda*’nın Stravinski’ye yönelik saldırılarına katılıp katılmadığını sordu. Şostakoviç katıldığını söyledi.
+      de: In einer Sitzung fragte ihn der Komponist Nicolas Nabokov, der Russland nach der Revolution verlassen hatte, ob er den Angriffen der *Prawda* auf Strawinsky zustimme. Schostakowitsch bejahte.
+    status: D
+  - kind: text
+    text:
+      en: 'Back home he wrote music for official occasions, and other music for the drawer: a violin concerto, songs on Jewish folk poetry, a string quartet. These were heard only after Stalin’s death.'
+      tr: 'Ülkesine döndükten sonra resmî törenler için müzik yazdı; başka bir müziği de çekmece için: Bir keman konçertosu, Yahudi halk şiirleri üzerine şarkılar, bir yaylı çalgılar dörtlüsü. Bunlar ancak Stalin’in ölümünden sonra dinlenebildi.'
+      de: 'Zu Hause schrieb er Musik für offizielle Anlässe und andere Musik für die Schublade: ein Violinkonzert, Lieder nach jüdischer Volkspoesie, ein Streichquartett. Zu hören waren sie erst nach Stalins Tod.'
+    status: D
+  - kind: listen
+    piece: shostakovich-symphony-10
+    text:
+      en: Stalin died on 5 March 1953. That December came Shostakovich’s first symphony in eight years, ending with his own name in notes.
+      tr: Stalin 5 Mart 1953’te öldü. O aralıkta Şostakoviç’in sekiz yıl aradan sonraki ilk senfonisi çalındı; kendi adını notalarla yazarak bitiyordu.
+      de: Stalin starb am 5. März 1953. Im Dezember erklang Schostakowitschs erste Sinfonie seit acht Jahren; an ihrem Ende steht sein eigener Name in Tönen.
+    status: D
+  - kind: sources
+    items:
+    - Marina Frolova-Walker, “The Year 1948 in Soviet Music”, Gresham College lecture (2022)
+    - Jonathan Rosenberg, *Dangerous Melodies* (2020)
+    - 'Laurel E. Fay, *Shostakovich: A Life* (2000)'
+- id: shostakovich-e
+  letter: E
+  free: false
+  year: 1960
+  title:
+    en: The Party card
+    tr: Parti kartı
+    de: Das Parteibuch
+  place:
+    en: Leningrad · 29 June 1960
+    tr: Leningrad · 29 Haziran 1960
+    de: Leningrad · 29. Juni 1960
+  hook_image: shostakovich-E
+  cards:
+  - kind: hook
+    text:
+      en: Early in the morning Shostakovich, 53, telephones his friend Isaak Glikman and asks him to come at once.
+      tr: 53 yaşındaki Şostakoviç sabah erkenden dostu İsaak Glikman’ı telefonla arıyor ve hemen yanına gelmesini istiyor.
+      de: Früh am Morgen ruft Schostakowitsch, 53, seinen Freund Isaak Glikman an und bittet ihn, sofort zu kommen.
+    status: P
+  - kind: text
+    text:
+      en: 'After Stalin’s death the pressure on him had eased. Now Nikita Khrushchev’s government wanted him to head the new Union of Composers of the Russian Federation. It was an honour, with one condition: the chairman had to be a member of the Communist Party.'
+      tr: 'Stalin’in ölümünden sonra üzerindeki baskı hafiflemişti. Şimdi Nikita Kruşçev hükümeti onu Rusya Federasyonu’nun yeni Besteciler Birliği’nin başına geçirmek istiyordu. Bu bir onurdu, ama bir şartı vardı: Başkanın Komünist Parti üyesi olması gerekiyordu.'
+      de: 'Nach Stalins Tod hatte der Druck auf ihn nachgelassen. Nun wollte die Regierung Nikita Chruschtschows ihn an die Spitze des neuen Komponistenverbands der Russischen Föderation stellen. Es war eine Ehre, mit einer Bedingung: Der Vorsitzende musste Mitglied der Kommunistischen Partei sein.'
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Glan_with_composers_in_Leningrad_1957.jpg
+      credit: Shostakovich (centre) with Boris Glan and Vasily Solovyov-Sedoy, Leningrad Composers’ House, 1957 (CC BY 4.0)
+      license_url: https://creativecommons.org/licenses/by/4.0/
+  - kind: text
+    text:
+      en: Glikman found him lying on the bed, weeping. He had never seen his friend in such a state, he wrote. When Shostakovich grew calmer, he said he had been hounded for a long time and, in a moment of weakness, had agreed to join.
+      tr: Glikman onu yatağa uzanmış, ağlarken buldu. Dostunu hiç böyle görmemişti, diye yazdı. Şostakoviç biraz sakinleşince uzun zamandır peşine düşüldüğünü ve bir zayıflık anında partiye girmeyi kabul ettiğini söyledi.
+      de: Glikman fand ihn weinend auf dem Bett liegend. Nie zuvor, schrieb er, habe er den Freund in einem solchen Zustand gesehen. Als Schostakowitsch ruhiger wurde, sagte er, man habe ihn lange bedrängt, und in einem schwachen Moment habe er dem Eintritt zugestimmt.
+    status: P
+  - kind: text
+    text:
+      en: 'Glikman believed the pressure came from the top: from Pyotr Pospelov, a Central Committee secretary. Shostakovich’s son Maxim later said he had seen his father cry only twice; the second time was when he came home and said they had made him join the Party.'
+      tr: Glikman baskının en tepeden, Merkez Komite sekreterlerinden Pyotr Pospelov’dan geldiğine inanıyordu. Şostakoviç’in oğlu Maksim yıllar sonra babasını yalnızca iki kez ağlarken gördüğünü söyledi; ikincisi, eve gelip onu partiye girmeye zorladıklarını anlattığı gündü.
+      de: 'Glikman glaubte, der Druck komme von ganz oben: von Pjotr Pospelow, einem Sekretär des Zentralkomitees. Schostakowitschs Sohn Maxim erzählte später, er habe den Vater nur zweimal weinen sehen; das zweite Mal, als er nach Hause kam und sagte, man habe ihn in die Partei gezwungen.'
+    status: P
+  - kind: text
+    text:
+      en: In Leningrad he was out of reach of the meeting in Moscow that was to admit him, and it was put off. When it finally took place, he read out a prepared statement. In September his candidate membership was confirmed.
+      tr: Leningrad’dayken onu partiye kabul edecek olan Moskova’daki toplantıdan uzaktı; toplantı ertelendi. Sonunda yapıldığında, önceden hazırlanmış bir metni okudu. Eylülde aday üyeliği onaylandı.
+      de: In Leningrad war er für die Moskauer Versammlung, die ihn aufnehmen sollte, nicht erreichbar, und sie wurde verschoben. Als sie schließlich stattfand, las er eine vorbereitete Erklärung vor. Im September wurde seine Kandidatur für die Mitgliedschaft bestätigt.
+    status: P
+  - kind: text
+    text:
+      en: Accounts of those weeks differ. Another friend, Lev Lebedinsky, later claimed that Shostakovich thought of taking his own life and that he took sleeping pills away from him. No other witness confirms it, and biographers treat the claim with caution.
+      tr: O haftalara dair anlatılar birbirini tutmuyor. Bir başka dostu, Lev Lebedinski, yıllar sonra Şostakoviç’in canına kıymayı düşündüğünü ve uyku haplarını elinden kendisinin aldığını öne sürdü. Bunu doğrulayan başka bir tanık yok; biyografi yazarları bu iddiaya temkinle yaklaşıyor.
+      de: Die Berichte über diese Wochen gehen auseinander. Ein anderer Freund, Lew Lebedinski, behauptete später, Schostakowitsch habe daran gedacht, sich das Leben zu nehmen, und er selbst habe ihm Schlaftabletten weggenommen. Kein anderer Zeuge bestätigt das, und die Forschung begegnet der Behauptung mit Vorsicht.
+    status: L
+  - kind: listen
+    piece: shostakovich-string-quartet-8
+    text:
+      en: In July, between the tears and the vote, he went to Dresden to write music for a film. Instead, in three days, he wrote a string quartet.
+      tr: Temmuzda, gözyaşlarıyla oylama arasında, bir filme müzik yazmak için Dresden’e gitti. Onun yerine üç günde bir yaylı çalgılar dörtlüsü yazdı.
+      de: Im Juli, zwischen den Tränen und der Abstimmung, reiste er nach Dresden, um Musik für einen Film zu schreiben. Stattdessen schrieb er in drei Tagen ein Streichquartett.
+    status: D
+  - kind: sources
+    items:
+    - Isaak Glikman, *Story of a Friendship* (2001)
+    - 'Elizabeth Wilson, *Shostakovich: A Life Remembered* (1994)'
+    - 'Laurel E. Fay, *Shostakovich: A Life* (2000)'
+    - Stephen Walsh, review, *London Review of Books* (2007)

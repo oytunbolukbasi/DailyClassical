@@ -1,0 +1,100 @@
+piece: ravel-string-quartet
+questions:
+  - id: ravel-string-quartet-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Ravel dedicated his String Quartet “to my dear teacher”. Who was the teacher?"
+      tr: "Ravel Yaylı Dörtlüsü’nü “sevgili hocam”a ithaf etti. Kimdi bu hoca?"
+      de: "Ravel widmete sein Streichquartett „meinem lieben Meister“. Wer war gemeint?"
+    options:
+      - { en: Gabriel Fauré, tr: Gabriel Fauré, de: Gabriel Fauré }
+      - { en: Claude Debussy, tr: Claude Debussy, de: Claude Debussy }
+      - { en: Camille Saint-Saëns, tr: Camille Saint-Saëns, de: Camille Saint-Saëns }
+      - { en: César Franck, tr: César Franck, de: César Franck }
+    answer: 0
+    fact:
+      en: "Fauré, his composition teacher at the Paris Conservatoire, was not much taken with the quartet."
+      tr: "Paris Konservatuvarı’ndaki kompozisyon hocası Fauré dörtlüyü pek beğenmedi."
+      de: "Fauré, sein Kompositionslehrer am Pariser Conservatoire, konnte sich für das Quartett wenig erwärmen."
+    links: [ravel-string-quartet]
+    source: "app: content/en/pieces/ravel-string-quartet.md (The big picture); content/research/ravel-string-quartet.md §4"
+
+  - id: ravel-string-quartet-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Ravel’s String Quartet follows the plan of another composer’s quartet, written ten years earlier. Whose?"
+      tr: "Ravel’in Yaylı Dörtlüsü, on yıl önce yazılmış başka bir bestecinin dörtlüsünün planını izliyor. Kimin?"
+      de: "Ravels Streichquartett folgt dem Plan des Quartetts eines anderen Komponisten, das zehn Jahre früher entstand. Wessen?"
+    options:
+      - { en: Claude Debussy, tr: Claude Debussy, de: Claude Debussy }
+      - { en: Gabriel Fauré, tr: Gabriel Fauré, de: Gabriel Fauré }
+      - { en: Antonín Dvořák, tr: Antonín Dvořák, de: Antonín Dvořák }
+      - { en: Johannes Brahms, tr: Johannes Brahms, de: Johannes Brahms }
+    answer: 0
+    fact:
+      en: "Debussy liked Ravel’s quartet: on the eve of the premiere in 1904 he wrote to Ravel urging him to change nothing."
+      tr: "Debussy Ravel’in dörtlüsünü beğendi: 1904’teki prömiyerin arifesinde Ravel’e yazıp hiçbir şeyi değiştirmemesini istedi."
+      de: "Debussy schätzte Ravels Quartett: Am Vorabend der Uraufführung 1904 schrieb er Ravel und drängte ihn, nichts zu ändern."
+    links: [ravel-string-quartet]
+    source: "app: content/en/pieces/ravel-string-quartet.md (The big picture); content/research/ravel-string-quartet.md §4"
+
+  - id: ravel-string-quartet-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "How do the four players begin the scherzo, the second movement of Ravel’s String Quartet?"
+      tr: "Ravel’in Yaylı Dörtlüsü’nün ikinci bölümü olan scherzoya dört çalgıcı nasıl başlıyor?"
+      de: "Wie beginnen die vier Spieler das Scherzo, den zweiten Satz von Ravels Streichquartett?"
+    options:
+      - { en: All plucking their strings, tr: Hepsi telleri parmakla çekerek, de: Alle zupfen die Saiten }
+      - { en: All with mutes on, tr: Hepsi surdinle, de: Alle mit Dämpfer }
+      - { en: The cello alone, tr: Viyolonsel tek başına, de: Das Cello allein }
+      - { en: "In slow, held chords", tr: "Yavaş, uzun tutulan akorlarla", de: "Mit langsamen, gehaltenen Akkorden" }
+    answer: 0
+    fact:
+      en: "Some writers hear in this plucked dance the Javanese gamelan, which Ravel heard in Paris in 1889; others hear Spain."
+      tr: "Kimi yazarlar bu parmakla çekilen dansta Ravel’in 1889’da Paris’te dinlediği Cava gamelanını, kimileri İspanya’yı duyuyor."
+      de: "Manche hören in diesem gezupften Tanz das javanische Gamelan, das Ravel 1889 in Paris erlebte; andere hören Spanien."
+    links: [ravel-string-quartet]
+    source: "app: content/en/pieces/ravel-string-quartet.md (II. Assez vif – Très rythmé)"
+
+  - id: ravel-string-quartet-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The finale of Ravel’s String Quartet is like a squall, driven by an uneven rhythm. How many beats are in its bars?"
+      tr: "Ravel’in Yaylı Dörtlüsü’nün finali düzensiz bir ritimle ilerleyen bir bora gibi. Ölçülerinde kaç vuruş var?"
+      de: "Das Finale von Ravels Streichquartett ist wie eine Sturmbö, getrieben von einem ungleichmäßigen Rhythmus. Wie viele Schläge haben seine Takte?"
+    options:
+      - { en: Five, tr: Beş, de: Fünf }
+      - { en: Two, tr: İki, de: Zwei }
+      - { en: Three, tr: Üç, de: Drei }
+      - { en: Four, tr: Dört, de: Vier }
+    answer: 0
+    fact:
+      en: "In one quiet passage the gentle opening tune of the first movement floats back, tying the whole quartet together."
+      tr: "Sakin bir anda birinci bölümün yumuşak açılış ezgisi uzaktan geri dönüyor ve dörtlüyü baştan sona birbirine bağlıyor."
+      de: "In einer leisen Passage kehrt die sanfte Anfangsmelodie des ersten Satzes von fern zurück und hält das ganze Quartett zusammen."
+    links: [ravel-string-quartet]
+    source: "app: content/en/pieces/ravel-string-quartet.md (IV. Vif et agité; Threads); content/research/ravel-string-quartet.md §4"
+
+  - id: ravel-string-quartet-q5
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? When Ravel’s String Quartet was new, the critics agreed it was wholly original."
+      tr: "Efsane mi, gerçek mi? Ravel’in Yaylı Dörtlüsü yeniyken eleştirmenler onun tamamen özgün olduğunda birleşti."
+      de: "Mythos oder Wahrheit? Als Ravels Streichquartett neu war, waren sich die Kritiker einig, dass es ganz und gar originell sei."
+    answer: myth
+    verdict:
+      en: "Myth. Critics were divided: one heard “an incredible resemblance” to Debussy, another hailed Ravel as “one of the masters of tomorrow”."
+      tr: "Efsane. Eleştirmenler ikiye bölündü: biri Debussy’ye “inanılmaz bir benzerlik” gördü, bir başkası Ravel’i “yarının ustalarından biri” diye selamladı."
+      de: "Mythos. Die Kritik war gespalten: Einer fand „eine unglaubliche Ähnlichkeit“ mit Debussy, ein anderer nannte Ravel „einen der Meister von morgen“."
+    fact:
+      en: "Ravel was 28 when he finished the quartet in April 1903; it has remained a standard work of the chamber music repertoire."
+      tr: "Ravel dörtlüyü Nisan 1903’te bitirdiğinde 28 yaşındaydı; eser oda müziği repertuvarının temel eserlerinden biri olarak kaldı."
+      de: "Ravel war 28, als er das Quartett im April 1903 vollendete; es gehört bis heute zum festen Bestand der Kammermusik."
+    links: [ravel-string-quartet]
+    source: "app: content/en/pieces/ravel-string-quartet.md (The big picture); content/research/ravel-string-quartet.md §4"

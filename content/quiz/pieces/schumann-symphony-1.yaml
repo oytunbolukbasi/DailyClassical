@@ -1,0 +1,96 @@
+piece: schumann-symphony-1
+questions:
+  - id: schumann-symphony-1-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Schumann’s “Spring” Symphony opens with a short fanfare. Which instruments play it?"
+      tr: "Schumann’ın “Bahar” Senfonisi kısa bir fanfarla açılıyor. Onu hangi çalgılar çalıyor?"
+      de: "Schumanns „Frühlingssinfonie“ beginnt mit einer kurzen Fanfare. Welche Instrumente spielen sie?"
+    options:
+      - { en: Flutes and clarinets, tr: Flütler ve klarnetler, de: Flöten und Klarinetten }
+      - { en: Trumpets and horns, tr: Trompetler ve kornolar, de: Trompeten und Hörner }
+      - { en: Violins and violas, tr: Kemanlar ve viyolalar, de: Violinen und Bratschen }
+      - { en: Timpani and triangle, tr: Timpani ve üçgen, de: Pauken und Triangel }
+    answer: 1
+    fact:
+      en: "Schumann wrote that the first trumpet call should sound “as if it came from on high, like a summons to awakening”."
+      tr: "Schumann ilk trompet çağrısının “yukarıdan geliyormuş gibi, bir uyanış çağrısı gibi” duyulması gerektiğini yazdı."
+      de: "Schumann wünschte sich den ersten Trompeteneinsatz so, „dass er wie aus der Höhe klänge, wie ein Ruf zum Erwachen“."
+    links: [schumann-symphony-1]
+    source: "app: content/en/pieces/schumann-symphony-1.md (The big picture, I); content/research/schumann-symphony-1.md"
+  - id: schumann-symphony-1-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "How long did Schumann take to sketch his “Spring” Symphony in January 1841?"
+      tr: "Schumann Ocak 1841’de “Bahar” Senfonisi’nin taslağını ne kadar sürede çıkardı?"
+      de: "Wie lange brauchte Schumann im Januar 1841 für die Skizze seiner „Frühlingssinfonie“?"
+    options:
+      - { en: Four days, tr: Dört gün, de: Vier Tage }
+      - { en: Four weeks, tr: Dört hafta, de: Vier Wochen }
+      - { en: Four months, tr: Dört ay, de: Vier Monate }
+      - { en: Four years, tr: Dört yıl, de: Vier Jahre }
+    answer: 0
+    fact:
+      en: "Mendelssohn conducted the first performance in Leipzig on 31 March 1841, and it was warmly received."
+      tr: "İlk seslendirmeyi 31 Mart 1841’de Leipzig’de Mendelssohn yönetti; eser sıcak karşılandı."
+      de: "Mendelssohn dirigierte die Uraufführung am 31. März 1841 in Leipzig, und sie wurde herzlich aufgenommen."
+    links: [schumann-symphony-1]
+    source: "app: content/en/pieces/schumann-symphony-1.md (The big picture); content/research/schumann-symphony-1.md"
+  - id: schumann-symphony-1-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Schumann’s titles for the movements, such as “Evening”, are printed in the published score."
+      tr: "Efsane mi, gerçek mi? Schumann’ın bölümlere verdiği “Akşam” gibi başlıklar, yayımlanan partisyonda basılı."
+      de: "Mythos oder Wahrheit? Schumanns Satztitel wie „Abend“ stehen in der gedruckten Partitur."
+    answer: myth
+    verdict:
+      en: "Myth. He first gave the movements titles, then removed them before publication."
+      tr: "Efsane. Bölümlere önce başlık verdi, sonra yayımlanmadan önce kaldırdı."
+      de: "Mythos. Er gab den Sätzen zuerst Titel und strich sie vor der Veröffentlichung."
+    fact:
+      en: "The idea of spring came from a poem by Adolf Böttger that ends “in the valley, spring blooms forth”."
+      tr: "Bahar fikri, Adolf Böttger’in “vadide bahar açıyor” sözleriyle biten bir şiirinden geldi."
+      de: "Die Idee des Frühlings stammt aus einem Gedicht von Adolf Böttger, das mit „Im Tale blüht der Frühling auf“ endet."
+    links: [schumann-symphony-1]
+    source: "app: content/en/pieces/schumann-symphony-1.md (The big picture); content/research/schumann-symphony-1.md"
+  - id: schumann-symphony-1-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "For extra colour, Schumann asked for three timpani, rare at the time, and added which percussion instrument?"
+      tr: "Schumann renk katmak için o dönemde ender görülen üç timpani istedi ve hangi vurmalı çalgıyı ekledi?"
+      de: "Für mehr Farbe verlangte Schumann drei Pauken, damals selten, und fügte welches Schlaginstrument hinzu?"
+    options:
+      - { en: Cymbals, tr: Zil, de: Becken }
+      - { en: Triangle, tr: Üçgen, de: Triangel }
+      - { en: Bass drum, tr: Büyük davul, de: Große Trommel }
+      - { en: Glockenspiel, tr: Glockenspiel, de: Glockenspiel }
+    answer: 1
+    fact:
+      en: "The “Spring” was Schumann’s first finished symphony; until 1840 he had written almost only for the piano."
+      tr: "“Bahar”, Schumann’ın tamamladığı ilk senfoniydi; 1840’a kadar neredeyse yalnızca piyano için yazmıştı."
+      de: "Die „Frühlingssinfonie“ war Schumanns erste vollendete Sinfonie; bis 1840 hatte er fast nur für Klavier geschrieben."
+    links: [schumann-symphony-1]
+    source: "app: content/en/pieces/schumann-symphony-1.md (The big picture, Threads); content/research/schumann-symphony-1.md"
+  - id: schumann-symphony-1-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "The finale of the “Spring” Symphony borrows a theme from the last piece of one of Schumann’s piano cycles. Which one?"
+      tr: "“Bahar” Senfonisi’nin finali, Schumann’ın piyano dizilerinden birinin son parçasından bir tema ödünç alıyor. Hangisi?"
+      de: "Das Finale der „Frühlingssinfonie“ entlehnt ein Thema aus dem letzten Stück eines Klavierzyklus von Schumann. Aus welchem?"
+    options:
+      - { en: Carnaval, tr: Carnaval, de: Carnaval }
+      - { en: Kinderszenen, tr: Kinderszenen, de: Kinderszenen }
+      - { en: Kreisleriana, tr: Kreisleriana, de: Kreisleriana }
+      - { en: Papillons, tr: Papillons, de: Papillons }
+    answer: 2
+    fact:
+      en: "Before the themes return in the finale, the horns play a soft call and a solo flute answers with a free, birdlike run."
+      tr: "Finalde temalar geri dönmeden önce kornolar yumuşak bir çağrı yapıyor, solo flüt de serbest, kuş sesini andıran bir pasajla cevap veriyor."
+      de: "Bevor im Finale die Themen wiederkehren, rufen die Hörner leise, und eine Soloflöte antwortet mit einem freien, vogelartigen Lauf."
+    links: [schumann-symphony-1]
+    source: "app: content/en/pieces/schumann-symphony-1.md (IV, Threads); content/research/schumann-symphony-1.md"

@@ -1,0 +1,100 @@
+piece: tchaikovsky-symphony-4
+questions:
+  - id: tchaikovsky-symphony-4-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Tchaikovsky’s Fourth Symphony opens with a brass fanfare that keeps coming back. What did he call it?"
+      tr: "Çaykovski’nin 4. Senfonisi durmadan geri gelen bir bakır çağrısıyla açılır. Çaykovski ona ne ad verdi?"
+      de: "Tschaikowskys 4. Sinfonie beginnt mit einer Blechfanfare, die immer wiederkehrt. Wie nannte er sie?"
+    options:
+      - { en: "Fate", tr: "Kader", de: "Schicksal" }
+      - { en: "Death", tr: "Ölüm", de: "Tod" }
+      - { en: "Victory", tr: "Zafer", de: "Sieg" }
+      - { en: "The Hunt", tr: "Av", de: "Die Jagd" }
+    answer: 0
+    fact:
+      en: "He called the fanfare “the seed of the whole symphony”, a force that stops happiness from reaching its goal."
+      tr: "Bu çağrıya “bütün senfoninin tohumu” dedi: mutluluğun hedefine ulaşmasını engelleyen bir güç."
+      de: "Er nannte die Fanfare den Keim der ganzen Sinfonie, eine Macht, die das Glück nicht ans Ziel kommen lässt."
+    links: [tchaikovsky-symphony-4]
+    source: "app: content/en/pieces/tchaikovsky-symphony-4.md (The big picture); content/research/tchaikovsky-symphony-4.md (programme letter)"
+
+  - id: tchaikovsky-symphony-4-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the scherzo of Tchaikovsky’s Fourth Symphony, how do the strings play for the whole movement?"
+      tr: "Çaykovski’nin 4. Senfonisi’nin scherzo’sunda yaylılar bütün bölüm boyunca nasıl çalar?"
+      de: "Wie spielen die Streicher im Scherzo von Tschaikowskys 4. Sinfonie den ganzen Satz hindurch?"
+    options:
+      - { en: "Plucked, without bows", tr: "Yaysız, parmakla çekerek", de: "Gezupft, ohne Bogen" }
+      - { en: "Muted, with the bow", tr: "Sürdinli, yayla", de: "Mit Dämpfer, gestrichen" }
+      - { en: "With the wood of the bow", tr: "Yayın tahtasıyla", de: "Mit dem Holz des Bogens" }
+      - { en: "In fast tremolo", tr: "Hızlı tremoloyla", de: "Im schnellen Tremolo" }
+    answer: 0
+    fact:
+      en: "Tchaikovsky wrote that this was a new orchestral effect he had designed himself."
+      tr: "Çaykovski bunun kendi tasarladığı yeni bir orkestra etkisi olduğunu yazdı."
+      de: "Tschaikowsky schrieb, dies sei ein neuer Orchestereffekt, den er selbst erdacht habe."
+    links: [tchaikovsky-symphony-4]
+    source: "app: content/en/pieces/tchaikovsky-symphony-4.md (III. Scherzo)"
+
+  - id: tchaikovsky-symphony-4-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Tchaikovsky dedicated his Fourth Symphony “to my best friend”. Who was it?"
+      tr: "Çaykovski 4. Senfonisi’ni “en iyi dostuma” ithaf etti. Kimdi bu dost?"
+      de: "Tschaikowsky widmete seine 4. Sinfonie „meinem besten Freund“. Wer war gemeint?"
+    options:
+      - { en: "Nadezhda von Meck", tr: "Nadejda von Meck", de: "Nadeschda von Meck" }
+      - { en: "Nikolai Rubinstein", tr: "Nikolay Rubinstein", de: "Nikolai Rubinstein" }
+      - { en: "His brother Modest", tr: "Kardeşi Modest", de: "Sein Bruder Modest" }
+      - { en: "Mily Balakirev", tr: "Mili Balakirev", de: "Mili Balakirew" }
+    answer: 0
+    fact:
+      en: "In his letters to her, Tchaikovsky called the Fourth “our symphony”."
+      tr: "Çaykovski ona yazdığı mektuplarda 4. Senfoni’den “bizim senfonimiz” diye söz etti."
+      de: "In seinen Briefen an sie nannte Tschaikowsky die Vierte „unsere Sinfonie“."
+    links: [tchaikovsky-symphony-4]
+    source: "app: content/en/pieces/tchaikovsky-symphony-4.md (The big picture)"
+
+  - id: tchaikovsky-symphony-4-q4
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Tchaikovsky conducted the first performance of his Fourth Symphony in Moscow in 1878."
+      tr: "Efsane mi, gerçek mi? 4. Senfoni’nin 1878’de Moskova’daki ilk seslendirilişini Çaykovski kendisi yönetti."
+      de: "Mythos oder Wahrheit? Tschaikowsky dirigierte die Uraufführung seiner 4. Sinfonie 1878 in Moskau selbst."
+    answer: myth
+    verdict:
+      en: "Myth. Nikolai Rubinstein conducted it; Tchaikovsky was in Florence."
+      tr: "Efsane. Nikolay Rubinstein yönetti; Çaykovski o sırada Floransa’daydı."
+      de: "Mythos. Nikolai Rubinstein dirigierte; Tschaikowsky war in Florenz."
+    fact:
+      en: "Ten years later Tchaikovsky still called the Fourth his best symphonic work."
+      tr: "Çaykovski on yıl sonra bile 4. Senfoni’yi en iyi senfonik eseri sayıyordu."
+      de: "Noch zehn Jahre später hielt Tschaikowsky die Vierte für sein bestes sinfonisches Werk."
+    links: [tchaikovsky-symphony-4]
+    source: "app: content/en/pieces/tchaikovsky-symphony-4.md (The big picture); content/research/tchaikovsky-symphony-4.md (Premiere; Critical Reception)"
+
+  - id: tchaikovsky-symphony-4-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Which Russian folk song runs through the festive finale of the Fourth Symphony, dressed differently each time?"
+      tr: "4. Senfoni’nin şenlikli finalinde her seferinde başka renklere bürünerek dolaşan Rus halk şarkısı hangisi?"
+      de: "Welches russische Volkslied zieht sich durch das festliche Finale der 4. Sinfonie, jedes Mal anders eingekleidet?"
+    options:
+      - { en: "“In the Field a Birch Tree Stood”", tr: "“Tarlada Bir Huş Ağacı Vardı”", de: "„Im Feld stand eine Birke“" }
+      - { en: "“Under the Green Apple Tree”", tr: "“Yeşil Elma Ağacının Altında”", de: "„Unter dem grünen Apfelbaum“" }
+      - { en: "“By the Gates”", tr: "“Kapının Önünde”", de: "„Am Tor“" }
+      - { en: "“On the Green Meadow”", tr: "“Yeşil Çayırda”", de: "„Auf der grünen Wiese“" }
+    answer: 0
+    fact:
+      en: "Tchaikovsky’s advice for the finale: if you find no joy in yourself, go out among the people."
+      tr: "Çaykovski’nin final için öğüdü: İçinde sevinç bulamıyorsan halkın arasına karış."
+      de: "Tschaikowskys Rat zum Finale: Wer in sich selbst keine Freude findet, soll unter die Leute gehen."
+    links: [tchaikovsky-symphony-4]
+    source: "app: content/en/pieces/tchaikovsky-symphony-4.md (IV. Finale)"

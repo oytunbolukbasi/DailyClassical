@@ -1,0 +1,138 @@
+# Generated from content/drafts/seruven/bruch.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: bruch
+moments:
+- id: bruch-b
+  letter: B
+  free: false
+  year: 1881
+  title:
+    en: Joachim and the Scottish Fantasy
+    tr: Joachim ve *İskoç Fantezisi*
+    de: Joachim und die *Schottische Fantasie*
+  place:
+    en: Liverpool · 22 February 1881
+    tr: Liverpool · 22 Şubat 1881
+    de: Liverpool · 22. Februar 1881
+  hook_image: bruch-B
+  cards:
+  - kind: hook
+    text:
+      en: Max Bruch conducts the premiere of his new work for violin and orchestra. The soloist is his old friend Joseph Joachim. Bruch is not pleased.
+      tr: Max Bruch, keman ve orkestra için yazdığı yeni eserin ilk seslendirilişini yönetiyor. Solist, eski dostu Joseph Joachim. Bruch memnun değil.
+      de: Max Bruch dirigiert die Uraufführung seines neuen Werks für Violine und Orchester. Solist ist sein alter Freund Joseph Joachim. Bruch ist nicht zufrieden.
+    status: D
+  - kind: text
+    text:
+      en: In 1880 Bruch had become conductor of the Liverpool Philharmonic Society, and in January 1881 he married the singer Clara Tuczek. In Liverpool he also finished *Kol Nidrei* for cello and orchestra. His new violin piece, though, looked further north.
+      tr: Bruch 1880’de Liverpool Filarmoni Derneği’nin şefi olmuş, Ocak 1881’de şarkıcı Clara Tuczek’le evlenmişti. Viyolonsel ve orkestra için *Kol Nidrei*’yi de Liverpool’da tamamladı. Yeni keman eseri ise daha kuzeye bakıyordu.
+      de: 1880 war Bruch Dirigent der Liverpool Philharmonic Society geworden, und im Januar 1881 heiratete er die Sängerin Clara Tuczek. In Liverpool vollendete er auch *Kol Nidrei* für Violoncello und Orchester. Sein neues Violinwerk aber blickte weiter nach Norden.
+    status: D
+  - kind: text
+    text:
+      en: He had written it in Berlin in the winter of 1879–80, on Scottish folk songs. He had never been to Scotland. He knew its music from books, above all the old anthology *The Scots Musical Museum*, and had arranged Scottish songs before.
+      tr: Eseri 1879–80 kışında Berlin’de, İskoç halk şarkıları üzerine yazmıştı. İskoçya’ya hiç gitmemişti. Oranın müziğini kitaplardan, en çok da eski *The Scots Musical Museum* derlemesinden tanıyordu; daha önce de İskoç şarkıları düzenlemişti.
+      de: Geschrieben hatte er es im Winter 1879–1880 in Berlin, über schottische Volkslieder. In Schottland war er nie gewesen. Die Musik kannte er aus Büchern, vor allem aus der alten Sammlung *The Scots Musical Museum*, und er hatte schon früher schottische Lieder bearbeitet.
+    status: D
+  - kind: text
+    text:
+      en: He wrote it for the Spanish virtuoso Pablo de Sarasate and dedicated it to him. Yet it was Joachim, his adviser on the First Violin Concerto years before, who helped with the bowings and fingerings, and Joachim who played the premiere.
+      tr: Eseri İspanyol virtüöz Pablo de Sarasate için yazmış ve ona ithaf etmişti. Ama yay ve parmak numaralarında yardım eden de, ilk seslendirmede çalan da, yıllar önce 1. Keman Konçertosu’nda danıştığı Joachim oldu.
+      de: Er schrieb es für den spanischen Virtuosen Pablo de Sarasate und widmete es ihm. Doch es war Joachim, Jahre zuvor schon sein Berater beim 1. Violinkonzert, der bei Strichen und Fingersätzen half und die Uraufführung spielte.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Portret_van_Joseph_Joachim,_RP-F-2001-7-232A-22.jpg
+      credit: Joseph Joachim, photomechanical print, about 1880–1890, Rijksmuseum
+      license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  - kind: text
+    text:
+      en: The concert did not go as Bruch had hoped. He was deeply unhappy with Joachim’s playing and complained that his friend had ruined the piece. From then on he gave it to Sarasate, who played it under Bruch in London and Breslau.
+      tr: Konser Bruch’un umduğu gibi geçmedi. Joachim’in çalışından hiç memnun kalmadı ve dostunun eseri mahvettiğinden yakındı. Bundan sonra eseri Sarasate’ye bıraktı; Sarasate onu Bruch’un yönetiminde Londra’da ve Breslau’da çaldı.
+      de: Das Konzert verlief nicht so, wie Bruch gehofft hatte. Mit Joachims Spiel war er zutiefst unzufrieden und klagte, der Freund habe das Werk verdorben. Fortan überließ er es Sarasate, der es unter Bruchs Leitung in London und Breslau spielte.
+    status: P
+  - kind: text
+    text:
+      en: Even its name kept changing. In London it was billed as a “Concerto for Violin (Scotch)”, in Breslau as his Third Violin Concerto. Bruch saw Scotland for himself only after the premiere, and in 1883 he left Liverpool.
+      tr: Eserin adı bile değişip duruyordu. Londra’da “Keman Konçertosu (İskoç)” olarak duyuruldu, Breslau’da Bruch’un 3. Keman Konçertosu olarak. Bruch İskoçya’yı ancak ilk seslendirmeden sonra kendi gözüyle gördü; 1883’te de Liverpool’dan ayrıldı.
+      de: Sogar der Name wechselte. In London wurde das Werk als „Concerto for Violin (Scotch)“ angekündigt, in Breslau als sein 3. Violinkonzert. Schottland sah Bruch erst nach der Uraufführung mit eigenen Augen, und 1883 verließ er Liverpool.
+    status: P
+  - kind: listen
+    piece: bruch-violin-concerto-1
+    text:
+      en: Thirteen years before Liverpool, Joachim had given the first performance of Bruch’s First Violin Concerto, in the version the two had worked out together.
+      tr: Liverpool’dan on üç yıl önce Joachim, Bruch’un 1. Keman Konçertosu’nu ikisinin birlikte biçimlendirdiği son haliyle ilk kez çalmıştı.
+      de: Dreizehn Jahre vor Liverpool hatte Joachim Bruchs 1. Violinkonzert uraufgeführt, in der Fassung, die die beiden gemeinsam erarbeitet hatten.
+    status: D
+  - kind: sources
+    items:
+    - 'Christopher Fifield, *Max Bruch: His Life and Works* (1988)'
+    - 'Michael Steinberg, *The Concerto: A Listener’s Guide* (1998)'
+    - Alexander Rehding, programme note, Boston Symphony Orchestra
+- id: bruch-a
+  letter: A
+  free: true
+  year: 1919
+  title:
+    en: The manuscript that went to America
+    tr: Amerika’ya giden el yazması
+    de: Das Manuskript, das nach Amerika ging
+  place:
+    en: Berlin · after the First World War
+    tr: Berlin · Birinci Dünya Savaşı’ndan sonra
+    de: Berlin · nach dem Ersten Weltkrieg
+  hook_image: bruch-A
+  cards:
+  - kind: hook
+    text:
+      en: An old composer, left poor by the war, sends his most famous manuscript to America to be sold.
+      tr: Savaşın yoksul bıraktığı yaşlı bir besteci, en ünlü el yazmasını satılması için Amerika’ya gönderiyor.
+      de: Ein alter Komponist, den der Krieg arm gemacht hat, schickt sein berühmtestes Manuskript nach Amerika, damit es dort verkauft wird.
+    status: D
+  - kind: text
+    text:
+      en: Max Bruch wrote his First Violin Concerto in his late twenties and revised it with the great violinist Joseph Joachim. He then sold the score outright to his publisher, Simrock, for a small lump sum. Its success would earn him little.
+      tr: Max Bruch 1. Keman Konçertosu’nu yirmili yaşlarının sonunda yazdı ve büyük kemancı Joseph Joachim’in yardımıyla elden geçirdi. Sonra partisyonu yayıncısı Simrock’a küçük bir götürü bedelle tümden sattı. Eserin başarısı ona pek az kazandıracaktı.
+      de: Max Bruch schrieb sein 1. Violinkonzert mit Ende zwanzig und überarbeitete es mit dem großen Geiger Joseph Joachim. Dann verkaufte er die Partitur seinem Verleger Simrock für eine kleine Pauschalsumme. Vom Erfolg des Werks hatte er wenig.
+    status: D
+  - kind: text
+    text:
+      en: He wrote two more violin concertos and much else, and grew tired of violinists who wanted only this one. Visiting Naples in 1903 and finding them waiting to play it for him, he wrote that they could all go to the devil.
+      tr: İki keman konçertosu daha ve başka pek çok eser yazdı; yalnızca bu konçertoyu isteyen kemancılardan bıktı. 1903’te Napoli’de, kemancıların ona bu eseri çalmak için beklediğini görünce hepsinin cehenneme gidebileceğini yazdı.
+      de: Er schrieb zwei weitere Violinkonzerte und vieles andere und wurde der Geiger überdrüssig, die nur dieses eine spielen wollten. Als er 1903 in Neapel Geiger antraf, die es ihm vorspielen wollten, schrieb er, sie könnten allesamt zum Teufel gehen.
+    status: D
+  - kind: text
+    text:
+      en: Among his admirers were two American duo-pianists, the sisters Rose and Ottilie Sutro. In 1912 Bruch wrote them a concerto for two pianos. They gave its premiere in Philadelphia in 1916, probably in a version they had heavily reworked themselves.
+      tr: 'Hayranları arasında iki Amerikalı piyano ikilisi vardı: Kız kardeşler Rose ve Ottilie Sutro. Bruch 1912’de onlar için iki piyanolu bir konçerto yazdı. Kardeşler eseri 1916’da Philadelphia’da ilk kez seslendirdi; büyük olasılıkla kendi elden geçirdikleri, epey değiştirilmiş bir versiyonuyla.'
+      de: Zu seinen Bewunderern gehörten zwei amerikanische Klavierduo-Schwestern, Rose und Ottilie Sutro. 1912 schrieb Bruch ihnen ein Konzert für zwei Klaviere. Sie spielten die Uraufführung 1916 in Philadelphia, vermutlich in einer stark von ihnen selbst bearbeiteten Fassung.
+    status: P
+  - kind: text
+    text:
+      en: 'After the war Bruch was destitute: in the economic chaos his royalties no longer reached him. He sent the sisters the autograph score of his G minor concerto, so that they could sell it in America and send him the money.'
+      tr: 'Savaştan sonra Bruch beş parasız kalmıştı: Ekonomik kargaşa yüzünden telif gelirleri artık eline geçmiyordu. Sol minör konçertosunun el yazması partisyonunu kardeşlere gönderdi; Amerika’da satıp parasını ona yollayacaklardı.'
+      de: 'Nach dem Krieg war Bruch mittellos: Im wirtschaftlichen Chaos erreichten ihn seine Tantiemen nicht mehr. Er schickte den Schwestern die autographe Partitur seines g-Moll-Konzerts, damit sie sie in Amerika verkauften und ihm das Geld schickten.'
+    status: D
+  - kind: text
+    text:
+      en: They kept it. They claimed it had been sold, would never name the buyer, and sent the family German paper money that inflation had made worthless. Bruch died in Berlin on 2 October 1920 without receiving anything for it.
+      tr: Partisyonu kendilerine sakladılar. Satıldığını söylediler, alıcının adını hiç vermediler ve aileye enflasyonun değersizleştirdiği Alman kâğıt parası gönderdiler. Bruch 2 Ekim 1920’de Berlin’de, karşılığında hiçbir şey almadan öldü.
+      de: Sie behielten sie. Sie behaupteten, sie sei verkauft, nannten nie einen Käufer und schickten der Familie deutsches Papiergeld, das die Inflation wertlos gemacht hatte. Bruch starb am 2. Oktober 1920 in Berlin, ohne je etwas dafür erhalten zu haben.
+    status: P
+  - kind: text
+    text:
+      en: In 1949 the sisters sold the manuscript to the collector Mary Flagler Cary. With her collection it passed to the Morgan Library in New York, where it is kept today.
+      tr: Kardeşler el yazmasını 1949’da koleksiyoncu Mary Flagler Cary’ye sattı. El yazması onun koleksiyonuyla birlikte New York’taki Morgan Kütüphanesi’ne geçti; bugün orada saklanıyor.
+      de: 1949 verkauften die Schwestern das Manuskript an die Sammlerin Mary Flagler Cary. Mit ihrer Sammlung gelangte es in die Morgan Library in New York, wo es heute aufbewahrt wird.
+    status: P
+  - kind: listen
+    piece: bruch-violin-concerto-1
+    text:
+      en: 'This is the music that was in that parcel: a dramatic prelude, a long glowing song, and a fiery dance.'
+      tr: 'O paketteki müzik buydu: Dramatik bir giriş, uzun ve parıl parıl bir şarkı ve ateşli bir dans.'
+      de: 'Das ist die Musik, die in jenem Paket lag: ein dramatisches Vorspiel, ein langer, leuchtender Gesang und ein feuriger Tanz.'
+    status: D
+  - kind: sources
+    items:
+    - 'Christopher Fifield, *Max Bruch: His Life and Works* (2005)'
+    - The Morgan Library & Museum, Mary Flagler Cary Music Collection
+    - University of Pennsylvania, Sutro family papers

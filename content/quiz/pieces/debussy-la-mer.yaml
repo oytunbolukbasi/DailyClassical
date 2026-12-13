@@ -1,0 +1,101 @@
+piece: debussy-la-mer
+questions:
+  - id: debussy-la-mer-q1
+    format: painting
+    difficulty: friendly
+    image: debussy-la-mer
+    prompt:
+      en: "The composer kept a print of this Japanese wave in his study. Which piece does it go with in DailyClassical?"
+      tr: "Besteci bu Japon dalgasının bir baskısını çalışma odasında saklıyordu. DailyClassical’da hangi esere eşlik ediyor?"
+      de: "Der Komponist hatte einen Druck dieser japanischen Welle in seinem Arbeitszimmer. Zu welchem Werk gehört sie in DailyClassical?"
+    options:
+      - { en: "Mendelssohn – The Hebrides", tr: "Mendelssohn – Hebrid Adaları", de: "Mendelssohn – Die Hebriden", piece: mendelssohn-hebrides-overture }
+      - { en: "Rimsky-Korsakov – Scheherazade", tr: "Rimski-Korsakov – Şehrazat", de: "Rimski-Korsakow – Scheherazade", piece: rimsky-korsakov-scheherazade }
+      - { en: "Smetana – Vltava (The Moldau)", tr: "Smetana – Vltava (Moldau)", de: "Smetana – Die Moldau (Vltava)", piece: smetana-vltava }
+      - { en: "Debussy – La mer", tr: "Debussy – Deniz (La mer)", de: "Debussy – La Mer", piece: debussy-la-mer }
+    answer: 3
+    fact:
+      en: "Debussy asked for Hokusai’s *Great Wave* on the cover of the first edition of *La mer* in 1905."
+      tr: "Debussy, Hokusai’nin *Büyük Dalga*’sının 1905’te *Deniz*’in ilk baskısının kapağında kullanılmasını istedi."
+      de: "Debussy wünschte sich Hokusais *Große Welle* 1905 für den Umschlag der Erstausgabe von *La Mer*."
+    links: [debussy-la-mer]
+    source: "app: content/en/pieces/debussy-la-mer.md (painting, pairing_note; The big picture); content/research/debussy-la-mer.md §3"
+
+  - id: debussy-la-mer-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Debussy called *La mer* “three symphonic sketches”, avoiding one word on purpose. Which?"
+      tr: "Debussy *Deniz*’e “üç senfonik eskiz” dedi ve bir sözcükten bilerek kaçındı. Hangisinden?"
+      de: "Debussy nannte *La Mer* „drei sinfonische Skizzen“ und vermied bewusst ein Wort. Welches?"
+    options:
+      - { en: "Suite", tr: "Süit", de: "Suite" }
+      - { en: "Symphony", tr: "Senfoni", de: "Sinfonie" }
+      - { en: "Tone poem", tr: "Senfonik şiir", de: "Tondichtung" }
+      - { en: "Concerto", tr: "Konçerto", de: "Konzert" }
+    answer: 1
+    fact:
+      en: "There are few tunes in the usual sense: a short motif grows and turns into a new one, the way one wave turns into the next."
+      tr: "Alışıldık anlamda pek ezgi yoktur: kısa bir motif büyür ve yenisine dönüşür, tıpkı bir dalganın bir sonrakine dönüşmesi gibi."
+      de: "Melodien im üblichen Sinn gibt es kaum: Ein kurzes Motiv wächst und wird zu einem neuen, so wie eine Welle in die nächste übergeht."
+    links: [debussy-la-mer]
+    source: "app: content/en/pieces/debussy-la-mer.md (The big picture); content/research/debussy-la-mer.md §4"
+
+  - id: debussy-la-mer-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? The first performance of *La mer*, in Paris in 1905, was a triumph."
+      tr: "Efsane mi, gerçek mi? *Deniz*’in 1905’te Paris’teki ilk seslendirmesi büyük bir zaferdi."
+      de: "Mythos oder Wahrheit? Die Uraufführung von *La Mer* 1905 in Paris war ein Triumph."
+    answer: myth
+    verdict:
+      en: "Myth. It was a disappointment; one critic wrote that he could not hear, see or smell the sea."
+      tr: "Efsane. Hayal kırıklığı yarattı; bir eleştirmen denizi ne duyabildiğini, ne görebildiğini, ne de kokusunu alabildiğini yazdı."
+      de: "Mythos. Sie war eine Enttäuschung; ein Kritiker schrieb, er könne das Meer weder hören noch sehen noch riechen."
+    fact:
+      en: "Success came in 1908, when Debussy conducted the work himself."
+      tr: "Başarı 1908’de, Debussy eseri kendisi yönettiğinde geldi."
+      de: "Der Erfolg kam 1908, als Debussy das Werk selbst dirigierte."
+    links: [debussy-la-mer]
+    source: "app: content/en/pieces/debussy-la-mer.md (The big picture); content/research/debussy-la-mer.md §4"
+
+  - id: debussy-la-mer-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In the summer of 1905, Debussy corrected the proofs of *La mer* at a hotel on the English Channel. Where?"
+      tr: "Debussy 1905 yazında *Deniz*’in baskı provalarını Manş kıyısındaki bir otelde düzeltti. Nerede?"
+      de: "Im Sommer 1905 las Debussy die Korrekturfahnen von *La Mer* in einem Hotel am Ärmelkanal. Wo?"
+    options:
+      - { en: "Eastbourne", tr: "Eastbourne", de: "Eastbourne" }
+      - { en: "Dieppe", tr: "Dieppe", de: "Dieppe" }
+      - { en: "Biarritz", tr: "Biarritz", de: "Biarritz" }
+      - { en: "Ostend", tr: "Ostende", de: "Ostende" }
+    answer: 0
+    fact:
+      en: "He had begun the work far from the coast, in Burgundy, and said he preferred the seas of paintings and books to the real one."
+      tr: "Esere kıyıdan çok uzakta, Burgonya’da başlamıştı; gerçek denizden çok resimlerdeki ve kitaplardaki denizleri sevdiğini söylerdi."
+      de: "Begonnen hatte er das Werk fern der Küste, in Burgund; die Meere aus Bildern und Büchern seien ihm lieber als das wirkliche, sagte er."
+    links: [debussy-la-mer]
+    source: "app: content/en/pieces/debussy-la-mer.md (The big picture); content/research/debussy-la-mer.md §4"
+
+  - id: debussy-la-mer-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Near the start of *La mer*, a short call is heard that returns in the last movement. Which two instruments play it together?"
+      tr: "*Deniz*’in başlarında, son bölümde geri dönecek kısa bir çağrı duyulur. Onu hangi iki çalgı birlikte çalar?"
+      de: "Kurz nach Beginn von *La Mer* erklingt ein kurzer Ruf, der im letzten Satz wiederkehrt. Welche zwei Instrumente spielen ihn gemeinsam?"
+    options:
+      - { en: "Flute and harp", tr: "Flüt ve arp", de: "Flöte und Harfe" }
+      - { en: "Oboe and clarinet", tr: "Obua ve klarnet", de: "Oboe und Klarinette" }
+      - { en: "Cor anglais and muted trumpet", tr: "İngiliz kornosu ve sordinli trompet", de: "Englischhorn und gedämpfte Trompete" }
+      - { en: "Horn and bassoon", tr: "Korno ve fagot", de: "Horn und Fagott" }
+    answer: 2
+    fact:
+      en: "In the same movement, a famous page of the score splits the cellos into four groups for a warm, swaying melody."
+      tr: "Aynı bölümde partisyonun ünlü bir sayfası, sıcak, salınan bir ezgi için çelloları dört gruba ayırır."
+      de: "Im selben Satz teilt eine berühmte Seite der Partitur die Celli für eine warme, wiegende Melodie in vier Gruppen."
+    links: [debussy-la-mer]
+    source: "app: content/en/pieces/debussy-la-mer.md (I. De l’aube à midi sur la mer; III); content/research/debussy-la-mer.md §4"

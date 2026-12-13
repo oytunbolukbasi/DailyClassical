@@ -1,0 +1,505 @@
+topic: letters
+questions:
+  - id: letters-q1
+    format: letter
+    difficulty: friendly
+    prompt:
+      en: "Who wrote this line in October 1802, in a letter to his brothers that he never sent?"
+      tr: "Ekim 1802’de, kardeşlerine yazıp hiç göndermediği bir mektupta bu satırı kim yazdı?"
+      de: "Wer schrieb diese Zeile im Oktober 1802, in einem Brief an seine Brüder, den er nie abschickte?"
+    quote:
+      en: "“Art! art alone, deterred me.”"
+      tr: "“Beni yalnızca o, sanat alıkoydu.”"
+      de: "„nur sie die Kunst, sie hielt mich zurück“"
+    options:
+      - { en: "Wolfgang Amadeus Mozart", tr: "Wolfgang Amadeus Mozart", de: "Wolfgang Amadeus Mozart" }
+      - { en: "Ludwig van Beethoven", tr: "Ludwig van Beethoven", de: "Ludwig van Beethoven" }
+      - { en: "Franz Schubert", tr: "Franz Schubert", de: "Franz Schubert" }
+      - { en: "Joseph Haydn", tr: "Joseph Haydn", de: "Joseph Haydn" }
+    answer: 1
+    fact:
+      en: "In the letter, now called the Heiligenstadt Testament, he admitted that he had thought of ending his life as his hearing failed."
+      tr: "Bugün Heiligenstadt Vasiyeti diye bilinen mektupta, işitmesi zayıflarken canına kıymayı düşündüğünü itiraf etti."
+      de: "In dem Brief, heute Heiligenstädter Testament genannt, gestand er, dass er angesichts seines schwindenden Gehörs daran gedacht hatte, sich das Leben zu nehmen."
+    links: [beethoven-piano-concerto-3, beethoven-symphony-3]
+    source: "seruven: content/drafts/seruven/beethoven.md (A5) · original: „nur sie die Kunst, sie hielt mich zurück“ – Beethoven, Heiligenstadt Testament, Heiligenstadt, 6 October 1802 (Brandenburg, Briefwechsel No. 106); EN: Lady Wallace, Beethoven’s Letters (1866, PD); TR ours · app: content/composers.yaml (beethoven: bio)"
+
+  - id: letters-q2
+    format: letter
+    difficulty: medium
+    prompt:
+      en: "Who ended a love letter with these words, at the spa town of Teplitz in July 1812?"
+      tr: "Temmuz 1812’de kaplıca kasabası Teplitz’te bir aşk mektubunu bu sözlerle kim bitirdi?"
+      de: "Wer beendete im Juli 1812 im Kurort Teplitz einen Liebesbrief mit diesen Worten?"
+    quote:
+      en: "“Ever thine. Ever mine. Ever each other’s.”"
+      tr: "“Sonsuza dek senin. Sonsuza dek benim. Sonsuza dek bizim.”"
+      de: "„ewig dein / ewig mein / ewig uns“"
+    options:
+      - { en: "Antonio Salieri", tr: "Antonio Salieri", de: "Antonio Salieri" }
+      - { en: "Franz Schubert", tr: "Franz Schubert", de: "Franz Schubert" }
+      - { en: "Gioachino Rossini", tr: "Gioachino Rossini", de: "Gioachino Rossini" }
+      - { en: "Ludwig van Beethoven", tr: "Ludwig van Beethoven", de: "Ludwig van Beethoven" }
+    answer: 3
+    fact:
+      en: "The letter to his “immortal beloved” has no address and was found among his papers after his death; scholars still disagree about who she was."
+      tr: "“Ölümsüz sevgili”ye yazılan mektupta adres yok; ölümünden sonra kâğıtları arasında bulundu ve kime yazıldığı hâlâ tartışılıyor."
+      de: "Der Brief an die „unsterbliche Geliebte“ trägt keine Adresse und fand sich nach seinem Tod im Nachlass; wer sie war, ist bis heute umstritten."
+    links: [beethoven-symphony-7]
+    source: "seruven: content/drafts/seruven/beethoven.md (G4, G6, G7) · original: „ewig dein / ewig mein / ewig uns“ – Beethoven, Teplitz, 6–7 July 1812 (Briefwechsel No. 582; spelling to check, see the Serüven file); EN: Lady Wallace (1866, PD); TR ours"
+
+  - id: letters-q3
+    format: letter
+    difficulty: friendly
+    prompt:
+      en: "According to his pupil Ferdinand Ries, who said this in May 1804, on hearing that Napoleon had made himself emperor?"
+      tr: "Öğrencisi Ferdinand Ries’in anlattığına göre, Mayıs 1804’te Napolyon’un kendini imparator ilan ettiğini duyunca bunu kim söyledi?"
+      de: "Wer sagte das laut seinem Schüler Ferdinand Ries im Mai 1804, als er hörte, dass sich Napoleon zum Kaiser gemacht hatte?"
+    quote:
+      en: "“So he too is nothing more than an ordinary man!”"
+      tr: "“Demek o da sıradan bir insandan başka bir şey değil!”"
+      de: "„Ist der auch nichts anders, wie ein gewöhnlicher Mensch!“"
+    options:
+      - { en: "Ludwig van Beethoven", tr: "Ludwig van Beethoven", de: "Ludwig van Beethoven" }
+      - { en: "Joseph Haydn", tr: "Joseph Haydn", de: "Joseph Haydn" }
+      - { en: "Antonio Salieri", tr: "Antonio Salieri", de: "Antonio Salieri" }
+      - { en: "Luigi Boccherini", tr: "Luigi Boccherini", de: "Luigi Boccherini" }
+    answer: 0
+    fact:
+      en: "On a surviving copy of the Third Symphony the words “intitolata Bonaparte” were scraped away so hard that the paper has a hole."
+      tr: "3. Senfoni’nin günümüze kalan bir kopyasında “intitolata Bonaparte” sözleri öyle sert kazınmış ki kâğıtta delik açılmış."
+      de: "Auf einer erhaltenen Abschrift der 3. Sinfonie wurden die Worte „intitolata Bonaparte“ so heftig ausgekratzt, dass das Papier ein Loch hat."
+    links: [beethoven-symphony-3]
+    source: "seruven: content/drafts/seruven/beethoven.md (B3, B4, B6) · original: „Ist der auch nichts anders, wie ein gewöhnlicher Mensch!“ – Beethoven as reported by Ferdinand Ries, Biographische Notizen (1838, PD); EN/TR ours"
+
+  - id: letters-q4
+    format: letter
+    difficulty: medium
+    prompt:
+      en: "Who wrote this in his memoirs about the night in 1827 when he first saw Shakespeare acted in Paris?"
+      tr: "1827’de Paris’te ilk kez bir Shakespeare oyunu izlediği geceyi anılarında bu sözlerle kim anlattı?"
+      de: "Wer schrieb dies in seinen Memoiren über den Abend im Jahr 1827, an dem er in Paris zum ersten Mal Shakespeare auf der Bühne sah?"
+    quote:
+      en: "“Shakespeare, falling on me like this without warning, struck me like lightning.”"
+      tr: "“Shakespeare böyle habersizce üzerime düşerek beni yıldırım gibi çarptı.”"
+      de: "„Shakespeare, der so unvermutet über mich hereinbrach, traf mich wie ein Blitz.“"
+    options:
+      - { en: "Felix Mendelssohn", tr: "Felix Mendelssohn", de: "Felix Mendelssohn Bartholdy" }
+      - { en: "Franz Liszt", tr: "Franz Liszt", de: "Franz Liszt" }
+      - { en: "Hector Berlioz", tr: "Hector Berlioz", de: "Hector Berlioz" }
+      - { en: "Georges Bizet", tr: "Georges Bizet", de: "Georges Bizet" }
+    answer: 2
+    fact:
+      en: "That night the Irish actress Harriet Smithson played Ophelia; his obsession with her went into the Symphonie fantastique."
+      tr: "O gece İrlandalı oyuncu Harriet Smithson Ophelia’yı oynuyordu; Berlioz’un ona duyduğu tutku Fantastik Senfoni’ye dönüştü."
+      de: "An jenem Abend spielte die irische Schauspielerin Harriet Smithson die Ophelia; seine Besessenheit von ihr floss in die Symphonie fantastique."
+    links: [berlioz-symphonie-fantastique]
+    source: "seruven: content/drafts/seruven/berlioz.md (A2, A3, A5) · original: « Shakespeare, en tombant ainsi sur moi à l’improviste, me foudroya. » – Berlioz, Mémoires, ch. XVIII (PD); EN/TR/DE translations from the Serüven card · app: content/composers.yaml (berlioz: bio)"
+
+  - id: letters-q5
+    format: letter
+    difficulty: medium
+    prompt:
+      en: "Who wrote this in September 1887 to the conductor Hermann Levi in Munich?"
+      tr: "Eylül 1887’de Münih’teki şef Hermann Levi’ye bunu kim yazdı?"
+      de: "Wer schrieb dies im September 1887 an den Dirigenten Hermann Levi in München?"
+    quote:
+      en: "“Hallelujah! The Eighth is finished at last, and my artistic father must be the first to hear the news.”"
+      tr: "“Hallelujah! Sekizinci sonunda bitti; bu haberi ilk duyan, sanatçı babam olmalı.”"
+      de: "„Halleluja! Endlich ist die Achte fertig und mein künstlerischer Vater muss der Erste sein, dem diese Kunde wird.“"
+    options:
+      - { en: "Gustav Mahler", tr: "Gustav Mahler", de: "Gustav Mahler" }
+      - { en: "Anton Bruckner", tr: "Anton Bruckner", de: "Anton Bruckner" }
+      - { en: "Johannes Brahms", tr: "Johannes Brahms", de: "Johannes Brahms" }
+      - { en: "Antonín Dvořák", tr: "Antonín Dvořák", de: "Antonín Dvořák" }
+    answer: 1
+    fact:
+      en: "Levi could not find his way into the score and said he could not perform it; the revised Eighth triumphed in Vienna only in 1892."
+      tr: "Levi partisyonun içine giremedi ve eseri bu hâliyle yönetemeyeceğini söyledi; düzeltilmiş Sekizinci ancak 1892’de Viyana’da zafer kazandı."
+      de: "Levi fand keinen Zugang zur Partitur und erklärte, er könne sie so nicht aufführen; die überarbeitete Achte triumphierte erst 1892 in Wien."
+    links: [bruckner-symphony-7, bruckner-symphony-9]
+    source: "seruven: content/drafts/seruven/bruckner.md (C3–C7) · original: „Halleluja! Endlich ist die Achte fertig und mein künstlerischer Vater muss der Erste sein, dem diese Kunde wird.“ – Bruckner to Hermann Levi, 4 September 1887 (HSABB 2, 18–19; modern spelling, to check); EN/TR ours"
+
+  - id: letters-q6
+    format: letter
+    difficulty: medium
+    prompt:
+      en: "Who wrote this in a notebook in Stuttgart in September 1831, on hearing that Warsaw had fallen to the Russians?"
+      tr: "Eylül 1831’de Stuttgart’ta, Varşova’nın Ruslara düştüğünü öğrenince bir deftere bunu kim yazdı?"
+      de: "Wer schrieb dies im September 1831 in Stuttgart in ein Notizbuch, als er hörte, dass Warschau an die Russen gefallen war?"
+    quote:
+      en: "“O God, You are there! You are there, and You do not take vengeance!”"
+      tr: "“Tanrım, varsın sen! Varsın, ama öç almıyorsun!”"
+      de: "„O Gott, du bist da! Du bist da und rächst dich nicht!“"
+    options:
+      - { en: "Franz Liszt", tr: "Franz Liszt", de: "Franz Liszt" }
+      - { en: "Robert Schumann", tr: "Robert Schumann", de: "Robert Schumann" }
+      - { en: "Felix Mendelssohn", tr: "Felix Mendelssohn", de: "Felix Mendelssohn Bartholdy" }
+      - { en: "Frédéric Chopin", tr: "Frédéric Chopin", de: "Frédéric Chopin" }
+    answer: 3
+    fact:
+      en: "The album he wrote in burned in Warsaw in 1944; its words survive in copies made before the war."
+      tr: "Bu satırları yazdığı albüm 1944’te Varşova’da yandı; sözler savaştan önce çıkarılmış kopyalarda yaşıyor."
+      de: "Das Album, in das er schrieb, verbrannte 1944 in Warschau; seine Worte sind in Abschriften aus der Vorkriegszeit erhalten."
+    links: [chopin-piano-concerto-1, chopin-piano-concerto-2]
+    source: "seruven: content/drafts/seruven/chopin.md (A5–A7) · original: „O Boże jesteś ty! – Jesteś i nie mścisz się!“ – Chopin, Stuttgart notes, September 1831 (Sydow, Korespondencja Fryderyka Chopina, via Hoffmann-Piotrowska); EN/TR/DE ours"
+
+  - id: letters-q7
+    format: letter
+    difficulty: friendly
+    prompt:
+      en: "Which composer wrote this in the programme note for the first performance of his new orchestral variations in 1899?"
+      tr: "1899’da yeni orkestra varyasyonlarının ilk seslendirmesi için yazılan program notunda bunu hangi besteci söyledi?"
+      de: "Welcher Komponist schrieb dies 1899 im Programmtext zur Uraufführung seiner neuen Orchestervariationen?"
+    quote:
+      en: "“The Enigma I will not explain – its ‘dark saying’ must be left unguessed.”"
+      tr: "“Bilmeceyi açıklamayacağım; onun ‘karanlık sözü’ tahmin edilmeden kalmalı.”"
+      de: "„Das Rätsel werde ich nicht erklären – sein ‚dunkles Wort‘ muss ungeraten bleiben.“"
+    options:
+      - { en: "Gustav Holst", tr: "Gustav Holst", de: "Gustav Holst" }
+      - { en: "Edward Elgar", tr: "Edward Elgar", de: "Edward Elgar" }
+      - { en: "Ralph Vaughan Williams", tr: "Ralph Vaughan Williams", de: "Ralph Vaughan Williams" }
+      - { en: "Antonín Dvořák", tr: "Antonín Dvořák", de: "Antonín Dvořák" }
+    answer: 1
+    fact:
+      en: "Each variation is a musical portrait of a friend; the famous “Nimrod” is August Jaeger, his friend at the publisher Novello."
+      tr: "Her varyasyon bir dostun müzikal portresi; ünlü “Nimrod”, Novello yayınevindeki dostu August Jaeger’dir."
+      de: "Jede Variation ist ein musikalisches Porträt eines Freundes; das berühmte „Nimrod“ ist August Jaeger, sein Freund beim Verlag Novello."
+    links: [elgar-serenade-for-strings, elgar-cello-concerto]
+    source: "seruven: content/drafts/seruven/elgar.md (A4, A8) · original (English): “The Enigma I will not explain – its ‘dark saying’ must be left unguessed.” – Elgar, in Charles A. Barry’s programme note, 19 June 1899 (PD); TR/DE ours"
+
+  - id: letters-q8
+    format: letter
+    difficulty: hard
+    prompt:
+      en: "Who said this to his first biographer about the decades he spent directing a prince’s music, far from Vienna?"
+      tr: "Viyana’dan uzakta bir prensin müziğini yönettiği on yılları ilk biyografi yazarına bu sözlerle kim anlattı?"
+      de: "Wer sagte dies seinem ersten Biografen über die Jahrzehnte, in denen er fern von Wien die Musik eines Fürsten leitete?"
+    quote:
+      en: "“I was cut off from the world … and so I had to become original.”"
+      tr: "“Dünyadan kopmuştum … ve böylece özgün olmak zorunda kaldım.”"
+      de: "„ich war von der Welt abgesondert, … und so mußte ich original werden.“"
+    options:
+      - { en: "Luigi Boccherini", tr: "Luigi Boccherini", de: "Luigi Boccherini" }
+      - { en: "Wolfgang Amadeus Mozart", tr: "Wolfgang Amadeus Mozart", de: "Wolfgang Amadeus Mozart" }
+      - { en: "Joseph Haydn", tr: "Joseph Haydn", de: "Joseph Haydn" }
+      - { en: "Johann Sebastian Bach", tr: "Johann Sebastian Bach", de: "Johann Sebastian Bach" }
+    answer: 2
+    fact:
+      en: "At Eszterháza, a vast palace in the Hungarian countryside, he had an orchestra, singers and an opera house at his disposal."
+      tr: "Macar kırsalındaki büyük Eszterháza sarayında emrinde bir orkestra, şarkıcılar ve bir opera binası vardı."
+      de: "Im riesigen Schloss Eszterháza auf dem ungarischen Land standen ihm ein Orchester, Sängerinnen und Sänger und ein Opernhaus zur Verfügung."
+    links: [haydn-symphony-45, haydn-cello-concerto-1]
+    source: "seruven: content/drafts/seruven/haydn.md (B5, B6) · original: „ich war von der Welt abgesondert, Niemand in meiner Nähe konnte mich an mir selbst irre machen und quälen, und so mußte ich original werden.“ – Haydn, as reported by Georg August Griesinger, Biographische Notizen (1810, PD); EN/TR ours · app: content/composers.yaml (haydn: bio)"
+
+  - id: letters-q9
+    format: letter
+    difficulty: friendly
+    prompt:
+      en: "Who said this to Leopold Mozart in Vienna in February 1785, after hearing new quartets by his son?"
+      tr: "Şubat 1785’te Viyana’da, oğlunun yeni dörtlülerini dinledikten sonra Leopold Mozart’a bunu kim söyledi?"
+      de: "Wer sagte dies im Februar 1785 in Wien zu Leopold Mozart, nachdem er neue Quartette seines Sohnes gehört hatte?"
+    quote:
+      en: "“I tell you before God, as an honest man: your son is the greatest composer …”"
+      tr: "“Size Tanrı huzurunda, dürüst bir insan olarak söylüyorum: Oğlunuz en büyük besteci …”"
+      de: "„Ich sage ihnen vor Gott, als ein ehrlicher Mann, ihr Sohn ist der größte Componist …“"
+    options:
+      - { en: "Antonio Salieri", tr: "Antonio Salieri", de: "Antonio Salieri" }
+      - { en: "Joseph Haydn", tr: "Joseph Haydn", de: "Joseph Haydn" }
+      - { en: "Luigi Boccherini", tr: "Luigi Boccherini", de: "Luigi Boccherini" }
+      - { en: "Christoph Willibald Gluck", tr: "Christoph Willibald Gluck", de: "Christoph Willibald Gluck" }
+    answer: 1
+    fact:
+      en: "That September Mozart published the six quartets with a dedication to Haydn, calling them the fruit of a long and laborious effort."
+      tr: "Mozart o eylül altı dörtlüyü Haydn’a ithafla yayımladı ve onları uzun, zahmetli bir çabanın meyvesi diye andı."
+      de: "Im September veröffentlichte Mozart die sechs Quartette mit einer Widmung an Haydn und nannte sie die Frucht langer, mühevoller Arbeit."
+    links: [haydn-string-quartet-op-33-2]
+    source: "seruven: content/drafts/seruven/haydn.md (D3–D5) · original: „Ich sage ihnen vor Gott, als ein ehrlicher Mann, ihr Sohn ist der größte Componist …“ – Haydn to Leopold Mozart, reported in Leopold’s letter to his daughter, 14–16 February 1785 (Bauer/Deutsch No. 847; quoted only to „Componist“, as the Serüven notes advise); EN/TR ours"
+
+  - id: letters-q10
+    format: letter
+    difficulty: friendly
+    prompt:
+      en: "Who wrote these words on the last page of his unfinished Tenth Symphony, in 1910?"
+      tr: "1910’da, yarım kalan 10. Senfoni’sinin son sayfasına bu sözleri kim yazdı?"
+      de: "Wer schrieb 1910 diese Worte auf die letzte Seite seiner unvollendeten 10. Sinfonie?"
+    quote:
+      en: "“To live for you! To die for you!”"
+      tr: "“Senin için yaşamak! Senin için ölmek!”"
+      de: "„für dich leben! für dich sterben!“"
+    options:
+      - { en: "Anton Bruckner", tr: "Anton Bruckner", de: "Anton Bruckner" }
+      - { en: "Pyotr Ilyich Tchaikovsky", tr: "Pyotr İlyiç Çaykovski", de: "Pjotr Iljitsch Tschaikowsky" }
+      - { en: "Gustav Mahler", tr: "Gustav Mahler", de: "Gustav Mahler" }
+      - { en: "Franz Schubert", tr: "Franz Schubert", de: "Franz Schubert" }
+    answer: 2
+    fact:
+      en: "Under the last soaring phrase he wrote “Almschi!”, his name for his wife, Alma; he died the next year, aged 50."
+      tr: "Son yükselen cümlenin altına eşi Alma’ya taktığı adı yazdı: “Almschi!”; ertesi yıl, 50 yaşında öldü."
+      de: "Unter die letzte aufsteigende Phrase schrieb er „Almschi!“, seinen Kosenamen für seine Frau Alma; im Jahr darauf starb er mit 50."
+    links: [mahler-symphony-9, mahler-das-lied-von-der-erde]
+    source: "seruven: content/drafts/seruven/mahler.md (G7) · original: „für dich leben! für dich sterben!“ – Mahler, last page of the Tenth Symphony, 1910 (PD; lower case as quoted, check against the facsimile); EN/TR ours · app: content/composers.yaml (mahler: died)"
+
+  - id: letters-q11
+    format: letter
+    difficulty: medium
+    prompt:
+      en: "Who said this in 1829, according to the actor Eduard Devrient, while preparing a Bach performance in Berlin?"
+      tr: "Oyuncu Eduard Devrient’in anlattığına göre, 1829’da Berlin’de bir Bach seslendirmesi hazırlanırken bunu kim söyledi?"
+      de: "Wer sagte dies laut dem Schauspieler Eduard Devrient 1829, als in Berlin eine Bach-Aufführung vorbereitet wurde?"
+    quote:
+      en: "“To think that it should be an actor and a Jewish boy who give people back the greatest Christian music!”"
+      tr: "“İnsanlara en büyük Hristiyan müziğini geri getirenlerin bir oyuncuyla bir Yahudi oğlan olması gerekiyormuş!”"
+      de: "„… dass es ein Komödiant und ein Judenjunge sein müssen, die den Leuten die größte christliche Musik wiederbringen!“"
+    options:
+      - { en: "Robert Schumann", tr: "Robert Schumann", de: "Robert Schumann" }
+      - { en: "Felix Mendelssohn", tr: "Felix Mendelssohn", de: "Felix Mendelssohn Bartholdy" }
+      - { en: "Franz Liszt", tr: "Franz Liszt", de: "Franz Liszt" }
+      - { en: "Carl Maria von Weber", tr: "Carl Maria von Weber", de: "Carl Maria von Weber" }
+    answer: 1
+    fact:
+      en: "His grandfather was the Jewish philosopher Moses Mendelssohn; Felix himself had been baptised a Protestant as a child."
+      tr: "Dedesi Yahudi filozof Moses Mendelssohn’du; Felix ise çocukken Protestan olarak vaftiz edilmişti."
+      de: "Sein Großvater war der jüdische Philosoph Moses Mendelssohn; Felix selbst war als Kind protestantisch getauft worden."
+    links: [mendelssohn-octet, mendelssohn-violin-concerto]
+    source: "seruven: content/drafts/seruven/mendelssohn.md (B5, B6) · original: „… daß es ein Komödiant und ein Judenjunge sein müssen, die den Leuten die größte christliche Musik wiederbringen!“ – Mendelssohn as remembered by Eduard Devrient, Meine Erinnerungen an Felix Mendelssohn-Bartholdy (1869, PD; from OCR, to check); EN/TR ours"
+
+  - id: letters-q12
+    format: letter
+    difficulty: medium
+    prompt:
+      en: "Who wrote this from Paris in the night of 3 July 1778, to a priest who was a friend of the family?"
+      tr: "3 Temmuz 1778 gecesi Paris’ten, ailenin dostu bir rahibe bunu kim yazdı?"
+      de: "Wer schrieb dies in der Nacht des 3. Juli 1778 aus Paris an einen Priester, der mit der Familie befreundet war?"
+    quote:
+      en: "“My mother, my darling mother, is no more.”"
+      tr: "“Annem, sevgili annem artık yok!”"
+      de: "„meine Mutter, Meine liebe Mutter ist nicht mehr!“"
+    options:
+      - { en: "Wolfgang Amadeus Mozart", tr: "Wolfgang Amadeus Mozart", de: "Wolfgang Amadeus Mozart" }
+      - { en: "Joseph Haydn", tr: "Joseph Haydn", de: "Joseph Haydn" }
+      - { en: "Luigi Boccherini", tr: "Luigi Boccherini", de: "Luigi Boccherini" }
+      - { en: "Christoph Willibald Gluck", tr: "Christoph Willibald Gluck", de: "Christoph Willibald Gluck" }
+    answer: 0
+    fact:
+      en: "He asked the priest, Joseph Bullinger, to prepare his father gently for the news; to his father he had written only that she was very ill."
+      tr: "Rahip Joseph Bullinger’den babasını bu habere usulca hazırlamasını istedi; babasına yalnızca annesinin çok hasta olduğunu yazmıştı."
+      de: "Er bat den Priester Joseph Bullinger, den Vater behutsam auf die Nachricht vorzubereiten; dem Vater selbst hatte er nur geschrieben, sie sei sehr krank."
+    links: [mozart-flute-and-harp-concerto]
+    source: "seruven: content/drafts/seruven/mozart.md (D4–D6) · original: „meine Mutter, Meine liebe Mutter ist nicht mehr!“ – Mozart to Joseph Bullinger, Paris, 3 July 1778 (written after midnight; letter dated 3 July; BD 459, Digital Mozart Edition); EN: Lady Wallace (1865, PD); TR ours"
+
+  - id: letters-q13
+    format: letter
+    difficulty: friendly
+    prompt:
+      en: "Who wrote this from Prague in January 1787, delighted at the city’s craze for one of his operas?"
+      tr: "Ocak 1787’de Prag’dan, şehrin operalarından birine gösterdiği çılgın ilgiye sevinerek bunu kim yazdı?"
+      de: "Wer schrieb dies im Januar 1787 aus Prag, begeistert davon, wie die Stadt für eine seiner Opern schwärmte?"
+    quote:
+      en: "“Here they talk about nothing but – Figaro; nothing is played, blown, sung or whistled but – Figaro.”"
+      tr: "“Burada – Figaro’dan başka hiçbir şey konuşulmuyor; – Figaro’dan başka hiçbir şey çalınmıyor, üflenmiyor, söylenmiyor, ıslıkla çalınmıyor.”"
+      de: "„hier wird von nichts gesprochen als vom – figaro; nichts gespielt, geblasen, gesungen und gepfiffen als – figaro“"
+    options:
+      - { en: "Antonio Salieri", tr: "Antonio Salieri", de: "Antonio Salieri" }
+      - { en: "Joseph Haydn", tr: "Joseph Haydn", de: "Joseph Haydn" }
+      - { en: "Wolfgang Amadeus Mozart", tr: "Wolfgang Amadeus Mozart", de: "Wolfgang Amadeus Mozart" }
+      - { en: "Christoph Willibald Gluck", tr: "Christoph Willibald Gluck", de: "Christoph Willibald Gluck" }
+    answer: 2
+    fact:
+      en: "A few days later he gave a concert in Prague where his new Symphony in D, now called the “Prague”, was heard for the first time."
+      tr: "Birkaç gün sonra Prag’da bir konser verdi; bugün “Prag” diye anılan yeni Re majör senfonisi orada ilk kez duyuldu."
+      de: "Wenige Tage später gab er in Prag ein Konzert, in dem seine neue D-Dur-Sinfonie, heute „Prager“ genannt, zum ersten Mal erklang."
+    links: [mozart-symphony-38]
+    source: "seruven: content/drafts/seruven/mozart.md (F5, F6) · original: „hier wird von nichts gesprochen als vom – figaro; nichts gespielt, geblasen, gesungen und gepfiffen als – figaro“ – Mozart to Gottfried von Jacquin, Prague, 15 January 1787 (BD 1022, Digital Mozart Edition; addressee to confirm); EN/TR ours"
+
+  - id: letters-q14
+    format: letter
+    difficulty: medium
+    prompt:
+      en: "Who wrote this in March 1824 to a painter friend in Rome, seriously ill and sure his health would never be right again?"
+      tr: "Mart 1824’te, ağır hasta ve sağlığının bir daha hiç düzelmeyeceğinden emin, Roma’daki ressam dostuna bunu kim yazdı?"
+      de: "Wer schrieb dies im März 1824, schwer krank und überzeugt, nie wieder gesund zu werden, an einen befreundeten Maler in Rom?"
+    quote:
+      en: "“I feel myself to be the most unhappy, most wretched person in the world.”"
+      tr: "“Kendimi dünyanın en mutsuz, en sefil insanı gibi hissediyorum.”"
+      de: "„Ich fühle mich als den unglücklichsten, elendsten Menschen auf der Welt.“"
+    options:
+      - { en: "Ludwig van Beethoven", tr: "Ludwig van Beethoven", de: "Ludwig van Beethoven" }
+      - { en: "Robert Schumann", tr: "Robert Schumann", de: "Robert Schumann" }
+      - { en: "Frédéric Chopin", tr: "Frédéric Chopin", de: "Frédéric Chopin" }
+      - { en: "Franz Schubert", tr: "Franz Schubert", de: "Franz Schubert" }
+    answer: 3
+    fact:
+      en: "In the same letter he listed new work, among it two string quartets; one of them became “Death and the Maiden”."
+      tr: "Aynı mektupta yeni işlerini de sıraladı, aralarında iki yaylı dörtlü vardı; bunlardan biri “Ölüm ve Genç Kız” oldu."
+      de: "Im selben Brief zählte er neue Werke auf, darunter zwei Streichquartette; eines davon wurde „Der Tod und das Mädchen“."
+    links: [schubert-string-quartet-14]
+    source: "seruven: content/drafts/seruven/schubert.md (C5–C8) · original: „Ich fühle mich als den unglücklichsten, elendsten Menschen auf der Welt.“ – Schubert to Leopold Kupelwieser, 31 March 1824 (LiederNet; check against Deutsch, Dokumente); EN/TR ours"
+
+  - id: letters-q15
+    format: letter
+    difficulty: friendly
+    prompt:
+      en: "Who greeted the young Chopin’s Variations, Op. 2, with these words, in a review of 1831?"
+      tr: "1831’de yazdığı bir eleştiride genç Chopin’in Varyasyonlar’ını (Op. 2) bu sözlerle kim selamladı?"
+      de: "Wer begrüßte 1831 in einer Kritik die Variationen op. 2 des jungen Chopin mit diesen Worten?"
+    quote:
+      en: "“Hats off, gentlemen, a genius!”"
+      tr: "“Şapkalar çıkarılsın beyler, bir dâhi!”"
+      de: "„Hut ab, ihr Herren, ein Genie“"
+    options:
+      - { en: "Franz Liszt", tr: "Franz Liszt", de: "Franz Liszt" }
+      - { en: "Hector Berlioz", tr: "Hector Berlioz", de: "Hector Berlioz" }
+      - { en: "Felix Mendelssohn", tr: "Felix Mendelssohn", de: "Felix Mendelssohn Bartholdy" }
+      - { en: "Robert Schumann", tr: "Robert Schumann", de: "Robert Schumann" }
+    answer: 3
+    fact:
+      en: "The reviewer was 21, the same age as Chopin, and he put the words into the mouth of Eusebius, one of his imaginary characters."
+      tr: "Eleştirmen de Chopin gibi 21 yaşındaydı; sözleri, uydurduğu karakterlerden Eusebius’un ağzından söyletti."
+      de: "Der Kritiker war 21, so alt wie Chopin, und legte die Worte Eusebius in den Mund, einer seiner erfundenen Figuren."
+    links: [schumann-piano-concerto, chopin-piano-concerto-2]
+    source: "seruven: content/drafts/seruven/schumann.md (B2–B4, B7) · original: „Hut ab, ihr Herren, ein Genie“ – Schumann (as Eusebius), Allgemeine musikalische Zeitung, December 1831 (de.wikisource, PD); EN: usual rendering; TR ours"
+
+  - id: letters-q16
+    format: letter
+    difficulty: medium
+    prompt:
+      en: "Who wrote this in 1840, in an essay praising a long-forgotten symphony by Schubert?"
+      tr: "1840’ta, Schubert’in uzun süre unutulmuş bir senfonisini öven bir yazıda bunu kim yazdı?"
+      de: "Wer schrieb dies 1840 in einem Aufsatz, der eine lange vergessene Sinfonie Schuberts rühmte?"
+    quote:
+      en: "“On Beethoven’s grave I found – a steel pen, which I have kept as a treasure.”"
+      tr: "“Beethoven’ın mezarında buldum – bir çelik kalem ucu; onu bir hazine gibi saklıyorum.”"
+      de: "„… ich fand auf Beethovens Grab – eine Stahlfeder, die ich mir teuer aufbewahrt.“"
+    options:
+      - { en: "Felix Mendelssohn", tr: "Felix Mendelssohn", de: "Felix Mendelssohn Bartholdy" }
+      - { en: "Robert Schumann", tr: "Robert Schumann", de: "Robert Schumann" }
+      - { en: "Franz Liszt", tr: "Franz Liszt", de: "Franz Liszt" }
+      - { en: "Richard Wagner", tr: "Richard Wagner", de: "Richard Wagner" }
+    answer: 1
+    fact:
+      en: "In Vienna he had found the score of Schubert’s great C major Symphony at the home of Schubert’s brother Ferdinand."
+      tr: "Viyana’da, Schubert’in kardeşi Ferdinand’ın evinde, Schubert’in büyük Do majör Senfonisi’nin partisyonunu bulmuştu."
+      de: "In Wien hatte er bei Schuberts Bruder Ferdinand die Partitur der großen C-Dur-Sinfonie Schuberts entdeckt."
+    links: [schubert-symphony-9]
+    source: "seruven: content/drafts/seruven/schumann.md (D2–D7) · original: „ich fand auf Beethoven’s Grab — eine Stahlfeder, die ich mir theuer aufbewahrt.“ – Schumann, „Die C Dur-Symphonie von Franz Schubert“, Neue Zeitschrift für Musik, 1840 (de.wikisource, PD); EN/TR ours"
+
+  - id: letters-q17
+    format: letter
+    difficulty: medium
+    prompt:
+      en: "Who described the opening fanfare of his new symphony like this, in a letter from Florence in 1878?"
+      tr: "1878’de Floransa’dan yazdığı bir mektupta yeni senfonisinin açılış fanfarını böyle kim anlattı?"
+      de: "Wer beschrieb 1878 in einem Brief aus Florenz die Eröffnungsfanfare seiner neuen Sinfonie so?"
+    quote:
+      en: "“This is Fate, that inevitable force which checks our aspirations towards happiness ere they reach the goal …”"
+      tr: "“Bu kaderdir; mutluluğa doğru atılımımızın hedefine ulaşmasını engelleyen o uğursuz güç…”"
+      de: "„Das ist das Fatum, jene verhängnisvolle Macht, die verhindert, dass der Drang nach Glück sein Ziel erreicht …“"
+    options:
+      - { en: "Johannes Brahms", tr: "Johannes Brahms", de: "Johannes Brahms" }
+      - { en: "Antonín Dvořák", tr: "Antonín Dvořák", de: "Antonín Dvořák" }
+      - { en: "Pyotr Ilyich Tchaikovsky", tr: "Pyotr İlyiç Çaykovski", de: "Pjotr Iljitsch Tschaikowsky" }
+      - { en: "Anton Bruckner", tr: "Anton Bruckner", de: "Anton Bruckner" }
+    answer: 2
+    fact:
+      en: "He was answering his patron, Nadezhda von Meck; the printed score of the Fourth Symphony is dedicated simply “to my best friend”."
+      tr: "Hamisi Nadejda von Meck’in sorusunu yanıtlıyordu; 4. Senfoni’nin basılı partisyonunda yalnızca “en iyi dostuma” diye bir ithaf var."
+      de: "Er antwortete seiner Gönnerin Nadeschda von Meck; die gedruckte Partitur der 4. Sinfonie trägt nur die Widmung „meinem besten Freund“."
+    links: [tchaikovsky-symphony-4]
+    source: "seruven: content/drafts/seruven/tchaikovsky.md (E2–E7) · original: «Это фатум, это та роковая сила, которая мешает порыву к счастью дойти до цели…» – Tchaikovsky to Nadezhda von Meck, Florence, 1 March 1878 (Russian as quoted on ru.wikipedia, to check); EN: Rosa Newmarch (1906, PD); TR/DE ours"
+
+  - id: letters-q18
+    format: letter
+    difficulty: medium
+    prompt:
+      en: "Who wrote this to his publisher about his new symphony in October 1893, about a week before his death?"
+      tr: "Ekim 1893’te, ölümünden yaklaşık bir hafta önce, yeni senfonisi hakkında yayıncısına bunu kim yazdı?"
+      de: "Wer schrieb dies im Oktober 1893, etwa eine Woche vor seinem Tod, seinem Verleger über seine neue Sinfonie?"
+    quote:
+      en: "“As far as I am concerned, I am prouder of it than of any of my previous works.”"
+      tr: "“Bana gelince, onunla diğer bütün eserlerimden daha çok gurur duyuyorum.”"
+      de: "„Was mich selbst betrifft, so bin ich auf sie stolzer als auf irgendein anderes meiner Werke.“"
+    options:
+      - { en: "Pyotr Ilyich Tchaikovsky", tr: "Pyotr İlyiç Çaykovski", de: "Pjotr Iljitsch Tschaikowsky" }
+      - { en: "Johannes Brahms", tr: "Johannes Brahms", de: "Johannes Brahms" }
+      - { en: "Antonín Dvořák", tr: "Antonín Dvořák", de: "Antonín Dvořák" }
+      - { en: "Anton Bruckner", tr: "Anton Bruckner", de: "Anton Bruckner" }
+    answer: 0
+    fact:
+      en: "The premiere, which he had conducted, met with respect rather than enthusiasm: many were puzzled by a symphony that ends by fading into silence."
+      tr: "Kendi yönettiği ilk seslendirme coşkudan çok saygıyla karşılandı: Birçok dinleyici sessizliğe doğru sönerek biten bir senfoniye şaşırdı."
+      de: "Die Uraufführung, die er selbst dirigiert hatte, fand eher Respekt als Begeisterung: Viele rätselten über eine Sinfonie, die im Schweigen verklingt."
+    links: [tchaikovsky-symphony-6]
+    source: "seruven: content/drafts/seruven/tchaikovsky.md (G3, G4) · original: «Что касается меня самого, то я ею горжусь более, чем каким-либо другим моим сочинением.» – Tchaikovsky to Pyotr Jurgenson, 30 (18 Old Style) October 1893 (Russian as quoted on ru.wikipedia, to check); EN: Rosa Newmarch (1906, PD); TR/DE ours · app: content/composers.yaml (tchaikovsky: bio)"
+
+  - id: letters-q19
+    format: letter
+    difficulty: friendly
+    prompt:
+      en: "Which composer, living in exile, wrote this to Liszt from Paris in April 1850?"
+      tr: "Sürgündeki hangi besteci Nisan 1850’de Paris’ten Liszt’e bunu yazdı?"
+      de: "Welcher Komponist schrieb dies im April 1850 aus dem Exil in Paris an Liszt?"
+    quote:
+      en: "“Perform my Lohengrin!”"
+      tr: "“Lohengrin’imi sahneye koy!”"
+      de: "„Führe meinen Lohengrin auf!“"
+    options:
+      - { en: "Hector Berlioz", tr: "Hector Berlioz", de: "Hector Berlioz" }
+      - { en: "Richard Wagner", tr: "Richard Wagner", de: "Richard Wagner" }
+      - { en: "Robert Schumann", tr: "Robert Schumann", de: "Robert Schumann" }
+      - { en: "Giuseppe Verdi", tr: "Giuseppe Verdi", de: "Giuseppe Verdi" }
+    answer: 1
+    fact:
+      en: "He could not attend: after the failed Dresden uprising of 1849 he had fled with a warrant out for his arrest."
+      tr: "Kendisi gelemezdi: 1849’daki başarısız Dresden ayaklanmasından sonra hakkında tutuklama kararıyla kaçmıştı."
+      de: "Er selbst konnte nicht dabei sein: Nach dem gescheiterten Dresdner Aufstand von 1849 war er geflohen, und gegen ihn lag ein Haftbefehl vor."
+    links: [wagner-tristan-prelude-and-liebestod, liszt-les-preludes]
+    source: "seruven: content/drafts/seruven/liszt.md (B6) · original: „Führe meinen Lohengrin auf!“ – Wagner to Liszt, Paris, 21 April 1850 (Briefwechsel zwischen Wagner und Liszt, 1887, from OCR, to check); EN: Francis Hueffer (1888, PD); TR ours · app: content/composers.yaml (wagner: bio)"
+
+  - id: letters-q20
+    format: letter
+    difficulty: medium
+    prompt:
+      en: "Who wrote this to the publisher Fritz Simrock in December 1877, recommending a Czech composer?"
+      tr: "Aralık 1877’de yayıncı Fritz Simrock’a, bir Çek besteciyi önererek bunu kim yazdı?"
+      de: "Wer schrieb dies im Dezember 1877 an den Verleger Fritz Simrock und empfahl ihm einen tschechischen Komponisten?"
+    quote:
+      en: "“In any case he is a very talented man. Poor, besides! And I ask you to bear that in mind!”"
+      tr: "“Her hâlükârda çok yetenekli biri. Üstelik yoksul! Bunu göz önünde bulundurmanızı rica ederim!”"
+      de: "„Jedenfalls ist er ein sehr talentvoller Mensch. Nebenbei arm! Und bitte ich das zu bedenken!“"
+    options:
+      - { en: "Franz Liszt", tr: "Franz Liszt", de: "Franz Liszt" }
+      - { en: "Bedřich Smetana", tr: "Bedřich Smetana", de: "Bedřich Smetana" }
+      - { en: "Johannes Brahms", tr: "Johannes Brahms", de: "Johannes Brahms" }
+      - { en: "Richard Wagner", tr: "Richard Wagner", de: "Richard Wagner" }
+    answer: 2
+    fact:
+      en: "Simrock then asked Dvořák for music in a national spirit, and his Slavonic Dances (1878) made his name across Europe."
+      tr: "Simrock bunun üzerine Dvořák’tan ulusal ruhta bir müzik istedi; Slav Dansları (1878) onun adını bütün Avrupa’ya duyurdu."
+      de: "Simrock bat Dvořák daraufhin um Musik in nationalem Geist, und seine Slawischen Tänze (1878) machten ihn in ganz Europa bekannt."
+    links: [dvorak-serenade-for-strings, brahms-symphony-2]
+    source: "seruven: content/drafts/seruven/dvorak.md (A4–A7) · original: „Jedenfalls ist er ein sehr talentvoller Mensch. Nebenbei arm! Und bitte ich das zu bedenken!“ – Brahms to Fritz Simrock, December 1877 (Johannes Brahms Briefwechsel X, ed. Kalbeck, 1917, p. 61, from OCR, to check); EN/TR ours · app: content/composers.yaml (dvorak: bio)"
+
+  - id: letters-q21
+    format: letter
+    difficulty: medium
+    prompt:
+      en: "Who said this to the young Grieg in Rome in 1870, after playing through his new piano concerto at sight?"
+      tr: "1870’te Roma’da, genç Grieg’in yeni piyano konçertosunu ilk görüşte çaldıktan sonra ona bunu kim söyledi?"
+      de: "Wer sagte dies 1870 in Rom zum jungen Grieg, nachdem er dessen neues Klavierkonzert vom Blatt gespielt hatte?"
+    quote:
+      en: "“Keep steadily on; I tell you, you have the capability, and – do not let them intimidate you!”"
+      tr: "“Böyle devam edin; size söylüyorum, sizde bu cevher var. Ve sakın gözünüzü korkutmalarına izin vermeyin!”"
+      de: "„Fahren Sie fort, ich sage Ihnen, Sie haben das Zeug dazu, und – lassen Sie sich nicht abschrecken!“"
+    options:
+      - { en: "Robert Schumann", tr: "Robert Schumann", de: "Robert Schumann" }
+      - { en: "Richard Wagner", tr: "Richard Wagner", de: "Richard Wagner" }
+      - { en: "Johannes Brahms", tr: "Johannes Brahms", de: "Johannes Brahms" }
+      - { en: "Franz Liszt", tr: "Franz Liszt", de: "Franz Liszt" }
+    answer: 3
+    fact:
+      en: "Near the end of the finale he got up, strode across the hall singing the theme and cried: “G, G, not G sharp! Splendid!”"
+      tr: "Finalin sonuna doğru ayağa kalktı, temayı yüksek sesle söyleyerek salonu boydan boya geçti ve haykırdı: “Sol, Sol, Sol diyez değil! Harika!”"
+      de: "Gegen Ende des Finales stand er auf, schritt durch den Saal, sang das Thema laut mit und rief, G und nicht Gis, großartig!"
+    links: [grieg-piano-concerto]
+    source: "seruven: content/drafts/seruven/grieg.md (B2–B7) · original: „Fahren Sie fort, ich sage Ihnen, Sie haben das Zeug dazu, und – lassen Sie sich nicht abschrecken!“ – Liszt to Grieg, Rome, 1870, as Grieg reported it in his letter to his parents of 9 April 1870 (German and English as printed in H. T. Finck, Edvard Grieg, 1909, p. 57, PD); TR ours"

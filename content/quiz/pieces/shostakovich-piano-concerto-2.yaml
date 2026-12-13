@@ -1,0 +1,96 @@
+piece: shostakovich-piano-concerto-2
+questions:
+  - id: shostakovich-piano-concerto-2-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Shostakovich wrote his Piano Concerto No. 2 for a young pianist at the Moscow Conservatory. Who?"
+      tr: "Şostakoviç 2. Piyano Konçertosu’nu Moskova Konservatuvarı’nda okuyan genç bir piyanist için yazdı. Kimin için?"
+      de: "Schostakowitsch schrieb sein Klavierkonzert Nr. 2 für einen jungen Pianisten am Moskauer Konservatorium. Für wen?"
+    options:
+      - { en: His son Maxim, tr: Oğlu Maxim, de: Seinen Sohn Maxim }
+      - { en: Sviatoslav Richter, tr: Svyatoslav Rihter, de: Swjatoslaw Richter }
+      - { en: Emil Gilels, tr: Emil Gilels, de: Emil Gilels }
+      - { en: Vladimir Ashkenazy, tr: Vladimir Aşkenazi, de: Wladimir Aschkenasi }
+    answer: 0
+    fact:
+      en: "Maxim gave the first performance on 10 May 1957, his nineteenth birthday, at his graduation concert."
+      tr: "Maxim ilk seslendirmeyi 10 Mayıs 1957’de, on dokuzuncu doğum gününde, mezuniyet konserinde yaptı."
+      de: "Maxim spielte die Uraufführung am 10. Mai 1957, seinem 19. Geburtstag, bei seinem Abschlusskonzert."
+    links: [shostakovich-piano-concerto-2]
+    source: "app: content/en/pieces/shostakovich-piano-concerto-2.md (The big picture); content/research/shostakovich-piano-concerto-2.md"
+  - id: shostakovich-piano-concerto-2-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The concerto’s first movement became an animated tale in Disney’s “Fantasia 2000”. Which one?"
+      tr: "Konçertonun birinci bölümü Disney’in “Fantasia 2000” filminde bir çizgi masala dönüştü. Hangisine?"
+      de: "Der erste Satz des Konzerts wurde in Disneys „Fantasia 2000“ zu einem Zeichentrickmärchen. Zu welchem?"
+    options:
+      - { en: The Steadfast Tin Soldier, tr: Kararlı Kurşun Asker, de: Der standhafte Zinnsoldat }
+      - { en: The Ugly Duckling, tr: Çirkin Ördek Yavrusu, de: Das hässliche Entlein }
+      - { en: The Little Match Girl, tr: Kibritçi Kız, de: Das Mädchen mit den Schwefelhölzern }
+      - { en: The Snow Queen, tr: Karlar Kraliçesi, de: Die Schneekönigin }
+    answer: 0
+    fact:
+      en: "Shostakovich himself was dismissive of the concerto, but it became one of his most popular pieces."
+      tr: "Şostakoviç konçertoyu pek önemsemedi, ama eser onun en sevilen parçalarından biri oldu."
+      de: "Schostakowitsch selbst hielt wenig von dem Konzert, doch es wurde eines seiner beliebtesten Werke."
+    links: [shostakovich-piano-concerto-2]
+    source: "app: content/en/pieces/shostakovich-piano-concerto-2.md (The big picture); content/research/shostakovich-piano-concerto-2.md"
+  - id: shostakovich-piano-concerto-2-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The finale contains a joke for a graduating piano student. What is it?"
+      tr: "Finalde, mezun olan bir piyano öğrencisine yönelik bir şaka var. Nedir?"
+      de: "Das Finale enthält einen Scherz für einen Klavierstudenten kurz vor dem Abschluss. Welchen?"
+    options:
+      - { en: The piano rattles off scale exercises, tr: Piyano gam alıştırmaları çalıyor, de: Das Klavier spult Tonleiterübungen ab }
+      - { en: The orchestra stops for a wrong note, tr: Orkestra yanlış bir notada duruyor, de: Das Orchester stoppt beim falschen Ton }
+      - { en: The pianist plays with one hand, tr: Piyanist tek elle çalıyor, de: Der Pianist spielt einhändig }
+      - { en: A metronome ticks along, tr: Bir metronom tıkırdıyor, de: Ein Metronom tickt mit }
+    answer: 0
+    fact:
+      en: "The finale’s second tune runs in a lopsided seven-beat metre."
+      tr: "Finalin ikinci ezgisi topal, yedi vuruşlu bir ölçüde ilerliyor."
+      de: "Die zweite Melodie des Finales läuft in einem hinkenden Siebenertakt."
+    links: [shostakovich-piano-concerto-2]
+    source: "app: content/en/pieces/shostakovich-piano-concerto-2.md (III. Summary, Threads); content/research/shostakovich-piano-concerto-2.md (Hanon exercises)"
+  - id: shostakovich-piano-concerto-2-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The orchestra of Shostakovich’s Piano Concerto No. 2 leaves out some instruments. Which?"
+      tr: "Şostakoviç’in 2. Piyano Konçertosu’nun orkestrasında bazı çalgılar yok. Hangileri?"
+      de: "Im Orchester von Schostakowitschs Klavierkonzert Nr. 2 fehlen einige Instrumente. Welche?"
+    options:
+      - { en: Horns, tr: Kornolar, de: Hörner }
+      - { en: Trumpets and trombones, tr: Trompetler ve trombonlar, de: Trompeten und Posaunen }
+      - { en: Timpani, tr: Timpaniler, de: Pauken }
+      - { en: Clarinets and bassoons, tr: Klarnetler ve fagotlar, de: Klarinetten und Fagotte }
+    answer: 1
+    fact:
+      en: "The first movement begins with a bassoon, and the piano’s first tune is simple enough for a beginner, both hands an octave apart."
+      tr: "Birinci bölüm bir fagotla başlıyor; piyanonun ilk ezgisi bir başlangıç öğrencisinin çalabileceği kadar basit, iki el bir oktav arayla."
+      de: "Der erste Satz beginnt mit einem Fagott, und die erste Melodie des Klaviers ist anfängertauglich: beide Hände im Oktavabstand."
+    links: [shostakovich-piano-concerto-2]
+    source: "app: content/en/pieces/shostakovich-piano-concerto-2.md (The big picture, I); content/research/shostakovich-piano-concerto-2.md"
+  - id: shostakovich-piano-concerto-2-q5
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Shostakovich thought highly of his Piano Concerto No. 2."
+      tr: "Efsane mi, gerçek mi? Şostakoviç 2. Piyano Konçertosu’nu çok değerli bulurdu."
+      de: "Mythos oder Wahrheit? Schostakowitsch hielt viel von seinem Klavierkonzert Nr. 2."
+    answer: myth
+    verdict:
+      en: "Myth. A week after finishing it, he wrote that it had “no redeeming artistic merits”."
+      tr: "Efsane. Bitirdikten bir hafta sonra eserin “hiçbir sanatsal değeri olmadığını” yazdı."
+      de: "Mythos. Eine Woche nach der Vollendung schrieb er, das Konzert habe keinerlei künstlerische Vorzüge."
+    fact:
+      en: "Writers have suggested that, after years of official criticism, he was getting his own disparagement in first."
+      tr: "Bazı yazarlara göre, yıllarca resmî eleştiriye maruz kalmış olan Şostakoviç, kötülemeyi önce kendisi yapıyordu."
+      de: "Manche vermuten, dass er nach Jahren offizieller Kritik der Herabsetzung durch andere lieber selbst zuvorkam."
+    links: [shostakovich-piano-concerto-2]
+    source: "app: content/en/pieces/shostakovich-piano-concerto-2.md (The big picture); content/research/shostakovich-piano-concerto-2.md (letter to Denisov)"

@@ -1,0 +1,100 @@
+piece: rachmaninoff-symphonic-dances
+questions:
+  - id: rachmaninoff-symphonic-dances-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the first of the Symphonic Dances, an instrument rare in a symphony orchestra sings a long, nostalgic melody. Which?"
+      tr: "Senfonik Danslar’ın ilkinde, senfoni orkestrasında pek bulunmayan bir çalgı uzun, nostaljik bir melodi söylüyor. Hangisi?"
+      de: "Im ersten der Sinfonischen Tänze singt ein im Sinfonieorchester seltenes Instrument eine lange, wehmütige Melodie. Welches?"
+    options:
+      - { en: Alto saxophone, tr: Alto saksafon, de: Altsaxophon }
+      - { en: Bass clarinet, tr: Bas klarnet, de: Bassklarinette }
+      - { en: Flugelhorn, tr: Flügelhorn, de: Flügelhorn }
+      - { en: Harmonica, tr: Mızıka, de: Mundharmonika }
+    answer: 0
+    fact:
+      en: "Rachmaninoff writes the melody without any strings, over woodwinds alone, so that its reedy, vocal sound stands out."
+      tr: "Rahmaninov melodiyi hiç yaylı kullanmadan, yalnızca tahta üflemeliler üzerine yazıyor; böylece kamışlı, insan sesine yakın tınısı öne çıkıyor."
+      de: "Rachmaninow setzt die Melodie ganz ohne Streicher, nur über Holzbläser, damit ihr rohrblattiger, stimmhafter Klang hervortritt."
+    links: [rachmaninoff-symphonic-dances]
+    source: "app: content/en/pieces/rachmaninoff-symphonic-dances.md (I. Non allegro)"
+
+  - id: rachmaninoff-symphonic-dances-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Rachmaninoff first gave the three Symphonic Dances titles, later dropped. What were they?"
+      tr: "Rahmaninov üç Senfonik Dans’a önce sonradan kaldırdığı başlıklar vermişti. Neydi bunlar?"
+      de: "Rachmaninow gab den drei Sinfonischen Tänzen zunächst Titel, die er später strich. Wie lauteten sie?"
+    options:
+      - { en: "Noon, Twilight, Midnight", tr: "Öğle, Alacakaranlık, Gece yarısı", de: "Mittag, Dämmerung, Mitternacht" }
+      - { en: "Dawn, Noon, Dusk", tr: "Şafak, Öğle, Akşam", de: "Morgen, Mittag, Abend" }
+      - { en: "Spring, Summer, Autumn", tr: "İlkbahar, Yaz, Sonbahar", de: "Frühling, Sommer, Herbst" }
+      - { en: "Youth, Love, Farewell", tr: "Gençlik, Aşk, Veda", de: "Jugend, Liebe, Abschied" }
+    answer: 0
+    fact:
+      en: "His first title for the whole work was Fantastic Dances; the idea of a day, or a life, moving towards night stays in the music."
+      tr: "Esere ilk verdiği ad Fantastik Danslar’dı; gece yarısına doğru ilerleyen bir gün, ya da bir hayat fikri müzikte kalıyor."
+      de: "Zuerst hieß das ganze Werk Fantastische Tänze; die Vorstellung eines Tages, oder eines Lebens, auf dem Weg in die Nacht bleibt in der Musik."
+    links: [rachmaninoff-symphonic-dances]
+    source: "app: content/en/pieces/rachmaninoff-symphonic-dances.md (The big picture)"
+
+  - id: rachmaninoff-symphonic-dances-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Rachmaninoff wrote his Symphonic Dances in Russia, before he left the country in 1917."
+      tr: "Efsane mi, gerçek mi? Rahmaninov Senfonik Danslar’ı, 1917’de ülkeden ayrılmadan önce Rusya’da yazdı."
+      de: "Mythos oder Wahrheit? Rachmaninow schrieb seine Sinfonischen Tänze in Russland, bevor er das Land 1917 verließ."
+    answer: myth
+    verdict:
+      en: "Myth. He wrote them in 1940 on Long Island, the only major work he wrote entirely in the United States."
+      tr: "Efsane. Onları 1940’ta Long Island’da yazdı; tamamını Amerika’da yazdığı tek büyük eser bu."
+      de: "Mythos. Er schrieb sie 1940 auf Long Island; es ist das einzige große Werk, das er ganz in den USA schrieb."
+    fact:
+      en: "It was his last major work; on the last page of the score he wrote “I thank Thee, Lord”."
+      tr: "Bu, son büyük eseriydi; partisyonun son sayfasına “Sana şükürler olsun, Tanrım” yazdı."
+      de: "Es war sein letztes großes Werk; auf die letzte Seite der Partitur schrieb er „Ich danke dir, Herr“."
+    links: [rachmaninoff-symphonic-dances]
+    source: "app: content/en/pieces/rachmaninoff-symphonic-dances.md (The big picture)"
+
+  - id: rachmaninoff-symphonic-dances-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Which medieval chant of the Day of Judgement haunts the last of the Symphonic Dances, as it does so much of Rachmaninoff’s music?"
+      tr: "Rahmaninov’un pek çok eserinde olduğu gibi son Senfonik Dans’ın da peşini bırakmayan, Kıyamet Günü’nün ortaçağ ilahisi hangisi?"
+      de: "Welcher mittelalterliche Gesang vom Jüngsten Gericht durchzieht den letzten der Sinfonischen Tänze, wie so viel Musik Rachmaninows?"
+    options:
+      - { en: Dies irae, tr: Dies irae, de: Dies irae }
+      - { en: Te Deum, tr: Te Deum, de: Te Deum }
+      - { en: Ave Maria, tr: Ave Maria, de: Ave Maria }
+      - { en: Veni Creator Spiritus, tr: Veni Creator Spiritus, de: Veni Creator Spiritus }
+    answer: 0
+    fact:
+      en: "It meets a chant of resurrection from his own All-Night Vigil of 1915, over which he wrote “Alliluya”."
+      tr: "Burada 1915 tarihli kendi Bütün Gece Duası’ndan bir dirilme ilahisiyle karşılaşıyor; Rahmaninov onun üstüne “Alliluya” yazdı."
+      de: "Hier trifft er auf einen Auferstehungsgesang aus Rachmaninows eigener Ganznächtlicher Vigil von 1915, über den er „Alliluja“ schrieb."
+    links: [rachmaninoff-symphonic-dances]
+    source: "app: content/en/pieces/rachmaninoff-symphonic-dances.md (III. Lento assai – Allegro vivace)"
+
+  - id: rachmaninoff-symphonic-dances-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Rachmaninoff played the Symphonic Dances to a choreographer who wanted to make a ballet of them, a plan ended by his death in 1942. Who?"
+      tr: "Rahmaninov Senfonik Danslar’ı, onlardan bir bale yapmak isteyen bir koreografa çaldı; 1942’deki ölümü tasarıyı bitirdi. Kim?"
+      de: "Rachmaninow spielte die Sinfonischen Tänze einem Choreografen vor, der ein Ballett daraus machen wollte; dessen Tod 1942 beendete den Plan. Wer?"
+    options:
+      - { en: Michel Fokine, tr: Mihail Fokin, de: Michel Fokine }
+      - { en: George Balanchine, tr: George Balanchine, de: George Balanchine }
+      - { en: Vaslav Nijinsky, tr: Vaslav Nijinski, de: Vaslav Nijinsky }
+      - { en: Léonide Massine, tr: Léonide Massine, de: Léonide Massine }
+    answer: 0
+    fact:
+      en: "The first dance ends by recalling, now calm and in the major, the theme of his First Symphony, whose premiere had failed in 1897."
+      tr: "İlk dans, 1897’de prömiyeri başarısız olan 1. Senfoni’nin temasını bu kez sakin ve majör tonda anarak bitiyor."
+      de: "Der erste Tanz endet mit dem Thema seiner 1. Sinfonie, deren Uraufführung 1897 durchgefallen war, nun ruhig und in Dur."
+    links: [rachmaninoff-symphonic-dances]
+    source: "app: content/en/pieces/rachmaninoff-symphonic-dances.md (The big picture; I. Non allegro)"

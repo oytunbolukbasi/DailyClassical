@@ -1,0 +1,159 @@
+# Generated from content/drafts/seruven/salieri.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: salieri
+moments:
+- id: salieri-b
+  letter: B
+  free: false
+  year: 1783
+  title:
+    en: Gluck’s name, Salieri’s music
+    tr: Gluck’ün adı, Salieri’nin müziği
+    de: Glucks Name, Salieris Musik
+  place:
+    en: Vienna · 1783
+    tr: Viyana · 1783
+    de: Wien · 1783
+  hook_image: salieri-B
+  cards:
+  - kind: hook
+    text:
+      en: An old composer, weakened by a stroke, hands a Paris commission to his pupil. Paris will be told the opera is his.
+      tr: Felç geçirip güçten düşmüş yaşlı bir besteci, Paris’ten aldığı bir siparişi öğrencisine devrediyor. Paris’e operanın onun olduğu söylenecek.
+      de: Ein alter Komponist, von einem Schlaganfall geschwächt, überlässt einen Pariser Auftrag seinem Schüler. Paris wird man sagen, die Oper sei von ihm.
+    status: D
+  - kind: text
+    text:
+      en: 'Christoph Willibald Gluck had changed French opera in the 1770s, then left Paris in 1779 after a failure. The Opéra wanted one more tragedy from him: *Les Danaïdes*, a French version of a libretto by his old partner Calzabigi.'
+      tr: 'Christoph Willibald Gluck 1770’lerde Fransız operasını değiştirmiş, 1779’da bir başarısızlığın ardından Paris’ten ayrılmıştı. Opera ondan bir trajedi daha istiyordu: Eski ortağı Calzabigi’nin bir librettosunun Fransızca uyarlaması olan *Les Danaïdes*.'
+      de: 'Christoph Willibald Gluck hatte in den 1770er-Jahren die französische Oper verändert und Paris 1779 nach einem Misserfolg verlassen. Die Oper wollte noch eine Tragödie von ihm: *Les Danaïdes*, eine französische Fassung eines Librettos seines alten Partners Calzabigi.'
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Joseph_Siffred_Duplessis_-_Christoph_Willibald_Gluck_-_Google_Art_Project.jpg
+      credit: Duplessis’s portrait of Gluck
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: The story was bloody even by the Opéra’s standards. King Danaus orders his fifty daughters to kill their husbands on their wedding night. Only Hypermnestra spares hers; the other forty-nine end the opera tormented in the underworld.
+      tr: Hikâye, Opera’nın ölçülerine göre bile kanlıydı. Kral Danaos elli kızına düğün gecesi kocalarını öldürmelerini emreder. Yalnızca Hypermnestra kocasını bağışlar; diğer kırk dokuzu operanın sonunda yeraltı dünyasında işkence görür.
+      de: Die Geschichte war selbst für die Pariser Oper blutig. König Danaos befiehlt seinen fünfzig Töchtern, ihre Ehemänner in der Hochzeitsnacht zu töten. Nur Hypermnestra verschont ihren Mann; die übrigen neunundvierzig enden in der Unterwelt, gepeinigt.
+    status: D
+  - kind: text
+    text:
+      en: Gluck gave the work to his pupil, Antonio Salieri, then thirty-two. Emperor Joseph II assured his ambassador in Paris that Salieri wrote “almost under Gluck’s dictation”. The ambassador told the Opéra that Gluck had written the first two acts, Salieri the third. There were five.
+      tr: Gluck eseri, o sırada otuz iki yaşındaki öğrencisi Antonio Salieri’ye verdi. İmparator II. Joseph, Paris elçisine Salieri’nin “neredeyse Gluck’un dikte ettirmesiyle” yazdığına dair güvence verdi. Elçi de Opera yönetimine ilk iki perdeyi Gluck’un, üçüncüsünü Salieri’nin yazdığını söyledi. Opera beş perdeydi.
+      de: Gluck übergab das Werk seinem Schüler Antonio Salieri, damals zweiunddreißig. Kaiser Joseph II. versicherte seinem Gesandten in Paris, Salieri schreibe „fast unter Glucks Diktat“. Der Gesandte erklärte der Oper, Gluck habe die ersten beiden Akte geschrieben, Salieri den dritten. Es waren fünf.
+    status: D
+  - kind: text
+    text:
+      en: "*Les Danaïdes* opened at the Opéra on 26 April 1784, dedicated to Queen Marie Antoinette, and succeeded. Then Gluck told the press the music was entirely Salieri’s, and the pupil thanked his teacher in the *Journal de Paris*."
+      tr: "*Les Danaïdes* 26 Nisan 1784’te Kraliçe Marie Antoinette’e ithaf edilerek Opera’da sahnelendi ve başarı kazandı. Ardından Gluck basına müziğin tamamen Salieri’ye ait olduğunu söyledi; öğrenci de *Journal de Paris*’te hocasına teşekkür etti."
+      de: "*Les Danaïdes* kam am 26. April 1784 an der Oper heraus, Königin Marie Antoinette gewidmet, und hatte Erfolg. Dann erklärte Gluck der Presse, die Musik sei ganz von Salieri, und der Schüler dankte seinem Lehrer im *Journal de Paris*."
+    status: D
+  - kind: text
+    text:
+      en: 'The opera stayed in the Paris repertoire for more than forty years, with over 120 performances. Salieri wrote two more works for the Opéra: *Les Horaces* in 1786 and *Tarare*, with a libretto by Beaumarchais, in 1787.'
+      tr: 'Opera kırk yılı aşkın süre Paris repertuvarında kaldı ve 120’den fazla kez sahnelendi. Salieri Opera için iki eser daha yazdı: 1786’da *Les Horaces*, 1787’de de librettosu Beaumarchais’nin olan *Tarare*.'
+      de: 'Die Oper blieb mehr als vierzig Jahre im Pariser Repertoire und wurde über 120-mal gespielt. Salieri schrieb noch zwei Werke für die Oper: 1786 *Les Horaces* und 1787 *Tarare* nach einem Libretto von Beaumarchais.'
+    status: D
+  - kind: text
+    text:
+      en: In 1821 a seventeen-year-old medical student from the provinces saw it at the Opéra and hardly slept that night. Hector Berlioz later wrote that he had been about to become one more mediocre doctor, until that evening.
+      tr: 1821’de taşradan gelmiş on yedi yaşında bir tıp öğrencisi eseri Opera’da izledi ve o gece neredeyse hiç uyumadı. Hector Berlioz, o akşama kadar sıradan bir doktor olmaya doğru gittiğini sonradan yazacaktı.
+      de: 1821 sah ein siebzehnjähriger Medizinstudent aus der Provinz das Werk an der Oper und schlief in der Nacht danach kaum. Hector Berlioz schrieb später, er sei auf dem Weg gewesen, ein mittelmäßiger Arzt mehr zu werden, bis zu jenem Abend.
+    status: D
+  - kind: quote
+    text:
+      en: "“The next day I sang Danaus’s air ‘Jouissez du destin propice’ while sawing the skull of my subject.”"
+      tr: "“Ertesi gün kadavramın kafatasını testereyle keserken Danaos’un ‘Jouissez du destin propice’ aryasını söylüyordum.”"
+      de: "„Am nächsten Tag sang ich die Arie des Danaos ‚Jouissez du destin propice‘, während ich den Schädel meiner Leiche aufsägte.“"
+    original: "«la leçon d’anatomie du lendemain se ressentit de mon insomnie. Je chantais l’air de Danaüs: “Jouissez du destin propice,” en sciant le crâne de mon *sujet*»"
+    attribution:
+      en: Hector Berlioz, *Memoirs*
+      tr: Hector Berlioz, *Anılar*
+      de: Hector Berlioz, *Memoiren*
+    status: D
+  - kind: listen
+    piece: salieri-requiem
+    text:
+      en: 'Twenty years after Paris, Salieri wrote music of a very different kind: a small Requiem for his own funeral.'
+      tr: 'Paris’ten yirmi yıl sonra Salieri bambaşka bir müzik yazdı: Kendi cenazesi için küçük bir Requiem.'
+      de: 'Zwanzig Jahre nach Paris schrieb Salieri Musik ganz anderer Art: ein kleines Requiem für seine eigene Totenfeier.'
+    status: D
+  - kind: sources
+    items:
+    - Benoît Dratwicki, “Intrigue and controversy at the Académie Royale de Musique” (Palazzetto Bru Zane)
+    - Wikipedia, “Les Danaïdes”
+    - Hector Berlioz, *Mémoires*, chapter V
+- id: salieri-a
+  letter: A
+  free: true
+  year: 1816
+  title:
+    en: Fifty years in Vienna
+    tr: Viyana’da elli yıl
+    de: Fünfzig Jahre in Wien
+  place:
+    en: Vienna · 16 June 1816
+    tr: Viyana · 16 Haziran 1816
+    de: Wien · 16. Juni 1816
+  hook_image: salieri-A
+  cards:
+  - kind: hook
+    text:
+      en: Twenty-six pupils gather in their teacher’s home. Fifty years ago he came to this city, an orphan of fifteen.
+      tr: Yirmi altı öğrenci hocalarının evinde toplanıyor. Hocaları elli yıl önce bu şehre on beş yaşında, öksüz bir çocuk olarak gelmişti.
+      de: Sechsundzwanzig Schülerinnen und Schüler versammeln sich bei ihrem Lehrer. Vor fünfzig Jahren kam er als fünfzehnjährige Waise in diese Stadt.
+    status: P
+  - kind: text
+    text:
+      en: Antonio Salieri, born in Legnago in the Republic of Venice, lost both parents as a boy. In 1766 the composer Florian Gassmann took him to Vienna and paid for his education. He rose to run the music of the imperial chapel.
+      tr: Venedik Cumhuriyeti’ne bağlı Legnago’da doğan Antonio Salieri, çocukken annesini de babasını da kaybetti. 1766’da besteci Florian Gassmann onu Viyana’ya götürdü ve eğitiminin masraflarını üstlendi. Salieri ilerleyip imparatorluk kilisesinin müziğini yöneten kişi oldu.
+      de: Antonio Salieri, geboren in Legnago in der Republik Venedig, verlor als Junge beide Eltern. 1766 nahm ihn der Komponist Florian Gassmann mit nach Wien und bezahlte seine Ausbildung. Er stieg bis zum Leiter der kaiserlichen Hofmusikkapelle auf.
+    status: D
+  - kind: text
+    text:
+      en: The jubilee began that Sunday morning. After giving thanks in the Italian church, he was driven in a court carriage to Prince Trauttmansdorff, who hung the Emperor’s great gold medal on a chain round his neck. Then he conducted one of his own Masses.
+      tr: Kutlama o pazar sabahı başladı. İtalyan kilisesinde şükrettikten sonra saray arabasıyla Prens Trauttmansdorff’a götürüldü; prens, İmparator’un büyük altın madalyasını zinciriyle onun boynuna taktı. Ardından Salieri kendi misalarından birini yönetti.
+      de: Das Jubiläum begann an jenem Sonntagmorgen. Nach einem Dankgebet in der italienischen Kirche fuhr ihn ein Hofwagen zu Fürst Trauttmansdorff, der ihm die große goldene Civil-Ehrenmedaille des Kaisers an der Kette umhängte. Dann leitete er eine seiner eigenen Messen.
+    status: P
+  - kind: text
+    text:
+      en: 'At about six in the evening his pupils, past and present, gathered at his home: fourteen women on his right, twelve men on his left, a bust of Emperor Joseph II between them. Hummel and Moscheles, away on tour, had sent music.'
+      tr: 'Akşam saat altı sularında eski ve yeni öğrencileri evinde toplandı: Sağında on dört kadın, solunda on iki erkek, aralarında İmparator II. Joseph’in bir büstü. Turnede olan Hummel ve Moscheles müzik göndermişti.'
+      de: 'Gegen sechs Uhr abends versammelten sich ehemalige und jetzige Schülerinnen und Schüler in seiner Wohnung: vierzehn Frauen zu seiner Rechten, zwölf Männer zu seiner Linken, dazwischen eine Büste Kaiser Josephs II. Hummel und Moscheles, auf Konzertreise, hatten Musik geschickt.'
+    status: P
+  - kind: text
+    text:
+      en: Salieri thanked them, and a chorus of his own was sung. Then each pupil’s piece was performed in the order in which they had come to him. One was a short cantata by Franz Schubert, nineteen years old.
+      tr: Salieri onlara teşekkür etti ve kendi bestelediği bir koro söylendi. Ardından her öğrencinin eseri, Salieri’nin yanına geliş sırasına göre seslendirildi. Bunlardan biri, on dokuz yaşındaki Franz Schubert’in kısa bir kantatıydı.
+      de: Salieri dankte ihnen, und ein Chor aus seiner Feder wurde gesungen. Dann erklang das Stück jedes Schülers in der Reihenfolge, in der sie zu ihm gekommen waren. Eines davon war eine kurze Kantate des neunzehnjährigen Franz Schubert.
+    status: D
+  - kind: text
+    text:
+      en: Salieri taught all but his wealthiest pupils for nothing. Beethoven had studied Italian vocal writing with him and dedicated his first violin sonatas to him; Hummel and Mozart’s younger son were pupils too, and the young Liszt would follow.
+      tr: Salieri en varlıklıları dışındaki bütün öğrencilerine ücretsiz ders verirdi. Beethoven ondan İtalyan usulü şan yazımı öğrenmiş, ilk keman sonatlarını ona ithaf etmişti. Hummel ve Mozart’ın küçük oğlu da öğrencisiydi; genç Liszt de ileride gelecekti.
+      de: Salieri unterrichtete alle außer den wohlhabendsten Schülern unentgeltlich. Beethoven hatte bei ihm den italienischen Vokalsatz studiert und ihm seine ersten Violinsonaten gewidmet; auch Hummel und Mozarts jüngerer Sohn lernten bei ihm, und der junge Liszt sollte folgen.
+    status: D
+  - kind: quote
+    text:
+      en: "“It must be beautiful and refreshing for an artist to see all his pupils gathered around him …”"
+      tr: "“Bir sanatçı için bütün öğrencilerini çevresinde toplanmış görmek ne güzel, ne ferahlatıcı olmalı …”"
+      de: "„Schön und erquickend muß es dem Künstler sein, seine Schüler alle um sich versammelt zu sehen …“"
+    attribution:
+      en: Franz Schubert, diary, 16 June 1816
+      tr: Franz Schubert, günlük, 16 Haziran 1816
+      de: Franz Schubert, Tagebuch, 16. Juni 1816
+    status: D
+  - kind: listen
+    piece: salieri-requiem
+    text:
+      en: Twelve years earlier he had written a quiet Requiem “composed by me, and for me”, to be sung at his own funeral.
+      tr: On iki yıl önce, kendi cenazesinde söylenmek üzere “benim tarafımdan ve benim için bestelenmiş” sessiz bir Requiem yazmıştı.
+      de: Zwölf Jahre zuvor hatte er ein stilles Requiem geschrieben, „von mir und für mich komponiert“, für seine eigene Totenfeier.
+    status: D
+  - kind: sources
+    items:
+    - Franz Schubert, diary, 16 June 1816, in Heinrich Kreissle von Hellborn, *Franz Schubert* (1865)
+    - Wikipedia, “1816 in music”
+    - IMSLP, Schubert D 407

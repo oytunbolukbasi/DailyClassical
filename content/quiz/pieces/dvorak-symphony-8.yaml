@@ -1,0 +1,100 @@
+piece: dvorak-symphony-8
+questions:
+  - id: dvorak-symphony-8-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Dvořák wrote most of his Eighth at his summer house in the Bohemian countryside, the place where he was most at ease. What was it called?"
+      tr: "Dvořák Sekizinci’nin büyük kısmını Bohemya kırlarındaki yazlık evinde, kendini en rahat hissettiği yerde yazdı. Burasının adı neydi?"
+      de: "Dvořák schrieb den Großteil der Achten in seinem Sommerhaus auf dem böhmischen Land, wo er sich am wohlsten fühlte. Wie hieß der Ort?"
+    options:
+      - { en: "Karlovy Vary", tr: "Karlovy Vary", de: "Karlsbad" }
+      - { en: "Brno", tr: "Brno", de: "Brünn" }
+      - { en: "Spillville", tr: "Spillville", de: "Spillville" }
+      - { en: "Vysoká", tr: "Vysoká", de: "Vysoká" }
+    answer: 3
+    fact:
+      en: "He wrote it between 26 August and 8 November 1889, and the music is full of open air: birdcalls, a waltz, a village band."
+      tr: "Senfoniyi 26 Ağustos ile 8 Kasım 1889 arasında yazdı; müzik baştan sona açık hava kokar: kuş çağrıları, bir vals, bir köy bandosu."
+      de: "Er schrieb sie zwischen dem 26. August und dem 8. November 1889, und die Musik ist voller Landluft: Vogelrufe, ein Walzer, eine Dorfkapelle."
+    links: [dvorak-symphony-8]
+    source: "app: content/en/pieces/dvorak-symphony-8.md (The big picture; Threads); content/research/dvorak-symphony-8.md §4"
+
+  - id: dvorak-symphony-8-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The Eighth is sometimes called the “English” symphony, although nothing in it is English. Why?"
+      tr: "Sekizinci Senfoni’ye bazen “İngiliz” senfonisi denir, oysa içinde İngiliz hiçbir şey yoktur. Neden?"
+      de: "Die Achte heißt manchmal die „Englische“, obwohl nichts an ihr englisch ist. Warum?"
+    options:
+      - { en: "It was published in London", tr: "Londra’da yayımlandı", de: "Sie erschien in London" }
+      - { en: "It quotes an English folk song", tr: "Bir İngiliz halk şarkısı alıntılar", de: "Sie zitiert ein englisches Volkslied" }
+      - { en: "It was written in England", tr: "İngiltere’de yazıldı", de: "Sie entstand in England" }
+      - { en: "It is dedicated to Queen Victoria", tr: "Kraliçe Victoria’ya ithaf edildi", de: "Sie ist Königin Victoria gewidmet" }
+    answer: 0
+    fact:
+      en: "Novello published it after Dvořák quarrelled with his usual publisher Simrock over the fee; in London the applause grew until “almost unbearable”."
+      tr: "Dvořák her zamanki yayıncısı Simrock’la ücret yüzünden bozuşunca eseri Novello yayımladı; Londra’da alkış “neredeyse dayanılmaz” hâle geldi."
+      de: "Novello verlegte sie, nachdem Dvořák sich mit Simrock über das Honorar zerstritten hatte; in London wurde der Beifall „fast unerträglich“."
+    links: [dvorak-symphony-8]
+    source: "app: content/en/pieces/dvorak-symphony-8.md (The big picture); content/research/dvorak-symphony-8.md §4"
+
+  - id: dvorak-symphony-8-q3
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Dvořák dedicated the Eighth “in thanks for my election”. To which body had he just been elected?"
+      tr: "Dvořák Sekizinci’yi “seçilmemden duyduğum şükranla” diye ithaf etti. Hangi kuruma yeni seçilmişti?"
+      de: "Dvořák widmete die Achte „zum Dank für meine Wahl“. In welche Institution war er gerade gewählt worden?"
+    options:
+      - { en: "The Vienna Philharmonic", tr: "Viyana Filarmoni", de: "Die Wiener Philharmoniker" }
+      - { en: "The Bohemian Academy", tr: "Bohemya Akademisi", de: "Die Böhmische Akademie" }
+      - { en: "The Prague Conservatory", tr: "Prag Konservatuvarı", de: "Das Prager Konservatorium" }
+      - { en: "The Czech National Theatre", tr: "Çek Ulusal Tiyatrosu", de: "Das Tschechische Nationaltheater" }
+    answer: 1
+    fact:
+      en: "He wanted a symphony “different from the other symphonies”; after the dark, stormy Seventh, the Eighth is sunny."
+      tr: "“Öteki senfonilerinden farklı” bir eser istiyordu; karanlık ve fırtınalı Yedinci’den sonra Sekizinci güneşli."
+      de: "Er wollte eine Sinfonie, „anders als die übrigen Sinfonien“; nach der dunklen, stürmischen Siebten ist die Achte sonnig."
+    links: [dvorak-symphony-8, dvorak-symphony-7]
+    source: "app: content/en/pieces/dvorak-symphony-8.md (The big picture: the new Bohemian Academy of Sciences, Literature and Arts); content/research/dvorak-symphony-8.md §4"
+
+  - id: dvorak-symphony-8-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The bright tune in the middle of the third movement is borrowed. Where did Dvořák take it from?"
+      tr: "Üçüncü bölümün ortasındaki aydınlık ezgi ödünç alınmış. Dvořák onu nereden aldı?"
+      de: "Die helle Melodie im Mittelteil des dritten Satzes ist entliehen. Woher nahm Dvořák sie?"
+    options:
+      - { en: "A Czech folk song", tr: "Bir Çek halk şarkısından", de: "Aus einem tschechischen Volkslied" }
+      - { en: "His Slavonic Dances", tr: "Slav Danslarından", de: "Aus seinen Slawischen Tänzen" }
+      - { en: "A Haydn symphony", tr: "Bir Haydn senfonisinden", de: "Aus einer Sinfonie von Haydn" }
+      - { en: "His opera *The Stubborn Lovers*", tr: "*İnatçılar* operasından", de: "Aus seiner Oper *Die Dickschädel*" }
+    answer: 3
+    fact:
+      en: "At the very end the step changes from three beats to two, and the borrowed tune rushes past as a quick village dance."
+      tr: "En sonda ölçü üçlüden ikiliye döner ve ödünç ezgi hızlı bir köy dansı olarak koşup geçer."
+      de: "Ganz am Ende wechselt der Takt von drei Schlägen zu zwei, und die entliehene Melodie jagt als schneller Dorftanz vorbei."
+    links: [dvorak-symphony-8]
+    source: "app: content/en/pieces/dvorak-symphony-8.md (III. Allegretto grazioso – Molto vivace); content/research/dvorak-symphony-8.md §4"
+
+  - id: dvorak-symphony-8-q5
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Dvořák’s Eighth opens in bright G major with a trumpet fanfare."
+      tr: "Efsane mi, gerçek mi? Dvořák’ın Sekizinci Senfoni’si parlak bir Sol majörde, bir trompet fanfarıyla açılır."
+      de: "Mythos oder Wahrheit? Dvořáks Achte beginnt in strahlendem G-Dur mit einer Trompetenfanfare."
+    answer: myth
+    verdict:
+      en: "Myth. It opens in G minor with a hymn-like tune in cellos and low winds; the trumpet fanfare opens the finale."
+      tr: "Efsane. Sol minörde, çellolarla pes üflemelilerin ilahi gibi ezgisiyle açılır; trompet fanfarı finali başlatır."
+      de: "Mythos. Sie beginnt in g-Moll mit einer hymnischen Melodie in Celli und tiefen Bläsern; die Trompetenfanfare eröffnet das Finale."
+    fact:
+      en: "The conductor Rafael Kubelík is reported to have said that in Bohemia the trumpets never call to battle: they call to the dance."
+      tr: "Şef Rafael Kubelík’in, Bohemya’da trompetlerin asla savaşa değil, hep dansa çağırdığını söylediği anlatılır."
+      de: "Der Dirigent Rafael Kubelík soll gesagt haben, in Böhmen riefen die Trompeten nie zur Schlacht, sondern zum Tanz."
+    links: [dvorak-symphony-8]
+    source: "app: content/en/pieces/dvorak-symphony-8.md (I. Summary; IV; In this recording); content/research/dvorak-symphony-8.md §4"

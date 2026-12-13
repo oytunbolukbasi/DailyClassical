@@ -1,0 +1,96 @@
+piece: shostakovich-symphony-8
+questions:
+  - id: shostakovich-symphony-8-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In 1943, the year the war turned, a victory symphony was expected. How does Shostakovich’s Eighth end?"
+      tr: "Savaşın yön değiştirdiği 1943’te bir zafer senfonisi bekleniyordu. Şostakoviç’in 8. Senfonisi nasıl bitiyor?"
+      de: "1943, im Jahr der Kriegswende, erwartete man eine Siegessinfonie. Wie endet Schostakowitschs Achte?"
+    options:
+      - { en: With a triumphant march, tr: Zafer kazanmış bir marşla, de: Mit einem Triumphmarsch }
+      - { en: Very quietly, tr: Çok sessizce, de: Ganz leise }
+      - { en: With a chorus and bells, tr: Koro ve çanlarla, de: Mit Chor und Glocken }
+      - { en: With a loud fugue, tr: Gürültülü bir fügle, de: Mit einer lauten Fuge }
+    answer: 1
+    fact:
+      en: "It ends in a long, soft C major chord; his friend Isaak Glikman called it his most tragic work."
+      tr: "Senfoni uzun, yumuşak bir Do majör akorla bitiyor; arkadaşı Isaak Glikman onu bestecinin en trajik eseri olarak görüyordu."
+      de: "Sie endet mit einem langen, leisen C-Dur-Akkord; sein Freund Isaak Glikman nannte sie sein tragischstes Werk."
+    links: [shostakovich-symphony-8]
+    source: "app: content/en/pieces/shostakovich-symphony-8.md (The big picture, V); content/research/shostakovich-symphony-8.md"
+  - id: shostakovich-symphony-8-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "After the violent climax of the first movement, a single instrument sings a long, lonely solo. Which one?"
+      tr: "Birinci bölümün şiddetli doruğundan sonra tek bir çalgı uzun, yalnız bir solo söylüyor. Hangisi?"
+      de: "Nach dem gewaltsamen Höhepunkt des ersten Satzes singt ein einzelnes Instrument ein langes, einsames Solo. Welches?"
+    options:
+      - { en: Trumpet, tr: Trompet, de: Trompete }
+      - { en: Cor anglais, tr: İngiliz kornosu, de: Englischhorn }
+      - { en: Solo violin, tr: Solo keman, de: Solovioline }
+      - { en: Tuba, tr: Tuba, de: Tuba }
+    answer: 1
+    fact:
+      en: "After each catastrophe a single voice speaks: the horn and piccolo in the Largo, the bassoon at the start of the finale."
+      tr: "Her felaketten sonra tek bir ses konuşuyor: Largo’da korno ve pikolo, finalin başında fagot."
+      de: "Nach jeder Katastrophe spricht eine einzelne Stimme: Horn und Piccolo im Largo, das Fagott zu Beginn des Finales."
+    links: [shostakovich-symphony-8]
+    source: "app: content/en/pieces/shostakovich-symphony-8.md (I. Summary, Threads); content/research/shostakovich-symphony-8.md"
+  - id: shostakovich-symphony-8-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Shostakovich himself named his Eighth the “Stalingrad” Symphony."
+      tr: "Efsane mi, gerçek mi? Şostakoviç 8. Senfonisi’ne “Stalingrad” adını kendisi verdi."
+      de: "Mythos oder Wahrheit? Schostakowitsch selbst nannte seine Achte „Stalingrader Sinfonie“."
+    answer: myth
+    verdict:
+      en: "Myth. The name was used briefly in the West; Shostakovich never gave it that title."
+      tr: "Efsane. Bu ad bir süre Batı’da kullanıldı; Şostakoviç esere böyle bir başlık hiç vermedi."
+      de: "Mythos. Im Westen hieß sie eine Zeit lang so; Schostakowitsch hat ihr diesen Titel nie gegeben."
+    fact:
+      en: "Officials missed a triumphant ending; after the 1948 campaign against “formalism”, the symphony was in effect banned until 1956."
+      tr: "Yetkililer zafer dolu bir final aradı; 1948’deki “formalizm” karşıtı kampanyadan sonra senfoni fiilen 1956’ya kadar yasaklı kaldı."
+      de: "Den Funktionären fehlte ein triumphaler Schluss; nach der Kampagne gegen den „Formalismus“ 1948 war die Sinfonie bis 1956 praktisch verboten."
+    links: [shostakovich-symphony-8]
+    source: "app: content/en/pieces/shostakovich-symphony-8.md (The big picture); content/research/shostakovich-symphony-8.md"
+  - id: shostakovich-symphony-8-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The fourth movement is a set of variations over a slow bass line repeated again and again. What is this form called?"
+      tr: "Dördüncü bölüm, tekrar tekrar yinelenen ağır bir bas çizgisi üzerine kurulu varyasyonlardan oluşuyor. Bu forma ne denir?"
+      de: "Der vierte Satz besteht aus Variationen über eine langsame Basslinie, die immer wieder erklingt. Wie heißt diese Form?"
+    options:
+      - { en: Rondo, tr: Rondo, de: Rondo }
+      - { en: Passacaglia, tr: Passacaglia, de: Passacaglia }
+      - { en: Toccata, tr: Toccata, de: Toccata }
+      - { en: Scherzo, tr: Scherzo, de: Scherzo }
+    answer: 1
+    fact:
+      en: "The bass line, heard eleven times, grows out of the very opening of the symphony."
+      tr: "On bir kez duyulan bas çizgisi, senfoninin ta açılışından doğuyor."
+      de: "Die Basslinie, die elfmal erklingt, wächst aus dem Beginn der Sinfonie hervor."
+    links: [shostakovich-symphony-8]
+    source: "app: content/en/pieces/shostakovich-symphony-8.md (IV. Summary, Threads); content/research/shostakovich-symphony-8.md (BSO note: repeated eleven times)"
+  - id: shostakovich-symphony-8-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Shostakovich dedicated his Eighth Symphony to the conductor of its first performances in 1943. Who?"
+      tr: "Şostakoviç 8. Senfonisi’ni, eserin 1943’teki ilk seslendirmelerini yöneten şefe ithaf etti. Kime?"
+      de: "Schostakowitsch widmete seine Achte dem Dirigenten der ersten Aufführungen 1943. Wem?"
+    options:
+      - { en: Samuil Samosud, tr: Samuil Samosud, de: Samuil Samossud }
+      - { en: Karl Eliasberg, tr: Karl Eliasberg, de: Karl Eliasberg }
+      - { en: Evgeny Mravinsky, tr: Yevgeni Mravinski, de: Jewgeni Mrawinski }
+      - { en: Arturo Toscanini, tr: Arturo Toscanini, de: Arturo Toscanini }
+    answer: 2
+    fact:
+      en: "He conducted the USSR State Symphony Orchestra in Moscow on 3 and 4 November 1943; the response was cool."
+      tr: "Mravinski, SSCB Devlet Senfoni Orkestrası’nı 3 ve 4 Kasım 1943’te Moskova’da yönetti; tepki soğuktu."
+      de: "Er dirigierte das Staatliche Sinfonieorchester der UdSSR am 3. und 4. November 1943 in Moskau; die Resonanz war kühl."
+    links: [shostakovich-symphony-8]
+    source: "app: content/en/pieces/shostakovich-symphony-8.md (The big picture); content/research/shostakovich-symphony-8.md"

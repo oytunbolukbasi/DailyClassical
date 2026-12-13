@@ -1,0 +1,100 @@
+piece: tchaikovsky-symphony-5
+questions:
+  - id: tchaikovsky-symphony-5-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The slow movement of Tchaikovsky’s Fifth Symphony is famous for a long, tender solo. Which instrument plays it?"
+      tr: "Çaykovski’nin 5. Senfonisi’nin yavaş bölümü uzun, yumuşak bir soloyla ünlüdür. Bu soloyu hangi çalgı çalar?"
+      de: "Der langsame Satz von Tschaikowskys 5. Sinfonie ist berühmt für ein langes, zartes Solo. Welches Instrument spielt es?"
+    options:
+      - { en: "Horn", tr: "Korno", de: "Horn" }
+      - { en: "Oboe", tr: "Obua", de: "Oboe" }
+      - { en: "Cello", tr: "Çello", de: "Violoncello" }
+      - { en: "Trumpet", tr: "Trompet", de: "Trompete" }
+    answer: 0
+    fact:
+      en: "The movement is marked “con alcuna licenza”, with some freedom: the tempo bends with the phrase."
+      tr: "Bölümün başında “con alcuna licenza”, yani biraz serbestçe yazar: Tempo cümleyle birlikte esner."
+      de: "Der Satz trägt die Anweisung „con alcuna licenza“, mit einer gewissen Freiheit: Das Tempo gibt der Phrase nach."
+    links: [tchaikovsky-symphony-5]
+    source: "app: content/en/pieces/tchaikovsky-symphony-5.md (II. Andante cantabile)"
+
+  - id: tchaikovsky-symphony-5-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The Fifth Symphony opens with its motto theme as a slow funeral march. Which instruments play it?"
+      tr: "5. Senfoni, ana temasını yavaş bir cenaze marşı olarak çalarak açılır. Onu hangi çalgılar çalar?"
+      de: "Die 5. Sinfonie beginnt mit ihrem Motto als langsamem Trauermarsch. Welche Instrumente spielen es?"
+    options:
+      - { en: "Two low clarinets", tr: "Pes sesli iki klarinet", de: "Zwei tiefe Klarinetten" }
+      - { en: "A solo horn", tr: "Solo korno", de: "Ein Solohorn" }
+      - { en: "Three trumpets", tr: "Üç trompet", de: "Drei Trompeten" }
+      - { en: "Muted violins", tr: "Sürdinli kemanlar", de: "Violinen mit Dämpfer" }
+    answer: 0
+    fact:
+      en: "The same motto returns in all four movements and ends the symphony as a blazing march in E major."
+      tr: "Aynı ana tema dört bölümün hepsinde geri gelir ve senfoniyi Mi majörde parlak bir marş olarak bitirir."
+      de: "Dasselbe Motto kehrt in allen vier Sätzen wieder und beschließt die Sinfonie als strahlender Marsch in E-Dur."
+    links: [tchaikovsky-symphony-5]
+    source: "app: content/en/pieces/tchaikovsky-symphony-5.md (I; The big picture)"
+
+  - id: tchaikovsky-symphony-5-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the Fifth Symphony, what takes the place of the usual scherzo as the third movement?"
+      tr: "5. Senfoni’de üçüncü bölümde alışılmış scherzo’nun yerini ne alır?"
+      de: "Was tritt in der 5. Sinfonie im dritten Satz an die Stelle des üblichen Scherzos?"
+    options:
+      - { en: "A waltz", tr: "Bir vals", de: "Ein Walzer" }
+      - { en: "A polonaise", tr: "Bir polonez", de: "Eine Polonaise" }
+      - { en: "A funeral march", tr: "Bir cenaze marşı", de: "Ein Trauermarsch" }
+      - { en: "A fugue", tr: "Bir füg", de: "Eine Fuge" }
+    answer: 0
+    fact:
+      en: "Near its end the motto drifts through, very softly, in waltz time, like a shadow crossing a ballroom."
+      tr: "Sona doğru ana tema vals ölçüsünde, çok sessizce içinden geçer; bir balo salonundan geçen bir gölge gibi."
+      de: "Gegen Ende zieht das Motto ganz leise im Walzertakt vorüber, wie ein Schatten, der durch einen Ballsaal huscht."
+    links: [tchaikovsky-symphony-5]
+    source: "app: content/en/pieces/tchaikovsky-symphony-5.md (III. Valse)"
+
+  - id: tchaikovsky-symphony-5-q4
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? After its first few performances, Tchaikovsky decided that his Fifth Symphony was a failure."
+      tr: "Efsane mi, gerçek mi? Çaykovski ilk birkaç seslendirilişten sonra 5. Senfonisi’nin başarısız olduğuna karar verdi."
+      de: "Mythos oder Wahrheit? Nach den ersten Aufführungen hielt Tschaikowsky seine 5. Sinfonie für misslungen."
+    answer: fact
+    verdict:
+      en: "Fact. He found it “too colourful, massive, insincere”, then loved it again after a concert in Hamburg."
+      tr: "Gerçek. Onu “fazla renkli, fazla ağır, içtenlikten yoksun” buldu; Hamburg’daki bir konserden sonra yeniden sevdi."
+      de: "Wahrheit. Er fand sie „zu bunt, massiv, unaufrichtig“ und liebte sie nach einem Konzert in Hamburg wieder."
+    fact:
+      en: "The symphony is dedicated to Theodor Avé-Lallemant, head of the Hamburg Philharmonic Society."
+      tr: "Senfoni, Hamburg Filarmoni Derneği’nin başkanı Theodor Avé-Lallemant’a ithaf edilmiştir."
+      de: "Die Sinfonie ist Theodor Avé-Lallemant gewidmet, dem Leiter der Hamburger Philharmonischen Gesellschaft."
+    links: [tchaikovsky-symphony-5]
+    source: "app: content/en/pieces/tchaikovsky-symphony-5.md (The big picture); content/research/tchaikovsky-symphony-5.md (Critical Reception; Dedication)"
+
+  - id: tchaikovsky-symphony-5-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Where did Tchaikovsky write most of his Fifth Symphony, in the summer of 1888?"
+      tr: "Çaykovski 5. Senfonisi’nin büyük kısmını 1888 yazında nerede yazdı?"
+      de: "Wo schrieb Tschaikowsky im Sommer 1888 den größten Teil seiner 5. Sinfonie?"
+    options:
+      - { en: "Frolovskoye", tr: "Frolovskoye", de: "Frolowskoje" }
+      - { en: "Kamenka", tr: "Kamenka", de: "Kamjanka" }
+      - { en: "Brailov", tr: "Brailov", de: "Brailow" }
+      - { en: "Clarens", tr: "Clarens", de: "Clarens" }
+    answer: 0
+    fact:
+      en: "That spring he sketched a programme in a notebook: “Total submission before fate”; in June he said the symphony had none."
+      tr: "O bahar bir deftere bir program karaladı: “Kadere tam teslimiyet”; haziranda ise senfoninin programı olmadığını söyledi."
+      de: "Im Frühjahr notierte er ein Programm: „Völlige Ergebung vor dem Schicksal“; im Juni erklärte er, die Sinfonie habe keines."
+    links: [tchaikovsky-symphony-5]
+    source: "app: content/en/pieces/tchaikovsky-symphony-5.md (The big picture); content/research/tchaikovsky-symphony-5.md (Composition; Subject)"

@@ -1,0 +1,100 @@
+piece: palestrina-missa-papae-marcelli
+questions:
+  - id: palestrina-missa-papae-marcelli-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Palestrina’s most famous Mass is named after Pope Marcellus II. How long did his reign last?"
+      tr: "Palestrina’nın en ünlü missası adını Papa II. Marcellus’tan alıyor. Marcellus ne kadar süre tahtta kaldı?"
+      de: "Palestrinas berühmteste Messe trägt den Namen von Papst Marcellus II. Wie lange regierte er?"
+    options:
+      - { en: About three weeks, tr: Üç hafta kadar, de: Etwa drei Wochen }
+      - { en: About three months, tr: Üç ay kadar, de: Etwa drei Monate }
+      - { en: About three years, tr: Üç yıl kadar, de: Etwa drei Jahre }
+      - { en: About thirty years, tr: Otuz yıl kadar, de: Etwa dreißig Jahre }
+    answer: 0
+    fact:
+      en: "On Good Friday 1555 he told the papal singers that the words of the Holy Week music should be heard and understood."
+      tr: "1555’in Kutsal Cuma’sında papalık şarkıcılarına, Kutsal Hafta müziğinde sözlerin duyulup anlaşılması gerektiğini söyledi."
+      de: "Am Karfreitag 1555 sagte er den päpstlichen Sängern, die Worte der Musik zur Karwoche sollten zu hören und zu verstehen sein."
+    links: [palestrina-missa-papae-marcelli]
+    source: "app: content/en/pieces/palestrina-missa-papae-marcelli.md (The big picture); content/research/palestrina-missa-papae-marcelli.md §5"
+
+  - id: palestrina-missa-papae-marcelli-q2
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? The Missa Papae Marcelli stopped the Council of Trent from banning polyphonic church music."
+      tr: "Efsane mi, gerçek mi? Missa Papae Marcelli, Trento Konsili’nin çok sesli kilise müziğini yasaklamasını engelledi."
+      de: "Mythos oder Wahrheit? Die Missa Papae Marcelli hielt das Konzil von Trient davon ab, mehrstimmige Kirchenmusik zu verbieten."
+    answer: myth
+    verdict:
+      en: "Myth. Historians have found no evidence for it, and the Council never banned polyphony."
+      tr: "Efsane. Tarihçiler bunu destekleyen hiçbir kanıt bulamadı; Konsil çok sesli müziği hiç yasaklamadı."
+      de: "Mythos. Die Forschung fand keinen Beleg dafür, und das Konzil hat die Polyphonie nie verboten."
+    fact:
+      en: "The story was first written down in 1607 and became famous in the 19th century."
+      tr: "Öykü ilk kez 1607’de yazıya geçti ve 19. yüzyılda ün kazandı."
+      de: "Die Geschichte wurde erstmals 1607 aufgeschrieben und im 19. Jahrhundert berühmt."
+    links: [palestrina-missa-papae-marcelli]
+    source: "app: content/en/pieces/palestrina-missa-papae-marcelli.md (The big picture); content/research/palestrina-missa-papae-marcelli.md §5"
+
+  - id: palestrina-missa-papae-marcelli-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "For most of the Missa Papae Marcelli, how many voices sing, without instruments?"
+      tr: "Missa Papae Marcelli’nin büyük kısmında çalgı eşliği olmadan kaç ses söylüyor?"
+      de: "Wie viele Stimmen singen in der Missa Papae Marcelli fast durchgehend, ohne Instrumente?"
+    options:
+      - { en: Six, tr: Altı, de: Sechs }
+      - { en: Four, tr: Dört, de: Vier }
+      - { en: Eight, tr: Sekiz, de: Acht }
+      - { en: Twelve, tr: On iki, de: Zwölf }
+    answer: 0
+    fact:
+      en: "Two of the six parts are tenors and two are basses, which makes the sound warm and full in the middle."
+      tr: "Altı partinin ikisi tenor, ikisi bas; bu yüzden ses ortada sıcak ve dolgun."
+      de: "Zwei der sechs Stimmen sind Tenöre und zwei Bässe; deshalb klingt die Mitte warm und voll."
+    links: [palestrina-missa-papae-marcelli]
+    source: "app: content/en/pieces/palestrina-missa-papae-marcelli.md (The big picture; I. Kyrie)"
+
+  - id: palestrina-missa-papae-marcelli-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "How does Palestrina keep the words clear in the long texts of the Gloria and the Credo?"
+      tr: "Palestrina, Gloria ve Credo’nun uzun metinlerinde sözlerin anlaşılır kalmasını nasıl sağlıyor?"
+      de: "Wie sorgt Palestrina dafür, dass man die Worte in den langen Texten von Gloria und Credo versteht?"
+    options:
+      - { en: All sing the words together in chords, tr: Sesler sözleri birlikte akorla söyler, de: Alle singen die Worte im Akkord }
+      - { en: A solo voice sings each line, tr: Her dizeyi tek bir solo ses söyler, de: Eine Solostimme singt jede Zeile }
+      - { en: An organ doubles the voices, tr: Bir org sesleri katlar, de: Eine Orgel verdoppelt die Stimmen }
+      - { en: Each voice enters one by one, tr: Sesler birer birer girer, de: Die Stimmen setzen nacheinander ein }
+    answer: 0
+    fact:
+      en: "That style is called homophony; Palestrina also keeps changing which group of voices sings each phrase."
+      tr: "Bu üsluba homofoni denir; Palestrina her cümleyi hangi ses grubunun söyleyeceğini de durmadan değiştirir."
+      de: "Diesen Satz nennt man Homophonie; zudem wechselt Palestrina ständig, welche Stimmgruppe eine Phrase singt."
+    links: [palestrina-missa-papae-marcelli]
+    source: "app: content/en/pieces/palestrina-missa-papae-marcelli.md (The big picture; II. Gloria; III. Credo)"
+
+  - id: palestrina-missa-papae-marcelli-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In which part of the Mass does Palestrina add a seventh voice and hide a canon for three voices?"
+      tr: "Palestrina missanın hangi bölümünde yedinci bir ses ekleyip üç ses için gizli bir kanon yerleştiriyor?"
+      de: "In welchem Teil der Messe fügt Palestrina eine siebte Stimme hinzu und verbirgt einen Kanon für drei Stimmen?"
+    options:
+      - { en: The second Agnus Dei, tr: İkinci Agnus Dei, de: Im zweiten Agnus Dei }
+      - { en: The Kyrie, tr: Kyrie, de: Im Kyrie }
+      - { en: The Gloria, tr: Gloria, de: Im Gloria }
+      - { en: The Credo, tr: Credo, de: Im Credo }
+    answer: 0
+    fact:
+      en: "The canon begins with the rising phrase that opened the Kyrie, so the Mass ends where it began."
+      tr: "Kanon, Kyrie’yi açan yükselen cümleyle başlıyor; böylece missa başladığı yerde bitiyor."
+      de: "Der Kanon beginnt mit der aufsteigenden Phrase, die das Kyrie eröffnete; so endet die Messe, wo sie begann."
+    links: [palestrina-missa-papae-marcelli]
+    source: "app: content/en/pieces/palestrina-missa-papae-marcelli.md (VI. Agnus Dei II; Threads); content/research/palestrina-missa-papae-marcelli.md §5"

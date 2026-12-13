@@ -1,0 +1,102 @@
+piece: brahms-academic-festival-overture
+questions:
+  - id: brahms-academic-festival-overture-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Brahms wrote this overture as a thank-you for an honorary doctorate. Which university gave it to him in 1879?"
+      tr: "Brahms bu uvertürü bir fahri doktora için teşekkür olarak yazdı. 1879’da ona bu unvanı hangi üniversite verdi?"
+      de: "Brahms schrieb diese Ouvertüre als Dank für eine Ehrendoktorwürde. Welche Universität verlieh sie ihm 1879?"
+    options:
+      - { en: "University of Breslau", tr: "Breslau Üniversitesi", de: "Universität Breslau" }
+      - { en: "University of Vienna", tr: "Viyana Üniversitesi", de: "Universität Wien" }
+      - { en: "University of Leipzig", tr: "Leipzig Üniversitesi", de: "Universität Leipzig" }
+      - { en: "University of Heidelberg", tr: "Heidelberg Üniversitesi", de: "Universität Heidelberg" }
+    answer: 0
+    fact:
+      en: "Brahms first sent only a short note of thanks; the conductor Bernhard Scholz explained that a musical thank-you was expected."
+      tr: "Brahms önce yalnızca kısa bir teşekkür notu gönderdi; şef Bernhard Scholz üniversitenin müzikli bir teşekkür beklediğini anlattı."
+      de: "Brahms dankte zuerst nur mit ein paar knappen Zeilen; der Dirigent Bernhard Scholz ließ ihn wissen, dass man einen musikalischen Dank erwartete."
+    links: [brahms-academic-festival-overture]
+    source: "app: content/en/pieces/brahms-academic-festival-overture.md (The big picture); content/research/brahms-academic-festival-overture.md (facts)"
+
+  - id: brahms-academic-festival-overture-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Which old Latin student anthem does Brahms save for the grand ending of the overture?"
+      tr: "Brahms uvertürün görkemli sonu için hangi eski Latince öğrenci marşını saklıyor?"
+      de: "Welche alte lateinische Studentenhymne hebt Brahms sich für den prächtigen Schluss der Ouvertüre auf?"
+    options:
+      - { en: "Gaudeamus igitur", tr: "Gaudeamus igitur", de: "Gaudeamus igitur" }
+      - { en: "Dies irae", tr: "Dies irae", de: "Dies irae" }
+      - { en: "Te Deum", tr: "Te Deum", de: "Te Deum" }
+      - { en: "Ave verum corpus", tr: "Ave verum corpus", de: "Ave verum corpus" }
+    answer: 0
+    fact:
+      en: "Its title means “So let us rejoice”, and it is still sung at graduation ceremonies in many European countries."
+      tr: "Adı “Öyleyse sevinelim” demek; bugün de birçok Avrupa ülkesinde mezuniyet törenlerinde söyleniyor."
+      de: "Der Titel bedeutet „Lasst uns also fröhlich sein“, und noch heute wird die Hymne in vielen Ländern Europas bei Abschlussfeiern gesungen."
+    links: [brahms-academic-festival-overture]
+    source: "app: content/en/pieces/brahms-academic-festival-overture.md (The big picture, Threads); content/research/brahms-academic-festival-overture.md (Gaudeamus igitur)"
+
+  - id: brahms-academic-festival-overture-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "About four minutes in, two instruments bring in the cheeky freshmen’s song, the Fuchslied. Which?"
+      tr: "Dördüncü dakika dolaylarında iki çalgı, birinci sınıf öğrencilerinin şımarık şarkısı Fuchslied’i getiriyor. Hangileri?"
+      de: "Nach etwa vier Minuten bringen zwei Instrumente das kecke Lied der Studienanfänger, das Fuchslied. Welche?"
+    options:
+      - { en: "Two bassoons", tr: "İki fagot", de: "Zwei Fagotte" }
+      - { en: "Two flutes", tr: "İki flüt", de: "Zwei Flöten" }
+      - { en: "Two horns", tr: "İki korno", de: "Zwei Hörner" }
+      - { en: "Two clarinets", tr: "İki klarnet", de: "Zwei Klarinetten" }
+    answer: 0
+    fact:
+      en: "A Fuchs, a “fox”, was a first-year member of a German student society, hence the name."
+      tr: "Fuchs, yani “tilki”, Alman öğrenci derneklerinde birinci yıl üyelerine verilen addı; şarkının adı buradan geliyor."
+      de: "Ein „Fuchs“ war ein Mitglied einer Studentenverbindung im ersten Jahr, daher der Name."
+    links: [brahms-academic-festival-overture]
+    source: "app: content/en/pieces/brahms-academic-festival-overture.md (Main ideas, Things to notice); content/research/brahms-academic-festival-overture.md (Fuchslied = freshmen's song)"
+
+  - id: brahms-academic-festival-overture-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In 1880 Brahms wrote a darker companion piece side by side with this bright overture. Which one?"
+      tr: "Brahms 1880’de bu aydınlık uvertürle yan yana daha karanlık bir eş yazdı. Hangisi?"
+      de: "1880 schrieb Brahms neben dieser hellen Ouvertüre ein dunkleres Gegenstück. Welches?"
+    options:
+      - { en: "Tragic Overture", tr: "Trajik Uvertür", de: "Tragische Ouvertüre" }
+      - { en: "Coriolan Overture", tr: "Coriolan Uvertürü", de: "Coriolan-Ouvertüre" }
+      - { en: "The Hebrides", tr: "Hebridler", de: "Die Hebriden" }
+      - { en: "Egmont Overture", tr: "Egmont Uvertürü", de: "Egmont-Ouvertüre" }
+    answer: 0
+    fact:
+      en: "The two are neighbours in Brahms’s catalogue: the Academic Festival Overture is Op. 80, the Tragic Overture Op. 81."
+      tr: "İkisi Brahms’ın eser listesinde yan yana: Akademik Şenlik Uvertürü Op. 80, Trajik Uvertür Op. 81."
+      de: "Im Werkverzeichnis stehen beide nebeneinander: die Akademische Festouvertüre ist op. 80, die Tragische Ouvertüre op. 81."
+    links: [brahms-academic-festival-overture]
+    source: "app: content/en/pieces/brahms-academic-festival-overture.md (catalogue; The big picture, Threads); content/research/brahms-academic-festival-overture.md (Tragic Overture, Op. 81)"
+
+  - id: brahms-academic-festival-overture-q5
+    format: painting
+    difficulty: medium
+    image: brahms-academic-festival-overture
+    prompt:
+      en: "This painting by a friend of Brahms goes with one of his works in DailyClassical. Which one?"
+      tr: "Brahms’ın bir dostunun yaptığı bu tablo, DailyClassical’da onun eserlerinden birine eşlik ediyor. Hangisine?"
+      de: "Dieses Gemälde eines Freundes von Brahms gehört in DailyClassical zu einem seiner Werke. Zu welchem?"
+    options:
+      - { en: "Academic Festival Overture", tr: "Akademik Şenlik Uvertürü", de: "Akademische Festouvertüre" }
+      - { en: "Symphony No. 1", tr: "1. Senfoni", de: "Sinfonie Nr. 1" }
+      - { en: "Clarinet Quintet", tr: "Klarnet Beşlisi", de: "Klarinettenquintett" }
+      - { en: "Double Concerto", tr: "İkili Konçerto", de: "Doppelkonzert" }
+    answer: 0
+    fact:
+      en: "Feuerbach’s Plato’s Symposium shows philosophers at a learned banquet with revellers bursting in, much like drinking songs at a university."
+      tr: "Feuerbach’ın Platon’un Şöleni, bilgece bir sofraya dalan eğlence düşkünü bir kalabalığı gösteriyor; tıpkı üniversitede içki şarkıları gibi."
+      de: "Feuerbachs Das Gastmahl des Plato zeigt Philosophen bei einem gelehrten Mahl, in das Zecher hereinplatzen, wie Trinklieder in eine Universität."
+    links: [brahms-academic-festival-overture]
+    source: "app: content/en/pieces/brahms-academic-festival-overture.md (painting, pairing_note); content/paintings.yaml; content/research/brahms-academic-festival-overture.md (painting)"

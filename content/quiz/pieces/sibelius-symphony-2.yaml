@@ -1,0 +1,97 @@
+piece: sibelius-symphony-2
+questions:
+  - id: sibelius-symphony-2-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Sibelius began his Symphony No. 2 in 1901 while spending a winter abroad. Where?"
+      tr: "Sibelius 2. Senfoni’sine 1901’de, kışı yurt dışında geçirirken başladı. Nerede?"
+      de: "Sibelius begann seine Sinfonie Nr. 2 im Jahr 1901 während eines Winters im Ausland. Wo?"
+    options:
+      - { en: On the coast of Italy, tr: İtalya kıyısında, de: An der italienischen Küste }
+      - { en: In the mountains of Norway, tr: Norveç dağlarında, de: In den Bergen Norwegens }
+      - { en: In Berlin, tr: Berlin’de, de: In Berlin }
+      - { en: In St Petersburg, tr: St. Petersburg’da, de: In Sankt Petersburg }
+    answer: 0
+    fact:
+      en: "He worked in Rapallo, where his friend Baron Axel Carpelan had raised the money for him to spend the winter."
+      tr: "Rapallo’da çalıştı; kışı orada geçirebilmesi için gereken parayı dostu Baron Axel Carpelan toplamıştı."
+      de: "Er arbeitete in Rapallo; das Geld für den Winter dort hatte sein Freund Baron Axel Carpelan aufgebracht."
+    links: [sibelius-symphony-2]
+    source: "app: content/en/pieces/sibelius-symphony-2.md (The big picture); content/research/sibelius-symphony-2.md"
+  - id: sibelius-symphony-2-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Finland was then ruled by Russia. What did many listeners hear in the grand finale of Sibelius’s Second?"
+      tr: "Finlandiya o sırada Rusya’nın yönetimindeydi. Pek çok dinleyici Sibelius’un 2. Senfonisi’nin görkemli finalinde ne duydu?"
+      de: "Finnland stand damals unter russischer Herrschaft. Was hörten viele im mächtigen Finale von Sibelius’ Zweiter?"
+    options:
+      - { en: A royal coronation, tr: Bir taç giyme töreni, de: Eine Königskrönung }
+      - { en: The struggle for independence, tr: Bağımsızlık mücadelesi, de: Den Kampf um die Unabhängigkeit }
+      - { en: A storm at sea, tr: Denizde bir fırtına, de: Einen Sturm auf See }
+      - { en: A wedding feast, tr: Bir düğün şöleni, de: Ein Hochzeitsfest }
+    answer: 1
+    fact:
+      en: "It was even called the “Symphony of Independence”, though whether Sibelius meant it that way is still debated."
+      tr: "Esere “Bağımsızlık Senfonisi” bile dendi; ama Sibelius’un bunu kastedip kastetmediği hâlâ tartışılıyor."
+      de: "Sie wurde sogar „Unabhängigkeitssinfonie“ genannt; ob Sibelius das so meinte, ist bis heute umstritten."
+    links: [sibelius-symphony-2]
+    source: "app: content/en/pieces/sibelius-symphony-2.md (The big picture); content/research/sibelius-symphony-2.md"
+  - id: sibelius-symphony-2-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the slow movement, a long plucked walk in the low strings sets off a mournful tune. Which instruments sing it?"
+      tr: "Yavaş bölümde, pes yaylıların parmakla çalınan uzun yürüyüşü hüzünlü bir ezgiyi başlatıyor. Ezgiyi hangi çalgılar söylüyor?"
+      de: "Im langsamen Satz eröffnet ein langer gezupfter Gang der tiefen Streicher eine klagende Melodie. Welche Instrumente singen sie?"
+    options:
+      - { en: The trumpets, tr: Trompetler, de: Die Trompeten }
+      - { en: The violins, tr: Kemanlar, de: Die Violinen }
+      - { en: The bassoons, tr: Fagotlar, de: Die Fagotte }
+      - { en: The harps, tr: Arplar, de: Die Harfen }
+    answer: 2
+    fact:
+      en: "In a sketch for this music, Sibelius wrote of a stranger who turns out to be Death."
+      tr: "Sibelius bu müziğin bir taslağına, sonunda Ölüm olduğu anlaşılan bir yabancıdan söz eden bir not düştü."
+      de: "In einer Skizze zu dieser Musik schrieb Sibelius von einem Fremden, der sich als der Tod erweist."
+    links: [sibelius-symphony-2]
+    source: "app: content/en/pieces/sibelius-symphony-2.md (II. Summary); content/research/sibelius-symphony-2.md"
+  - id: sibelius-symphony-2-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The scherzo of Sibelius’s Second runs straight into the finale without a break. Which earlier symphony famously does the same?"
+      tr: "Sibelius’un 2. Senfonisi’nde scherzo ara vermeden finale bağlanıyor. Daha önceki hangi senfoni bunu ünlü biçimde yapar?"
+      de: "In Sibelius’ Zweiter geht das Scherzo ohne Pause ins Finale über. Welche frühere Sinfonie tut das berühmterweise auch?"
+    options:
+      - { en: Mozart’s Symphony No. 40, tr: Mozart’ın 40. Senfonisi, de: Mozarts Sinfonie Nr. 40 }
+      - { en: Haydn’s “Surprise” Symphony, tr: Haydn’ın “Sürpriz” Senfonisi, de: Haydns Sinfonie „mit dem Paukenschlag“ }
+      - { en: Beethoven’s Fifth Symphony, tr: Beethoven’ın 5. Senfonisi, de: Beethovens Fünfte }
+      - { en: Brahms’s First Symphony, tr: Brahms’ın 1. Senfonisi, de: Brahms’ Erste }
+    answer: 2
+    fact:
+      en: "The symphony grows from tiny cells: a rising three-note figure from the first bars becomes the great theme of the finale."
+      tr: "Senfoni küçük hücrelerden büyüyor: ilk ölçülerdeki yükselen üç notalık figür finalin büyük teması oluyor."
+      de: "Die Sinfonie wächst aus kleinen Zellen: Eine aufsteigende Dreitonfigur der ersten Takte wird zum großen Thema des Finales."
+    links: [sibelius-symphony-2, beethoven-symphony-5]
+    source: "app: content/en/pieces/sibelius-symphony-2.md (The big picture, Threads); content/research/sibelius-symphony-2.md"
+  - id: sibelius-symphony-2-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Sibelius revised the symphony after its 1902 premiere. Who conducted the revised version in Stockholm in 1903?"
+      tr: "Sibelius senfoniyi 1902’deki ilk seslendirmeden sonra gözden geçirdi. Yeni versiyonu 1903’te Stockholm’de kim yönetti?"
+      de: "Sibelius überarbeitete die Sinfonie nach der Uraufführung 1902. Wer dirigierte die Neufassung 1903 in Stockholm?"
+    options:
+      - { en: Sibelius himself, tr: Sibelius’un kendisi, de: Sibelius selbst }
+      - { en: Robert Kajanus, tr: Robert Kajanus, de: Robert Kajanus }
+      - { en: Armas Järnefelt, tr: Armas Järnefelt, de: Armas Järnefelt }
+      - { en: Georg Schnéevoigt, tr: Georg Schnéevoigt, de: Georg Schnéevoigt }
+    answer: 2
+    fact:
+      en: "Järnefelt was the brother of Sibelius’s wife, Aino; Sibelius had conducted the 1902 premiere himself, with great success."
+      tr: "Järnefelt, Sibelius’un karısı Aino’nun kardeşiydi; 1902’deki ilk seslendirmeyi Sibelius kendisi yönetmiş, büyük başarı kazanmıştı."
+      de: "Järnefelt war der Bruder von Sibelius’ Frau Aino; die Uraufführung 1902 hatte Sibelius selbst dirigiert, mit großem Erfolg."
+    links: [sibelius-symphony-2]
+    source: "app: content/en/pieces/sibelius-symphony-2.md (The big picture); content/research/sibelius-symphony-2.md"

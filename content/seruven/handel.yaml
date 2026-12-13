@@ -1,0 +1,400 @@
+# Generated from content/drafts/seruven/handel.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: handel
+moments:
+- id: handel-a
+  letter: A
+  free: true
+  year: 1704
+  title:
+    en: Saved by a button
+    tr: Bir düğme sayesinde kurtuldu
+    de: Von einem Knopf gerettet
+  place:
+    en: Hamburg · 5 December 1704
+    tr: Hamburg · 5 Aralık 1704
+    de: Hamburg · 5. Dezember 1704
+  hook_image: handel-A
+  cards:
+  - kind: hook
+    text:
+      en: Outside the opera house, two young musicians draw their swords. One of them is Handel, aged nineteen.
+      tr: Opera binasının önünde iki genç müzisyen kılıç çekiyor. Biri, on dokuz yaşındaki Händel.
+      de: Vor dem Opernhaus ziehen zwei junge Musiker die Degen. Einer von ihnen ist Händel, neunzehn Jahre alt.
+    status: P
+  - kind: text
+    text:
+      en: 'Handel had come to Hamburg in 1703, aged eighteen, to play the violin and then the harpsichord in the city’s opera house. His closest friend there was Johann Mattheson, a few years older: singer, harpsichordist and composer at the same house.'
+      tr: 'Händel 1703’te, on sekiz yaşında, şehrin opera binasında önce keman, sonra klavsen çalmak için Hamburg’a gelmişti. Oradaki en yakın arkadaşı, kendisinden birkaç yaş büyük Johann Mattheson’dı: Aynı operada şarkıcı, klavsenci ve besteciydi.'
+      de: 'Händel war 1703 mit achtzehn nach Hamburg gekommen, um im Opernhaus der Stadt Violine und dann Cembalo zu spielen. Sein engster Freund dort war Johann Mattheson, einige Jahre älter: Sänger, Cembalist und Komponist am selben Haus.'
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Oper_am_G%C3%A4nsemarkt.jpg
+      credit: The Gänsemarkt opera house
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'That first summer the two went to Lübeck together, where the old organist Dieterich Buxtehude was looking for a successor. The post came with one condition: marry his daughter. Both declined and went home.'
+      tr: 'O ilk yaz ikisi birlikte Lübeck’e gitti; yaşlı orgcu Dieterich Buxtehude orada kendine bir halef arıyordu. Görevin bir şartı vardı: Kızıyla evlenmek. İkisi de istemedi ve evlerine döndü.'
+      de: 'In jenem ersten Sommer reisten die beiden zusammen nach Lübeck, wo der alte Organist Dieterich Buxtehude einen Nachfolger suchte. Die Stelle hatte eine Bedingung: die Heirat mit seiner Tochter. Beide lehnten ab und reisten heim.'
+    status: P
+  - kind: text
+    text:
+      en: On 5 December 1704 Mattheson’s opera *Cleopatra* was on stage. He sang Antony, and once his character had died he liked to come down and direct from the harpsichord. That night Handel, at the keyboard, refused to give up his seat.
+      tr: 5 Aralık 1704’te sahnede Mattheson’ın *Kleopatra* operası vardı. Mattheson Antonius’u söylüyordu; canlandırdığı kahraman ölünce aşağı inip klavsenin başından yönetmeyi severdi. O gece klavsende oturan Händel yerini vermeyi reddetti.
+      de: Am 5. Dezember 1704 stand Matthesons Oper *Cleopatra* auf dem Spielplan. Er sang den Antonius und kam, sobald seine Figur gestorben war, gern herunter, um vom Cembalo aus zu leiten. An diesem Abend weigerte sich Händel, der am Instrument saß, den Platz zu räumen.
+    status: P
+  - kind: text
+    text:
+      en: The quarrel went on after the performance and ended with swords in the square. Mattheson’s thrust struck Handel squarely, and his blade snapped. Something under Handel’s coat had stopped it. Neither man was hurt.
+      tr: Kavga gösteriden sonra da sürdü ve meydanda kılıçlarla sona erdi. Mattheson’ın hamlesi Händel’e tam isabet etti, ama kılıcın ağzı kırıldı. Händel’in ceketinin altındaki bir şey darbeyi durdurmuştu. İkisi de yaralanmadı.
+      de: Der Streit ging nach der Vorstellung weiter und endete auf dem Platz mit gezogenen Degen. Matthesons Stoß traf Händel voll, und die Klinge zerbrach. Etwas unter Händels Rock hatte sie aufgehalten. Verletzt wurde keiner.
+    status: P
+  - kind: text
+    text:
+      en: What stopped it? Mattheson, who told the story himself, said a broad metal coat button. Handel’s first biographer, John Mainwaring, wrote in 1760 that it was a score Handel happened to carry inside his coat. The button is the likelier version.
+      tr: Darbeyi ne durdurdu? Hikâyeyi bizzat anlatan Mattheson’a göre geniş, metal bir ceket düğmesi. Händel’in ilk biyografi yazarı John Mainwaring ise 1760’ta, bunun Händel’in tesadüfen ceketinin içinde taşıdığı bir partisyon olduğunu yazdı. Düğme daha akla yatkın olanı.
+      de: Was hatte die Klinge aufgehalten? Mattheson, der die Geschichte selbst erzählte, sprach von einem breiten metallenen Rockknopf. Händels erster Biograph John Mainwaring schrieb 1760, es sei eine Partitur gewesen, die Händel zufällig im Rock trug. Der Knopf ist die wahrscheinlichere Fassung.
+    status: P
+  - kind: text
+    text:
+      en: Friends made peace between them on 30 December. On 8 January 1705 Handel’s first opera, *Almira*, opened at the same house, with Mattheson singing the lead. The two wrote to each other for the rest of their lives.
+      tr: Dostları 30 Aralık’ta onları barıştırdı. 8 Ocak 1705’te Händel’in ilk operası *Almira* aynı binada sahnelendi; başrolü Mattheson söylüyordu. İkisi ömürlerinin sonuna kadar mektuplaştı.
+      de: Am 30. Dezember versöhnten Freunde die beiden. Am 8. Januar 1705 kam am selben Haus Händels erste Oper *Almira* heraus, mit Mattheson in der Hauptrolle. Die beiden schrieben einander bis an ihr Lebensende.
+    status: D
+  - kind: listen
+    piece: handel-dixit-dominus
+    text:
+      en: Two years later Handel left for Italy. In Rome, at 22, he finished a psalm setting for five voices and strings, his earliest surviving manuscript.
+      tr: İki yıl sonra Händel İtalya’ya gitti. Roma’da, 22 yaşında, beş ses ve yaylılar için bir mezmur bestesini tamamladı. Bu, elimizdeki en eski el yazması partisyonu.
+      de: Zwei Jahre später ging Händel nach Italien. In Rom vollendete er mit 22 eine Psalmvertonung für fünf Stimmen und Streicher, seine früheste erhaltene Handschrift.
+    status: D
+  - kind: sources
+    items:
+    - Johann Mattheson, *Grundlage einer Ehren-Pforte* (1740) and his notes to Mainwaring (1761)
+    - John Mainwaring, *Memoirs of the Life of the Late George Frederic Handel* (1760)
+    - Edward J. Dent, *Handel* (1934)
+- id: handel-e
+  letter: E
+  free: false
+  year: 1711
+  title:
+    en: Sparrows on the stage
+    tr: Sahnede serçeler
+    de: Spatzen auf der Bühne
+  place:
+    en: Queen’s Theatre, Haymarket, London · 24 February 1711
+    tr: Queen’s Theatre, Haymarket, Londra · 24 Şubat 1711
+    de: Queen’s Theatre, Haymarket, London · 24. Februar 1711
+  hook_image: handel-E
+  cards:
+  - kind: hook
+    text:
+      en: Handel, 26, presents his first opera for London. Soon live sparrows will be flying about its stage.
+      tr: 26 yaşındaki Händel, Londra için yazdığı ilk operayı sahneye koyuyor. Çok geçmeden sahnede canlı serçeler uçuşacak.
+      de: Händel, 26, bringt seine erste Oper für London heraus. Bald werden lebende Spatzen über die Bühne flattern.
+    status: D
+  - kind: text
+    text:
+      en: In June 1710 Handel had become music director to the Elector of Hanover. By the end of the year he was in London. Aaron Hill, manager of the Queen’s Theatre, wanted the first Italian opera written for London, with every effect his stage could produce.
+      tr: Händel Haziran 1710’da Hannover Prensi’nin müzik direktörü olmuştu. Yıl bitmeden Londra’daydı. Queen’s Theatre’ın müdürü Aaron Hill, Londra için yazılmış ilk İtalyan operasını istiyordu; hem de sahne makinelerinin sunabileceği bütün efektlerle.
+      de: Im Juni 1710 war Händel Kapellmeister des Kurfürsten von Hannover geworden. Ende des Jahres war er in London. Aaron Hill, der Leiter des Queen’s Theatre, wollte die erste italienische Oper, die eigens für London geschrieben war, mit allen Effekten, die seine Bühnenmaschinerie hergab.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Marco_Ricci_-_Rehearsal_of_an_opera_-_Google_Art_Project.jpg
+      credit: Marco Ricci, Rehearsal of an Opera, c. 1709, Yale Center for British Art
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'Hill took the plot from Tasso’s crusader epic: the knight Rinaldo and the sorceress Armida. The poet Giacomo Rossi wrote the Italian verses and marvelled in print that Handel set the whole opera in two weeks. Many tunes came from his Italian years.'
+      tr: 'Hill konuyu Tasso’nun Haçlı Seferleri destanından aldı: şövalye Rinaldo ve büyücü Armida. İtalyanca dizeleri şair Giacomo Rossi yazdı; Händel’in bütün operayı iki haftada bestelemesine şaşkınlığını basılı metinde dile getirdi. Melodilerin çoğu Händel’in İtalya yıllarından geliyordu.'
+      de: 'Hill entnahm die Handlung Tassos Epos über die Kreuzzüge: den Ritter Rinaldo und die Zauberin Armida. Der Dichter Giacomo Rossi schrieb die italienischen Verse und staunte im gedruckten Textbuch, dass Händel die ganze Oper in zwei Wochen vertont habe. Viele Melodien stammten aus seinen italienischen Jahren.'
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Handel,_Rinaldo_libretto,.jpg
+      credit: The 1711 libretto, pp. 28–29, Italian with Hill’s English facing
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'Hill promised wonders, and London got them: thunder and lightning, illuminations and fireworks on stage. Near the end of the first act, in a garden, sparrows were let loose to fly about, while flageolets and bird-calls played out of sight behind the scenery.'
+      tr: 'Hill harikalar vaat etmişti, Londra da onları gördü: sahnede gök gürültüsü ve şimşek, ışıklar ve havai fişekler. İlk perdenin sonuna doğru, bir bahçe sahnesinde serçeler salıverildi; bu arada dekorun arkasında, görünmeyen flajeoletler ve kuş düdükleri ötüyordu.'
+      de: 'Hill hatte Wunder versprochen, und London bekam sie: Donner und Blitz, Illuminationen und Feuerwerk auf der Bühne. Gegen Ende des ersten Akts, in einem Garten, ließ man Spatzen frei, während hinter den Kulissen unsichtbar Flageoletts und Vogelpfeifen erklangen.'
+    status: P
+  - kind: text
+    text:
+      en: On 6 March the essayist Joseph Addison mocked it all in *The Spectator*. He had met a man in the street, he wrote, carrying a cage of little birds bought for the opera. His own English opera, *Rosamond*, had failed in 1707.
+      tr: 6 Mart’ta denemeci Joseph Addison, *The Spectator*’da bütün bunlarla alay etti. Yazdığına göre sokakta, omzunda opera için alınmış küçük kuşlarla dolu bir kafes taşıyan bir adama rastlamıştı. Addison’ın kendi İngilizce operası *Rosamond* ise 1707’de başarısız olmuştu.
+      de: Am 6. März machte sich der Essayist Joseph Addison im *Spectator* über das alles lustig. Er sei, schrieb er, auf der Straße einem Mann begegnet, der einen Käfig voll kleiner Vögel trug, gekauft für die Oper. Addisons eigene englische Oper *Rosamond* war 1707 gescheitert.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Joseph_Addison_by_Sir_Godfrey_Kneller,_Bt.jpg
+      credit: Joseph Addison, after Godfrey Kneller, c. 1703–12
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: quote
+    text:
+      en: "“…without much Danger of being burnt; for there are several Engines filled with Water, and ready to play at a Minute’s Warning…”"
+      tr: "“…yanma tehlikesi de pek yok; çünkü suyla dolu, bir dakikada işe koyulmaya hazır birkaç yangın tulumbası bekliyor…”"
+      de: "„… ohne große Gefahr, sich zu verbrennen; denn es stehen mehrere mit Wasser gefüllte Spritzen bereit, binnen einer Minute einsatzbereit …“"
+    original: "“…without much Danger of being burnt; for there are several Engines filled with Water, and ready to play at a Minute’s Warning…”"
+    attribution:
+      en: Joseph Addison on the fireworks in *Rinaldo*, *The Spectator*, 6 March 1711
+      tr: Joseph Addison, *Rinaldo*’daki havai fişekler üzerine, *The Spectator*, 6 Mart 1711
+      de: Joseph Addison über das Feuerwerk im *Rinaldo*, *The Spectator*, 6. März 1711
+    status: D
+  - kind: text
+    text:
+      en: The public did not care. With the star castrato Nicolini as Rinaldo, the opera was the success of the season and was revived for years. Its march even ended up in *The Beggar’s Opera* of 1728, sung by a gang of highwaymen.
+      tr: Seyirci bunlara aldırmadı. Başrolde ünlü kastrato Nicolini’yle opera sezonun en büyük başarısı oldu ve yıllarca yeniden sahnelendi. Marşı 1728’de *Dilenci Operası*’na bile girdi; orada onu bir haydut çetesi söylüyordu.
+      de: Das Publikum störte das nicht. Mit dem gefeierten Kastraten Nicolini als Rinaldo wurde die Oper der Erfolg der Saison und kam jahrelang wieder auf die Bühne. Ihr Marsch landete 1728 sogar in der *Bettleroper*, gesungen von einer Bande Straßenräuber.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Nicolini.jpg
+      credit: Marco Ricci’s portrait sketch believed to show Nicolini, c. 1709
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: listen
+    piece: handel-music-for-the-royal-fireworks
+    text:
+      en: Addison’s fire engines were a joke. Thirty-eight years later, at Handel’s own fireworks night in Green Park, one of the wooden pavilions really did catch fire.
+      tr: Addison’ın yangın tulumbaları bir şakaydı. Otuz sekiz yıl sonra, Händel’in Green Park’taki kendi havai fişek gecesinde, ahşap köşklerden biri gerçekten alev aldı.
+      de: Addisons Feuerspritzen waren ein Scherz. Achtunddreißig Jahre später, bei Händels eigener Feuerwerksnacht im Green Park, fing einer der hölzernen Pavillons wirklich Feuer.
+    status: D
+  - kind: sources
+    items:
+    - Joseph Addison, *The Spectator*, No. 5, 6 March 1711
+    - Giacomo Rossi, preface to the libretto of *Rinaldo* (1711)
+    - John Gay, *The Beggar’s Opera* (1728)
+- id: handel-b
+  letter: B
+  free: false
+  year: 1717
+  title:
+    en: Music on the water
+    tr: Su üstünde müzik
+    de: Musik auf dem Wasser
+  place:
+    en: The Thames, London · 17 July 1717
+    tr: Thames Nehri, Londra · 17 Temmuz 1717
+    de: Die Themse, London · 17. Juli 1717
+  hook_image: handel-B
+  cards:
+  - kind: hook
+    text:
+      en: King George I sails upriver in an open barge. Close beside him, fifty musicians play Handel.
+      tr: Kral I. George üstü açık bir mavnayla nehrin yukarısına doğru ilerliyor. Hemen yanında elli müzisyen Händel çalıyor.
+      de: König Georg I. fährt in einer offenen Barke flussaufwärts. Dicht neben ihm spielen fünfzig Musiker Händel.
+    status: D
+  - kind: text
+    text:
+      en: At about eight in the evening the king boarded at Whitehall with a few courtiers. The rising tide carried the barges up towards Chelsea without rowing. So many boats followed, a newspaper wrote, that the whole river was covered.
+      tr: Akşam sekiz sularında kral, birkaç saraylıyla birlikte Whitehall’da mavnaya bindi. Yükselen gelgit mavnaları kürek çekmeden Chelsea’ye doğru taşıdı. Bir gazetenin yazdığına göre onları o kadar çok kayık izledi ki bütün nehir kaplanmıştı.
+      de: Gegen acht Uhr abends stieg der König mit einigen Höflingen in Whitehall an Bord. Die Flut trug die Barken ohne Ruderschlag hinauf nach Chelsea. So viele Boote folgten, schrieb eine Zeitung, dass der ganze Fluss bedeckt war.
+    status: D
+  - kind: text
+    text:
+      en: The Prussian envoy Friedrich Bonet sent Berlin the details. Baron Kielmansegge, a courtier, had paid for the evening. The fifty players had trumpets, horns, oboes, bassoons, flutes, recorders, violins and basses, but no singers.
+      tr: Prusya temsilcisi Friedrich Bonet ayrıntıları Berlin’e bildirdi. Geceyi saraydan Baron Kielmansegge karşılamıştı. Elli müzisyenin elinde trompetler, kornolar, obualar, fagotlar, flütler, blok flütler, kemanlar ve baslar vardı; şarkıcı yoktu.
+      de: Der preußische Gesandte Friedrich Bonet schickte die Einzelheiten nach Berlin. Baron Kielmansegg, ein Höfling, hatte den Abend bezahlt. Die fünfzig Musiker spielten Trompeten, Hörner, Oboen, Fagotte, Querflöten, Blockflöten, Violinen und Bässe, aber es gab keine Sänger.
+    status: D
+  - kind: quote
+    text:
+      en: "“…which his Majesty liked so well, that he caus’d it to be plaid over three times in going and returning.”"
+      tr: "“…Majesteleri müziği o kadar beğendi ki gidişte ve dönüşte üç kez çaldırdı.”"
+      de: "„… was Seiner Majestät so gut gefiel, dass er es auf der Hin- und Rückfahrt dreimal spielen ließ.“"
+    original: "“…which his Majesty liked so well, that he caus’d it to be plaid over three times in going and returning.”"
+    attribution:
+      en: "*The Daily Courant*, London, 19 July 1717"
+      tr: "*The Daily Courant*, Londra, 19 Temmuz 1717"
+      de: "*The Daily Courant*, London, 19. Juli 1717"
+    status: D
+  - kind: text
+    text:
+      en: 'Each time took about an hour, Bonet wrote: twice before supper and once after. Supper was in a villa at Chelsea, where the king arrived an hour after midnight. He was back at St James’s at half past four in the morning.'
+      tr: 'Bonet’nin yazdığına göre her seferi bir saat kadar sürdü: İkisi akşam yemeğinden önce, biri sonra. Yemek Chelsea’deki bir köşkteydi; kral oraya gece yarısından bir saat sonra vardı. Sabah dört buçukta St James’s Sarayı’na dönmüştü.'
+      de: 'Jeder Durchgang dauerte etwa eine Stunde, schrieb Bonet: zweimal vor dem Souper, einmal danach. Das Souper fand in einer Villa in Chelsea statt, wo der König eine Stunde nach Mitternacht eintraf. Um halb fünf Uhr morgens war er wieder in St James’s.'
+    status: D
+  - kind: text
+    text:
+      en: Forty-three years later, Handel’s first biographer told another story. Handel, Mainwaring wrote, had angered the king by deserting his post in Hanover, and the *Water Music* was a surprise to win back his favour. It worked, he said.
+      tr: Kırk üç yıl sonra Händel’in ilk biyografi yazarı başka bir hikâye anlattı. Mainwaring’e göre Händel, Hannover’deki görevini bırakıp gittiği için kralı kızdırmıştı; *Su Müziği* de onun gönlünü yeniden kazanmak için hazırlanmış bir sürprizdi. Ona göre işe de yaradı.
+      de: Dreiundvierzig Jahre später erzählte Händels erster Biograph eine andere Geschichte. Händel, so Mainwaring, habe den König verärgert, weil er seinen Posten in Hannover im Stich gelassen hatte, und die *Wassermusik* sei eine Überraschung gewesen, um ihn zu versöhnen. Es habe funktioniert.
+    status: L
+  - kind: text
+    text:
+      en: It is a good story, and probably untrue. Bonet’s report, found in the Prussian archives in the 20th century, mentions no quarrel. The king had already had Handel’s Hanover salary arrears paid, and he went to Handel’s operas.
+      tr: Güzel bir hikâye, ama büyük olasılıkla doğru değil. Bonet’nin 20. yüzyılda Prusya arşivlerinde bulunan raporu herhangi bir küslükten söz etmiyor. Kral, Händel’in Hannover’den kalan maaş borcunu çoktan ödetmişti; operalarına da gidiyordu.
+      de: Eine schöne Geschichte, aber wohl nicht wahr. Bonets Bericht, im 20. Jahrhundert im preußischen Archiv entdeckt, erwähnt keinen Streit. Der König hatte Händel schon die ausstehenden Hannoveraner Bezüge auszahlen lassen und besuchte seine Opern.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:GeorgIvonGro%C3%9FbritannienGeorgFriedrichHaendelHamman.jpg
+      credit: Edouard Hamman, Handel and George I on the Thames (19th century), a painting of Mainwaring’s legend
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: listen
+    piece: handel-music-for-the-royal-fireworks
+    text:
+      en: 'Thirty-two years later another king, George II, asked Handel for open-air music: wind and drums, and if possible “no fiddles”.'
+      tr: 'Otuz iki yıl sonra bir başka kral, II. George, Händel’den açık hava için bir müzik istedi: Üflemeliler ve davullar; mümkünse “keman olmasın”.'
+      de: 'Zweiunddreißig Jahre später wünschte sich ein anderer König, Georg II., von Händel Musik für draußen: Bläser und Trommeln, möglichst ohne Geigen.'
+    status: D
+  - kind: sources
+    items:
+    - "*The Daily Courant*, 19 July 1717"
+    - Friedrich Bonet’s report to Berlin, 19 July 1717
+    - John Mainwaring, *Memoirs of the Life of the Late George Frederic Handel* (1760)
+    - preface to the Halle Handel Edition, *Water Music* (Bärenreiter)
+- id: handel-c
+  letter: C
+  free: false
+  year: 1741
+  title:
+    en: Twenty-four days
+    tr: Yirmi dört gün
+    de: Vierundzwanzig Tage
+  place:
+    en: London · 22 August 1741
+    tr: Londra · 22 Ağustos 1741
+    de: London · 22. August 1741
+  hook_image: handel-C
+  cards:
+  - kind: hook
+    text:
+      en: Handel, 56, begins a new score on words a friend has chosen from the Bible. Twenty-four days later it is finished.
+      tr: 56 yaşındaki Händel, bir dostunun Kutsal Kitap’tan seçtiği sözler üzerine yeni bir partisyona başlıyor. Yirmi dört gün sonra eser bitmiş olacak.
+      de: Händel, 56, beginnt eine neue Partitur auf Worte, die ein Freund aus der Bibel ausgewählt hat. Vierundzwanzig Tage später ist sie fertig.
+    status: D
+  - kind: text
+    text:
+      en: Early that year his last Italian opera had closed after three performances, and he gave the genre up. His friend Charles Jennens, a wealthy, devout landowner, had put together a text for him from the Bible. “The Subject is Messiah,” Jennens wrote in July.
+      tr: 'O yılın başında son İtalyanca operası üç temsilden sonra kapanmış, Händel de bu türü bırakmıştı. Varlıklı ve dindar bir toprak sahibi olan dostu Charles Jennens, onun için Kutsal Kitap’tan bir metin derlemişti. Jennens temmuzda şöyle yazdı: “Konu Mesih’tir.”'
+      de: Anfang des Jahres war seine letzte italienische Oper nach drei Vorstellungen abgesetzt worden, und Händel gab die Gattung auf. Sein Freund Charles Jennens, ein wohlhabender, frommer Landbesitzer, hatte ihm einen Text aus der Bibel zusammengestellt. „Das Thema ist der Messias“, schrieb Jennens im Juli.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Mason_Chamberlin_-_Portrait_of_Charles_Jennens.jpg
+      credit: Mason Chamberlin, portrait of Charles Jennens (dated 1750 on Commons)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'The autograph shows the pace: Part One sketched by 28 August, Part Two by 6 September, Part Three by 12 September. For a few numbers he reworked Italian duets he had just written. At the end he wrote “SDG”: to God alone the glory.'
+      tr: 'El yazması partisyon hızı gösteriyor: Birinci Bölüm 28 Ağustos’ta, İkinci Bölüm 6 Eylül’de, Üçüncü Bölüm 12 Eylül’de taslak halinde bitmişti. Birkaç parça için yeni yazdığı İtalyanca düetleri elden geçirdi. Sona “SDG” yazdı: Yalnızca Tanrı’ya şan olsun.'
+      de: 'Das Autograph zeigt das Tempo: Teil I war am 28. August skizziert, Teil II am 6. September, Teil III am 12. September. Für einige Nummern arbeitete er italienische Duette um, die er gerade geschrieben hatte. Ans Ende schrieb er „SDG“: Gott allein die Ehre.'
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:H%C3%A4ndel_Beginning_of_Hallelujah_Autograph.jpg
+      credit: A page of the Messiah autograph (Hallelujah chorus)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'A later story says a servant found him in tears, saying he had seen all heaven before him. No contemporary source supports it. The dates in the autograph show something plainer: a practised composer working very fast.'
+      tr: 'Sonradan çıkan bir hikâyeye göre bir hizmetkâr onu gözyaşları içinde bulmuş, Händel de bütün cenneti karşısında gördüğünü söylemiş. Bunu destekleyen bir çağdaş kaynak yok. El yazmasındaki tarihler daha sade bir şey gösteriyor: Çok hızlı çalışan, deneyimli bir besteci.'
+      de: 'Eine spätere Geschichte erzählt, ein Diener habe ihn in Tränen gefunden, und Händel habe gesagt, er habe den ganzen Himmel vor sich gesehen. Keine zeitgenössische Quelle stützt das. Die Daten im Autograph zeigen etwas Nüchterneres: einen geübten Komponisten, der sehr schnell arbeitete.'
+    status: L
+  - kind: text
+    text:
+      en: Its first performance was not in London but in Dublin, where Handel spent the winter. For 13 April 1742 the organisers asked ladies to come without hoops and gentlemen without swords, so that 700 people could fit into the hall in Fishamble Street.
+      tr: Eserin ilk seslendirmesi Londra’da değil, Händel’in kışı geçirdiği Dublin’de yapıldı. Düzenleyiciler 13 Nisan 1742 için hanımlardan kabarık etekleri altındaki çemberleri, beylerden de kılıçlarını evde bırakmalarını rica etti. Böylece Fishamble Street’teki salona 700 kişi sığabildi.
+      de: Die erste Aufführung fand nicht in London statt, sondern in Dublin, wo Händel den Winter verbrachte. Für den 13. April 1742 baten die Veranstalter die Damen, ohne Reifröcke, und die Herren, ohne Degen zu kommen, damit 700 Menschen in den Saal in der Fishamble Street passten.
+    status: P
+  - kind: text
+    text:
+      en: The takings, about £400, went to three charities and freed 142 prisoners held for debt. London, a year later, was cooler. Some asked whether a playhouse was a fit place for sacred words, and Handel cut the planned performances from six to three.
+      tr: Yaklaşık 400 sterlinlik hasılat üç hayır kurumuna gitti ve borç yüzünden hapsedilmiş 142 kişinin serbest kalmasını sağladı. Bir yıl sonra Londra daha soğuk davrandı. Bazıları bir tiyatronun kutsal sözlere yakışıp yakışmadığını sordu; Händel planladığı altı temsili üçe indirdi.
+      de: Die Einnahmen, rund 400 Pfund, gingen an drei wohltätige Einrichtungen und befreiten 142 Menschen aus dem Schuldgefängnis. London reagierte ein Jahr später kühler. Manche fragten, ob ein Theater der rechte Ort für heilige Worte sei, und Händel kürzte die geplanten sechs Aufführungen auf drei.
+    status: D
+  - kind: text
+    text:
+      en: The story that George II stood up for the Hallelujah chorus appears only decades later, at second hand. There is no convincing evidence that he was ever at a performance. Audiences stand all the same, to this day.
+      tr: II. George’un “Hallelujah” korosunda ayağa kalktığı hikâyesi ancak onlarca yıl sonra, ikinci elden ortaya çıkıyor. Kralın bir seslendirmede bulunduğuna dair ikna edici bir kanıt yok. Dinleyiciler yine de bugün hâlâ ayağa kalkıyor.
+      de: Die Geschichte, Georg II. sei beim Halleluja-Chor aufgestanden, taucht erst Jahrzehnte später auf, aus zweiter Hand. Für seine Anwesenheit bei einer Aufführung gibt es keinen überzeugenden Beleg. Das Publikum steht trotzdem auf, bis heute.
+    status: L
+  - kind: text
+    text:
+      en: From 1750 Handel gave *Messiah* every spring for the Foundling Hospital, a London home for abandoned children. These concerts helped make it famous. In his will he left the hospital a copy of the score.
+      tr: Händel 1750’den itibaren *Mesih*’i her bahar, Londra’da terk edilmiş çocuklara bakan Foundling Hospital yararına seslendirdi. Eseri ünlü yapan bu konserler oldu. Vasiyetinde hastaneye partisyonun bir kopyasını bıraktı.
+      de: Ab 1750 führte Händel den *Messias* jedes Frühjahr zugunsten des Foundling Hospital auf, eines Londoner Heims für ausgesetzte Kinder. Diese Konzerte machten das Werk berühmt. In seinem Testament vermachte er dem Haus eine Abschrift der Partitur.
+    status: D
+  - kind: listen
+    piece: handel-music-for-the-royal-fireworks
+    text:
+      en: Handel’s first concert for the hospital, in May 1749, included the music he had just written for a royal fireworks night.
+      tr: Händel’in bu hastane için verdiği ilk konser, Mayıs 1749’da, bir kraliyet havai fişek gecesi için yeni yazdığı müziği de içeriyordu.
+      de: Händels erstes Konzert für das Heim im Mai 1749 brachte auch die Musik, die er gerade für ein königliches Feuerwerk geschrieben hatte.
+    status: D
+  - kind: sources
+    items:
+    - Charles Jennens to Edward Holdsworth, 10 July 1741
+    - Handel’s autograph of *Messiah* (British Library)
+    - "*Faulkner’s Dublin Journal*, April 1742"
+    - 'Donald Burrows, *Handel: Messiah* (1991)'
+- id: handel-d
+  letter: D
+  free: false
+  year: 1751
+  title:
+    en: "“How dark, O Lord”"
+    tr: "“Ne karanlık, ey Rab”"
+    de: "„Wie dunkel, Herr“"
+  place:
+    en: London · 13 February 1751
+    tr: Londra · 13 Şubat 1751
+    de: London · 13. Februar 1751
+  hook_image: handel-D
+  cards:
+  - kind: hook
+    text:
+      en: Handel, 65, stops in the middle of a chorus. His left eye has failed him.
+      tr: 65 yaşındaki Händel bir koronun ortasında duruyor. Sol gözü onu yarı yolda bıraktı.
+      de: Händel, 65, hält mitten in einem Chor inne. Sein linkes Auge versagt.
+    status: D
+  - kind: text
+    text:
+      en: He was writing *Jephtha*, about a father bound by a vow to sacrifice his daughter, and had reached the chorus “How dark, O Lord, are thy decrees”. In German, he noted in the score that his left eye had grown too weak to go on.
+      tr: Bir yemin yüzünden kızını kurban etmek zorunda kalan bir babayı anlatan *Jephtha*’yı yazıyordu ve “Ne karanlık, ey Rab, senin hükümlerin” korosuna gelmişti. Partisyona Almanca, sol gözü fazla zayıfladığı için devam edemediğini not etti.
+      de: Er schrieb an *Jephtha*, der Geschichte eines Vaters, den ein Gelübde zwingt, seine Tochter zu opfern, und war beim Chor „How dark, O Lord, are thy decrees“ angelangt. Auf Deutsch vermerkte er in der Partitur, sein linkes Auge sei zu schwach geworden, um weiterzuarbeiten.
+    status: D
+  - kind: quote
+    text:
+      en: "“How dark, O Lord, are thy decrees, / All hid from mortal sight!”"
+      tr: "“Ne karanlık, ey Rab, senin hükümlerin, / Ölümlü gözden hep gizli!”"
+      de: "„Wie dunkel, Herr, sind deine Ratschlüsse, / allen sterblichen Augen verborgen!“"
+    original: "“How dark, O Lord, are thy decrees, / All hid from mortal sight!”"
+    attribution:
+      en: Thomas Morell, *Jephtha* (1751), the chorus Handel was setting
+      tr: Thomas Morell, *Jephtha* (1751), Händel’in o sırada bestelediği koro
+      de: Thomas Morell, *Jephtha* (1751), der Chor, an dem Händel gerade schrieb
+    status: D
+  - kind: text
+    text:
+      en: After a pause he went on and finished the score on 30 August 1751. It was his last new oratorio. In February 1752 he presented it at Covent Garden. By then his sight was failing fast.
+      tr: Bir aradan sonra çalışmayı sürdürdü ve partisyonu 30 Ağustos 1751’de bitirdi. Bu, yazdığı son yeni oratoryo oldu. Şubat 1752’de eseri Covent Garden’da sahneye koydu. Gözleri o sırada hızla kötüleşiyordu.
+      de: Nach einer Pause arbeitete er weiter und schloss die Partitur am 30. August 1751 ab. Es war sein letztes neues Oratorium. Im Februar 1752 brachte er es in Covent Garden heraus. Da ließ sein Augenlicht schon rasch nach.
+    status: D
+  - kind: text
+    text:
+      en: Later in 1752 the surgeon William Bromfield operated on his eyes; any relief was brief. Soon he was blind. In 1758, it seems, the travelling oculist John Taylor, who had operated on Bach, tried again, without success.
+      tr: 1752’nin ilerleyen aylarında cerrah William Bromfield gözlerini ameliyat etti; sağladığı rahatlama kısa sürdü. Çok geçmeden Händel kör oldu. 1758’de, anlaşılan o ki, daha önce Bach’ı da ameliyat etmiş olan gezgin göz doktoru John Taylor bir kez daha denedi; sonuç alamadı.
+      de: Später im Jahr 1752 operierte der Chirurg William Bromfield seine Augen; die Linderung hielt nicht an. Bald war Händel blind. 1758 versuchte es offenbar noch der reisende Okulist John Taylor, der schon Bach operiert hatte, ohne Erfolg.
+    status: P
+  - kind: text
+    text:
+      en: He did not retire. With his former pupil John Christopher Smith directing, he kept up his oratorio seasons in Lent, and still played the organ in them, from memory.
+      tr: Emekliye ayrılmadı. Eski öğrencisi John Christopher Smith’in yönetiminde her perhiz döneminde oratoryo konserlerini sürdürdü ve bu konserlerde hâlâ ezberden org çaldı.
+      de: Zurückgezogen hat er sich nicht. Sein früherer Schüler John Christopher Smith leitete die Aufführungen, und Händel hielt seine Oratorienspielzeiten in der Fastenzeit aufrecht. Die Orgel spielte er darin weiterhin, aus dem Gedächtnis.
+    status: P
+  - kind: text
+    text:
+      en: On 6 April 1759 he was at Covent Garden for *Messiah*, for the last time. He died at home in Brook Street on 14 April, the day before Easter. Six days later more than 3,000 people saw him buried in Westminster Abbey.
+      tr: 6 Nisan 1759’da son kez Covent Garden’da *Mesih* seslendirmesindeydi. 14 Nisan’da, Paskalya’dan bir gün önce, Brook Street’teki evinde öldü. Altı gün sonra Westminster Abbey’deki cenazesinde 3.000’den fazla kişi vardı.
+      de: Am 6. April 1759 war er zum letzten Mal bei einer Aufführung des *Messias* in Covent Garden. Er starb am 14. April, dem Tag vor Ostern, in seinem Haus in der Brook Street. Sechs Tage später wurde er in der Westminster Abbey beigesetzt; mehr als 3.000 Menschen kamen.
+    status: D
+  - kind: listen
+    piece: handel-dixit-dominus
+    text:
+      en: His earliest surviving manuscript is a psalm he finished in Rome in April 1707, aged 22.
+      tr: Elimizdeki en eski el yazması, 22 yaşında, Nisan 1707’de Roma’da bitirdiği bir mezmur.
+      de: Seine früheste erhaltene Handschrift ist ein Psalm, den er im April 1707 mit 22 Jahren in Rom vollendete.
+    status: D
+  - kind: sources
+    items:
+    - Handel’s autograph of *Jephtha* (British Library)
+    - Thomas Morell, libretto of *Jephtha* (1751)
+    - "*London Evening Post*, April 1759"
+    - Charles Burney, *An Account of the Musical Performances … in Commemoration of Handel* (1785)

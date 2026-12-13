@@ -1,0 +1,100 @@
+piece: mozart-clarinet-concerto
+questions:
+  - id: mozart-clarinet-concerto-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Mozart wrote his Clarinet Concerto for a friend, a Viennese clarinettist. Who?"
+      tr: "Mozart Klarnet Konçertosu’nu Viyanalı bir klarnetçi olan dostu için yazdı. Kimdi?"
+      de: "Mozart schrieb sein Klarinettenkonzert für einen Freund, einen Wiener Klarinettisten. Für wen?"
+    options:
+      - { en: Anton Stadler, tr: Anton Stadler, de: Anton Stadler }
+      - { en: Anton Stoll, tr: Anton Stoll, de: Anton Stoll }
+      - { en: Joseph Leutgeb, tr: Joseph Leutgeb, de: Joseph Leutgeb }
+      - { en: Michael Puchberg, tr: Michael Puchberg, de: Michael Puchberg }
+    answer: 0
+    fact:
+      en: "Stadler played a special instrument with extra low notes, the basset clarinet."
+      tr: "Stadler ek pes notaları olan özel bir çalgı çalıyordu: basset klarnet."
+      de: "Stadler spielte ein besonderes Instrument mit zusätzlichen tiefen Tönen: die Bassettklarinette."
+    links: [mozart-clarinet-concerto]
+    source: "app: content/en/pieces/mozart-clarinet-concerto.md (The big picture)"
+
+  - id: mozart-clarinet-concerto-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Mozart finished the Clarinet Concerto in October 1791, about two months before his death. What place does it hold among his works?"
+      tr: "Mozart Klarnet Konçertosu’nu Ekim 1791’de, ölümünden yaklaşık iki ay önce bitirdi. Eserleri arasında nasıl bir yeri var?"
+      de: "Mozart vollendete das Klarinettenkonzert im Oktober 1791, etwa zwei Monate vor seinem Tod. Welchen Platz hat es in seinem Werk?"
+    options:
+      - { en: His last concerto, tr: Son konçertosu, de: Sein letztes Konzert }
+      - { en: His first wind concerto, tr: İlk nefesli konçertosu, de: Sein erstes Bläserkonzert }
+      - { en: His only work with clarinet, tr: Klarnetli tek eseri, de: Sein einziges Werk mit Klarinette }
+      - { en: His only concerto in A major, tr: La majördeki tek konçertosu, de: Sein einziges Konzert in A-Dur }
+    answer: 0
+    fact:
+      en: "The finale is a rondo in a skipping six-beat rhythm, with one episode that turns unexpectedly dark."
+      tr: "Final, sekerek ilerleyen altı vuruşlu bir ritimde bir rondodur; ara bölümlerinden biri beklenmedik biçimde kararır."
+      de: "Das Finale ist ein Rondo in hüpfendem Sechserrhythmus, und eine seiner Episoden verdunkelt sich unerwartet."
+    links: [mozart-clarinet-concerto]
+    source: "app: content/en/pieces/mozart-clarinet-concerto.md (The big picture; III. Rondo)"
+
+  - id: mozart-clarinet-concerto-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Mozart’s own score of the Clarinet Concerto survives."
+      tr: "Efsane mi, gerçek mi? Mozart’ın Klarnet Konçertosu için kendi eliyle yazdığı partisyon günümüze ulaştı."
+      de: "Mythos oder Wahrheit? Mozarts eigene Partitur des Klarinettenkonzerts ist erhalten."
+    answer: myth
+    verdict:
+      en: "Myth. It is lost; the first print, around 1801, rewrote the solo part for the ordinary clarinet."
+      tr: "Efsane. Partisyon kayıp; 1801 dolaylarındaki ilk baskı solo partiyi sıradan klarnet için yeniden yazdı."
+      de: "Mythos. Sie ist verloren; der Erstdruck um 1801 richtete die Solostimme für die gewöhnliche Klarinette ein."
+    fact:
+      en: "In that print many of the lowest passages, written for Stadler’s extra low notes, were moved up."
+      tr: "O baskıda, Stadler’in ek pes notaları için yazılmış en pes pasajların çoğu yukarı taşındı."
+      de: "In diesem Druck wurden viele der tiefsten Passagen, geschrieben für Stadlers zusätzliche tiefe Töne, nach oben verlegt."
+    links: [mozart-clarinet-concerto]
+    source: "app: content/en/pieces/mozart-clarinet-concerto.md (The big picture)"
+
+  - id: mozart-clarinet-concerto-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The concerto’s orchestra is light. Which instruments, often used by Mozart, are left out?"
+      tr: "Konçertonun orkestrası hafiftir. Mozart’ın sık kullandığı hangi çalgılar yer almaz?"
+      de: "Das Orchester des Konzerts ist leicht besetzt. Welche Instrumente, die Mozart oft einsetzte, fehlen?"
+    options:
+      - { en: "Oboes, trumpets and drums", tr: "Obua, trompet ve davul", de: "Oboen, Trompeten und Pauken" }
+      - { en: "Flutes, bassoons and horns", tr: "Flüt, fagot ve korno", de: "Flöten, Fagotte und Hörner" }
+      - { en: Violas and cellos, tr: Viyola ve viyolonseller, de: Bratschen und Celli }
+      - { en: All the strings, tr: Bütün yaylılar, de: Alle Streicher }
+    answer: 0
+    fact:
+      en: "In every movement the clarinet leaps between its bright top notes and its dark, woody bottom ones, like two voices talking."
+      tr: "Her bölümde klarnet parlak tiz notalarıyla koyu, tahtamsı pes notaları arasında sıçrar; sanki iki ses konuşur."
+      de: "In jedem Satz springt die Klarinette zwischen hellen hohen und dunklen, holzigen tiefen Tönen, als sprächen zwei Stimmen miteinander."
+    links: [mozart-clarinet-concerto]
+    source: "app: content/en/pieces/mozart-clarinet-concerto.md (The big picture; I; Threads)"
+
+  - id: mozart-clarinet-concerto-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "The first movement grew out of an unfinished concerto that Mozart abandoned after about 200 bars. For which instrument?"
+      tr: "Birinci bölüm, Mozart’ın yaklaşık 200 ölçüden sonra yarıda bıraktığı bir konçertodan doğdu. Hangi çalgı için?"
+      de: "Der erste Satz ging aus einem unvollendeten Konzert hervor, das Mozart nach etwa 200 Takten liegen ließ. Für welches Instrument?"
+    options:
+      - { en: Basset horn, tr: Basset korno, de: Bassetthorn }
+      - { en: Oboe, tr: Obua, de: Oboe }
+      - { en: Bassoon, tr: Fagot, de: Fagott }
+      - { en: Flute, tr: Flüt, de: Flöte }
+    answer: 0
+    fact:
+      en: "Despite its name, the basset horn is no horn: it is a larger relative of the clarinet."
+      tr: "Adına rağmen basset korno bir korno değildir; klarnetin daha büyük bir akrabasıdır."
+      de: "Trotz seines Namens ist das Bassetthorn kein Horn, sondern ein größerer Verwandter der Klarinette."
+    links: [mozart-clarinet-concerto]
+    source: "app: content/en/pieces/mozart-clarinet-concerto.md (The big picture); content/research/mozart-clarinet-concerto.md (K. 621b, bar 199)"

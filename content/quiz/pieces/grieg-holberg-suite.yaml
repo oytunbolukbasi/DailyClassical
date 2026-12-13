@@ -1,0 +1,97 @@
+piece: grieg-holberg-suite
+questions:
+  - id: grieg-holberg-suite-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Grieg wrote the Holberg Suite for the 200th birthday of Ludvig Holberg. What was Holberg?"
+      tr: "Grieg, Holberg Süiti’ni Ludvig Holberg’in 200. doğum yılı için yazdı. Holberg kimdi?"
+      de: "Grieg schrieb die Holberg-Suite zum 200. Geburtstag von Ludvig Holberg. Was war Holberg?"
+    options:
+      - { en: "A playwright", tr: "Bir oyun yazarı", de: "Ein Dramatiker" }
+      - { en: "A painter", tr: "Bir ressam", de: "Ein Maler" }
+      - { en: "A composer", tr: "Bir besteci", de: "Ein Komponist" }
+      - { en: "A polar explorer", tr: "Bir kutup kâşifi", de: "Ein Polarforscher" }
+    answer: 0
+    fact:
+      en: "Holberg (1684–1754) became the great playwright of Denmark–Norway and is sometimes called the Molière of the North."
+      tr: "Holberg (1684–1754) Danimarka-Norveç’in büyük oyun yazarı oldu; ona bazen “Kuzeyin Molière’i” denir."
+      de: "Holberg (1684–1754) wurde der große Dramatiker Dänemark-Norwegens und wird bisweilen der Molière des Nordens genannt."
+    links: [grieg-holberg-suite]
+    source: "app: content/en/pieces/grieg-holberg-suite.md; content/research/grieg-holberg-suite.md"
+  - id: grieg-holberg-suite-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The Holberg Suite is best known for string orchestra. For what did Grieg write it first?"
+      tr: "Holberg Süiti en çok yaylı orkestra versiyonuyla tanınır. Grieg onu ilk önce ne için yazdı?"
+      de: "Die Holberg-Suite kennt man vor allem für Streichorchester. Wofür schrieb Grieg sie zuerst?"
+    options:
+      - { en: "Solo piano", tr: "Solo piyano", de: "Klavier solo" }
+      - { en: "Organ", tr: "Org", de: "Orgel" }
+      - { en: "Violin and piano", tr: "Keman ve piyano", de: "Violine und Klavier" }
+      - { en: "String quartet", tr: "Yaylı çalgılar dörtlüsü", de: "Streichquartett" }
+    answer: 0
+    fact:
+      en: "Grieg played the piano version himself in December 1884; the string version was first heard in Bergen in March 1885."
+      tr: "Grieg piyano versiyonunu Aralık 1884’te kendisi çaldı; yaylı orkestra versiyonu ilk kez Mart 1885’te Bergen’de duyuldu."
+      de: "Die Klavierfassung spielte Grieg im Dezember 1884 selbst; die Fassung für Streicher erklang erstmals im März 1885 in Bergen."
+    links: [grieg-holberg-suite]
+    source: "app: content/en/pieces/grieg-holberg-suite.md; content/research/grieg-holberg-suite.md"
+  - id: grieg-holberg-suite-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The third movement frames a musette, a country dance. Which instrument is it named after?"
+      tr: "Üçüncü bölümün ortasında bir köy dansı, bir musette var. Adını hangi çalgıdan alır?"
+      de: "Der dritte Satz umrahmt eine Musette, einen ländlichen Tanz. Nach welchem Instrument ist sie benannt?"
+    options:
+      - { en: "A small bagpipe", tr: "Küçük bir gayda", de: "Einem kleinen Dudelsack" }
+      - { en: "A lute", tr: "Bir lavta", de: "Einer Laute" }
+      - { en: "A shepherd’s flute", tr: "Bir çoban kavalı", de: "Einer Hirtenflöte" }
+      - { en: "A harpsichord", tr: "Bir klavsen", de: "Einem Cembalo" }
+    answer: 0
+    fact:
+      en: "Under the musette’s tune the low strings hold one long, buzzing note, as a bagpipe’s drone would."
+      tr: "Musette’in ezgisinin altında pes yaylılar, gaydanın dem sesi gibi uzun ve vızıldayan tek bir nota tutar."
+      de: "Unter der Melodie der Musette halten die tiefen Streicher einen langen, summenden Ton, wie der Bordun eines Dudelsacks."
+    links: [grieg-holberg-suite]
+    source: "app: content/en/pieces/grieg-holberg-suite.md"
+  - id: grieg-holberg-suite-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In the closing Rigaudon, two solo players race along over plucked chords. Which two instruments are they?"
+      tr: "Kapanıştaki Rigaudon’da iki solist, parmakla çekilen akorların üzerinde birlikte koşar. Hangi iki çalgı?"
+      de: "Im abschließenden Rigaudon jagen zwei Solostimmen über gezupften Akkorden dahin. Welche zwei Instrumente sind es?"
+    options:
+      - { en: "Violin and viola", tr: "Keman ve viyola", de: "Violine und Bratsche" }
+      - { en: "Two violins", tr: "İki keman", de: "Zwei Violinen" }
+      - { en: "Violin and cello", tr: "Keman ve viyolonsel", de: "Violine und Violoncello" }
+      - { en: "Viola and cello", tr: "Viyola ve viyolonsel", de: "Bratsche und Violoncello" }
+    answer: 0
+    fact:
+      en: "A solo cello has its own moment earlier, in the middle of the slow Sarabande."
+      tr: "Daha önce, ağır Sarabande’ın ortasında solo bir viyolonsel de öne çıkar."
+      de: "Ein Solo-Violoncello hat seinen eigenen Auftritt schon früher, in der Mitte der langsamen Sarabande."
+    links: [grieg-holberg-suite]
+    source: "app: content/en/pieces/grieg-holberg-suite.md"
+  - id: grieg-holberg-suite-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Holberg and Grieg were born in the same town, which celebrated Holberg’s bicentenary in 1884. Which town?"
+      tr: "Holberg ile Grieg aynı şehirde doğdu; o şehir 1884’te Holberg’in 200. yılını kutladı. Hangi şehir?"
+      de: "Holberg und Grieg wurden in derselben Stadt geboren, die 1884 Holbergs 200. Geburtstag feierte. In welcher?"
+    options:
+      - { en: "Bergen", tr: "Bergen", de: "Bergen" }
+      - { en: "Copenhagen", tr: "Kopenhag", de: "Kopenhagen" }
+      - { en: "Christiania (Oslo)", tr: "Christiania (Oslo)", de: "Christiania (Oslo)" }
+      - { en: "Trondheim", tr: "Trondheim", de: "Trondheim" }
+    answer: 0
+    fact:
+      en: "Grieg joked that the suite, with its old French dances, was a “periwig piece”."
+      tr: "Grieg eski Fransız danslarıyla dolu bu süit için şakayla “peruk parçası” dedi."
+      de: "Grieg nannte die Suite mit ihren alten französischen Tänzen scherzhaft ein „Perückenstück“."
+    links: [grieg-holberg-suite]
+    source: "app: content/en/pieces/grieg-holberg-suite.md; content/research/grieg-holberg-suite.md"

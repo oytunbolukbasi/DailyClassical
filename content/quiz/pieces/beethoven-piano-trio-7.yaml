@@ -1,0 +1,100 @@
+piece: beethoven-piano-trio-7
+questions:
+  - id: beethoven-piano-trio-7-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The “Archduke” Trio takes its nickname from its dedicatee, Beethoven’s pupil and patron. Who was he?"
+      tr: "“Arşidük” Triosu lakabını, Beethoven’ın öğrencisi ve hamisi olan ithaf edildiği kişiden alır. Kimdi?"
+      de: "Das „Erzherzog-Trio“ hat seinen Beinamen vom Widmungsträger, Beethovens Schüler und Gönner. Wer war er?"
+    options:
+      - { en: Archduke Rudolph of Austria, tr: Avusturya Arşidükü Rudolph, de: Erzherzog Rudolph von Österreich }
+      - { en: Prince Lobkowitz, tr: Prens Lobkowitz, de: Fürst Lobkowitz }
+      - { en: Count Razumovsky, tr: Kont Razumovsky, de: Graf Rasumowsky }
+      - { en: Count Waldstein, tr: Kont Waldstein, de: Graf Waldstein }
+    answer: 0
+    fact:
+      en: "Rudolph, the Emperor’s youngest brother, received more than a dozen dedications from Beethoven, among them the Emperor Concerto and the Missa solemnis."
+      tr: "İmparatorun en küçük kardeşi Rudolph’a Beethoven bir düzineden fazla eser ithaf etti; aralarında İmparator Konçertosu ve Missa solemnis de var."
+      de: "Rudolph, dem jüngsten Bruder des Kaisers, widmete Beethoven mehr als ein Dutzend Werke, darunter das 5. Klavierkonzert und die Missa solemnis."
+    links: [beethoven-piano-trio-7]
+    source: "app: content/en/pieces/beethoven-piano-trio-7.md (The big picture); content/research/beethoven-piano-trio-7.md §3"
+
+  - id: beethoven-piano-trio-7-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Who played the piano at the first public performance of the “Archduke” Trio in Vienna in April 1814?"
+      tr: "“Arşidük” Triosu Nisan 1814’te Viyana’da halk önünde ilk kez çalındığında piyanoda kim vardı?"
+      de: "Wer saß bei der ersten öffentlichen Aufführung des „Erzherzog-Trios“ im April 1814 in Wien am Klavier?"
+    options:
+      - { en: Beethoven himself, tr: Beethoven’ın kendisi, de: Beethoven selbst }
+      - { en: Archduke Rudolph, tr: Arşidük Rudolph, de: Erzherzog Rudolph }
+      - { en: Carl Czerny, tr: Carl Czerny, de: Carl Czerny }
+      - { en: Ferdinand Ries, tr: Ferdinand Ries, de: Ferdinand Ries }
+    answer: 0
+    fact:
+      en: "After a repeat performance a few weeks later, Beethoven never played in public as a pianist again."
+      tr: "Birkaç hafta sonraki bir tekrarın ardından Beethoven bir daha hiç piyanist olarak halk önüne çıkmadı."
+      de: "Nach einer Wiederholung einige Wochen später trat Beethoven nie wieder öffentlich als Pianist auf."
+    links: [beethoven-piano-trio-7]
+    source: "app: content/en/pieces/beethoven-piano-trio-7.md (The big picture, Threads); content/research/beethoven-piano-trio-7.md §3"
+
+  - id: beethoven-piano-trio-7-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The “Archduke” swaps the usual order of its middle movements. What comes second?"
+      tr: "“Arşidük” ortadaki bölümlerin alışılmış sırasını değiştirir. İkinci sırada ne gelir?"
+      de: "Das „Erzherzog-Trio“ vertauscht die übliche Reihenfolge der Mittelsätze. Was steht an zweiter Stelle?"
+    options:
+      - { en: The scherzo, tr: Scherzo, de: Das Scherzo }
+      - { en: The slow movement, tr: Yavaş bölüm, de: Der langsame Satz }
+      - { en: A minuet, tr: Bir menuet, de: Ein Menuett }
+      - { en: A march, tr: Bir marş, de: Ein Marsch }
+    answer: 0
+    fact:
+      en: "The slow movement, a hymn-like theme with four variations, runs straight into the finale without a break."
+      tr: "İlahi gibi bir tema ve dört varyasyondan oluşan yavaş bölüm, ara vermeden doğrudan finale bağlanır."
+      de: "Der langsame Satz, ein hymnisches Thema mit vier Variationen, geht ohne Pause direkt ins Finale über."
+    links: [beethoven-piano-trio-7]
+    source: "app: content/en/pieces/beethoven-piano-trio-7.md (The big picture; III); content/research/beethoven-piano-trio-7.md §3"
+
+  - id: beethoven-piano-trio-7-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The scherzo opens like a warm-up: one instrument alone quietly climbs a scale. Which one?"
+      tr: "Scherzo bir ısınma gibi açılır: tek bir çalgı tek başına, sessizce bir dizi tırmanır. Hangisi?"
+      de: "Das Scherzo beginnt wie ein Einspielen: Ein Instrument steigt allein leise eine Tonleiter hinauf. Welches?"
+    options:
+      - { en: Cello, tr: Viyolonsel, de: Violoncello }
+      - { en: Violin, tr: Keman, de: Violine }
+      - { en: Piano, tr: Piyano, de: Klavier }
+      - { en: All three together, tr: Üçü birlikte, de: Alle drei gemeinsam }
+    answer: 0
+    fact:
+      en: "Its middle section is a creeping, chromatic fugato in B-flat minor, broken by a loud waltz in the piano."
+      tr: "Orta bölümü, Si bemol minörde sürünür gibi ilerleyen kromatik bir fugato; onu piyanodaki gürültülü bir vals böler."
+      de: "Der Mittelteil ist ein schleichendes, chromatisches Fugato in b-Moll, das ein lauter Walzer im Klavier unterbricht."
+    links: [beethoven-piano-trio-7]
+    source: "app: content/en/pieces/beethoven-piano-trio-7.md (II. Scherzo); content/research/beethoven-piano-trio-7.md §3"
+
+  - id: beethoven-piano-trio-7-q5
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? When Beethoven played the trio in 1814, his deafness did not yet show in his playing."
+      tr: "Efsane mi, gerçek mi? Beethoven 1814’te trioyu çaldığında sağırlığı çalışına henüz yansımıyordu."
+      de: "Mythos oder Wahrheit? Als Beethoven das Trio 1814 spielte, war seine Taubheit an seinem Spiel noch nicht zu hören."
+    answer: myth
+    verdict:
+      en: "Myth. Louis Spohr heard him pound until the strings jangled and lose whole groups of quiet notes."
+      tr: "Efsane. Louis Spohr onun teller şangırdayana dek vurduğunu, sessiz yerlerde koca nota gruplarını kaybettiğini duydu."
+      de: "Mythos. Louis Spohr hörte, wie er im Forte hämmerte, bis die Saiten klirrten, und im Piano ganze Tongruppen ausblieben."
+    fact:
+      en: "Beethoven sketched the trio in 1810 and finished it in March 1811, three years before he played it in public."
+      tr: "Beethoven trionun taslaklarını 1810’da yaptı ve eseri Mart 1811’de, halk önünde çalmadan üç yıl önce bitirdi."
+      de: "Beethoven skizzierte das Trio 1810 und vollendete es im März 1811, drei Jahre bevor er es öffentlich spielte."
+    links: [beethoven-piano-trio-7]
+    source: "app: content/en/pieces/beethoven-piano-trio-7.md (The big picture); content/research/beethoven-piano-trio-7.md §3 (Spohr via EN/DE Wikipedia)"

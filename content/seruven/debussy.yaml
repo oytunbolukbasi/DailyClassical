@@ -1,0 +1,372 @@
+# Generated from content/drafts/seruven/debussy.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: debussy
+moments:
+- id: debussy-a
+  letter: A
+  free: true
+  year: 1880
+  title:
+    en: Tchaikovsky’s patron and the little Frenchman
+    tr: Çaykovski’nin hamisi ve küçük Fransız
+    de: Tschaikowskys Gönnerin und der kleine Franzose
+  place:
+    en: Interlaken, Switzerland · July 1880
+    tr: Interlaken, İsviçre · Temmuz 1880
+    de: Interlaken, Schweiz · Juli 1880
+  hook_image: debussy-A
+  cards:
+  - kind: hook
+    text:
+      en: A seventeen-year-old piano student from Paris arrives to work for a rich Russian widow. She is Tchaikovsky’s patron.
+      tr: Paris’ten on yedi yaşında bir piyano öğrencisi, zengin bir Rus dul kadının yanında çalışmaya geliyor. Bu kadın, Çaykovski’nin hamisi.
+      de: Ein siebzehnjähriger Klavierschüler aus Paris tritt in die Dienste einer reichen russischen Witwe. Sie ist Tschaikowskys Mäzenin.
+    status: D
+  - kind: text
+    text:
+      en: Nadezhda von Meck had asked the Paris Conservatoire for a young pianist for the summer. Debussy’s teacher, Antoine Marmontel, put him forward. He was to teach her children, accompany her daughter’s singing and play piano duets with her.
+      tr: Nadejda von Meck, yaz için genç bir piyanist bulması amacıyla Paris Konservatuvarı’na başvurmuştu. Debussy’nin hocası Antoine Marmontel onu önerdi. Görevi, çocuklarına ders vermek, kızının şarkılarına eşlik etmek ve hanımefendiyle dört elle piyano çalmaktı.
+      de: Nadeschda von Meck hatte beim Pariser Conservatoire einen jungen Pianisten für den Sommer gesucht. Debussys Lehrer Antoine Marmontel schlug ihn vor. Er sollte ihre Kinder unterrichten, den Gesang ihrer Tochter begleiten und mit ihr vierhändig spielen.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Von_Meck_Trio._From_left,_Pyotr_Danilchenko_(violin),_W%C5%82adys%C5%82aw_Pachulski_(cello)_and_Claude_Debussy_(piano).jpg
+      credit: 'The von Meck household trio, 1880: Pyotr Danilchenko (violin), Władysław Pachulski (cello) and Debussy (piano)'
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Since 1877 she had supported Tchaikovsky, on condition that they never meet; they wrote to each other instead. Her letters soon mentioned her little Frenchman. He claimed to be twenty, she wrote, but looked sixteen. His technique was brilliant, his playing rather cool.
+      tr: 1877’den beri Çaykovski’yi maddi olarak destekliyordu; tek şartı hiç yüz yüze gelmemeleriydi, onun yerine mektuplaşıyorlardı. Mektuplarında çok geçmeden “küçük Fransız”ından söz etmeye başladı. Yazdığına göre yirmi yaşında olduğunu söylüyordu ama on altı gösteriyordu. Tekniği parlaktı, çalışı ise biraz soğuk.
+      de: Seit 1877 unterstützte sie Tschaikowsky, unter der Bedingung, dass sie einander nie begegneten; stattdessen schrieben sie sich. Bald erwähnten ihre Briefe ihren kleinen Franzosen. Er behaupte, zwanzig zu sein, schrieb sie, sehe aber aus wie sechzehn. Seine Technik sei brillant, sein Spiel eher kühl.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Nadezhda_von_Meck.jpeg
+      credit: Portrait of Nadezhda von Meck, undated
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: In August the two of them sat down to play Tchaikovsky’s Fourth Symphony as a piano duet, the work he had dedicated to her. Debussy sight-read it splendidly, she reported, though he did not play it well.
+      tr: Ağustosta ikisi, Çaykovski’nin ona ithaf ettiği 4. Senfoni’yi dört elle çalmak için piyanonun başına oturdu. Debussy’nin eseri ilk görüşte harika okuduğunu, ama iyi çalamadığını yazdı.
+      de: Im August setzten sich die beiden ans Klavier, um Tschaikowskys 4. Sinfonie vierhändig zu spielen, das Werk, das er ihr gewidmet hatte. Debussy habe vom Blatt glänzend gelesen, berichtete sie, nur gut gespielt habe er es nicht.
+    status: P
+  - kind: text
+    text:
+      en: From Arcachon the household moved on to Florence. There he wrote a Piano Trio and arranged three dances from *Swan Lake* for piano duet. She sent one of his own little pieces, a *Danse bohémienne*, to Tchaikovsky.
+      tr: Ev halkı Arcachon’dan Floransa’ya geçti. Debussy orada bir piyanolu üçlü yazdı ve *Kuğu Gölü*’nden üç dansı dört el piyano için düzenledi. Von Meck, onun küçük parçalarından biri olan bir *Danse bohémienne*’i Çaykovski’ye gönderdi.
+      de: Von Arcachon zog der Haushalt weiter nach Florenz. Dort schrieb er ein Klaviertrio und bearbeitete drei Tänze aus *Schwanensee* für Klavier zu vier Händen. Eines seiner eigenen kleinen Stücke, eine *Danse bohémienne*, schickte sie an Tschaikowsky.
+    status: D
+  - kind: text
+    text:
+      en: 'Tchaikovsky’s verdict was polite but firm: a nice little thing, far too short, with no idea carried through and a muddled form. Debussy never published it. The piece appeared in print only in 1932, fourteen years after his death.'
+      tr: 'Çaykovski’nin hükmü kibar ama netti: Hoş, küçük bir parça; ama fazlasıyla kısa, hiçbir fikir sonuna kadar götürülmemiş, biçimi de dağınık. Debussy bu parçayı hiç yayımlamadı. Eser ancak 1932’de, ölümünden on dört yıl sonra basıldı.'
+      de: 'Tschaikowskys Urteil war höflich, aber deutlich: ein nettes kleines Ding, viel zu kurz, kein Gedanke zu Ende geführt, die Form verworren. Debussy veröffentlichte das Stück nie. Gedruckt wurde es erst 1932, vierzehn Jahre nach seinem Tod.'
+    status: D
+  - kind: text
+    text:
+      en: He came back in 1881, this time to Moscow, and again in 1882, following the family through Italy and to Vienna. Then the summers with the von Mecks ended. Two years later, in 1884, he won the Prix de Rome.
+      tr: 1881’de bu kez Moskova’ya gelerek döndü, 1882’de de yine geldi; aileyle birlikte İtalya’yı dolaştı, Viyana’ya gitti. Sonra von Meck’lerle geçen yazlar sona erdi. İki yıl sonra, 1884’te, Roma Ödülü’nü kazandı.
+      de: 1881 kam er wieder, diesmal nach Moskau, und 1882 noch einmal; er folgte der Familie durch Italien und nach Wien. Dann endeten die Sommer bei den von Mecks. Zwei Jahre später, 1884, gewann er den Prix de Rome.
+    status: D
+  - kind: listen
+    piece: debussy-string-quartet
+    text:
+      en: In 1893 the former house pianist wrote his only string quartet. Its plucked scherzo recalls the Javanese gamelan he had heard in Paris in 1889.
+      tr: 1893’te bu eski ev piyanisti, tek yaylı çalgılar dörtlüsünü yazdı. Dörtlünün pizzicato skertsosu, 1889’da Paris’te dinlediği Cava gamelanını hatırlatır.
+      de: 1893 schrieb der einstige Hauspianist sein einziges Streichquartett. Sein gezupftes Scherzo erinnert an das javanische Gamelan, das er 1889 in Paris gehört hatte.
+    status: D
+  - kind: sources
+    items:
+    - Nadezhda von Meck’s letters to Tchaikovsky, 1880
+    - Tchaikovsky’s replies, 1880
+    - François Lesure, *Claude Debussy* (2003)
+- id: debussy-e
+  letter: E
+  free: false
+  year: 1885
+  title:
+    en: The prize he could not bear
+    tr: Katlanamadığı ödül
+    de: Der Preis, den er nicht ertrug
+  place:
+    en: Villa Medici, Rome · early 1885
+    tr: Villa Medici, Roma · 1885 başı
+    de: Villa Medici, Rom · Anfang 1885
+  hook_image: debussy-E
+  cards:
+  - kind: hook
+    text:
+      en: Debussy, twenty-two, has won France’s top prize for young composers. The reward is a stay in Rome. On his first night there, he weeps.
+      tr: Yirmi iki yaşındaki Debussy, Fransa’nın genç besteciler için en saygın ödülünü kazandı. Ödülü, Roma’da bir konaklama. Oradaki ilk gecesinde ağlıyor.
+      de: Debussy, 22 Jahre alt, hat Frankreichs wichtigsten Preis für junge Komponisten gewonnen. Der Lohn ist ein Aufenthalt in Rom. In der ersten Nacht dort weint er.
+    status: D
+  - kind: text
+    text:
+      en: His cantata *L’enfant prodigue* had won the Prix de Rome in 1884. The prize meant living at the Villa Medici, the French Academy in Rome, and sending new works back to the Academy in Paris to be judged.
+      tr: "*L’enfant prodigue* adlı kantatı 1884’te Roma Ödülü’nü kazanmıştı. Ödül, Roma’daki Fransız Akademisi Villa Medici’de yaşamak ve Paris’teki Akademi’ye değerlendirilmek üzere yeni eserler göndermek demekti."
+      de: Mit seiner Kantate *L’enfant prodigue* hatte er 1884 den Prix de Rome gewonnen. Der Preis bedeutete ein Leben in der Villa Medici, der Französischen Akademie in Rom, und die Pflicht, neue Werke zur Beurteilung an die Akademie in Paris zu schicken.
+    status: D
+  - kind: text
+    text:
+      en: Days after arriving he wrote to Henri Vasnier, a friend in Paris, from “this abominable villa”. It rained as in Paris, and his fellow winners had grown stiff and self-important. Back in his enormous room that first evening, he felt alone and cried.
+      tr: Varışından birkaç gün sonra Paris’teki dostu Henri Vasnier’ye “bu berbat villa”dan yazdı. Paris’teki gibi yağmur yağıyordu; ödüllü arkadaşları kasıntılı, kendini beğenmiş insanlar olmuştu. O ilk akşam kocaman odasına döndüğünde kendini yalnız hissetmiş ve ağlamıştı.
+      de: Wenige Tage nach der Ankunft schrieb er Henri Vasnier, einem Freund in Paris, aus „dieser abscheulichen Villa“. Es regne wie in Paris, und die anderen Preisträger seien steif und eingebildet geworden. Am ersten Abend, zurück in seinem riesigen Zimmer, habe er sich allein gefühlt und geweint.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Villa_M%C3%A9dicis_Rome_1885.jpg
+      credit: The French residents of the Villa Medici, 1885
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: In November he went out just once. In Santa Maria dell’Anima, a plain church hidden in a maze of little streets, he heard masses by Palestrina and Orlando di Lasso, sixteenth-century masters. It was, he wrote, the only church music he would accept.
+      tr: Kasım’da yalnızca bir kez dışarı çıktı. Dar sokaklardan oluşan bir labirentin içine gizlenmiş sade bir kilise olan Santa Maria dell’Anima’da, 16. yüzyılın ustaları Palestrina’nın ve Orlando di Lasso’nun birer ayinini dinledi. Yazdığına göre kabul edebildiği tek kilise müziği buydu.
+      de: Im November ging er ein einziges Mal aus. In Santa Maria dell’Anima, einer schlichten Kirche in einem Gewirr kleiner Gassen, hörte er Messen von Palestrina und Orlando di Lasso, Meistern des 16. Jahrhunderts. Das sei, schrieb er, die einzige Kirchenmusik, die er gelten lasse.
+    status: D
+  - kind: quote
+    text:
+      en: "“Those were the only hours when the gentleman with musical feelings woke up in me a little.”"
+      tr: "“İçimdeki müzik duyarlığı olan beyefendinin biraz uyandığı tek saatler bunlardı.”"
+      de: "„Das waren die einzigen Stunden, in denen der Herr mit den musikalischen Empfindungen in mir ein wenig erwachte.“"
+    original: "« Voilà les seules heures où le Monsieur à sensations musicales s’est un peu réveillé en moi. »"
+    attribution:
+      en: Debussy to Henri Vasnier, Rome, November 1885
+      tr: Debussy’den Henri Vasnier’ye, Roma, Kasım 1885
+      de: Debussy an Henri Vasnier, Rom, November 1885
+    status: D
+  - kind: text
+    text:
+      en: In January 1886 Franz Liszt, seventy-four, came to see the young prize-winners. Debussy and a fellow composer, Paul Vidal, played him his own *Faust Symphony* on two pianos; by one account Liszt slept through it. Debussy also heard Liszt play, and was spellbound.
+      tr: Ocak 1886’da 74 yaşındaki Franz Liszt genç ödül sahiplerini görmeye geldi. Debussy ile besteci arkadaşı Paul Vidal ona kendi *Faust Senfonisi*’ni iki piyanoda çaldılar; bir anlatıma göre Liszt baştan sona uyudu. Debussy, Liszt’i piyano çalarken de dinledi ve büyülendi.
+      de: Im Januar 1886 besuchte Franz Liszt, 74 Jahre alt, die jungen Preisträger. Debussy und sein Kollege Paul Vidal spielten ihm seine eigene *Faust-Symphonie* an zwei Klavieren vor; einem Bericht zufolge verschlief Liszt sie. Debussy hörte Liszt auch selbst spielen und war wie gebannt.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Franz_Liszt_by_Nadar,_March_1886.png
+      credit: Nadar, photograph of Franz Liszt, Paris, March 1886
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: In March 1887, after two years, he went home to Paris. That year the Academy judged his *Printemps* and warned him against “vague impressionism”, one of the most dangerous enemies of truth in art. He rejected the label all his life.
+      tr: Mart 1887’de, iki yılın sonunda Paris’e döndü. O yıl Akademi, *Printemps* (İlkbahar) adlı eserini değerlendirdi ve onu sanatta gerçeğin en tehlikeli düşmanlarından biri saydığı “belirsiz izlenimcilik”e karşı uyardı. Debussy bu etiketi ömrü boyunca reddetti.
+      de: Im März 1887, nach zwei Jahren, kehrte er nach Paris zurück. In jenem Jahr beurteilte die Akademie sein Werk *Printemps* und warnte ihn vor einem „vagen Impressionismus“, einem der gefährlichsten Feinde der Wahrheit in der Kunst. Dieses Etikett lehnte er sein Leben lang ab.
+    status: P
+  - kind: listen
+    piece: debussy-nocturnes
+    text:
+      en: 'He kept the colour and the mist. A few years later he described a new orchestral work as a painter would: an experiment with a single colour, “a study in grey”.'
+      tr: 'Rengi de sisi de bırakmadı. Birkaç yıl sonra yeni bir orkestra eserini bir ressam gibi anlattı: tek bir renkle yapılan bir deney, “gri üzerine bir etüt”.'
+      de: 'Farbe und Dunst gab er nicht auf. Wenige Jahre später beschrieb er ein neues Orchesterwerk wie ein Maler: als Versuch mit einer einzigen Farbe, eine „Studie in Grau“.'
+    status: D
+  - kind: sources
+    items:
+    - Debussy’s letters from Rome to Henri Vasnier, 1885, in *Correspondance 1872–1918*, ed. François Lesure and Denis Herlin (2005)
+    - report of the Académie des Beaux-Arts on *Printemps* (1887)
+    - "*Dictionnaire de la musique*, Larousse"
+- id: debussy-b
+  letter: B
+  free: false
+  year: 1902
+  title:
+    en: The playwright who wished it would fail
+    tr: Eserin batmasını dileyen oyun yazarı
+    de: Der Dichter, der auf einen Misserfolg hoffte
+  place:
+    en: Opéra-Comique, Paris · 30 April 1902
+    tr: Opéra-Comique, Paris · 30 Nisan 1902
+    de: Opéra-Comique, Paris · 30. April 1902
+  hook_image: debussy-B
+  cards:
+  - kind: hook
+    text:
+      en: Debussy, thirty-nine, hears his opera *Pelléas et Mélisande* staged at last. The author of the play has wished it a quick failure in the newspaper.
+      tr: Otuz dokuz yaşındaki Debussy, operası *Pelléas ve Mélisande*’ın sonunda sahnelendiğini görüyor. Oyunun yazarı ise gazetede operanın bir an önce batmasını dilemiş.
+      de: Debussy, neununddreißig, erlebt endlich die Aufführung seiner Oper *Pelléas et Mélisande*. Der Autor des Schauspiels hat ihr in der Zeitung ein rasches Scheitern gewünscht.
+    status: D
+  - kind: text
+    text:
+      en: In May 1893 he had seen Maurice Maeterlinck’s play *Pelléas et Mélisande* and decided at once to set it. That November he visited the Belgian writer in Ghent. Maeterlinck gave his consent, admitting that he knew nothing about music.
+      tr: Mayıs 1893’te Maurice Maeterlinck’in *Pelléas ve Mélisande* oyununu izlemiş ve hemen besteleme kararı vermişti. O kasım Belçikalı yazarı Gent’te ziyaret etti. Maeterlinck izin verdi; müzikten hiç anlamadığını da itiraf etti.
+      de: Im Mai 1893 hatte er Maurice Maeterlincks Schauspiel *Pelléas et Mélisande* gesehen und sofort beschlossen, es zu vertonen. Im November besuchte er den belgischen Dichter in Gent. Maeterlinck gab seine Zustimmung und gestand, dass er von Musik nichts verstehe.
+    status: D
+  - kind: text
+    text:
+      en: 'Debussy set the prose almost word for word and finished a first draft in 1895. Years of waiting followed. In May 1901 the Opéra-Comique accepted the work, and its director, Albert Carré, wanted a young Scottish soprano for Mélisande: Mary Garden.'
+      tr: 'Debussy düzyazı metni neredeyse kelimesi kelimesine besteledi ve ilk taslağı 1895’te bitirdi. Ardından yıllarca bekledi. Mayıs 1901’de Opéra-Comique eseri kabul etti; müdür Albert Carré, Mélisande rolü için genç bir İskoç soprano istiyordu: Mary Garden.'
+      de: 'Debussy vertonte die Prosa fast Wort für Wort und beendete 1895 einen ersten Entwurf. Dann folgten Jahre des Wartens. Im Mai 1901 nahm die Opéra-Comique das Werk an, und ihr Direktor Albert Carré wollte für die Mélisande eine junge schottische Sopranistin: Mary Garden.'
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Mary_Garden_dans_le_r%C3%B4le_de_M%C3%A9lisande_dans_%22Pell%C3%A9as_et_M%C3%A9lisande%22_de_Claude_Debussy_-_btv1b84201978.jpg
+      credit: Mary Garden as Mélisande, 1903 (BnF, département de la Musique)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Maeterlinck had wanted the part for his companion, the singer Georgette Leblanc. He said he learned of Garden’s casting from the newspapers. He went to court and lost; then, by Leblanc’s account, he went to Debussy’s home to threaten him.
+      tr: Maeterlinck rolü sevgilisi, şarkıcı Georgette Leblanc için istemişti. Garden’ın seçildiğini gazetelerden öğrendiğini söyledi. Mahkemeye başvurdu ve kaybetti; Leblanc’ın anlattığına göre ardından Debussy’nin evine gidip onu tehdit etti.
+      de: Maeterlinck hatte die Rolle für seine Lebensgefährtin vorgesehen, die Sängerin Georgette Leblanc. Von Gardens Besetzung habe er aus der Zeitung erfahren, sagte er. Er zog vor Gericht und verlor; dann ging er, so berichtet Leblanc, zu Debussy nach Hause, um ihn zu bedrohen.
+    status: P
+  - kind: quote
+    text:
+      en: "“… a swift and resounding failure.”"
+      tr: "“… çabuk ve gürültülü bir çöküş.”"
+      de: "„… ein rasches und aufsehenerregendes Scheitern.“"
+    original: "« … une chute prompte et retentissante. »"
+    attribution:
+      en: Maurice Maeterlinck, on the opera, letter to *Le Figaro*, April 1902
+      tr: Maurice Maeterlinck, opera hakkında, *Le Figaro*’ya mektup, Nisan 1902
+      de: Maurice Maeterlinck über die Oper, Brief an *Le Figaro*, April 1902
+    status: P
+  - kind: text
+    text:
+      en: The dress rehearsal on 28 April was rowdy. Someone handed out a mocking parody of the plot, and the audience laughed at the child’s lines and at Garden’s accent. Two days later, at the premiere, young admirers held their ground.
+      tr: 28 Nisan’daki genel prova gürültülü geçti. Biri, konuyla alay eden bir parodi dağıttı; seyirciler çocuğun repliklerine ve Garden’ın aksanına güldü. İki gün sonraki prömiyerde ise genç hayranlar geri adım atmadı.
+      de: Die Generalprobe am 28. April war turbulent. Jemand verteilte eine spöttische Parodie der Handlung, und das Publikum lachte über die Sätze des Kindes und über Gardens Akzent. Zwei Tage später, bei der Premiere, hielten junge Bewunderer dagegen.
+    status: D
+  - kind: text
+    text:
+      en: Within weeks *Pelléas* was the talk of Paris. Students came back night after night; Ravel went to all fourteen performances. Maeterlinck saw the opera only in 1920, after Debussy’s death, and admitted that he had been entirely wrong.
+      tr: Birkaç hafta içinde *Pelléas* bütün Paris’in konuştuğu eser oldu. Öğrenciler gece gece yeniden geldi; Ravel on dört temsilin hepsini izledi. Maeterlinck operayı ancak 1920’de, Debussy’nin ölümünden sonra gördü ve tamamen yanıldığını kabul etti.
+      de: Binnen Wochen sprach ganz Paris von *Pelléas*. Studenten kamen Abend für Abend wieder; Ravel besuchte alle vierzehn Vorstellungen. Maeterlinck sah die Oper erst 1920, nach Debussys Tod, und gab zu, dass er sich gründlich geirrt hatte.
+    status: P
+  - kind: listen
+    piece: debussy-nocturnes
+    text:
+      en: While *Pelléas* waited for a stage, Debussy finished his three *Nocturnes*. They were first heard complete in October 1901, months after the Opéra-Comique said yes.
+      tr: "*Pelléas* sahneye çıkmayı beklerken Debussy üç *Noktürn*’ünü tamamladı. Eser ilk kez Ekim 1901’de, Opéra-Comique’in “evet” demesinden aylar sonra, eksiksiz seslendirildi."
+      de: Während *Pelléas* auf eine Bühne wartete, vollendete Debussy seine drei *Nocturnes*. Vollständig erklangen sie erstmals im Oktober 1901, Monate nachdem die Opéra-Comique zugesagt hatte.
+    status: D
+  - kind: sources
+    items:
+    - Maurice Maeterlinck, letter in *Le Figaro*, April 1902
+    - Georgette Leblanc, *Souvenirs (1895–1918)* (1931)
+    - André Messager’s recollections of the premiere
+- id: debussy-c
+  letter: C
+  free: false
+  year: 1904
+  title:
+    en: The summer that cost him his friends
+    tr: Ona dostlarını kaybettiren yaz
+    de: Der Sommer, der ihn seine Freunde kostete
+  place:
+    en: Jersey · summer 1904
+    tr: Jersey · 1904 yazı
+    de: Jersey · Sommer 1904
+  hook_image: debussy-C
+  cards:
+  - kind: hook
+    text:
+      en: Claude Debussy, forty-one, is staying incognito on a Channel island with Emma Bardac. His wife, Lilly, has been sent to her parents.
+      tr: Kırk bir yaşındaki Claude Debussy, Manş Denizi’ndeki bir adada Emma Bardac’la birlikte kimliğini gizleyerek kalıyor. Karısı Lilly ise ailesinin yanına gönderilmiş.
+      de: Claude Debussy, einundvierzig, wohnt inkognito mit Emma Bardac auf einer Kanalinsel. Seine Frau Lilly hat er zu ihren Eltern geschickt.
+    status: D
+  - kind: text
+    text:
+      en: Five years earlier he had married Lilly Texier, a fashion model whom his friends liked for her warmth. Emma Bardac, a banker’s wife, was a gifted singer and a brilliant talker; her son Raoul was one of Debussy’s pupils.
+      tr: Beş yıl önce, dostlarının sıcaklığı yüzünden sevdiği bir manken olan Lilly Texier’yle evlenmişti. Bir bankerin karısı olan Emma Bardac ise yetenekli bir şarkıcı ve parlak bir sohbet ustasıydı; oğlu Raoul, Debussy’nin öğrencilerindendi.
+      de: Fünf Jahre zuvor hatte er Lilly Texier geheiratet, ein Mannequin, das seine Freunde wegen ihrer Herzlichkeit mochten. Emma Bardac, die Frau eines Bankiers, war eine begabte Sängerin und glänzende Unterhalterin; ihr Sohn Raoul war einer von Debussys Schülern.
+    status: D
+  - kind: text
+    text:
+      en: From Jersey they moved on to Pourville, on the Normandy coast. Debussy went on working on *La mer*. In August, from nearby Dieppe, he wrote to Lilly that their marriage was over. He did not mention Emma.
+      tr: Jersey’den Normandiya kıyısındaki Pourville’e geçtiler. Debussy *Deniz* üzerinde çalışmayı sürdürdü. Ağustosta, yakındaki Dieppe’ten Lilly’ye evliliklerinin bittiğini yazdı. Emma’dan hiç söz etmedi.
+      de: Von Jersey reisten sie weiter nach Pourville an der Küste der Normandie. Debussy arbeitete weiter an *La Mer*. Im August schrieb er Lilly aus dem nahen Dieppe, ihre Ehe sei vorbei. Emma erwähnte er nicht.
+    status: P
+  - kind: text
+    text:
+      en: In October, back in Paris, Lilly tried to take her own life. She survived, but the bullet stayed in her body for the rest of her life. The scandal was enormous, and Debussy was widely condemned.
+      tr: Ekimde, Paris’e döndüklerinde, Lilly canına kıymaya çalıştı. Hayatta kaldı, ama kurşun ömrünün sonuna kadar vücudunda kaldı. Skandal çok büyüktü ve Debussy her yandan kınandı.
+      de: Im Oktober, zurück in Paris, versuchte Lilly, sich das Leben zu nehmen. Sie überlebte, doch die Kugel blieb für den Rest ihres Lebens in ihrem Körper. Der Skandal war gewaltig, und Debussy wurde allgemein verurteilt.
+    status: D
+  - kind: text
+    text:
+      en: Old friends broke with him, among them the composer Paul Dukas and the conductor André Messager. Others, Ravel among them, gave money to a fund for Lilly. Emma’s family disowned her.
+      tr: Eski dostları ondan uzaklaştı; aralarında besteci Paul Dukas ve şef André Messager de vardı. Ravel’in de aralarında bulunduğu başkaları, Lilly için açılan bir yardım fonuna para verdi. Emma’nın ailesi de onunla bağlarını kopardı.
+      de: Alte Freunde brachen mit ihm, unter ihnen der Komponist Paul Dukas und der Dirigent André Messager. Andere, darunter Ravel, gaben Geld für einen Fonds zugunsten Lillys. Emmas Familie verstieß sie.
+    status: D
+  - kind: text
+    text:
+      en: In 1905 both marriages were dissolved. Debussy and Emma, now expecting a child, escaped the gossip at Eastbourne on the English coast, where he corrected the proofs of *La mer*. Their daughter Claude-Emma, called Chouchou, was born that October.
+      tr: 1905’te iki evlilik de sona erdi. Artık bir bebek bekleyen Debussy ile Emma, dedikodudan kaçıp İngiltere kıyısındaki Eastbourne’a gitti; Debussy *Deniz*’in baskı provalarını orada düzeltti. Kızları Claude-Emma, nam-ı diğer Chouchou, o ekim doğdu.
+      de: 1905 wurden beide Ehen geschieden. Debussy und Emma, die nun ein Kind erwartete, entzogen sich dem Klatsch in Eastbourne an der englischen Küste, wo er die Korrekturen von *La Mer* las. Ihre Tochter Claude-Emma, genannt Chouchou, kam im Oktober zur Welt.
+    status: D
+  - kind: text
+    text:
+      en: Debussy and Emma married in 1908 and stayed together until his death. Lilly lived on in Paris until 1932. Friends had found her rooms there after the clinic, and the court ordered Debussy to pay her an allowance.
+      tr: Debussy ile Emma 1908’de evlendi ve onun ölümüne kadar birlikte kaldı. Lilly 1932’ye kadar Paris’te yaşadı. Klinikten çıktıktan sonra dostları ona orada bir yer bulmuştu; mahkeme de Debussy’yi ona nafaka ödemeye mahkûm etmişti.
+      de: Debussy und Emma heirateten 1908 und blieben bis zu seinem Tod zusammen. Lilly lebte bis 1932 in Paris. Freunde hatten ihr nach der Klinik dort eine Unterkunft besorgt, und das Gericht verpflichtete Debussy zu Unterhaltszahlungen.
+    status: D
+  - kind: listen
+    piece: debussy-la-mer
+    text:
+      en: "*La mer* was first played on 15 October 1905, with the scandal still fresh. The reception was cool. Three years later, conducted by Debussy himself, it won Paris over."
+      tr: "*Deniz* ilk kez 15 Ekim 1905’te, skandal henüz tazeyken seslendirildi. Karşılanışı soğuktu. Üç yıl sonra, Debussy’nin kendi yönetiminde, Paris’i kazandı."
+      de: "*La Mer* erklang erstmals am 15. Oktober 1905, als der Skandal noch frisch war. Die Aufnahme war kühl. Drei Jahre später, unter Debussys eigener Leitung, eroberte das Werk Paris."
+    status: D
+  - kind: sources
+    items:
+    - François Lesure, *Claude Debussy* (2003)
+    - 'Edward Lockspeiser, *Debussy: His Life and Mind*, vol. 2 (1965)'
+    - Debussy’s letters, 1904–05
+- id: debussy-d
+  letter: D
+  free: false
+  year: 1918
+  title:
+    en: Under the guns
+    tr: Top sesleri altında
+    de: Unter den Kanonen
+  place:
+    en: Paris · March 1918
+    tr: Paris · Mart 1918
+    de: Paris · März 1918
+  hook_image: debussy-D
+  cards:
+  - kind: hook
+    text:
+      en: German long-range guns are shelling the city. In his house near the Bois de Boulogne, Claude Debussy, fifty-five, is dying of cancer.
+      tr: Alman uzun menzilli topları şehri bombalıyor. Bois de Boulogne yakınlarındaki evinde, elli beş yaşındaki Claude Debussy kanserden ölmek üzere.
+      de: Deutsche Ferngeschütze beschießen die Stadt. In seinem Haus am Bois de Boulogne liegt Claude Debussy, fünfundfünfzig, im Sterben; er hat Krebs.
+    status: D
+  - kind: text
+    text:
+      en: The cancer had been found in 1909. In 1915 he had one of the earliest colostomy operations, which brought only a short respite. Some mornings, he wrote, simply getting dressed felt like one of the twelve labours of Hercules.
+      tr: Kanser 1909’da teşhis edilmişti. 1915’te ilk kolostomi ameliyatlarından birini geçirdi; ama bu ona ancak kısa bir soluk verdi. Bazı sabahlar, diye yazmıştı, yalnızca giyinmek bile Herkül’ün on iki görevinden biri gibi geliyordu.
+      de: Der Krebs war 1909 festgestellt worden. 1915 unterzog er sich einer der ersten Kolostomie-Operationen, die nur eine kurze Atempause brachte. An manchen Morgen, schrieb er, komme ihm schon das Ankleiden vor wie eine der zwölf Arbeiten des Herkules.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Claude_Debussy_1909.jpeg
+      credit: Photograph of Debussy, 1909 (LIFE archive)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'The war made him fiercely patriotic. In 1915 he planned six sonatas for different instruments, to be signed “Claude Debussy, musicien français”. He lived to finish three: for cello; for flute, viola and harp; and for violin.'
+      tr: 'Savaş onu ateşli bir yurtsevere dönüştürdü. 1915’te farklı çalgılar için altı sonat tasarladı; hepsini “Claude Debussy, musicien français” (Fransız müzisyen) imzasıyla yayımlayacaktı. Üçünü bitirmeye ömrü yetti: viyolonsel için; flüt, viyola ve arp için; bir de keman için.'
+      de: 'Der Krieg machte ihn zum glühenden Patrioten. 1915 plante er sechs Sonaten für verschiedene Instrumente, gezeichnet mit „Claude Debussy, musicien français“. Drei davon konnte er noch vollenden: für Violoncello, für Flöte, Viola und Harfe und für Violine.'
+    status: D
+  - kind: text
+    text:
+      en: He gave his last concert in September 1917. By early 1918 he could no longer leave his bed. On 23 March German guns began firing on Paris from more than a hundred kilometres away.
+      tr: Son konserini Eylül 1917’de verdi. 1918’in başında artık yatağından kalkamıyordu. 23 Mart’ta Alman topları yüz kilometreden daha uzaktan Paris’e ateş açtı.
+      de: Sein letztes Konzert gab er im September 1917. Anfang 1918 konnte er das Bett nicht mehr verlassen. Am 23. März begannen deutsche Geschütze, Paris aus mehr als hundert Kilometern Entfernung zu beschießen.
+    status: D
+  - kind: text
+    text:
+      en: He died on 25 March 1918. With the city under fire there were no speeches and no public honours. A small procession followed the coffin through near-empty streets to a temporary grave in Père Lachaise cemetery.
+      tr: 25 Mart 1918’de öldü. Şehir ateş altındayken ne konuşma yapıldı ne de resmî tören düzenlendi. Küçük bir cenaze alayı, tabutu neredeyse bomboş sokaklardan geçirerek Père Lachaise Mezarlığı’ndaki geçici bir mezara götürdü.
+      de: Er starb am 25. März 1918. Weil die Stadt unter Beschuss lag, gab es weder Reden noch öffentliche Ehren. Ein kleiner Trauerzug folgte dem Sarg durch fast leere Straßen zu einem vorläufigen Grab auf dem Friedhof Père Lachaise.
+    status: D
+  - kind: text
+    text:
+      en: 'The next year he was moved to the small cemetery at Passy, as he had wished: among the trees and the birds. That July, Chouchou died of diphtheria, aged thirteen. She lies beside him.'
+      tr: 'Ertesi yıl, dilediği gibi küçük Passy Mezarlığı’na taşındı: ağaçların ve kuşların arasına. O temmuz Chouchou on üç yaşında difteriden öldü. Babasının yanında yatıyor.'
+      de: 'Im Jahr darauf wurde er, wie er es sich gewünscht hatte, auf den kleinen Friedhof von Passy umgebettet: unter die Bäume und die Vögel. Im Juli starb Chouchou mit dreizehn Jahren an Diphtherie. Sie liegt neben ihm.'
+    status: D
+  - kind: listen
+    piece: debussy-prelude-faune
+    text:
+      en: It had all begun, for the world, with a flute on a hot afternoon in 1894. Modern music, Pierre Boulez later said, woke up with this piece.
+      tr: Dünya için her şey, 1894’te, sıcak bir öğleden sonra çalan bir flütle başlamıştı. Pierre Boulez yıllar sonra modern müziğin bu eserle uyandığını söyleyecekti.
+      de: Für die Welt hatte alles 1894 mit einer Flöte an einem heißen Nachmittag begonnen. Die moderne Musik, sagte Pierre Boulez später, sei mit diesem Stück erwacht.
+    status: D
+  - kind: sources
+    items:
+    - 'Edward Lockspeiser, *Debussy: His Life and Mind*, vol. 2 (1965)'
+    - François Lesure, *Claude Debussy* (2003)
+    - Debussy to Jacques Durand, July 1915

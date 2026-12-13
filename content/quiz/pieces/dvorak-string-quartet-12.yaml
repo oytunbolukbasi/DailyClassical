@@ -1,0 +1,100 @@
+piece: dvorak-string-quartet-12
+questions:
+  - id: dvorak-string-quartet-12-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Dvořák wrote the “American” Quartet in the summer of 1893, in a village of Czech immigrants. Where?"
+      tr: "Dvořák “Amerikan” Dörtlüsü’nü 1893 yazında, Çek göçmenlerin yaşadığı bir köyde yazdı. Nerede?"
+      de: "Dvořák schrieb das „Amerikanische“ Quartett im Sommer 1893 in einem Dorf tschechischer Einwanderer. Wo?"
+    options:
+      - { en: "Omaha, Nebraska", tr: "Omaha, Nebraska", de: "Omaha, Nebraska" }
+      - { en: "Racine, Wisconsin", tr: "Racine, Wisconsin", de: "Racine, Wisconsin" }
+      - { en: "Spillville, Iowa", tr: "Spillville, Iowa", de: "Spillville, Iowa" }
+      - { en: "Cleveland, Ohio", tr: "Cleveland, Ohio", de: "Cleveland, Ohio" }
+    answer: 2
+    fact:
+      en: "His secretary Josef Kovařík came from Spillville; Dvořák wrote to a friend how happy the family was there, away from busy New York."
+      tr: "Sekreteri Josef Kovařík Spillville’liydi; Dvořák bir dostuna, kalabalık New York’tan uzakta ailece orada ne kadar mutlu olduklarını yazdı."
+      de: "Sein Sekretär Josef Kovařík stammte aus Spillville; Dvořák schrieb einem Freund, wie glücklich die Familie dort sei, fern vom Trubel New Yorks."
+    links: [dvorak-string-quartet-12]
+    source: "app: content/en/pieces/dvorak-string-quartet-12.md (The big picture); content/research/dvorak-string-quartet-12.md §4"
+
+  - id: dvorak-string-quartet-12-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Over a soft shimmer in the violins, which instrument, usually the quietest voice in a quartet, sings the first theme?"
+      tr: "Kemanların yumuşak titreşimi üzerinde, bir dörtlüde genellikle en sessiz kalan hangi çalgı ilk temayı söyler?"
+      de: "Über einem leisen Flimmern der Violinen: Welches Instrument, sonst meist die leiseste Stimme im Quartett, singt das erste Thema?"
+    options:
+      - { en: "Viola", tr: "Viyola", de: "Bratsche" }
+      - { en: "Cello", tr: "Viyolonsel", de: "Violoncello" }
+      - { en: "First violin", tr: "Birinci keman", de: "Erste Violine" }
+      - { en: "Second violin", tr: "İkinci keman", de: "Zweite Violine" }
+    answer: 0
+    fact:
+      en: "Under that tune the chord does not change for a dozen bars, which gives the opening its calm, open feel."
+      tr: "O ezginin altındaki akor bir düzine ölçü boyunca hiç değişmez; açılışın sakin, ferah havası buradan gelir."
+      de: "Unter dieser Melodie bleibt der Akkord ein Dutzend Takte lang unverändert; das gibt dem Beginn seine ruhige, offene Wirkung."
+    links: [dvorak-string-quartet-12]
+    source: "app: content/en/pieces/dvorak-string-quartet-12.md (I. Summary; Things to notice); content/research/dvorak-string-quartet-12.md §4"
+
+  - id: dvorak-string-quartet-12-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Almost every theme in the quartet uses a scale of five notes instead of seven. What is it called?"
+      tr: "Dörtlüdeki neredeyse her tema yedi yerine beş notalı bir dizi kullanır. Bu dizinin adı ne?"
+      de: "Fast jedes Thema des Quartetts beruht auf einer Leiter aus fünf statt sieben Tönen. Wie heißt sie?"
+    options:
+      - { en: "Chromatic scale", tr: "Kromatik dizi", de: "Chromatische Tonleiter" }
+      - { en: "Whole-tone scale", tr: "Tam ses dizisi", de: "Ganztonleiter" }
+      - { en: "Octatonic scale", tr: "Oktatonik dizi", de: "Oktatonik" }
+      - { en: "Pentatonic scale", tr: "Pentatonik dizi", de: "Pentatonik" }
+    answer: 3
+    fact:
+      en: "It gives the music its open, folk-like sound, but it isn’t only American: Dvořák used it in Czech-flavoured music too."
+      tr: "Müziğe açık, halk ezgisi gibi tınısını verir; ama yalnızca Amerikan değildir: Dvořák bu diziyi Çek havası taşıyan müziğinde de kullandı."
+      de: "Sie gibt der Musik ihren offenen, volksliedhaften Klang, ist aber nicht nur amerikanisch: Dvořák nutzte sie auch in Musik mit tschechischem Einschlag."
+    links: [dvorak-string-quartet-12]
+    source: "app: content/en/pieces/dvorak-string-quartet-12.md (The big picture; Threads); content/research/dvorak-string-quartet-12.md §4"
+
+  - id: dvorak-string-quartet-12-q4
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? The bird call high in the first violin in the third movement is a scarlet tanager that Dvořák heard in Iowa."
+      tr: "Efsane mi, gerçek mi? Üçüncü bölümde birinci kemanın tizde çaldığı kuş ötüşü, Dvořák’ın Iowa’da duyduğu bir kırmızı tanager’dır."
+      de: "Mythos oder Wahrheit? Der Vogelruf hoch in der ersten Violine im dritten Satz stammt von einer Scharlachtangare, die Dvořák in Iowa hörte."
+    answer: myth
+    verdict:
+      en: "Myth. Dvořák thought it was a scarlet tanager, but the bird was probably a red-eyed vireo."
+      tr: "Efsane. Dvořák onu kırmızı tanager sanıyordu; ama kuş büyük olasılıkla kırmızı gözlü bir vireoydu."
+      de: "Mythos. Dvořák hielt ihn für eine Scharlachtangare, doch wahrscheinlich war es ein Rotaugenvireo."
+    fact:
+      en: "The finale has its own sound picture: a steady chugging in second violin and viola that many hear as a train, one of Dvořák’s passions."
+      tr: "Finalin de kendi ses resmi var: ikinci keman ile viyolanın durmayan tıkırtısını pek çok kişi trene benzetir; trenler Dvořák’ın tutkusuydu."
+      de: "Auch das Finale malt: Das stetige Rattern von zweiter Violine und Bratsche hören viele als Zug, eine von Dvořáks Leidenschaften."
+    links: [dvorak-string-quartet-12]
+    source: "app: content/en/pieces/dvorak-string-quartet-12.md (III. listening stops; IV. Summary); content/research/dvorak-string-quartet-12.md §4"
+
+  - id: dvorak-string-quartet-12-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Dvořák wanted the quartet to be “very melodious and straightforward”, and said one older composer kept appearing before his eyes. Who?"
+      tr: "Dvořák dörtlünün “çok melodik ve dolaysız” olmasını istiyordu ve gözünün önünde hep eski bir ustanın durduğunu söyledi. Kimdi?"
+      de: "Dvořák wollte das Quartett „sehr melodisch und schlicht“ halten und sagte, ein älterer Komponist habe ihm dabei ständig vor Augen gestanden. Wer?"
+    options:
+      - { en: "Mozart", tr: "Mozart", de: "Mozart" }
+      - { en: "Haydn", tr: "Haydn", de: "Haydn" }
+      - { en: "Beethoven", tr: "Beethoven", de: "Beethoven" }
+      - { en: "Schubert", tr: "Schubert", de: "Schubert" }
+    answer: 1
+    fact:
+      en: "He sketched the quartet in three days, finished it in thirteen more and wrote at the end: “Thank God! I am content. It was fast.”"
+      tr: "Dörtlünün taslağını üç günde çıkardı, on üç günde de bitirdi ve sonuna şunu yazdı: “Tanrı’ya şükür! Memnunum. Çabuk oldu.”"
+      de: "Er skizzierte das Quartett in drei Tagen, vollendete es in dreizehn weiteren und schrieb ans Ende: „Gott sei Dank! Ich bin zufrieden. Es ging schnell.“"
+    links: [dvorak-string-quartet-12]
+    source: "app: content/en/pieces/dvorak-string-quartet-12.md (The big picture; Threads); content/research/dvorak-string-quartet-12.md §4"

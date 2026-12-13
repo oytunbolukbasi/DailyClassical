@@ -1,0 +1,101 @@
+piece: mendelssohn-hebrides-overture
+questions:
+  - id: mendelssohn-hebrides-overture-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In 1829 Mendelssohn sketched the opening of The Hebrides in a letter home during a walking tour. Which country was he touring?"
+      tr: "Mendelssohn 1829’da yürüyerek çıktığı bir gezide Hebrid Adaları’nın açılışını eve yazdığı bir mektuba çizdi. Hangi ülkeyi geziyordu?"
+      de: "1829 skizzierte Mendelssohn auf einer Wanderreise den Anfang der Hebriden in einem Brief nach Hause. Durch welches Land reiste er?"
+    options:
+      - { en: Scotland, tr: İskoçya, de: Schottland }
+      - { en: Ireland, tr: İrlanda, de: Irland }
+      - { en: Norway, tr: Norveç, de: Norwegen }
+      - { en: Wales, tr: Galler, de: Wales }
+    answer: 0
+    fact:
+      en: "He was twenty and travelling with his friend Karl Klingemann; the letter already notes which instruments should play."
+      tr: "Yirmi yaşındaydı ve dostu Karl Klingemann’la geziyordu; mektup hangi çalgıların çalacağını bile belirtiyor."
+      de: "Er war zwanzig und mit seinem Freund Karl Klingemann unterwegs; der Brief gibt sogar schon an, welche Instrumente spielen sollen."
+    links: [mendelssohn-hebrides-overture]
+    source: "app: content/en/pieces/mendelssohn-hebrides-overture.md (The big picture); content/research/mendelssohn-hebrides-overture.md (Facts)"
+
+  - id: mendelssohn-hebrides-overture-q2
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Mendelssohn wrote the famous opening of The Hebrides after seeing Fingal’s Cave."
+      tr: "Efsane mi, gerçek mi? Mendelssohn, Hebrid Adaları’nın ünlü açılışını Fingal Mağarası’nı gördükten sonra yazdı."
+      de: "Mythos oder Wahrheit? Mendelssohn schrieb den berühmten Anfang der Hebriden, nachdem er die Fingalshöhle gesehen hatte."
+    answer: myth
+    verdict:
+      en: "Myth. He sketched it on Mull the evening before; at the cave he was too seasick to write."
+      tr: "Efsane. Bir akşam önce Mull Adası’nda çizdi; mağarada ise yazamayacak kadar deniz tutmuştu."
+      de: "Mythos. Er skizzierte ihn am Abend zuvor auf Mull; an der Höhle war er zu seekrank, um zu schreiben."
+    fact:
+      en: "Klingemann described the cave as like the inside of an enormous organ, full of the roar of the waves."
+      tr: "Klingemann mağarayı dalgaların uğultusuyla dolu, devasa bir orgun içi gibi anlattı."
+      de: "Klingemann beschrieb die Höhle wie das Innere einer ungeheuren Orgel, erfüllt vom Tosen der Wellen."
+    links: [mendelssohn-hebrides-overture]
+    source: "app: content/en/pieces/mendelssohn-hebrides-overture.md (The big picture); content/research/mendelssohn-hebrides-overture.md (Bärenreiter preface)"
+
+  - id: mendelssohn-hebrides-overture-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The broad second theme of The Hebrides, one of Mendelssohn’s best-loved tunes, is first sung by which instruments?"
+      tr: "Mendelssohn’un en sevilen ezgilerinden biri olan Hebrid Adaları’nın geniş ikinci teması önce hangi çalgılarda duyulur?"
+      de: "Das breite zweite Thema der Hebriden, eine von Mendelssohns beliebtesten Melodien, erklingt zuerst in welchen Instrumenten?"
+    options:
+      - { en: Cellos and bassoons, tr: Viyolonsel ve fagotlar, de: Celli und Fagotte }
+      - { en: Flutes and oboes, tr: Flüt ve obualar, de: Flöten und Oboen }
+      - { en: Trumpets and horns, tr: Trompet ve kornolar, de: Trompeten und Hörner }
+      - { en: Solo violin, tr: Solo keman, de: Solovioline }
+    answer: 0
+    fact:
+      en: "After all its storms, the overture ends quietly, with no loud final chord, as if the island were fading from view."
+      tr: "Bütün fırtınalarından sonra uvertür gür bir son akor olmadan, sessizce biter; sanki ada gözden kayboluyordur."
+      de: "Nach allen Stürmen endet die Ouvertüre leise, ohne lauten Schlussakkord, als verschwände die Insel aus dem Blick."
+    links: [mendelssohn-hebrides-overture]
+    source: "app: content/en/pieces/mendelssohn-hebrides-overture.md (Main ideas; stops; Things to notice)"
+
+  - id: mendelssohn-hebrides-overture-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Mendelssohn finished a first version in Rome in 1830, under a different title. What was it?"
+      tr: "Mendelssohn ilk versiyonu 1830’da Roma’da başka bir adla bitirdi. Hangi adla?"
+      de: "Eine erste Fassung vollendete Mendelssohn 1830 in Rom, unter einem anderen Titel. Unter welchem?"
+    options:
+      - { en: The Lonely Island, tr: Issız Ada, de: Die einsame Insel }
+      - { en: The Northern Sea, tr: Kuzey Denizi, de: Das nördliche Meer }
+      - { en: The Isle of Mull, tr: Mull Adası, de: Die Insel Mull }
+      - { en: Storm at Sea, tr: Denizde Fırtına, de: Sturm auf dem Meer }
+    answer: 0
+    fact:
+      en: "It was published under two titles at once: The Hebrides on the orchestral parts, Fingal’s Cave on the score."
+      tr: "Eser aynı anda iki adla basıldı: partisyonlarda Hebrid Adaları, partitürde Fingal Mağarası."
+      de: "Gedruckt wurde das Werk unter zwei Titeln zugleich: Die Hebriden auf den Stimmen, Die Fingalshöhle auf der Partitur."
+    links: [mendelssohn-hebrides-overture]
+    source: "app: content/en/pieces/mendelssohn-hebrides-overture.md (The big picture)"
+
+  - id: mendelssohn-hebrides-overture-q5
+    format: painting
+    difficulty: medium
+    image: mendelssohn-hebrides-overture
+    prompt:
+      en: "This painting shows a small Scottish island in a storm. Which Mendelssohn work does it go with in DailyClassical?"
+      tr: "Bu tablo fırtınada küçük bir İskoç adasını gösteriyor. DailyClassical’da Mendelssohn’un hangi eserine eşlik ediyor?"
+      de: "Dieses Gemälde zeigt eine kleine schottische Insel im Sturm. Zu welchem Werk Mendelssohns gehört es in DailyClassical?"
+    options:
+      - { piece: mendelssohn-hebrides-overture, en: The Hebrides (Fingal’s Cave), tr: Hebrid Adaları (Fingal Mağarası), de: Die Hebriden (Die Fingalshöhle) }
+      - { piece: mendelssohn-symphony-3, en: "Symphony No. 3, “Scottish”", tr: "3. Senfoni, “İskoç”", de: "Sinfonie Nr. 3 „Schottische“" }
+      - { piece: mendelssohn-midsummer-nights-dream-overture, en: A Midsummer Night’s Dream, tr: Bir Yaz Gecesi Rüyası, de: Ein Sommernachtstraum }
+      - { piece: mendelssohn-symphony-4, en: "Symphony No. 4, “Italian”", tr: "4. Senfoni, “İtalyan”", de: "Sinfonie Nr. 4 „Italienische“" }
+    answer: 0
+    fact:
+      en: "Turner sailed to Staffa in 1831, two years after Mendelssohn, and showed this view in London in 1832, the year of the overture’s London premiere."
+      tr: "Turner, Mendelssohn’dan iki yıl sonra, 1831’de Staffa’ya gitti ve bu tabloyu uvertürün Londra’da ilk çalındığı yıl, 1832’de sergiledi."
+      de: "Turner fuhr 1831, zwei Jahre nach Mendelssohn, nach Staffa und stellte das Bild 1832 in London aus, im Jahr der Londoner Erstaufführung."
+    links: [mendelssohn-hebrides-overture]
+    source: "app: content/en/pieces/mendelssohn-hebrides-overture.md (painting, pairing_note); content/research/mendelssohn-hebrides-overture.md (Painting)"

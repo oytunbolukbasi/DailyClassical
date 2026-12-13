@@ -1,0 +1,153 @@
+# Generated from content/drafts/seruven/corelli.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: corelli
+moments:
+- id: corelli-a
+  letter: A
+  free: true
+  year: 1707
+  title:
+    en: The Saxon’s overture
+    tr: Saksonyalının uvertürü
+    de: Die Ouvertüre des Sachsen
+  place:
+    en: Rome · 1707
+    tr: Roma · 1707
+    de: Rom · 1707
+  hook_image: corelli-A
+  cards:
+  - kind: hook
+    text:
+      en: The most famous violinist in Rome is rehearsing a new piece. Its composer, a young German, does not like what he hears.
+      tr: Roma’nın en ünlü kemancısı yeni bir eserin provasında. Eserin bestecisi genç bir Alman; duyduklarından hoşnut değil.
+      de: Der berühmteste Geiger Roms probt ein neues Werk. Dessen Komponist, ein junger Deutscher, ist mit dem Ergebnis nicht zufrieden.
+    status: P
+  - kind: text
+    text:
+      en: Arcangelo Corelli was then in his fifties. He lived in the palace of Cardinal Pietro Ottoboni, led its concerts and directed Rome’s grandest performances, at times with more than a hundred players. His sonatas were copied and played across Europe.
+      tr: Arcangelo Corelli o sırada ellili yaşlarındaydı. Kardinal Pietro Ottoboni’nin sarayında yaşıyor, oradaki konserleri yönetiyor ve Roma’nın en görkemli müzik gösterilerini, kimi zaman yüzü aşkın çalgıcıyla yönetiyordu. Sonatları bütün Avrupa’da kopyalanıyor ve çalınıyordu.
+      de: Arcangelo Corelli war damals Mitte fünfzig. Er wohnte im Palast von Kardinal Pietro Ottoboni, leitete dessen Konzerte und dirigierte die prächtigsten Aufführungen Roms, mitunter mit mehr als hundert Musikern. Seine Sonaten wurden in ganz Europa abgeschrieben und gespielt.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Francesco_Trevisani_(1656-1746)_-_Cardinal_Pietro_Ottoboni_(1667–1740)_-_B.M.70_-_Bowes_Museum.jpg
+      credit: Francesco Trevisani, Cardinal Pietro Ottoboni, oil, c. 1689–1700, Bowes Museum, B.M.70
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'Early in 1707 a young composer from Halle arrived in Rome: Georg Friedrich Handel, twenty-one, fresh from four years at the Hamburg opera. Cardinals and princes took him up. For Cardinal Benedetto Pamphili, who wrote the words, he composed an oratorio.'
+      tr: '1707’nin başında Halleli genç bir besteci Roma’ya geldi: Hamburg operasında geçen dört yılın ardından, yirmi bir yaşındaki Georg Friedrich Händel. Kardinaller ve prensler ona kapılarını açtı. Sözlerini Kardinal Benedetto Pamphili’nin yazdığı bir oratoryo besteledi.'
+      de: 'Anfang 1707 kam ein junger Komponist aus Halle nach Rom: Georg Friedrich Händel, einundzwanzig Jahre alt, nach vier Jahren an der Hamburger Oper. Kardinäle und Fürsten nahmen sich seiner an. Für Kardinal Benedetto Pamphili, der den Text schrieb, komponierte er ein Oratorium.'
+    status: D
+  - kind: text
+    text:
+      en: Handel’s first biographer, John Mainwaring, tells what happened. Corelli played the fiery overture too tamely. Handel showed him several times how it should go. At last he took the violin out of Corelli’s hand and played the passages himself.
+      tr: 'Händel’in ilk biyografi yazarı John Mainwaring olanları şöyle anlatıyor: Corelli ateşli uvertürü fazla uysal çalıyordu. Händel ona birkaç kez nasıl çalınması gerektiğini gösterdi. Sonunda kemanı Corelli’nin elinden aldı ve pasajları kendisi çaldı.'
+      de: Händels erster Biograph, John Mainwaring, erzählt, was geschah. Corelli spielte die feurige Ouvertüre zu zahm. Händel zeigte ihm mehrmals, wie sie klingen sollte. Schließlich nahm er Corelli die Geige aus der Hand und spielte die Passagen selbst.
+    status: P
+  - kind: quote
+    text:
+      en: "“But, my dear Saxon, this music is in the French style, which I do not understand.”"
+      tr: "“Ama sevgili Sakson, bu müzik Fransız üslubunda; ben o üsluptan anlamam.”"
+      de: "„Aber, lieber Sachse, diese Musik ist im französischen Stil, und davon verstehe ich nichts.“"
+    original: "“Ma, caro Sassone, questa Musica è nel stylo Francese, di ch’io non m’intendo.”"
+    attribution:
+      en: Arcangelo Corelli to Handel, as told by John Mainwaring, 1760
+      tr: Arcangelo Corelli’den Händel’e; John Mainwaring’in aktardığı biçimiyle, 1760
+      de: Arcangelo Corelli zu Händel, nach John Mainwaring, 1760
+    status: P
+  - kind: text
+    text:
+      en: Mainwaring adds that Handel then wrote a new opening, more in the Italian style. He published the story in 1760, a year after Handel’s death, from what was told in Handel’s circle; some details cannot be checked.
+      tr: Mainwaring’e göre Händel bunun üzerine eserine İtalyan üslubuna daha yakın yeni bir giriş yazdı. Mainwaring bu hikâyeyi Händel’in ölümünden bir yıl sonra, 1760’ta, onun çevresinde anlatılanlara dayanarak yayımladı; bazı ayrıntılar doğrulanamıyor.
+      de: Mainwaring fügt hinzu, Händel habe daraufhin eine neue Einleitung geschrieben, mehr im italienischen Stil. Er veröffentlichte die Geschichte 1760, ein Jahr nach Händels Tod, nach dem, was in Händels Umkreis erzählt wurde; manche Einzelheiten lassen sich nicht prüfen.
+    status: P
+  - kind: text
+    text:
+      en: What is certain is Easter Sunday 1708. In the palace of the Marquis Francesco Ruspoli, Corelli led an orchestra of more than forty in Handel’s *La resurrezione*. The Pope rebuked Ruspoli because a woman had sung; a castrato took her place.
+      tr: Kesin olan ise 1708 Paskalyası. Markiz Francesco Ruspoli’nin sarayında Corelli, Händel’in *La resurrezione*’si için kırkı aşkın çalgıcıdan oluşan bir orkestrayı yönetti. Bir kadın şarkı söylediği için Papa, Ruspoli’yi azarladı; sonraki temsillerde onun yerini bir kastrato aldı.
+      de: Sicher belegt ist dagegen der Ostersonntag 1708. Im Palast des Marchese Francesco Ruspoli leitete Corelli ein Orchester von mehr als vierzig Musikern in Händels *La resurrezione*. Der Papst rügte Ruspoli, weil eine Frau gesungen hatte; danach übernahm ein Kastrat die Partie.
+    status: D
+  - kind: listen
+    piece: corelli-concerto-grosso-op-6-8
+    text:
+      en: Thirty years later, in London, Handel modelled his own twelve concerti grossi on Corelli’s. This is Corelli’s Christmas concerto, from the set Handel took as his model.
+      tr: Otuz yıl sonra Londra’da Händel, kendi on iki concerto grosso’sunu Corelli’ninkileri örnek alarak yazdı. Bu, Händel’in örnek aldığı o diziden, Corelli’nin Noel Konçertosu.
+      de: Dreißig Jahre später nahm sich Händel in London für seine eigenen zwölf Concerti grossi die Corellis zum Vorbild. Dies ist Corellis Weihnachtskonzert aus der Sammlung, die Händel als Muster diente.
+    status: D
+  - kind: sources
+    items:
+    - John Mainwaring, *Memoirs of the Life of the Late George Frederic Handel* (1760)
+    - Michael Talbot, “Arcangelo Corelli”, *Grove Music Online*
+    - Ursula Kirkendale, on Handel with Ruspoli, *Journal of the American Musicological Society* (1967)
+- id: corelli-b
+  letter: B
+  free: false
+  year: 1712
+  title:
+    en: The violinist’s will
+    tr: Kemancının vasiyeti
+    de: Das Testament des Geigers
+  place:
+    en: Rome · 5 January 1713
+    tr: Roma · 5 Ocak 1713
+    de: Rom · 5. Januar 1713
+  hook_image: corelli-B
+  cards:
+  - kind: hook
+    text:
+      en: 'The city’s most famous violinist is too ill to leave his rooms. He dictates his will: violins, manuscripts, and a great many paintings.'
+      tr: 'Şehrin en ünlü kemancısı, odalarından çıkamayacak kadar hasta. Vasiyetini yazdırıyor: kemanlar, el yazmaları ve pek çok tablo.'
+      de: 'Der berühmteste Geiger der Stadt ist zu krank, um seine Wohnung zu verlassen. Er diktiert sein Testament: Geigen, Handschriften und sehr viele Gemälde.'
+    status: D
+  - kind: text
+    text:
+      en: Arcangelo Corelli was fifty-nine. After 1708 he had all but stopped appearing in public and spent his last years revising his twelve concerti grossi for print. At the end of 1712 he fell ill and could no longer leave his lodgings.
+      tr: Arcangelo Corelli elli dokuz yaşındaydı. 1708’den sonra halkın karşısına neredeyse hiç çıkmamış, son yıllarını on iki concerto grosso’sunu basıma hazırlayarak geçirmişti. 1712’nin sonunda hastalandı ve artık evinden çıkamaz oldu.
+      de: Arcangelo Corelli war neunundfünfzig. Nach 1708 war er kaum noch öffentlich aufgetreten und hatte seine letzten Jahre damit verbracht, seine zwölf Concerti grossi für den Druck zu überarbeiten. Ende 1712 erkrankte er und konnte seine Wohnung nicht mehr verlassen.
+    status: P
+  - kind: text
+    text:
+      en: He had rented extra rooms to hold his belongings, above all his paintings. A modern study of his estate counts 142 pictures. Rome’s leading violinist was also a collector, and his will, drawn up three days before he died, shows it.
+      tr: Eşyalarını, özellikle de tablolarını koymak için ayrıca odalar kiralamıştı. Mirası üzerine yapılmış yeni bir araştırma 142 tablo sayıyor. Roma’nın önde gelen kemancısı aynı zamanda bir koleksiyoncuydu; ölümünden üç gün önce hazırlanan vasiyeti de bunu gösteriyor.
+      de: Für seine Habe, vor allem seine Gemälde, hatte er eigens weitere Zimmer gemietet. Eine neuere Studie zu seinem Nachlass zählt 142 Bilder. Roms führender Geiger war auch ein Sammler, und sein Testament, drei Tage vor seinem Tod aufgesetzt, zeigt es.
+    status: D
+  - kind: text
+    text:
+      en: To Cardinal Ottoboni, his patron, he left a picture of the cardinal’s own choosing, and asked him to decide where Corelli should be buried. Cardinal Colonna received a canvas by Brueghel. Most of the estate, paintings included, went to his brothers.
+      tr: Hamisi Kardinal Ottoboni’ye, kardinalin kendi seçeceği bir tablo bıraktı ve nereye gömüleceğine onun karar vermesini istedi. Kardinal Colonna’ya bir Brueghel tablosu kaldı. Tablolar da içinde olmak üzere mirasın büyük kısmı kardeşlerine gitti.
+      de: Seinem Gönner, Kardinal Ottoboni, vermachte er ein Bild nach dessen eigener Wahl und bat ihn, über den Ort seines Begräbnisses zu entscheiden. Kardinal Colonna erhielt ein Gemälde von Brueghel. Der größte Teil des Nachlasses, die Bilder eingeschlossen, ging an seine Brüder.
+    status: D
+  - kind: text
+    text:
+      en: 'His violins, his manuscripts and his printing plates went to Matteo Fornari, the violinist who had played at his side since 1682, together with the profits of his “sixth work”: the concertos that were still waiting to be printed.'
+      tr: Kemanları, el yazmaları ve baskı kalıpları, 1682’den beri yanında çalan kemancı Matteo Fornari’ye kaldı; bunlarla birlikte “altıncı eser”inin, yani hâlâ basılmayı bekleyen konçertolarının kazancı da.
+      de: 'Seine Geigen, seine Handschriften und seine Druckplatten erbte Matteo Fornari, der Geiger, der seit 1682 an seiner Seite spielte, dazu den Gewinn aus seinem „sechsten Werk“: den Konzerten, die noch auf den Druck warteten.'
+    status: D
+  - kind: text
+    text:
+      en: Corelli died three days later, in the night of 8 January 1713. He was embalmed and buried in the Pantheon, the ancient Roman temple that had long been a church, where the painter Raphael also lies.
+      tr: Corelli üç gün sonra, 8 Ocak 1713 gecesi öldü. Tahnit edildi ve uzun zamandır kilise olarak kullanılan antik Roma tapınağı Pantheon’a, ressam Raffaello’nun da yattığı yere gömüldü.
+      de: Corelli starb drei Tage später, in der Nacht zum 8. Januar 1713. Er wurde einbalsamiert und im Pantheon beigesetzt, dem antiken römischen Tempel, der längst eine Kirche war; dort ruht auch der Maler Raffael.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Giovanni_Paolo_Panini_-_Interior_of_the_Pantheon,_Rome_-_Google_Art_Project.jpg
+      credit: Giovanni Paolo Panini, Interior of the Pantheon, Rome, oil, c. 1734, National Gallery of Art, Washington, 1939.1.24
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Fornari saw the concertos into print. Estienne Roger published them in Amsterdam in 1714, and Fornari obtained a papal privilege that kept other editions off the Roman market. Within a generation they were models for composers across Europe.
+      tr: Konçertoların basılmasıyla Fornari ilgilendi. Estienne Roger onları 1714’te Amsterdam’da yayımladı; Fornari de başka baskıların Roma piyasasına girmesini önleyen bir papalık ayrıcalığı aldı. Bir kuşak içinde bu konçertolar bütün Avrupa’da bestecilere örnek oldu.
+      de: Fornari brachte die Konzerte zum Druck. Estienne Roger veröffentlichte sie 1714 in Amsterdam, und Fornari erwirkte ein päpstliches Privileg, das andere Ausgaben vom römischen Markt fernhielt. Innerhalb einer Generation wurden sie zum Vorbild für Komponisten in ganz Europa.
+    status: D
+  - kind: listen
+    piece: corelli-concerto-grosso-op-6-8
+    text:
+      en: This is the eighth of those twelve concertos, the one headed “made for the night of Christmas”, published a year after Corelli died.
+      tr: 'Bu, o on iki konçertonun sekizincisi: Başında “Noel gecesi için yapıldı” yazan ve Corelli’nin ölümünden bir yıl sonra yayımlanan konçerto.'
+      de: Dies ist das achte dieser zwölf Konzerte, überschrieben mit „für die Weihnachtsnacht gemacht“, erschienen ein Jahr nach Corellis Tod.
+    status: D
+  - kind: sources
+    items:
+    - 'Corelli’s will, 5 January 1713, as given in Peter Allsop, *Arcangelo Corelli: “New Orpheus of Our Times”* (1999)'
+    - Michael Talbot, “Arcangelo Corelli”, *Grove Music Online*
+    - 'Interlude, “On this day: 8 January, Arcangelo Corelli died”'

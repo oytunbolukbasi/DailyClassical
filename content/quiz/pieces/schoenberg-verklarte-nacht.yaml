@@ -1,0 +1,100 @@
+piece: schoenberg-verklarte-nacht
+questions:
+  - id: schoenberg-verklarte-nacht-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Schoenberg wrote Verklärte Nacht (Transfigured Night) in 1899 for six string players. Which?"
+      tr: "Schönberg Verklärte Nacht’ı (Arınmış Gece) 1899’da altı yaylı çalgıcı için yazdı. Hangi çalgılar?"
+      de: "Schönberg schrieb Verklärte Nacht 1899 für sechs Streicher. Für welche?"
+    options:
+      - { en: "2 violins, 2 violas, 2 cellos", tr: "2 keman, 2 viyola, 2 çello", de: "2 Violinen, 2 Bratschen, 2 Celli" }
+      - { en: "4 violins, 1 viola, 1 cello", tr: "4 keman, 1 viyola, 1 çello", de: "4 Violinen, 1 Bratsche, 1 Cello" }
+      - { en: "2 violins, 1 viola, 2 cellos, 1 bass", tr: "2 keman, 1 viyola, 2 çello, 1 kontrbas", de: "2 Violinen, 1 Bratsche, 2 Celli, 1 Bass" }
+      - { en: "3 violins, 2 violas, 1 cello", tr: "3 keman, 2 viyola, 1 çello", de: "3 Violinen, 2 Bratschen, 1 Cello" }
+    answer: 0
+    fact:
+      en: "In 1917 Schoenberg arranged it for string orchestra, and he revised that version in 1943."
+      tr: "Schönberg eseri 1917’de yaylı çalgılar orkestrası için düzenledi, bu versiyonu da 1943’te gözden geçirdi."
+      de: "1917 bearbeitete Schönberg das Werk für Streichorchester und überarbeitete diese Fassung 1943."
+    links: [schoenberg-verklarte-nacht]
+    source: "app: content/en/pieces/schoenberg-verklarte-nacht.md (The big picture)"
+
+  - id: schoenberg-verklarte-nacht-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Verklärte Nacht follows a poem. What happens in it?"
+      tr: "Verklärte Nacht bir şiiri izliyor. Şiirde ne oluyor?"
+      de: "Verklärte Nacht folgt einem Gedicht. Was geschieht darin?"
+    options:
+      - { en: A couple’s confession on a moonlit walk, tr: Ay ışığında yürüyen bir çiftin itirafı, de: Ein Geständnis beim Gang im Mondlicht }
+      - { en: A knight’s ride through a storm, tr: Bir şövalyenin fırtınada yolculuğu, de: Ein Ritt durch den Sturm }
+      - { en: A wedding feast in a village, tr: Bir köyde düğün şöleni, de: Ein Hochzeitsfest im Dorf }
+      - { en: A sailor lost at sea, tr: Denizde kaybolan bir denizci, de: Ein auf See verschollener Seemann }
+    answer: 0
+    fact:
+      en: "The woman confesses she carries another man’s child; the man answers that the warmth between them will “transfigure” it."
+      tr: "Kadın başka bir adamdan çocuk beklediğini itiraf ediyor; erkek, aralarındaki sıcaklığın onu “arındıracağını” söylüyor."
+      de: "Die Frau gesteht, ein Kind von einem anderen Mann zu tragen; der Mann antwortet, die Wärme zwischen ihnen werde es „verklären“."
+    links: [schoenberg-verklarte-nacht]
+    source: "app: content/en/pieces/schoenberg-verklarte-nacht.md (The big picture)"
+
+  - id: schoenberg-verklarte-nacht-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Dehmel’s poem has five stanzas. How many sections does Schoenberg’s music have?"
+      tr: "Dehmel’in şiiri beş kıtadan oluşuyor. Schönberg’in müziğinde kaç bölüm var?"
+      de: "Dehmels Gedicht hat fünf Strophen. Wie viele Abschnitte hat Schönbergs Musik?"
+    options:
+      - { en: Five, tr: Beş, de: Fünf }
+      - { en: Three, tr: Üç, de: Drei }
+      - { en: Four, tr: Dört, de: Vier }
+      - { en: Seven, tr: Yedi, de: Sieben }
+    answer: 0
+    fact:
+      en: "The walk, the woman, the walk, the man, the walk: the walk theme returns each time, changed by what has just been said."
+      tr: "Yürüyüş, kadın, yürüyüş, erkek, yürüyüş: yürüyüş teması her seferinde az önce söylenenlerle değişmiş olarak dönüyor."
+      de: "Der Gang, die Frau, der Gang, der Mann, der Gang: Das Gangthema kehrt jedes Mal wieder, verwandelt durch das eben Gesagte."
+    links: [schoenberg-verklarte-nacht]
+    source: "app: content/en/pieces/schoenberg-verklarte-nacht.md (The big picture; Threads)"
+
+  - id: schoenberg-verklarte-nacht-q4
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? A Viennese musicians’ society rejected Verklärte Nacht, and Schoenberg blamed one chord missing from the textbooks."
+      tr: "Efsane mi, gerçek mi? Viyana’daki bir müzisyenler derneği Verklärte Nacht’ı reddetti; Schönberg suçu ders kitaplarında olmayan bir akora attı."
+      de: "Mythos oder Wahrheit? Eine Wiener Musikervereinigung lehnte Verklärte Nacht ab, und Schönberg schob es auf einen Akkord, der in keinem Lehrbuch stand."
+    answer: fact
+    verdict:
+      en: "Fact. He later joked that the chord did not exist in the textbooks, “and one cannot perform what does not exist”."
+      tr: "Gerçek. Sonradan o akorun ders kitaplarında olmadığını, “var olmayan bir şey de çalınamaz” diye alay ederek anlattı."
+      de: "Wahrheit. Er spottete später, der Akkord stehe in keinem Lehrbuch, und was es nicht gebe, könne man auch nicht aufführen."
+    fact:
+      en: "At the 1902 premiere in Vienna’s Musikverein, Schoenberg recalled hissing and even fist fights; the work soon became one of his most played."
+      tr: "1902’de Viyana Musikverein’daki prömiyerde Schönberg ıslıklar, hatta yumruk kavgaları olduğunu hatırlıyor; eser kısa sürede en çok çalınan eserlerinden biri oldu."
+      de: "Bei der Uraufführung 1902 im Wiener Musikverein gab es laut Schönberg Zischen und sogar Faustkämpfe; bald wurde das Werk eines seiner meistgespielten."
+    links: [schoenberg-verklarte-nacht]
+    source: "app: content/en/pieces/schoenberg-verklarte-nacht.md (The big picture)"
+
+  - id: schoenberg-verklarte-nacht-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Schoenberg said he combined two composers’ ways of building themes in Verklärte Nacht. Which pair?"
+      tr: "Schönberg Verklärte Nacht’ta iki bestecinin tema kurma yolunu birleştirdiğini söyledi. Hangi ikili?"
+      de: "Schönberg sagte, er habe in Verklärte Nacht die Art zweier Komponisten verbunden, Themen zu bilden. Welches Paar?"
+    options:
+      - { en: Wagner and Brahms, tr: Wagner ve Brahms, de: Wagner und Brahms }
+      - { en: Bach and Mozart, tr: Bach ve Mozart, de: Bach und Mozart }
+      - { en: Debussy and Ravel, tr: Debussy ve Ravel, de: Debussy und Ravel }
+      - { en: Haydn and Beethoven, tr: Haydn ve Beethoven, de: Haydn und Beethoven }
+    answer: 0
+    fact:
+      en: "The rich, sliding harmony comes from Wagner’s Tristan; the constant reshaping of a few small ideas comes from Brahms."
+      tr: "Yarım seslerle kayan zengin armoni Wagner’in Tristan’ından, birkaç küçük fikrin durmadan yeniden biçimlenmesi Brahms’tan geliyor."
+      de: "Die reiche, gleitende Harmonik stammt aus Wagners Tristan; die ständige Umformung weniger kleiner Gedanken von Brahms."
+    links: [schoenberg-verklarte-nacht]
+    source: "app: content/en/pieces/schoenberg-verklarte-nacht.md (The big picture)"

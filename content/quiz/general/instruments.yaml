@@ -1,0 +1,501 @@
+topic: instruments
+questions:
+  - id: instruments-q1
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Mozart wrote his Clarinet Concerto for the basset clarinet, with a longer body. How much lower does it reach than the ordinary clarinet?"
+      tr: "Mozart Klarnet Konçertosu’nu gövdesi daha uzun olan basset klarnet için yazdı. Bu çalgı sıradan klarnetten ne kadar daha pese iner?"
+      de: "Mozart schrieb sein Klarinettenkonzert für die Bassettklarinette mit längerem Korpus. Wie viel tiefer reicht sie als die gewöhnliche Klarinette?"
+    options:
+      - { en: "Four semitones", tr: "Dört yarım ses", de: "Vier Halbtöne" }
+      - { en: "A full octave", tr: "Tam bir oktav", de: "Eine ganze Oktave" }
+      - { en: "One semitone", tr: "Bir yarım ses", de: "Einen Halbton" }
+      - { en: "Two octaves", tr: "İki oktav", de: "Zwei Oktaven" }
+    answer: 0
+    fact:
+      en: "When the concerto was first printed, around 1801, the solo part was rewritten for the ordinary clarinet and its lowest passages moved up."
+      tr: "Konçerto 1801 dolaylarında ilk basıldığında solo partisi sıradan klarnete göre yeniden yazıldı, en pes pasajları yukarı taşındı."
+      de: "Beim ersten Druck um 1801 wurde die Solostimme für die gewöhnliche Klarinette umgeschrieben und die tiefsten Passagen nach oben verlegt."
+    links: [mozart-clarinet-concerto]
+    source: "app: content/en/glossary.md (Basset clarinet); content/en/pieces/mozart-clarinet-concerto.md"
+
+  - id: instruments-q2
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Mozart used a pair of basset horns, low and dark-toned clarinets, in his Requiem. For what else did he write for them?"
+      tr: "Mozart, Requiem’inde pes ve koyu tınılı birer klarnet olan iki basset korno kullandı. Onlar için başka neye müzik yazdı?"
+      de: "Mozart setzte in seinem Requiem zwei Bassetthörner ein, tiefe Klarinetten mit dunklem Ton. Wofür schrieb er außerdem für sie?"
+    options:
+      - { en: "His Masonic lodge", tr: "Mason locası için", de: "Für seine Freimaurerloge" }
+      - { en: "The imperial hunt", tr: "İmparatorluk avı için", de: "Für die kaiserliche Jagd" }
+      - { en: "Salzburg Cathedral’s bells", tr: "Salzburg Katedrali’nin çanları için", de: "Für die Glocken des Salzburger Doms" }
+      - { en: "Street serenades in Prague", tr: "Prag’da sokak serenatları için", de: "Für Straßenserenaden in Prag" }
+    answer: 0
+    fact:
+      en: "Despite its name the basset horn has nothing to do with the horn: it belongs to the clarinet family, with a bent body."
+      tr: "Adına rağmen basset kornonun kornoyla ilgisi yoktur: Klarnet ailesindendir ve gövdesi bükülüdür."
+      de: "Trotz seines Namens hat das Bassetthorn nichts mit dem Horn zu tun: Es gehört zur Klarinettenfamilie und hat einen geknickten Korpus."
+    links: [mozart-requiem]
+    source: "app: content/en/glossary.md (Basset horn)"
+
+  - id: instruments-q3
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The cor anglais, or English horn, belongs to the oboe family. How is it pitched compared with the oboe?"
+      tr: "İngiliz kornosu obua ailesindendir. Obuaya göre perdesi nasıldır?"
+      de: "Das Englischhorn gehört zur Oboenfamilie. Wie ist es im Vergleich zur Oboe gestimmt?"
+    options:
+      - { en: "A fifth lower", tr: "Beş ses daha pes", de: "Eine Quinte tiefer" }
+      - { en: "An octave higher", tr: "Bir oktav daha tiz", de: "Eine Oktave höher" }
+      - { en: "Exactly the same", tr: "Tamamen aynı", de: "Genau gleich" }
+      - { en: "Two octaves lower", tr: "İki oktav daha pes", de: "Zwei Oktaven tiefer" }
+    answer: 0
+    fact:
+      en: "Its bulb-shaped bell darkens the tone, and despite its name it is neither English nor a horn."
+      tr: "Soğan biçimli kalağı sesini koyulaştırır; adına rağmen ne İngiliz’dir ne de bir korno."
+      de: "Sein birnenförmiger Schallbecher macht den Ton dunkler, und trotz seines Namens ist es weder englisch noch ein Horn."
+    links: [dvorak-symphony-9, rodrigo-concierto-de-aranjuez]
+    source: "app: content/en/glossary.md (Cor anglais)"
+
+  - id: instruments-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The ophicleide, a deep brass instrument with keys over holes in its tube, lost its place in the orchestra to which instrument?"
+      tr: "Borusundaki deliklerin üzerinde klapeleri olan pes bir bakır çalgı, ofiklayd, orkestradaki yerini hangi çalgıya bıraktı?"
+      de: "Die Ophikleide, ein tiefes Blechblasinstrument mit Klappen über Löchern im Rohr, verlor ihren Platz im Orchester an welches Instrument?"
+    options:
+      - { en: "The tuba", tr: "Tuba", de: "Die Tuba" }
+      - { en: "The bassoon", tr: "Fagot", de: "Das Fagott" }
+      - { en: "The double bass", tr: "Kontrbas", de: "Der Kontrabass" }
+      - { en: "The horn", tr: "Korno", de: "Das Horn" }
+    answer: 0
+    fact:
+      en: "It was invented in Paris around 1817; today its parts are usually played on a tuba."
+      tr: "1817 dolaylarında Paris’te icat edildi; bugün partileri genellikle tubayla çalınıyor."
+      de: "Sie wurde um 1817 in Paris erfunden; heute werden ihre Stimmen meist auf der Tuba gespielt."
+    links: [mendelssohn-midsummer-nights-dream-overture]
+    source: "app: content/en/glossary.md (Ophicleide)"
+
+  - id: instruments-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Wagner had a new brass instrument made for his Ring operas, the Wagner tuba. Who plays it in the orchestra?"
+      tr: "Wagner, Yüzük operaları için yeni bir bakır çalgı yaptırdı: Wagner tubası. Orkestrada onu kim çalar?"
+      de: "Wagner ließ für seinen Ring ein neues Blechblasinstrument bauen, die Wagnertuba. Wer spielt sie im Orchester?"
+    options:
+      - { en: "Horn players", tr: "Korno çalanlar", de: "Die Hornisten" }
+      - { en: "Tuba players", tr: "Tuba çalanlar", de: "Die Tubisten" }
+      - { en: "Trombonists", tr: "Trombon çalanlar", de: "Die Posaunisten" }
+      - { en: "Bassoonists", tr: "Fagot çalanlar", de: "Die Fagottisten" }
+    answer: 0
+    fact:
+      en: "Its tone is darker and rounder than a horn’s; in Bruckner’s Ninth four of the eight horn players switch to it for the Adagio."
+      tr: "Tınısı kornonunkinden daha koyu ve yuvarlaktır; Bruckner’in 9. Senfonisi’nde sekiz kornocudan dördü Adagio’da ona geçer."
+      de: "Ihr Ton ist dunkler und runder als der des Horns; in Bruckners Neunter wechseln vier der acht Hornisten fürs Adagio zu ihr."
+    links: [bruckner-symphony-9, bruckner-symphony-7]
+    source: "app: content/en/glossary.md (Wagner tuba); content/en/pieces/bruckner-symphony-9.md"
+
+  - id: instruments-q6
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Trumpeters play the very high parts of Baroque music on the piccolo trumpet. How is it pitched?"
+      tr: "Trompetçiler Barok müziğin çok tiz partilerini pikolo trompetle çalar. Bu çalgının perdesi nasıldır?"
+      de: "Trompeter spielen die sehr hohen Partien der Barockmusik auf der Piccolotrompete. Wie ist sie gestimmt?"
+    options:
+      - { en: "An octave above the B-flat trumpet", tr: "Si bemol trompetten bir oktav tiz", de: "Eine Oktave über der B-Trompete" }
+      - { en: "A fifth below the B-flat trumpet", tr: "Si bemol trompetten beş ses pes", de: "Eine Quinte unter der B-Trompete" }
+      - { en: "Like the B-flat trumpet", tr: "Si bemol trompetle aynı", de: "Wie die B-Trompete" }
+      - { en: "An octave below the B-flat trumpet", tr: "Si bemol trompetten bir oktav pes", de: "Eine Oktave unter der B-Trompete" }
+    answer: 0
+    fact:
+      en: "Trumpeters also borrow Baroque oboe concertos for it, Albinoni’s among them."
+      tr: "Trompetçiler onunla Barok obua konçertolarını da ödünç alır; Albinoni’ninkiler de bunlar arasında."
+      de: "Trompeter borgen sich dafür auch barocke Oboenkonzerte aus, darunter die von Albinoni."
+    links: [albinoni-concerto-op-7-3]
+    source: "app: content/en/glossary.md (Piccolo trumpet); content/en/pieces/albinoni-concerto-op-7-3.md"
+
+  - id: instruments-q7
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Mahler’s Third Symphony twice stops for a posthorn playing from far away. Who once blew this small horn?"
+      tr: "Mahler’in 3. Senfonisi iki kez uzaktan çalan bir posta borusu için durur. Bu küçük boruyu eskiden kimler çalardı?"
+      de: "Mahlers Dritte hält zweimal für ein Posthorn inne, das aus der Ferne spielt. Wer blies dieses kleine Horn früher?"
+    options:
+      - { en: "Mail-coach drivers", tr: "Posta arabası sürücüleri", de: "Postkutscher" }
+      - { en: "Night watchmen", tr: "Gece bekçileri", de: "Nachtwächter" }
+      - { en: "Alpine herdsmen", tr: "Alp çobanları", de: "Alpenhirten" }
+      - { en: "Ship captains", tr: "Gemi kaptanları", de: "Schiffskapitäne" }
+    answer: 0
+    fact:
+      en: "It has no valves and plays only a few notes, which gives it its simple, nostalgic sound."
+      tr: "Pistonu yoktur ve yalnızca birkaç nota çalar; yalın, nostaljik sesini buna borçludur."
+      de: "Es hat keine Ventile und spielt nur wenige Töne; daher sein schlichter, nostalgischer Klang."
+    links: [mahler-symphony-3]
+    source: "app: content/en/glossary.md (Posthorn); content/en/pieces/mahler-symphony-3.md"
+
+  - id: instruments-q8
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "What is a tam-tam?"
+      tr: "Tam-tam nedir?"
+      de: "Was ist ein Tamtam?"
+    options:
+      - { en: "A big bronze gong of no fixed pitch", tr: "Belirli perdesi olmayan büyük bir gong", de: "Großer Bronzegong ohne feste Tonhöhe" }
+      - { en: "A pair of tuned kettledrums", tr: "Akort edilmiş bir çift timpani", de: "Ein Paar gestimmter Pauken" }
+      - { en: "A small drum played by hand", tr: "Elle çalınan küçük bir davul", de: "Eine kleine Handtrommel" }
+      - { en: "A set of tuned tubular bells", tr: "Akortlu bir dizi boru çan", de: "Ein Satz gestimmter Röhrenglocken" }
+    answer: 0
+    fact:
+      en: "Struck softly it hums darkly; struck hard it swells into a shimmering roar that hangs in the air."
+      tr: "Hafifçe vurulunca koyu bir uğultu verir; sert vurulunca havada asılı kalan parıltılı bir gürlemeye dönüşür."
+      de: "Leise angeschlagen summt es dunkel; kräftig angeschlagen schwillt es zu einem flirrenden Dröhnen an, das in der Luft hängt."
+    links: [mahler-das-lied-von-der-erde, prokofiev-symphony-5]
+    source: "app: content/en/glossary.md (Tam-tam)"
+
+  - id: instruments-q9
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Mahler brings cowbells into his Sixth and Seventh Symphonies to suggest high mountain meadows. How are they played?"
+      tr: "Mahler, 6. ve 7. senfonilerinde yüksek dağ çayırlarını çağrıştırmak için inek çanları kullanır. Bunlar nasıl çalınır?"
+      de: "Mahler holt in seiner Sechsten und Siebten Herdenglocken ins Orchester, als Bild hoher Bergwiesen. Wie werden sie gespielt?"
+    options:
+      - { en: "Shaken, not struck", tr: "Vurularak değil, sallanarak", de: "Geschüttelt, nicht geschlagen" }
+      - { en: "Struck with hard sticks", tr: "Sert tokmaklarla vurularak", de: "Mit harten Schlägeln geschlagen" }
+      - { en: "Bowed like a violin", tr: "Keman gibi yayla", de: "Wie eine Geige gestrichen" }
+      - { en: "Rubbed with wet fingers", tr: "Islak parmaklarla sürtülerek", de: "Mit nassen Fingern gerieben" }
+    answer: 0
+    fact:
+      en: "They are often placed offstage, so they sound like a pasture far from the world."
+      tr: "Çoğu zaman sahne dışına yerleştirilir; böylece dünyadan uzak bir otlaktan geliyormuş gibi duyulur."
+      de: "Oft stehen sie hinter der Bühne und klingen wie von einer Alm fern der Welt."
+    links: [mahler-symphony-6]
+    source: "app: content/en/glossary.md (Cowbells)"
+
+  - id: instruments-q10
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the continuo of Baroque music, a cello, bassoon or double bass plays the bass line. Which instruments fill in the chords?"
+      tr: "Barok müziğin continuo’sunda bas çizgisini bir viyolonsel, fagot ya da kontrbas çalar. Akorları hangi çalgılar doldurur?"
+      de: "Im Continuo der Barockmusik spielt ein Cello, Fagott oder Kontrabass die Basslinie. Welche Instrumente füllen die Akkorde aus?"
+    options:
+      - { en: "Harpsichord, organ or lute", tr: "Klavsen, org ya da lavta", de: "Cembalo, Orgel oder Laute" }
+      - { en: "Trumpets and drums", tr: "Trompetler ve davullar", de: "Trompeten und Pauken" }
+      - { en: "Flutes and oboes", tr: "Flütler ve obualar", de: "Flöten und Oboen" }
+      - { en: "Violins and violas", tr: "Kemanlar ve viyolalar", de: "Violinen und Bratschen" }
+    answer: 0
+    fact:
+      en: "In Bach’s Fifth Brandenburg Concerto the harpsichord has two jobs: soloist and continuo at once."
+      tr: "Bach’ın 5. Brandenburg Konçertosu’nda klavsenin iki işi vardır: Hem solisttir hem de continuo."
+      de: "In Bachs 5. Brandenburgischem Konzert hat das Cembalo zwei Aufgaben: Es ist Solist und Continuo zugleich."
+    links: [bach-brandenburg-concerto-5]
+    source: "app: content/en/glossary.md (Continuo); content/en/pieces/bach-brandenburg-concerto-5.md"
+
+  - id: instruments-q11
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Which three instruments make up a piano trio?"
+      tr: "Piyano üçlüsü hangi üç çalgıdan oluşur?"
+      de: "Aus welchen drei Instrumenten besteht ein Klaviertrio?"
+    options:
+      - { en: "Piano, violin and cello", tr: "Piyano, keman ve viyolonsel", de: "Klavier, Violine und Cello" }
+      - { en: "Piano, flute and harp", tr: "Piyano, flüt ve arp", de: "Klavier, Flöte und Harfe" }
+      - { en: "Piano, viola and double bass", tr: "Piyano, viyola ve kontrbas", de: "Klavier, Bratsche und Kontrabass" }
+      - { en: "Piano, clarinet and horn", tr: "Piyano, klarnet ve korno", de: "Klavier, Klarinette und Horn" }
+    answer: 0
+    fact:
+      en: "In the slow movement of Tchaikovsky’s Second Piano Concerto, solo violin, cello and piano play almost like a piano trio."
+      tr: "Çaykovski’nin 2. Piyano Konçertosu’nun ağır bölümünde solo keman, viyolonsel ve piyano neredeyse bir piyano üçlüsü gibi çalar."
+      de: "Im langsamen Satz von Tschaikowskys 2. Klavierkonzert spielen Solovioline, Cello und Klavier fast wie ein Klaviertrio."
+    links: [mendelssohn-piano-trio-1, tchaikovsky-piano-concerto-2]
+    source: "app: content/en/glossary.md (Piano trio); content/en/pieces/tchaikovsky-piano-concerto-2.md"
+
+  - id: instruments-q12
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Which four instruments make up a string quartet?"
+      tr: "Yaylı dörtlü hangi dört çalgıdan oluşur?"
+      de: "Aus welchen vier Instrumenten besteht ein Streichquartett?"
+    options:
+      - { en: "Two violins, viola and cello", tr: "İki keman, viyola ve viyolonsel", de: "Zwei Violinen, Bratsche und Cello" }
+      - { en: "Violin, viola, cello and bass", tr: "Keman, viyola, viyolonsel, kontrbas", de: "Violine, Bratsche, Cello und Bass" }
+      - { en: "Four violins", tr: "Dört keman", de: "Vier Violinen" }
+      - { en: "Two violins and two cellos", tr: "İki keman ve iki viyolonsel", de: "Zwei Violinen und zwei Celli" }
+    answer: 0
+    fact:
+      en: "Shostakovich wrote fifteen string quartets, exactly as many as his symphonies."
+      tr: "Şostakoviç on beş yaylı dörtlü yazdı; senfonileri kadar."
+      de: "Schostakowitsch schrieb fünfzehn Streichquartette, genau so viele wie Sinfonien."
+    links: [shostakovich-string-quartet-8, haydn-string-quartet-op-33-2]
+    source: "app: content/composers.yaml (Shostakovich bio); content/en/pieces/haydn-string-quartet-op-33-2.md"
+
+  - id: instruments-q13
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "How does a harpsichord make its sound?"
+      tr: "Klavsen sesini nasıl çıkarır?"
+      de: "Wie erzeugt ein Cembalo seinen Klang?"
+    options:
+      - { en: "Its strings are plucked", tr: "Telleri çekilerek", de: "Seine Saiten werden gezupft" }
+      - { en: "Felt hammers strike its strings", tr: "Keçe çekiçler tellere vurarak", de: "Filzhämmer schlagen die Saiten an" }
+      - { en: "Air flows through its pipes", tr: "Borularından hava geçerek", de: "Luft strömt durch seine Pfeifen" }
+      - { en: "A wheel bows its strings", tr: "Bir çark tellere sürtünerek", de: "Ein Rad streicht seine Saiten" }
+    answer: 0
+    fact:
+      en: "It cannot play louder or softer by touch, so players shape music by choosing between its two keyboards."
+      tr: "Dokunuşla daha güçlü ya da daha hafif çalınamaz; çalgıcılar müziği iki klavyesi arasında seçim yaparak biçimlendirir."
+      de: "Durch den Anschlag wird es weder lauter noch leiser; Spieler gestalten die Musik, indem sie zwischen den zwei Manualen wählen."
+    links: [bach-keyboard-partita-6, bach-keyboard-concerto-5]
+    source: "app: content/en/pieces/bach-keyboard-concerto-5.md; content/en/pieces/bach-keyboard-partita-6.md"
+
+  - id: instruments-q14
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In Bach’s Mass in B minor, an alto aria is paired with a slightly lower, softer oboe. What is it called?"
+      tr: "Bach’ın Si minör Missa’sında bir alto aryası, biraz daha pes ve yumuşak bir obuayla eşleşir. Bu çalgının adı ne?"
+      de: "In Bachs h-Moll-Messe begleitet eine etwas tiefere, weichere Oboe eine Altarie. Wie heißt sie?"
+    options:
+      - { en: "Oboe d’amore", tr: "Obua d’amore", de: "Oboe d’amore" }
+      - { en: "Basset horn", tr: "Basset korno", de: "Bassetthorn" }
+      - { en: "Contrabassoon", tr: "Kontrfagot", de: "Kontrafagott" }
+      - { en: "Piccolo", tr: "Pikolo flüt", de: "Piccoloflöte" }
+    answer: 0
+    fact:
+      en: "The aria is Qui sedes, which moves in a gently swaying six-in-a-bar, close to a dance."
+      tr: "Arya Qui sedes; altı vuruşlu, hafifçe salınan, dansa yakın bir ritimde ilerler."
+      de: "Die Arie ist das Qui sedes; sie wiegt sich sanft im Sechsertakt, nah an einem Tanz."
+    links: [bach-mass-in-b-minor]
+    source: "app: content/en/pieces/bach-mass-in-b-minor.md (Qui sedes)"
+
+  - id: instruments-q15
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the brook scene of Beethoven’s “Pastoral”, two solo cellos play muted. What does a mute do?"
+      tr: "Beethoven’in “Pastoral”indeki dere sahnesinde iki solo viyolonsel sordinli çalar. Sordin ne işe yarar?"
+      de: "In der Bachszene von Beethovens „Pastorale“ spielen zwei Solocelli mit Dämpfer. Was bewirkt ein Dämpfer?"
+    options:
+      - { en: "It softens and veils the sound", tr: "Sesi yumuşatır ve örter", de: "Er macht den Klang weich und verhüllt" }
+      - { en: "It makes the notes louder", tr: "Notaları güçlendirir", de: "Er macht die Töne lauter" }
+      - { en: "It raises the pitch", tr: "Perdeyi tizleştirir", de: "Er hebt die Tonhöhe" }
+      - { en: "It stops the notes at once", tr: "Notaları hemen keser", de: "Er bricht die Töne sofort ab" }
+    answer: 0
+    fact:
+      en: "Brass players use mutes too: in Debussy’s Fêtes a distant march is played by three muted trumpets."
+      tr: "Bakır üflemeliler de sordin kullanır: Debussy’nin Fêtes’inde uzaktan gelen bir marşı üç sordinli trompet çalar."
+      de: "Auch Blechbläser nutzen Dämpfer: In Debussys Fêtes spielen drei gedämpfte Trompeten einen fernen Marsch."
+    links: [beethoven-symphony-6, debussy-nocturnes]
+    source: "app: content/en/glossary.md (Muted); content/en/pieces/beethoven-symphony-6.md; content/en/pieces/debussy-nocturnes.md"
+
+  - id: instruments-q16
+    format: four
+    difficulty: hard
+    prompt:
+      en: "A score says “sul tasto”. Where does the string player bow?"
+      tr: "Partisyonda “sul tasto” yazıyor. Yaylı çalgıcı yayı nerede çeker?"
+      de: "In der Partitur steht „sul tasto“. Wo streicht der Streicher?"
+    options:
+      - { en: "Over the fingerboard", tr: "Klavyenin üzerinde", de: "Über dem Griffbrett" }
+      - { en: "Right next to the bridge", tr: "Köprünün hemen yanında", de: "Direkt am Steg" }
+      - { en: "Below the bridge", tr: "Köprünün altında", de: "Unterhalb des Stegs" }
+      - { en: "On the scroll", tr: "Kafa kısmında", de: "An der Schnecke" }
+    answer: 0
+    fact:
+      en: "It gives a soft, flute-like, veiled sound; French scores write “sur la touche”."
+      tr: "Yumuşak, flüt gibi, örtük bir ses verir; Fransız partisyonları “sur la touche” yazar."
+      de: "Das ergibt einen weichen, flötenartigen, verschleierten Klang; französische Partituren schreiben „sur la touche“."
+    links: []
+    source: "app: content/en/glossary.md (Sul tasto)"
+
+  - id: instruments-q17
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Which string-playing effect has the bow rocking quickly across strings, often with an open string, so the line shimmers?"
+      tr: "Yayın, çoğu zaman açık bir telle, teller arasında hızla gidip geldiği ve çizginin pırıldadığı yaylı çalgı etkisi hangisi?"
+      de: "Bei welchem Streichereffekt pendelt der Bogen schnell über die Saiten, oft mit einer leeren Saite, sodass die Linie flirrt?"
+    options:
+      - { en: "Bariolage", tr: "Bariolaj", de: "Bariolage" }
+      - { en: "Col legno", tr: "Col legno", de: "Col legno" }
+      - { en: "Sul tasto", tr: "Sul tasto", de: "Sul tasto" }
+      - { en: "Pizzicato", tr: "Pizzicato", de: "Pizzicato" }
+    answer: 0
+    fact:
+      en: "The trick is to alternate a changing note with a repeated one, so a single line seems to shimmer."
+      tr: "İşin sırrı, değişen bir notayı yinelenen bir notayla sırayla çalmaktır; böylece tek bir çizgi pırıldar."
+      de: "Der Kniff: Ein wechselnder Ton alterniert mit einem wiederholten, sodass eine einzige Linie flirrt."
+    links: []
+    source: "app: content/en/glossary.md (Bariolage)"
+
+  - id: instruments-q18
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Which technique, rapidly repeating one note or alternating two, makes strings shimmer or rumble?"
+      tr: "Bir notayı hızla yineleyen ya da iki nota arasında hızla gidip gelen, yaylıları titreten ya da gürleten teknik hangisi?"
+      de: "Welche Technik, ein Ton rasch wiederholt oder zwei im Wechsel, lässt Streicher flirren oder grollen?"
+    options:
+      - { en: "Tremolo", tr: "Tremolo", de: "Tremolo" }
+      - { en: "Glissando", tr: "Glissando", de: "Glissando" }
+      - { en: "Legato", tr: "Legato", de: "Legato" }
+      - { en: "Rubato", tr: "Rubato", de: "Rubato" }
+    answer: 0
+    fact:
+      en: "Vivaldi uses it for heavy rain and hail; on the piano it is often an octave shaken in the left hand."
+      tr: "Vivaldi onu sağanak ve dolu için kullanır; piyanoda çoğu zaman sol elde titreşen bir oktavdır."
+      de: "Vivaldi malt damit Platzregen und Hagel; auf dem Klavier ist es oft eine Oktave, die in der linken Hand bebt."
+    links: [vivaldi-four-seasons-summer]
+    source: "app: content/en/glossary.md (Tremolo); content/en/pieces/vivaldi-four-seasons-summer.md"
+
+  - id: instruments-q19
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Rasgueado, quick rolling strokes of the right-hand fingers across the strings, is a technique of which instrument?"
+      tr: "Sağ el parmaklarının teller üzerinde hızlı, yuvarlanan vuruşları olan rasgueado hangi çalgının tekniğidir?"
+      de: "Rasgueado, rasche, rollende Schläge der rechten Finger über die Saiten, ist eine Technik welches Instruments?"
+    options:
+      - { en: "The guitar", tr: "Gitar", de: "Gitarre" }
+      - { en: "The harp", tr: "Arp", de: "Harfe" }
+      - { en: "The violin", tr: "Keman", de: "Violine" }
+      - { en: "The harpsichord", tr: "Klavsen", de: "Cembalo" }
+    answer: 0
+    fact:
+      en: "It gives the bright, rhythmic chords of flamenco."
+      tr: "Flamenkonun parlak, ritmik akorlarını verir."
+      de: "Es ergibt die hellen, rhythmischen Akkorde des Flamenco."
+    links: [rodrigo-concierto-de-aranjuez, falla-nights-in-the-gardens-of-spain]
+    source: "app: content/en/glossary.md (Rasgueado)"
+
+  - id: instruments-q20
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Wagner, famous for enormous orchestras, wrote the Siegfried Idyll for a small band. How many players did it have at first?"
+      tr: "Dev orkestralarıyla ünlü Wagner, Siegfried İdili’ni küçük bir topluluk için yazdı. İlk başta kaç çalgıcı vardı?"
+      de: "Wagner, berühmt für riesige Orchester, schrieb das Siegfried-Idyll für eine kleine Besetzung. Wie viele Spieler hatte sie zuerst?"
+    options:
+      - { en: "13", tr: "13", de: "13" }
+      - { en: "4", tr: "4", de: "4" }
+      - { en: "40", tr: "40", de: "40" }
+      - { en: "100", tr: "100", de: "100" }
+    answer: 0
+    fact:
+      en: "Eight winds and five strings: one flute, oboe and bassoon, two clarinets, two horns and a trumpet."
+      tr: "Sekiz üflemeli ve beş yaylı: Birer flüt, obua ve fagot, iki klarnet, iki korno ve bir trompet."
+      de: "Acht Bläser und fünf Streicher: je eine Flöte, Oboe und ein Fagott, zwei Klarinetten, zwei Hörner und eine Trompete."
+    links: [wagner-siegfried-idyll]
+    source: "app: content/en/pieces/wagner-siegfried-idyll.md"
+
+  - id: instruments-q21
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The musette, a French country dance, is named after an instrument whose drone its low held note imitates. Which?"
+      tr: "Fransız köy dansı musette, uzun tutulan pes notasıyla dem sesini taklit ettiği bir çalgının adını taşır. Hangisi?"
+      de: "Die Musette, ein französischer Ländlertanz, ist nach einem Instrument benannt, dessen Bordun ihr Halteton nachahmt. Welchem?"
+    options:
+      - { en: "A small bagpipe", tr: "Küçük bir gayda", de: "Ein kleiner Dudelsack" }
+      - { en: "A hurdy-gurdy", tr: "Bir çarklı lir", de: "Eine Drehleier" }
+      - { en: "A church organ", tr: "Bir kilise orgu", de: "Eine Kirchenorgel" }
+      - { en: "A shepherd’s flute", tr: "Bir çoban kavalı", de: "Eine Hirtenflöte" }
+    answer: 0
+    fact:
+      en: "In Baroque suites it often forms the middle section of a gavotte."
+      tr: "Barok süitlerde çoğu zaman bir gavotun orta bölmesini oluşturur."
+      de: "In Barocksuiten bildet sie oft den Mittelteil einer Gavotte."
+    links: []
+    source: "app: content/en/glossary.md (Musette)"
+
+  - id: instruments-q22
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Schumann’s Piano Quintet of 1842 made one combination a favourite. Which?"
+      tr: "Schumann’ın 1842 tarihli Piyano Beşlisi bir çalgı birleşimini gözde yaptı. Hangisini?"
+      de: "Schumanns Klavierquintett von 1842 machte eine Besetzung beliebt. Welche?"
+    options:
+      - { en: "Piano and string quartet", tr: "Piyano ve yaylı dörtlü", de: "Klavier und Streichquartett" }
+      - { en: "Piano and wind quintet", tr: "Piyano ve üflemeli beşli", de: "Klavier und Bläserquintett" }
+      - { en: "Two pianos and three strings", tr: "İki piyano ve üç yaylı", de: "Zwei Klaviere und drei Streicher" }
+      - { en: "Piano, harp and three horns", tr: "Piyano, arp ve üç korno", de: "Klavier, Harfe und drei Hörner" }
+    answer: 0
+    fact:
+      en: "Brahms, Dvořák and many others followed with piano quintets of their own."
+      tr: "Brahms, Dvořák ve daha pek çok besteci kendi piyano beşlileriyle bu yoldan gitti."
+      de: "Brahms, Dvořák und viele andere folgten mit eigenen Klavierquintetten."
+    links: [schumann-piano-quintet, dvorak-piano-quintet-2]
+    source: "app: content/en/pieces/schumann-piano-quintet.md"
+
+  - id: instruments-q23
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Mozart gave his Requiem a dark orchestra: basset horns, bassoons and trombones. Which instruments did he leave out?"
+      tr: "Mozart, Requiem’ine karanlık bir orkestra verdi: basset kornolar, fagotlar ve trombonlar. Hangi çalgıları dışarıda bıraktı?"
+      de: "Mozart gab seinem Requiem ein dunkles Orchester: Bassetthörner, Fagotte und Posaunen. Welche Instrumente ließ er weg?"
+    options:
+      - { en: "Flutes, oboes and horns", tr: "Flütler, obualar ve kornolar", de: "Flöten, Oboen und Hörner" }
+      - { en: "Trumpets and timpani", tr: "Trompetler ve timpani", de: "Trompeten und Pauken" }
+      - { en: "Violins and violas", tr: "Kemanlar ve viyolalar", de: "Violinen und Bratschen" }
+      - { en: "The organ", tr: "Org", de: "Die Orgel" }
+    answer: 0
+    fact:
+      en: "Without the bright winds, the colour comes from two basset horns and two bassoons, with trombones."
+      tr: "Parlak üflemeliler olmayınca rengi iki basset korno ile iki fagot, yanlarında trombonlar verir."
+      de: "Ohne die hellen Bläser bestimmen zwei Bassetthörner und zwei Fagotte mit den Posaunen die Farbe."
+    links: [mozart-requiem]
+    source: "app: content/en/pieces/mozart-requiem.md"
+
+  - id: instruments-q24
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Holst’s The Planets keeps returning to the celesta for a cold, starry glitter. What kind of instrument is it?"
+      tr: "Holst’un Gezegenler’i soğuk, yıldızlı bir parıltı için sık sık çelestaya döner. Çelesta nasıl bir çalgıdır?"
+      de: "Holsts Die Planeten kehren für ein kaltes Sternenglitzern immer wieder zur Celesta zurück. Was für ein Instrument ist sie?"
+    options:
+      - { en: "A keyboard that sounds like bells", tr: "Çan gibi ses veren tuşlu bir çalgı", de: "Ein Tasteninstrument mit Glockenklang" }
+      - { en: "A small harp with metal strings", tr: "Metal telli küçük bir arp", de: "Eine kleine Harfe mit Metallsaiten" }
+      - { en: "A set of tuned glasses", tr: "Akortlu bir dizi bardak", de: "Ein Satz gestimmter Gläser" }
+      - { en: "A high flute", tr: "Tiz bir flüt", de: "Eine hohe Flöte" }
+    answer: 0
+    fact:
+      en: "Holst pairs it with harp and glockenspiel in Venus, Mercury and Neptune."
+      tr: "Holst onu Venüs, Merkür ve Neptün’de arp ve glokenşpille bir araya getirir."
+      de: "Holst kombiniert sie in Venus, Merkur und Neptun mit Harfe und Glockenspiel."
+    links: [holst-the-planets]
+    source: "app: content/en/pieces/holst-the-planets.md (celesta)"
+
+  - id: instruments-q25
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Das Lied von der Erde ends on the word “ewig”, sung over celesta, harps and which plucked instrument?"
+      tr: "Dünyanın Şarkısı (Das Lied von der Erde) çelesta, arplar ve hangi telli çalgının üzerinde söylenen “ewig” sözcüğüyle biter?"
+      de: "Das Lied von der Erde endet mit dem Wort „ewig“, gesungen über Celesta, Harfen und welchem Zupfinstrument?"
+    options:
+      - { en: "Mandolin", tr: "Mandolin", de: "Mandoline" }
+      - { en: "Guitar", tr: "Gitar", de: "Gitarre" }
+      - { en: "Lute", tr: "Lavta", de: "Laute" }
+      - { en: "Zither", tr: "Kanun", de: "Zither" }
+    answer: 0
+    fact:
+      en: "Just before it, in 1907, Mahler left the Vienna Court Opera, lost his elder daughter Maria and learned he had a heart condition."
+      tr: "Hemen öncesinde, 1907’de Mahler Viyana Saray Operası’ndan ayrıldı, büyük kızı Maria’yı kaybetti ve kalp hastası olduğunu öğrendi."
+      de: "Kurz davor, 1907, verließ Mahler die Wiener Hofoper, verlor seine ältere Tochter Maria und erfuhr von seinem Herzleiden."
+    links: [mahler-das-lied-von-der-erde]
+    source: "app: content/en/pieces/mahler-das-lied-von-der-erde.md"

@@ -1,0 +1,100 @@
+piece: beethoven-violin-sonata-5
+questions:
+  - id: beethoven-violin-sonata-5-q1
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Beethoven himself named his Violin Sonata No. 5 “Spring”."
+      tr: "Efsane mi, gerçek mi? 5. Keman Sonatı’na “Bahar” adını Beethoven’ın kendisi verdi."
+      de: "Mythos oder Wahrheit? Beethoven selbst gab seiner Violinsonate Nr. 5 den Namen „Frühlingssonate“."
+    answer: myth
+    verdict:
+      en: "Myth. The nickname appeared after his death; it stuck because the music is so warm and relaxed."
+      tr: "Efsane. Lakap ölümünden sonra ortaya çıktı; müzik çok sıcak ve rahat olduğu için tuttu."
+      de: "Mythos. Der Beiname kam erst nach seinem Tod auf; er hielt sich, weil die Musik so warm und gelöst klingt."
+    fact:
+      en: "Beethoven finished the sonata in 1801, the year he first confided to friends, in letters, that he was losing his hearing."
+      tr: "Beethoven sonatı 1801’de, işitme yetisini kaybettiğini dostlarına ilk kez mektuplarla açtığı yıl bitirdi."
+      de: "Beethoven vollendete die Sonate 1801, in dem Jahr, in dem er Freunden erstmals brieflich anvertraute, dass er sein Gehör verlor."
+    links: [beethoven-violin-sonata-5]
+    source: "app: content/en/pieces/beethoven-violin-sonata-5.md (The big picture); content/research/beethoven-violin-sonata-5.md"
+
+  - id: beethoven-violin-sonata-5-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The “Spring” is Beethoven’s first violin sonata in four movements. What did he add?"
+      tr: "“Bahar”, Beethoven’ın dört bölümlü ilk keman sonatıdır. Hangi bölümü ekledi?"
+      de: "Die „Frühlingssonate“ ist Beethovens erste Violinsonate in vier Sätzen. Was fügte er hinzu?"
+    options:
+      - { en: A short scherzo, tr: Kısa bir scherzo, de: Ein kurzes Scherzo }
+      - { en: A slow introduction, tr: Yavaş bir giriş, de: Eine langsame Einleitung }
+      - { en: A fugue, tr: Bir füg, de: Eine Fuge }
+      - { en: A funeral march, tr: Bir cenaze marşı, de: Einen Trauermarsch }
+    answer: 0
+    fact:
+      en: "The scherzo, placed between the slow movement and the finale, lasts barely a minute and a half."
+      tr: "Yavaş bölümle final arasına yerleştirilen scherzo bir buçuk dakika bile sürmez."
+      de: "Das Scherzo zwischen langsamem Satz und Finale dauert kaum anderthalb Minuten."
+    links: [beethoven-violin-sonata-5]
+    source: "app: content/en/pieces/beethoven-violin-sonata-5.md (The big picture; Movements, III = 1:19); content/research/beethoven-violin-sonata-5.md"
+
+  - id: beethoven-violin-sonata-5-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "What is the joke in the scherzo of the “Spring” Sonata?"
+      tr: "“Bahar” Sonatı’nın scherzosundaki şaka ne?"
+      de: "Worin besteht der Scherz im Scherzo der „Frühlingssonate“?"
+    options:
+      - { en: The violin seems a beat late, tr: Keman bir vuruş geç kalmış gibi, de: Die Violine scheint zu spät }
+      - { en: The piano stops mid-phrase, tr: Piyano cümlenin ortasında durur, de: Das Klavier bricht mitten ab }
+      - { en: It ends on a wrong chord, tr: Yanlış bir akorla biter, de: Es endet auf falschem Akkord }
+      - { en: The violin plays out of tune, tr: Keman falso çalar, de: Die Violine spielt unsauber }
+    answer: 0
+    fact:
+      en: "Schumann later borrowed the scherzo’s tune for the “Soldier’s March” in his Album for the Young."
+      tr: "Schumann scherzonun ezgisini sonradan Gençlik Albümü’ndeki “Asker Marşı” için ödünç aldı."
+      de: "Schumann übernahm die Melodie des Scherzos später für den „Soldatenmarsch“ in seinem Album für die Jugend."
+    links: [beethoven-violin-sonata-5]
+    source: "app: content/en/pieces/beethoven-violin-sonata-5.md (III. Scherzo: Allegro molto); content/research/beethoven-violin-sonata-5.md"
+
+  - id: beethoven-violin-sonata-5-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The “Spring” is dedicated to a rich banker and patron who later received the Seventh Symphony too. Who?"
+      tr: "“Bahar”, sonradan Yedinci Senfoni’nin de ithaf edildiği zengin bir bankacıya ve hamiye ithaf edildi. Kim?"
+      de: "Die „Frühlingssonate“ ist einem reichen Bankier und Mäzen gewidmet, der später auch die 7. Sinfonie erhielt. Wem?"
+    options:
+      - { en: Count Moritz von Fries, tr: Kont Moritz von Fries, de: Graf Moritz von Fries }
+      - { en: Count Waldstein, tr: Kont Waldstein, de: Graf Waldstein }
+      - { en: Prince Lichnowsky, tr: Prens Lichnowsky, de: Fürst Lichnowsky }
+      - { en: Archduke Rudolph, tr: Arşidük Rudolf, de: Erzherzog Rudolph }
+    answer: 0
+    fact:
+      en: "Beethoven meant it as the companion of the darker Sonata No. 4 in A minor, but the two were published separately."
+      tr: "Beethoven onu daha karanlık La minör 4. Sonat’ın eşi olarak düşünmüştü, ama ikisi ayrı ayrı yayımlandı."
+      de: "Beethoven dachte sie als Gegenstück zur dunkleren Sonate Nr. 4 a-Moll, doch die beiden erschienen getrennt."
+    links: [beethoven-violin-sonata-5, beethoven-symphony-7]
+    source: "app: content/en/pieces/beethoven-violin-sonata-5.md (The big picture); content/research/beethoven-violin-sonata-5.md (Fries; companion of No. 4)"
+
+  - id: beethoven-violin-sonata-5-q5
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Near the close of the slow movement, soft, fluttering repeated figures are often heard as what?"
+      tr: "Yavaş bölümün sonuna doğru yumuşak, kanat çırpan tekrarlanan figürler sık sık neye benzetilir?"
+      de: "Gegen Ende des langsamen Satzes werden leise, flatternde Wiederholungsfiguren oft als was gehört?"
+    options:
+      - { en: Birdsong, tr: Kuş sesi, de: Vogelgesang }
+      - { en: Falling rain, tr: Yağan yağmur, de: Fallender Regen }
+      - { en: Distant bells, tr: Uzak çanlar, de: Ferne Glocken }
+      - { en: A heartbeat, tr: Kalp atışı, de: Herzschlag }
+    answer: 0
+    fact:
+      en: "The movement is a song without words in B-flat major, its melody more richly decorated at each return."
+      tr: "Bölüm Si bemol majörde sözsüz bir şarkıdır; ezgisi her dönüşünde daha zengin süslenir."
+      de: "Der Satz ist ein Lied ohne Worte in B-Dur, dessen Melodie bei jeder Wiederkehr reicher verziert wird."
+    links: [beethoven-violin-sonata-5]
+    source: "app: content/en/pieces/beethoven-violin-sonata-5.md (II. Adagio molto espressivo); content/research/beethoven-violin-sonata-5.md"

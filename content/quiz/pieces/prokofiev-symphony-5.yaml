@@ -1,0 +1,100 @@
+piece: prokofiev-symphony-5
+questions:
+  - id: prokofiev-symphony-5-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Prokofiev gave his Fifth Symphony, written in 1944, a round opus number. Which?"
+      tr: "Prokofyev 1944’te yazdığı 5. Senfoni’ye yuvarlak bir opus numarası verdi. Hangisi?"
+      de: "Prokofjew gab seiner 1944 geschriebenen 5. Sinfonie eine runde Opuszahl. Welche?"
+    options:
+      - { en: "Op. 100", tr: "Op. 100", de: "op. 100" }
+      - { en: "Op. 50", tr: "Op. 50", de: "op. 50" }
+      - { en: "Op. 80", tr: "Op. 80", de: "op. 80" }
+      - { en: "Op. 120", tr: "Op. 120", de: "op. 120" }
+    answer: 0
+    fact:
+      en: "He wrote it in about a month, mostly at Ivanovo, a country retreat where Soviet composers could work away from the war."
+      tr: "Senfoniyi yaklaşık bir ayda, çoğunu besteciler için savaştan uzak bir kır dinlenme yeri olan İvanovo’da yazdı."
+      de: "Er schrieb sie in etwa einem Monat, größtenteils in Iwanowo, einem Schaffensheim auf dem Land, fern vom Krieg."
+    links: [prokofiev-symphony-5]
+    source: "app: content/en/pieces/prokofiev-symphony-5.md (The big picture)"
+
+  - id: prokofiev-symphony-5-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "At the premiere of his Fifth Symphony in Moscow in January 1945, Prokofiev waited on the podium before starting. Why?"
+      tr: "Prokofyev Ocak 1945’te Moskova’daki 5. Senfoni prömiyerinde başlamadan önce şef kürsüsünde bekledi. Neden?"
+      de: "Bei der Uraufführung seiner 5. Sinfonie im Januar 1945 in Moskau wartete Prokofjew am Pult, bevor er begann. Warum?"
+    options:
+      - { en: Guns fired a victory salute, tr: Toplar zafer selamı atıyordu, de: Geschütze schossen Siegessalut }
+      - { en: An air-raid siren sounded, tr: Hava saldırısı sireni çaldı, de: Eine Luftschutzsirene heulte }
+      - { en: The lights went out, tr: Işıklar söndü, de: Das Licht fiel aus }
+      - { en: Stalin had not yet arrived, tr: Stalin henüz gelmemişti, de: Stalin war noch nicht da }
+    answer: 0
+    fact:
+      en: "Soon afterwards Prokofiev fell and suffered a concussion; the premiere was his last appearance as a conductor."
+      tr: "Kısa süre sonra Prokofyev düştü ve beyin sarsıntısı geçirdi; bu prömiyer şef olarak son çıkışı oldu."
+      de: "Bald darauf stürzte Prokofjew und erlitt eine Gehirnerschütterung; die Uraufführung war sein letzter Auftritt als Dirigent."
+    links: [prokofiev-symphony-5]
+    source: "app: content/en/pieces/prokofiev-symphony-5.md (The big picture); content/research/prokofiev-symphony-5.md §4"
+
+  - id: prokofiev-symphony-5-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "How did Prokofiev himself describe his Fifth Symphony?"
+      tr: "Prokofyev 5. Senfoni’sini kendisi nasıl tanımladı?"
+      de: "Wie beschrieb Prokofjew seine 5. Sinfonie selbst?"
+    options:
+      - { en: A hymn to free and happy Man, tr: Özgür ve mutlu İnsan’a bir ilahi, de: Hymne an den freien Menschen }
+      - { en: A requiem for the fallen, tr: Ölenler için bir ağıt, de: Requiem für die Gefallenen }
+      - { en: A portrait of Moscow, tr: Bir Moskova portresi, de: Ein Porträt Moskaus }
+      - { en: A farewell to his youth, tr: Gençliğine bir veda, de: Abschied von der Jugend }
+    answer: 0
+    fact:
+      en: "He also called it “a symphony on the greatness of the human soul”."
+      tr: "Esere “insan ruhunun büyüklüğü üzerine bir senfoni” de dedi."
+      de: "Er nannte sie auch „eine Sinfonie über die Größe des menschlichen Geistes“."
+    links: [prokofiev-symphony-5]
+    source: "app: content/en/pieces/prokofiev-symphony-5.md (The big picture); content/research/prokofiev-symphony-5.md §4"
+
+  - id: prokofiev-symphony-5-q4
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Like most symphonies of its kind, Prokofiev’s Fifth opens with a fast movement."
+      tr: "Efsane mi, gerçek mi? Prokofyev’in 5. Senfoni’si, türünün çoğu örneği gibi hızlı bir bölümle açılıyor."
+      de: "Mythos oder Wahrheit? Wie die meisten Sinfonien ihrer Art beginnt Prokofjews Fünfte mit einem schnellen Satz."
+    answer: myth
+    verdict:
+      en: "Myth. Unusually, it begins with an Andante, and the movements go slow–fast–slow–fast."
+      tr: "Efsane. Alışılmadık biçimde bir Andante ile başlıyor; bölümler ağır–hızlı–ağır–hızlı ilerliyor."
+      de: "Mythos. Ungewöhnlicherweise beginnt sie mit einem Andante; die Sätze folgen langsam–schnell–langsam–schnell."
+    fact:
+      en: "The calm opening theme, first played by flute and bassoon together, comes back in the cellos at the start of the finale."
+      tr: "Önce flüt ve fagotun birlikte çaldığı sakin açılış teması, finalin başında viyolonsellerde geri dönüyor."
+      de: "Das ruhige Anfangsthema, zuerst von Flöte und Fagott gemeinsam gespielt, kehrt zu Beginn des Finales in den Celli wieder."
+    links: [prokofiev-symphony-5]
+    source: "app: content/en/pieces/prokofiev-symphony-5.md (The big picture; I. Andante; IV. Allegro giocoso; Threads)"
+
+  - id: prokofiev-symphony-5-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "In the coda of the first movement, a large gong roars under the brass. What is this instrument called?"
+      tr: "Birinci bölümün kodasında bakırların altında büyük bir gong gürlüyor. Bu çalgının adı ne?"
+      de: "In der Coda des ersten Satzes dröhnt unter dem Blech ein großer Gong. Wie heißt dieses Instrument?"
+    options:
+      - { en: Tam-tam, tr: Tam-tam, de: Tamtam }
+      - { en: Tom-tom, tr: Tom-tom, de: Tomtom }
+      - { en: Timbales, tr: Timbal, de: Timbales }
+      - { en: Tabla, tr: Tabla, de: Tabla }
+    answer: 0
+    fact:
+      en: "The orchestra is large, with piano, harp and plenty of percussion, but the symphony opens with just two instruments, high and low."
+      tr: "Orkestra piyano, arp ve bol vurmalıyla büyük; ama senfoni yalnızca iki çalgıyla, biri tiz biri pes, açılıyor."
+      de: "Das Orchester ist groß, mit Klavier, Harfe und reichlich Schlagwerk, doch die Sinfonie beginnt mit nur zwei Instrumenten, hoch und tief."
+    links: [prokofiev-symphony-5]
+    source: "app: content/en/pieces/prokofiev-symphony-5.md (I. Andante; The big picture); content/research/prokofiev-symphony-5.md §4"

@@ -1,0 +1,101 @@
+piece: brahms-symphony-1
+questions:
+  - id: brahms-symphony-1-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "How long did Brahms himself say his First Symphony had taken him?"
+      tr: "Brahms, 1. Senfonisi’nin kendisine ne kadar sürdüğünü söyledi?"
+      de: "Wie lange hat Brahms nach eigener Aussage an seiner 1. Sinfonie gearbeitet?"
+    options:
+      - { en: "21 years", tr: "21 yıl", de: "21 Jahre" }
+      - { en: "About two years", tr: "Yaklaşık iki yıl", de: "Etwa zwei Jahre" }
+      - { en: "About ten years", tr: "Yaklaşık on yıl", de: "Etwa zehn Jahre" }
+      - { en: "35 years", tr: "35 yıl", de: "35 Jahre" }
+    answer: 0
+    fact:
+      en: "Haunted by Beethoven, he destroyed or reworked many early attempts; he was 43 when it was first played in 1876."
+      tr: "Beethoven’ın gölgesi peşini bırakmadığı için ilk denemelerinin çoğunu yok etti ya da dönüştürdü; eser 1876’da ilk kez çalındığında 43 yaşındaydı."
+      de: "Im Schatten Beethovens vernichtete oder überarbeitete er viele frühe Versuche; bei der Uraufführung 1876 war er 43."
+    links: [brahms-symphony-1]
+    source: "app: content/en/pieces/brahms-symphony-1.md (The big picture); content/research/brahms-symphony-1.md"
+
+  - id: brahms-symphony-1-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The conductor Hans von Bülow gave Brahms’s First Symphony a famous nickname. Which?"
+      tr: "Şef Hans von Bülow, Brahms’ın 1. Senfonisi’ne ünlü bir lakap taktı. Hangisi?"
+      de: "Der Dirigent Hans von Bülow gab Brahms’ 1. Sinfonie einen berühmten Beinamen. Welchen?"
+    options:
+      - { en: "Beethoven’s Tenth", tr: "Beethoven’ın Onuncusu", de: "Beethovens Zehnte" }
+      - { en: "The Tragic", tr: "Trajik", de: "Die Tragische" }
+      - { en: "The Titan", tr: "Titan", de: "Der Titan" }
+      - { en: "The Pastoral", tr: "Pastoral", de: "Die Pastorale" }
+    answer: 0
+    fact:
+      en: "Many heard the “Ode to Joy” in the finale’s big tune; Brahms reportedly replied that “any ass can see that”."
+      tr: "Pek çok kişi finalin büyük ezgisinde “Neşeye Övgü”yü duydu; Brahms’ın buna “bunu her eşek görebilir” dediği anlatılır."
+      de: "Viele hörten im großen Finalthema die „Ode an die Freude“; Brahms soll gesagt haben: „Jawohl, und noch merkwürdiger ist, dass das jeder Esel gleich hört.“"
+    links: [brahms-symphony-1]
+    source: "app: content/en/pieces/brahms-symphony-1.md (The big picture); content/research/brahms-symphony-1.md"
+
+  - id: brahms-symphony-1-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The horn call that lights up the finale goes back to 1868. Where did Brahms first send it?"
+      tr: "Finali aydınlatan korno çağrısı 1868’e uzanır. Brahms onu ilk olarak nereye gönderdi?"
+      de: "Der Hornruf, der das Finale erhellt, stammt aus dem Jahr 1868. Wohin schickte Brahms ihn zuerst?"
+    options:
+      - { en: "On a card to Clara Schumann", tr: "Clara Schumann’a bir kartla", de: "Auf einer Karte an Clara Schumann" }
+      - { en: "In a letter to Joseph Joachim", tr: "Joseph Joachim’e bir mektupla", de: "In einem Brief an Joseph Joachim" }
+      - { en: "To his publisher, as a song", tr: "Bir şarkı olarak yayıncısına", de: "Als Lied an seinen Verleger" }
+      - { en: "To a Swiss alphorn contest", tr: "İsviçre’de bir alp borusu yarışmasına", de: "An einen Schweizer Alphorn-Wettbewerb" }
+    answer: 0
+    fact:
+      en: "He wrote on the card: “Thus blew the shepherd’s horn today!”"
+      tr: "Karta şöyle yazmıştı: “Çobanın borusu bugün böyle öttü!”"
+      de: "Auf die Karte schrieb er: „Also blus das Alphorn heut“."
+    links: [brahms-symphony-1]
+    source: "app: content/en/pieces/brahms-symphony-1.md (The big picture); content/research/brahms-symphony-1.md"
+
+  - id: brahms-symphony-1-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "One group of instruments plays only in the finale of Brahms’s First Symphony. Which?"
+      tr: "Brahms’ın 1. Senfonisi’nde bir çalgı grubu yalnızca finalde çalar. Hangisi?"
+      de: "Eine Instrumentengruppe spielt in Brahms’ 1. Sinfonie nur im Finale. Welche?"
+    options:
+      - { en: Trombones, tr: Trombonlar, de: Posaunen }
+      - { en: Trumpets, tr: Trompetler, de: Trompeten }
+      - { en: Timpani, tr: Timpani, de: Pauken }
+      - { en: Horns, tr: Kornolar, de: Hörner }
+    answer: 0
+    fact:
+      en: "They first come in quietly with the horn call, then lead a soft, solemn brass chorale."
+      tr: "Önce korno çağrısıyla birlikte sessizce girerler, ardından yumuşak, ağırbaşlı bir bakır koralini önden götürürler."
+      de: "Die Posaunen setzen zuerst leise mit dem Hornruf ein und führen dann einen sanften, feierlichen Blechbläserchoral an."
+    links: [brahms-symphony-1]
+    source: "app: content/en/pieces/brahms-symphony-1.md (The big picture; IV); content/research/brahms-symphony-1.md (Instrumentation; IV introduction)"
+
+  - id: brahms-symphony-1-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Brahms’s friend Felix Otto Dessoff conducted the premiere of the First Symphony on 4 November 1876. In which city?"
+      tr: "Brahms’ın dostu Felix Otto Dessoff, 1. Senfoni’nin ilk seslendirmesini 4 Kasım 1876’da yönetti. Hangi şehirde?"
+      de: "Brahms’ Freund Felix Otto Dessoff dirigierte die Uraufführung der 1. Sinfonie am 4. November 1876. In welcher Stadt?"
+    options:
+      - { en: Karlsruhe, tr: Karlsruhe, de: Karlsruhe }
+      - { en: Vienna, tr: Viyana, de: Wien }
+      - { en: Hamburg, tr: Hamburg, de: Hamburg }
+      - { en: Meiningen, tr: Meiningen, de: Meiningen }
+    answer: 0
+    fact:
+      en: "In the slow movement, a solo violin takes over the melody near the end, like a voice singing alone."
+      tr: "Yavaş bölümün sonuna doğru melodiyi solo bir keman devralır; tek başına şarkı söyleyen bir ses gibi."
+      de: "Gegen Ende des langsamen Satzes übernimmt eine Solovioline die Melodie, wie eine einzelne singende Stimme."
+    links: [brahms-symphony-1]
+    source: "app: content/en/pieces/brahms-symphony-1.md (The big picture; II); content/research/brahms-symphony-1.md"

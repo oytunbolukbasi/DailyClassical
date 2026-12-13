@@ -1,0 +1,96 @@
+piece: franck-violin-sonata
+questions:
+  - id: franck-violin-sonata-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Franck wrote his Violin Sonata in 1886 as a wedding present. Who was the groom?"
+      tr: "Franck, Keman Sonatı’nı 1886’da bir düğün hediyesi olarak yazdı. Damat kimdi?"
+      de: "Franck schrieb seine Violinsonate 1886 als Hochzeitsgeschenk. Wer war der Bräutigam?"
+    options:
+      - { en: "Eugène Ysaÿe", tr: "Eugène Ysaÿe", de: "Eugène Ysaÿe" }
+      - { en: "Joseph Joachim", tr: "Joseph Joachim", de: "Joseph Joachim" }
+      - { en: "Pablo de Sarasate", tr: "Pablo de Sarasate", de: "Pablo de Sarasate" }
+      - { en: "Henri Vieuxtemps", tr: "Henri Vieuxtemps", de: "Henri Vieuxtemps" }
+    answer: 0
+    fact:
+      en: "On the wedding morning in Arlon, after a hurried rehearsal, Ysaÿe and the pianist Marie-Léontine Bordes-Pène played it to the guests."
+      tr: "Arlon’daki düğün sabahı, aceleyle yapılan bir provadan sonra Ysaÿe ve piyanist Marie-Léontine Bordes-Pène sonatı konuklara çaldı."
+      de: "Am Hochzeitsmorgen in Arlon spielten Ysaÿe und die Pianistin Marie-Léontine Bordes-Pène die Sonate nach einer eiligen Probe den Gästen vor."
+    links: [franck-violin-sonata]
+    source: "app: content/en/pieces/franck-violin-sonata.md; content/research/franck-violin-sonata.md"
+  - id: franck-violin-sonata-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the finale, the violin plays exactly the piano’s tune, one bar behind, never catching up. What is this called?"
+      tr: "Finalde keman, piyanonun ezgisinin aynısını bir ölçü geriden çalar; arayı hiç kapatmaz. Buna ne denir?"
+      de: "Im Finale spielt die Violine genau die Melodie des Klaviers, einen Takt später, ohne sie je einzuholen. Wie heißt das?"
+    options:
+      - { en: "Canon", tr: "Kanon", de: "Kanon" }
+      - { en: "Fugue", tr: "Füg", de: "Fuge" }
+      - { en: "Cadenza", tr: "Kadans", de: "Kadenz" }
+      - { en: "Recitative", tr: "Resitatif", de: "Rezitativ" }
+    answer: 0
+    fact:
+      en: "Between the canon’s returns, the warm melody from the third movement comes back, once quietly and once at full power."
+      tr: "Kanonun dönüşleri arasında üçüncü bölümün sıcak ezgisi de geri gelir; bir kez sessizce, bir kez de bütün gücüyle."
+      de: "Zwischen den Wiederkehren des Kanons erklingt die warme Melodie des dritten Satzes erneut, einmal leise und einmal mit voller Kraft."
+    links: [franck-violin-sonata]
+    source: "app: content/en/pieces/franck-violin-sonata.md"
+  - id: franck-violin-sonata-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? At the sonata’s first public performance, the two players finished it almost in the dark."
+      tr: "Efsane mi, gerçek mi? Sonatın ilk halka açık seslendirmesinde iki müzisyen eseri neredeyse karanlıkta bitirdi."
+      de: "Mythos oder Wahrheit? Bei der ersten öffentlichen Aufführung beendeten die beiden Musiker die Sonate fast im Dunkeln."
+    answer: fact
+    verdict:
+      en: "Fact, according to Vincent d’Indy, who was there: daylight faded, no lamps were allowed, and they played from memory."
+      tr: "Gerçek; oradaki Vincent d’Indy’ye göre gün ışığı azaldı, lamba yakmak yasaktı ve ikisi ezberden çaldı."
+      de: "Wahrheit, laut Vincent d’Indy, der dabei war: Das Tageslicht schwand, Lampen waren verboten, und beide spielten auswendig."
+    fact:
+      en: "The concert took place in Brussels on 16 December 1886; d’Indy was one of Franck’s pupils."
+      tr: "Konser 16 Aralık 1886’da Brüksel’de yapıldı; d’Indy, Franck’ın öğrencilerinden biriydi."
+      de: "Das Konzert fand am 16. Dezember 1886 in Brüssel statt; d’Indy war einer von Francks Schülern."
+    links: [franck-violin-sonata]
+    source: "app: content/en/pieces/franck-violin-sonata.md; content/research/franck-violin-sonata.md"
+  - id: franck-violin-sonata-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The violin’s first gentle tune returns, transformed, in every later movement. What is this way of building a work called?"
+      tr: "Kemanın ilk yumuşak ezgisi sonraki her bölümde dönüşerek geri gelir. Bir eseri böyle kurmaya ne denir?"
+      de: "Die erste sanfte Melodie der Violine kehrt verwandelt in jedem späteren Satz wieder. Wie nennt man diese Bauweise?"
+    options:
+      - { en: "Cyclic form", tr: "Döngüsel form", de: "Zyklische Form" }
+      - { en: "Sonata form", tr: "Sonat formu", de: "Sonatensatzform" }
+      - { en: "Rondo form", tr: "Rondo formu", de: "Rondoform" }
+      - { en: "Ternary form", tr: "Üç bölmeli form", de: "Dreiteilige Liedform" }
+    answer: 0
+    fact:
+      en: "Franck first imagined the opening movement as slow; Ysaÿe preferred it a little quicker, and Franck marked it Allegretto."
+      tr: "Franck açılış bölümünü önce ağır düşünmüştü; Ysaÿe biraz daha hızlısını tercih etti, Franck da bölüme Allegretto yazdı."
+      de: "Franck stellte sich den ersten Satz zunächst langsam vor; Ysaÿe wollte ihn etwas schneller, und Franck schrieb Allegretto darüber."
+    links: [franck-violin-sonata]
+    source: "app: content/en/pieces/franck-violin-sonata.md"
+  - id: franck-violin-sonata-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "The piano part of Franck’s sonata is famous for its wide stretches. What is the usual explanation?"
+      tr: "Franck’ın sonatındaki piyano partisi geniş açılı akorlarıyla ünlüdür. Bunun genelde söylenen nedeni ne?"
+      de: "Der Klavierpart von Francks Sonate ist für seine weiten Griffe berüchtigt. Wie wird das meist erklärt?"
+    options:
+      - { en: "Franck had very large hands", tr: "Franck’ın elleri çok büyüktü", de: "Franck hatte sehr große Hände" }
+      - { en: "It was first written for organ", tr: "Önce org için yazılmıştı", de: "Er war zuerst für Orgel gedacht" }
+      - { en: "It was meant for Liszt", tr: "Liszt için yazılmıştı", de: "Er war für Liszt bestimmt" }
+      - { en: "Ysaÿe asked for a harder part", tr: "Ysaÿe daha zor bir parti istedi", de: "Ysaÿe wünschte einen schweren Part" }
+    answer: 0
+    fact:
+      en: "Franck was 63 when he wrote the sonata; Ysaÿe, the groom, was 28."
+      tr: "Franck sonatı yazdığında 63 yaşındaydı; damat Ysaÿe ise 28."
+      de: "Franck war 63, als er die Sonate schrieb; der Bräutigam Ysaÿe war 28."
+    links: [franck-violin-sonata]
+    source: "app: content/en/pieces/franck-violin-sonata.md; content/research/franck-violin-sonata.md"

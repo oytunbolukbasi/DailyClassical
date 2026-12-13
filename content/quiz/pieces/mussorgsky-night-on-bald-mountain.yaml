@@ -1,0 +1,100 @@
+piece: mussorgsky-night-on-bald-mountain
+questions:
+  - id: mussorgsky-night-on-bald-mountain-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In Night on Bald Mountain, what suddenly ends the witches’ sabbath and scatters the spirits?"
+      tr: "Kel Dağda Bir Gece’de cadıların şabatını birden bitiren ve ruhları dağıtan ne?"
+      de: "Was beendet in „Eine Nacht auf dem kahlen Berge“ plötzlich den Hexensabbat und vertreibt die Geister?"
+    options:
+      - { en: A church bell, tr: Bir kilise çanı, de: Eine Kirchenglocke }
+      - { en: A cock crowing, tr: Bir horoz ötüşü, de: Ein Hahnenschrei }
+      - { en: A thunderstorm, tr: Bir fırtına, de: Ein Gewitter }
+      - { en: A hunting horn, tr: Bir av borusu, de: Ein Jagdhorn }
+    answer: 0
+    fact:
+      en: "Mussorgsky’s first version of 1867 has no bell and no dawn at all: it simply ends with the sabbath."
+      tr: "Musorgski’nin 1867 tarihli ilk biçiminde ne çan ne de şafak var: eser doğrudan şabatla bitiyor."
+      de: "Mussorgskis erste Fassung von 1867 kennt weder Glocke noch Morgengrauen: Sie endet mit dem Sabbat."
+    links: [mussorgsky-night-on-bald-mountain]
+    source: "app: content/en/pieces/mussorgsky-night-on-bald-mountain.md (Summary; Threads)"
+
+  - id: mussorgsky-night-on-bald-mountain-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "After Mussorgsky’s death, which friend turned his music into the orchestral piece we usually hear today?"
+      tr: "Musorgski’nin ölümünden sonra müziğini bugün genellikle duyduğumuz orkestra eserine dönüştüren dostu kim?"
+      de: "Welcher Freund machte nach Mussorgskis Tod aus seiner Musik das Orchesterstück, das man heute meist hört?"
+    options:
+      - { en: Nikolai Rimsky-Korsakov, tr: Nikolay Rimski-Korsakov, de: Nikolai Rimski-Korsakow }
+      - { en: Mily Balakirev, tr: Mili Balakirev, de: Mili Balakirew }
+      - { en: Alexander Borodin, tr: Aleksandr Borodin, de: Alexander Borodin }
+      - { en: Pyotr Tchaikovsky, tr: Pyotr Çaykovski, de: Peter Tschaikowsky }
+    answer: 0
+    fact:
+      en: "Rimsky-Korsakov conducted the first performance himself, in St Petersburg in October 1886, five years after Mussorgsky died."
+      tr: "Rimski-Korsakov ilk seslendirilişi Ekim 1886’da St. Petersburg’da kendisi yönetti; Musorgski öleli beş yıl olmuştu."
+      de: "Rimski-Korsakow dirigierte die Uraufführung im Oktober 1886 in Sankt Petersburg selbst, fünf Jahre nach Mussorgskis Tod."
+    links: [mussorgsky-night-on-bald-mountain]
+    source: "app: content/en/pieces/mussorgsky-night-on-bald-mountain.md (The big picture); content/research/mussorgsky-night-on-bald-mountain.md §4"
+
+  - id: mussorgsky-night-on-bald-mountain-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Which 1940 Disney film used an arrangement of Night on Bald Mountain?"
+      tr: "Disney’in 1940 tarihli hangi filminde Kel Dağda Bir Gece’nin bir düzenlemesi kullanıldı?"
+      de: "Welcher Disney-Film von 1940 verwendete eine Bearbeitung von „Eine Nacht auf dem kahlen Berge“?"
+    options:
+      - { en: Fantasia, tr: Fantasia, de: Fantasia }
+      - { en: Pinocchio, tr: Pinokyo, de: Pinocchio }
+      - { en: Dumbo, tr: Dumbo, de: Dumbo }
+      - { en: Bambi, tr: Bambi, de: Bambi }
+    answer: 0
+    fact:
+      en: "The film used Leopold Stokowski’s arrangement, which was itself based on Rimsky-Korsakov’s version."
+      tr: "Filmde Leopold Stokowski’nin düzenlemesi kullanıldı; o da Rimski-Korsakov’un biçimine dayanıyordu."
+      de: "Der Film verwendete die Bearbeitung von Leopold Stokowski, die ihrerseits auf Rimski-Korsakows Fassung beruht."
+    links: [mussorgsky-night-on-bald-mountain]
+    source: "app: content/en/pieces/mussorgsky-night-on-bald-mountain.md (The big picture)"
+
+  - id: mussorgsky-night-on-bald-mountain-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The story printed in the score has the spirits glorify a dark figure, played by trombones and tuba. Who is it?"
+      tr: "Partisyona basılı öyküde ruhlar, trombonlar ve tubanın çaldığı karanlık bir figürü yüceltiyor. Kim bu?"
+      de: "In der Handlung der Partitur huldigen die Geister einer finsteren Gestalt, gespielt von Posaunen und Tuba. Wer ist es?"
+    options:
+      - { en: "Chernobog, the “black god”", tr: "Çernobog, “kara tanrı”", de: "Tschernobog, der „schwarze Gott“" }
+      - { en: Koschei the Deathless, tr: Ölümsüz Koşey, de: Kaschtschei der Unsterbliche }
+      - { en: Baba Yaga, tr: Baba Yaga, de: Baba Jaga }
+      - { en: The Snow Maiden, tr: Kar Kızı, de: Schneeflöckchen }
+    answer: 0
+    fact:
+      en: "The legend sets the sabbath on St John’s Night, 23–24 June; Mussorgsky finished his first version on St John’s Eve 1867."
+      tr: "Efsane şabatı Aziz Yahya Gecesi’ne, 23–24 Haziran’a koyar; Musorgski ilk biçimi 1867’de tam Aziz Yahya arifesinde bitirdi."
+      de: "Die Sage verlegt den Sabbat in die Johannisnacht, 23./24. Juni; Mussorgski vollendete die erste Fassung am Johannisabend 1867."
+    links: [mussorgsky-night-on-bald-mountain]
+    source: "app: content/en/pieces/mussorgsky-night-on-bald-mountain.md (Summary; Main ideas; The big picture)"
+
+  - id: mussorgsky-night-on-bald-mountain-q5
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Mussorgsky’s first version of Night on Bald Mountain, from 1867, was published only about a century later."
+      tr: "Efsane mi, gerçek mi? Kel Dağda Bir Gece’nin Musorgski’nin elinden çıkan 1867 tarihli ilk biçimi ancak yaklaşık bir yüzyıl sonra yayımlandı."
+      de: "Mythos oder Wahrheit? Mussorgskis erste Fassung von „Eine Nacht auf dem kahlen Berge“ aus dem Jahr 1867 erschien erst rund ein Jahrhundert später im Druck."
+    answer: fact
+    verdict:
+      en: "Fact. His mentor Balakirev criticised it, Mussorgsky set it aside, and it was first published in 1968."
+      tr: "Gerçek. Akıl hocası Balakirev eseri eleştirdi, Musorgski onu bir kenara koydu; ilk kez 1968’de yayımlandı."
+      de: "Wahrheit. Sein Mentor Balakirew kritisierte sie, Mussorgski legte sie beiseite; gedruckt wurde sie erst 1968."
+    fact:
+      en: "Mussorgsky reused the music twice: in 1872 for the unfinished opera-ballet Mlada, and in 1880 as a peasant boy’s dream in an opera."
+      tr: "Musorgski müziği iki kez yeniden kullandı: 1872’de bitmeyen opera-bale Mlada için, 1880’de bir operada köylü bir delikanlının rüyası olarak."
+      de: "Mussorgski griff zweimal auf die Musik zurück: 1872 für das unvollendete Opernballett Mlada und 1880 als Traum eines Bauernburschen in einer Oper."
+    links: [mussorgsky-night-on-bald-mountain]
+    source: "app: content/en/pieces/mussorgsky-night-on-bald-mountain.md (The big picture; Threads); content/research/mussorgsky-night-on-bald-mountain.md §4"

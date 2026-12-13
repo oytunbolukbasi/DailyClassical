@@ -1,0 +1,1001 @@
+topic: glossary
+questions:
+  - id: glossary-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "What does “a cappella” mean?"
+      tr: "“A cappella” ne demek?"
+      de: "Was bedeutet „a cappella“?"
+    options:
+      - { en: "Voices alone, without instruments", tr: "Çalgısız, yalnızca seslerle", de: "Nur Singstimmen, ohne Instrumente" }
+      - { en: "Getting gradually louder", tr: "Giderek yükselerek", de: "Allmählich lauter werdend" }
+      - { en: "Plucking the strings", tr: "Telleri parmakla çekerek", de: "Die Saiten zupfend" }
+      - { en: "The whole orchestra together", tr: "Bütün orkestra birlikte", de: "Das ganze Orchester zusammen" }
+    answer: 0
+    fact:
+      en: "The Italian means “in the manner of the chapel”; Palestrina’s Missa Papae Marcelli is for six voices without instruments."
+      tr: "İtalyanca “şapel usulünde” demek; Palestrina’nın Missa Papae Marcelli’si çalgısız altı ses içindir."
+      de: "Das Italienische heißt „nach Art der Kapelle“; Palestrinas Missa Papae Marcelli ist für sechs Stimmen ohne Instrumente."
+    links: [palestrina-missa-papae-marcelli]
+    source: "app: content/en/glossary.md (A cappella); content/en/pieces/palestrina-missa-papae-marcelli.md (hook)"
+
+  - id: glossary-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Which term means the notes of a chord played one after another, instead of together?"
+      tr: "Bir akorun notalarının birlikte değil, art arda çalınmasına ne denir?"
+      de: "Wie heißt es, wenn die Töne eines Akkords nacheinander statt zusammen gespielt werden?"
+    options:
+      - { en: "Arpeggio", tr: "Arpej", de: "Arpeggio" }
+      - { en: "Trill", tr: "Tril", de: "Triller" }
+      - { en: "Glissando", tr: "Glissando", de: "Glissando" }
+      - { en: "Unison", tr: "Unison", de: "Unisono" }
+    answer: 0
+    fact:
+      en: "Bach’s Cello Suite No. 1 and his Partita No. 2 for solo violin are full of them."
+      tr: "Bach’ın 1. Çello Süiti ve solo keman için 2. Partita’sı arpejlerle dolu."
+      de: "Bachs Cellosuite Nr. 1 und seine Partita Nr. 2 für Violine solo sind voller Arpeggien."
+    links: [bach-cello-suite-1, bach-violin-partita-2]
+    source: "app: content/en/glossary.md (Arpeggio); content/en/pieces/bach-cello-suite-1.md; content/en/pieces/bach-violin-partita-2.md"
+
+  - id: glossary-q3
+    format: four
+    difficulty: medium
+    prompt:
+      en: "A score says “attacca” at the end of a movement. What should the players do?"
+      tr: "Bir bölümün sonunda partisyonda “attacca” yazıyor. Çalgıcılar ne yapmalı?"
+      de: "Am Ende eines Satzes steht „attacca“. Was sollen die Musiker tun?"
+    options:
+      - { en: "Go straight on, without a pause", tr: "Ara vermeden doğrudan devam etmek", de: "Ohne Pause direkt weiterspielen" }
+      - { en: "Repeat the whole movement", tr: "Bütün bölümü tekrarlamak", de: "Den ganzen Satz wiederholen" }
+      - { en: "Play the next movement softly", tr: "Sonraki bölümü hafif çalmak", de: "Den nächsten Satz leise spielen" }
+      - { en: "Retune before going on", tr: "Devam etmeden önce akort etmek", de: "Vor dem Weiterspielen nachstimmen" }
+    answer: 0
+    fact:
+      en: "In Beethoven’s “Pastoral” Symphony the peasants’ merrymaking breaks off and runs straight into the storm."
+      tr: "Beethoven’ın “Pastoral” Senfonisi’nde köylülerin eğlencesi birden kesilir ve doğrudan fırtınaya bağlanır."
+      de: "In Beethovens „Pastorale“ bricht das Fest der Landleute ab und geht unmittelbar in das Gewitter über."
+    links: [beethoven-symphony-6]
+    source: "app: content/en/glossary.md (Attacca); content/en/pieces/beethoven-symphony-6.md (III, listening table)"
+
+  - id: glossary-q4
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In a concerto, what is a cadenza?"
+      tr: "Bir konçertoda kadans nedir?"
+      de: "Was ist in einem Konzert eine Kadenz?"
+    options:
+      - { en: "A free solo while the orchestra waits", tr: "Orkestra beklerken serbest bir solo", de: "Ein freies Solo, das Orchester wartet" }
+      - { en: "The closing section of a movement", tr: "Bir bölümün kapanış kısmı", de: "Der Schlussteil eines Satzes" }
+      - { en: "The orchestra’s returning refrain", tr: "Orkestranın dönüp gelen nakaratı", de: "Der wiederkehrende Orchesterrefrain" }
+      - { en: "A slow introduction", tr: "Ağır bir giriş", de: "Eine langsame Einleitung" }
+    answer: 0
+    fact:
+      en: "Mendelssohn wrote out the cadenza of his Violin Concerto and put it in the middle of the first movement, not near the end."
+      tr: "Mendelssohn Keman Konçertosu’nun kadansını notaya kendisi yazdı ve sona yakın değil, birinci bölümün ortasına koydu."
+      de: "Mendelssohn schrieb die Kadenz seines Violinkonzerts selbst aus und setzte sie in die Mitte des ersten Satzes, nicht ans Ende."
+    links: [mendelssohn-violin-concerto]
+    source: "app: content/en/glossary.md (Cadenza, Coda, Ritornello); content/en/pieces/mendelssohn-violin-concerto.md (The big picture)"
+
+  - id: glossary-q5
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "One instrument plays a melody and another follows a moment later with the same melody, like a round. What is this called?"
+      tr: "Bir çalgı bir ezgi çalıyor, bir başkası kısa bir süre sonra aynı ezgiyle onu izliyor. Buna ne denir?"
+      de: "Ein Instrument spielt eine Melodie, ein anderes folgt kurz darauf mit derselben, wie in einem Rundgesang. Wie heißt das?"
+    options:
+      - { en: "Canon", tr: "Kanon", de: "Kanon" }
+      - { en: "Ostinato", tr: "Ostinato", de: "Ostinato" }
+      - { en: "Unison", tr: "Unison", de: "Unisono" }
+      - { en: "Tremolo", tr: "Tremolo", de: "Tremolo" }
+    answer: 0
+    fact:
+      en: "Pachelbel’s famous Canon, which carries the word in its title, is paired in DailyClassical with a Gigue."
+      tr: "Adında bu sözcüğü taşıyan Pachelbel’in ünlü Kanon’u, DailyClassical’da bir Gigue ile birlikte yer alıyor."
+      de: "Pachelbels berühmter Kanon, der das Wort im Titel trägt, steht in DailyClassical zusammen mit einer Gigue."
+    links: [pachelbel-canon]
+    source: "app: content/en/glossary.md (Canon); content/en/pieces/pachelbel-canon.md (title)"
+
+  - id: glossary-q6
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "What does “cantabile” ask the player to do?"
+      tr: "“Cantabile” çalgıcıdan ne ister?"
+      de: "Was verlangt „cantabile“ vom Spieler?"
+    options:
+      - { en: "Play smoothly, in a singing style", tr: "Akıcı, şarkı söyler gibi çalmak", de: "Gebunden, gesanglich spielen" }
+      - { en: "Play very fast and evenly", tr: "Çok hızlı ve düzgün çalmak", de: "Sehr schnell und gleichmäßig spielen" }
+      - { en: "Pluck instead of bowing", tr: "Yay yerine parmakla çekmek", de: "Zupfen statt streichen" }
+      - { en: "Bow right next to the bridge", tr: "Köprünün hemen yanında çalmak", de: "Direkt am Steg streichen" }
+    answer: 0
+    fact:
+      en: "Beethoven marked the famous slow movement of his “Pathétique” Sonata Adagio cantabile."
+      tr: "Beethoven “Patetik” Sonatı’nın ünlü ağır bölümüne Adagio cantabile işaretini koydu."
+      de: "Beethoven überschrieb den berühmten langsamen Satz seiner „Pathétique“ mit Adagio cantabile."
+    links: [beethoven-piano-sonata-8]
+    source: "app: content/en/glossary.md (Cantabile); content/en/pieces/beethoven-piano-sonata-8.md (II)"
+
+  - id: glossary-q7
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Which term means getting gradually louder?"
+      tr: "Giderek yükselen ses gücüne ne denir?"
+      de: "Welcher Begriff bedeutet „allmählich lauter werdend“?"
+    options:
+      - { en: "Crescendo", tr: "Crescendo", de: "Crescendo" }
+      - { en: "Tremolo", tr: "Tremolo", de: "Tremolo" }
+      - { en: "Rubato", tr: "Rubato", de: "Rubato" }
+      - { en: "Divisi", tr: "Divisi", de: "Divisi" }
+    answer: 0
+    fact:
+      en: "“In the Hall of the Mountain King” from Grieg’s Peer Gynt grows louder and faster from first bar to last."
+      tr: "Grieg’in Peer Gynt’indeki “Dağ Kralının Salonunda” ilk ölçüden son ölçüye kadar giderek yükselir ve hızlanır."
+      de: "„In der Halle des Bergkönigs“ aus Griegs Peer Gynt wird vom ersten bis zum letzten Takt lauter und schneller."
+    links: [grieg-peer-gynt-suite-1]
+    source: "app: content/en/glossary.md (Crescendo); content/en/pieces/grieg-peer-gynt-suite-1.md"
+
+  - id: glossary-q8
+    format: four
+    difficulty: medium
+    prompt:
+      en: "A string section splits into groups, each playing a different line. What is this called?"
+      tr: "Bir yaylı grubu, her biri farklı bir partiyi çalan kümelere bölünüyor. Buna ne denir?"
+      de: "Eine Streichergruppe teilt sich in mehrere Gruppen, jede mit eigener Stimme. Wie heißt das?"
+    options:
+      - { en: "Divisi", tr: "Divisi", de: "Divisi" }
+      - { en: "Tutti", tr: "Tutti", de: "Tutti" }
+      - { en: "Unison", tr: "Unison", de: "Unisono" }
+      - { en: "Obbligato", tr: "Obligato", de: "Obligato" }
+    answer: 0
+    fact:
+      en: "In La mer Debussy splits the cellos into four groups for a warm, swaying melody, a famous page of the score."
+      tr: "Debussy Deniz’de (La mer) sıcak, salınan bir ezgi için viyolonselleri dört gruba böler; partisyonun ünlü bir sayfası."
+      de: "In La Mer teilt Debussy die Celli für eine warme, wiegende Melodie in vier Gruppen, eine berühmte Seite der Partitur."
+    links: [debussy-la-mer]
+    source: "app: content/en/glossary.md (Divisi); content/en/pieces/debussy-la-mer.md"
+
+  - id: glossary-q9
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "What is a double stop on a violin or cello?"
+      tr: "Keman ya da viyolonselde çift ses nedir?"
+      de: "Was ist ein Doppelgriff auf Violine oder Cello?"
+    options:
+      - { en: "Two notes bowed at once", tr: "Aynı anda yayla çalınan iki nota", de: "Zwei Töne zugleich gestrichen" }
+      - { en: "Two players sharing one part", tr: "Bir partiyi paylaşan iki çalgıcı", de: "Zwei Spieler teilen eine Stimme" }
+      - { en: "A pause twice as long", tr: "İki kat uzun bir es", de: "Eine doppelt so lange Pause" }
+      - { en: "Two strings tuned alike", tr: "Aynı akort edilmiş iki tel", de: "Zwei gleich gestimmte Saiten" }
+    answer: 0
+    fact:
+      en: "Bach’s Partita No. 2 for solo violin uses them often, so one player can sound more than one line."
+      tr: "Bach’ın solo keman için 2. Partita’sı onları sıkça kullanır; böylece tek bir çalgıcı birden fazla çizgi duyurabilir."
+      de: "Bachs Partita Nr. 2 für Violine solo setzt sie oft ein, damit ein einzelner Spieler mehr als eine Linie hören lässt."
+    links: [bach-violin-partita-2]
+    source: "app: content/en/glossary.md (Double stop); content/en/pieces/bach-violin-partita-2.md"
+
+  - id: glossary-q10
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "A long-held low note under a melody, like a bagpipe’s. What is it called?"
+      tr: "Bir ezginin altında uzun süre tutulan, gaydanınkine benzer pes bir ses. Adı ne?"
+      de: "Ein lang ausgehaltener tiefer Ton unter einer Melodie, wie beim Dudelsack. Wie heißt er?"
+    options:
+      - { en: "Drone", tr: "Dem sesi", de: "Bordun" }
+      - { en: "Trill", tr: "Tril", de: "Triller" }
+      - { en: "Glissando", tr: "Glissando", de: "Glissando" }
+      - { en: "Suspension", tr: "Gecikme", de: "Vorhalt" }
+    answer: 0
+    fact:
+      en: "Corelli’s Christmas Concerto ends with gentle, rocking shepherds’ music over a bass held like a bagpipe’s drone."
+      tr: "Corelli’nin Noel Konçertosu, gaydanın dem sesi gibi tutulan bir basın üzerinde yumuşak, sallanan bir çoban müziğiyle biter."
+      de: "Corellis Weihnachtskonzert endet mit sanft wiegender Hirtenmusik über einem Bass, der wie ein Dudelsackbordun liegt."
+    links: [corelli-concerto-grosso-op-6-8]
+    source: "app: content/en/glossary.md (Drone, Pastorale); content/en/pieces/corelli-concerto-grosso-op-6-8.md (Pastorale)"
+
+  - id: glossary-q11
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Shostakovich’s musical signature, DSCH, spells his initials in German note names. Which four notes are they?"
+      tr: "Şostakoviç’in müzikal imzası DSCH, adının baş harflerini Almanca nota adlarıyla yazar. Hangi dört nota?"
+      de: "Schostakowitschs musikalische Signatur DSCH buchstabiert seine Initialen in deutschen Tonnamen. Welche vier Töne?"
+    options:
+      - { en: "D, E-flat, C, B", tr: "Re, Mi bemol, Do, Si", de: "D, Es, C, H" }
+      - { en: "D, E, C, B-flat", tr: "Re, Mi, Do, Si bemol", de: "D, E, C, B" }
+      - { en: "D, F, C, A", tr: "Re, Fa, Do, La", de: "D, F, C, A" }
+      - { en: "D, E-flat, C, A", tr: "Re, Mi bemol, Do, La", de: "D, Es, C, A" }
+    answer: 0
+    fact:
+      en: "He wove it through both his String Quartet No. 8 and his Tenth Symphony."
+      tr: "Bu imzayı hem 8. Yaylı Dörtlü’sünün hem de 10. Senfoni’sinin dokusuna işledi."
+      de: "Er verwob sie sowohl in sein Streichquartett Nr. 8 als auch in seine Zehnte Sinfonie."
+    links: [shostakovich-string-quartet-8, shostakovich-symphony-10]
+    source: "app: content/en/glossary.md (DSCH); content/en/pieces/shostakovich-string-quartet-8.md; content/en/pieces/shostakovich-symphony-10.md"
+
+  - id: glossary-q12
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In Dvořák’s music, what does a dumka do?"
+      tr: "Dvořák’ın müziğinde bir dumka ne yapar?"
+      de: "Was macht eine Dumka in Dvořáks Musik?"
+    options:
+      - { en: "Swings between gloom and high spirits", tr: "Hüzünle coşku arasında gidip gelir", de: "Schwankt zwischen Schwermut und Übermut" }
+      - { en: "Imitates church bells", tr: "Kilise çanlarını taklit eder", de: "Ahmt Kirchenglocken nach" }
+      - { en: "Builds slowly to one climax", tr: "Yavaşça tek bir doruğa tırmanır", de: "Steigert sich langsam zu einem Höhepunkt" }
+      - { en: "Repeats one rhythm throughout", tr: "Baştan sona tek bir ritmi yineler", de: "Wiederholt durchweg einen Rhythmus" }
+    answer: 0
+    fact:
+      en: "The word, from Ukrainian, first meant a brooding folk ballad."
+      tr: "Ukraynaca kökenli sözcük ilk olarak karamsar bir halk baladı anlamına geliyordu."
+      de: "Das Wort stammt aus dem Ukrainischen und bezeichnete zuerst eine schwermütige Volksballade."
+    links: [dvorak-piano-quintet-2]
+    source: "app: content/en/glossary.md (Dumka)"
+
+  - id: glossary-q13
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Which term means a continuous slide from one note to another?"
+      tr: "Bir notadan ötekine kesintisiz kaymaya ne denir?"
+      de: "Welcher Begriff bezeichnet ein durchgehendes Gleiten von einem Ton zum anderen?"
+    options:
+      - { en: "Glissando", tr: "Glissando", de: "Glissando" }
+      - { en: "Arpeggio", tr: "Arpej", de: "Arpeggio" }
+      - { en: "Pizzicato", tr: "Pizzicato", de: "Pizzicato" }
+      - { en: "Ostinato", tr: "Ostinato", de: "Ostinato" }
+    answer: 0
+    fact:
+      en: "Debussy, Holst and Bartók all use glissandos in pieces you can hear in DailyClassical."
+      tr: "Debussy, Holst ve Bartók, DailyClassical’da dinleyebileceğin eserlerde glissando kullanır."
+      de: "Debussy, Holst und Bartók setzen Glissandi in Werken ein, die du in DailyClassical hören kannst."
+    links: [debussy-la-mer, holst-the-planets, bartok-concerto-for-orchestra]
+    source: "app: content/en/glossary.md (Glissando); content/en/pieces/debussy-la-mer.md; holst-the-planets.md; bartok-concerto-for-orchestra.md"
+
+  - id: glossary-q14
+    format: four
+    difficulty: medium
+    prompt:
+      en: "A short bass line repeated over and over while the music above it changes with each repeat. What is it called?"
+      tr: "Üstündeki müzik her seferinde değişirken durmadan yinelenen kısa bir bas çizgisi. Adı ne?"
+      de: "Eine kurze Basslinie, die sich ständig wiederholt, während sich die Musik darüber jedes Mal ändert. Wie heißt sie?"
+    options:
+      - { en: "Ground bass", tr: "Yinelenen bas", de: "Basso ostinato" }
+      - { en: "Continuo", tr: "Continuo", de: "Continuo" }
+      - { en: "Pedal note", tr: "Pedal sesi", de: "Orgelpunkt" }
+      - { en: "Drone", tr: "Dem sesi", de: "Bordun" }
+    answer: 0
+    fact:
+      en: "The Crucifixus of Bach’s Mass in B minor is built over one that falls by half-steps in throbbing repeated notes."
+      tr: "Bach’ın Si minör Missa’sındaki Crucifixus, zonklayan yinelenen notalarla yarım ses yarım ses inen böyle bir basın üzerine kurulu."
+      de: "Das Crucifixus der h-Moll-Messe ruht auf einem solchen Bass, der in pochenden Tonwiederholungen halbtonweise fällt."
+    links: [bach-mass-in-b-minor, pachelbel-canon]
+    source: "app: content/en/glossary.md (Ground bass); content/en/pieces/bach-mass-in-b-minor.md (Crucifixus)"
+
+  - id: glossary-q15
+    format: four
+    difficulty: medium
+    prompt:
+      en: "High, glassy notes made by lightly touching a string instead of pressing it down. What are they called?"
+      tr: "Teli bastırmak yerine hafifçe dokunarak çıkarılan tiz, camsı sesler. Adları ne?"
+      de: "Hohe, gläserne Töne, die entstehen, wenn man eine Saite nur leicht berührt statt sie niederzudrücken. Wie heißen sie?"
+    options:
+      - { en: "Harmonics", tr: "Flajole", de: "Flageolett" }
+      - { en: "Pizzicato", tr: "Pizzicato", de: "Pizzicato" }
+      - { en: "Tremolo", tr: "Tremolo", de: "Tremolo" }
+      - { en: "Col legno", tr: "Col legno", de: "Col legno" }
+    answer: 0
+    fact:
+      en: "Mahler’s First Symphony opens with a single A held across seven octaves, the highest violins playing ghostly harmonics."
+      tr: "Mahler’in 1. Senfonisi yedi oktava yayılan tek bir La ile açılır; en tiz kemanlar hayalet gibi flajole sesler çalar."
+      de: "Mahlers Erste beginnt mit einem einzigen A über sieben Oktaven, die höchsten Violinen spielen gespenstische Flageoletts."
+    links: [mahler-symphony-1]
+    source: "app: content/en/glossary.md (Harmonics); content/en/pieces/mahler-symphony-1.md (I)"
+
+  - id: glossary-q16
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Two bars of three beats are accented as three groups of two, so the beat seems to stumble or stretch. What is this?"
+      tr: "Üç vuruşlu iki ölçü, ikişerli üç grup gibi vurgulanıyor; vuruş tökezliyor ya da uzuyor gibi. Bunun adı ne?"
+      de: "Zwei Dreiertakte werden wie drei Zweiergruppen betont, sodass der Schlag zu stolpern oder sich zu dehnen scheint. Was ist das?"
+    options:
+      - { en: "Hemiola", tr: "Hemiola", de: "Hemiole" }
+      - { en: "Scotch snap", tr: "İskoç vuruşu", de: "Scotch snap" }
+      - { en: "Triplet", tr: "Üçleme", de: "Triole" }
+      - { en: "Rubato", tr: "Rubato", de: "Rubato" }
+    answer: 0
+    fact:
+      en: "Brahms uses it in his Third Symphony, and Beethoven in his “Eroica”."
+      tr: "Brahms onu 3. Senfoni’sinde, Beethoven de “Eroica”da kullanır."
+      de: "Brahms verwendet sie in seiner Dritten, Beethoven in der „Eroica“."
+    links: [brahms-symphony-3, beethoven-symphony-3]
+    source: "app: content/en/glossary.md (Hemiola); content/en/pieces/brahms-symphony-3.md; content/en/pieces/beethoven-symphony-3.md"
+
+  - id: glossary-q17
+    format: four
+    difficulty: medium
+    prompt:
+      en: "All the voices move together in the same rhythm, so a choir’s words come through clearly. What is this called?"
+      tr: "Bütün sesler aynı ritimde birlikte ilerliyor, böylece koronun sözleri açıkça duyuluyor. Buna ne denir?"
+      de: "Alle Stimmen bewegen sich im selben Rhythmus, sodass die Worte des Chors klar verständlich sind. Wie heißt das?"
+    options:
+      - { en: "Homophony", tr: "Homofoni", de: "Homophonie" }
+      - { en: "Polyphony", tr: "Polifoni", de: "Polyphonie" }
+      - { en: "Counterpoint", tr: "Kontrpuan", de: "Kontrapunkt" }
+      - { en: "Canon", tr: "Kanon", de: "Kanon" }
+    answer: 0
+    fact:
+      en: "Palestrina’s Missa Papae Marcelli became famous for it: each syllable lands with all the voices at once."
+      tr: "Palestrina’nın Missa Papae Marcelli’si onunla ün kazandı: Her hece bütün seslerle aynı anda yerine oturur."
+      de: "Palestrinas Missa Papae Marcelli wurde dadurch berühmt: Jede Silbe fällt bei allen Stimmen zugleich."
+    links: [palestrina-missa-papae-marcelli]
+    source: "app: content/en/glossary.md (Homophony); content/en/pieces/palestrina-missa-papae-marcelli.md (Things to notice)"
+
+  - id: glossary-q18
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Tallis’s Spem in alium weaves forty independent lines at once. Which term means several independent melodies sounding together?"
+      tr: "Tallis’in Spem in alium’u kırk bağımsız çizgiyi aynı anda örer. Birden çok bağımsız ezginin birlikte duyulmasına ne denir?"
+      de: "Tallis’ Spem in alium verwebt vierzig eigenständige Linien zugleich. Wie heißt das Zusammenklingen mehrerer selbstständiger Melodien?"
+    options:
+      - { en: "Polyphony", tr: "Polifoni", de: "Polyphonie" }
+      - { en: "Homophony", tr: "Homofoni", de: "Homophonie" }
+      - { en: "Unison", tr: "Unison", de: "Unisono" }
+      - { en: "Recitative", tr: "Resitatif", de: "Rezitativ" }
+    answer: 0
+    fact:
+      en: "Tallis arranged his forty singers as eight choirs of five."
+      tr: "Tallis kırk şarkıcısını beşer kişilik sekiz koro olarak düzenledi."
+      de: "Tallis ordnete seine vierzig Sänger in acht Chöre zu je fünf."
+    links: [tallis-spem-in-alium]
+    source: "app: content/en/glossary.md (Polyphony); content/en/pieces/tallis-spem-in-alium.md (The big picture)"
+
+  - id: glossary-q19
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "A short theme tied to a character or idea returns whenever it appears. Which composer made this leitmotif technique famous?"
+      tr: "Bir karaktere ya da fikre bağlı kısa bir tema, o her göründüğünde geri dönüyor. Bu leitmotif tekniğini hangi besteci ünlü yaptı?"
+      de: "Ein kurzes Thema, an eine Figur oder Idee gebunden, kehrt bei jedem Auftritt wieder. Welcher Komponist machte das Leitmotiv berühmt?"
+    options:
+      - { en: "Wagner", tr: "Wagner", de: "Wagner" }
+      - { en: "Haydn", tr: "Haydn", de: "Haydn" }
+      - { en: "Vivaldi", tr: "Vivaldi", de: "Vivaldi" }
+      - { en: "Chopin", tr: "Chopin", de: "Chopin" }
+    answer: 0
+    fact:
+      en: "In Rimsky-Korsakov’s Scheherazade the storyteller’s theme is a long, curling violin solo over harp chords."
+      tr: "Rimski-Korsakov’un Şehrazat’ında masalcının teması, arp akorları üzerinde uzun, kıvrılan bir keman solosu."
+      de: "In Rimski-Korsakows Scheherazade ist das Thema der Erzählerin ein langes, geschwungenes Violinsolo über Harfenakkorden."
+    links: [wagner-tristan-prelude-and-liebestod, rimsky-korsakov-scheherazade]
+    source: "app: content/en/glossary.md (Leitmotif); content/en/pieces/rimsky-korsakov-scheherazade.md"
+
+  - id: glossary-q20
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Which composer wrote more than six hundred Lieder, German art songs for voice and piano?"
+      tr: "Ses ve piyano için Alman sanat şarkısı olan Lied’den altı yüzden fazla yazan besteci kim?"
+      de: "Welcher Komponist schrieb mehr als sechshundert Lieder für Singstimme und Klavier?"
+    options:
+      - { en: "Schubert", tr: "Schubert", de: "Schubert" }
+      - { en: "Bruckner", tr: "Bruckner", de: "Bruckner" }
+      - { en: "Vivaldi", tr: "Vivaldi", de: "Vivaldi" }
+      - { en: "Corelli", tr: "Corelli", de: "Corelli" }
+    answer: 0
+    fact:
+      en: "His String Quartet “Death and the Maiden” takes its name from one of his own songs."
+      tr: "“Ölüm ve Genç Kız” Yaylı Dörtlüsü adını kendi şarkılarından birinden alır."
+      de: "Sein Streichquartett „Der Tod und das Mädchen“ ist nach einem seiner eigenen Lieder benannt."
+    links: [schubert-string-quartet-14]
+    source: "app: content/en/glossary.md (Lied); content/en/pieces/schubert-string-quartet-14.md"
+
+  - id: glossary-q21
+    format: four
+    difficulty: hard
+    prompt:
+      en: "A quick, bold melody shooting up the notes of a chord is named after which city’s famous 18th-century orchestra?"
+      tr: "Bir akorun notaları boyunca yukarı fırlayan hızlı, cesur bir ezgi, hangi şehrin ünlü 18. yüzyıl orkestrasından adını alır?"
+      de: "Eine schnelle, kühne Melodie, die die Töne eines Akkords hinaufschießt, ist nach dem Orchester welcher Stadt benannt?"
+    options:
+      - { en: "Mannheim", tr: "Mannheim", de: "Mannheim" }
+      - { en: "Vienna", tr: "Viyana", de: "Wien" }
+      - { en: "Leipzig", tr: "Leipzig", de: "Leipzig" }
+      - { en: "Dresden", tr: "Dresden", de: "Dresden" }
+    answer: 0
+    fact:
+      en: "Mozart’s Eine kleine Nachtmusik opens with a Mannheim rocket, played loud by all the strings together."
+      tr: "Mozart’ın Eine kleine Nachtmusik’i, bütün yaylıların birlikte gür çaldığı bir Mannheim roketiyle açılır."
+      de: "Mozarts Eine kleine Nachtmusik beginnt mit einer Mannheimer Rakete, laut von allen Streichern gespielt."
+    links: [mozart-eine-kleine-nachtmusik]
+    source: "app: content/en/glossary.md (Mannheim rocket); content/en/pieces/mozart-eine-kleine-nachtmusik.md (I)"
+
+  - id: glossary-q22
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Which Polish dance in three beats, with strong accents off the first beat, did Chopin write dozens of for the piano?"
+      tr: "Chopin, vurguları ilk vuruşun dışına düşen, üç vuruşlu hangi Polonya dansından piyano için onlarca yazdı?"
+      de: "Von welchem polnischen Tanz im Dreiertakt, mit Akzenten abseits der Eins, schrieb Chopin Dutzende fürs Klavier?"
+    options:
+      - { en: "Mazurka", tr: "Mazurka", de: "Mazurka" }
+      - { en: "Waltz", tr: "Vals", de: "Walzer" }
+      - { en: "Polka", tr: "Polka", de: "Polka" }
+      - { en: "Habanera", tr: "Habanera", de: "Habanera" }
+    answer: 0
+    fact:
+      en: "In the 19th century the mazurka became a ballroom dance all over Europe."
+      tr: "19. yüzyılda mazurka bütün Avrupa’da balo salonlarının dansı oldu."
+      de: "Im 19. Jahrhundert wurde die Mazurka in ganz Europa zum Gesellschaftstanz."
+    links: [chopin-piano-concerto-2]
+    source: "app: content/en/glossary.md (Mazurka)"
+
+  - id: glossary-q23
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Which composer loved the marking “nobilmente”, “nobly”, for broad, dignified melodies?"
+      tr: "Geniş, ağırbaşlı ezgiler için “nobilmente”, yani “soylu bir şekilde” işaretini çok seven besteci kim?"
+      de: "Welcher Komponist liebte die Vortragsbezeichnung „nobilmente“, „edel“, für breite, würdevolle Melodien?"
+    options:
+      - { en: "Elgar", tr: "Elgar", de: "Elgar" }
+      - { en: "Debussy", tr: "Debussy", de: "Debussy" }
+      - { en: "Rossini", tr: "Rossini", de: "Rossini" }
+      - { en: "Vivaldi", tr: "Vivaldi", de: "Vivaldi" }
+    answer: 0
+    fact:
+      en: "You meet it in both his Second Symphony and his Violin Concerto."
+      tr: "Bu işarete hem 2. Senfoni’sinde hem de Keman Konçertosu’nda rastlarsın."
+      de: "Du findest sie sowohl in seiner Zweiten Sinfonie als auch in seinem Violinkonzert."
+    links: [elgar-symphony-2, elgar-violin-concerto]
+    source: "app: content/en/glossary.md (Nobilmente); content/en/pieces/elgar-symphony-2.md; content/en/pieces/elgar-violin-concerto.md"
+
+  - id: glossary-q24
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "A dreamy “night piece”, with a singing melody over a flowing accompaniment. Which composer made the nocturne famous?"
+      tr: "Akıcı bir eşlik üzerinde şarkı söyleyen bir ezgiyle düş gibi bir “gece parçası”. Noktürnü hangi besteci ünlü yaptı?"
+      de: "Ein träumerisches „Nachtstück“ mit singender Melodie über fließender Begleitung. Welcher Komponist machte das Nocturne berühmt?"
+    options:
+      - { en: "Chopin", tr: "Chopin", de: "Chopin" }
+      - { en: "Bach", tr: "Bach", de: "Bach" }
+      - { en: "Haydn", tr: "Haydn", de: "Haydn" }
+      - { en: "Handel", tr: "Händel", de: "Händel" }
+    answer: 0
+    fact:
+      en: "The slow movement of his Piano Concerto No. 1 is close to his nocturnes: a dreamy song for the piano over muted strings."
+      tr: "1. Piyano Konçertosu’nun ağır bölümü noktürnlerine çok yakın: sordinli yaylıların üzerinde piyano için düş gibi bir şarkı."
+      de: "Der langsame Satz seines 1. Klavierkonzerts steht seinen Nocturnes nahe: ein träumerisches Lied fürs Klavier über gedämpften Streichern."
+    links: [chopin-piano-concerto-1]
+    source: "app: content/en/glossary.md (Nocturne); content/en/pieces/chopin-piano-concerto-1.md (II)"
+
+  - id: glossary-q25
+    format: four
+    difficulty: hard
+    prompt:
+      en: "What do you call an instrumental solo part that is essential and prominent throughout a movement?"
+      tr: "Bir bölüm boyunca vazgeçilmez ve öne çıkan solo çalgı partisine ne denir?"
+      de: "Wie nennt man eine instrumentale Solostimme, die einen ganzen Satz hindurch unverzichtbar und hervorgehoben ist?"
+    options:
+      - { en: "Obbligato", tr: "Obligato", de: "Obligato" }
+      - { en: "Tutti", tr: "Tutti", de: "Tutti" }
+      - { en: "Continuo", tr: "Continuo", de: "Continuo" }
+      - { en: "Ritornello", tr: "Ritornello", de: "Ritornell" }
+    answer: 0
+    fact:
+      en: "Bach’s Mass in B minor adds a horn for a single movement, where it plays one."
+      tr: "Bach Si minör Missa’ya yalnızca tek bir bölüm için bir korno ekler; korno orada obligato bir parti çalar."
+      de: "Bach setzt in der h-Moll-Messe für einen einzigen Satz ein Horn ein, das dort eine obligate Stimme spielt."
+    links: [bach-mass-in-b-minor]
+    source: "app: content/en/glossary.md (Obbligato); content/en/pieces/bach-mass-in-b-minor.md (The big picture)"
+
+  - id: glossary-q26
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Mahler places some players behind the stage or outside the hall. What effect is he after?"
+      tr: "Mahler bazı çalgıcıları sahnenin arkasına ya da salonun dışına yerleştirir. Hangi etkiyi arıyor?"
+      de: "Mahler stellt einige Musiker hinter die Bühne oder vor den Saal. Welche Wirkung will er erzielen?"
+    options:
+      - { en: "Sound from far away", tr: "Uzaktan gelen bir ses", de: "Klang aus weiter Ferne" }
+      - { en: "A louder climax", tr: "Daha gür bir doruk", de: "Einen lauteren Höhepunkt" }
+      - { en: "Better tuning", tr: "Daha iyi akort", de: "Bessere Stimmung" }
+      - { en: "A rest for the players", tr: "Çalgıcılara bir mola", de: "Eine Pause für die Spieler" }
+    answer: 0
+    fact:
+      en: "In Respighi’s Pines of Rome a single offstage trumpet plays a slow, pure melody over hushed strings."
+      tr: "Respighi’nin Roma’nın Çamları’nda sahne dışındaki tek bir trompet, kısık yaylıların üzerinde ağır, saf bir ezgi çalar."
+      de: "In Respighis Pinien von Rom spielt eine einzelne Trompete hinter der Bühne eine langsame, reine Melodie über leisen Streichern."
+    links: [mahler-symphony-2, respighi-pines-of-rome]
+    source: "app: content/en/glossary.md (Offstage); content/en/pieces/respighi-pines-of-rome.md (II)"
+
+  - id: glossary-q27
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Which term means a short rhythm or melody repeated over and over, often under changing music?"
+      tr: "Çoğu zaman değişen bir müziğin altında ısrarla yinelenen kısa bir ritim ya da ezgiye ne denir?"
+      de: "Welcher Begriff bezeichnet einen kurzen Rhythmus oder eine Melodie, die beharrlich wiederholt wird, oft unter wechselnder Musik?"
+    options:
+      - { en: "Ostinato", tr: "Ostinato", de: "Ostinato" }
+      - { en: "Cadenza", tr: "Kadans", de: "Kadenz" }
+      - { en: "Coda", tr: "Koda", de: "Coda" }
+      - { en: "Rubato", tr: "Rubato", de: "Rubato" }
+    answer: 0
+    fact:
+      en: "Ravel’s Boléro is built on one: a two-bar snare-drum rhythm that runs from the first bar to the last."
+      tr: "Ravel’in Bolero’su böyle bir kalıba dayanır: ilk ölçüden son ölçüye kadar süren iki ölçülük bir trampet ritmi."
+      de: "Ravels Boléro beruht auf einem solchen: einem zweitaktigen Rhythmus der kleinen Trommel vom ersten bis zum letzten Takt."
+    links: [ravel-bolero]
+    source: "app: content/en/glossary.md (Ostinato); content/en/pieces/ravel-bolero.md"
+
+  - id: glossary-q28
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "What does pizzicato mean?"
+      tr: "Pizzicato ne demek?"
+      de: "Was bedeutet Pizzicato?"
+    options:
+      - { en: "Plucking the strings with a finger", tr: "Telleri parmakla çekmek", de: "Die Saiten mit dem Finger zupfen" }
+      - { en: "Bowing right next to the bridge", tr: "Köprünün hemen yanında yay çekmek", de: "Direkt am Steg streichen" }
+      - { en: "Tapping with the wood of the bow", tr: "Yayın tahtasıyla vurmak", de: "Mit dem Holz des Bogens klopfen" }
+      - { en: "Sliding between two notes", tr: "İki nota arasında kaymak", de: "Zwischen zwei Tönen gleiten" }
+    answer: 0
+    fact:
+      en: "In Boccherini’s Musica notturna the plucked strings imitate the Ave Maria bells of Madrid at night."
+      tr: "Boccherini’nin Musica notturna’sında parmakla çekilen teller, Madrid’de akşam çalan Ave Maria çanlarını taklit eder."
+      de: "In Boccherinis Musica notturna ahmen die gezupften Saiten die nächtlichen Ave-Maria-Glocken Madrids nach."
+    links: [boccherini-musica-notturna]
+    source: "app: content/en/glossary.md (Pizzicato, Sul ponticello, Col legno, Glissando); content/en/pieces/boccherini-musica-notturna.md"
+
+  - id: glossary-q29
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Instrumental music that tells a story or paints a scene described by the composer is called what?"
+      tr: "Bestecinin anlattığı bir hikâyeyi aktaran ya da bir sahneyi çizen çalgı müziğine ne denir?"
+      de: "Wie heißt Instrumentalmusik, die eine vom Komponisten beschriebene Geschichte erzählt oder eine Szene malt?"
+    options:
+      - { en: "Programme music", tr: "Programlı müzik", de: "Programmmusik" }
+      - { en: "Incidental music", tr: "Sahne müziği", de: "Schauspielmusik" }
+      - { en: "Song without words", tr: "Sözsüz şarkı", de: "Lied ohne Worte" }
+      - { en: "Neoclassicism", tr: "Neoklasisizm", de: "Neoklassizismus" }
+    answer: 0
+    fact:
+      en: "Dukas’s Sorcerer’s Apprentice and Mussorgsky’s Night on Bald Mountain both tell their stories without a word."
+      tr: "Dukas’ın Büyücünün Çırağı da Musorgski’nin Kel Dağda Bir Gece’si de hikâyelerini tek bir söz kullanmadan anlatır."
+      de: "Dukas’ Zauberlehrling und Mussorgskis Nacht auf dem kahlen Berge erzählen ihre Geschichten ohne ein einziges Wort."
+    links: [dukas-the-sorcerers-apprentice, mussorgsky-night-on-bald-mountain]
+    source: "app: content/en/glossary.md (Programme music); content/en/pieces/dukas-the-sorcerers-apprentice.md; content/en/pieces/mussorgsky-night-on-bald-mountain.md"
+
+  - id: glossary-q30
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Which term means music that imitates the free, unmeasured rhythm of speech?"
+      tr: "Konuşmanın serbest, ölçüsüz ritmini taklit eden müziğe ne denir?"
+      de: "Welcher Begriff bezeichnet Musik, die den freien, ungemessenen Rhythmus der Sprache nachahmt?"
+    options:
+      - { en: "Recitative", tr: "Resitatif", de: "Rezitativ" }
+      - { en: "Aria", tr: "Arya", de: "Arie" }
+      - { en: "Chorale", tr: "Koral", de: "Choral" }
+      - { en: "Waltz", tr: "Vals", de: "Walzer" }
+    answer: 0
+    fact:
+      en: "In the finale of Beethoven’s Ninth, cellos and basses speak an instrumental recitative before any voice is heard."
+      tr: "Beethoven’ın 9. Senfoni’sinin finalinde, daha hiçbir insan sesi duyulmadan viyolonseller ve kontrbaslar çalgısal bir resitatif konuşur."
+      de: "Im Finale von Beethovens Neunter sprechen Celli und Bässe ein instrumentales Rezitativ, bevor eine Stimme erklingt."
+    links: [beethoven-symphony-9]
+    source: "app: content/en/glossary.md (Recitative); content/en/pieces/beethoven-symphony-9.md (IV)"
+
+  - id: glossary-q31
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "A performer takes time in one place and gives it back in another, so the tempo bends with the expression. What is this called?"
+      tr: "Yorumcu bir yerde zaman alıp başka bir yerde geri veriyor; tempo ifadeyle birlikte esniyor. Buna ne denir?"
+      de: "Ein Interpret nimmt sich an einer Stelle Zeit und gibt sie anderswo zurück, das Tempo biegt sich mit dem Ausdruck. Wie heißt das?"
+    options:
+      - { en: "Rubato", tr: "Rubato", de: "Rubato" }
+      - { en: "Tremolo", tr: "Tremolo", de: "Tremolo" }
+      - { en: "Crescendo", tr: "Crescendo", de: "Crescendo" }
+      - { en: "Syncopation", tr: "Senkop", de: "Synkope" }
+    answer: 0
+    fact:
+      en: "Rubato means “robbed time”."
+      tr: "Rubato “çalınmış zaman” demek."
+      de: "Rubato bedeutet „geraubte Zeit“."
+    links: []
+    source: "app: content/en/glossary.md (Rubato)"
+
+  - id: glossary-q32
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Mahler asks for a solo violin tuned a whole tone higher in his Fourth Symphony. What is retuning like this called?"
+      tr: "Mahler 4. Senfoni’sinde bir tam ses tize akort edilmiş solo keman ister. Bu tür akort değişikliğine ne denir?"
+      de: "Mahler verlangt in seiner Vierten eine Solovioline, einen Ganzton höher gestimmt. Wie heißt ein solches Umstimmen?"
+    options:
+      - { en: "Scordatura", tr: "Scordatura", de: "Scordatura" }
+      - { en: "Sul tasto", tr: "Sul tasto", de: "Sul tasto" }
+      - { en: "Col legno", tr: "Col legno", de: "Col legno" }
+      - { en: "Divisi", tr: "Divisi", de: "Divisi" }
+    answer: 0
+    fact:
+      en: "Saint-Saëns uses it in Danse macabre, where Death plays a retuned violin."
+      tr: "Saint-Saëns onu Danse macabre’da kullanır; orada Ölüm akordu değiştirilmiş bir keman çalar."
+      de: "Saint-Saëns setzt sie in Danse macabre ein, wo der Tod auf einer umgestimmten Violine spielt."
+    links: [mahler-symphony-4, saint-saens-danse-macabre]
+    source: "app: content/en/glossary.md (Scordatura); content/en/pieces/saint-saens-danse-macabre.md"
+
+  - id: glossary-q33
+    format: four
+    difficulty: hard
+    prompt:
+      en: "A very short, accented note on the beat, then a longer one, typical of Scottish dances and songs. What is this rhythm called?"
+      tr: "Vuruşta çok kısa, vurgulu bir nota, ardından daha uzun bir nota; İskoç dans ve şarkılarına özgü. Bu ritmin adı ne?"
+      de: "Ein sehr kurzer, betonter Ton auf dem Schlag, dann ein längerer, typisch für schottische Tänze und Lieder. Wie heißt der Rhythmus?"
+    options:
+      - { en: "Scotch snap", tr: "İskoç vuruşu", de: "Scotch snap" }
+      - { en: "Hemiola", tr: "Hemiola", de: "Hemiole" }
+      - { en: "Triplet", tr: "Üçleme", de: "Triole" }
+      - { en: "Siciliano", tr: "Sicilyana", de: "Siciliano" }
+    answer: 0
+    fact:
+      en: "Mendelssohn uses it in his “Scottish” Symphony."
+      tr: "Mendelssohn onu “İskoç” Senfonisi’nde kullanır."
+      de: "Mendelssohn verwendet ihn in seiner „Schottischen“ Sinfonie."
+    links: [mendelssohn-symphony-3]
+    source: "app: content/en/glossary.md (Scotch snap); content/en/pieces/mendelssohn-symphony-3.md"
+
+  - id: glossary-q34
+    format: four
+    difficulty: medium
+    prompt:
+      en: "A slow, swaying piece in 6/8 or 12/8, with a lilting long-short-long rhythm. What is it called?"
+      tr: "6/8 ya da 12/8’lik, uzun-kısa-uzun salınan ritimli ağır, sallanan bir parça. Adı ne?"
+      de: "Ein langsames, wiegendes Stück im 6/8- oder 12/8-Takt mit schwingendem Lang-kurz-lang-Rhythmus. Wie heißt es?"
+    options:
+      - { en: "Siciliano", tr: "Sicilyana", de: "Siciliano" }
+      - { en: "Saltarello", tr: "Saltarello", de: "Saltarello" }
+      - { en: "Galop", tr: "Galop", de: "Galopp" }
+      - { en: "Polka", tr: "Polka", de: "Polka" }
+    answer: 0
+    fact:
+      en: "The slow movement of Mozart’s Piano Concerto No. 23 is a lament in F-sharp minor in this rhythm."
+      tr: "Mozart’ın 23. Piyano Konçertosu’nun ağır bölümü, bu ritimde Fa diyez minör bir ağıttır."
+      de: "Der langsame Satz von Mozarts Klavierkonzert Nr. 23 ist eine Klage in fis-Moll in diesem Rhythmus."
+    links: [mozart-piano-concerto-23]
+    source: "app: content/en/glossary.md (Siciliano); content/en/pieces/mozart-piano-concerto-23.md (II)"
+
+  - id: glossary-q35
+    format: four
+    difficulty: hard
+    prompt:
+      en: "A string player bows very close to the bridge for a thin, glassy, whispering sound. Which marking asks for this?"
+      tr: "Yaylı çalgıcı ince, camsı, fısıltılı bir ses için yayı köprüye çok yakın çekiyor. Bunu hangi işaret ister?"
+      de: "Ein Streicher streicht ganz nah am Steg, für einen dünnen, gläsernen, flüsternden Klang. Welche Anweisung verlangt das?"
+    options:
+      - { en: "Sul ponticello", tr: "Sul ponticello", de: "Sul ponticello" }
+      - { en: "Sul tasto", tr: "Sul tasto", de: "Sul tasto" }
+      - { en: "Pizzicato", tr: "Pizzicato", de: "Pizzicato" }
+      - { en: "Cantabile", tr: "Cantabile", de: "Cantabile" }
+    answer: 0
+    fact:
+      en: "Its opposite, sul tasto, means bowing over the fingerboard for a soft, veiled, flute-like tone."
+      tr: "Tersi olan sul tasto, yumuşak, örtülü, flüt gibi bir ses için yayı klavyenin üzerinde çekmek demek."
+      de: "Das Gegenteil, sul tasto, heißt über dem Griffbrett streichen, für einen weichen, verschleierten, flötenartigen Ton."
+    links: [beethoven-string-quartet-14]
+    source: "app: content/en/glossary.md (Sul ponticello, Sul tasto)"
+
+  - id: glossary-q36
+    format: four
+    difficulty: hard
+    prompt:
+      en: "A note is held over into the next chord, where it clashes, before falling by a step into place. What is this called?"
+      tr: "Bir nota sonraki akora taşınıyor, orada çatışıyor, sonra bir adım inerek yerine oturuyor. Buna ne denir?"
+      de: "Ein Ton wird in den nächsten Akkord hinübergehalten, reibt sich dort und fällt dann stufenweise an seinen Platz. Wie heißt das?"
+    options:
+      - { en: "Suspension", tr: "Gecikme", de: "Vorhalt" }
+      - { en: "Pedal note", tr: "Pedal sesi", de: "Orgelpunkt" }
+      - { en: "Trill", tr: "Tril", de: "Triller" }
+      - { en: "Glissando", tr: "Glissando", de: "Glissando" }
+    answer: 0
+    fact:
+      en: "Pergolesi’s Stabat Mater is full of them: one voice holds while the other moves, again and again."
+      tr: "Pergolesi’nin Stabat Mater’i bunlarla dolu: bir ses tutarken öbürü ilerler, tekrar tekrar."
+      de: "Pergolesis Stabat Mater ist voll davon: Eine Stimme hält, während die andere weitergeht, immer wieder."
+    links: [pergolesi-stabat-mater]
+    source: "app: content/en/glossary.md (Suspension); content/en/pieces/pergolesi-stabat-mater.md"
+
+  - id: glossary-q37
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Accents placed off the main beats, so the rhythm seems to pull against the pulse. What is this called?"
+      tr: "Ana vuruşların dışına düşen, ritmin nabza karşı çekiyormuş gibi durmasını sağlayan vurgular. Buna ne denir?"
+      de: "Akzente abseits der Hauptschläge, sodass der Rhythmus gegen den Puls zu ziehen scheint. Wie heißt das?"
+    options:
+      - { en: "Syncopation", tr: "Senkop", de: "Synkope" }
+      - { en: "Unison", tr: "Unison", de: "Unisono" }
+      - { en: "Tutti", tr: "Tutti", de: "Tutti" }
+      - { en: "Cantabile", tr: "Cantabile", de: "Cantabile" }
+    answer: 0
+    fact:
+      en: "The finale of Chopin’s Piano Concerto No. 1 is a krakowiak, a Polish dance whose accents kick against the beat."
+      tr: "Chopin’in 1. Piyano Konçertosu’nun finali bir krakowiak: vurguları vuruşa karşı tekme atan bir Polonya dansı."
+      de: "Das Finale von Chopins 1. Klavierkonzert ist ein Krakowiak, ein polnischer Tanz, dessen Akzente gegen den Schlag treten."
+    links: [chopin-piano-concerto-1]
+    source: "app: content/en/glossary.md (Syncopation, Krakowiak); content/en/pieces/chopin-piano-concerto-1.md"
+
+  - id: glossary-q38
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Which opera opens with a famous chord that hangs in the air instead of resolving, a symbol of musical longing?"
+      tr: "Hangi opera, çözülmek yerine havada asılı kalan ve müzikal özlemin simgesi olan ünlü bir akorla açılır?"
+      de: "Welche Oper beginnt mit einem berühmten Akkord, der in der Luft hängen bleibt statt sich aufzulösen, Sinnbild musikalischer Sehnsucht?"
+    options:
+      - { en: "Tristan und Isolde", tr: "Tristan ve Isolde", de: "Tristan und Isolde" }
+      - { en: "Carmen", tr: "Carmen", de: "Carmen" }
+      - { en: "William Tell", tr: "Guillaume Tell", de: "Wilhelm Tell" }
+      - { en: "Prince Igor", tr: "Knyaz İgor", de: "Fürst Igor" }
+    answer: 0
+    fact:
+      en: "Named after the opera, the Tristan chord also became a symbol of modern harmony."
+      tr: "Adını operadan alan Tristan akoru, modern armoninin de simgesi oldu."
+      de: "Der nach der Oper benannte Tristan-Akkord wurde auch zum Sinnbild moderner Harmonik."
+    links: [wagner-tristan-prelude-and-liebestod]
+    source: "app: content/en/glossary.md (Tristan chord)"
+
+  - id: glossary-q39
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In a concerto, what does “tutti” mean?"
+      tr: "Bir konçertoda “tutti” ne demek?"
+      de: "Was bedeutet „tutti“ in einem Konzert?"
+    options:
+      - { en: "The whole orchestra playing", tr: "Bütün orkestranın çalması", de: "Das ganze Orchester spielt" }
+      - { en: "The soloist alone", tr: "Yalnızca solist", de: "Der Solist allein" }
+      - { en: "Only the strings", tr: "Yalnızca yaylılar", de: "Nur die Streicher" }
+      - { en: "A very soft passage", tr: "Çok hafif bir pasaj", de: "Eine sehr leise Passage" }
+    answer: 0
+    fact:
+      en: "Tutti is simply Italian for “all”."
+      tr: "Tutti, İtalyanca düpedüz “hepsi” demek."
+      de: "Tutti ist schlicht italienisch für „alle“."
+    links: []
+    source: "app: content/en/glossary.md (Tutti)"
+
+  - id: glossary-q40
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Which dance in three-four time, turning on a strong first beat, was the great ballroom dance of the 19th century?"
+      tr: "Güçlü bir ilk vuruş üzerinde dönen, üç dörtlük hangi dans 19. yüzyılın büyük balo dansıydı?"
+      de: "Welcher Tanz im Dreivierteltakt, der sich um einen starken ersten Schlag dreht, war der große Gesellschaftstanz des 19. Jahrhunderts?"
+    options:
+      - { en: "Waltz", tr: "Vals", de: "Walzer" }
+      - { en: "Polka", tr: "Polka", de: "Polka" }
+      - { en: "Galop", tr: "Galop", de: "Galopp" }
+      - { en: "Bourrée", tr: "Bourrée", de: "Bourrée" }
+    answer: 0
+    fact:
+      en: "Its slower, heavier country ancestor is the Austrian Ländler."
+      tr: "Daha ağır ve hantal kırsal atası Avusturya’nın Ländler’idir."
+      de: "Sein langsamerer, schwererer ländlicher Vorfahr ist der österreichische Ländler."
+    links: []
+    source: "app: content/en/glossary.md (Waltz, Ländler, Polka, Galop)"
+
+  - id: glossary-q41
+    format: four
+    difficulty: medium
+    prompt:
+      en: "A six-note scale of equal steps, with no note that sounds like home, gives music a floating, dreamlike quality. What is it?"
+      tr: "Eşit adımlı, hiçbir notası “ev” gibi duyulmayan altı notalı bir dizi, müziğe süzülen, düş gibi bir hava verir. Hangisi?"
+      de: "Eine Sechstonleiter aus gleichen Schritten, ohne einen Ton, der nach Zuhause klingt, gibt der Musik etwas Schwebendes. Welche?"
+    options:
+      - { en: "Whole-tone scale", tr: "Tam ses dizisi", de: "Ganztonleiter" }
+      - { en: "Pentatonic scale", tr: "Pentatonik dizi", de: "Pentatonik" }
+      - { en: "Chromatic scale", tr: "Kromatik gam", de: "Chromatische Tonleiter" }
+      - { en: "Dorian mode", tr: "Dor modu", de: "Dorischer Modus" }
+    answer: 0
+    fact:
+      en: "Debussy used it often, for example in his Prélude à l’après-midi d’un faune."
+      tr: "Debussy onu sık kullandı; örneğin Bir Faunun Öğleden Sonrasına Prelüd’de."
+      de: "Debussy verwendete sie oft, etwa in seinem Prélude à l’après-midi d’un faune."
+    links: [debussy-prelude-faune]
+    source: "app: content/en/glossary.md (Whole-tone scale); content/en/pieces/debussy-prelude-faune.md"
+
+  - id: glossary-q42
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Which scale has five notes and no semitone steps, giving the open, folk-like sound heard in music all over the world?"
+      tr: "Hangi dizinin beş notası var ve yarım ses adımı yok; dünyanın her yerindeki müzikte duyulan açık, halk müziği tadında bir ses verir?"
+      de: "Welche Tonleiter hat fünf Töne und keine Halbtonschritte und klingt offen und volkstümlich, überall auf der Welt?"
+    options:
+      - { en: "Pentatonic scale", tr: "Pentatonik dizi", de: "Pentatonik" }
+      - { en: "Whole-tone scale", tr: "Tam ses dizisi", de: "Ganztonleiter" }
+      - { en: "Chromatic scale", tr: "Kromatik gam", de: "Chromatische Tonleiter" }
+      - { en: "Lydian mode", tr: "Lidya modu", de: "Lydischer Modus" }
+    answer: 0
+    fact:
+      en: "Dvořák’s “American” Quartet and Mahler’s Das Lied von der Erde both draw on pentatonic tunes."
+      tr: "Dvořák’ın “Amerikan” Dörtlüsü de Mahler’in Das Lied von der Erde’si de pentatonik ezgilerden yararlanır."
+      de: "Dvořáks „Amerikanisches“ Quartett und Mahlers Lied von der Erde schöpfen beide aus pentatonischen Melodien."
+    links: [dvorak-string-quartet-12, mahler-das-lied-von-der-erde]
+    source: "app: content/en/glossary.md (Pentatonic scale); content/en/pieces/dvorak-string-quartet-12.md; content/en/pieces/mahler-das-lied-von-der-erde.md"
+
+  - id: glossary-q43
+    format: four
+    difficulty: medium
+    prompt:
+      en: "A note bent slightly flat, borrowed from the blues, gives Gershwin’s Rhapsody in Blue its bittersweet colour. What is it called?"
+      tr: "Blues’tan ödünç alınan, biraz pesleştirilmiş bir nota, Gershwin’in Rhapsody in Blue’suna buruk rengini verir. Adı ne?"
+      de: "Ein leicht nach unten gebogener Ton aus dem Blues gibt Gershwins Rhapsody in Blue ihre bittersüße Farbe. Wie heißt er?"
+    options:
+      - { en: "Blue note", tr: "Blue note", de: "Blue Note" }
+      - { en: "Pedal note", tr: "Pedal sesi", de: "Orgelpunkt" }
+      - { en: "Tristan chord", tr: "Tristan akoru", de: "Tristan-Akkord" }
+      - { en: "Suspension", tr: "Gecikme", de: "Vorhalt" }
+    answer: 0
+    fact:
+      en: "It is usually the third, fifth or seventh note of the scale, played or sung a little low."
+      tr: "Genellikle dizinin üçüncü, beşinci ya da yedinci notasıdır ve biraz pes çalınır ya da söylenir."
+      de: "Meist ist es der dritte, fünfte oder siebte Ton der Tonleiter, etwas zu tief gespielt oder gesungen."
+    links: [gershwin-rhapsody-in-blue]
+    source: "app: content/en/glossary.md (Blue note); content/en/pieces/gershwin-rhapsody-in-blue.md"
+
+  - id: glossary-q44
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In Turkish classical music, what is a makam?"
+      tr: "Türk klasik müziğinde makam nedir?"
+      de: "Was ist in der klassischen türkischen Musik ein Makam?"
+    options:
+      - { en: "A mode with its own scale and path", tr: "Kendi dizisi ve seyri olan bir ezgi türü", de: "Ein Modus mit eigener Skala und Gang" }
+      - { en: "A fast dance in three beats", tr: "Üç vuruşlu hızlı bir dans", de: "Ein schneller Tanz im Dreiertakt" }
+      - { en: "A long-held low note", tr: "Uzun süre tutulan pes bir ses", de: "Ein lang ausgehaltener tiefer Ton" }
+      - { en: "A large frame drum", tr: "Büyük bir çerçeve davul", de: "Eine große Rahmentrommel" }
+    answer: 0
+    fact:
+      en: "Ulvi Cemal Erkin, one of the Turkish Five, drew on makams in his Violin Concerto."
+      tr: "Türk Beşleri’nden Ulvi Cemal Erkin, Keman Konçertosu’nda makamlardan yararlandı."
+      de: "Ulvi Cemal Erkin, einer der Türkischen Fünf, schöpfte in seinem Violinkonzert aus Makamen."
+    links: [erkin-violin-concerto]
+    source: "app: content/en/glossary.md (Makam); content/en/pieces/erkin-violin-concerto.md"
+
+  - id: glossary-q45
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The habanera, the swaying dance of Carmen’s first aria, takes its name from which city?"
+      tr: "Carmen’in ilk aryasının salınan dansı habanera, adını hangi şehirden alır?"
+      de: "Die Habanera, der wiegende Tanz von Carmens erster Arie, ist nach welcher Stadt benannt?"
+    options:
+      - { en: "Havana", tr: "Havana", de: "Havanna" }
+      - { en: "Seville", tr: "Sevilla", de: "Sevilla" }
+      - { en: "Naples", tr: "Napoli", de: "Neapel" }
+      - { en: "Madrid", tr: "Madrid", de: "Madrid" }
+    answer: 0
+    fact:
+      en: "It came from Cuba and became fashionable in Spain and France in the 19th century."
+      tr: "Küba’dan geldi ve 19. yüzyılda İspanya’da ve Fransa’da moda oldu."
+      de: "Sie kam aus Kuba und wurde im 19. Jahrhundert in Spanien und Frankreich Mode."
+    links: [bizet-carmen-suite-1, lalo-symphonie-espagnole]
+    source: "app: content/en/glossary.md (Habanera)"
+
+  - id: glossary-q46
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Which fast Czech folk dance in three beats has accents that make the rhythm stumble into groups of two?"
+      tr: "Hangi hızlı, üç vuruşlu Çek halk dansının vurguları ritmi ikişerli gruplara tökezletir?"
+      de: "Bei welchem schnellen tschechischen Volkstanz im Dreiertakt bringen die Akzente den Rhythmus in Zweiergruppen ins Stolpern?"
+    options:
+      - { en: "Furiant", tr: "Furiant", de: "Furiant" }
+      - { en: "Polka", tr: "Polka", de: "Polka" }
+      - { en: "Mazurka", tr: "Mazurka", de: "Mazurka" }
+      - { en: "Dumka", tr: "Dumka", de: "Dumka" }
+    answer: 0
+    fact:
+      en: "Dvořák used it in his Seventh Symphony and in his Piano Quintet No. 2."
+      tr: "Dvořák onu 7. Senfoni’sinde ve 2. Piyanolu Beşli’sinde kullandı."
+      de: "Dvořák verwendete ihn in seiner Siebten Sinfonie und in seinem Klavierquintett Nr. 2."
+    links: [dvorak-symphony-7, dvorak-piano-quintet-2]
+    source: "app: content/en/glossary.md (Furiant); content/en/pieces/dvorak-symphony-7.md; content/en/pieces/dvorak-piano-quintet-2.md"
+
+  - id: glossary-q47
+    format: four
+    difficulty: medium
+    prompt:
+      en: "A fast movement in which one line runs on in rapid, even notes from start to finish, with hardly a pause, is called what?"
+      tr: "Tek bir çizginin baştan sona, neredeyse hiç durmadan hızlı ve eşit notalarla aktığı hızlı bir bölüme ne denir?"
+      de: "Wie heißt ein schneller Satz, in dem eine Linie von Anfang bis Ende in raschen, gleichmäßigen Noten fast ohne Pause durchläuft?"
+    options:
+      - { en: "Perpetuum mobile", tr: "Perpetuum mobile", de: "Perpetuum mobile" }
+      - { en: "Pastorale", tr: "Pastoral", de: "Pastorale" }
+      - { en: "Nocturne", tr: "Noktürn", de: "Nocturne" }
+      - { en: "Chorale", tr: "Koral", de: "Choral" }
+    answer: 0
+    fact:
+      en: "Barber’s Violin Concerto ends with a four-minute dash of this kind."
+      tr: "Barber’ın Keman Konçertosu bu türden dört dakikalık bir koşuyla biter."
+      de: "Barbers Violinkonzert endet mit einem vierminütigen Spurt dieser Art."
+    links: [barber-violin-concerto]
+    source: "app: content/en/glossary.md (Perpetuum mobile); content/en/pieces/barber-violin-concerto.md (The big picture)"
+
+  - id: glossary-q48
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Liszt reshapes a theme’s speed, rhythm and mood, so the same notes return with a new character. What is this called?"
+      tr: "Liszt bir temanın hızını, ritmini ve havasını yeniden biçimlendirir; aynı notalar yeni bir karakterle geri gelir. Buna ne denir?"
+      de: "Liszt verändert Tempo, Rhythmus und Stimmung eines Themas, sodass dieselben Töne mit neuem Charakter wiederkehren. Wie heißt das?"
+    options:
+      - { en: "Thematic transformation", tr: "Tematik dönüşüm", de: "Thementransformation" }
+      - { en: "Ground bass", tr: "Yinelenen bas", de: "Basso ostinato" }
+      - { en: "Scordatura", tr: "Scordatura", de: "Scordatura" }
+      - { en: "Hemiola", tr: "Hemiola", de: "Hemiole" }
+    answer: 0
+    fact:
+      en: "Saint-Saëns learned the method from Liszt and runs one changing theme through his whole “Organ” Symphony."
+      tr: "Saint-Saëns bu yöntemi Liszt’ten öğrendi ve “Org” Senfonisi’nin tamamında karakter değiştiren tek bir tema dolaştırır."
+      de: "Saint-Saëns lernte die Methode von Liszt und führt ein sich wandelndes Thema durch seine ganze „Orgelsinfonie“."
+    links: [liszt-les-preludes, saint-saens-symphony-3]
+    source: "app: content/en/glossary.md (Thematic transformation); content/en/pieces/saint-saens-symphony-3.md (The big picture)"
+
+  - id: glossary-q49
+    format: four
+    difficulty: hard
+    prompt:
+      en: "In Baroque music, adapting an existing piece to a new text, often reworking it on the way, is called what?"
+      tr: "Barok müzikte var olan bir parçayı, çoğu zaman yeniden işleyerek yeni bir metne uyarlamaya ne denir?"
+      de: "Wie heißt es in der Barockmusik, ein vorhandenes Stück einem neuen Text anzupassen und es dabei oft umzuarbeiten?"
+    options:
+      - { en: "Parody", tr: "Parodi", de: "Parodie" }
+      - { en: "Recitative", tr: "Resitatif", de: "Rezitativ" }
+      - { en: "Cantus firmus", tr: "Cantus firmus", de: "Cantus firmus" }
+      - { en: "Responsory", tr: "Responsoryum", de: "Responsorium" }
+    answer: 0
+    fact:
+      en: "Bach completed his Mass in B minor in 1748–49 mostly by reworking choruses and arias from earlier cantatas."
+      tr: "Bach Si minör Missa’sını 1748–49’da büyük ölçüde eski kantatlarındaki koro ve aryaları yeniden işleyerek tamamladı."
+      de: "Bach vollendete seine h-Moll-Messe 1748–49 vor allem, indem er Chöre und Arien aus früheren Kantaten umarbeitete."
+    links: [bach-mass-in-b-minor]
+    source: "app: content/en/glossary.md (Parody); content/en/pieces/bach-mass-in-b-minor.md"
+
+  - id: glossary-q50
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Bach’s most famous one, for solo violin, is a set of variations over a short, repeating pattern of chords. What is it?"
+      tr: "Bach’ın solo keman için yazdığı en ünlüsü, kısa ve yinelenen bir akor kalıbı üzerine çeşitlemeler. Hangisi?"
+      de: "Bachs berühmteste, für Violine solo, ist eine Folge von Variationen über ein kurzes, wiederkehrendes Akkordmuster. Was ist es?"
+    options:
+      - { en: "Chaconne", tr: "Şakon", de: "Chaconne" }
+      - { en: "Toccata", tr: "Toccata", de: "Toccata" }
+      - { en: "Gigue", tr: "Gigue", de: "Gigue" }
+      - { en: "Fugue", tr: "Füg", de: "Fuge" }
+    answer: 0
+    fact:
+      en: "It closes his Partita No. 2 in D minor: about a quarter of an hour for one violin, built on a four-bar phrase."
+      tr: "Re minör 2. Partita’yı kapatır: dört ölçülük bir cümle üzerine kurulu, tek keman için yaklaşık çeyrek saat."
+      de: "Sie beschließt seine Partita Nr. 2 d-Moll: etwa eine Viertelstunde für eine Violine, gebaut auf einer viertaktigen Phrase."
+    links: [bach-violin-partita-2]
+    source: "app: content/en/glossary.md (Chaconne); content/en/pieces/bach-violin-partita-2.md (hook)"

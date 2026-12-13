@@ -1,0 +1,97 @@
+piece: holst-the-planets
+questions:
+  - id: holst-the-planets-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Holst’s The Planets portrays each planet’s character, “Bringer of War”, “Bringer of Peace” and so on. Where do these characters come from?"
+      tr: "Holst’un Gezegenler’i her gezegenin karakterini anlatır: “Savaş Getiren”, “Barış Getiren” vb. Bu karakterler nereden gelir?"
+      de: "Holsts Die Planeten zeichnen den Charakter jedes Planeten, „Bringer des Krieges“, „Bringer des Friedens“ usw. Woher stammen diese Charaktere?"
+    options:
+      - { en: "Astrology", tr: "Astroloji", de: "Aus der Astrologie" }
+      - { en: "Astronomy", tr: "Gökbilim", de: "Aus der Astronomie" }
+      - { en: "Science fiction", tr: "Bilimkurgu", de: "Aus der Science-Fiction" }
+      - { en: "Old sailors’ lore", tr: "Eski denizci inanışları", de: "Aus altem Seemannsglauben" }
+    answer: 0
+    fact:
+      en: "The writer Clifford Bax introduced Holst to astrology on a holiday in Spain in 1913; Holst called it his “pet vice”."
+      tr: "Holst’u astrolojiyle 1913’te İspanya’daki bir tatilde yazar Clifford Bax tanıştırdı; Holst ona “küçük kusurum” derdi."
+      de: "Der Schriftsteller Clifford Bax brachte Holst 1913 in den Ferien in Spanien zur Astrologie; Holst nannte sie sein „Lieblingslaster“."
+    links: [holst-the-planets]
+    source: "app: content/en/pieces/holst-the-planets.md"
+  - id: holst-the-planets-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Pluto had not yet been discovered when Holst wrote The Planets. Which other planet did he leave out?"
+      tr: "Holst Gezegenler’i yazdığında Plüton henüz keşfedilmemişti. Başka hangi gezegeni dışarıda bıraktı?"
+      de: "Als Holst Die Planeten schrieb, war Pluto noch nicht entdeckt. Welchen anderen Planeten ließ er weg?"
+    options:
+      - { en: "Earth", tr: "Dünya", de: "Die Erde" }
+      - { en: "Saturn", tr: "Satürn", de: "Saturn" }
+      - { en: "Mercury", tr: "Merkür", de: "Merkur" }
+      - { en: "Neptune", tr: "Neptün", de: "Neptun" }
+    answer: 0
+    fact:
+      en: "Holst called the seven movements “a series of mood pictures”, not portraits of the planets themselves."
+      tr: "Holst yedi bölümü gezegenlerin portresi olarak değil, “bir dizi ruh hali tablosu” olarak tanımladı."
+      de: "Holst nannte die sieben Sätze „eine Reihe von Stimmungsbildern“, keine Porträts der Planeten selbst."
+    links: [holst-the-planets]
+    source: "app: content/en/pieces/holst-the-planets.md"
+  - id: holst-the-planets-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "“Mars, the Bringer of War” is a march you cannot march to. How many beats are there in each bar?"
+      tr: "“Mars, Savaş Getiren” yürünemeyen bir marştır. Her ölçüde kaç vuruş var?"
+      de: "„Mars, der Kriegsbringer“ ist ein Marsch, zu dem man nicht marschieren kann. Wie viele Schläge hat jeder Takt?"
+    options:
+      - { en: "Five", tr: "Beş", de: "Fünf" }
+      - { en: "Four", tr: "Dört", de: "Vier" }
+      - { en: "Three", tr: "Üç", de: "Drei" }
+      - { en: "Seven", tr: "Yedi", de: "Sieben" }
+    answer: 0
+    fact:
+      en: "Holst wrote Mars in mid-1914, before the First World War broke out, though it has been heard as a picture of mechanised war ever since."
+      tr: "Holst Mars’ı 1914’ün ortasında, Birinci Dünya Savaşı patlamadan önce yazdı; yine de o günden beri makineleşmiş savaşın resmi gibi dinlenir."
+      de: "Holst schrieb Mars Mitte 1914, vor Ausbruch des Ersten Weltkriegs; dennoch hört man darin seither ein Bild des mechanisierten Krieges."
+    links: [holst-the-planets]
+    source: "app: content/en/pieces/holst-the-planets.md; content/research/holst-the-planets.md"
+  - id: holst-the-planets-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In 1921 Holst turned the broad central tune of “Jupiter” into a hymn. To which words is it sung?"
+      tr: "Holst 1921’de “Jüpiter”in ortasındaki geniş ezgiyi bir ilahiye dönüştürdü. Hangi sözlerle söylenir?"
+      de: "1921 machte Holst aus der breiten Melodie in der Mitte des „Jupiter“ ein Kirchenlied. Zu welchen Worten wird es gesungen?"
+    options:
+      - { en: "I vow to thee, my country", tr: "I vow to thee, my country", de: "I vow to thee, my country" }
+      - { en: "Jerusalem", tr: "Jerusalem", de: "Jerusalem" }
+      - { en: "Land of Hope and Glory", tr: "Land of Hope and Glory", de: "Land of Hope and Glory" }
+      - { en: "Abide with me", tr: "Abide with me", de: "Abide with me" }
+    answer: 0
+    fact:
+      en: "As a hymn tune it is called “Thaxted”. In Jupiter itself, the tune’s last cadence never comes: the dance sweeps it away."
+      tr: "İlahi ezgisi olarak adı “Thaxted”. Jüpiter’in kendisinde ise ezginin son kadansı hiç gelmez; dans onu süpürüp götürür."
+      de: "Als Kirchenliedmelodie heißt sie „Thaxted“. Im Jupiter selbst kommt ihre letzte Schlusswendung nie: Der Tanz fegt sie fort."
+    links: [holst-the-planets]
+    source: "app: content/en/pieces/holst-the-planets.md"
+  - id: holst-the-planets-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Who conducted the first performance of The Planets, for about 250 invited guests in London’s Queen’s Hall in 1918?"
+      tr: "Gezegenler’in 1918’de Londra’daki Queen’s Hall’da, davetli 250 kadar kişi önünde yapılan ilk seslendirmesini kim yönetti?"
+      de: "Wer dirigierte 1918 die erste Aufführung der Planeten vor rund 250 geladenen Gästen in der Londoner Queen’s Hall?"
+    options:
+      - { en: "Adrian Boult", tr: "Adrian Boult", de: "Adrian Boult" }
+      - { en: "Henry Wood", tr: "Henry Wood", de: "Henry Wood" }
+      - { en: "Thomas Beecham", tr: "Thomas Beecham", de: "Thomas Beecham" }
+      - { en: "Edward Elgar", tr: "Edward Elgar", de: "Edward Elgar" }
+    answer: 0
+    fact:
+      en: "Holst’s friend Balfour Gardiner paid for that private performance; the first complete public one followed in November 1920."
+      tr: "Bu özel konserin masrafını Holst’un dostu Balfour Gardiner karşıladı; halka açık ilk tam seslendirme Kasım 1920’de geldi."
+      de: "Holsts Freund Balfour Gardiner bezahlte diese private Aufführung; die erste vollständige öffentliche folgte im November 1920."
+    links: [holst-the-planets]
+    source: "app: content/en/pieces/holst-the-planets.md; content/research/holst-the-planets.md"

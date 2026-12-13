@@ -1,0 +1,100 @@
+piece: mozart-sinfonia-concertante-k364
+questions:
+  - id: mozart-sinfonia-concertante-k364-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Mozart’s Sinfonia concertante K. 364 is a conversation between two soloists. Which two instruments?"
+      tr: "Mozart’ın K. 364 Sinfonia concertante’si iki solist arasında bir sohbet. Hangi iki çalgı?"
+      de: "Mozarts Sinfonia concertante KV 364 ist ein Gespräch zwischen zwei Solisten. Welchen beiden Instrumenten?"
+    options:
+      - { en: Violin and viola, tr: Keman ve viyola, de: Violine und Viola }
+      - { en: Violin and cello, tr: Keman ve viyolonsel, de: Violine und Violoncello }
+      - { en: Flute and harp, tr: Flüt ve arp, de: Flöte und Harfe }
+      - { en: Oboe and bassoon, tr: Obua ve fagot, de: Oboe und Fagott }
+    answer: 0
+    fact:
+      en: "Neither is the star: each idea offered by one is taken up by the other, often a little lower."
+      tr: "İkisi de yıldız değil: birinin sunduğu her fikri öteki devralır, çoğu zaman biraz daha pesten."
+      de: "Keines der beiden ist der Star: Jeden Gedanken des einen greift das andere auf, oft etwas tiefer."
+    links: [mozart-sinfonia-concertante-k364]
+    source: "app: content/en/pieces/mozart-sinfonia-concertante-k364.md (hook; Threads)"
+
+  - id: mozart-sinfonia-concertante-k364-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Mozart wrote the Sinfonia concertante after a long journey in search of a better post. In which city did his mother die on that trip?"
+      tr: "Mozart Sinfonia concertante’yi, daha iyi bir iş için çıktığı uzun bir yolculuğun ardından yazdı. Annesi bu yolculukta hangi şehirde öldü?"
+      de: "Mozart schrieb die Sinfonia concertante nach einer langen Reise auf Stellensuche. In welcher Stadt starb seine Mutter auf dieser Reise?"
+    options:
+      - { en: Paris, tr: Paris, de: Paris }
+      - { en: Mannheim, tr: Mannheim, de: Mannheim }
+      - { en: Munich, tr: Münih, de: München }
+      - { en: London, tr: Londra, de: London }
+    answer: 0
+    fact:
+      en: "In Paris the sinfonia concertante, a piece for several soloists and orchestra, was then highly fashionable."
+      tr: "Birkaç solist ve orkestra için yazılan sinfonia concertante, o sıralar Paris’te çok modaydı."
+      de: "In Paris war die Sinfonia concertante, ein Stück für mehrere Solisten und Orchester, damals große Mode."
+    links: [mozart-sinfonia-concertante-k364]
+    source: "app: content/en/pieces/mozart-sinfonia-concertante-k364.md (The big picture)"
+
+  - id: mozart-sinfonia-concertante-k364-q3
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? In K. 364 Mozart asked for the viola to be tuned a semitone higher than normal."
+      tr: "Efsane mi, gerçek mi? Mozart K. 364’te viyolanın normalden yarım ses tize akort edilmesini istedi."
+      de: "Mythos oder Wahrheit? In KV 364 verlangte Mozart, die Viola einen Halbton höher als üblich zu stimmen."
+    answer: fact
+    verdict:
+      en: "Fact. Its part is written in D major, a semitone lower than everyone else’s, so it sounds in E-flat."
+      tr: "Gerçek. Partisi herkesinkinden yarım ses pes, Re majörde yazılmıştır; böylece Mi bemol majörde duyulur."
+      de: "Wahrheit. Ihre Stimme ist in D-Dur notiert, einen Halbton tiefer als alle anderen, und klingt so in Es-Dur."
+    fact:
+      en: "This retuning is called scordatura; the tighter strings make the viola brighter, so it carries over the orchestra."
+      tr: "Bu akort değişikliğine skordatura denir; daha gergin teller viyolanın sesini parlatır ve orkestranın üzerinden duyulmasını sağlar."
+      de: "Diese Umstimmung heißt Scordatura; die strafferen Saiten machen die Viola heller, sodass sie sich gegen das Orchester durchsetzt."
+    links: [mozart-sinfonia-concertante-k364]
+    source: "app: content/en/pieces/mozart-sinfonia-concertante-k364.md (The big picture; Threads)"
+
+  - id: mozart-sinfonia-concertante-k364-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The first movement’s long orchestral build-up recalls a famous orchestra Mozart heard on his journey. Which city’s?"
+      tr: "Birinci bölümdeki uzun orkestra yükselişi, Mozart’ın yolculuğunda dinlediği ünlü bir orkestrayı hatırlatır. Hangi şehrin?"
+      de: "Die lange Orchestersteigerung im ersten Satz erinnert an ein berühmtes Orchester, das Mozart auf seiner Reise hörte. Aus welcher Stadt?"
+    options:
+      - { en: Mannheim, tr: Mannheim, de: Mannheim }
+      - { en: Berlin, tr: Berlin, de: Berlin }
+      - { en: Dresden, tr: Dresden, de: Dresden }
+      - { en: Venice, tr: Venedik, de: Venedig }
+    answer: 0
+    fact:
+      en: "When the soloists finally enter, they start no new tune: a single high note seems to grow out of the orchestra."
+      tr: "Solistler sonunda girdiğinde yeni bir ezgiye başlamaz: tiz, tek bir nota orkestranın içinden büyüyüp çıkıyor gibidir."
+      de: "Als die Solisten endlich einsetzen, beginnen sie keine neue Melodie: Ein einziger hoher Ton scheint aus dem Orchester zu wachsen."
+    links: [mozart-sinfonia-concertante-k364]
+    source: "app: content/en/pieces/mozart-sinfonia-concertante-k364.md (Threads; I, Things to notice)"
+
+  - id: mozart-sinfonia-concertante-k364-q5
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the Mozart family portrait painted in Salzburg in 1780–81, whose portrait hangs on the wall behind them?"
+      tr: "1780–81’de Salzburg’da yapılan Mozart ailesi portresinde, arkalarındaki duvarda kimin portresi asılı?"
+      de: "Wessen Bildnis hängt auf dem Mozart-Familienbild, das 1780–81 in Salzburg entstand, hinter der Familie an der Wand?"
+    options:
+      - { en: Mozart’s mother, tr: Mozart’ın annesinin, de: Das von Mozarts Mutter }
+      - { en: The Archbishop of Salzburg, tr: Salzburg Başpiskoposunun, de: Das des Salzburger Erzbischofs }
+      - { en: Empress Maria Theresa, tr: İmparatoriçe Maria Theresia’nın, de: Das von Kaiserin Maria Theresia }
+      - { en: Joseph Haydn, tr: Joseph Haydn’ın, de: Das von Joseph Haydn }
+    answer: 0
+    fact:
+      en: "She had died in Paris during the journey; in the painting Leopold holds his violin, and Wolfgang and Nannerl sit at the keyboard."
+      tr: "Annesi yolculuk sırasında Paris’te ölmüştü; tabloda Leopold kemanını tutuyor, Wolfgang ile Nannerl klavyenin başında."
+      de: "Sie war auf der Reise in Paris gestorben; auf dem Bild hält Leopold seine Geige, Wolfgang und Nannerl sitzen am Tasteninstrument."
+    links: [mozart-sinfonia-concertante-k364]
+    source: "app: content/en/pieces/mozart-sinfonia-concertante-k364.md (painting, pairing_note); content/research/mozart-sinfonia-concertante-k364.md §4"

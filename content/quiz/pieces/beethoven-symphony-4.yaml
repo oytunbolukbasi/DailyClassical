@@ -1,0 +1,102 @@
+piece: beethoven-symphony-4
+questions:
+  - id: beethoven-symphony-4-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Schumann is said to have called Beethoven’s Fourth “a slender Greek maiden between two…” what?"
+      tr: "Schumann’ın Beethoven’ın Dördüncü’sü için “iki … arasında ince bir Yunan kızı” dediği anlatılır. İki ne?"
+      de: "Schumann soll Beethovens Vierte „eine griechisch schlanke Maid zwischen zwei …“ genannt haben. Zwischen zwei was?"
+    options:
+      - { en: Norse giants, tr: İskandinav dev, de: Nordlandriesen }
+      - { en: Roman soldiers, tr: Romalı asker, de: römischen Soldaten }
+      - { en: Old kings, tr: Yaşlı kral, de: alten Königen }
+      - { en: Stormy seas, tr: Fırtınalı deniz, de: stürmischen Meeren }
+    answer: 0
+    fact:
+      en: "Berlioz wrote that its slow movement seemed the work of the Archangel Michael rather than of a human being."
+      tr: "Berlioz, yavaş bölümün bir insanın değil, Başmelek Mikail’in eseri gibi göründüğünü yazdı."
+      de: "Berlioz schrieb, der langsame Satz scheine eher das Werk des Erzengels Michael zu sein als das eines Menschen."
+    links: [beethoven-symphony-4]
+    source: "app: content/en/pieces/beethoven-symphony-4.md (The big picture); content/research/beethoven-symphony-4.md"
+
+  - id: beethoven-symphony-4-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Near the start of the recapitulation in the finale, one wind player races through the fast theme alone. Which instrument?"
+      tr: "Finalde yeniden serimin başında tek bir üflemeli çalgı hızlı temanın içinden tek başına koşar. Hangi çalgı?"
+      de: "Zu Beginn der Reprise im Finale jagt ein einzelner Bläser allein durch das schnelle Thema. Welches Instrument?"
+    options:
+      - { en: Bassoon, tr: Fagot, de: Fagott }
+      - { en: Clarinet, tr: Klarnet, de: Klarinette }
+      - { en: Flute, tr: Flüt, de: Flöte }
+      - { en: Oboe, tr: Obua, de: Oboe }
+    answer: 0
+    fact:
+      en: "Beethoven called the finale’s mood “aufgeknöpft”: unbuttoned."
+      tr: "Beethoven finalin bu ruh hâline “aufgeknöpft”, yani “düğmeleri çözülmüş” derdi."
+      de: "Beethoven nannte die Stimmung dieses Finales „aufgeknöpft“."
+    links: [beethoven-symphony-4]
+    source: "app: content/en/pieces/beethoven-symphony-4.md (IV)"
+
+  - id: beethoven-symphony-4-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Beethoven had already begun another symphony in 1806, but set it aside to write the Fourth. Which one?"
+      tr: "Beethoven 1806’da başka bir senfoniye çoktan başlamıştı, ama Dördüncü’yü yazmak için onu bir kenara koydu. Hangisi?"
+      de: "Beethoven hatte 1806 schon eine andere Sinfonie begonnen, legte sie aber für die Vierte beiseite. Welche?"
+    options:
+      - { en: The Fifth, tr: Beşinci, de: Die Fünfte }
+      - { en: The Third, tr: Üçüncü, de: Die Dritte }
+      - { en: The Seventh, tr: Yedinci, de: Die Siebte }
+      - { en: The Ninth, tr: Dokuzuncu, de: Die Neunte }
+    answer: 0
+    fact:
+      en: "The Fourth was first played privately in March 1807 at Prince Lobkowitz’s palace in Vienna, and in public in April 1808."
+      tr: "Dördüncü ilk kez Mart 1807’de Prens Lobkowitz’in Viyana’daki sarayında özel olarak, Nisan 1808’de de halk önünde çalındı."
+      de: "Die Vierte erklang zuerst im März 1807 privat im Wiener Palais des Fürsten Lobkowitz, öffentlich im April 1808."
+    links: [beethoven-symphony-4, beethoven-symphony-5]
+    source: "app: content/en/pieces/beethoven-symphony-4.md (The big picture); content/research/beethoven-symphony-4.md"
+
+  - id: beethoven-symphony-4-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "A count who kept his own orchestra paid for the Fourth, and Beethoven dedicated it to him. Who was he?"
+      tr: "Kendi orkestrası olan bir kont Dördüncü için para ödedi ve Beethoven eseri ona ithaf etti. Kimdi?"
+      de: "Ein Graf mit eigenem Orchester bezahlte die Vierte, und Beethoven widmete sie ihm. Wer war es?"
+    options:
+      - { en: Count Franz von Oppersdorff, tr: Kont Franz von Oppersdorff, de: Graf Franz von Oppersdorff }
+      - { en: Count Waldstein, tr: Kont Waldstein, de: Graf Waldstein }
+      - { en: Count Razumovsky, tr: Kont Razumovsky, de: Graf Rasumowsky }
+      - { en: Count Brunsvik, tr: Kont Brunsvik, de: Graf Brunsvik }
+    answer: 0
+    fact:
+      en: "Beethoven visited him in September 1806 with Prince Lichnowsky, and the count’s orchestra played Beethoven’s Second Symphony for him."
+      tr: "Beethoven onu Eylül 1806’da Prens Lichnowsky ile ziyaret etti; kontun orkestrası Beethoven’a onun İkinci Senfonisi’ni çaldı."
+      de: "Beethoven besuchte ihn im September 1806 mit Fürst Lichnowsky, und das Orchester des Grafen spielte ihm seine 2. Sinfonie vor."
+    links: [beethoven-symphony-4]
+    source: "app: content/en/pieces/beethoven-symphony-4.md (The big picture); content/research/beethoven-symphony-4.md"
+
+  - id: beethoven-symphony-4-q5
+    format: painting
+    difficulty: medium
+    image: beethoven-symphony-4
+    prompt:
+      en: "This painting goes with one of Beethoven’s symphonies in DailyClassical. Which one?"
+      tr: "Bu tablo DailyClassical’da Beethoven’ın senfonilerinden birine eşlik ediyor. Hangisine?"
+      de: "Dieses Gemälde gehört in DailyClassical zu einer von Beethovens Sinfonien. Zu welcher?"
+    options:
+      - { en: Symphony No. 4, tr: 4. Senfoni, de: Sinfonie Nr. 4 }
+      - { en: "Symphony No. 3, “Eroica”", tr: "3. Senfoni, “Eroica”", de: "Sinfonie Nr. 3 „Eroica“" }
+      - { en: Symphony No. 5, tr: 5. Senfoni, de: Sinfonie Nr. 5 }
+      - { en: Symphony No. 7, tr: 7. Senfoni, de: Sinfonie Nr. 7 }
+    answer: 0
+    fact:
+      en: "François Gérard painted Juliette Récamier a few years before the symphony, in a white dress in the Greek fashion of the day."
+      tr: "François Gérard, Juliette Récamier’yi senfoniden birkaç yıl önce, dönemin Yunan modası beyaz bir elbiseyle resmetti."
+      de: "François Gérard malte Juliette Récamier einige Jahre vor der Sinfonie, im weißen Kleid nach der griechischen Mode der Zeit."
+    links: [beethoven-symphony-4]
+    source: "app: content/en/pieces/beethoven-symphony-4.md (painting, pairing_note); content/paintings.yaml; content/research/beethoven-symphony-4.md"

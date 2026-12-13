@@ -1,0 +1,102 @@
+piece: bach-orchestral-suite-3
+questions:
+  - id: bach-orchestral-suite-3-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Orchestral Suite No. 3 is festive, with trumpets and drums. Who plays the famous Air at its centre?"
+      tr: "3. Orkestra Süiti trompetleri ve timpanisiyle şenlikli bir eser. Ortasındaki ünlü Air’i kimler çalıyor?"
+      de: "Die Orchestersuite Nr. 3 ist festlich, mit Trompeten und Pauken. Wer spielt die berühmte Air in ihrer Mitte?"
+    options:
+      - { en: "The strings alone", tr: "Yalnızca yaylılar", de: "Nur die Streicher" }
+      - { en: "Solo flute and strings", tr: "Solo flüt ve yaylılar", de: "Soloflöte und Streicher" }
+      - { en: "Oboes and bassoon", tr: "Obualar ve fagot", de: "Oboen und Fagott" }
+      - { en: "The full orchestra", tr: "Bütün orkestra", de: "Das ganze Orchester" }
+    answer: 0
+    fact:
+      en: "Over a bass that walks in even steps, the first violins hold a long, high note and then unwind the melody."
+      tr: "Eşit adımlarla yürüyen bir basın üzerinde birinci kemanlar uzun, tiz bir nota tutuyor, sonra ezgiyi açıyor."
+      de: "Über einem Bass in gleichmäßigen Schritten halten die ersten Violinen einen langen hohen Ton und entfalten dann die Melodie."
+    links: [bach-orchestral-suite-3]
+    source: "app: content/en/pieces/bach-orchestral-suite-3.md (The big picture; II. Air)"
+
+  - id: bach-orchestral-suite-3-q2
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In 1871 a violinist arranged the Air so its melody could be played entirely on the violin’s lowest string. Who?"
+      tr: "1871’de bir kemancı Air’i, ezgisi tamamen kemanın en pes telinde çalınabilecek biçimde düzenledi. Kim?"
+      de: "1871 bearbeitete ein Geiger die Air so, dass die Melodie ganz auf der tiefsten Saite der Violine gespielt werden kann. Wer?"
+    options:
+      - { en: "August Wilhelmj", tr: "August Wilhelmj", de: "August Wilhelmj" }
+      - { en: "Joseph Joachim", tr: "Joseph Joachim", de: "Joseph Joachim" }
+      - { en: "Fritz Kreisler", tr: "Fritz Kreisler", de: "Fritz Kreisler" }
+      - { en: "Ferdinand David", tr: "Ferdinand David", de: "Ferdinand David" }
+    answer: 0
+    fact:
+      en: "He moved it to C major, and his version became famous as the “Air on the G String”."
+      tr: "Eseri Do majöre aktardı; bu versiyon “Sol Teli Üzerine Air” adıyla ünlendi."
+      de: "Er setzte sie nach C-Dur, und seine Fassung wurde als „Air auf der G-Saite“ berühmt."
+    links: [bach-orchestral-suite-3]
+    source: "app: content/en/pieces/bach-orchestral-suite-3.md (The big picture)"
+
+  - id: bach-orchestral-suite-3-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Which 1967 pop song used a bar or two of Bach’s Air as its starting point?"
+      tr: "1967 tarihli hangi pop şarkısı, Bach’ın Air’inden bir iki ölçüyü çıkış noktası olarak kullandı?"
+      de: "Welcher Popsong von 1967 nahm ein, zwei Takte aus Bachs Air als Ausgangspunkt?"
+    options:
+      - { en: "A Whiter Shade of Pale", tr: "A Whiter Shade of Pale", de: "A Whiter Shade of Pale" }
+      - { en: "Nights in White Satin", tr: "Nights in White Satin", de: "Nights in White Satin" }
+      - { en: "Penny Lane", tr: "Penny Lane", de: "Penny Lane" }
+      - { en: "Ruby Tuesday", tr: "Ruby Tuesday", de: "Ruby Tuesday" }
+    answer: 0
+    fact:
+      en: "The Air itself is short: two halves, six bars and twelve bars long, each played twice."
+      tr: "Air’in kendisi kısa: altı ve on iki ölçülük iki yarı, her biri iki kez çalınıyor."
+      de: "Die Air selbst ist kurz: zwei Hälften von sechs und zwölf Takten, jede wird zweimal gespielt."
+    links: [bach-orchestral-suite-3]
+    source: "app: content/en/pieces/bach-orchestral-suite-3.md (Threads; II. Air)"
+
+  - id: bach-orchestral-suite-3-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "How many trumpets does Bach write for in Orchestral Suite No. 3?"
+      tr: "Bach, 3. Orkestra Süiti’nde kaç trompet kullanıyor?"
+      de: "Für wie viele Trompeten schreibt Bach in der Orchestersuite Nr. 3?"
+    options:
+      - { en: "Three", tr: "Üç", de: "Drei" }
+      - { en: "One", tr: "Bir", de: "Eine" }
+      - { en: "Two", tr: "İki", de: "Zwei" }
+      - { en: "Four", tr: "Dört", de: "Vier" }
+    answer: 0
+    fact:
+      en: "With timpani, two oboes and strings; in 1729 Bach had taken over the Collegium Musicum, where a suite like this may well have been heard."
+      tr: "Yanlarında timpani, iki obua ve yaylılar var; Bach 1729’da Collegium Musicum’u devralmıştı ve böyle bir süit büyük olasılıkla orada çalındı."
+      de: "Dazu Pauken, zwei Oboen und Streicher; 1729 hatte Bach das Collegium musicum übernommen, wo eine solche Suite gut erklungen sein kann."
+    links: [bach-orchestral-suite-3]
+    source: "app: content/en/pieces/bach-orchestral-suite-3.md (The big picture)"
+
+  - id: bach-orchestral-suite-3-q5
+    format: painting
+    difficulty: friendly
+    image: bach-orchestral-suite-3
+    prompt:
+      en: "The star dancer of the Paris Opéra around 1730. This painting goes with a Bach suite that has trumpets and drums. Which?"
+      tr: "1730 dolaylarında Paris Operası’nın yıldız dansçısı. Bu tablo, Bach’ın trompetli ve timpanili bir süitine eşlik ediyor. Hangisi?"
+      de: "Die Startänzerin der Pariser Oper um 1730. Das Bild gehört zu einer Suite Bachs mit Trompeten und Pauken. Zu welcher?"
+    options:
+      - { piece: bach-orchestral-suite-3, en: "Bach: Orchestral Suite No. 3", tr: "Bach: 3. Orkestra Süiti", de: "Bach: Orchestersuite Nr. 3" }
+      - { piece: bach-orchestral-suite-2, en: "Bach: Orchestral Suite No. 2", tr: "Bach: 2. Orkestra Süiti", de: "Bach: Orchestersuite Nr. 2" }
+      - { piece: bach-cello-suite-1, en: "Bach: Cello Suite No. 1", tr: "Bach: 1. Çello Süiti", de: "Bach: Cellosuite Nr. 1" }
+      - { piece: bach-keyboard-partita-6, en: "Bach: Partita No. 6", tr: "Bach: 6. Partita", de: "Bach: Partita Nr. 6" }
+    answer: 0
+    fact:
+      en: "Nicolas Lancret painted La Camargo dancing; Bach’s gavottes, bourrée and gigue imitate that French style of dancing."
+      tr: "Nicolas Lancret, La Camargo’yu dans ederken resmetti; Bach’ın gavotları, burresi ve gigue’i o Fransız dans üslubunu taklit ediyor."
+      de: "Nicolas Lancret malte La Camargo beim Tanz; Bachs Gavotten, Bourrée und Gigue ahmen diesen französischen Tanzstil nach."
+    links: [bach-orchestral-suite-3]
+    source: "app: content/en/pieces/bach-orchestral-suite-3.md (painting, pairing_note)"

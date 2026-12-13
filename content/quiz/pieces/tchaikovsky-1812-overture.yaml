@@ -1,0 +1,100 @@
+piece: tchaikovsky-1812-overture
+questions:
+  - id: tchaikovsky-1812-overture-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the 1812 Overture, Tchaikovsky tells the story with borrowed tunes. Which one stands for Napoleon’s army?"
+      tr: "Çaykovski 1812 Uvertürü’nde öyküyü ödünç ezgilerle anlatır. Napoléon’un ordusunu hangisi temsil eder?"
+      de: "In der Ouvertüre 1812 erzählt Tschaikowsky die Geschichte mit entlehnten Melodien. Welche steht für Napoleons Armee?"
+    options:
+      - { en: "The Marseillaise", tr: "Marseillaise", de: "Die Marseillaise" }
+      - { en: "“God Save the Tsar”", tr: "“Tanrı Çar’ı Korusun”", de: "„Gott schütze den Zaren“" }
+      - { en: "“By the Gates”", tr: "“Kapının Önünde”", de: "„Am Tor“" }
+      - { en: "“O Lord, save thy people”", tr: "“Tanrım, halkını kurtar”", de: "„Herr, rette dein Volk“" }
+    answer: 0
+    fact:
+      en: "The choice is not quite historical: by 1812 Napoleon had dropped the Marseillaise as France’s anthem."
+      tr: "Seçim tarihe tam uymaz: 1812’ye gelindiğinde Napoléon Marseillaise’i Fransa’nın marşı olmaktan çıkarmıştı."
+      de: "Historisch passt das nicht ganz: 1812 hatte Napoleon die Marseillaise als Hymne Frankreichs längst abgeschafft."
+    links: [tchaikovsky-1812-overture]
+    source: "app: content/en/pieces/tchaikovsky-1812-overture.md (The big picture); content/research/tchaikovsky-1812-overture.md (facts table)"
+
+  - id: tchaikovsky-1812-overture-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The 1812 Overture opens very quietly with an Orthodox hymn. Who plays it?"
+      tr: "1812 Uvertürü bir Ortodoks ilahisiyle çok sessiz başlar. Onu kimler çalar?"
+      de: "Die Ouvertüre 1812 beginnt ganz leise mit einem orthodoxen Hymnus. Wer spielt ihn?"
+    options:
+      - { en: "Four cellos and two violas", tr: "Dört çello ve iki viyola", de: "Vier Celli und zwei Bratschen" }
+      - { en: "The full brass section", tr: "Bütün bakır üflemeliler", de: "Das volle Blech" }
+      - { en: "A church organ", tr: "Bir kilise orgu", de: "Eine Kirchenorgel" }
+      - { en: "Bells and timpani", tr: "Çanlar ve timpani", de: "Glocken und Pauken" }
+    answer: 0
+    fact:
+      en: "The same hymn returns at the end with the full orchestra and bells, framing the battle as a prayer and its answer."
+      tr: "Aynı ilahi sonda bütün orkestra ve çanlarla geri gelir; savaşı bir dua ve onun cevabı gibi çerçeveler."
+      de: "Derselbe Hymnus kehrt am Ende mit vollem Orchester und Glocken wieder und rahmt die Schlacht als Gebet und Antwort."
+    links: [tchaikovsky-1812-overture]
+    source: "app: content/en/pieces/tchaikovsky-1812-overture.md (Main ideas; Things to notice; Threads)"
+
+  - id: tchaikovsky-1812-overture-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Tchaikovsky wrote the 1812 Overture with great enthusiasm and expected it to be one of his best works."
+      tr: "Efsane mi, gerçek mi? Çaykovski 1812 Uvertürü’nü büyük bir hevesle yazdı ve en iyi eserlerinden biri olmasını bekledi."
+      de: "Mythos oder Wahrheit? Tschaikowsky schrieb die Ouvertüre 1812 mit Begeisterung und hielt sie für eines seiner besten Werke."
+    answer: myth
+    verdict:
+      en: "Myth. He called it “very loud and noisy”, written without warm feelings, and expected little of it."
+      tr: "Efsane. Eserin “çok gürültülü” olacağını, sıcak duygular olmadan yazıldığını söyledi ve ondan pek bir şey beklemedi."
+      de: "Mythos. Er nannte sie „sehr laut und lärmend“, ohne warme Gefühle geschrieben, und erwartete wenig davon."
+    fact:
+      en: "It was a success from its 1882 premiere, and Tchaikovsky went on to conduct it more often than any other work of his."
+      tr: "1882’deki ilk seslendirilişinden itibaren beğenildi ve Çaykovski onu kendi eserlerinden herhangi birinden daha sık yönetti."
+      de: "Seit der Uraufführung 1882 war sie ein Erfolg, und Tschaikowsky dirigierte sie öfter als jedes andere seiner Werke."
+    links: [tchaikovsky-1812-overture]
+    source: "app: content/en/pieces/tchaikovsky-1812-overture.md (The big picture); content/research/tchaikovsky-1812-overture.md (letter to von Meck; Performances)"
+
+  - id: tchaikovsky-1812-overture-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Tchaikovsky’s score asks for “cannon”. According to his own note, what instrument did he mean?"
+      tr: "Çaykovski’nin partisyonu “top” ister. Kendi notuna göre hangi çalgıyı kastediyordu?"
+      de: "Tschaikowskys Partitur verlangt eine „Kanone“. Welches Instrument meinte er laut seiner eigenen Anmerkung?"
+    options:
+      - { en: "A large theatre drum", tr: "Büyük bir tiyatro davulu", de: "Eine große Theatertrommel" }
+      - { en: "A real field cannon", tr: "Gerçek bir sahra topu", de: "Eine echte Feldkanone" }
+      - { en: "A thunder sheet", tr: "Gök gürültüsü levhası", de: "Ein Donnerblech" }
+      - { en: "A pistol fired offstage", tr: "Sahne arkasında tabanca", de: "Eine Pistole hinter der Bühne" }
+    answer: 0
+    fact:
+      en: "Real cannons came later as a tradition; Telarc’s 1979 recording used cannon shots from the Fifth Virginia Regiment."
+      tr: "Gerçek toplar sonradan gelen bir gelenek; Telarc’ın 1979 kaydında Fifth Virginia Regiment’in top atışları kullanıldı."
+      de: "Echte Kanonen sind eine spätere Tradition; Telarcs Aufnahme von 1979 verwendete Schüsse des Fifth Virginia Regiment."
+    links: [tchaikovsky-1812-overture]
+    source: "app: content/en/pieces/tchaikovsky-1812-overture.md (The big picture; In this recording); content/research/tchaikovsky-1812-overture.md (Instrumentation)"
+
+  - id: tchaikovsky-1812-overture-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "The overture ends with the anthem “God Save the Tsar”, which did not yet exist in 1812. In which year was it written?"
+      tr: "Uvertür, 1812’de henüz var olmayan “Tanrı Çar’ı Korusun” marşıyla biter. Bu marş hangi yıl yazıldı?"
+      de: "Die Ouvertüre endet mit der Hymne „Gott schütze den Zaren“, die es 1812 noch nicht gab. In welchem Jahr entstand sie?"
+    options:
+      - { en: "1833", tr: "1833", de: "1833" }
+      - { en: "1815", tr: "1815", de: "1815" }
+      - { en: "1855", tr: "1855", de: "1855" }
+      - { en: "1880", tr: "1880", de: "1880" }
+    answer: 0
+    fact:
+      en: "The premiere was delayed a year after Tsar Alexander II was assassinated in March 1881; it finally took place in Moscow in August 1882."
+      tr: "Çar II. Aleksandr’ın Mart 1881’de öldürülmesi ilk seslendirilişi bir yıl geciktirdi; eser sonunda Ağustos 1882’de Moskova’da çalındı."
+      de: "Nach der Ermordung Zar Alexanders II. im März 1881 verzögerte sich die Uraufführung um ein Jahr; sie fand im August 1882 in Moskau statt."
+    links: [tchaikovsky-1812-overture]
+    source: "app: content/en/pieces/tchaikovsky-1812-overture.md (The big picture); content/research/tchaikovsky-1812-overture.md (Anachronism)"

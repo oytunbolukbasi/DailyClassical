@@ -1,0 +1,96 @@
+piece: handel-dixit-dominus
+questions:
+  - id: handel-dixit-dominus-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Handel, aged 22, dated the finished score of his Dixit Dominus in April 1707. In which city?"
+      tr: "22 yaşındaki Händel, Dixit Dominus’un bitmiş partisyonuna Nisan 1707 tarihini attı. Hangi şehirde?"
+      de: "Der 22-jährige Händel datierte die fertige Partitur seines Dixit Dominus auf April 1707. In welcher Stadt?"
+    options:
+      - { en: "Rome", tr: "Roma", de: "Rom" }
+      - { en: "London", tr: "Londra", de: "London" }
+      - { en: "Hamburg", tr: "Hamburg", de: "Hamburg" }
+      - { en: "Halle", tr: "Halle", de: "Halle" }
+    answer: 0
+    fact:
+      en: "He probably began it in Venice, on Venetian paper. It is the earliest of Handel’s manuscripts to survive."
+      tr: "Esere büyük olasılıkla Venedik’te, Venedik kâğıdına yazarak başladı. Händel’in günümüze ulaşan en eski el yazması bu."
+      de: "Begonnen hat er es wahrscheinlich in Venedig, auf venezianischem Papier. Es ist Händels früheste erhaltene Handschrift."
+    links: [handel-dixit-dominus]
+    source: "app: content/en/pieces/handel-dixit-dominus.md; content/research/handel-dixit-dominus.md"
+  - id: handel-dixit-dominus-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "When the young Handel reached Rome, the Pope had banned one kind of music. Which?"
+      tr: "Genç Händel Roma’ya vardığında Papa bir müzik türünü yasaklamıştı. Hangisi?"
+      de: "Als der junge Händel nach Rom kam, hatte der Papst eine Art von Musik verboten. Welche?"
+    options:
+      - { en: "Opera", tr: "Opera", de: "Die Oper" }
+      - { en: "Oratorio", tr: "Oratoryo", de: "Das Oratorium" }
+      - { en: "Organ music", tr: "Org müziği", de: "Die Orgelmusik" }
+      - { en: "The violin concerto", tr: "Keman konçertosu", de: "Das Violinkonzert" }
+    answer: 0
+    fact:
+      en: "So music lived in the palaces and churches of wealthy cardinals and princes, and Handel soon had powerful patrons among them."
+      tr: "Bu yüzden müzik varlıklı kardinallerin ve prenslerin saraylarında ve kiliselerinde yaşıyordu; Händel kısa sürede aralarında güçlü hamiler buldu."
+      de: "Die Musik lebte deshalb in den Palästen und Kirchen reicher Kardinäle und Fürsten, und Händel fand unter ihnen bald mächtige Gönner."
+    links: [handel-dixit-dominus]
+    source: "app: content/en/pieces/handel-dixit-dominus.md"
+  - id: handel-dixit-dominus-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the closing Gloria Patri, the old chant from the first movement returns. At which words?"
+      tr: "Kapanıştaki Gloria Patri’de birinci bölümün eski ilahisi geri döner. Hangi sözlerde?"
+      de: "Im abschließenden Gloria Patri kehrt der alte Psalmton aus dem ersten Satz zurück. Bei welchen Worten?"
+    options:
+      - { en: "“As it was in the beginning”", tr: "“Başlangıçta olduğu gibi”", de: "„Wie es war im Anfang“" }
+      - { en: "“Glory be to the Father”", tr: "“Baba’ya yücelik olsun”", de: "„Ehre sei dem Vater“" }
+      - { en: "“World without end”", tr: "“Çağlar boyu”", de: "„Von Ewigkeit zu Ewigkeit“" }
+      - { en: "“Amen”", tr: "“Amin”", de: "„Amen“" }
+    answer: 0
+    fact:
+      en: "Handel takes the words literally and brings back the music of his own beginning; the work then ends with a fugue on “Amen”."
+      tr: "Händel sözleri harfiyen alır ve kendi başlangıcının müziğini geri getirir; eser ardından “Amin” üzerine bir fügle biter."
+      de: "Händel nimmt die Worte wörtlich und bringt die Musik seines eigenen Anfangs zurück; danach endet das Werk mit einer Fuge über „Amen“."
+    links: [handel-dixit-dominus]
+    source: "app: content/en/pieces/handel-dixit-dominus.md"
+  - id: handel-dixit-dominus-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "“The Lord said unto my Lord”: which psalm does Handel’s Dixit Dominus set?"
+      tr: "“Rab, Rabbime dedi ki”: Händel’in Dixit Dominus’u hangi mezmuru besteler?"
+      de: "„Der Herr sprach zu meinem Herrn“: Welchen Psalm vertont Händels Dixit Dominus?"
+    options:
+      - { en: "Psalm 110", tr: "110. Mezmur", de: "Psalm 110" }
+      - { en: "Psalm 23", tr: "23. Mezmur", de: "Psalm 23" }
+      - { en: "Psalm 51", tr: "51. Mezmur", de: "Psalm 51" }
+      - { en: "Psalm 150", tr: "150. Mezmur", de: "Psalm 150" }
+    answer: 0
+    fact:
+      en: "It is Psalm 109 in the Latin Bible, and one of the psalms sung at Vespers, the evening service."
+      tr: "Latince İncil’de 109. Mezmur’dur ve akşam ayini Vesper’de söylenen mezmurlardan biridir."
+      de: "In der lateinischen Bibel ist es Psalm 109, einer der Psalmen der Vesper, des Abendgottesdienstes."
+    links: [handel-dixit-dominus]
+    source: "app: content/en/pieces/handel-dixit-dominus.md"
+  - id: handel-dixit-dominus-q5
+    format: myth
+    difficulty: hard
+    prompt:
+      en: "Myth or fact? We know that Handel’s Dixit Dominus was first sung in Rome on 16 July 1707."
+      tr: "Efsane mi, gerçek mi? Händel’in Dixit Dominus’unun ilk kez 16 Temmuz 1707’de Roma’da söylendiğini biliyoruz."
+      de: "Mythos oder Wahrheit? Wir wissen, dass Händels Dixit Dominus am 16. Juli 1707 in Rom zum ersten Mal gesungen wurde."
+    answer: myth
+    verdict:
+      en: "Myth. Nobody knows where or when it was first sung; no document settles it."
+      tr: "Efsane. İlk kez nerede ve ne zaman söylendiğini kimse bilmiyor; meseleyi çözen bir belge yok."
+      de: "Mythos. Wo und wann es zuerst erklang, weiß niemand; kein Dokument entscheidet die Frage."
+    fact:
+      en: "Scholars suggest Easter or early May 1707, or the Carmelite feast in mid-July of 1707 or 1708."
+      tr: "Araştırmacılar Paskalya’yı ya da Mayıs 1707’nin ilk günlerini, ya da 1707 veya 1708’de temmuz ortasındaki Karmelit bayramını öne sürüyor."
+      de: "Die Forschung nennt Ostern oder Anfang Mai 1707 oder das Karmelitenfest Mitte Juli 1707 oder 1708."
+    links: [handel-dixit-dominus]
+    source: "app: content/en/pieces/handel-dixit-dominus.md; content/research/handel-dixit-dominus.md (Marx, Hallische Händel-Ausgabe preface)"

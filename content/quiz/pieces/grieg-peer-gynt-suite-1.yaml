@@ -1,0 +1,96 @@
+piece: grieg-peer-gynt-suite-1
+questions:
+  - id: grieg-peer-gynt-suite-1-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Grieg wrote the Peer Gynt music for a verse play about a boastful Norwegian dreamer. Who wrote the play?"
+      tr: "Grieg, Peer Gynt müziğini övüngen, hayalperest bir Norveçli üzerine yazılmış manzum bir oyun için besteledi. Oyunun yazarı kim?"
+      de: "Grieg schrieb die Musik zu Peer Gynt für ein Versdrama über einen prahlerischen norwegischen Träumer. Wer schrieb das Stück?"
+    options:
+      - { en: "Henrik Ibsen", tr: "Henrik Ibsen", de: "Henrik Ibsen" }
+      - { en: "August Strindberg", tr: "August Strindberg", de: "August Strindberg" }
+      - { en: "Bjørnstjerne Bjørnson", tr: "Bjørnstjerne Bjørnson", de: "Bjørnstjerne Bjørnson" }
+      - { en: "Hans Christian Andersen", tr: "Hans Christian Andersen", de: "Hans Christian Andersen" }
+    answer: 0
+    fact:
+      en: "Ibsen asked Grieg for the music in 1874. Grieg found it hard going and called the subject “terribly unmanageable”."
+      tr: "Ibsen müziği 1874’te Grieg’den istedi. Grieg zorlandı ve konuya “korkunç derecede zapt edilemez” dedi."
+      de: "Ibsen bat Grieg 1874 um die Musik. Grieg tat sich schwer und nannte den Stoff „furchtbar unhandlich“."
+    links: [grieg-peer-gynt-suite-1]
+    source: "app: content/en/pieces/grieg-peer-gynt-suite-1.md"
+  - id: grieg-peer-gynt-suite-1-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "“Morning Mood” sounds like a Norwegian dawn to most listeners. Where does the sun actually rise in Ibsen’s play?"
+      tr: "“Sabah” çoğu dinleyiciye bir Norveç şafağı gibi gelir. Ibsen’in oyununda güneş aslında nerede doğar?"
+      de: "„Morgenstimmung“ klingt für die meisten nach einem norwegischen Sonnenaufgang. Wo geht die Sonne in Ibsens Stück wirklich auf?"
+    options:
+      - { en: "In the Moroccan desert", tr: "Fas çölünde", de: "In der marokkanischen Wüste" }
+      - { en: "Over a Norwegian fjord", tr: "Bir Norveç fiyordunun üstünde", de: "Über einem norwegischen Fjord" }
+      - { en: "Over the Dovre mountains", tr: "Dovre dağlarının üstünde", de: "Über dem Dovrefjell" }
+      - { en: "Over Bergen harbour", tr: "Bergen limanının üstünde", de: "Über dem Hafen von Bergen" }
+    answer: 0
+    fact:
+      en: "Peer has just been robbed and abandoned there. In the music, the loudest moment, the sun breaking through, comes early."
+      tr: "Peer orada az önce soyulmuş ve yalnız bırakılmıştır. Müzikte en gür an, güneşin bulutları yardığı yer, erkenden gelir."
+      de: "Peer wurde dort gerade ausgeraubt und zurückgelassen. In der Musik kommt der lauteste Moment, der Durchbruch der Sonne, schon früh."
+    links: [grieg-peer-gynt-suite-1]
+    source: "app: content/en/pieces/grieg-peer-gynt-suite-1.md; content/research/grieg-peer-gynt-suite-1.md"
+  - id: grieg-peer-gynt-suite-1-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Anitra’s Dance is scored for strings and just one other instrument, which adds a glint of jewellery. Which one?"
+      tr: "Anitra’nın Dansı yaylılar ve yalnızca bir çalgı daha için yazılmıştır; o çalgı dansa bir mücevher parıltısı katar. Hangisi?"
+      de: "Anitras Tanz ist für Streicher und nur ein weiteres Instrument gesetzt, das wie Schmuck aufblitzt. Welches?"
+    options:
+      - { en: "Triangle", tr: "Üçgen zil", de: "Triangel" }
+      - { en: "Harp", tr: "Arp", de: "Harfe" }
+      - { en: "Tambourine", tr: "Tef", de: "Tamburin" }
+      - { en: "Glockenspiel", tr: "Glokenşpil", de: "Glockenspiel" }
+    answer: 0
+    fact:
+      en: "In the play Anitra, a chief’s daughter, dances for Peer and soon runs off with his money and his rings."
+      tr: "Oyunda bir kabile reisinin kızı olan Anitra, Peer için dans eder; az sonra onun parasını ve yüzüklerini alıp kaçar."
+      de: "Im Stück tanzt Anitra, die Tochter eines Häuptlings, für Peer und macht sich bald mit seinem Geld und seinen Ringen davon."
+    links: [grieg-peer-gynt-suite-1]
+    source: "app: content/en/pieces/grieg-peer-gynt-suite-1.md"
+  - id: grieg-peer-gynt-suite-1-q4
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Grieg was so proud of “In the Hall of the Mountain King” that he loved hearing it played."
+      tr: "Efsane mi, gerçek mi? Grieg “Dağ Kralının Salonunda” ile öyle gurur duyardı ki çalınmasını dinlemeye bayılırdı."
+      de: "Mythos oder Wahrheit? Grieg war so stolz auf „In der Halle des Bergkönigs“, dass er das Stück liebend gern hörte."
+    answer: myth
+    verdict:
+      en: "Myth. He wrote that it reeked of “ultra-Norwegianism” and that he could not bear to hear it."
+      tr: "Efsane. Bir mektubunda parçanın “aşırı Norveççilik” koktuğunu ve dinlemeye dayanamadığını yazdı."
+      de: "Mythos. Er schrieb, das Stück rieche nach Norwegertümelei, und er könne es nicht hören."
+    fact:
+      en: "He hoped the irony would come through. The piece became one of his best-known works anyway."
+      tr: "Yine de ironinin anlaşılacağını umuyordu. Parça sonunda en tanınan eserlerinden biri oldu."
+      de: "Er hoffte, die Ironie werde spürbar. Das Stück wurde trotzdem eines seiner bekanntesten Werke."
+    links: [grieg-peer-gynt-suite-1]
+    source: "app: content/en/pieces/grieg-peer-gynt-suite-1.md; content/research/grieg-peer-gynt-suite-1.md"
+  - id: grieg-peer-gynt-suite-1-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "In “The Death of Åse”, Peer comforts his dying mother with an imaginary sleigh ride. Where does he pretend to take her?"
+      tr: "“Åse’nin Ölümü”nde Peer, ölmekte olan annesini hayali bir kızak yolculuğuyla avutur. Onu nereye götürüyormuş gibi yapar?"
+      de: "In „Åses Tod“ tröstet Peer seine sterbende Mutter mit einer erfundenen Schlittenfahrt. Wohin will er sie angeblich bringen?"
+    options:
+      - { en: "To Soria Moria castle", tr: "Soria Moria sarayına", de: "Zum Schloss Soria Moria" }
+      - { en: "To the troll king’s hall", tr: "Troll kralının salonuna", de: "In die Halle des Trollkönigs" }
+      - { en: "To a wedding feast", tr: "Bir düğün şölenine", de: "Zu einem Hochzeitsfest" }
+      - { en: "To Christiania", tr: "Christiania’ya", de: "Nach Christiania" }
+    answer: 0
+    fact:
+      en: "DailyClassical pairs the suite with Theodor Kittelsen’s Soria Moria Palace, by the painter of Norway’s trolls."
+      tr: "DailyClassical bu süiti, Norveç’in trollerini resmeden ressam Theodor Kittelsen’in “Soria Moria Sarayı” tablosuyla eşleştiriyor."
+      de: "DailyClassical zeigt zur Suite Theodor Kittelsens „Das Soria-Moria-Schloss“, gemalt vom Maler der norwegischen Trolle."
+    links: [grieg-peer-gynt-suite-1]
+    source: "app: content/en/pieces/grieg-peer-gynt-suite-1.md"

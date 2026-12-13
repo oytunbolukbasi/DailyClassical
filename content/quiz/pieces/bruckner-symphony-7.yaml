@@ -1,0 +1,100 @@
+piece: bruckner-symphony-7
+questions:
+  - id: bruckner-symphony-7-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Bruckner began the slow movement of his Seventh in January 1883, sensing that a composer he revered would soon die. Who?"
+      tr: "Bruckner 7. Senfoni’nin ağır bölümüne Ocak 1883’te, hayran olduğu bir bestecinin yakında öleceğini sezerek başladı. Kimdi?"
+      de: "Bruckner begann den langsamen Satz seiner 7. Sinfonie im Januar 1883, in der Ahnung, dass ein von ihm verehrter Komponist bald sterben werde. Wer?"
+    options:
+      - { en: "Franz Liszt", tr: "Franz Liszt", de: "Franz Liszt" }
+      - { en: "Richard Wagner", tr: "Richard Wagner", de: "Richard Wagner" }
+      - { en: "Hector Berlioz", tr: "Hector Berlioz", de: "Hector Berlioz" }
+      - { en: "Johannes Brahms", tr: "Johannes Brahms", de: "Johannes Brahms" }
+    answer: 1
+    fact:
+      en: "Wagner died in Venice on 13 February 1883, and the end of the movement became Bruckner’s funeral music for him."
+      tr: "Wagner 13 Şubat 1883’te Venedik’te öldü; bölümün sonu Bruckner’in onun için yazdığı cenaze müziğine dönüştü."
+      de: "Wagner starb am 13. Februar 1883 in Venedig, und der Schluss des Satzes wurde zu Bruckners Trauermusik für ihn."
+    links: [bruckner-symphony-7]
+    source: "app: content/en/pieces/bruckner-symphony-7.md (The big picture; II. Adagio); content/research/bruckner-symphony-7.md §4 (Wagner’s death: 13 February 1883, Venice, OK)"
+
+  - id: bruckner-symphony-7-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The Adagio of Bruckner’s Seventh brought a group of instruments, made for Wagner’s operas, into a symphony for the first time. Which?"
+      tr: "Bruckner’in 7. Senfonisi’nin Adagio’su, Wagner’in operaları için yapılmış bir çalgı grubunu ilk kez bir senfoniye taşıdı. Hangisini?"
+      de: "Das Adagio von Bruckners 7. Sinfonie brachte erstmals Instrumente in eine Sinfonie, die für Wagners Opern gebaut wurden. Welche?"
+    options:
+      - { en: "Saxophones", tr: "Saksofonlar", de: "Saxophone" }
+      - { en: "Cornets", tr: "Kornetler", de: "Kornette" }
+      - { en: "Ophicleides", tr: "Ofiklidler", de: "Ophikleiden" }
+      - { en: "Wagner tubas", tr: "Wagner tubaları", de: "Wagnertuben" }
+    answer: 3
+    fact:
+      en: "Bruckner uses four of them, and they open the Adagio together with the violas, low and dark, in a slow, grave theme."
+      tr: "Bruckner dört tane kullanır; Adagio’yu viyolalarla birlikte, pes ve karanlık, ağır ve ciddi bir temayla açarlar."
+      de: "Bruckner setzt vier davon ein; zusammen mit den Bratschen eröffnen sie das Adagio, tief und dunkel, mit einem langsamen, ernsten Thema."
+    links: [bruckner-symphony-7]
+    source: "app: content/en/pieces/bruckner-symphony-7.md (The big picture; II. Adagio); content/research/bruckner-symphony-7.md §4"
+
+  - id: bruckner-symphony-7-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The premiere of the Seventh, under Arthur Nikisch in December 1884, was the greatest success of Bruckner’s life. Where was it?"
+      tr: "7. Senfoni’nin Aralık 1884’te Arthur Nikisch yönetimindeki ilk seslendirmesi, Bruckner’in hayatındaki en büyük başarı oldu. Nerede?"
+      de: "Die Uraufführung der 7. Sinfonie unter Arthur Nikisch im Dezember 1884 wurde der größte Erfolg in Bruckners Leben. Wo fand sie statt?"
+    options:
+      - { en: "Leipzig", tr: "Leipzig", de: "Leipzig" }
+      - { en: "Vienna", tr: "Viyana", de: "Wien" }
+      - { en: "Munich", tr: "Münih", de: "München" }
+      - { en: "Berlin", tr: "Berlin", de: "Berlin" }
+    answer: 0
+    fact:
+      en: "Bruckner was 60 by then; he had written the symphony in Vienna between 1881 and 1883."
+      tr: "Bruckner o sırada 60 yaşındaydı; senfoniyi 1881 ile 1883 arasında Viyana’da yazmıştı."
+      de: "Bruckner war damals 60; geschrieben hatte er die Sinfonie zwischen 1881 und 1883 in Wien."
+    links: [bruckner-symphony-7]
+    source: "app: content/en/pieces/bruckner-symphony-7.md (The big picture); content/research/bruckner-symphony-7.md §4"
+
+  - id: bruckner-symphony-7-q4
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Bruckner said the long cello melody that opens his Seventh came to him in a dream."
+      tr: "Efsane mi, gerçek mi? Bruckner, 7. Senfoni’yi açan uzun çello melodisinin ona bir rüyada geldiğini söyledi."
+      de: "Mythos oder Wahrheit? Bruckner sagte, die lange Cellomelodie, mit der seine 7. Sinfonie beginnt, sei ihm im Traum gekommen."
+    answer: fact
+    verdict:
+      en: "Fact. He said he heard it in a dream, played on a viola."
+      tr: "Gerçek. Onu rüyasında, bir viyolada çalınırken duyduğunu söyledi."
+      de: "Wahrheit. Er sagte, er habe sie im Traum gehört, auf einer Bratsche gespielt."
+    fact:
+      en: "The same melody returns in the brass at the very end of the finale, and the symphony comes full circle in E major."
+      tr: "Aynı melodi finalin en sonunda bakır üflemelilerde geri döner ve senfoni Mi majörde başladığı yere varır."
+      de: "Dieselbe Melodie kehrt ganz am Ende des Finales in den Blechbläsern wieder, und die Sinfonie schließt in E-Dur den Kreis."
+    links: [bruckner-symphony-7]
+    source: "app: content/en/pieces/bruckner-symphony-7.md (I. Main ideas; IV. Finale; Threads); content/research/bruckner-symphony-7.md §4"
+
+  - id: bruckner-symphony-7-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "To whom did Bruckner dedicate his Seventh Symphony?"
+      tr: "Bruckner 7. Senfoni’sini kime ithaf etti?"
+      de: "Wem widmete Bruckner seine 7. Sinfonie?"
+    options:
+      - { en: "Emperor Franz Joseph I", tr: "İmparator I. Franz Joseph", de: "Kaiser Franz Joseph I." }
+      - { en: "Richard Wagner", tr: "Richard Wagner", de: "Richard Wagner" }
+      - { en: "King Ludwig II of Bavaria", tr: "Bavyera Kralı II. Ludwig", de: "König Ludwig II. von Bayern" }
+      - { en: "Arthur Nikisch", tr: "Arthur Nikisch", de: "Arthur Nikisch" }
+    answer: 2
+    fact:
+      en: "In DailyClassical it is paired with Wilhelm Leibl’s *Three Women in Church*, shown in Vienna in 1882 while Bruckner was writing the symphony there."
+      tr: "DailyClassical’da Wilhelm Leibl’in *Kilisede Üç Kadın* tablosuyla eşleşir; tablo, Bruckner senfoniyi Viyana’da yazarken 1882’de orada sergilendi."
+      de: "In DailyClassical gehört dazu Wilhelm Leibls *Drei Frauen in der Kirche*, 1882 in Wien ausgestellt, als Bruckner dort an der Sinfonie schrieb."
+    links: [bruckner-symphony-7]
+    source: "app: content/en/pieces/bruckner-symphony-7.md (The big picture; painting, pairing_note); content/research/bruckner-symphony-7.md §3, §4"

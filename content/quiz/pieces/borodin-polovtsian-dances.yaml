@@ -1,0 +1,102 @@
+piece: borodin-polovtsian-dances
+questions:
+  - id: borodin-polovtsian-dances-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Borodin composed in his spare time. What was his main profession?"
+      tr: "Borodin boş zamanlarında beste yapıyordu. Asıl mesleği neydi?"
+      de: "Borodin komponierte in seiner freien Zeit. Was war sein Hauptberuf?"
+    options:
+      - { en: "Professor of chemistry", tr: "Kimya profesörü", de: "Professor für Chemie" }
+      - { en: "Naval officer", tr: "Deniz subayı", de: "Marineoffizier" }
+      - { en: "Lawyer", tr: "Avukat", de: "Rechtsanwalt" }
+      - { en: "Railway engineer", tr: "Demiryolu mühendisi", de: "Eisenbahningenieur" }
+    answer: 0
+    fact:
+      en: "He worked on Prince Igor on and off for almost eighteen years and died in 1887 with the opera still unfinished."
+      tr: "Knyaz İgor üzerinde arada bir, neredeyse on sekiz yıl çalıştı; 1887’de öldüğünde opera hâlâ bitmemişti."
+      de: "An Fürst Igor arbeitete er mit Unterbrechungen fast achtzehn Jahre; als er 1887 starb, war die Oper noch unvollendet."
+    links: [borodin-polovtsian-dances]
+    source: "app: content/en/pieces/borodin-polovtsian-dances.md (The big picture); content/research/borodin-polovtsian-dances.md (facts)"
+
+  - id: borodin-polovtsian-dances-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The maidens’ slow, curving melody became a Broadway song in the 1953 musical Kismet. Which song?"
+      tr: "Kızların ağır, kıvrımlı melodisi 1953 tarihli Kismet müzikalinde bir Broadway şarkısına dönüştü. Hangisi?"
+      de: "Die langsame, geschwungene Melodie der Mädchen wurde 1953 im Musical Kismet zu einem Broadway-Song. Zu welchem?"
+    options:
+      - { en: "Stranger in Paradise", tr: "Stranger in Paradise", de: "Stranger in Paradise" }
+      - { en: "Some Enchanted Evening", tr: "Some Enchanted Evening", de: "Some Enchanted Evening" }
+      - { en: "Strangers in the Night", tr: "Strangers in the Night", de: "Strangers in the Night" }
+      - { en: "Moon River", tr: "Moon River", de: "Moon River" }
+    answer: 0
+    fact:
+      en: "In the opera the captive women sing it, asking their song to fly home on the wings of the wind."
+      tr: "Operada onu tutsak kadınlar söyler; şarkılarının rüzgârın kanatlarında yurtlarına uçmasını dilerler."
+      de: "In der Oper singen die gefangenen Frauen diese Melodie und bitten ihr Lied, auf den Flügeln des Windes in die Heimat zu fliegen."
+    links: [borodin-polovtsian-dances]
+    source: "app: content/en/pieces/borodin-polovtsian-dances.md (I. Introduction – Gliding Dance of the Maidens); content/research/borodin-polovtsian-dances.md (Kismet; chorus words)"
+
+  - id: borodin-polovtsian-dances-q3
+    format: painting
+    difficulty: medium
+    image: borodin-polovtsian-dances
+    prompt:
+      en: "This painting goes with one of the Russian works in DailyClassical. Which one?"
+      tr: "Bu tablo DailyClassical’daki Rus eserlerinden birine eşlik ediyor. Hangisine?"
+      de: "Dieses Gemälde gehört in DailyClassical zu einem russischen Werk. Zu welchem?"
+    options:
+      - { en: "Borodin – Polovtsian Dances", tr: "Borodin – Polovets Dansları", de: "Borodin – Polowetzer Tänze" }
+      - { en: "Tchaikovsky – 1812 Overture", tr: "Çaykovski – 1812 Uvertürü", de: "Tschaikowsky – Ouvertüre 1812" }
+      - { en: "Mussorgsky – Night on Bald Mountain", tr: "Musorgski – Kel Dağda Bir Gece", de: "Mussorgski – Nacht auf dem kahlen Berge" }
+      - { en: "Rimsky-Korsakov – Scheherazade", tr: "Rimski-Korsakov – Şehrazat", de: "Rimski-Korsakow – Scheherazade" }
+    answer: 0
+    fact:
+      en: "Vasnetsov painted the dead on the steppe after Igor’s defeat of 1185 in 1880, from the same medieval epic, while Borodin was still writing the opera."
+      tr: "Vasnetsov, İgor’un 1185’teki yenilgisinden sonra bozkırda yatan ölüleri 1880’de, aynı ortaçağ destanından yola çıkarak, Borodin operayı hâlâ yazarken resmetti."
+      de: "Vasnetsov malte die Toten in der Steppe nach Igors Niederlage von 1185 im Jahr 1880, nach demselben mittelalterlichen Epos, als Borodin noch an der Oper schrieb."
+    links: [borodin-polovtsian-dances]
+    source: "app: content/en/pieces/borodin-polovtsian-dances.md (painting, pairing_note); content/paintings.yaml; content/research/borodin-polovtsian-dances.md (painting)"
+
+  - id: borodin-polovtsian-dances-q4
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "For an 1879 concert the dances were orchestrated in a single night, in pencil. What did Borodin do to the pages?"
+      tr: "1879’daki bir konser için danslar tek gecede, kurşunkalemle orkestralandı. Borodin sayfalara ne yaptı?"
+      de: "Für ein Konzert 1879 wurden die Tänze in einer einzigen Nacht mit Bleistift orchestriert. Was machte Borodin mit den Blättern?"
+    options:
+      - { en: "Coated them with gelatine", tr: "Jelatinle kapladı", de: "Mit Gelatine überzogen" }
+      - { en: "Sealed them with wax", tr: "Mumla mühürledi", de: "Mit Wachs versiegelt" }
+      - { en: "Copied them out in ink", tr: "Mürekkeple temize çekti", de: "Mit Tinte abgeschrieben" }
+      - { en: "Pressed them under books", tr: "Kitapların altında bastırdı", de: "Unter Büchern gepresst" }
+    answer: 0
+    fact:
+      en: "He hung the coated pages up to dry like washing; Rimsky-Korsakov and Anatoly Lyadov had helped him finish in time."
+      tr: "Kaplanan sayfaları çamaşır gibi asıp kuruttu; zamanında bitirmesine Rimski-Korsakov ile Anatoli Lyadov yardım etmişti."
+      de: "Die überzogenen Blätter hängte er wie Wäsche zum Trocknen auf; Rimski-Korsakow und Anatoli Ljadow hatten ihm geholfen, rechtzeitig fertig zu werden."
+    links: [borodin-polovtsian-dances]
+    source: "app: content/en/pieces/borodin-polovtsian-dances.md (The big picture); content/research/borodin-polovtsian-dances.md (1879 concert, Rimsky-Korsakov's memoir)"
+
+  - id: borodin-polovtsian-dances-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Borodin died suddenly in 1887 with Prince Igor unfinished. Who completed and orchestrated the opera?"
+      tr: "Borodin 1887’de ansızın öldüğünde Knyaz İgor bitmemişti. Operayı kimler tamamlayıp orkestraladı?"
+      de: "Borodin starb 1887 plötzlich, Fürst Igor war unvollendet. Wer vollendete und orchestrierte die Oper?"
+    options:
+      - { en: "Rimsky-Korsakov and Glazunov", tr: "Rimski-Korsakov ve Glazunov", de: "Rimski-Korsakow und Glasunow" }
+      - { en: "Mussorgsky and Cui", tr: "Musorgski ve Cui", de: "Mussorgski und Cui" }
+      - { en: "Tchaikovsky and Taneyev", tr: "Çaykovski ve Taneyev", de: "Tschaikowsky und Tanejew" }
+      - { en: "Balakirev and Lyadov", tr: "Balakirev ve Lyadov", de: "Balakirew und Ljadow" }
+    answer: 0
+    fact:
+      en: "The finished opera was first staged in St Petersburg in 1890, three years after Borodin’s death."
+      tr: "Tamamlanan opera ilk kez 1890’da, Borodin’in ölümünden üç yıl sonra St. Petersburg’da sahnelendi."
+      de: "Die vollendete Oper kam 1890 in Sankt Petersburg erstmals auf die Bühne, drei Jahre nach Borodins Tod."
+    links: [borodin-polovtsian-dances]
+    source: "app: content/en/pieces/borodin-polovtsian-dances.md (The big picture); content/research/borodin-polovtsian-dances.md (facts; premiere 1890, Mariinsky)"

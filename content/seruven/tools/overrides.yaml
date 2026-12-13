@@ -1,0 +1,59 @@
+# Manual image decisions for cards whose "Visual" line the converter can't
+# resolve on its own. Key: "<draft file> <card id>". Value: "skip" or an
+# image map (url, credit, license_url).
+images:
+  # Same Testament file as A3; the draft does not say which page/crop carries the line.
+  beethoven A4: skip
+  beethoven A5: skip
+  beethoven A7: skip
+  # Last page of the letter, same PD set as G2 (An_die_Unsterbliche_Geliebte_01.png).
+  beethoven G7:
+    url: https://commons.wikimedia.org/wiki/File:An_die_Unsterbliche_Geliebte_10.png
+    credit: Last page of the letter to the Immortal Beloved, Beethoven’s autograph
+    license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  # "(option): see C6" — same image as C6, not repeated.
+  mozart C4: skip
+  # "(see C3), if not used there" — C3 uses it.
+  schubert G4: skip
+  # Optional card image. The draft's first choice (Saarinen 1955) is listed as
+  # "reference only" in C1 and is a .tif; its named free alternative is used.
+  sibelius C6:
+    url: https://commons.wikimedia.org/wiki/File:Jean_Sibelius_Ainolan_kuistilla,_1940-1945,_(D2005_167_6_88)_Suomen_valokuvataiteen_museo.jpg
+    credit: Santeri Levas, Jean Sibelius on the veranda at Ainola, 1940–1945 (Finnish Museum of Photography)
+    license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  # The line's first URL is the "larger alternative"; the draft's pick is Laurens's pastel (B1 references).
+  brahms B4:
+    url: https://commons.wikimedia.org/wiki/File:03_Bonaventure_Laurens_Clara_Schumann_1853.jpg
+    credit: Bonaventure Laurens, Clara Schumann, pastel on pencil, 18 October 1853
+    license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  # APP option (Mozart portrait) has no URL; the line's ARCHIVE option is used.
+  haydn D3:
+    url: https://commons.wikimedia.org/wiki/File:Leopold_Mozart.jpg
+    credit: Pietro Antonio Lorenzoni, Leopold Mozart, c. 1765
+    license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  haydn C2:
+    url: https://commons.wikimedia.org/wiki/File:Esterh%C3%A1za_Bagatelle.jpg
+    credit: The Bagatelle pavilion at Eszterháza, from Beschreibung des hochfürstlichen Schlosses Esterhaß (1784)
+    license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  # Draft's licence note: "check before use" (PD basis not read on the file page).
+  shostakovich C3:
+    url: https://commons.wikimedia.org/wiki/File:Fireman_shostakovich.jpg
+    credit: Shostakovich in the Conservatory fire brigade, 1941
+    license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  schubert D2:
+    url: https://commons.wikimedia.org/wiki/File:Kupelwieser-Country_outing_of_the_Schubertianer,_1820.jpg
+    credit: Leopold Kupelwieser, Country outing of the Schubertianer from Atzenbrugg to Aumühl, 1820, watercolour
+    license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  # CC BY-SA images: author added to the credit line (named in the draft's licence note).
+  bruckner A6:
+    url: https://commons.wikimedia.org/wiki/File:Piaristenkirche_Maria_Treu_Wien_2014_06_Bruckner-Gedenktafel.jpg
+    credit: The memorial plaque on the church (1961), photographed 2014. Manfred Werner (Tsui), CC BY-SA 3.0
+    license_url: https://creativecommons.org/licenses/by-sa/3.0/
+  rodrigo A6:
+    url: https://commons.wikimedia.org/wiki/File:Plaque_Joaqu%C3%ADn_Rodrigo_159_rue_Saint-Jacques.jpg
+    credit: Commemorative plaque for Rodrigo at 159 rue Saint-Jacques, Paris. Celette, 2018, CC BY-SA 4.0
+    license_url: https://creativecommons.org/licenses/by-sa/4.0/
+  rachmaninoff D6:
+    url: https://commons.wikimedia.org/wiki/File:Grave_of_Sergei_Rachmaninoff.jpg
+    credit: The grave at Kensico, photographed 3 May 2006. Anthony22, CC BY-SA 3.0
+    license_url: https://creativecommons.org/licenses/by-sa/3.0/

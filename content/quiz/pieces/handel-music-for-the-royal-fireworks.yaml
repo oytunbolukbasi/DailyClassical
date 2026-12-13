@@ -1,0 +1,96 @@
+piece: handel-music-for-the-royal-fireworks
+questions:
+  - id: handel-music-for-the-royal-fireworks-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "King George II wanted only “martial” instruments for the fireworks music and hoped there would be no… what?"
+      tr: "Kral II. George havai fişek müziğinde yalnızca “askerî” çalgılar istiyordu. Hangisinin olmamasını umuyordu?"
+      de: "König Georg II. wollte für die Feuerwerksmusik nur „militärische“ Instrumente und hoffte, es werde keine … geben. Was?"
+    options:
+      - { en: "Fiddles", tr: "Keman", de: "Fiedeln" }
+      - { en: "Drums", tr: "Davul", de: "Trommeln" }
+      - { en: "Singers", tr: "Şarkıcı", de: "Sänger" }
+      - { en: "Trumpets", tr: "Trompet", de: "Trompeten" }
+    answer: 0
+    fact:
+      en: "Handel, who wanted strings, gave way and wrote for about sixty wind players and drummers, including 24 oboes and 9 trumpets."
+      tr: "Yaylı istemiş olan Händel geri adım attı ve aralarında 24 obua ile 9 trompetin de olduğu altmış kadar nefesli ve vurmalı çalgıcı için yazdı."
+      de: "Händel, der Streicher wollte, gab nach und schrieb für rund sechzig Bläser und Trommler, darunter 24 Oboen und 9 Trompeten."
+    links: [handel-music-for-the-royal-fireworks]
+    source: "app: content/en/pieces/handel-music-for-the-royal-fireworks.md; content/research/handel-music-for-the-royal-fireworks.md"
+  - id: handel-music-for-the-royal-fireworks-q2
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? The royal fireworks night in London’s Green Park in 1749 went off without a hitch."
+      tr: "Efsane mi, gerçek mi? 1749’da Londra’nın Green Park’ındaki kraliyet havai fişek gecesi aksamadan geçti."
+      de: "Mythos oder Wahrheit? Die königliche Feuerwerksnacht 1749 im Londoner Green Park verlief reibungslos."
+    answer: myth
+    verdict:
+      en: "Myth. It rained, many rockets misfired and a wooden pavilion caught fire. The music was the success of the evening."
+      tr: "Efsane. Yağmur yağdı, birçok roket ateş almadı ve ahşap köşklerden biri alev aldı. Gecenin başarısı müzikti."
+      de: "Mythos. Es regnete, viele Raketen zündeten nicht, und ein hölzerner Pavillon fing Feuer. Der Erfolg des Abends war die Musik."
+    fact:
+      en: "A month later Handel performed the suite at the Foundling Hospital, a London home for abandoned children, now with strings."
+      tr: "Bir ay sonra Händel süiti, terk edilmiş çocuklar için bir Londra yurdu olan Foundling Hospital’da, bu kez yaylılarla seslendirdi."
+      de: "Einen Monat später führte Händel die Suite im Foundling Hospital auf, einem Londoner Heim für Findelkinder, nun mit Streichern."
+    links: [handel-music-for-the-royal-fireworks]
+    source: "app: content/en/pieces/handel-music-for-the-royal-fireworks.md; content/research/handel-music-for-the-royal-fireworks.md"
+  - id: handel-music-for-the-royal-fireworks-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Two movements have French titles. What does the third movement’s title, “La Paix”, mean?"
+      tr: "İki bölümün Fransızca adı var. Üçüncü bölümün adı “La Paix” ne demek?"
+      de: "Zwei Sätze tragen französische Titel. Was bedeutet der Titel des dritten Satzes, „La Paix“?"
+    options:
+      - { en: "Peace", tr: "Barış", de: "Der Frieden" }
+      - { en: "The King", tr: "Kral", de: "Der König" }
+      - { en: "The Fire", tr: "Ateş", de: "Das Feuer" }
+      - { en: "The Night", tr: "Gece", de: "Die Nacht" }
+    answer: 0
+    fact:
+      en: "It is a slow, rocking siciliano in which horns join the oboes and bassoons; the next movement, “La Réjouissance”, means “Rejoicing”."
+      tr: "Bölüm, kornoların obua ve fagotlara katıldığı ağır, salınan bir siciliano; sonraki bölümün adı “La Réjouissance” ise “Sevinç” demek."
+      de: "Der Satz ist ein langsam wiegender Siciliano, in dem Hörner zu Oboen und Fagotten treten; der folgende, „La Réjouissance“, heißt „Der Jubel“."
+    links: [handel-music-for-the-royal-fireworks]
+    source: "app: content/en/pieces/handel-music-for-the-royal-fireworks.md"
+  - id: handel-music-for-the-royal-fireworks-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "A public rehearsal in Vauxhall Gardens drew such a crowd that carriages were stuck for three hours. Where?"
+      tr: "Vauxhall Gardens’taki halka açık prova öyle bir kalabalık topladı ki arabalar üç saat boyunca bir yerde kaldı. Nerede?"
+      de: "Eine öffentliche Probe in den Vauxhall Gardens zog so viele Menschen an, dass Kutschen drei Stunden lang feststeckten. Wo?"
+    options:
+      - { en: "On London Bridge", tr: "London Bridge’de", de: "Auf der London Bridge" }
+      - { en: "In the Strand", tr: "Strand’de", de: "Im Strand" }
+      - { en: "At Hyde Park Corner", tr: "Hyde Park Corner’da", de: "An der Hyde Park Corner" }
+      - { en: "In Pall Mall", tr: "Pall Mall’da", de: "In der Pall Mall" }
+    answer: 0
+    fact:
+      en: "The crowd at the rehearsal, six days before the fireworks, was said to number twelve thousand."
+      tr: "Havai fişeklerden altı gün önceki provaya gelen kalabalığın on iki bin kişi olduğu söylenir."
+      de: "Die Menge bei der Probe, sechs Tage vor dem Feuerwerk, soll zwölftausend Menschen gezählt haben."
+    links: [handel-music-for-the-royal-fireworks]
+    source: "app: content/en/pieces/handel-music-for-the-royal-fireworks.md; content/research/handel-music-for-the-royal-fireworks.md"
+  - id: handel-music-for-the-royal-fireworks-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "The 1749 fireworks celebrated the treaty that ended the War of the Austrian Succession. Which treaty?"
+      tr: "1749’daki havai fişekler, Avusturya Veraset Savaşı’nı bitiren antlaşmayı kutluyordu. Hangi antlaşma?"
+      de: "Das Feuerwerk von 1749 feierte den Friedensschluss, der den Österreichischen Erbfolgekrieg beendete. Welchen?"
+    options:
+      - { en: "Aix-la-Chapelle (Aachen)", tr: "Aachen Antlaşması", de: "Den Frieden von Aachen" }
+      - { en: "Utrecht", tr: "Utrecht Antlaşması", de: "Den Frieden von Utrecht" }
+      - { en: "Westphalia", tr: "Vestfalya Antlaşması", de: "Den Westfälischen Frieden" }
+      - { en: "Paris", tr: "Paris Antlaşması", de: "Den Frieden von Paris" }
+    answer: 0
+    fact:
+      en: "Handel had then lived in London for nearly forty years; the music opened the celebration on 27 April 1749."
+      tr: "Händel o sırada neredeyse kırk yıldır Londra’da yaşıyordu; müzik kutlamayı 27 Nisan 1749’da açtı."
+      de: "Händel lebte damals seit fast vierzig Jahren in London; die Musik eröffnete die Feier am 27. April 1749."
+    links: [handel-music-for-the-royal-fireworks]
+    source: "app: content/en/pieces/handel-music-for-the-royal-fireworks.md; content/research/handel-music-for-the-royal-fireworks.md"

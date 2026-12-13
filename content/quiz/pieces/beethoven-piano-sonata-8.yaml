@@ -1,0 +1,100 @@
+piece: beethoven-piano-sonata-8
+questions:
+  - id: beethoven-piano-sonata-8-q1
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Like “Moonlight”, the name “Pathétique” was added to Beethoven’s sonata by others."
+      tr: "Efsane mi, gerçek mi? “Ay Işığı” gibi “Patetik” adını da Beethoven’ın sonatına başkaları verdi."
+      de: "Mythos oder Wahrheit? Wie „Mondscheinsonate“ wurde auch der Name „Pathétique“ von anderen hinzugefügt."
+    answer: myth
+    verdict:
+      en: "Myth. The first edition was titled Grande Sonate pathétique, and the title most likely came from Beethoven himself."
+      tr: "Efsane. İlk baskının adı Grande Sonate pathétique’ti ve bu başlık büyük olasılıkla Beethoven’ın kendisinden geliyordu."
+      de: "Mythos. Die Erstausgabe hieß Grande Sonate pathétique, und der Titel stammt höchstwahrscheinlich von Beethoven selbst."
+    fact:
+      en: "Apart from Les Adieux, the nicknames of his other sonatas were added later by others."
+      tr: "Les Adieux dışında, diğer sonatlarının takma adlarını sonradan başkaları koydu."
+      de: "Abgesehen von Les Adieux erhielten seine anderen Sonaten ihre Beinamen später von anderen."
+    links: [beethoven-piano-sonata-8]
+    source: "app: content/en/pieces/beethoven-piano-sonata-8.md (The big picture)"
+
+  - id: beethoven-piano-sonata-8-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "What does “Pathétique” mean in the title of Beethoven’s sonata?"
+      tr: "Beethoven’ın sonatının adındaki “Patetik” ne demek?"
+      de: "Was bedeutet „Pathétique“ im Titel von Beethovens Sonate?"
+    options:
+      - { en: "Passionate and grave", tr: "Tutkulu ve ağırbaşlı", de: "Leidenschaftlich und ernst" }
+      - { en: "Pitiful and weak", tr: "Acınası ve zayıf", de: "Erbärmlich und schwach" }
+      - { en: "Gentle and pastoral", tr: "Yumuşak ve pastoral", de: "Sanft und ländlich" }
+      - { en: "Light and playful", tr: "Hafif ve oyunbaz", de: "Leicht und verspielt" }
+    answer: 0
+    fact:
+      en: "The same word was later given to Tchaikovsky’s Sixth Symphony."
+      tr: "Aynı sözcük sonradan Çaykovski’nin 6. Senfonisi’ne de verildi."
+      de: "Dasselbe Wort erhielt später auch Tschaikowskys 6. Sinfonie."
+    links: [beethoven-piano-sonata-8]
+    source: "app: content/en/pieces/beethoven-piano-sonata-8.md (The big picture)"
+
+  - id: beethoven-piano-sonata-8-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Beethoven dedicated the “Pathétique” to one of his chief patrons in Vienna. Who?"
+      tr: "Beethoven “Patetik”i Viyana’daki başlıca hamilerinden birine ithaf etti. Kime?"
+      de: "Beethoven widmete die „Pathétique“ einem seiner wichtigsten Wiener Gönner. Wem?"
+    options:
+      - { en: "Prince Karl Lichnowsky", tr: "Prens Karl Lichnowsky", de: "Fürst Karl Lichnowsky" }
+      - { en: "Archduke Rudolf", tr: "Arşidük Rudolf", de: "Erzherzog Rudolf" }
+      - { en: "Count Waldstein", tr: "Kont Waldstein", de: "Graf Waldstein" }
+      - { en: "Prince Lobkowitz", tr: "Prens Lobkowitz", de: "Fürst Lobkowitz" }
+    answer: 0
+    fact:
+      en: "When Beethoven wrote it, in 1798, Vienna knew him above all as a fierce pianist."
+      tr: "Beethoven bu sonatı 1798’de yazdığında Viyana onu her şeyden önce ateşli bir piyanist olarak tanıyordu."
+      de: "Als Beethoven sie 1798 schrieb, kannte Wien ihn vor allem als ungestümen Pianisten."
+    links: [beethoven-piano-sonata-8]
+    source: "app: content/en/pieces/beethoven-piano-sonata-8.md (The big picture)"
+
+  - id: beethoven-piano-sonata-8-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In 1804 a ten-year-old who could not afford the “Pathétique” copied it out by hand from a library copy. Who, later a famous pianist?"
+      tr: "1804’te “Patetik”i satın almaya parası yetmeyen on yaşında bir çocuk onu kütüphane nüshasından elle kopyaladı. Sonradan ünlü bir piyanist olan bu çocuk kim?"
+      de: "1804 schrieb ein Zehnjähriger, der sich die „Pathétique“ nicht leisten konnte, sie aus einem Bibliotheksexemplar ab. Wer, später ein berühmter Pianist?"
+    options:
+      - { en: "Ignaz Moscheles", tr: "Ignaz Moscheles", de: "Ignaz Moscheles" }
+      - { en: "Carl Czerny", tr: "Carl Czerny", de: "Carl Czerny" }
+      - { en: "Franz Liszt", tr: "Franz Liszt", de: "Franz Liszt" }
+      - { en: "Johann Nepomuk Hummel", tr: "Johann Nepomuk Hummel", de: "Johann Nepomuk Hummel" }
+    answer: 0
+    fact:
+      en: "His teacher warned him against such “eccentric” music; the sonata had been a hit at once."
+      tr: "Öğretmeni onu böyle “eksantrik” bir müziğe karşı uyardı; oysa sonat hemen sevilmişti."
+      de: "Sein Lehrer warnte ihn vor so exzentrischer Musik; dabei war die Sonate sofort ein Erfolg."
+    links: [beethoven-piano-sonata-8]
+    source: "app: content/en/pieces/beethoven-piano-sonata-8.md (The big picture)"
+
+  - id: beethoven-piano-sonata-8-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "The slow, heavy opening of the “Pathétique” does not stay at the door. How often does it break back into the fast music?"
+      tr: "“Patetik”in ağır, yüklü girişi kapıda kalmıyor. Hızlı müziğin içine kaç kez geri giriyor?"
+      de: "Die langsame, schwere Einleitung der „Pathétique“ bleibt nicht an der Schwelle. Wie oft bricht sie wieder in die schnelle Musik ein?"
+    options:
+      - { en: "Twice", tr: "İki kez", de: "Zweimal" }
+      - { en: "Never", tr: "Hiç", de: "Nie" }
+      - { en: "Once", tr: "Bir kez", de: "Einmal" }
+      - { en: "Five times", tr: "Beş kez", de: "Fünfmal" }
+    answer: 0
+    fact:
+      en: "A reviewer noticed these returns as early as 1800."
+      tr: "Bir eleştirmen bu geri dönüşleri daha 1800’de fark etmişti."
+      de: "Ein Rezensent bemerkte diese Wiederkehr schon im Jahr 1800."
+    links: [beethoven-piano-sonata-8]
+    source: "app: content/en/pieces/beethoven-piano-sonata-8.md (The big picture)"

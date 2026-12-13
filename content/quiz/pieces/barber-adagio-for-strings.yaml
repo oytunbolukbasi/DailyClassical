@@ -1,0 +1,100 @@
+piece: barber-adagio-for-strings
+questions:
+  - id: barber-adagio-for-strings-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Barber’s Adagio for Strings began life in 1936 as the slow movement of another work. What kind of work?"
+      tr: "Barber’ın Yaylılar için Adagio’su 1936’da başka bir eserin ağır bölümü olarak doğdu. Ne tür bir eserin?"
+      de: "Barbers Adagio for Strings entstand 1936 als langsamer Satz eines anderen Werks. Was für eines?"
+    options:
+      - { en: "A string quartet", tr: "Bir yaylı dörtlü", de: "Ein Streichquartett" }
+      - { en: "A symphony", tr: "Bir senfoni", de: "Eine Sinfonie" }
+      - { en: "A violin concerto", tr: "Bir keman konçertosu", de: "Ein Violinkonzert" }
+      - { en: "A film score", tr: "Bir film müziği", de: "Eine Filmmusik" }
+    answer: 0
+    fact:
+      en: "On 19 September 1936 Barber told a friend he had just finished that slow movement: “it is a knockout!”"
+      tr: "Barber 19 Eylül 1936’da bir arkadaşına bu ağır bölümü yeni bitirdiğini yazdı: “Tam bir nakavt!”"
+      de: "Am 19. September 1936 berichtete Barber einem Freund, er habe den langsamen Satz gerade beendet: „Er ist umwerfend!“"
+    links: [barber-adagio-for-strings]
+    source: "app: content/en/pieces/barber-adagio-for-strings.md (The big picture)"
+
+  - id: barber-adagio-for-strings-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Which conductor gave the first performance of the Adagio for Strings, in a 1938 radio broadcast from New York?"
+      tr: "Yaylılar için Adagio’nun ilk seslendirmesini, 1938’de New York’tan bir radyo yayınında hangi şef yaptı?"
+      de: "Welcher Dirigent leitete 1938 die Uraufführung des Adagio for Strings in einer Radiosendung aus New York?"
+    options:
+      - { en: "Arturo Toscanini", tr: "Arturo Toscanini", de: "Arturo Toscanini" }
+      - { en: "Leopold Stokowski", tr: "Leopold Stokowski", de: "Leopold Stokowski" }
+      - { en: "Leonard Bernstein", tr: "Leonard Bernstein", de: "Leonard Bernstein" }
+      - { en: "Eugene Ormandy", tr: "Eugene Ormandy", de: "Eugene Ormandy" }
+    answer: 0
+    fact:
+      en: "He had returned Barber’s score without comment, and Barber was annoyed until he learned the conductor had already memorised it."
+      tr: "Toscanini partisyonu Barber’a yorum yapmadan geri göndermişti; Barber, şefin eseri çoktan ezberlediğini öğrenene kadar buna bozulmuştu."
+      de: "Toscanini hatte Barber die Partitur kommentarlos zurückgeschickt; Barber war verärgert, bis er erfuhr, dass der Dirigent sie längst auswendig konnte."
+    links: [barber-adagio-for-strings]
+    source: "app: content/en/pieces/barber-adagio-for-strings.md (The big picture)"
+
+  - id: barber-adagio-for-strings-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Barber was delighted that the Adagio became his most-played piece."
+      tr: "Efsane mi, gerçek mi? Barber, Adagio’nun en çok çalınan eseri olmasından çok memnundu."
+      de: "Mythos oder Wahrheit? Barber freute sich, dass das Adagio sein meistgespieltes Werk wurde."
+    answer: myth
+    verdict:
+      en: "Myth. “They always play that piece,” he said in 1978. “I wish they’d play some of my other pieces.”"
+      tr: "Efsane. 1978’de “Hep o parçayı çalıyorlar,” dedi, “keşke başka eserlerimi de çalsalar.”"
+      de: "Mythos. „Immer spielen sie dieses Stück“, sagte er 1978. „Ich wünschte, sie würden auch einige meiner anderen Stücke spielen.“"
+    fact:
+      en: "In 1967 Barber set the same music for choir, as Agnus Dei."
+      tr: "Barber 1967’de aynı müziği koro için Agnus Dei olarak düzenledi."
+      de: "1967 setzte Barber dieselbe Musik für Chor, als Agnus Dei."
+    links: [barber-adagio-for-strings]
+    source: "app: content/en/pieces/barber-adagio-for-strings.md (The big picture; Threads)"
+
+  - id: barber-adagio-for-strings-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The Adagio became the music of public grief. At the announcement of whose death was it broadcast in 1945?"
+      tr: "Adagio, toplumsal yasın müziği oldu. 1945’te kimin ölüm haberinin ardından radyoda çalındı?"
+      de: "Das Adagio wurde zur Musik öffentlicher Trauer. Bei der Nachricht von wessen Tod wurde es 1945 gesendet?"
+    options:
+      - { en: "Franklin D. Roosevelt", tr: "Franklin D. Roosevelt", de: "Franklin D. Roosevelt" }
+      - { en: "Woodrow Wilson", tr: "Woodrow Wilson", de: "Woodrow Wilson" }
+      - { en: "George Gershwin", tr: "George Gershwin", de: "George Gershwin" }
+      - { en: "Dwight D. Eisenhower", tr: "Dwight D. Eisenhower", de: "Dwight D. Eisenhower" }
+    answer: 0
+    fact:
+      en: "It was also played after the funeral of President Kennedy in 1963, and heard in films such as Platoon (1986)."
+      tr: "1963’te Başkan Kennedy’nin cenazesinden sonra da çalındı; Platoon (1986) gibi filmlerde de duyuldu."
+      de: "Auch nach der Trauerfeier für Präsident Kennedy 1963 wurde es gespielt, und es erklang in Filmen wie Platoon (1986)."
+    links: [barber-adagio-for-strings]
+    source: "app: content/en/pieces/barber-adagio-for-strings.md (The big picture)"
+
+  - id: barber-adagio-for-strings-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In the summer of 1936, aged 26, Barber wrote the music that became the Adagio. In which country was he living?"
+      tr: "Barber 1936 yazında, 26 yaşındayken Adagio’ya dönüşecek müziği yazdı. Hangi ülkede yaşıyordu?"
+      de: "Im Sommer 1936 schrieb der 26-jährige Barber die Musik, aus der das Adagio wurde. In welchem Land lebte er damals?"
+    options:
+      - { en: "Austria", tr: "Avusturya", de: "Österreich" }
+      - { en: "Italy", tr: "İtalya", de: "Italien" }
+      - { en: "Switzerland", tr: "İsviçre", de: "Schweiz" }
+      - { en: "France", tr: "Fransa", de: "Frankreich" }
+    answer: 0
+    fact:
+      en: "He was living there with his partner, the composer Gian Carlo Menotti."
+      tr: "Orada partneri, besteci Gian Carlo Menotti ile birlikte yaşıyordu."
+      de: "Er lebte dort mit seinem Partner, dem Komponisten Gian Carlo Menotti."
+    links: [barber-adagio-for-strings]
+    source: "app: content/en/pieces/barber-adagio-for-strings.md (The big picture)"

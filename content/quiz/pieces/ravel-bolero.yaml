@@ -1,0 +1,100 @@
+piece: ravel-bolero
+questions:
+  - id: ravel-bolero-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In Ravel’s Boléro, one instrument plays the same two-bar rhythm 169 times, from the first bar to the last. Which?"
+      tr: "Ravel’in Bolero’sunda bir çalgı aynı iki ölçülük ritmi ilk ölçüden son ölçüye 169 kez çalıyor. Hangisi?"
+      de: "In Ravels Boléro spielt ein Instrument 169-mal denselben Rhythmus von zwei Takten, vom ersten bis zum letzten Takt. Welches?"
+    options:
+      - { en: Snare drum, tr: Trampet, de: Kleine Trommel }
+      - { en: Timpani, tr: Timpani, de: Pauken }
+      - { en: Castanets, tr: Kastanyet, de: Kastagnetten }
+      - { en: Tambourine, tr: Tef, de: Tamburin }
+    answer: 0
+    fact:
+      en: "Ravel called Boléro an experiment and expected orchestras to refuse to play it. It became his most famous piece."
+      tr: "Ravel Bolero’ya bir deney dedi ve orkestraların onu çalmayı reddedeceğini sandı. Bolero en ünlü eseri oldu."
+      de: "Ravel nannte den Boléro ein Experiment und rechnete damit, dass die Orchester ihn ablehnen würden. Er wurde sein berühmtestes Werk."
+    links: [ravel-bolero]
+    source: "app: content/en/pieces/ravel-bolero.md (The big picture)"
+
+  - id: ravel-bolero-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Boléro stays in one key for almost fifteen minutes, until a few seconds before the end. Which key?"
+      tr: "Bolero neredeyse on beş dakika boyunca, sona birkaç saniye kalana dek tek bir tonda kalıyor. Hangi ton?"
+      de: "Der Boléro bleibt fast fünfzehn Minuten lang in einer Tonart, bis wenige Sekunden vor Schluss. In welcher?"
+    options:
+      - { en: C major, tr: Do majör, de: C-Dur }
+      - { en: D minor, tr: Re minör, de: d-Moll }
+      - { en: G major, tr: Sol majör, de: G-Dur }
+      - { en: A minor, tr: La minör, de: a-Moll }
+    answer: 0
+    fact:
+      en: "Near the end the music suddenly lurches into E major for eight bars, the only change of key in the piece, before it collapses."
+      tr: "Sona doğru müzik birden sekiz ölçülüğüne Mi majöre sıçrıyor; eserdeki tek ton değişikliği bu, ardından her şey çöküyor."
+      de: "Gegen Ende springt die Musik plötzlich für acht Takte nach E-Dur, der einzige Tonartwechsel im Stück, bevor alles zusammenbricht."
+    links: [ravel-bolero]
+    source: "app: content/en/pieces/ravel-bolero.md (The big picture; Listening stops; Threads)"
+
+  - id: ravel-bolero-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Who commissioned the ballet score that became Ravel’s Boléro in 1928?"
+      tr: "1928’de Ravel’in Bolero’suna dönüşecek bale müziğini kim ısmarladı?"
+      de: "Wer bestellte 1928 die Ballettmusik, aus der Ravels Boléro wurde?"
+    options:
+      - { en: The dancer Ida Rubinstein, tr: Dansçı Ida Rubinstein, de: Die Tänzerin Ida Rubinstein }
+      - { en: The impresario Sergei Diaghilev, tr: Empresaryo Sergey Diyagilev, de: Der Impresario Sergei Diaghilew }
+      - { en: The dancer Anna Pavlova, tr: Dansçı Anna Pavlova, de: Die Tänzerin Anna Pawlowa }
+      - { en: The Paris Conservatoire, tr: Paris Konservatuvarı, de: Das Pariser Conservatoire }
+    answer: 0
+    fact:
+      en: "Ravel first planned to orchestrate piano pieces by Albéniz, ran into a copyright problem, and wrote something new instead."
+      tr: "Ravel önce Albéniz’in piyano parçalarını orkestraya uyarlamayı düşündü, bir telif sorununa takıldı ve yeni bir şey yazdı."
+      de: "Zuerst wollte Ravel Klavierstücke von Albéniz orchestrieren, stieß auf ein Urheberrechtsproblem und schrieb stattdessen etwas Neues."
+    links: [ravel-bolero]
+    source: "app: content/en/pieces/ravel-bolero.md (The big picture); content/research/ravel-bolero.md §4"
+
+  - id: ravel-bolero-q4
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Ravel liked conductors to speed up gradually towards the end of Boléro."
+      tr: "Efsane mi, gerçek mi? Ravel, şeflerin Bolero’nun sonuna doğru yavaş yavaş hızlanmasından hoşlanırdı."
+      de: "Mythos oder Wahrheit? Ravel mochte es, wenn Dirigenten zum Ende des Boléro hin allmählich schneller wurden."
+    answer: myth
+    verdict:
+      en: "Myth. He wanted one steady tempo, and at a 1930 recording session he stopped the conductor for speeding up."
+      tr: "Efsane. Baştan sona tek ve sabit bir tempo istiyordu; 1930’daki bir kayıt seansında hızlanan şefi durdurdu."
+      de: "Mythos. Er wollte ein gleichbleibendes Tempo und unterbrach 1930 bei einer Aufnahmesitzung den Dirigenten, weil er schneller wurde."
+    fact:
+      en: "Ravel’s own recording of 1930 lasts about 15 minutes 50 seconds."
+      tr: "Ravel’in 1930’da yaptığı kendi kaydı yaklaşık 15 dakika 50 saniye sürüyor."
+      de: "Ravels eigene Aufnahme von 1930 dauert etwa 15 Minuten und 50 Sekunden."
+    links: [ravel-bolero]
+    source: "app: content/en/pieces/ravel-bolero.md (In this recording); content/research/ravel-bolero.md §4"
+
+  - id: ravel-bolero-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Around five minutes into Boléro, two instruments rarely heard in an orchestra of 1928 take the tune, one after the other. Which?"
+      tr: "Bolero’nun beşinci dakikası dolaylarında, 1928’in orkestrasında pek duyulmayan iki çalgı ezgiyi sırayla alıyor. Hangileri?"
+      de: "Nach etwa fünf Minuten übernehmen im Boléro nacheinander zwei Instrumente die Melodie, die man 1928 im Orchester selten hörte. Welche?"
+    options:
+      - { en: Tenor and soprano saxophone, tr: Tenor ve soprano saksafon, de: Tenor- und Sopransaxophon }
+      - { en: Banjo and accordion, tr: Banjo ve akordeon, de: Banjo und Akkordeon }
+      - { en: Two mandolins, tr: İki mandolin, de: Zwei Mandolinen }
+      - { en: Guitar and harmonium, tr: Gitar ve armonyum, de: Gitarre und Harmonium }
+    answer: 0
+    fact:
+      en: "At the premiere the stage showed a Spanish tavern, with a woman dancing on a long table; Ravel himself imagined a factory."
+      tr: "Prömiyerde sahnede bir İspanyol meyhanesi ve uzun bir masanın üstünde dans eden bir kadın vardı; Ravel ise bir fabrika hayal ediyordu."
+      de: "Bei der Uraufführung zeigte die Bühne eine spanische Schenke mit einer Frau, die auf einem langen Tisch tanzte; Ravel selbst stellte sich eine Fabrik vor."
+    links: [ravel-bolero]
+    source: "app: content/en/pieces/ravel-bolero.md (Listening stops; The big picture)"

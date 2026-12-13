@@ -1,0 +1,122 @@
+piece: bach-keyboard-concerto-1
+questions:
+  - id: bach-keyboard-concerto-1-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "How does Bach’s Keyboard Concerto No. 1 in D minor begin?"
+      tr: "Bach’ın Re minör 1. Klavye Konçertosu nasıl başlıyor?"
+      de: "Wie beginnt Bachs Cembalokonzert Nr. 1 d-Moll?"
+    options:
+      - { en: "Everyone on one bare line", tr: "Herkes tek bir çıplak çizgide", de: "Alle auf einer kahlen Linie" }
+      - { en: "The soloist alone", tr: "Solist tek başına", de: "Mit dem Solo allein" }
+      - { en: "A slow string introduction", tr: "Yaylılarla ağır bir giriş", de: "Mit langsamer Streichereinleitung" }
+      - { en: "Plucked chords in the strings", tr: "Yaylılarda parmakla çekilen akorlar", de: "Mit gezupften Akkorden" }
+    answer: 0
+    fact:
+      en: "Strings and soloist play in octaves, hard and insistent; the second movement opens in unison too, and the finale almost the same way."
+      tr: "Yaylılar ve solist oktavlarla, sert ve ısrarlı çalıyor; ikinci bölüm de unisonla açılıyor, final de neredeyse aynı biçimde."
+      de: "Streicher und Solo spielen in Oktaven, hart und beharrlich; auch der zweite Satz beginnt im Unisono, das Finale fast ebenso."
+    links: [bach-keyboard-concerto-1]
+    source: "app: content/en/pieces/bach-keyboard-concerto-1.md (I. Allegro; Threads)"
+
+  - id: bach-keyboard-concerto-1-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "After Bach’s death, this concerto was kept alive in the circle of which composer?"
+      tr: "Bach’ın ölümünden sonra bu konçerto hangi bestecinin çevresinde yaşatıldı?"
+      de: "Nach Bachs Tod wurde dieses Konzert im Kreis welches Komponisten lebendig gehalten?"
+    options:
+      - { en: "Felix Mendelssohn", tr: "Felix Mendelssohn", de: "Felix Mendelssohn Bartholdy" }
+      - { en: "Ludwig van Beethoven", tr: "Ludwig van Beethoven", de: "Ludwig van Beethoven" }
+      - { en: "Franz Liszt", tr: "Franz Liszt", de: "Franz Liszt" }
+      - { en: "Johannes Brahms", tr: "Johannes Brahms", de: "Johannes Brahms" }
+    answer: 0
+    fact:
+      en: "His sister Fanny played it in Berlin in 1824, and he played it in Leipzig in 1835."
+      tr: "Kız kardeşi Fanny eseri 1824’te Berlin’de çaldı, kendisi de 1835’te Leipzig’de."
+      de: "Seine Schwester Fanny spielte es 1824 in Berlin, er selbst 1835 in Leipzig."
+    links: [bach-keyboard-concerto-1]
+    source: "app: content/en/pieces/bach-keyboard-concerto-1.md (The big picture)"
+
+  - id: bach-keyboard-concerto-1-q3
+    format: four
+    difficulty: medium
+    prompt:
+      en: "For a long time scholars thought this concerto began life with another solo instrument, because its part is full of that instrument’s figures. Which?"
+      tr: "Araştırmacılar uzun süre bu konçertonun başka bir solo çalgı için doğduğunu düşündü, çünkü solo parti o çalgının figürleriyle dolu. Hangisi?"
+      de: "Lange glaubte die Forschung, das Konzert sei für ein anderes Soloinstrument entstanden, weil der Part voller typischer Figuren dafür ist. Welches?"
+    options:
+      - { en: "Violin", tr: "Keman", de: "Violine" }
+      - { en: "Oboe", tr: "Obua", de: "Oboe" }
+      - { en: "Flute", tr: "Flüt", de: "Flöte" }
+      - { en: "Lute", tr: "Lavta", de: "Laute" }
+    answer: 0
+    fact:
+      en: "In 2016 Christoph Wolff and Gregory Butler argued instead for an organ concerto from Bach’s first Leipzig years; the question is open."
+      tr: "2016’da Christoph Wolff ve Gregory Butler bunun yerine Bach’ın ilk Leipzig yıllarından bir org konçertosunu savundu; soru hâlâ açık."
+      de: "2016 plädierten Christoph Wolff und Gregory Butler stattdessen für ein Orgelkonzert aus Bachs ersten Leipziger Jahren; die Frage ist offen."
+    links: [bach-keyboard-concerto-1]
+    source: "app: content/en/pieces/bach-keyboard-concerto-1.md (The big picture, Threads); content/research/bach-keyboard-concerto-1.md"
+
+  - id: bach-keyboard-concerto-1-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The slow movement of Bach’s D minor keyboard concerto is built over what?"
+      tr: "Bach’ın Re minör klavye konçertosunun ağır bölümü neyin üzerine kurulu?"
+      de: "Worauf ist der langsame Satz von Bachs Cembalokonzert d-Moll aufgebaut?"
+    options:
+      - { en: "A repeating bass line", tr: "Tekrar eden bir bas çizgisi", de: "Eine wiederkehrende Basslinie" }
+      - { en: "A Lutheran chorale", tr: "Bir Luther korali", de: "Einen lutherischen Choral" }
+      - { en: "A folk song", tr: "Bir halk şarkısı", de: "Ein Volkslied" }
+      - { en: "One long held note", tr: "Uzun süre tutulan tek bir nota", de: "Einen einzigen langen Halteton" }
+    answer: 0
+    fact:
+      en: "The movement is in G minor, so all three movements are in minor keys: D minor, G minor, D minor."
+      tr: "Bölüm Sol minörde; böylece üç bölümün üçü de minör tonda: Re minör, Sol minör, Re minör."
+      de: "Der Satz steht in g-Moll, so stehen alle drei Sätze in Moll: d-Moll, g-Moll, d-Moll."
+    links: [bach-keyboard-concerto-1]
+    source: "app: content/en/pieces/bach-keyboard-concerto-1.md (II. Adagio; Threads)"
+
+  - id: bach-keyboard-concerto-1-q5
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Today the concerto is played on the harpsichord or, as in DailyClassical’s recording, on what?"
+      tr: "Bu konçerto bugün klavsenle ya da DailyClassical’daki kayıtta olduğu gibi neyle çalınıyor?"
+      de: "Heute spielt man das Konzert auf dem Cembalo oder, wie in der Aufnahme in DailyClassical, auf welchem Instrument?"
+    options:
+      - { en: "A modern piano", tr: "Modern piyano", de: "Einem modernen Flügel" }
+      - { en: "An organ", tr: "Org", de: "Einer Orgel" }
+      - { en: "A clavichord", tr: "Klavikord", de: "Einem Clavichord" }
+      - { en: "An accordion", tr: "Akordeon", de: "Einem Akkordeon" }
+    answer: 0
+    fact:
+      en: "Murray Perahia directs the Academy of St Martin in the Fields from the keyboard, as Bach would have directed from the harpsichord."
+      tr: "Murray Perahia, Academy of St Martin in the Fields’i klavyenin başından yönetiyor; Bach da klavsenin başından yönetirdi."
+      de: "Murray Perahia leitet die Academy of St Martin in the Fields vom Flügel aus, so wie Bach vom Cembalo aus geleitet hätte."
+    links: [bach-keyboard-concerto-1]
+    source: "app: content/en/pieces/bach-keyboard-concerto-1.md (The big picture; In this recording)"
+
+  - id: bach-keyboard-concerto-1-q6
+    format: painting
+    difficulty: medium
+    image: bach-keyboard-concerto-1
+    prompt:
+      en: "A 1748 view of Dresden, the dome of the Frauenkirche over the river. Which piece does this painting go with in DailyClassical?"
+      tr: "Dresden’in 1748’den bir görünümü, nehrin üzerinde Frauenkirche’nin kubbesi. Tablo DailyClassical’da hangi esere eşlik ediyor?"
+      de: "Dresden im Jahr 1748, die Kuppel der Frauenkirche über dem Fluss. Zu welchem Werk gehört das Bild in DailyClassical?"
+    options:
+      - { piece: bach-keyboard-concerto-1, en: "Bach: Keyboard Concerto No. 1", tr: "Bach: 1. Klavye Konçertosu", de: "Bach: Cembalokonzert Nr. 1" }
+      - { piece: bach-mass-in-b-minor, en: "Bach: Mass in B minor", tr: "Bach: Si minör Missa", de: "Bach: Messe h-Moll" }
+      - { piece: handel-music-for-the-royal-fireworks, en: "Handel: Royal Fireworks", tr: "Händel: Kraliyet Havai Fişekleri", de: "Händel: Feuerwerksmusik" }
+      - { piece: bach-orchestral-suite-3, en: "Bach: Orchestral Suite No. 3", tr: "Bach: 3. Orkestra Süiti", de: "Bach: Orchestersuite Nr. 3" }
+    answer: 0
+    fact:
+      en: "Bach played the new Silbermann organ in the Frauenkirche in 1736; one theory links these concertos to his visit to Dresden in 1738."
+      tr: "Bach 1736’da Frauenkirche’nin yeni Silbermann orgunu çaldı; bir görüş bu konçertoları onun 1738’deki Dresden ziyaretine bağlıyor."
+      de: "Bach spielte 1736 die neue Silbermann-Orgel der Frauenkirche; eine These verbindet diese Konzerte mit seinem Dresdner Besuch von 1738."
+    links: [bach-keyboard-concerto-1]
+    source: "app: content/en/pieces/bach-keyboard-concerto-1.md (painting, pairing_note; The big picture)"

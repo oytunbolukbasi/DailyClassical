@@ -1,0 +1,100 @@
+piece: brahms-clarinet-quintet
+questions:
+  - id: brahms-clarinet-quintet-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Brahms wrote his Clarinet Quintet after hearing one clarinettist play in 1891. Who?"
+      tr: "Brahms Klarnet Beşlisi’ni 1891’de bir klarnetçiyi dinledikten sonra yazdı. Kimi?"
+      de: "Brahms schrieb sein Klarinettenquintett, nachdem er 1891 einen Klarinettisten gehört hatte. Wen?"
+    options:
+      - { en: "Richard Mühlfeld", tr: "Richard Mühlfeld", de: "Richard Mühlfeld" }
+      - { en: "Anton Stadler", tr: "Anton Stadler", de: "Anton Stadler" }
+      - { en: "Heinrich Baermann", tr: "Heinrich Baermann", de: "Heinrich Baermann" }
+      - { en: "Karl Leister", tr: "Karl Leister", de: "Karl Leister" }
+    answer: 0
+    fact:
+      en: "Mühlfeld played in the court orchestra at Meiningen and gave the first performance with the Joachim Quartet in November 1891."
+      tr: "Mühlfeld, Meiningen saray orkestrasında çalıyordu; eserin ilk seslendirmesini Kasım 1891’de Joachim Dörtlüsü’yle yaptı."
+      de: "Mühlfeld spielte in der Meininger Hofkapelle und brachte das Werk im November 1891 mit dem Joachim-Quartett erstmals zu Gehör."
+    links: [brahms-clarinet-quintet]
+    source: "app: content/en/pieces/brahms-clarinet-quintet.md (The big picture); content/research/brahms-clarinet-quintet.md (facts)"
+
+  - id: brahms-clarinet-quintet-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "One clarinet and a string quartet: Brahms took this line-up from an earlier composer’s Clarinet Quintet. Whose?"
+      tr: "Bir klarnet ve bir yaylı dörtlü: Brahms bu kadroyu daha önceki bir bestecinin Klarnet Beşlisi’nden aldı. Kimin?"
+      de: "Eine Klarinette und ein Streichquartett: Brahms übernahm diese Besetzung aus dem Klarinettenquintett eines früheren Komponisten. Von wem?"
+    options:
+      - { en: "Mozart", tr: "Mozart", de: "Mozart" }
+      - { en: "Haydn", tr: "Haydn", de: "Haydn" }
+      - { en: "Beethoven", tr: "Beethoven", de: "Beethoven" }
+      - { en: "Schubert", tr: "Schubert", de: "Schubert" }
+    answer: 0
+    fact:
+      en: "Brahms also follows Mozart in ending with a set of variations: a theme and five variations in B minor."
+      tr: "Brahms eserini Mozart gibi bir varyasyonlar dizisiyle bitirir: Si minörde bir tema ve beş varyasyon."
+      de: "Wie Mozart schließt auch Brahms mit Variationen: einem Thema mit fünf Variationen in h-Moll."
+    links: [brahms-clarinet-quintet, mozart-clarinet-quintet]
+    source: "app: content/en/pieces/brahms-clarinet-quintet.md (The big picture; IV. Con moto); content/research/brahms-clarinet-quintet.md (facts)"
+
+  - id: brahms-clarinet-quintet-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Shortly before writing the Clarinet Quintet, Brahms thought he had written enough and could retire."
+      tr: "Efsane mi, gerçek mi? Klarnet Beşlisi’ni yazmadan kısa süre önce Brahms yeterince beste yaptığını ve emekli olabileceğini düşünüyordu."
+      de: "Mythos oder Wahrheit? Kurz vor dem Klarinettenquintett glaubte Brahms, genug geschrieben zu haben, und dachte ans Aufhören."
+    answer: fact
+    verdict:
+      en: "Fact. In 1890, aged 57, he believed he could stop composing, until he heard Mühlfeld."
+      tr: "Gerçek. 1890’da, 57 yaşında besteciliği bırakabileceğine inanıyordu; ta ki Mühlfeld’i dinleyene dek."
+      de: "Wahrheit. 1890, mit 57 Jahren, glaubte er, mit dem Komponieren aufhören zu können, bis er Mühlfeld hörte."
+    fact:
+      en: "In the summer of 1891 at Bad Ischl, in the Austrian Alps, he wrote two works for Mühlfeld: a Clarinet Trio and this Quintet."
+      tr: "1891 yazında Avusturya Alpleri’ndeki Bad Ischl’de Mühlfeld için iki eser yazdı: bir Klarnet Üçlüsü ve bu Beşli."
+      de: "Im Sommer 1891 schrieb er in Bad Ischl in den österreichischen Alpen zwei Werke für Mühlfeld: ein Klarinettentrio und dieses Quintett."
+    links: [brahms-clarinet-quintet]
+    source: "app: content/en/pieces/brahms-clarinet-quintet.md (The big picture); content/research/brahms-clarinet-quintet.md (facts)"
+
+  - id: brahms-clarinet-quintet-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The quintet ends where it began. What returns in the last pages of the finale?"
+      tr: "Beşli başladığı yerde bitiyor. Finalin son sayfalarında ne geri dönüyor?"
+      de: "Das Quintett endet, wo es begann. Was kehrt auf den letzten Seiten des Finales wieder?"
+    options:
+      - { en: "The first movement’s opening", tr: "Birinci bölümün açılışı", de: "Der Beginn des ersten Satzes" }
+      - { en: "The Adagio’s main melody", tr: "Adagio’nun ana melodisi", de: "Die Hauptmelodie des Adagios" }
+      - { en: "A theme by Mozart", tr: "Mozart’tan bir tema", de: "Ein Thema von Mozart" }
+      - { en: "A Hungarian dance", tr: "Bir Macar dansı", de: "Ein ungarischer Tanz" }
+    answer: 0
+    fact:
+      en: "The violins’ wavering opening figure frames the whole work; Brahms even leaves it out of the first movement’s repeat."
+      tr: "Kemanların dalgalanan açılış figürü bütün eseri çerçeveler; Brahms onu birinci bölümün tekrarından bile çıkarır."
+      de: "Die schwankende Anfangsfigur der Violinen rahmt das ganze Werk; Brahms lässt sie sogar in der Wiederholung des ersten Satzes weg."
+    links: [brahms-clarinet-quintet]
+    source: "app: content/en/pieces/brahms-clarinet-quintet.md (I. Allegro, Things to notice; IV. Con moto; Threads); content/research/brahms-clarinet-quintet.md (Hansen)"
+
+  - id: brahms-clarinet-quintet-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In the Adagio the strings play muted throughout. In what style is the wild, florid middle section?"
+      tr: "Adagio boyunca yaylılar sordinli çalıyor. Çılgın, süslü orta kısım hangi üslupta?"
+      de: "Im Adagio spielen die Streicher durchgehend mit Dämpfer. In welchem Stil steht der wilde, verzierte Mittelteil?"
+    options:
+      - { en: "Hungarian “gypsy” style", tr: "Macar “Çingene” üslubu", de: "Ungarischer „Zigeunerstil“" }
+      - { en: "Viennese waltz", tr: "Viyana valsi", de: "Wiener Walzer" }
+      - { en: "Baroque fugue", tr: "Barok füg", de: "Barocke Fuge" }
+      - { en: "Spanish bolero", tr: "İspanyol bolerosu", de: "Spanischer Bolero" }
+    answer: 0
+    fact:
+      en: "That outburst holds the only fortissimo marking in the whole movement."
+      tr: "Bu patlama, bütün bölümdeki tek fortissimo işaretini taşır."
+      de: "In diesem Ausbruch steht die einzige Fortissimo-Angabe des ganzen Satzes."
+    links: [brahms-clarinet-quintet]
+    source: "app: content/en/pieces/brahms-clarinet-quintet.md (II. Adagio); content/research/brahms-clarinet-quintet.md (Hansen, II: only fortissimo at m. 70)"

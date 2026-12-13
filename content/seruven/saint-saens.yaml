@@ -1,0 +1,300 @@
+# Generated from content/drafts/seruven/saint-saens.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: saint-saens
+moments:
+- id: saint-saens-a
+  letter: A
+  free: true
+  year: 1846
+  title:
+    en: The ten-year-old at the Salle Pleyel
+    tr: Salle Pleyel’deki on yaşındaki çocuk
+    de: Der Zehnjährige im Salle Pleyel
+  place:
+    en: Paris · Salle Pleyel · 6 May 1846
+    tr: Paris · Salle Pleyel · 6 Mayıs 1846
+    de: Paris · Salle Pleyel · 6. Mai 1846
+  hook_image: saint-saens-A
+  cards:
+  - kind: hook
+    text:
+      en: A ten-year-old boy walks out to play two piano concertos with an orchestra, by Mozart and Beethoven, from memory.
+      tr: 'On yaşında bir çocuk, bir orkestrayla iki piyano konçertosu çalmak için sahneye çıkıyor: Mozart ve Beethoven, ezbere.'
+      de: Ein zehnjähriger Junge tritt auf, um mit Orchester zwei Klavierkonzerte zu spielen, von Mozart und Beethoven, auswendig.
+    status: P
+  - kind: text
+    text:
+      en: Camille Saint-Saëns was born in Paris in 1835. His father died of tuberculosis when the baby was a few months old. His mother and her aunt, Charlotte Masson, brought him up, and it was his great-aunt who taught him the piano.
+      tr: Camille Saint-Saëns 1835’te Paris’te doğdu. Babası, bebek daha birkaç aylıkken veremden öldü. Onu annesi ve annesinin teyzesi Charlotte Masson büyüttü; piyanoyu da ona bu büyük teyze öğretti.
+      de: Camille Saint-Saëns kam 1835 in Paris zur Welt. Sein Vater starb an Tuberkulose, als das Kind erst wenige Monate alt war. Die Mutter und deren Tante Charlotte Masson zogen ihn groß, und die Großtante brachte ihm das Klavierspiel bei.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Camille_Saint-Sa%C3%ABns_en_1846_-_btv1b10219798k.jpg
+      credit: The 1846 portrait
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: He had perfect pitch before he was three. A little piano piece of his, dated 22 March 1839, is said to survive in the Bibliothèque nationale in Paris. At seven he became a pupil of the pianist Camille Stamaty.
+      tr: Üç yaşına gelmeden mutlak kulağı vardı. 22 Mart 1839 tarihli küçük bir piyano parçasının Paris’teki Fransa Ulusal Kütüphanesi’nde durduğu söyleniyor. Yedi yaşında piyanist Camille Stamaty’nin öğrencisi oldu.
+      de: Schon vor seinem dritten Geburtstag hatte er das absolute Gehör. Ein kleines Klavierstück von ihm, datiert auf den 22. März 1839, soll in der Bibliothèque nationale in Paris erhalten sein. Mit sieben wurde er Schüler des Pianisten Camille Stamaty.
+    status: P
+  - kind: text
+    text:
+      en: 'The debut programme was serious: Mozart’s Piano Concerto in B flat, K. 450, and Beethoven’s Third Concerto, with Bach, Handel and others in between. As an encore, the story goes, the boy offered to play any of Beethoven’s 32 sonatas from memory.'
+      tr: 'Konserin programı ciddiydi: Mozart’ın Si bemol majör Piyano Konçertosu (K. 450) ve Beethoven’ın 3. Konçertosu, aralarında da Bach, Händel ve başkaları. Anlatılana göre çocuk, bis olarak Beethoven’ın 32 sonatından istenen herhangi birini ezbere çalmayı önerdi.'
+      de: 'Das Programm war anspruchsvoll: Mozarts Klavierkonzert B-Dur KV 450 und Beethovens 3. Klavierkonzert, dazwischen Bach, Händel und andere. Als Zugabe, so heißt es, bot der Junge an, jede beliebige der 32 Klaviersonaten Beethovens auswendig zu spielen.'
+    status: P
+  - kind: text
+    text:
+      en: At thirteen he entered the Paris Conservatoire, and in 1851 he won its top prize for organ. Yet the Prix de Rome, France’s great award for young composers, eluded him twice, in 1852 and again in 1864.
+      tr: On üç yaşında Paris Konservatuvarı’na girdi ve 1851’de orgda birincilik ödülünü kazandı. Ama Fransa’nın genç bestecilere verdiği en büyük ödül olan Roma Ödülü, 1852’de ve 1864’te, iki kez elinden kaçtı.
+      de: Mit dreizehn kam er ans Pariser Conservatoire und gewann 1851 den ersten Preis im Fach Orgel. Den Prix de Rome, die wichtigste französische Auszeichnung für junge Komponisten, verfehlte er dagegen zweimal, 1852 und 1864.
+    status: D
+  - kind: text
+    text:
+      en: The critic Harold C. Schonberg later called him the most remarkable child prodigy in history, Mozart included. Fifty years after his debut, on 2 June 1896, Saint-Saëns returned to the Salle Pleyel to play the premiere of his own Fifth Piano Concerto.
+      tr: Eleştirmen Harold C. Schonberg sonradan onu, Mozart da dahil, tarihin en dikkate değer harika çocuğu olarak niteledi. İlk konserinden elli yıl sonra, 2 Haziran 1896’da Saint-Saëns Salle Pleyel’e döndü ve kendi 5. Piyano Konçertosu’nun ilk seslendirmesini yaptı.
+      de: Der Kritiker Harold C. Schonberg nannte ihn später das bemerkenswerteste Wunderkind der Geschichte, Mozart eingeschlossen. Fünfzig Jahre nach seinem Debüt, am 2. Juni 1896, kehrte Saint-Saëns in die Salle Pleyel zurück und spielte die Uraufführung seines eigenen 5. Klavierkonzerts.
+    status: D
+  - kind: listen
+    piece: saint-saens-introduction-and-rondo-capriccioso
+    text:
+      en: 'In 1859 the former prodigy wrote a concerto for a new one: the Spanish violinist Pablo de Sarasate, then fifteen. In 1863 this showpiece followed for him.'
+      tr: '1859’da eskinin harika çocuğu yeni bir harika çocuk için konçerto yazdı: O sırada on beş yaşında olan İspanyol kemancı Pablo de Sarasate. 1863’te onun için bu gösteri parçası geldi.'
+      de: '1859 schrieb das einstige Wunderkind ein Konzert für ein neues: den spanischen Geiger Pablo de Sarasate, damals fünfzehn. 1863 folgte für ihn dieses Bravourstück.'
+    status: D
+  - kind: sources
+    items:
+    - Opéra national de Paris, exhibition *Saint-Saëns, un esprit libre* (2021–22)
+    - 'Brian Rees, *Camille Saint-Saëns: A Life* (1999)'
+    - Harold C. Schonberg, *The Lives of the Great Composers* (1970)
+- id: saint-saens-d
+  letter: D
+  free: false
+  year: 1870
+  title:
+    en: The painter who sang Samson
+    tr: Samson’u söyleyen ressam
+    de: Der Maler, der den Samson sang
+  place:
+    en: Paris · 1870
+    tr: Paris · 1870
+    de: Paris · 1870
+  hook_image: saint-saens-D
+  cards:
+  - kind: hook
+    text:
+      en: A few friends sing through the second act of an unfinished opera, *Samson et Dalila*. Saint-Saëns, 34, plays the orchestra at the piano. His Samson is a painter.
+      tr: Birkaç dost, bitmemiş bir operanın, *Samson ve Dalila*’nın ikinci perdesini baştan sona söylüyor. 34 yaşındaki Saint-Saëns orkestrayı piyanoda çalıyor. Samson’u bir ressam söylüyor.
+      de: Ein paar Freunde singen den zweiten Akt einer unvollendeten Oper, *Samson et Dalila*. Saint-Saëns, 34, spielt den Orchesterpart am Klavier. Sein Samson ist ein Maler.
+    status: D
+  - kind: text
+    text:
+      en: 'Henri Regnault, 26, was the painter of the moment: his *Salomé* had been a success at that spring’s Paris Salon. He was also a fine amateur tenor. More than forty years later, Saint-Saëns still remembered the charm of his voice.'
+      tr: '26 yaşındaki Henri Regnault günün ressamıydı: *Salomé*’si o bahar Paris Salonu’nda beğeni toplamıştı. Aynı zamanda iyi bir amatör tenordu. Saint-Saëns kırk yılı aşkın bir süre sonra bile onun sesinin büyüsünü hatırlıyordu.'
+      de: 'Henri Regnault, 26, war der Maler der Stunde: Seine *Salomé* hatte im Frühjahr im Pariser Salon Erfolg gehabt. Er war außerdem ein begabter Amateurtenor. Noch mehr als vierzig Jahre später erinnerte sich Saint-Saëns an den Reiz seiner Stimme.'
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Henri_Regnault_(French,_Paris_1843%E2%80%931871_Buzenval)_-_Salom%C3%A9_-_Google_Art_Project.jpg
+      credit: Henri Regnault, Salomé, 1870, Metropolitan Museum of Art
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: The act was not yet orchestrated, so Saint-Saëns improvised the orchestra at the piano while the singers read from part books. Augusta Holmès, a young composer, sang Dalila; the singing teacher Romain Bussine took the High Priest.
+      tr: Perde henüz orkestralanmamıştı; Saint-Saëns orkestrayı piyanoda doğaçlama çaldı, şarkıcılar da partilerini ses defterlerinden okudu. Dalila’yı genç besteci Augusta Holmès, Başrahip’i şan öğretmeni Romain Bussine söyledi.
+      de: Der Akt war noch nicht instrumentiert, also improvisierte Saint-Saëns den Orchesterpart am Klavier, und gesungen wurde aus Stimmheften. Die junge Komponistin Augusta Holmès sang die Dalila, der Gesangslehrer Romain Bussine den Oberpriester.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Augusta_Holmes.jpg
+      credit: André Taponier, Augusta Holmès, 1880s
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Within weeks France was at war with Prussia, and by September Paris was under siege. Saint-Saëns served in the National Guard; Regnault took up arms too. During the siege Saint-Saëns played a new *Marche héroïque* on two pianos with a friend, Albert Lavignac.
+      tr: Birkaç hafta içinde Fransa Prusya’yla savaşa girdi; eylülde Paris kuşatıldı. Saint-Saëns Ulusal Muhafız’da görev yaptı; Regnault da silaha sarıldı. Kuşatma sırasında Saint-Saëns, dostu Albert Lavignac’la iki piyanoda yeni bir *Marche héroïque* (Kahramanlık Marşı) çaldı.
+      de: Wenige Wochen später war Frankreich im Krieg mit Preußen, und im September begann die Belagerung von Paris. Saint-Saëns diente in der Nationalgarde, auch Regnault griff zu den Waffen. Während der Belagerung spielte Saint-Saëns mit seinem Freund Albert Lavignac einen neuen *Marche héroïque* auf zwei Klavieren.
+    status: P
+  - kind: text
+    text:
+      en: On 19 January 1871, in the last great sortie from the besieged city, at Buzenval, Regnault, 27, was shot and killed. Nine days later an armistice was signed. Saint-Saëns dedicated the march to his friend’s memory.
+      tr: 19 Ocak 1871’de, kuşatılmış şehirden yapılan son büyük çıkış harekâtında, Buzenval’de, 27 yaşındaki Regnault vurularak öldü. Dokuz gün sonra ateşkes imzalandı. Saint-Saëns marşı dostunun anısına adadı.
+      de: Am 19. Januar 1871 fiel Regnault, 27 Jahre alt, bei Buzenval, im letzten großen Ausfall aus der belagerten Stadt. Neun Tage später wurde der Waffenstillstand unterzeichnet. Saint-Saëns widmete den Marsch dem Andenken des Freundes.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Henri_Regnault_par_Berthaud_BNF_Gallica.jpg
+      credit: Michel Berthaud, photograph of Henri Regnault, c. 1865
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: That spring, when the Paris Commune rose, Saint-Saëns left for London. He gave recitals and studied Handel’s manuscripts in the royal library. In Paris, his superior at the Madeleine, the Abbé Deguerry, was killed by the insurgents.
+      tr: O bahar Paris Komünü ayaklanınca Saint-Saëns Londra’ya gitti. Orada resitaller verdi ve kraliyet kütüphanesinde Händel’in el yazmalarını inceledi. Paris’te ise La Madeleine’deki amiri Rahip Deguerry, ayaklanmacılar tarafından öldürüldü.
+      de: Als im Frühjahr die Pariser Kommune ausbrach, ging Saint-Saëns nach London. Er gab dort Klavierabende und studierte in der königlichen Bibliothek Händels Manuskripte. In Paris wurde unterdessen sein Vorgesetzter an der Madeleine, Abbé Deguerry, von den Aufständischen getötet.
+    status: D
+  - kind: listen
+    piece: saint-saens-cello-concerto-1
+    text:
+      en: Back in Paris, he wrote a cello concerto in 1872 for Auguste Tolbecque. Its premiere at the Conservatoire’s concerts showed that the musical establishment now took him seriously.
+      tr: Paris’e dönünce 1872’de viyolonselci Auguste Tolbecque için bir konçerto yazdı. Konservatuvar konserlerindeki ilk seslendirmesi, müzik çevrelerinin onu artık ciddiye aldığını gösterdi.
+      de: Zurück in Paris schrieb er 1872 ein Cellokonzert für Auguste Tolbecque. Die Uraufführung in den Konzerten des Conservatoire zeigte, dass man ihn in den tonangebenden Kreisen nun ernst nahm.
+    status: D
+  - kind: sources
+    items:
+    - Steven Huebner, *French Opera at the Fin de Siècle* (1999)
+    - Jean Bonnerot, *C. Saint-Saëns, sa vie et son œuvre* (1923)
+    - Henri Cazalis, *Henri Regnault, sa vie et son œuvre* (1872)
+    - 'Brian Rees, *Camille Saint-Saëns: A Life* (1999)'
+- id: saint-saens-b
+  letter: B
+  free: false
+  year: 1872
+  title:
+    en: Liszt and the opera Paris did not want
+    tr: Liszt ve Paris’in istemediği opera
+    de: Liszt und die Oper, die Paris nicht wollte
+  place:
+    en: Weimar · 1872
+    tr: Weimar · 1872
+    de: Weimar · 1872
+  hook_image: saint-saens-B
+  cards:
+  - kind: hook
+    text:
+      en: Saint-Saëns, 36, plays Franz Liszt music from an unfinished opera about Samson and Delilah. Paris has no interest in it. Liszt does.
+      tr: 36 yaşındaki Saint-Saëns, Franz Liszt’e Samson ile Dalila üzerine bitmemiş bir operadan bölümler çalıyor. Paris bu operayla ilgilenmiyor. Liszt ilgileniyor.
+      de: Saint-Saëns, 36, spielt Franz Liszt Musik aus einer unvollendeten Oper über Samson und Dalila vor. Paris interessiert sich nicht dafür. Liszt schon.
+    status: P
+  - kind: text
+    text:
+      en: They went back a long way. In 1858 Saint-Saëns, 22, became organist of the Madeleine, the official church of the Second Empire. Liszt heard him play there and declared him the greatest organist in the world.
+      tr: Aralarındaki bağ eskiye dayanıyordu. 1858’de 22 yaşındaki Saint-Saëns, İkinci İmparatorluğun resmî kilisesi La Madeleine’in orgcusu oldu. Liszt onu orada dinledi ve dünyanın en büyük orgcusu olduğunu söyledi.
+      de: Die beiden kannten sich lange. 1858 wurde der 22-jährige Saint-Saëns Organist an der Madeleine, der offiziellen Kirche des Zweiten Kaiserreichs. Liszt hörte ihn dort spielen und erklärte ihn zum größten Organisten der Welt.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Organ_of_La_Madeleine_1846.jpg
+      credit: The organ of the Madeleine, L’Illustration, 1846
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: In 1867 he began a work on Samson and Delilah, first as an oratorio, then as an opera. Paris distrusted a Bible story on the opera stage. In 1870 war broke out between France and Prussia, and he put the score aside.
+      tr: 1867’de Samson ile Dalila üzerine bir esere başladı; önce oratoryo, sonra opera olarak. Paris, Kutsal Kitap’tan bir öykünün opera sahnesine çıkmasına kuşkuyla bakıyordu. 1870’te Fransa ile Prusya arasında savaş çıktı ve Saint-Saëns partisyonu bir kenara koydu.
+      de: 1867 begann er ein Werk über Samson und Dalila, zuerst als Oratorium, dann als Oper. Paris misstraute einer biblischen Geschichte auf der Opernbühne. 1870 brach der Deutsch-Französische Krieg aus, und Saint-Saëns legte die Partitur beiseite.
+    status: D
+  - kind: text
+    text:
+      en: After the war he visited Liszt in Weimar, where Liszt had long directed the court’s music. Liszt urged him to finish the opera and offered to stage it there, though it was far from finished. Saint-Saëns completed the score in 1876.
+      tr: Savaştan sonra Liszt’i, uzun yıllar saray müziğini yönettiği Weimar’da ziyaret etti. Liszt operayı bitirmesi için onu yüreklendirdi ve eser daha bitmekten çok uzakken orada sahnelemeyi önerdi. Saint-Saëns partisyonu 1876’da tamamladı.
+      de: Nach dem Krieg besuchte er Liszt in Weimar, wo dieser lange die Hofmusik geleitet hatte. Liszt drängte ihn, die Oper zu vollenden, und bot an, sie dort aufzuführen, obwohl sie noch längst nicht fertig war. Saint-Saëns schloss die Partitur 1876 ab.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Liszt-1870.jpg
+      credit: Hanfstaengl’s 1870 photograph of Liszt
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: On 2 December 1877 *Samson et Dalila* opened at the Weimar court theatre, sung in German, under Liszt’s successor Eduard Lassen. Weimar cheered. France first staged it in 1890, in Rouen; the Paris Opéra waited until 1892.
+      tr: 2 Aralık 1877’de *Samson ve Dalila*, Liszt’in halefi Eduard Lassen yönetiminde, Weimar Saray Tiyatrosu’nda Almanca olarak sahnelendi. Weimar alkışladı. Fransa operayı ilk kez 1890’da Rouen’da sahneledi; Paris Operası ise 1892’ye kadar bekledi.
+      de: Am 2. Dezember 1877 kam *Samson et Dalila* am Weimarer Hoftheater heraus, auf Deutsch gesungen, unter Liszts Nachfolger Eduard Lassen. Weimar jubelte. Frankreich spielte die Oper erst 1890 in Rouen, die Pariser Opéra sogar erst 1892.
+    status: D
+  - kind: text
+    text:
+      en: In 1886 Saint-Saëns wrote his “Organ” Symphony for London and meant it for Liszt, who thanked him by letter that June. Liszt died on 31 July. The score appeared “to the memory of Franz Liszt”.
+      tr: 1886’da Saint-Saëns, “Org” Senfonisi’ni Londra için yazdı ve Liszt’e adamak istedi; Liszt o haziran bir mektupla teşekkür etti. Liszt 31 Temmuz’da öldü. Partisyon “Franz Liszt’in anısına” ibaresiyle yayımlandı.
+      de: 1886 schrieb Saint-Saëns seine „Orgelsinfonie“ für London und bestimmte sie für Liszt, der sich im Juni brieflich dafür bedankte. Liszt starb am 31. Juli. Die Partitur erschien „dem Andenken Franz Liszts“.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:23_lettres_de_Franz_Liszt_%C3%A0_Camille_Saint-Sa%C3%ABns_(manuscrit_autographe)_-_btv1b53199918s_(79_of_86).jpg
+      credit: A page from Liszt’s letters to Saint-Saëns (BnF, 23 autograph letters, 1867–1886)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: listen
+    piece: saint-saens-symphony-3
+    text:
+      en: Listen for the organ, the instrument Liszt said he played better than anyone in the world. It waits almost ten minutes for its first note.
+      tr: Liszt’in, onun dünyada herkesten iyi çaldığını söylediği çalgıya, orga kulak verin. İlk notası için neredeyse on dakika bekliyor.
+      de: Achten Sie auf die Orgel, das Instrument, das er nach Liszts Urteil besser spielte als jeder andere auf der Welt. Sie wartet fast zehn Minuten auf ihren ersten Ton.
+    status: D
+  - kind: sources
+    items:
+    - Liszt’s letters to Saint-Saëns, 1867–1886 (Bibliothèque nationale de France)
+    - 'Brian Rees, *Camille Saint-Saëns: A Life* (1999)'
+    - Hugh Macdonald, *Saint-Saëns and the Stage* (2019)
+- id: saint-saens-c
+  letter: C
+  free: false
+  year: 1886
+  title:
+    en: The joke he locked away
+    tr: Kilit altına aldığı şaka
+    de: Der Scherz, den er wegschloss
+  place:
+    en: Paris · Mardi Gras, 9 March 1886
+    tr: Paris · Karnaval Salısı, 9 Mart 1886
+    de: Paris · Faschingsdienstag, 9. März 1886
+  hook_image: saint-saens-C
+  cards:
+  - kind: hook
+    text:
+      en: In the home of the cellist Charles Lebouc, friends hear a new “grand zoological fantasy”. Its composer, Saint-Saëns, 50, will not let the public hear it while he lives.
+      tr: Viyolonselci Charles Lebouc’un evinde dostlar yeni bir “büyük zoolojik fantezi” dinliyor. Bestecisi 50 yaşındaki Saint-Saëns, yaşadığı sürece eserin halka çalınmasına izin vermeyecek.
+      de: Im Haus des Cellisten Charles Lebouc hören Freunde eine neue „große zoologische Fantasie“. Ihr Komponist, Saint-Saëns, 50, wird sie zu Lebzeiten nicht öffentlich spielen lassen.
+    status: D
+  - kind: text
+    text:
+      en: He had written it that February on holiday in a small Austrian village, while he was also at work on his “Organ” Symphony for London. To his publisher, Durand, he admitted that he was writing something for Mardi Gras.
+      tr: Eseri o şubat, Avusturya’da küçük bir köyde tatildeyken yazmıştı; aynı sırada Londra için “Org” Senfonisi üzerinde de çalışıyordu. Yayıncısı Durand’a, Karnaval Salısı için bir şey yazdığını itiraf etti.
+      de: Er hatte das Werk im Februar während eines Urlaubs in einem kleinen österreichischen Dorf geschrieben, zur selben Zeit wie seine „Orgelsinfonie“ für London. Seinem Verleger Durand gestand er, er schreibe etwas für den Faschingsdienstag.
+    status: D
+  - kind: quote
+    text:
+      en: "“But it’s such fun!”"
+      tr: "“Ama öyle eğlenceli ki!”"
+      de: "„Aber es macht solchen Spaß!“"
+    original: "« Mais c’est si amusant ! »"
+    attribution:
+      en: Saint-Saëns to his publisher Durand, 9 February 1886
+      tr: Saint-Saëns’tan yayıncısı Durand’a, 9 Şubat 1886
+      de: Saint-Saëns an seinen Verleger Durand, 9. Februar 1886
+    status: D
+  - kind: text
+    text:
+      en: Fourteen short pieces make up the zoo. Tortoises dance Offenbach’s can-can in slow motion; an elephant waltzes to Berlioz on the double bass; the “Pianists” practise scales “in the hesitant style of a beginner”.
+      tr: Bu hayvanat bahçesi on dört kısa parçadan oluşuyor. Kaplumbağalar Offenbach’ın kankanını ağır çekimde dans ediyor; bir fil, kontrbasta Berlioz’un bir valsine ayak uyduruyor; “Piyanistler” gamlarını “acemi birinin tereddütlü üslubuyla” çalışıyor.
+      de: Vierzehn kurze Stücke bilden den Zoo. Schildkröten tanzen Offenbachs Cancan in Zeitlupe, ein Elefant walzt auf dem Kontrabass zu Berlioz, und die „Pianisten“ üben Tonleitern „im zögernden Stil eines Anfängers“.
+    status: D
+  - kind: text
+    text:
+      en: It was played again at Mid-Lent. On 2 April, at the singer Pauline Viardot’s house, the listeners included Liszt, visiting Paris that spring; he is said to have admired the orchestration. Public performances, though, Saint-Saëns would not allow.
+      tr: Eser Mi-Carême’de, perhizin ortasındaki şenlikte yeniden çalındı. 2 Nisan’da şarkıcı Pauline Viardot’nun evindeki dinleyiciler arasında, o bahar Paris’e gelen Liszt de vardı; orkestrasyona hayran kaldığı anlatılır. Ama Saint-Saëns halka açık konserlere izin vermiyordu.
+      de: Zur Mi-Carême, dem Mittfastenfest, wurde das Werk wieder gespielt. Am 2. April saß im Haus der Sängerin Pauline Viardot auch Liszt unter den Gästen, der in jenem Frühjahr Paris besuchte; die Instrumentierung soll ihm gefallen haben. Öffentliche Aufführungen aber erlaubte Saint-Saëns nicht.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Franz_Liszt_by_Nadar,_March_1886.png
+      credit: Nadar, Franz Liszt, Paris, March 1886
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'He feared the joke would harm his name as a serious composer. He banned performances in his lifetime and let only one piece be published: “The Swan”, for cello and piano, in 1887. It became a favourite of cellists everywhere.'
+      tr: 'Bu şakanın ciddi bir besteci olarak adına zarar vermesinden korkuyordu. Sağlığında çalınmasını yasakladı ve yalnızca bir parçanın yayımlanmasına izin verdi: 1887’de viyolonsel ve piyano için “Kuğu”. Kuğu, her yerde viyolonselcilerin en sevdiği parçalardan biri oldu.'
+      de: 'Er fürchtete, der Scherz könne seinem Ruf als ernsthafter Komponist schaden. Er untersagte Aufführungen zu Lebzeiten und gab nur ein Stück zum Druck frei: „Der Schwan“ für Violoncello und Klavier, 1887. Das Stück wurde überall zum Liebling der Cellistinnen und Cellisten.'
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Charles_Lebouc_-_btv1b8421794d.jpg
+      credit: Charles Lebouc, photograph
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Saint-Saëns died in Algiers on 16 December 1921, aged 86. His will released the rest. On 25 February 1922 Gabriel Pierné conducted the first public performance in Paris. Today it is one of his best-known works.
+      tr: Saint-Saëns 16 Aralık 1921’de, 86 yaşında Cezayir’de öldü. Vasiyeti eserin geri kalanının da yolunu açtı. 25 Şubat 1922’de Gabriel Pierné, Paris’teki ilk halka açık seslendirmeyi yönetti. Bugün en tanınmış eserlerinden biri.
+      de: Saint-Saëns starb am 16. Dezember 1921 mit 86 Jahren in Algier. Sein Testament gab das übrige Werk frei. Am 25. Februar 1922 dirigierte Gabriel Pierné in Paris die erste öffentliche Aufführung. Heute gehört der *Karneval der Tiere* zu seinen bekanntesten Werken.
+    status: D
+  - kind: listen
+    piece: saint-saens-danse-macabre
+    text:
+      en: 'In “Fossils” the xylophone rattles out the bones of his own *Danse macabre*: Saint-Saëns laughing at himself. Hear the original skeletons dance.'
+      tr: "“Fosiller”de ksilofon, bestecinin kendi *Danse macabre*’ının kemiklerini takırdatıyor: Saint-Saëns kendisiyle dalga geçiyor. Asıl iskelet dansını dinleyin."
+      de: 'In „Fossilien“ klappert das Xylophon die Knochen seines eigenen *Danse macabre*: Saint-Saëns macht sich über sich selbst lustig. Hören Sie den Totentanz im Original.'
+    status: D
+  - kind: sources
+    items:
+    - Saint-Saëns to Durand, 9 February 1886
+    - "*Le Carnaval des animaux*, score (Durand, 1922)"
+    - Saint-Saëns’s will, 1921

@@ -1,0 +1,121 @@
+piece: allegri-miserere
+questions:
+  - id: allegri-miserere-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Allegri wrote his Miserere for one room in Rome, where it was sung during Holy Week. Which room?"
+      tr: "Allegri, Miserere’sini Roma’daki bir mekân için yazdı; eser orada Kutsal Hafta’da söylendi. Hangi mekân?"
+      de: "Allegri schrieb sein Miserere für einen Raum in Rom, wo es in der Karwoche gesungen wurde. Welchen?"
+    options:
+      - { en: "The Sistine Chapel", tr: "Sistina Şapeli", de: "Die Sixtinische Kapelle" }
+      - { en: "The Pantheon", tr: "Pantheon", de: "Das Pantheon" }
+      - { en: "St John Lateran", tr: "San Giovanni in Laterano", de: "San Giovanni in Laterano" }
+      - { en: "Santa Maria Maggiore", tr: "Santa Maria Maggiore", de: "Santa Maria Maggiore" }
+    answer: 0
+    fact:
+      en: "Allegri knew the room from inside: he sang in the Pope’s choir there from 1629 until his death."
+      tr: "Allegri mekânı içeriden tanıyordu: 1629’dan ölümüne kadar orada Papa’nın korosunda şarkı söyledi."
+      de: "Allegri kannte den Raum von innen: Von 1629 bis zu seinem Tod sang er dort im Chor des Papstes."
+    links: [allegri-miserere]
+    source: "app: content/en/pieces/allegri-miserere.md (The big picture); content/research/allegri-miserere.md (Facts: Wikipedia, Gregorio Allegri)"
+
+  - id: allegri-miserere-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In April 1770 the 14-year-old Mozart heard the Miserere in Rome. What is he said to have done next?"
+      tr: "Nisan 1770’te 14 yaşındaki Mozart, Miserere’yi Roma’da dinledi. Sonra ne yaptığı anlatılır?"
+      de: "Im April 1770 hörte der 14-jährige Mozart das Miserere in Rom. Was soll er danach getan haben?"
+    options:
+      - { en: "Wrote it down from memory", tr: "Eseri ezberden yazıya geçirdi", de: "Es aus dem Gedächtnis notiert" }
+      - { en: "Sang the solo part", tr: "Solo partiyi söyledi", de: "Die Solostimme gesungen" }
+      - { en: "Conducted the Pope’s choir", tr: "Papa’nın korosunu yönetti", de: "Den Chor des Papstes dirigiert" }
+      - { en: "Added the famous high C", tr: "Ünlü tiz Do’yu ekledi", de: "Das berühmte hohe C hinzugefügt" }
+    answer: 0
+    fact:
+      en: "The only source is a letter from his father, and historians doubt parts of it: the Miserere had been sung in London since about 1735."
+      tr: "Tek kaynak babasının bir mektubu ve tarihçiler hikâyenin bazı yerlerinden şüpheli: Miserere Londra’da 1735 dolaylarından beri söyleniyordu."
+      de: "Einzige Quelle ist ein Brief des Vaters, und die Forschung bezweifelt Teile davon: In London wurde das Miserere schon seit etwa 1735 gesungen."
+    links: [allegri-miserere]
+    source: "app: content/en/pieces/allegri-miserere.md (The big picture); content/research/allegri-miserere.md (Facts: Leopold Mozart’s letter of 14 April 1770)"
+
+  - id: allegri-miserere-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? The Miserere’s famous top C for solo soprano was written by Allegri himself."
+      tr: "Efsane mi, gerçek mi? Miserere’deki solo sopranonun ünlü tiz Do’sunu Allegri’nin kendisi yazmıştır."
+      de: "Mythos oder Wahrheit? Das berühmte hohe C der Solosopranistin im Miserere hat Allegri selbst geschrieben."
+    answer: myth
+    verdict:
+      en: "Myth. The top C comes from a version published in 1880."
+      tr: "Efsane. Tiz Do, 1880’de yayımlanan bir versiyondan geliyor."
+      de: "Mythos. Das hohe C stammt aus einer 1880 veröffentlichten Fassung."
+    fact:
+      en: "The note became famous through an English edition of 1951 and a 1963 recording by the choir of King’s College, Cambridge."
+      tr: "Bu nota, 1951 tarihli bir İngiliz edisyonu ve Cambridge King’s College korosunun 1963 kaydıyla ün kazandı."
+      de: "Berühmt wurde der Ton durch eine englische Ausgabe von 1951 und eine Aufnahme des Chors des King’s College, Cambridge, von 1963."
+    links: [allegri-miserere]
+    source: "app: content/en/pieces/allegri-miserere.md (The big picture); content/research/allegri-miserere.md (Facts: Rockstro 1880, Atkins 1951, King’s 1963)"
+
+  - id: allegri-miserere-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Allegri’s written music is simple: slow chords, verse after verse. What made the Miserere famous?"
+      tr: "Allegri’nin yazdığı müzik sade: dize dize ağır akorlar. Miserere’yi ünlü yapan neydi?"
+      de: "Allegris Notentext ist schlicht: langsame Akkorde, Vers für Vers. Was machte das Miserere berühmt?"
+    options:
+      - { en: "The singers’ added ornaments", tr: "Şarkıcıların eklediği süslemeler", de: "Die Verzierungen der Sänger" }
+      - { en: "A new organ part", tr: "Yeni bir org partisi", de: "Eine neue Orgelstimme" }
+      - { en: "Its Italian words", tr: "İtalyanca sözleri", de: "Sein italienischer Text" }
+      - { en: "A part for trumpets", tr: "Trompetler için bir parti", de: "Eine Stimme für Trompeten" }
+    answer: 0
+    fact:
+      en: "The papal singers passed the ornaments on by ear and guarded them closely."
+      tr: "Papa’nın şarkıcıları bu süslemeleri kulaktan kulağa aktardı ve sıkı sıkıya korudu."
+      de: "Die päpstlichen Sänger gaben die Verzierungen mündlich weiter und hüteten sie streng."
+    links: [allegri-miserere]
+    source: "app: content/en/pieces/allegri-miserere.md (The big picture, Threads); content/research/allegri-miserere.md (Facts)"
+
+  - id: allegri-miserere-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Verse by verse, a five-voice choir and a solo quartet take turns with a third kind of singing. Which?"
+      tr: "Dize dize, beş sesli bir koro ve bir solo dörtlü, üçüncü bir şarkı türüyle sırayla söylüyor. Hangisi?"
+      de: "Vers für Vers wechseln sich ein fünfstimmiger Chor und ein Soloquartett mit einer dritten Art des Gesangs ab. Mit welcher?"
+    options:
+      - { en: "Plainchant", tr: "Gregoryen ilahi", de: "Gregorianischer Choral" }
+      - { en: "A children’s choir", tr: "Çocuk korosu", de: "Ein Kinderchor" }
+      - { en: "A solo tenor with lute", tr: "Lavtalı solo tenor", de: "Ein Solotenor mit Laute" }
+      - { en: "Spoken readings", tr: "Okunan metinler", de: "Gesprochene Lesungen" }
+    answer: 0
+    fact:
+      en: "In the last of the twenty verses both choirs sing together, nine voices in all."
+      tr: "Yirmi dizenin sonuncusunda iki koro birlikte söylüyor; toplam dokuz ses."
+      de: "Im letzten der zwanzig Verse singen beide Chöre zusammen, neun Stimmen insgesamt."
+    links: [allegri-miserere]
+    source: "app: content/en/pieces/allegri-miserere.md (Movements, Summary); content/research/allegri-miserere.md (Facts: nine-voice verse 20)"
+
+  - id: allegri-miserere-q6
+    format: painting
+    difficulty: friendly
+    image: allegri-miserere
+    prompt:
+      en: "Ingres painted a papal service in this room in 1814. Which piece does the painting go with in DailyClassical?"
+      tr: "Ingres 1814’te bu mekânda bir papalık ayinini resmetti. Tablo DailyClassical’da hangi esere eşlik ediyor?"
+      de: "Ingres malte 1814 einen päpstlichen Gottesdienst in diesem Raum. Zu welchem Werk gehört das Bild in DailyClassical?"
+    options:
+      - { piece: allegri-miserere, en: "Allegri: Miserere mei, Deus", tr: "Allegri: Miserere mei, Deus", de: "Allegri: Miserere mei, Deus" }
+      - { piece: palestrina-missa-papae-marcelli, en: "Palestrina: Missa Papae Marcelli", tr: "Palestrina: Missa Papae Marcelli", de: "Palestrina: Missa Papae Marcelli" }
+      - { piece: tallis-spem-in-alium, en: "Tallis: Spem in alium", tr: "Tallis: Spem in alium", de: "Tallis: Spem in alium" }
+      - { piece: pergolesi-stabat-mater, en: "Pergolesi: Stabat Mater", tr: "Pergolesi: Stabat Mater", de: "Pergolesi: Stabat Mater" }
+    answer: 0
+    fact:
+      en: "Michelangelo’s Last Judgment fills the end wall: the Sistine Chapel, where the Pope’s choir sang the Miserere in Holy Week for generations."
+      tr: "Arka duvarda Michelangelo’nun Son Yargı’sı var: Burası Sistina Şapeli; Papa’nın korosu Miserere’yi kuşaklar boyu Kutsal Hafta’da burada söyledi."
+      de: "An der Stirnwand Michelangelos Jüngstes Gericht: die Sixtinische Kapelle, wo der Chor des Papstes das Miserere über Generationen in der Karwoche sang."
+    links: [allegri-miserere]
+    source: "app: content/en/pieces/allegri-miserere.md (painting, pairing_note); content/research/allegri-miserere.md (Painting)"

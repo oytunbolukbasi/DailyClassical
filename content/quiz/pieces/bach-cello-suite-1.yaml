@@ -1,0 +1,100 @@
+piece: bach-cello-suite-1
+questions:
+  - id: bach-cello-suite-1-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "As a boy of 13, a cellist found an edition of Bach’s cello suites in a Barcelona shop and later made the first complete recording. Who?"
+      tr: "13 yaşında bir çocukken Barselona’da bir dükkânda Bach’ın çello süitlerinin bir edisyonunu bulan ve sonra ilk tam kaydı yapan çellist kim?"
+      de: "Mit 13 Jahren fand ein Cellist in einem Laden in Barcelona eine Ausgabe von Bachs Cellosuiten und machte später die erste Gesamtaufnahme. Wer?"
+    options:
+      - { en: "Pablo Casals", tr: "Pablo Casals", de: "Pablo Casals" }
+      - { en: "Mstislav Rostropovich", tr: "Mstislav Rostropoviç", de: "Mstislaw Rostropowitsch" }
+      - { en: "Pierre Fournier", tr: "Pierre Fournier", de: "Pierre Fournier" }
+      - { en: "Jacqueline du Pré", tr: "Jacqueline du Pré", de: "Jacqueline du Pré" }
+    answer: 0
+    fact:
+      en: "Casals recorded Suite No. 1 in Paris in June 1938, after playing the suites in public for years."
+      tr: "Casals, süitleri yıllarca konserlerde çaldıktan sonra 1. Süit’i Haziran 1938’de Paris’te kaydetti."
+      de: "Casals nahm die Suite Nr. 1 im Juni 1938 in Paris auf, nachdem er die Suiten jahrelang öffentlich gespielt hatte."
+    links: [bach-cello-suite-1]
+    source: "app: content/en/pieces/bach-cello-suite-1.md (The big picture)"
+
+  - id: bach-cello-suite-1-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Each of Bach’s six cello suites opens with the same kind of movement. Which?"
+      tr: "Bach’ın altı çello süitinin her biri aynı türden bir bölümle açılıyor. Hangisi?"
+      de: "Jede von Bachs sechs Cellosuiten beginnt mit derselben Art von Satz. Mit welcher?"
+    options:
+      - { en: "A prelude", tr: "Prelüd", de: "Ein Präludium" }
+      - { en: "A gigue", tr: "Gigue", de: "Eine Gigue" }
+      - { en: "A sarabande", tr: "Sarabande", de: "Eine Sarabande" }
+      - { en: "A minuet", tr: "Menuet", de: "Ein Menuett" }
+    answer: 0
+    fact:
+      en: "After the prelude come the dances in a fixed order, ending with a gigue, a quick jig."
+      tr: "Prelüdün ardından danslar sabit bir sırayla geliyor ve hep hızlı bir dans olan gigue ile bitiyor."
+      de: "Auf das Präludium folgen die Tänze in fester Reihenfolge, am Ende steht eine Gigue, ein rascher Springtanz."
+    links: [bach-cello-suite-1]
+    source: "app: content/en/pieces/bach-cello-suite-1.md (The big picture)"
+
+  - id: bach-cello-suite-1-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? For a long time Bach’s cello suites were rarely played in public, and many saw them as mere studies."
+      tr: "Efsane mi, gerçek mi? Bach’ın çello süitleri uzun süre konserlerde nadiren çalındı; birçokları onları yalnızca etüt sayıyordu."
+      de: "Mythos oder Wahrheit? Bachs Cellosuiten wurden lange kaum öffentlich gespielt, und viele hielten sie für bloße Übungsstücke."
+    answer: fact
+    verdict:
+      en: "Fact. They became concert music only when Pablo Casals took them up."
+      tr: "Gerçek. Konser müziği olmaları ancak Pablo Casals onları çalmaya başlayınca oldu."
+      de: "Wahrheit. Konzertmusik wurden sie erst, als Pablo Casals sich ihrer annahm."
+    fact:
+      en: "The cello’s two lowest strings are C and G, and this G-major suite keeps returning to the ring of the open G string."
+      tr: "Çellonun en pes iki teli Do ve Sol; bu Sol majör süit, boş Sol telinin tınısına tekrar tekrar dönüyor."
+      de: "Die beiden tiefsten Saiten des Cellos sind C und G, und diese Suite in G-Dur kehrt immer wieder zum Klang der leeren G-Saite zurück."
+    links: [bach-cello-suite-1]
+    source: "app: content/en/pieces/bach-cello-suite-1.md (The big picture, Threads)"
+
+  - id: bach-cello-suite-1-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "No copy of the cello suites in Bach’s own hand survives. Who made the main surviving copy?"
+      tr: "Çello süitlerinin Bach’ın kendi el yazısıyla bir kopyası günümüze ulaşmadı. Ana kopyayı kim yaptı?"
+      de: "Von den Cellosuiten ist keine Abschrift von Bachs eigener Hand erhalten. Wer schrieb die wichtigste erhaltene Kopie?"
+    options:
+      - { en: "Anna Magdalena Bach", tr: "Anna Magdalena Bach", de: "Anna Magdalena Bach" }
+      - { en: "Carl Philipp Emanuel Bach", tr: "Carl Philipp Emanuel Bach", de: "Carl Philipp Emanuel Bach" }
+      - { en: "Wilhelm Friedemann Bach", tr: "Wilhelm Friedemann Bach", de: "Wilhelm Friedemann Bach" }
+      - { en: "Prince Leopold of Köthen", tr: "Köthen Prensi Leopold", de: "Fürst Leopold von Köthen" }
+    answer: 0
+    fact:
+      en: "Bach’s second wife headed it “Suites à Violoncello Solo senza Basso”: suites for cello alone, without a bass."
+      tr: "Bach’ın ikinci eşi kopyaya “Suites à Violoncello Solo senza Basso” başlığını koydu: bas eşliği olmadan, yalnız çello için süitler."
+      de: "Bachs zweite Frau überschrieb sie mit „Suites à Violoncello Solo senza Basso“: Suiten für Cello allein, ohne Bass."
+    links: [bach-cello-suite-1]
+    source: "app: content/en/pieces/bach-cello-suite-1.md (The big picture)"
+
+  - id: bach-cello-suite-1-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "In the first cello suite, one movement is written as a single line, with no chords at all. Which?"
+      tr: "1. Çello Süiti’nde bir bölüm hiç akor içermeden, tek bir çizgi olarak yazılmış. Hangisi?"
+      de: "In der ersten Cellosuite ist ein Satz einstimmig geschrieben, ganz ohne Akkorde. Welcher?"
+    options:
+      - { en: "Menuet II", tr: "Menuet II", de: "Menuet II" }
+      - { en: "Prélude", tr: "Prélude", de: "Prélude" }
+      - { en: "Allemande", tr: "Allemande", de: "Allemande" }
+      - { en: "Sarabande", tr: "Sarabande", de: "Sarabande" }
+    answer: 0
+    fact:
+      en: "It is one of only five such movements in all six suites, and it turns from G major to G minor."
+      tr: "Altı süitin tamamında bu türden yalnızca beş bölüm var; bu menuet Sol majörden Sol minöre dönüyor."
+      de: "Es ist einer von nur fünf solchen Sätzen in allen sechs Suiten; das Menuett wendet sich von G-Dur nach g-Moll."
+    links: [bach-cello-suite-1]
+    source: "app: content/en/pieces/bach-cello-suite-1.md (V. Menuet I – Menuet II; I, II and IV summaries mention chords)"

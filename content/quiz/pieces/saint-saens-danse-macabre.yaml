@@ -1,0 +1,100 @@
+piece: saint-saens-danse-macabre
+questions:
+  - id: saint-saens-danse-macabre-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In Danse macabre, which instrument, still a rarity in the orchestra of 1874, rattles out the sound of dry bones?"
+      tr: "Danse macabre’da, 1874 orkestrasında henüz pek görülmeyen hangi çalgı kuru kemiklerin takırtısını çalıyor?"
+      de: "Welches Instrument, 1874 im Orchester noch eine Seltenheit, lässt in Danse macabre die dürren Knochen klappern?"
+    options:
+      - { en: Xylophone, tr: Ksilofon, de: Xylophon }
+      - { en: Castanets, tr: Kastanyet, de: Kastagnetten }
+      - { en: Celesta, tr: Çelesta, de: Celesta }
+      - { en: Glockenspiel, tr: Glockenspiel, de: Glockenspiel }
+    answer: 0
+    fact:
+      en: "Saint-Saëns used the idea again in “Fossils”, from The Carnival of the Animals."
+      tr: "Saint-Saëns aynı fikri Hayvanlar Karnavalı’nın “Fosiller” bölümünde yeniden kullandı."
+      de: "Saint-Saëns griff die Idee in „Fossilien“ aus dem Karneval der Tiere wieder auf."
+    links: [saint-saens-danse-macabre]
+    source: "app: content/en/pieces/saint-saens-danse-macabre.md (The big picture)"
+
+  - id: saint-saens-danse-macabre-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In Danse macabre, Death plays the dance tune for the skeletons on an instrument. Which?"
+      tr: "Danse macabre’da Ölüm, iskeletler için dans havasını bir çalgıda çalıyor. Hangisinde?"
+      de: "In Danse macabre spielt der Tod den Skeletten die Tanzweise auf einem Instrument vor. Auf welchem?"
+    options:
+      - { en: Violin, tr: Keman, de: Violine }
+      - { en: Bagpipes, tr: Gayda, de: Dudelsack }
+      - { en: Organ, tr: Org, de: Orgel }
+      - { en: Flute, tr: Flüt, de: Flöte }
+    answer: 0
+    fact:
+      en: "Death’s violin has its top string tuned down a semitone, so the open strings clash in an interval once called “the devil in music”."
+      tr: "Ölüm’ün kemanının en ince teli yarım ses pese akortlanıyor; boş teller, bir zamanlar “müzikteki şeytan” denen bir aralıkla çatışıyor."
+      de: "Die höchste Saite der Geige des Todes ist einen Halbton tiefer gestimmt; die leeren Saiten bilden ein Intervall, das man einst „Teufel in der Musik“ nannte."
+    links: [saint-saens-danse-macabre]
+    source: "app: content/en/pieces/saint-saens-danse-macabre.md (The big picture; Main ideas)"
+
+  - id: saint-saens-danse-macabre-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "At the height of the frenzy in Danse macabre, a cock crows and the dead slip back into their graves. Which instrument crows?"
+      tr: "Danse macabre’da çılgınlığın doruğunda bir horoz ötüyor ve ölüler mezarlarına geri dönüyor. Horozu hangi çalgı çalıyor?"
+      de: "Auf dem Höhepunkt der Raserei in Danse macabre kräht ein Hahn, und die Toten kehren in ihre Gräber zurück. Welches Instrument kräht?"
+    options:
+      - { en: Oboe, tr: Obua, de: Oboe }
+      - { en: Trumpet, tr: Trompet, de: Trompete }
+      - { en: Piccolo, tr: Pikolo, de: Piccoloflöte }
+      - { en: Horn, tr: Korno, de: Horn }
+    answer: 0
+    fact:
+      en: "The piece begins at midnight: the harp strikes twelve times before Death tunes up."
+      tr: "Eser gece yarısı başlıyor: Ölüm akort etmeden önce arp on iki kez vuruyor."
+      de: "Das Stück beginnt um Mitternacht: Die Harfe schlägt zwölfmal, bevor der Tod seine Geige stimmt."
+    links: [saint-saens-danse-macabre]
+    source: "app: content/en/pieces/saint-saens-danse-macabre.md (Summary; Threads); content/research/saint-saens-danse-macabre.md §4"
+
+  - id: saint-saens-danse-macabre-q4
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Danse macabre began life as a song for voice and piano."
+      tr: "Efsane mi, gerçek mi? Danse macabre ilk olarak ses ve piyano için bir şarkı olarak doğdu."
+      de: "Mythos oder Wahrheit? Danse macabre entstand zuerst als Lied für Singstimme und Klavier."
+    answer: fact
+    verdict:
+      en: "Fact. In 1872 Saint-Saëns set a poem by Henri Cazalis as a song; in 1874 he turned it into a symphonic poem."
+      tr: "Gerçek. Saint-Saëns 1872’de Henri Cazalis’in bir şiirini şarkı olarak besteledi; 1874’te onu senfonik şiire dönüştürdü."
+      de: "Wahrheit. 1872 vertonte Saint-Saëns ein Gedicht von Henri Cazalis als Lied; 1874 machte er daraus eine sinfonische Dichtung."
+    fact:
+      en: "The poem is titled “Égalité, Fraternité”: in Death’s dance, the lord and the peasant are the same."
+      tr: "Şiirin adı “Égalité, Fraternité” (Eşitlik, Kardeşlik): Ölüm’ün dansında efendiyle köylü aynı."
+      de: "Das Gedicht heißt „Égalité-Fraternité“: Im Tanz des Todes sind der Herr und der Bauer gleich."
+    links: [saint-saens-danse-macabre]
+    source: "app: content/en/pieces/saint-saens-danse-macabre.md (The big picture); content/research/saint-saens-danse-macabre.md §4"
+
+  - id: saint-saens-danse-macabre-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Halfway through Danse macabre, the woodwinds mockingly quote an old funeral chant. Which?"
+      tr: "Danse macabre’ın ortasında tahta üflemeliler eski bir cenaze ilahisini alaycı biçimde alıntılıyor. Hangisi?"
+      de: "In der Mitte von Danse macabre zitieren die Holzbläser spöttisch einen alten Totengesang. Welchen?"
+    options:
+      - { en: Dies irae, tr: Dies irae, de: Dies irae }
+      - { en: Te Deum, tr: Te Deum, de: Te Deum }
+      - { en: Ave Maria, tr: Ave Maria, de: Ave Maria }
+      - { en: Gloria in excelsis, tr: Gloria in excelsis, de: Gloria in excelsis }
+    answer: 0
+    fact:
+      en: "The whole piece is a waltz in G minor, built from just two short tunes passed around the orchestra."
+      tr: "Eserin tamamı Sol minörde bir vals; orkestrada elden ele geçen yalnızca iki kısa ezgiden kurulu."
+      de: "Das ganze Stück ist ein Walzer in g-Moll, gebaut aus nur zwei kurzen Melodien, die durchs Orchester wandern."
+    links: [saint-saens-danse-macabre]
+    source: "app: content/en/pieces/saint-saens-danse-macabre.md (Summary; Threads); content/research/saint-saens-danse-macabre.md §4"

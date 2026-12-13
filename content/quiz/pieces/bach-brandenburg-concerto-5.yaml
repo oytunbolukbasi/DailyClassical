@@ -1,0 +1,122 @@
+piece: bach-brandenburg-concerto-5
+questions:
+  - id: bach-brandenburg-concerto-5-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the Brandenburg Concerto No. 5, one instrument starts in the background and ends up playing alone for minutes. Which one?"
+      tr: "5. Brandenburg Konçertosu’nda bir çalgı arka planda başlıyor ve sonunda dakikalarca tek başına çalıyor. Hangisi?"
+      de: "Im Brandenburgischen Konzert Nr. 5 beginnt ein Instrument im Hintergrund und spielt am Ende minutenlang allein. Welches?"
+    options:
+      - { en: "Flute", tr: "Flüt", de: "Flöte" }
+      - { en: "Violin", tr: "Keman", de: "Violine" }
+      - { en: "Harpsichord", tr: "Klavsen", de: "Cembalo" }
+      - { en: "Cello", tr: "Viyolonsel", de: "Violoncello" }
+    answer: 2
+    fact:
+      en: "No keyboard had been given such a long solo in a concerto before; scholars see in this work the beginning of the keyboard concerto."
+      tr: "Daha önce hiçbir konçertoda bir klavyeli çalgıya bu kadar uzun bir solo verilmemişti; araştırmacılar klavye konçertosunun başlangıcını bu eserde görüyor."
+      de: "Nie zuvor hatte ein Tasteninstrument in einem Konzert ein so langes Solo bekommen; die Forschung sieht hier den Beginn des Cembalokonzerts."
+    links: [bach-brandenburg-concerto-5]
+    source: "app: content/en/pieces/bach-brandenburg-concerto-5.md (The big picture)"
+
+  - id: bach-brandenburg-concerto-5-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Brandenburg Concerto No. 5 has three soloists: a violin, a harpsichord and which other instrument?"
+      tr: "5. Brandenburg Konçertosu’nun üç solisti var: keman, klavsen ve hangi çalgı?"
+      de: "Das Brandenburgische Konzert Nr. 5 hat drei Soloinstrumente: Violine, Cembalo und welches noch?"
+    options:
+      - { en: "Flute", tr: "Flüt", de: "Flöte" }
+      - { en: "Oboe", tr: "Obua", de: "Oboe" }
+      - { en: "Trumpet", tr: "Trompet", de: "Trompete" }
+      - { en: "Horn", tr: "Korno", de: "Horn" }
+    answer: 0
+    fact:
+      en: "In DailyClassical’s recording Lisa Beznosiuk plays a wooden Baroque flute, softer than a modern metal one, which keeps the balance with the violin and harpsichord."
+      tr: "DailyClassical’daki kayıtta Lisa Beznosiuk ahşap bir Barok flüt çalıyor; modern metal flütten daha yumuşak sesi keman ve klavsenle dengeyi koruyor."
+      de: "In der Aufnahme in DailyClassical spielt Lisa Beznosiuk eine hölzerne Barockflöte, leiser als eine moderne Metallflöte, die so im Gleichgewicht mit Violine und Cembalo bleibt."
+    links: [bach-brandenburg-concerto-5]
+    source: "app: content/en/pieces/bach-brandenburg-concerto-5.md (The big picture; In this recording)"
+
+  - id: bach-brandenburg-concerto-5-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the slow middle movement of Brandenburg No. 5, marked Affettuoso, who plays?"
+      tr: "5. Brandenburg’un Affettuoso işaretli ağır orta bölümünde kimler çalıyor?"
+      de: "Wer spielt im langsamen Mittelsatz des 5. Brandenburgischen Konzerts mit der Bezeichnung Affettuoso?"
+    options:
+      - { en: "Only the three soloists", tr: "Yalnızca üç solist", de: "Nur die drei Solisten" }
+      - { en: "Only the string band", tr: "Yalnızca yaylılar", de: "Nur die Streicher" }
+      - { en: "The harpsichord alone", tr: "Yalnızca klavsen", de: "Das Cembalo allein" }
+      - { en: "Everyone, very softly", tr: "Herkes, çok hafif", de: "Alle, sehr leise" }
+    answer: 0
+    fact:
+      en: "Affettuoso means “tender, with feeling”: flute, violin and the harpsichord’s right hand sing the same sighing tune in turn."
+      tr: "Affettuoso “şefkatle, duyguyla” demek: Flüt, keman ve klavsenin sağ eli aynı iç çeken ezgiyi sırayla söylüyor."
+      de: "Affettuoso heißt „zärtlich, mit Gefühl“: Flöte, Violine und die rechte Hand des Cembalos singen nacheinander dieselbe seufzende Weise."
+    links: [bach-brandenburg-concerto-5]
+    source: "app: content/en/pieces/bach-brandenburg-concerto-5.md (II. Affettuoso)"
+
+  - id: bach-brandenburg-concerto-5-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "When Bach sent the six Brandenburg Concertos to the margrave in 1721, he was music director at which court?"
+      tr: "Bach altı Brandenburg Konçertosu’nu 1721’de uç beyine gönderdiğinde hangi sarayda müzik direktörüydü?"
+      de: "Als Bach die sechs Brandenburgischen Konzerte 1721 dem Markgrafen schickte, war er Kapellmeister an welchem Hof?"
+    options:
+      - { en: "Köthen", tr: "Köthen", de: "Köthen" }
+      - { en: "Weimar", tr: "Weimar", de: "Weimar" }
+      - { en: "Dresden", tr: "Dresden", de: "Dresden" }
+      - { en: "Potsdam", tr: "Potsdam", de: "Potsdam" }
+    answer: 0
+    fact:
+      en: "His employer was Prince Leopold; Bach had played for the margrave a few years earlier, probably in Berlin in 1719."
+      tr: "İşvereni Prens Leopold’du; Bach birkaç yıl önce, büyük olasılıkla 1719’da Berlin’de, uç beyi için çalmıştı."
+      de: "Sein Dienstherr war Fürst Leopold; für den Markgrafen hatte Bach einige Jahre zuvor gespielt, wahrscheinlich 1719 in Berlin."
+    links: [bach-brandenburg-concerto-5]
+    source: "app: content/en/pieces/bach-brandenburg-concerto-5.md (The big picture)"
+
+  - id: bach-brandenburg-concerto-5-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Bach may have written No. 5 to show off a new harpsichord bought for the Köthen court in 1719. Which Berlin maker built it?"
+      tr: "Bach 5. Konçerto’yu, Köthen sarayı için 1719’da alınan yeni bir klavseni göstermek için yazmış olabilir. Onu hangi Berlinli usta yaptı?"
+      de: "Vielleicht schrieb Bach Nr. 5, um ein neues Cembalo vorzuführen, das 1719 für den Köthener Hof gekauft wurde. Welcher Berliner baute es?"
+    options:
+      - { en: "Michael Mietke", tr: "Michael Mietke", de: "Michael Mietke" }
+      - { en: "Gottfried Silbermann", tr: "Gottfried Silbermann", de: "Gottfried Silbermann" }
+      - { en: "Johann Andreas Stein", tr: "Johann Andreas Stein", de: "Johann Andreas Stein" }
+      - { en: "Burkat Shudi", tr: "Burkat Shudi", de: "Burkat Shudi" }
+    answer: 0
+    fact:
+      en: "Bach almost certainly played the harpsichord part himself."
+      tr: "Bach klavsen partisini neredeyse kesinlikle kendisi çaldı."
+      de: "Den Cembalopart spielte Bach mit ziemlicher Sicherheit selbst."
+    links: [bach-brandenburg-concerto-5]
+    source: "app: content/en/pieces/bach-brandenburg-concerto-5.md (The big picture); content/research/bach-brandenburg-concerto-5.md"
+
+  - id: bach-brandenburg-concerto-5-q6
+    format: painting
+    difficulty: medium
+    image: bach-brandenburg-concerto-5
+    prompt:
+      en: "A flute, a violin and a harpsichord lead a Prussian court concert. Which piece does this painting go with in DailyClassical?"
+      tr: "Bir Prusya saray konserini bir flüt, bir keman ve bir klavsen yönetiyor. Tablo DailyClassical’da hangi esere eşlik ediyor?"
+      de: "Flöte, Violine und Cembalo führen ein preußisches Hofkonzert an. Zu welchem Werk gehört das Bild in DailyClassical?"
+    options:
+      - { piece: bach-brandenburg-concerto-5, en: "Bach: Brandenburg Concerto No. 5", tr: "Bach: 5. Brandenburg Konçertosu", de: "Bach: Brandenburgisches Konzert Nr. 5" }
+      - { piece: bach-orchestral-suite-2, en: "Bach: Orchestral Suite No. 2", tr: "Bach: 2. Orkestra Süiti", de: "Bach: Orchestersuite Nr. 2" }
+      - { piece: bach-double-violin-concerto, en: "Bach: Concerto for Two Violins", tr: "Bach: İki Keman için Konçerto", de: "Bach: Konzert für zwei Violinen" }
+      - { piece: handel-music-for-the-royal-fireworks, en: "Handel: Royal Fireworks", tr: "Händel: Kraliyet Havai Fişekleri", de: "Händel: Feuerwerksmusik" }
+    answer: 0
+    fact:
+      en: "Adolph Menzel’s scene at Sanssouci puts Bach’s son Carl Philipp Emanuel at the keyboard: the same three soloists Bach chose for this concerto."
+      tr: "Adolph Menzel’in Sanssouci sahnesinde klavsende Bach’ın oğlu Carl Philipp Emanuel oturuyor: Bach’ın bu konçerto için seçtiği üç solistin aynısı."
+      de: "Adolph Menzels Szene in Sanssouci zeigt Bachs Sohn Carl Philipp Emanuel am Cembalo: dieselben drei Soloinstrumente, die Bach für dieses Konzert wählte."
+    links: [bach-brandenburg-concerto-5]
+    source: "app: content/en/pieces/bach-brandenburg-concerto-5.md (painting, pairing_note)"

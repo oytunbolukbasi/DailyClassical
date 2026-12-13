@@ -1,0 +1,100 @@
+piece: elgar-serenade-for-strings
+questions:
+  - id: elgar-serenade-for-strings-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Elgar wrote the Serenade for Strings in 1892 as a present for his wife, Alice. For which occasion?"
+      tr: "Elgar Yaylı Çalgılar Serenadı’nı 1892’de eşi Alice’e armağan olarak yazdı. Hangi vesileyle?"
+      de: "Elgar schrieb die Serenade für Streichorchester 1892 als Geschenk für seine Frau Alice. Zu welchem Anlass?"
+    options:
+      - { en: Her birthday, tr: Alice’in doğum günü, de: Ihr Geburtstag }
+      - { en: Their third wedding anniversary, tr: Üçüncü evlilik yıldönümleri, de: Ihr dritter Hochzeitstag }
+      - { en: Christmas, tr: Noel, de: Weihnachten }
+      - { en: The birth of their first child, tr: İlk çocuklarının doğumu, de: Die Geburt ihres ersten Kindes }
+    answer: 1
+    fact:
+      en: "Alice’s family had disinherited her for marrying Elgar, who was eight years younger, a Catholic, and worked in his father’s music shop."
+      tr: "Alice’in ailesi, Elgar’la evlendiği için onu mirastan yoksun bırakmıştı: Elgar ondan sekiz yaş küçüktü, Katolikti ve babasının müzik dükkânında çalışıyordu."
+      de: "Alices Familie hatte sie enterbt, weil sie Elgar heiratete: Er war acht Jahre jünger, Katholik und arbeitete im Musikaliengeschäft seines Vaters."
+    links: [elgar-serenade-for-strings]
+    source: "app: content/en/pieces/elgar-serenade-for-strings.md (hook; The big picture); content/research/elgar-serenade-for-strings.md §4"
+
+  - id: elgar-serenade-for-strings-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "A publisher turned Elgar’s Serenade for Strings down. How did he describe music of this kind?"
+      tr: "Bir yayıncı Elgar’ın Yaylı Çalgılar Serenadı’nı geri çevirdi. Bu tür müzik için ne dedi?"
+      de: "Ein Verleger lehnte Elgars Serenade für Streichorchester ab. Wie beschrieb er Musik dieser Art?"
+    options:
+      - { en: Too German for English ears, tr: İngiliz kulağına fazla Alman, de: Zu deutsch für englische Ohren }
+      - { en: Too hard for amateurs, tr: Amatörler için fazla zor, de: Zu schwer für Laien }
+      - { en: Too short to print, tr: Basılamayacak kadar kısa, de: Zu kurz für den Druck }
+      - { en: Practically unsaleable, tr: Pratikte satılamaz, de: Praktisch unverkäuflich }
+    answer: 3
+    fact:
+      en: "Elgar himself liked it: “I like ’em (the first thing I ever did)”. It is the first of his works he said he was happy with."
+      tr: "Elgar ise eseri seviyordu: “Hoşuma gidiyorlar (yaptığım ilk şey)”. Beğendiğini söylediği ilk eseridir."
+      de: "Elgar selbst mochte sie: „Ich mag sie (das Erste, was ich je gemacht habe)“. Es ist das erste seiner Werke, mit dem er nach eigenen Worten zufrieden war."
+    links: [elgar-serenade-for-strings]
+    source: "app: content/en/pieces/elgar-serenade-for-strings.md (The big picture); content/research/elgar-serenade-for-strings.md §4"
+
+  - id: elgar-serenade-for-strings-q3
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Elgar’s Serenade for Strings was first played in public in 1896, outside Britain. In which city?"
+      tr: "Elgar’ın Yaylı Çalgılar Serenadı ilk kez 1896’da, İngiltere dışında halka çalındı. Hangi şehirde?"
+      de: "Öffentlich erklang Elgars Serenade für Streichorchester erstmals 1896, außerhalb Großbritanniens. In welcher Stadt?"
+    options:
+      - { en: Antwerp, tr: Anvers, de: Antwerpen }
+      - { en: Leipzig, tr: Leipzig, de: Leipzig }
+      - { en: Paris, tr: Paris, de: Paris }
+      - { en: Vienna, tr: Viyana, de: Wien }
+    answer: 0
+    fact:
+      en: "In Britain it was not played in public until 1899, the year the *Enigma Variations* made Elgar famous."
+      tr: "İngiltere’de ancak 1899’da, *Enigma Varyasyonları*’nın Elgar’ı ünlü yaptığı yıl halka çalındı."
+      de: "In Großbritannien erklang sie öffentlich erst 1899, in dem Jahr, in dem die *Enigma-Variationen* Elgar berühmt machten."
+    links: [elgar-serenade-for-strings]
+    source: "app: content/en/pieces/elgar-serenade-for-strings.md (The big picture); content/research/elgar-serenade-for-strings.md §4"
+
+  - id: elgar-serenade-for-strings-q4
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? On a manuscript of the Serenade, Elgar noted that his “Braut”, German for “bride”, had helped him make the tunes."
+      tr: "Efsane mi, gerçek mi? Elgar, Serenat’ın bir el yazmasına, Almanca “gelin” demek olan “Braut”unun ezgileri yaparken ona yardım ettiğini not etti."
+      de: "Mythos oder Wahrheit? Auf einem Manuskript der Serenade vermerkte Elgar, seine „Braut“ habe ihm bei den Melodien geholfen."
+    answer: fact
+    verdict:
+      en: "Fact. On the piano-duet version he wrote that “Braut”, meaning Alice, “helped a great deal to make these little tunes”."
+      tr: "Gerçek. Dört el piyano düzenlemesine “Braut”un, yani Alice’in, “bu küçük ezgileri yapmama çok yardım etti” diye not düştü."
+      de: "Wahrheit. Auf der Fassung für Klavier zu vier Händen steht, die „Braut“, also Alice, habe „viel dabei geholfen, diese kleinen Melodien zu machen“."
+    fact:
+      en: "He wrote the Serenade in Malvern in the spring of 1892, when he could not yet live from composing and taught and conducted local ensembles."
+      tr: "Serenat’ı 1892 baharında Malvern’de yazdı; o sıralar bestecilikle geçinemiyor, ders verip yerel toplulukları yönetiyordu."
+      de: "Elgar schrieb die Serenade im Frühjahr 1892 in Malvern; vom Komponieren konnte er noch nicht leben, er unterrichtete und leitete örtliche Ensembles."
+    links: [elgar-serenade-for-strings]
+    source: "app: content/en/pieces/elgar-serenade-for-strings.md (The big picture); content/research/elgar-serenade-for-strings.md §4 (Henle commentary on the autograph)"
+
+  - id: elgar-serenade-for-strings-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The finale of Elgar’s Serenade for Strings is marked *Come prima*, “as at first”. What comes back near its end?"
+      tr: "Elgar’ın Yaylı Çalgılar Serenadı’nın finalinde *Come prima*, yani “ilk baştaki gibi” işareti var. Sonuna doğru ne geri dönüyor?"
+      de: "Das Finale von Elgars Serenade für Streichorchester trägt die Bezeichnung *Come prima*, „wie zu Beginn“. Was kehrt gegen Ende wieder?"
+    options:
+      - { en: A slow wedding march, tr: Ağır bir düğün marşı, de: Ein langsamer Hochzeitsmarsch }
+      - { en: The Larghetto’s main melody, tr: Larghetto’nun ana ezgisi, de: Die Hauptmelodie des Larghettos }
+      - { en: An old Worcester hymn tune, tr: Eski bir Worcester ilahisi, de: Ein alter Choral aus Worcester }
+      - { en: The first movement’s rocking tune, tr: Birinci bölümün sallanan ezgisi, de: Die wiegende Melodie des ersten Satzes }
+    answer: 3
+    fact:
+      en: "The Serenade begins in E minor and ends with that tune in E major, where it started but a little brighter."
+      tr: "Serenat mi minörde başlar ve bu ezgiyle mi majörde biter: başladığı yerde, ama biraz daha aydınlık."
+      de: "Die Serenade beginnt in e-Moll und endet mit dieser Melodie in E-Dur: wo sie anfing, nur ein wenig heller."
+    links: [elgar-serenade-for-strings]
+    source: "app: content/en/pieces/elgar-serenade-for-strings.md (III. Summary, Things to notice; Threads); content/research/elgar-serenade-for-strings.md §4"

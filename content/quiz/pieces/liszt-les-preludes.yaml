@@ -1,0 +1,96 @@
+piece: liszt-les-preludes
+questions:
+  - id: liszt-les-preludes-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Les préludes is the earliest orchestral work to carry the name of a form Liszt invented. Which form?"
+      tr: "Les préludes, Liszt’in icat ettiği bir türün adını taşıyan ilk orkestra eseridir. Hangi tür?"
+      de: "Les Préludes ist das früheste Orchesterwerk mit der Bezeichnung einer Form, die Liszt erfunden hat. Welcher Form?"
+    options:
+      - { en: "Symphonic poem", tr: "Senfonik şiir", de: "Sinfonische Dichtung" }
+      - { en: "Concert overture", tr: "Konser uvertürü", de: "Konzertouvertüre" }
+      - { en: "Rhapsody", tr: "Rapsodi", de: "Rhapsodie" }
+      - { en: "Fantasia", tr: "Fantezi", de: "Fantasie" }
+    answer: 0
+    fact:
+      en: "Liszt wrote thirteen symphonic poems, and Les préludes is by far the most often played; Smetana, Sibelius and Strauss took up the form."
+      tr: "Liszt on üç senfonik şiir yazdı; en çok çalınanı açık ara Les préludes. Türü Smetana, Sibelius ve Strauss sürdürdü."
+      de: "Liszt schrieb dreizehn Sinfonische Dichtungen, und Les Préludes wird mit Abstand am häufigsten gespielt; Smetana, Sibelius und Strauss griffen die Form auf."
+    links: [liszt-les-preludes]
+    source: "app: content/en/pieces/liszt-les-preludes.md"
+  - id: liszt-les-preludes-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The title Les préludes comes from an ode by a French poet. Who?"
+      tr: "Les préludes adı bir Fransız şairin bir odundan gelir. Kimin?"
+      de: "Der Titel Les Préludes stammt aus einer Ode eines französischen Dichters. Von wem?"
+    options:
+      - { en: "Alphonse de Lamartine", tr: "Alphonse de Lamartine", de: "Alphonse de Lamartine" }
+      - { en: "Victor Hugo", tr: "Victor Hugo", de: "Victor Hugo" }
+      - { en: "Alfred de Musset", tr: "Alfred de Musset", de: "Alfred de Musset" }
+      - { en: "Charles Baudelaire", tr: "Charles Baudelaire", de: "Charles Baudelaire" }
+    answer: 0
+    fact:
+      en: "The preface asks what life is but a series of preludes to an unknown song, whose first solemn note is sounded by death."
+      tr: "Önsöz, hayatın, ilk ağırbaşlı notasını ölümün çaldığı bilinmeyen bir şarkıya bir dizi prelüdden başka ne olduğunu sorar."
+      de: "Das Vorwort fragt, was das Leben anderes sei als eine Folge von Präludien zu einem unbekannten Gesang, dessen ersten feierlichen Ton der Tod anstimmt."
+    links: [liszt-les-preludes]
+    source: "app: content/en/pieces/liszt-les-preludes.md"
+  - id: liszt-les-preludes-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Love, storm, country peace and battle: everything in Les préludes grows from one idea heard in the first bars. What is it?"
+      tr: "Aşk, fırtına, kır huzuru ve savaş: Les préludes’teki her şey ilk ölçülerde duyulan tek bir fikirden doğar. Nedir o?"
+      de: "Liebe, Sturm, ländlicher Frieden und Kampf: In Les Préludes wächst alles aus einer Idee, die in den ersten Takten erklingt. Aus welcher?"
+    options:
+      - { en: "A three-note figure", tr: "Üç notalık bir figür", de: "Einer Figur aus drei Tönen" }
+      - { en: "A trumpet fanfare", tr: "Bir trompet fanfarı", de: "Einer Trompetenfanfare" }
+      - { en: "A French folk song", tr: "Bir Fransız halk şarkısı", de: "Einem französischen Volkslied" }
+      - { en: "A drum roll", tr: "Bir davul tremolosu", de: "Einem Trommelwirbel" }
+    answer: 0
+    fact:
+      en: "Reshaping one idea this way is called thematic transformation; Liszt used it again in his Piano Sonata in B minor."
+      tr: "Tek bir fikri böyle yeniden biçimlendirmeye tematik dönüşüm denir; Liszt onu Si minör Piyano Sonatı’nda da kullandı."
+      de: "Diese Umformung einer einzigen Idee heißt Thementransformation; Liszt nutzte sie auch in seiner Klaviersonate h-Moll."
+    links: [liszt-les-preludes, liszt-piano-sonata]
+    source: "app: content/en/pieces/liszt-les-preludes.md"
+  - id: liszt-les-preludes-q4
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Liszt composed Les préludes to illustrate Lamartine’s poem."
+      tr: "Efsane mi, gerçek mi? Liszt Les préludes’ü Lamartine’in şiirini anlatmak için besteledi."
+      de: "Mythos oder Wahrheit? Liszt komponierte Les Préludes, um Lamartines Gedicht zu illustrieren."
+    answer: myth
+    verdict:
+      en: "Myth. Research has shown the music was finished before the Lamartine title and programme were added."
+      tr: "Efsane. Araştırmalar, Lamartine başlığı ve programı eklenmeden önce müziğin bitmiş olduğunu gösterdi."
+      de: "Mythos. Die Forschung hat gezeigt, dass die Musik fertig war, bevor Titel und Programm nach Lamartine hinzukamen."
+    fact:
+      en: "Liszt conducted the first performance on 23 February 1854 in Weimar, where he was court music director."
+      tr: "İlk seslendirmeyi Liszt, saray müzik direktörü olduğu Weimar’da 23 Şubat 1854’te yönetti."
+      de: "Liszt dirigierte die Uraufführung am 23. Februar 1854 in Weimar, wo er Hofkapellmeister war."
+    links: [liszt-les-preludes]
+    source: "app: content/en/pieces/liszt-les-preludes.md; content/research/liszt-les-preludes.md"
+  - id: liszt-les-preludes-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Before it became Les préludes, the music began in the 1840s as an overture to something else. To what?"
+      tr: "Les préludes olmadan önce bu müzik 1840’larda başka bir şeyin uvertürü olarak doğdu. Neyin?"
+      de: "Bevor es Les Préludes wurde, entstand die Musik in den 1840er-Jahren als Ouvertüre zu etwas anderem. Wozu?"
+    options:
+      - { en: "Choruses on the four elements", tr: "Dört öğe üzerine korolar", de: "Chören über die vier Elemente" }
+      - { en: "An opera about Faust", tr: "Faust üzerine bir opera", de: "Einer Oper über Faust" }
+      - { en: "A play by Goethe", tr: "Goethe’nin bir oyunu", de: "Einem Schauspiel von Goethe" }
+      - { en: "A Mass for Weimar", tr: "Weimar için bir ayin", de: "Einer Messe für Weimar" }
+    answer: 0
+    fact:
+      en: "Les quatre élémens set poems by Joseph Autran about the earth, the winds, the waves and the stars; Liszt abandoned the cycle."
+      tr: "Les quatre élémens, Joseph Autran’ın toprak, rüzgârlar, dalgalar ve yıldızlar üzerine şiirlerini besteliyordu; Liszt diziyi yarım bıraktı."
+      de: "Les quatre élémens vertonte Gedichte von Joseph Autran über Erde, Winde, Wellen und Sterne; Liszt gab den Zyklus auf."
+    links: [liszt-les-preludes]
+    source: "app: content/en/pieces/liszt-les-preludes.md; content/research/liszt-les-preludes.md"

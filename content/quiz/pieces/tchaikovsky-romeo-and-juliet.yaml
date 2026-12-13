@@ -1,0 +1,100 @@
+piece: tchaikovsky-romeo-and-juliet
+questions:
+  - id: tchaikovsky-romeo-and-juliet-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Which composer suggested Romeo and Juliet to the young Tchaikovsky in 1869, and received the dedication?"
+      tr: "1869’da genç Çaykovski’ye Romeo ve Juliet konusunu öneren ve eserin ithaf edildiği besteci kimdi?"
+      de: "Welcher Komponist schlug dem jungen Tschaikowsky 1869 Romeo und Julia vor und erhielt die Widmung?"
+    options:
+      - { en: "Mily Balakirev", tr: "Mili Balakirev", de: "Mili Balakirew" }
+      - { en: "Nikolai Rubinstein", tr: "Nikolay Rubinstein", de: "Nikolai Rubinstein" }
+      - { en: "Nikolai Rimsky-Korsakov", tr: "Nikolay Rimski-Korsakov", de: "Nikolai Rimski-Korsakow" }
+      - { en: "Alexander Borodin", tr: "Aleksandr Borodin", de: "Alexander Borodin" }
+    answer: 0
+    fact:
+      en: "Balakirev sent detailed advice on the plan of the overture, down to the choice of keys."
+      tr: "Balakirev uvertürün planı hakkında, ton seçimine kadar inen ayrıntılı öneriler gönderdi."
+      de: "Balakirew schickte genaue Ratschläge zum Aufbau der Ouvertüre, bis hin zur Wahl der Tonarten."
+    links: [tchaikovsky-romeo-and-juliet]
+    source: "app: content/en/pieces/tchaikovsky-romeo-and-juliet.md (The big picture); content/research/tchaikovsky-romeo-and-juliet.md (facts table)"
+
+  - id: tchaikovsky-romeo-and-juliet-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The overture opens with a slow, hymn-like chorale in clarinets and bassoons. Which character does it stand for?"
+      tr: "Uvertür, klarinet ve fagotlarda yavaş, ilahi gibi bir koralle açılır. Hangi karakteri temsil eder?"
+      de: "Die Ouvertüre beginnt mit einem langsamen, hymnischen Choral in Klarinetten und Fagotten. Für welche Figur steht er?"
+    options:
+      - { en: "Friar Laurence", tr: "Rahip Laurence", de: "Bruder Lorenzo" }
+      - { en: "Juliet’s Nurse", tr: "Juliet’in Dadısı", de: "Julias Amme" }
+      - { en: "Mercutio", tr: "Mercutio", de: "Mercutio" }
+      - { en: "The Prince of Verona", tr: "Verona Prensi", de: "Der Fürst von Verona" }
+    answer: 0
+    fact:
+      en: "The friar’s hymn returns in the middle of the street fight, loud in the brass, slow notes cutting through fast ones."
+      tr: "Rahibin ilahisi sokak kavgasının ortasında, bakır üflemelilerde yüksek sesle geri gelir; yavaş notalar hızlıların arasından keser geçer."
+      de: "Der Choral des Mönchs kehrt mitten im Straßenkampf laut im Blech wieder; langsame Töne schneiden durch schnelle."
+    links: [tchaikovsky-romeo-and-juliet]
+    source: "app: content/en/pieces/tchaikovsky-romeo-and-juliet.md (Main ideas; Things to notice)"
+
+  - id: tchaikovsky-romeo-and-juliet-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The famous love theme of Romeo and Juliet is first played by two instrument groups together. Which ones?"
+      tr: "Romeo ve Juliet’in ünlü aşk teması ilk kez iki çalgı grubunca birlikte çalınır. Hangileri?"
+      de: "Das berühmte Liebesthema aus Romeo und Julia spielen zuerst zwei Instrumentengruppen gemeinsam. Welche?"
+    options:
+      - { en: "English horn and violas", tr: "İngiliz kornosu ve viyolalar", de: "Englischhorn und Bratschen" }
+      - { en: "Trumpets and trombones", tr: "Trompetler ve trombonlar", de: "Trompeten und Posaunen" }
+      - { en: "Flutes and harp", tr: "Flütler ve arp", de: "Flöten und Harfe" }
+      - { en: "Solo violin and celesta", tr: "Solo keman ve çelesta", de: "Solovioline und Celesta" }
+    answer: 0
+    fact:
+      en: "The love theme survived every revision of the overture, and film and television have borrowed it ever since."
+      tr: "Aşk teması uvertürün her revizyonundan sağ çıktı; sinema ve televizyon da onu o günden beri ödünç alıyor."
+      de: "Das Liebesthema überstand jede Überarbeitung der Ouvertüre, und Film und Fernsehen bedienen sich seither daran."
+    links: [tchaikovsky-romeo-and-juliet]
+    source: "app: content/en/pieces/tchaikovsky-romeo-and-juliet.md (Main ideas; The big picture; Threads)"
+
+  - id: tchaikovsky-romeo-and-juliet-q4
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? The Romeo and Juliet we hear today is the version Tchaikovsky first wrote in 1869–70."
+      tr: "Efsane mi, gerçek mi? Bugün dinlediğimiz Romeo ve Juliet, Çaykovski’nin 1869–70’te yazdığı ilk versiyondur."
+      de: "Mythos oder Wahrheit? Das heute gespielte Romeo und Julia ist die Fassung, die Tschaikowsky 1869–70 zuerst schrieb."
+    answer: myth
+    verdict:
+      en: "Myth. He revised it twice; today’s version dates from 1880 and was first heard in Tbilisi in 1886."
+      tr: "Efsane. Eseri iki kez elden geçirdi; bugünkü versiyon 1880 tarihli ve ilk kez 1886’da Tiflis’te çalındı."
+      de: "Mythos. Er überarbeitete das Werk zweimal; die heutige Fassung stammt von 1880 und erklang zuerst 1886 in Tiflis."
+    fact:
+      en: "The first version, conducted by Nikolai Rubinstein in Moscow in March 1870, made little impression."
+      tr: "Nikolay Rubinstein’ın Mart 1870’te Moskova’da yönettiği ilk versiyon pek ilgi görmedi."
+      de: "Die erste Fassung, im März 1870 in Moskau unter Nikolai Rubinstein, hinterließ wenig Eindruck."
+    links: [tchaikovsky-romeo-and-juliet]
+    source: "app: content/en/pieces/tchaikovsky-romeo-and-juliet.md (The big picture); content/research/tchaikovsky-romeo-and-juliet.md (facts table)"
+
+  - id: tchaikovsky-romeo-and-juliet-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Tchaikovsky returned to Shakespeare later in life. Which play did he take up in an 1888 work?"
+      tr: "Çaykovski ilerleyen yıllarda Shakespeare’e geri döndü. 1888 tarihli bir eserinde hangi oyunu ele aldı?"
+      de: "Tschaikowsky kehrte später zu Shakespeare zurück. Welches Stück griff er in einem Werk von 1888 auf?"
+    options:
+      - { en: "Hamlet", tr: "Hamlet", de: "Hamlet" }
+      - { en: "Macbeth", tr: "Macbeth", de: "Macbeth" }
+      - { en: "Othello", tr: "Othello", de: "Othello" }
+      - { en: "King Lear", tr: "Kral Lear", de: "König Lear" }
+    answer: 0
+    fact:
+      en: "Fifteen years earlier, in 1873, he had written The Tempest."
+      tr: "On beş yıl önce, 1873’te, Fırtına’yı yazmıştı."
+      de: "Fünfzehn Jahre zuvor, 1873, hatte er Der Sturm geschrieben."
+    links: [tchaikovsky-romeo-and-juliet]
+    source: "app: content/en/pieces/tchaikovsky-romeo-and-juliet.md (Threads); content/research/tchaikovsky-romeo-and-juliet.md (facts table)"

@@ -1,0 +1,100 @@
+piece: dvorak-serenade-for-strings
+questions:
+  - id: dvorak-serenade-for-strings-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Dvořák wrote his Serenade for Strings in May 1875, remarkably fast. About how long did it take him?"
+      tr: "Dvořák Yaylılar için Serenat’ı Mayıs 1875’te, şaşırtıcı bir hızla yazdı. Yaklaşık ne kadar sürdü?"
+      de: "Dvořák schrieb seine Serenade für Streichorchester im Mai 1875, erstaunlich schnell. Wie lange brauchte er ungefähr?"
+    options:
+      - { en: "About two months", tr: "Yaklaşık iki ay", de: "Etwa zwei Monate" }
+      - { en: "About twelve days", tr: "Yaklaşık on iki gün", de: "Etwa zwölf Tage" }
+      - { en: "About six months", tr: "Yaklaşık altı ay", de: "Etwa ein halbes Jahr" }
+      - { en: "About a year", tr: "Yaklaşık bir yıl", de: "Etwa ein Jahr" }
+    answer: 1
+    fact:
+      en: "It was a happy spring: he was thirty-three, two years married, and had just won an Austrian state grant for the first time."
+      tr: "Mutlu bir bahardı: otuz üç yaşındaydı, iki yıldır evliydi ve ilk kez bir Avusturya devlet bursu kazanmıştı."
+      de: "Es war ein glücklicher Frühling: Er war dreiunddreißig, seit zwei Jahren verheiratet und hatte gerade zum ersten Mal ein österreichisches Staatsstipendium erhalten."
+    links: [dvorak-serenade-for-strings]
+    source: "app: content/en/pieces/dvorak-serenade-for-strings.md (The big picture); content/research/dvorak-serenade-for-strings.md §4"
+
+  - id: dvorak-serenade-for-strings-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The Serenade’s second movement is a gentle, slightly melancholy dance in C-sharp minor. Which dance?"
+      tr: "Serenat’ın ikinci bölümü Do diyez minörde yumuşak, biraz hüzünlü bir dans. Hangi dans?"
+      de: "Der zweite Satz der Serenade ist ein sanfter, etwas wehmütiger Tanz in cis-Moll. Welcher Tanz?"
+    options:
+      - { en: "Polka", tr: "Polka", de: "Polka" }
+      - { en: "Mazurka", tr: "Mazurka", de: "Mazurka" }
+      - { en: "Waltz", tr: "Vals", de: "Walzer" }
+      - { en: "Polonaise", tr: "Polonez", de: "Polonaise" }
+    answer: 2
+    fact:
+      en: "After a whole movement in the minor, the very last chord comes out in the major, a small surprise."
+      tr: "Baştan sona minörde süren bir bölümden sonra en son akor majör çıkar; küçük bir sürpriz."
+      de: "Nach einem ganzen Satz in Moll erklingt der allerletzte Akkord in Dur, eine kleine Überraschung."
+    links: [dvorak-serenade-for-strings]
+    source: "app: content/en/pieces/dvorak-serenade-for-strings.md (II. Tempo di valse); content/research/dvorak-serenade-for-strings.md §4"
+
+  - id: dvorak-serenade-for-strings-q3
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In the Scherzo, one group of strings starts a tune and another follows close behind with the same notes, as if chasing it. What is this called?"
+      tr: "Scherzo’da yaylılardan bir grup bir ezgi başlatır, bir başkası aynı notalarla hemen arkasından gelir, sanki onu kovalar. Buna ne denir?"
+      de: "Im Scherzo beginnt eine Streichergruppe eine Melodie, und eine andere folgt ihr dicht mit denselben Tönen, als wollte sie sie einholen. Wie heißt das?"
+    options:
+      - { en: "Ostinato", tr: "Ostinato", de: "Ostinato" }
+      - { en: "Tremolo", tr: "Tremolo", de: "Tremolo" }
+      - { en: "Pizzicato", tr: "Parmakla çekme", de: "Pizzicato" }
+      - { en: "Canon", tr: "Kanon", de: "Kanon" }
+    answer: 3
+    fact:
+      en: "The Serenade opens with a surprise too: the first tune belongs not to the first violins but to the second violins and cellos."
+      tr: "Serenat’ın açılışında da bir sürpriz var: ilk ezgi birinci kemanların değil, ikinci kemanlarla viyolonsellerin."
+      de: "Schon der Anfang überrascht: Die erste Melodie gehört nicht den ersten Violinen, sondern den zweiten Violinen und den Celli."
+    links: [dvorak-serenade-for-strings]
+    source: "app: content/en/pieces/dvorak-serenade-for-strings.md (I. Things to notice; III. Scherzo); content/research/dvorak-serenade-for-strings.md §4"
+
+  - id: dvorak-serenade-for-strings-q4
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Near the end of the finale, the opening tune of the Serenade’s first movement comes back."
+      tr: "Efsane mi, gerçek mi? Finalin sonuna doğru Serenat’ın birinci bölümünün açılış ezgisi geri gelir."
+      de: "Mythos oder Wahrheit? Gegen Ende des Finales kehrt die Anfangsmelodie des ersten Satzes der Serenade zurück."
+    answer: fact
+    verdict:
+      en: "Fact. Before the final dash, the gentle opening song returns, so the work ends where it began."
+      tr: "Gerçek. Son koşudan önce açılıştaki yumuşak şarkı geri gelir; eser başladığı yerde kapanır."
+      de: "Wahrheit. Vor dem Schlussspurt kehrt der sanfte Anfangsgesang zurück, und das Werk schließt, wo es begann."
+    fact:
+      en: "Earlier the finale also recalls the tender melody of the Larghetto; tying movements together like this is called cyclic form."
+      tr: "Final daha önce Larghetto’nun şefkatli melodisini de hatırlatır; bölümleri böyle birbirine bağlamaya döngüsel form denir."
+      de: "Zuvor erinnert das Finale auch an die zärtliche Melodie des Larghettos; diese Verknüpfung der Sätze nennt man zyklische Form."
+    links: [dvorak-serenade-for-strings]
+    source: "app: content/en/pieces/dvorak-serenade-for-strings.md (The big picture; IV; V. Finale); content/research/dvorak-serenade-for-strings.md §4"
+
+  - id: dvorak-serenade-for-strings-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "After its Prague premiere in December 1876, the Serenade was conducted in Brno the next spring by another Czech composer. Who?"
+      tr: "Aralık 1876’daki Prag prömiyerinin ardından Serenat’ı ertesi bahar Brno’da bir başka Çek besteci yönetti. Kimdi?"
+      de: "Nach der Prager Uraufführung im Dezember 1876 dirigierte im folgenden Frühjahr ein anderer tschechischer Komponist die Serenade in Brünn. Wer?"
+    options:
+      - { en: "Leoš Janáček", tr: "Leoš Janáček", de: "Leoš Janáček" }
+      - { en: "Bedřich Smetana", tr: "Bedřich Smetana", de: "Bedřich Smetana" }
+      - { en: "Zdeněk Fibich", tr: "Zdeněk Fibich", de: "Zdeněk Fibich" }
+      - { en: "Josef Suk", tr: "Josef Suk", de: "Josef Suk" }
+    answer: 0
+    fact:
+      en: "That August Dvořák conducted the Serenade himself: his first documented appearance as a conductor."
+      tr: "Aynı yılın ağustosunda Serenat’ı Dvořák kendisi yönetti: şef olarak belgelenmiş ilk sahneye çıkışıydı."
+      de: "Im August desselben Jahres dirigierte Dvořák die Serenade selbst: sein erster nachweisbarer Auftritt als Dirigent."
+    links: [dvorak-serenade-for-strings]
+    source: "app: content/en/pieces/dvorak-serenade-for-strings.md (The big picture); content/research/dvorak-serenade-for-strings.md §4 (antonin-dvorak.cz)"

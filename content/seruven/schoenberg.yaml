@@ -1,0 +1,156 @@
+# Generated from content/drafts/seruven/schoenberg.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: schoenberg
+moments:
+- id: schoenberg-a
+  letter: A
+  free: true
+  year: 1913
+  title:
+    en: The slap concert
+    tr: Tokat konseri
+    de: Das Watschenkonzert
+  place:
+    en: Vienna · 31 March 1913
+    tr: Viyana · 31 Mart 1913
+    de: Wien · 31. März 1913
+  hook_image: schoenberg-A
+  cards:
+  - kind: hook
+    text:
+      en: Arnold Schoenberg is conducting new music by himself and his pupils. Behind his back, the audience is about to turn on the music, and on one another.
+      tr: Arnold Schönberg kendisinin ve öğrencilerinin yeni eserlerini yönetiyor. Arkasındaki dinleyiciler birazdan müziğe, sonra da birbirlerine saldıracak.
+      de: Arnold Schönberg dirigiert neue Musik von sich und seinen Schülern. Hinter seinem Rücken wird sich das Publikum gleich gegen die Musik wenden, und gegeneinander.
+    status: D
+  - kind: text
+    text:
+      en: Five weeks earlier the same hall had cheered him. On 23 February Franz Schreker conducted Schoenberg’s huge early cantata *Gurre-Lieder*, and it was a triumph. Schoenberg bowed to the musicians but, as one violinist remembered, kept his back to the audience.
+      tr: Beş hafta önce aynı salon onu alkışlarla karşılamıştı. 23 Şubat’ta Franz Schreker, Schönberg’in gençlik dönemindeki dev kantatı *Gurre-Lieder*’i yönetti ve eser büyük bir zafer kazandı. Schönberg müzisyenleri selamladı ama bir kemancının hatırladığına göre sırtını dinleyicilere dönük tuttu.
+      de: Fünf Wochen zuvor hatte derselbe Saal ihm zugejubelt. Am 23. Februar dirigierte Franz Schreker Schönbergs riesige frühe Kantate *Gurre-Lieder*, und es wurde ein Triumph. Schönberg verbeugte sich vor den Musikern, kehrte dem Publikum aber, so erinnerte sich ein Geiger, den Rücken zu.
+    status: P
+  - kind: text
+    text:
+      en: The 31 March concert was organised by a students’ society for literature and music. Schoenberg conducted orchestral pieces by his pupils Anton Webern and Alban Berg, songs by his friend Alexander Zemlinsky and his own Chamber Symphony. Mahler’s *Kindertotenlieder* were to close the evening.
+      tr: 31 Mart konserini bir öğrenci edebiyat ve müzik derneği düzenlemişti. Schönberg, öğrencileri Anton Webern ile Alban Berg’in orkestra eserlerini, dostu Alexander Zemlinsky’nin şarkılarını ve kendi Oda Senfonisi’ni yönetti. Geceyi Mahler’in *Kindertotenlieder*’i kapatacaktı.
+      de: Das Konzert am 31. März veranstaltete ein akademischer Verein für Literatur und Musik. Schönberg dirigierte Orchesterwerke seiner Schüler Anton Webern und Alban Berg, Lieder seines Freundes Alexander Zemlinsky und seine eigene Kammersymphonie. Mahlers *Kindertotenlieder* sollten den Abend beschließen.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Erhard_Buschbeck_(1889%E2%80%931960)_%C2%A9_Max_Fenichel_(1885%E2%80%931942)_OeNB_20062639.png
+      credit: Max Fenichel, photograph of Erhard Buschbeck, 1930s (ÖNB)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Webern’s pieces, short and very quiet, drew laughter and protests. Zemlinsky’s songs went down better. During the Chamber Symphony there was hissing and whistling, and the papers reported scuffles in the gallery.
+      tr: Webern’in kısa ve çok sessiz parçaları gülüşmelere ve protestolara yol açtı. Zemlinsky’nin şarkıları daha iyi karşılandı. Oda Senfonisi sırasında ıslıklar ve yuhalamalar yükseldi; gazeteler balkonda arbedeler olduğunu yazdı.
+      de: Weberns Stücke, kurz und sehr leise, ernteten Gelächter und Protest. Zemlinskys Lieder kamen besser an. Während der Kammersymphonie wurde gezischt und gepfiffen, und die Zeitungen berichteten von Handgreiflichkeiten auf der Galerie.
+    status: P
+  - kind: text
+    text:
+      en: Then came two songs by Berg on picture-postcard texts by the poet Peter Altenberg. Voices shouted that composer and poet belonged in an asylum. Altenberg was, in fact, a patient in a psychiatric clinic at the time. The concert broke down.
+      tr: Ardından Berg’in, şair Peter Altenberg’in kartpostal metinleri üzerine yazdığı iki şarkı geldi. Salondan, bestecinin de şairin de tımarhaneye kapatılması gerektiğini bağıranlar oldu. Altenberg o sırada gerçekten bir psikiyatri kliniğinde tedavi görüyordu. Konser yarıda kaldı.
+      de: Dann kamen zwei Lieder von Berg nach Ansichtskartentexten des Dichters Peter Altenberg. Rufe wurden laut, Komponist und Dichter gehörten in die Irrenanstalt. Altenberg war zu dieser Zeit tatsächlich Patient einer psychiatrischen Klinik. Das Konzert brach ab.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Jokes_about_Arnold_Sch%C3%B6nberg_after_the_Skandalkonzert_(Wiener_Caricaturen,_1913).jpg
+      credit: "“Jokes about Arnold Schönberg after the Skandalkonzert”, Wiener Caricaturen, 6 April 1913"
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: In the uproar the organiser, Erhard Buschbeck, slapped a man who had insulted him. The police arrived. In court, the operetta composer Oscar Straus reportedly said the slap was the most harmonious sound of the whole evening.
+      tr: Kargaşada konserin düzenleyicisi Erhard Buschbeck, kendisine hakaret eden bir adama tokat attı. Polis geldi. Anlatılana göre mahkemede operet bestecisi Oscar Straus, o tokadın bütün gecenin en ahenkli sesi olduğunu söyledi.
+      de: Im Tumult ohrfeigte der Veranstalter Erhard Buschbeck einen Mann, der ihn beleidigt hatte. Die Polizei kam. Vor Gericht soll der Operettenkomponist Oscar Straus gesagt haben, die Ohrfeige sei das Harmonischste gewesen, was man an diesem Abend gehört habe.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Watschenkonzert_Karikatur_in_Die_Zeit_vom_6._April_1913.jpg
+      credit: Caricature in Die Zeit, 6 April 1913
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Schoenberg drew his own lesson. In 1918 he founded a Society for Private Musical Performances in Vienna. Critics were kept out, and applause and booing were both forbidden.
+      tr: Schönberg kendi dersini çıkardı. 1918’de Viyana’da Özel Müzik İcraları Derneği’ni kurdu. Eleştirmenler içeri alınmıyor, alkış da yuhalama da yasak oluyordu.
+      de: Schönberg zog seine eigene Lehre daraus. 1918 gründete er in Wien den Verein für musikalische Privataufführungen. Kritiker hatten keinen Zutritt, und Beifall wie Missfallen waren gleichermaßen verboten.
+    status: D
+  - kind: listen
+    piece: schoenberg-verklarte-nacht
+    text:
+      en: His music had caused a stir before. At the 1902 premiere of his string sextet *Verklärte Nacht*, he later recalled, there was hissing and even fist fights. Today it is one of his most played works.
+      tr: Müziği daha önce de olay çıkarmıştı. Yaylı altılısı *Verklärte Nacht*’ın (Arınmış Gece) 1902’deki ilk seslendirilişinde, sonradan anlattığına göre, ıslıklar yükselmiş, hatta yumruklar konuşmuştu. Bugün en çok çalınan eserlerinden biri.
+      de: Seine Musik hatte schon früher Aufsehen erregt. Bei der Uraufführung seines Streichsextetts *Verklärte Nacht* 1902 wurde, so erinnerte er sich später, gezischt, und es kam sogar zu Faustkämpfen. Heute gehört es zu seinen meistgespielten Werken.
+    status: P
+  - kind: sources
+    items:
+    - "*Reichspost* and *Neue Freie Presse*, 1 April 1913"
+    - Hartmut Krones, “31. März 1913. Wiens größtes Skandalkonzert”, *Musikfreunde* (2012)
+    - "*BBC Music Magazine*"
+    - Wikipedia, *Skandalkonzert*
+- id: schoenberg-b
+  letter: B
+  free: false
+  year: 1933
+  title:
+    en: Back to the faith
+    tr: İnanca dönüş
+    de: Zurück zum Glauben
+  place:
+    en: Paris · July 1933
+    tr: Paris · Temmuz 1933
+    de: Paris · Juli 1933
+  hook_image: schoenberg-B
+  cards:
+  - kind: hook
+    text:
+      en: In a liberal synagogue, a composer who has just left Berlin signs a declaration. One of the two witnesses who sign beside him is the painter Marc Chagall.
+      tr: Liberal bir sinagogda, Berlin’den yeni ayrılmış bir besteci bir bildirge imzalıyor. Yanında imza atan iki tanıktan biri, ressam Marc Chagall.
+      de: In einer liberalen Synagoge unterschreibt ein Komponist, der gerade Berlin verlassen hat, eine Erklärung. Einer der beiden Zeugen, die neben ihm unterzeichnen, ist der Maler Marc Chagall.
+    status: P
+  - kind: text
+    text:
+      en: Arnold Schoenberg was born into a Jewish family in Vienna. In 1898, aged twenty-three, he was baptised a Lutheran Protestant. Many assimilated Viennese Jews took the same step in those years.
+      tr: Arnold Schönberg Viyana’da Yahudi bir ailede doğdu. 1898’de, yirmi üç yaşında, Lutheran Protestan olarak vaftiz edildi. O yıllarda Viyana’da topluma karışmış pek çok Yahudi aynı adımı atıyordu.
+      de: Arnold Schönberg wurde in Wien in eine jüdische Familie geboren. 1898, mit dreiundzwanzig, ließ er sich evangelisch taufen. Viele assimilierte Wiener Juden gingen in jenen Jahren denselben Schritt.
+    status: D
+  - kind: text
+    text:
+      en: 'In summer 1921, on holiday at Mattsee near Salzburg, he found that the town wanted no Jewish guests. He moved on to Traunkirchen. In 1923 he wrote to Kandinsky that he had learnt his lesson: to others he was, and would remain, a Jew.'
+      tr: '1921 yazında Salzburg yakınlarındaki Mattsee’de tatildeyken kasabanın Yahudi konuk istemediğini öğrendi. Traunkirchen’e geçti. 1923’te Kandinsky’ye yazdığı mektupta dersini aldığını söyledi: Başkalarının gözünde o bir Yahudiydi ve öyle kalacaktı.'
+      de: 'Im Sommer 1921, in der Sommerfrische in Mattsee bei Salzburg, erfuhr er, dass der Ort keine jüdischen Gäste wollte. Er zog weiter nach Traunkirchen. 1923 schrieb er Kandinsky, er habe seine Lektion gelernt: Für die anderen sei und bleibe er ein Jude.'
+    status: D
+  - kind: text
+    text:
+      en: From 1926 he taught composition at the Prussian Academy of Arts in Berlin. In spring 1933, soon after the Nazis took power, the Academy’s president, Max von Schillings, moved against him. In May he left for Paris, and his contract was cancelled.
+      tr: 1926’dan beri Berlin’deki Prusya Sanat Akademisi’nde kompozisyon öğretiyordu. 1933 baharında, Naziler iktidara geldikten kısa süre sonra, Akademi başkanı Max von Schillings ona karşı harekete geçti. Mayısta Paris’e gitti; sözleşmesi feshedildi.
+      de: Seit 1926 unterrichtete er Komposition an der Preußischen Akademie der Künste in Berlin. Im Frühjahr 1933, kurz nach der Machtübernahme der Nationalsozialisten, ging Akademiepräsident Max von Schillings gegen ihn vor. Im Mai reiste er nach Paris, und sein Vertrag wurde aufgehoben.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Arnold_Sch%C3%B6nberg_(1874%E2%80%931951)_~1930_%C2%A9_Max_Fenichel_(1885%E2%80%931942)_OeNB_1208877.png
+      credit: Max Fenichel, Schoenberg about 1930 (ÖNB)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: In Paris he asked to be received back into Judaism. Rabbi Louis-Germain Lévy of the Liberal synagogue took his declaration; Chagall and David Marianoff, Albert Einstein’s son-in-law, signed as witnesses. Accounts differ on the day, 24 or 30 July, and even on the synagogue.
+      tr: Paris’te Yahudiliğe geri kabul edilmek istedi. Liberal sinagogun hahamı Louis-Germain Lévy bildirgesini aldı; Chagall ile Albert Einstein’ın damadı David Marianoff tanık olarak imza attı. Günü konusunda anlatımlar ayrılıyor, 24 mü 30 Temmuz mu; hatta hangi sinagog olduğu da.
+      de: In Paris bat er um die Wiederaufnahme ins Judentum. Rabbiner Louis-Germain Lévy von der liberalen Synagoge nahm seine Erklärung entgegen; Chagall und David Marianoff, Albert Einsteins Schwiegersohn, unterschrieben als Zeugen. Beim Datum, 24. oder 30. Juli, und sogar bei der Synagoge gehen die Berichte auseinander.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Portrait_of_Marc_Chagall,_1941.jpg
+      credit: Carl Van Vechten, Marc Chagall, 4 July 1941 (Library of Congress)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'In October the family sailed for New York on the *Île de France*: Schoenberg, his wife Gertrud, their daughter Nuria, seventeen months old, and a terrier called Witz. They landed on 31 October. He taught in Boston, then from 1934 in Los Angeles.'
+      tr: 'Ekimde aile *Île de France* gemisiyle New York’a doğru yola çıktı: Schönberg, eşi Gertrud, on yedi aylık kızları Nuria ve Witz adlı bir terriyer. 31 Ekim’de karaya çıktılar. Schönberg önce Boston’da, 1934’ten sonra Los Angeles’ta ders verdi.'
+      de: 'Im Oktober reiste die Familie auf der *Île de France* nach New York: Schönberg, seine Frau Gertrud, die siebzehn Monate alte Tochter Nuria und ein Terrier namens Witz. Am 31. Oktober gingen sie an Land. Er unterrichtete erst in Boston, ab 1934 in Los Angeles.'
+    status: D
+  - kind: listen
+    piece: schoenberg-verklarte-nacht
+    text:
+      en: In Los Angeles in 1943 he revised the string-orchestra version of *Verklärte Nacht*, the sextet he had written at twenty-five, long before Berlin and Paris.
+      tr: 1943’te Los Angeles’ta, Berlin’den ve Paris’ten çok önce, yirmi beş yaşında yazdığı yaylı altılısı *Verklärte Nacht*’ın (Arınmış Gece) yaylı orkestra versiyonunu yeniden elden geçirdi.
+      de: 1943 überarbeitete er in Los Angeles die Streichorchesterfassung von *Verklärte Nacht*, dem Sextett, das er lange vor Berlin und Paris mit fünfundzwanzig geschrieben hatte.
+    status: D
+  - kind: sources
+    items:
+    - Jewish Telegraphic Agency, 25 July 1933
+    - 'Arnold Schönberg Center, “Centenary: The Mattsee Incident” (2021)'
+    - Schoenberg to Kandinsky, 1923, in *Arnold Schoenberg Letters*, ed. Erwin Stein
+    - Wikipedia, *Arnold Schoenberg*

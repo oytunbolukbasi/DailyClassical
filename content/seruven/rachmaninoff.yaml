@@ -1,0 +1,358 @@
+# Generated from content/drafts/seruven/rachmaninoff.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: rachmaninoff
+moments:
+- id: rachmaninoff-a
+  letter: A
+  free: true
+  year: 1885
+  title:
+    en: Zverev’s house
+    tr: Zverev’in evi
+    de: Im Haus Swerew
+  place:
+    en: Moscow · 1885
+    tr: Moskova · 1885
+    de: Moskau · 1885
+  hook_image: rachmaninoff-A
+  cards:
+  - kind: hook
+    text:
+      en: A twelve-year-old boy moves into his new piano teacher’s flat. He will share a bedroom with three other boys, and they will take turns at the piano.
+      tr: On iki yaşında bir çocuk, yeni piyano öğretmeninin evine taşınıyor. Yatak odasını üç çocukla paylaşacak, piyanonun başına sırayla geçecekler.
+      de: Ein zwölfjähriger Junge zieht in die Wohnung seines neuen Klavierlehrers. Das Schlafzimmer teilt er mit drei anderen Jungen, am Klavier wechseln sie sich ab.
+    status: D
+  - kind: text
+    text:
+      en: 'Sergei Rachmaninoff’s family had lost its estates through his father’s debts. In St Petersburg the boy skipped classes, failed his exams and altered his school reports. His cousin, the pianist Alexander Siloti, advised a stricter teacher: his own, Nikolai Zverev.'
+      tr: 'Sergey Rahmaninov’un ailesi, babasının borçları yüzünden mülklerini kaybetmişti. Çocuk St. Petersburg’da dersleri asıyor, sınavlarda kalıyor, karnesindeki notları değiştiriyordu. Piyanist kuzeni Aleksandr Siloti daha sert bir öğretmen önerdi: Kendi hocası Nikolay Zverev’i.'
+      de: 'Die Familie Sergei Rachmaninows hatte durch die Schulden des Vaters ihre Güter verloren. In Sankt Petersburg schwänzte der Junge den Unterricht, fiel durch die Prüfungen und fälschte seine Zeugnisse. Sein Cousin, der Pianist Alexander Siloti, riet zu einem strengeren Lehrer: seinem eigenen, Nikolai Swerew.'
+    status: D
+  - kind: text
+    text:
+      en: Zverev took a few gifted boys into his home and, Rachmaninoff later recalled, never charged them anything for lessons or board. In return he demanded hours of practice every day and regular visits to the opera. He also had a fearsome temper.
+      tr: Zverev birkaç yetenekli çocuğu evine alıyordu; Rahmaninov’un sonradan anlattığına göre ne ders ne de yemek ve yatak için onlardan tek kuruş aldı. Karşılığında her gün saatlerce çalışmalarını ve düzenli olarak operaya gitmelerini istiyordu. Öfkesi de korkutucuydu.
+      de: Swerew nahm einige begabte Jungen bei sich auf und verlangte, wie Rachmaninow sich später erinnerte, nie etwas für Unterricht oder Kost und Logis. Dafür forderte er jeden Tag stundenlanges Üben und regelmäßige Opernbesuche. Gefürchtet war er außerdem für seinen Jähzorn.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Zveref_and_students.jpg
+      credit: Zverev and his pupils, late 1880s
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'On Sundays the boys rested and Zverev kept open house for Moscow’s musicians; Tchaikovsky and Anton Rubinstein were among the guests. Another of Zverev’s pupils, and Rachmaninoff’s friend there, was also a future composer: Alexander Scriabin.'
+      tr: 'Pazar günleri çocuklar dinleniyor, Zverev de evini Moskova’nın müzisyenlerine açıyordu; Çaykovski ve Anton Rubinştayn konuklar arasındaydı. Zverev’in öğrencilerinden biri, Rahmaninov’un oradaki arkadaşı, geleceğin bir başka bestecisiydi: Aleksandr Skryabin.'
+      de: 'Sonntags hatten die Jungen frei, und Swerew hielt offenes Haus für die Moskauer Musikwelt; zu den Gästen gehörten Tschaikowsky und Anton Rubinstein. Ein anderer Schüler Swerews, dort Rachmaninows Freund, wurde ebenfalls Komponist: Alexander Skrjabin.'
+    status: D
+  - kind: text
+    text:
+      en: At sixteen Rachmaninoff wanted a room and a piano of his own, to compose. Zverev thought composing a waste of a pianist’s talent and refused. The quarrel ended their life together in 1889, and the boy moved in with relatives, the Satins.
+      tr: On altı yaşında Rahmaninov beste yapabilmek için kendine ait bir oda ve bir piyano istedi. Zverev beste yapmayı bir piyanistin yeteneğini boşa harcamak sayıyordu; kabul etmedi. Bu kavga 1889’da birlikte yaşadıkları günleri bitirdi; çocuk akrabaları Satin ailesinin yanına taşındı.
+      de: Mit sechzehn wünschte sich Rachmaninow ein eigenes Zimmer und ein eigenes Klavier, um zu komponieren. Swerew hielt das Komponieren für eine Verschwendung pianistischer Begabung und lehnte ab. Der Streit beendete 1889 das Zusammenleben, und der Junge zog zu Verwandten, der Familie Satin.
+    status: D
+  - kind: text
+    text:
+      en: In 1892 he graduated with the Great Gold Medal; his exam piece was a one-act opera, Aleko. Zverev gave him his own gold watch, and the two were reconciled. When Aleko reached the Bolshoi in 1893, Tchaikovsky was in the audience.
+      tr: '1892’de Büyük Altın Madalya ile mezun oldu; sınav eseri tek perdelik bir operaydı: *Aleko*. Zverev ona kendi altın saatini verdi ve barıştılar. *Aleko* 1893’te Bolşoy’da sahnelendiğinde Çaykovski de salondaydı.'
+      de: 1892 schloss er mit der Großen Goldmedaille ab; seine Examensarbeit war eine einaktige Oper, *Aleko*. Swerew schenkte ihm seine eigene goldene Uhr, und die beiden versöhnten sich. Als *Aleko* 1893 ins Bolschoi-Theater kam, saß Tschaikowsky im Publikum.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Sergei_Rachmaninoff,_1892.jpg
+      credit: Photograph of the graduate, 1892
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: listen
+    piece: rachmaninoff-symphony-2
+    text:
+      en: At the conservatory Sergei Taneyev taught him counterpoint. Years later Rachmaninoff dedicated his Second Symphony to his old teacher.
+      tr: Konservatuvarda ona kontrpuanı Sergey Taneyev öğretti. Yıllar sonra Rahmaninov 2. Senfonisi’ni eski hocasına ithaf etti.
+      de: Am Konservatorium unterrichtete ihn Sergei Tanejew in Kontrapunkt. Jahre später widmete Rachmaninow seinem alten Lehrer die 2. Sinfonie.
+    status: D
+  - kind: sources
+    items:
+    - Oskar von Riesemann, *Rachmaninoff’s Recollections* (1934)
+    - 'Sergei Bertensson and Jay Leyda, *Sergei Rachmaninoff: A Lifetime in Music* (1956)'
+    - Geoffrey Norris, *Rachmaninoff* (2001)
+- id: rachmaninoff-e
+  letter: E
+  free: false
+  year: 1892
+  title:
+    en: The Prelude that followed him
+    tr: Peşini bırakmayan prelüt
+    de: Das Prélude, das ihm folgte
+  place:
+    en: Moscow · autumn 1892
+    tr: Moskova · 1892 sonbaharı
+    de: Moskau · Herbst 1892
+  hook_image: rachmaninoff-E
+  cards:
+  - kind: hook
+    text:
+      en: At an electrical exhibition, a nineteen-year-old plays a new prelude of his own. It will follow him for the rest of his life.
+      tr: On dokuz yaşında bir genç, bir elektrik sergisinde kendi yazdığı yeni bir prelüdü çalıyor. Bu prelüt hayatı boyunca peşini bırakmayacak.
+      de: Auf einer Elektrotechnischen Ausstellung spielt ein Neunzehnjähriger ein neues Prélude aus eigener Feder. Es wird ihn sein Leben lang begleiten.
+    status: D
+  - kind: text
+    text:
+      en: That May he had graduated from the Moscow Conservatory as a “free artist”. At the exhibition he played music by Anton Rubinstein, Chopin and Liszt, and some short pieces of his own. One reviewer wrote that the prelude aroused enthusiasm.
+      tr: O mayısta Moskova Konservatuvarı’ndan “özgür sanatçı” unvanıyla mezun olmuştu. Sergide Anton Rubinştayn’ın, Chopin’in ve Liszt’in eserlerini, bir de kendi yazdığı birkaç kısa parçayı çaldı. Bir eleştirmene göre prelüt coşku uyandırmıştı.
+      de: Im Mai hatte er das Moskauer Konservatorium als „Freier Künstler“ abgeschlossen. Auf der Ausstellung spielte er Werke von Anton Rubinstein, Chopin und Liszt und einige kurze Stücke von sich selbst. Ein Rezensent schrieb, das Prélude habe Begeisterung geweckt.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Sergei_Rachmaninoff,_1892.jpg
+      credit: Photograph of the graduate, 1892
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'That autumn it became one of five *Morceaux de fantaisie*, Op. 3, published early in 1893 by Gutheil in Moscow. Tchaikovsky praised the set. As was the custom, the publisher paid once: for the Prelude, Rachmaninoff later said, forty roubles.'
+      tr: 'O sonbahar prelüt, beş parçalık *Morceaux de fantaisie*’nin (Op. 3) biri oldu; derleme 1893’ün başında Moskova’da Gutheil yayınevinden çıktı. Çaykovski bu parçaları övdü. Âdet olduğu üzere yayıncı bir kez ödeme yaptı: Rahmaninov’un sonradan anlattığına göre prelüt için kırk ruble.'
+      de: 'Im Herbst wurde es eines der fünf *Morceaux de fantaisie* op. 3, die Anfang 1893 im Moskauer Verlag Gutheil erschienen. Tschaikowsky lobte das Heft. Wie damals üblich, zahlte der Verlag nur einmal: für das Prélude, so Rachmaninow später, vierzig Rubel.'
+    status: D
+  - kind: text
+    text:
+      en: 'Russia had not signed the Berne Convention of 1886, so abroad the Prelude had no copyright protection. Publishers in London and America printed it freely, simplified, arranged and renamed: *The Burning of Moscow*, *The Bells of Moscow*. Rachmaninoff earned nothing from them.'
+      tr: 'Rusya 1886 tarihli Bern Sözleşmesi’ni imzalamamıştı; bu yüzden prelüt yurtdışında telif korumasından yoksundu. Londra’daki ve Amerika’daki yayıncılar onu dilediği gibi basıyor, kolaylaştırıyor, düzenliyor, yeni adlar veriyordu: *Moskova Yangını*, *Moskova Çanları*. Rahmaninov bunlardan tek kuruş kazanmadı.'
+      de: 'Russland war der Berner Übereinkunft von 1886 nicht beigetreten, im Ausland war das Prélude daher ungeschützt. Verlage in London und Amerika druckten es nach Belieben, vereinfacht, bearbeitet und umbenannt: *The Burning of Moscow*, *The Bells of Moscow*. Rachmaninow verdiente daran nichts.'
+    status: D
+  - kind: text
+    text:
+      en: In 1898 his cousin Alexander Siloti played it on a long tour of Western Europe and the United States. The next year Rachmaninoff gave his first concert abroad, in London, and played it too. Some English critics already found it hackneyed.
+      tr: 1898’de kuzeni Aleksandr Siloti, Batı Avrupa’yı ve Amerika’yı dolaşan uzun bir turnede prelüdü çaldı. Ertesi yıl Rahmaninov yurtdışındaki ilk konserini Londra’da verdi; o da prelüdü çaldı. Bazı İngiliz eleştirmenler parçayı şimdiden bayat bulmuştu.
+      de: 1898 spielte sein Cousin Alexander Siloti das Stück auf einer langen Tournee durch Westeuropa und die Vereinigten Staaten. Im Jahr darauf gab Rachmaninow in London sein erstes Konzert im Ausland und spielte es ebenfalls. Manche englische Kritiker fanden es da schon abgedroschen.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:ASilotiRachmaninoff.jpg
+      credit: "“Siloti and his pupil, Rachmaninoff”, photograph published in The Etude, May 1922 (taken earlier)"
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'Audiences everywhere waited for it, often until the very last encore. Friends recalled a Philadelphia recital in 1933: after the encores he spread his hands as if out of ideas, someone called “C-sharp minor!”, and he smiled, nodded and played it.'
+      tr: 'Dinleyiciler her yerde onu bekliyordu, çoğu zaman son bise kadar. Dostları 1933’teki bir Philadelphia resitalini anlatır: Bislerden sonra, aklına başka bir şey gelmiyormuş gibi ellerini iki yana açtı; biri “Do diyez minör!” diye seslendi, o da gülümseyip başını salladı ve prelüdü çaldı.'
+      de: 'Überall wartete das Publikum darauf, oft bis zur allerletzten Zugabe. Freunde erinnerten sich an einen Klavierabend in Philadelphia 1933: Nach den Zugaben breitete er die Hände aus, als fiele ihm nichts mehr ein, jemand rief „cis-Moll!“, und er lächelte, nickte und spielte es.'
+    status: P
+  - kind: listen
+    piece: rachmaninoff-piano-concerto-3
+    text:
+      en: In 1910 he told an American magazine he had hoped his first tour there would show he was more than the composer of one prelude. For that tour he had written a new concerto.
+      tr: 1910’da bir Amerikan dergisine, oradaki ilk turnesinin onun tek bir prelüdün bestecisinden fazlası olduğunu göstermesini umduğunu anlattı. O turne için yeni bir konçerto yazmıştı.
+      de: 1910 erzählte er einer amerikanischen Zeitschrift, er habe gehofft, seine erste Tournee dort werde zeigen, dass er mehr sei als der Komponist eines einzigen Préludes. Für diese Tournee hatte er ein neues Konzert geschrieben.
+    status: D
+  - kind: sources
+    items:
+    - Sergei Rachmaninoff, “My Prelude in C-sharp Minor”, *The Delineator* (1910)
+    - 'Alfred and Katherine Swan, “Rachmaninoff: Personal Reminiscences”, *The Musical Quarterly* (1944)'
+    - 'Max Harrison, *Rachmaninoff: Life, Works, Recordings* (2005)'
+    - preface to the Henle Urtext edition (HN 1211)
+- id: rachmaninoff-b
+  letter: B
+  free: false
+  year: 1897
+  title:
+    en: The symphony that failed
+    tr: Başarısız senfoni
+    de: Die Sinfonie, die durchfiel
+  place:
+    en: St Petersburg · March 1897
+    tr: St. Petersburg · Mart 1897
+    de: Sankt Petersburg · März 1897
+  hook_image: rachmaninoff-B
+  cards:
+  - kind: hook
+    text:
+      en: A composer of twenty-three walks out of the hall before his First Symphony has even ended.
+      tr: Yirmi üç yaşında bir besteci, 1. Senfonisi daha bitmeden salondan çıkıp gidiyor.
+      de: Ein dreiundzwanzigjähriger Komponist verlässt den Saal, noch bevor seine 1. Sinfonie zu Ende ist.
+    status: D
+  - kind: text
+    text:
+      en: He had written the symphony in 1895, mostly at Ivanovka, the Satin family’s country estate. It was his largest work so far. It was first played at one of the Russian Symphony Concerts in St Petersburg, conducted by the composer Alexander Glazunov.
+      tr: Senfoniyi 1895’te, büyük ölçüde Satin ailesinin kır malikânesi İvanovka’da yazmıştı. O güne dek yazdığı en büyük eserdi. İlk kez St. Petersburg’daki Rus Senfoni Konserleri’nden birinde, besteci Aleksandr Glazunov yönetiminde çalındı.
+      de: Er hatte die Sinfonie 1895 geschrieben, größtenteils in Iwanowka, dem Landgut der Familie Satin. Es war sein bis dahin größtes Werk. Uraufgeführt wurde es in einem der Russischen Sinfoniekonzerte in Sankt Petersburg, unter der Leitung des Komponisten Alexander Glasunow.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Glazunov_by_Repin.jpg
+      credit: Ilya Repin, Portrait of Alexander Glazunov, 1887
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: The performance went badly. A conductor in the audience wrote that the symphony was under-rehearsed and the orchestra ragged. Rachmaninoff’s future wife, Natalia Satina, and others later claimed Glazunov had been drunk. Rachmaninoff never said so, and it cannot be proved.
+      tr: Seslendirme kötü geçti. Salondaki bir şef, senfoninin yeterince prova edilmediğini, orkestranın dağınık çaldığını yazdı. Rahmaninov’un ileride eşi olacak Natalya Satina ve başkaları, sonradan Glazunov’un sarhoş olduğunu ileri sürdü. Rahmaninov bunu hiç söylemedi; kanıtlamak da mümkün değil.
+      de: Die Aufführung misslang. Ein Dirigent im Publikum schrieb, die Sinfonie sei zu wenig geprobt gewesen und das Orchester habe unsauber gespielt. Rachmaninows spätere Frau Natalja Satina und andere behaupteten später, Glasunow sei betrunken gewesen. Rachmaninow selbst sagte das nie, beweisen lässt es sich nicht.
+    status: L
+  - kind: text
+    text:
+      en: The critic César Cui was merciless. If Hell had a conservatory, he wrote, and one of its gifted students composed a symphony on the plagues of Egypt, it would sound like this, and the inhabitants of Hell would be delighted.
+      tr: Eleştirmen César Cui acımasızdı. Cehennemde bir konservatuvar olsaydı, diye yazdı, ve oranın yetenekli öğrencilerinden biri Mısır’ın belaları üzerine bir senfoni besteleseydi, tam böyle olurdu; cehennemdekiler de bayılırdı.
+      de: Der Kritiker César Cui kannte keine Gnade. Gäbe es in der Hölle ein Konservatorium, schrieb er, und komponierte einer seiner begabten Schüler eine Sinfonie über die ägyptischen Plagen, dann klänge sie so, und die Bewohner der Hölle wären entzückt.
+    status: D
+  - kind: text
+    text:
+      en: At first Rachmaninoff sounded calm. Some weeks later he wrote to a friend that the failure did not trouble him, and that he had disliked the symphony since its first rehearsal. Then he stopped composing. The silence lasted three years.
+      tr: Rahmaninov başta sakin görünüyordu. Birkaç hafta sonra bir dostuna, başarısızlığın kendisini etkilemediğini, senfoniyi ilk provadan beri beğenmediğini yazdı. Sonra beste yapmayı bıraktı. Bu sessizlik üç yıl sürdü.
+      de: Zunächst wirkte Rachmaninow gefasst. Einige Wochen später schrieb er einem Freund, der Misserfolg berühre ihn nicht, die Sinfonie habe ihm schon seit der ersten Probe missfallen. Dann hörte er auf zu komponieren. Das Schweigen dauerte drei Jahre.
+    status: D
+  - kind: text
+    text:
+      en: He sank into a deep depression; later he compared himself to a man who had suffered a stroke. A visit to Leo Tolstoy, arranged by an aunt, did not help. In 1900 he began treatment with Dr Nikolai Dahl, and new ideas began to come.
+      tr: Derin bir depresyona düştü; sonradan kendini felç geçirmiş bir insana benzetti. Bir teyzesinin ayarladığı Lev Tolstoy ziyareti işe yaramadı. 1900’de doktor Nikolay Dal’ın tedavisine başladı ve yeni müzik fikirleri gelmeye başladı.
+      de: Er verfiel in eine tiefe Depression; später verglich er sich mit einem Menschen nach einem Schlaganfall. Ein Besuch bei Lew Tolstoi, den eine Tante vermittelt hatte, half nicht. 1900 begab er sich in die Behandlung des Arztes Nikolai Dahl, und neue musikalische Gedanken stellten sich ein.
+    status: D
+  - kind: text
+    text:
+      en: The symphony was never played again in his lifetime. In 1917 he left the manuscript in his Moscow desk, and it was later lost. In 1944 the orchestral parts turned up in a Leningrad library, and a reconstructed score was played in Moscow in 1945.
+      tr: Senfoni, o hayattayken bir daha hiç çalınmadı. 1917’de elyazmasını Moskova’daki yazı masasında bıraktı; sonradan kayboldu. 1944’te orkestra partileri Leningrad’da bir kütüphanede bulundu; yeniden kurulan partisyon 1945’te Moskova’da seslendirildi.
+      de: Zu seinen Lebzeiten wurde die Sinfonie nie wieder gespielt. 1917 ließ er das Manuskript in seinem Moskauer Schreibtisch zurück, später ging es verloren. 1944 tauchten die Orchesterstimmen in einer Leningrader Bibliothek auf, und 1945 erklang in Moskau eine rekonstruierte Partitur.
+    status: D
+  - kind: listen
+    piece: rachmaninoff-piano-concerto-2
+    text:
+      en: The treatment with Dr Dahl led to the concerto that brought him back. He dedicated it to the doctor.
+      tr: Doktor Dal’ın tedavisi, onu geri getiren konçertonun yolunu açtı. Eseri doktora ithaf etti.
+      de: Die Behandlung bei Dr. Dahl führte zu dem Konzert, mit dem er zurückkehrte. Er widmete es dem Arzt.
+    status: D
+  - kind: sources
+    items:
+    - 'Sergei Bertensson and Jay Leyda, *Sergei Rachmaninoff: A Lifetime in Music* (1956)'
+    - 'Barrie Martyn, *Rachmaninoff: Composer, Pianist, Conductor* (1990)'
+    - 'Max Harrison, *Rachmaninoff: Life, Works, Recordings* (2005)'
+    - César Cui, review, *Novosti i birzhevaya gazeta* (1897)
+- id: rachmaninoff-c
+  letter: C
+  free: false
+  year: 1917
+  title:
+    en: The sledge to Finland
+    tr: Finlandiya’ya kızakla
+    de: Mit dem Schlitten nach Finnland
+  place:
+    en: Finnish border · December 1917
+    tr: Fin sınırı · Aralık 1917
+    de: Finnische Grenze · Dezember 1917
+  hook_image: rachmaninoff-C
+  cards:
+  - kind: hook
+    text:
+      en: A family of four crosses the snow in an open sledge. Everything they carry fits into a few small suitcases.
+      tr: Dört kişilik bir aile, açık bir kızakla karların üzerinden geçiyor. Yanlarında taşıdıkları her şey birkaç küçük bavula sığıyor.
+      de: Eine vierköpfige Familie fährt im offenen Schlitten durch den Schnee. Alles, was sie bei sich hat, passt in ein paar kleine Koffer.
+    status: D
+  - kind: text
+    text:
+      en: After the February Revolution of 1917 Rachmaninoff went to Ivanovka, the estate where he had spent most summers since 1890 and written much of his music. He found it seized by local revolutionaries, left after three weeks and vowed never to return.
+      tr: 1917 Şubat Devrimi’nden sonra Rahmaninov, 1890’dan beri yazlarının çoğunu geçirdiği, müziğinin büyük kısmını yazdığı İvanovka malikânesine gitti. Malikâneye yerel devrimcilerin el koyduğunu gördü; üç hafta sonra ayrıldı ve bir daha dönmemeye ant içti.
+      de: Nach der Februarrevolution 1917 fuhr Rachmaninow nach Iwanowka, auf das Gut, wo er seit 1890 die meisten Sommer verbracht und viel von seiner Musik geschrieben hatte. Er fand es von örtlichen Revolutionären besetzt, reiste nach drei Wochen wieder ab und schwor, nie zurückzukehren.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Ivanovka_front.jpg
+      credit: The house at Ivanovka, early 1900s
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'After the October Revolution an invitation to give recitals in Scandinavia gave him what he needed: permission to leave. On 22 December he, his wife Natalia and their daughters Irina and Tatiana left Petrograd by train for the Finnish border.'
+      tr: 'Ekim Devrimi’nden sonra İskandinavya’da resitaller vermesi için gelen bir davet, ona ihtiyaç duyduğu şeyi sağladı: Ülkeden çıkma iznini. 22 Aralık’ta eşi Natalya ve kızları İrina ile Tatyana’yla birlikte trenle Petrograd’dan Fin sınırına doğru yola çıktı.'
+      de: 'Nach der Oktoberrevolution verschaffte ihm eine Einladung zu Klavierabenden in Skandinavien, was er brauchte: die Erlaubnis zur Ausreise. Am 22. Dezember verließ er mit seiner Frau Natalja und den Töchtern Irina und Tatjana Petrograd im Zug in Richtung finnische Grenze.'
+    status: D
+  - kind: text
+    text:
+      en: Most of his manuscripts stayed behind in Moscow. In the suitcases were sketches for an unfinished opera, Monna Vanna, and the score of Rimsky-Korsakov’s The Golden Cockerel. After the border came the sledge, a train to Helsinki, and on 24 December, Stockholm.
+      tr: Elyazmalarının çoğu Moskova’da kaldı. Bavullarda yarım kalmış *Monna Vanna* operasının taslakları ve Rimski-Korsakov’un *Altın Horoz* partisyonu vardı. Sınırdan sonra kızak, ardından Helsinki treni geldi; 24 Aralık’ta Stockholm’deydiler.
+      de: Die meisten seiner Manuskripte blieben in Moskau zurück. In den Koffern lagen Skizzen zu einer unvollendeten Oper, *Monna Vanna*, und die Partitur von Rimski-Korsakows *Der goldene Hahn*. Hinter der Grenze kamen der Schlitten, ein Zug nach Helsinki und am 24. Dezember Stockholm.
+    status: D
+  - kind: text
+    text:
+      en: He was forty-four, the composer of three piano concertos, but his solo repertoire was small. To support his family he chose the concert platform, practised technique and learned new pieces. In November 1918 the family sailed from Norway to New York.
+      tr: Kırk dört yaşındaydı; üç piyano konçertosu yazmıştı ama solo repertuvarı küçüktü. Ailesini geçindirmek için konser sahnesini seçti; teknik çalıştı, yeni eserler öğrendi. Kasım 1918’de aile Norveç’ten New York’a gemiyle gitti.
+      de: Er war vierundvierzig, Komponist von drei Klavierkonzerten, doch sein Solorepertoire war klein. Um die Familie zu ernähren, entschied er sich für das Konzertpodium, übte Technik und lernte neue Stücke. Im November 1918 fuhr die Familie von Norwegen aus per Schiff nach New York.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:SS_Bergensfjord_in_1927.jpg
+      credit: Anders Beer Wilse, the liner Bergensfjord, 1927
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'He became one of the most admired pianists of his time, but composing almost stopped: for eight years he wrote hardly anything new. In the 1930s he told interviewers that since losing his country he had hardly been able to compose.'
+      tr: 'Döneminin en çok hayranlık duyulan piyanistlerinden biri oldu ama bestecilik neredeyse durdu: Sekiz yıl boyunca hemen hemen hiç yeni eser yazmadı. 1930’larda gazetecilere, ülkesini kaybettiğinden beri neredeyse hiç beste yapamadığını anlattı.'
+      de: 'Er wurde einer der meistbewunderten Pianisten seiner Zeit, doch das Komponieren kam fast zum Erliegen: Acht Jahre lang schrieb er kaum etwas Neues. In den 1930er-Jahren sagte er in Interviews, seit er seine Heimat verloren habe, könne er kaum noch komponieren.'
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Sergei_Rachmaninoff_cph.3a40575.jpg
+      credit: Kubey-Rembrandt Studios, Philadelphia, 1921
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: listen
+    piece: rachmaninoff-piano-concerto-4
+    text:
+      en: In 1926 he finally took a year off from touring and finished a concerto whose first ideas went back to Russia. He dedicated it to a fellow exile, Nikolai Medtner.
+      tr: 1926’da nihayet turnelere bir yıl ara verdi ve ilk fikirleri Rusya yıllarına uzanan bir konçertoyu bitirdi. Eseri bir başka sürgüne, Nikolay Medtner’e ithaf etti.
+      de: 1926 nahm er sich endlich ein Jahr Pause vom Reisen und vollendete ein Konzert, dessen erste Ideen noch aus Russland stammten. Er widmete es einem anderen Emigranten, Nikolai Medtner.
+    status: D
+  - kind: sources
+    items:
+    - 'Sergei Bertensson and Jay Leyda, *Sergei Rachmaninoff: A Lifetime in Music* (1956)'
+    - 'Barrie Martyn, *Rachmaninoff: Composer, Pianist, Conductor* (1990)'
+    - 'Max Harrison, *Rachmaninoff: Life, Works, Recordings* (2005)'
+- id: rachmaninoff-d
+  letter: D
+  free: false
+  year: 1943
+  title:
+    en: The last tour
+    tr: Son turne
+    de: Die letzte Tournee
+  place:
+    en: Knoxville, Tennessee · 17 February 1943
+    tr: Knoxville, Tennessee · 17 Şubat 1943
+    de: Knoxville, Tennessee · 17. Februar 1943
+  hook_image: rachmaninoff-D
+  cards:
+  - kind: hook
+    text:
+      en: A pianist of sixty-nine walks onto a university stage. It will be his last concert.
+      tr: Altmış dokuz yaşında bir piyanist, bir üniversitenin sahnesine çıkıyor. Bu, son konseri olacak.
+      de: Ein neunundsechzigjähriger Pianist betritt die Bühne einer Universität. Es wird sein letztes Konzert sein.
+    status: D
+  - kind: text
+    text:
+      en: In November 1941, months after Germany invaded the Soviet Union, Rachmaninoff gave the whole proceeds of a concert to Russian war relief. In the summer of 1942 the family settled in Beverly Hills, and he told his doctor the coming season would be his last.
+      tr: Almanya’nın Sovyetler Birliği’ni işgal etmesinden aylar sonra, Kasım 1941’de Rahmaninov bir konserin bütün gelirini Rusya için savaş yardımına bağışladı. 1942 yazında aile Beverly Hills’e yerleşti; o da doktoruna, gelecek sezonun son sezonu olacağını söyledi.
+      de: Im November 1941, Monate nach dem deutschen Überfall auf die Sowjetunion, spendete Rachmaninow den gesamten Ertrag eines Konzerts der Kriegshilfe für Russland. Im Sommer 1942 ließ sich die Familie in Beverly Hills nieder, und er sagte seinem Arzt, die kommende Saison werde seine letzte sein.
+    status: D
+  - kind: text
+    text:
+      en: The tour began in October 1942. On 1 February 1943, in New York, he and Natalia became American citizens, two of 220 people naturalised that day. Ten days later, in Chicago, he played Beethoven’s First Concerto and his own Rhapsody on a Theme of Paganini.
+      tr: Turne Ekim 1942’de başladı. 1 Şubat 1943’te New York’ta o ve Natalya, o gün vatandaşlığa alınan 220 kişiden ikisi olarak Amerikan vatandaşı oldu. On gün sonra Chicago’da Beethoven’ın 1. Piyano Konçertosu’nu ve kendi *Paganini Teması Üzerine Rapsodi*’sini çaldı.
+      de: Die Tournee begann im Oktober 1942. Am 1. Februar 1943 wurden er und Natalja in New York amerikanische Staatsbürger, zwei von 220 Menschen, die an diesem Tag eingebürgert wurden. Zehn Tage später spielte er in Chicago Beethovens 1. Klavierkonzert und seine eigene *Rhapsodie über ein Thema von Paganini*.
+    status: D
+  - kind: text
+    text:
+      en: In Knoxville he played Bach, Schumann and Chopin’s Sonata in B-flat minor, the one with the funeral march, then pieces of his own. Soon after, in Florida, he felt so ill that the remaining concerts were cancelled. He returned to California by train.
+      tr: Knoxville’de Bach, Schumann ve Chopin’in cenaze marşını içeren Si bemol minör Sonatı’nı, ardından kendi eserlerinden parçalar çaldı. Kısa süre sonra Florida’da kendini o kadar kötü hissetti ki turnenin geri kalanı iptal edildi. Kaliforniya’daki evine trenle döndü.
+      de: In Knoxville spielte er Bach, Schumann und Chopins Sonate b-Moll, die mit dem Trauermarsch, danach eigene Stücke. Kurz darauf, in Florida, fühlte er sich so krank, dass der Rest der Tournee abgesagt wurde. Mit dem Zug fuhr er heim nach Kalifornien.
+    status: D
+  - kind: text
+    text:
+      en: Doctors found an aggressive melanoma. He died at home in Beverly Hills on 28 March 1943, four days before his seventieth birthday. Greetings sent by composers in Moscow arrived too late for him to read.
+      tr: Doktorlar ilerleyici bir melanom, yani bir tür cilt kanseri buldu. 28 Mart 1943’te, yetmişinci doğum gününden dört gün önce Beverly Hills’teki evinde öldü. Moskova’daki bestecilerin gönderdiği tebrik, okuyamayacağı kadar geç ulaştı.
+      de: Die Ärzte stellten ein aggressives Melanom fest. Er starb am 28. März 1943 zu Hause in Beverly Hills, vier Tage vor seinem siebzigsten Geburtstag. Grüße Moskauer Komponisten kamen zu spät, als dass er sie noch hätte lesen können.
+    status: D
+  - kind: text
+    text:
+      en: In his will he asked to be buried at the Novodevichy Cemetery in Moscow. His American citizenship made that impossible. He lies at Kensico Cemetery in Valhalla, north of New York City.
+      tr: Vasiyetinde Moskova’daki Novodeviçi Mezarlığı’na gömülmek istemişti. Amerikan vatandaşlığı bunu imkânsız kıldı. New York’un kuzeyinde, Valhalla’daki Kensico Mezarlığı’nda yatıyor.
+      de: In seinem Testament hatte er sich ein Grab auf dem Nowodewitschi-Friedhof in Moskau gewünscht. Seine amerikanische Staatsbürgerschaft machte das unmöglich. Er ruht auf dem Kensico-Friedhof in Valhalla nördlich von New York.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Grave_of_Sergei_Rachmaninoff.jpg
+      credit: The grave at Kensico, photographed 3 May 2006. Anthony22, CC BY-SA 3.0
+      license_url: https://creativecommons.org/licenses/by-sa/3.0/
+  - kind: listen
+    piece: rachmaninoff-symphonic-dances
+    text:
+      en: 'His last work, the Symphonic Dances (1940), brings back a theme from the failed First Symphony. On the last page he wrote: “I thank Thee, Lord.”'
+      tr: 'Son eseri *Senfonik Danslar* (1940), başarısız 1. Senfoni’den bir temayı geri getirir. Partisyonun son sayfasına şunu yazdı: “Sana şükürler olsun, Tanrım.”'
+      de: 'Sein letztes Werk, die *Sinfonischen Tänze* (1940), greift ein Thema aus der gescheiterten 1. Sinfonie auf. Auf die letzte Seite der Partitur schrieb er: „Ich danke dir, Herr.“'
+    status: D
+  - kind: sources
+    items:
+    - 'Sergei Bertensson and Jay Leyda, *Sergei Rachmaninoff: A Lifetime in Music* (1956)'
+    - Sophie Satina’s notes, Sergei Rachmaninoff Archive, Library of Congress (via the Rachmaninoff Diary)
+    - 'Max Harrison, *Rachmaninoff: Life, Works, Recordings* (2005)'

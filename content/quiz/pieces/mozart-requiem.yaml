@@ -1,0 +1,120 @@
+piece: mozart-requiem
+questions:
+  - id: mozart-requiem-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Mozart died before finishing his Requiem. Which pupil and assistant of his completed it?"
+      tr: "Mozart Requiem’ini bitiremeden öldü. Eseri onun hangi öğrencisi ve asistanı tamamladı?"
+      de: "Mozart starb, bevor er sein Requiem vollenden konnte. Welcher Schüler und Assistent Mozarts brachte es zu Ende?"
+    options:
+      - { en: Franz Xaver Süssmayr, tr: Franz Xaver Süssmayr, de: Franz Xaver Süßmayr }
+      - { en: Antonio Salieri, tr: Antonio Salieri, de: Antonio Salieri }
+      - { en: Joseph Haydn, tr: Joseph Haydn, de: Joseph Haydn }
+      - { en: Ludwig van Beethoven, tr: Ludwig van Beethoven, de: Ludwig van Beethoven }
+    answer: 0
+    fact:
+      en: "Another composer, Joseph Eybler, had begun the task first and given up."
+      tr: "Daha önce başka bir besteci, Joseph Eybler, işe başlamış ve vazgeçmişti."
+      de: "Zuvor hatte ein anderer Komponist, Joseph Eybler, die Arbeit begonnen und aufgegeben."
+    links: [mozart-requiem]
+    source: "app: content/en/pieces/mozart-requiem.md (The big picture)"
+
+  - id: mozart-requiem-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The Requiem was commissioned anonymously in 1791. Who was really behind the commission?"
+      tr: "Requiem 1791’de imzasız bir siparişle istendi. Siparişin arkasında aslında kim vardı?"
+      de: "Das Requiem wurde 1791 anonym bestellt. Wer stand wirklich hinter dem Auftrag?"
+    options:
+      - { en: Count Franz von Walsegg, tr: Kont Franz von Walsegg, de: Graf Franz von Walsegg }
+      - { en: Emperor Leopold II, tr: İmparator II. Leopold, de: Kaiser Leopold II. }
+      - { en: Antonio Salieri, tr: Antonio Salieri, de: Antonio Salieri }
+      - { en: Archbishop Colloredo, tr: Başpiskopos Colloredo, de: Erzbischof Colloredo }
+    answer: 0
+    fact:
+      en: "His wife Anna had died that February, aged 20; the count, known to pass off others’ works as his own, probably meant to do the same."
+      tr: "Karısı Anna o şubat 20 yaşında ölmüştü; başkalarının eserlerini kendi eseri gibi sunduğu bilinen kont, büyük olasılıkla bunu da öyle yapmak istiyordu."
+      de: "Seine Frau Anna war im Februar mit 20 Jahren gestorben; der Graf, der fremde Werke als eigene ausgab, wollte es wohl ebenso halten."
+    links: [mozart-requiem]
+    source: "app: content/en/pieces/mozart-requiem.md (The big picture)"
+
+  - id: mozart-requiem-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? There is evidence that Mozart was poisoned while he was writing the Requiem."
+      tr: "Efsane mi, gerçek mi? Mozart’ın Requiem’i yazarken zehirlendiğine dair kanıt var."
+      de: "Mythos oder Wahrheit? Es gibt Belege dafür, dass Mozart während der Arbeit am Requiem vergiftet wurde."
+    answer: myth
+    verdict:
+      en: "Myth. Like the mysterious messenger and the Requiem for his own funeral, it is a legend, spread mostly by Constanze."
+      tr: "Efsane. Gizemli haberci ve kendi cenazesi için yazılan Requiem gibi, çoğunu Constanze’nin yaydığı bir söylenti."
+      de: "Mythos. Wie der geheimnisvolle Bote und das Requiem für das eigene Begräbnis ist es eine Legende, meist von Constanze verbreitet."
+    fact:
+      en: "Constanze needed the work finished to receive the rest of the fee."
+      tr: "Constanze’nin ücretin kalanını alabilmesi için eserin tamamlanması gerekiyordu."
+      de: "Constanze brauchte das vollendete Werk, um den Rest des Honorars zu erhalten."
+    links: [mozart-requiem]
+    source: "app: content/en/pieces/mozart-requiem.md (The big picture)"
+
+  - id: mozart-requiem-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "How much of the Lacrimosa did Mozart write before he died?"
+      tr: "Mozart ölmeden önce Lacrimosa’nın ne kadarını yazdı?"
+      de: "Wie viel vom Lacrimosa schrieb Mozart vor seinem Tod?"
+    options:
+      - { en: The first eight bars, tr: İlk sekiz ölçüyü, de: Die ersten acht Takte }
+      - { en: All of it, tr: Tamamını, de: Den ganzen Satz }
+      - { en: Everything but the last chord, tr: Son akor dışında hepsini, de: Alles bis auf den Schlussakkord }
+      - { en: Not a single note, tr: Tek bir nota bile, de: Keinen einzigen Ton }
+    answer: 0
+    fact:
+      en: "He also sketched a few bars of a fugue on “Amen”; this recording plays them after the Lacrimosa, as far as he wrote."
+      tr: "Mozart “Amen” üzerine bir füg için birkaç ölçü de karalamıştı; bu kayıt onları Lacrimosa’dan sonra, yazdığı yere kadar çalıyor."
+      de: "Er skizzierte auch einige Takte einer Fuge über „Amen“; diese Aufnahme spielt sie nach dem Lacrimosa, so weit er kam."
+    links: [mozart-requiem]
+    source: "app: content/en/pieces/mozart-requiem.md (The big picture; VIII. Lacrimosa and Amen sketch)"
+
+  - id: mozart-requiem-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In the Tuba mirum, the trumpet that summons the dead to judgment is played by which instrument?"
+      tr: "Tuba mirum’da ölüleri yargıya çağıran boruyu hangi çalgı çalar?"
+      de: "Welches Instrument spielt im Tuba mirum die Posaune, die die Toten vor das Gericht ruft?"
+    options:
+      - { en: A solo trombone, tr: Solo bir trombon, de: Eine Soloposaune }
+      - { en: A solo trumpet, tr: Solo bir trompet, de: Eine Solotrompete }
+      - { en: A solo horn, tr: Solo bir korno, de: Ein Solohorn }
+      - { en: A basset horn, tr: Basset korno, de: Ein Bassetthorn }
+    answer: 0
+    fact:
+      en: "In German one word, Posaune, means both trombone and the trumpet of the Last Day."
+      tr: "Almancada tek bir sözcük, Posaune, hem trombonu hem de kıyamet gününün borusunu anlatır."
+      de: "Im Deutschen ist die Posaune beides: das Orchesterinstrument und das Instrument des Jüngsten Tages."
+    links: [mozart-requiem]
+    source: "app: content/en/pieces/mozart-requiem.md (IV. Tuba mirum)"
+
+  - id: mozart-requiem-q6
+    format: four
+    difficulty: hard
+    prompt:
+      en: "The Requiem’s slow opening theme is modelled on a funeral anthem for Queen Caroline (1737). By which composer?"
+      tr: "Requiem’in yavaş açılış teması, Kraliçe Caroline için yazılmış bir cenaze müziğinden (1737) esinlenir. Hangi bestecinin?"
+      de: "Das langsame Anfangsthema des Requiems hat ein Trauer-Anthem für Königin Caroline (1737) zum Vorbild. Von welchem Komponisten?"
+    options:
+      - { en: George Frideric Handel, tr: Georg Friedrich Händel, de: Georg Friedrich Händel }
+      - { en: Johann Sebastian Bach, tr: Johann Sebastian Bach, de: Johann Sebastian Bach }
+      - { en: Henry Purcell, tr: Henry Purcell, de: Henry Purcell }
+      - { en: Antonio Vivaldi, tr: Antonio Vivaldi, de: Antonio Vivaldi }
+    answer: 0
+    fact:
+      en: "The theme returns all through the Requiem; Mozart’s Amen sketch even turns it upside down."
+      tr: "Tema Requiem boyunca tekrar tekrar döner; Mozart’ın Amen taslağı onu baş aşağı bile çevirir."
+      de: "Das Thema kehrt im ganzen Requiem wieder; Mozarts Amen-Skizze stellt es sogar auf den Kopf."
+    links: [mozart-requiem]
+    source: "app: content/en/pieces/mozart-requiem.md (I. Introitus, Main ideas; Threads)"

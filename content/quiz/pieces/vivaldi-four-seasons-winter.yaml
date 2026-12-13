@@ -1,0 +1,100 @@
+piece: vivaldi-four-seasons-winter
+questions:
+  - id: vivaldi-four-seasons-winter-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the Largo of Vivaldi’s Winter we sit by the fire while the band’s violins pluck their strings softly. What do they paint?"
+      tr: "Vivaldi’nin Kış’ının Largo’sunda ateşin başındayız; topluluğun kemanları tellerini yumuşakça parmakla çeker. Neyi resmederler?"
+      de: "Im Largo von Vivaldis Winter sitzen wir am Kamin, während die Violinen leise zupfen. Was malen sie?"
+    options:
+      - { en: "Rain on the window", tr: "Cama düşen yağmuru", de: "Regen am Fenster" }
+      - { en: "Chattering teeth", tr: "Takırdayan dişleri", de: "Klappernde Zähne" }
+      - { en: "Steps on the ice", tr: "Buzdaki adımları", de: "Schritte auf dem Eis" }
+      - { en: "A ticking clock", tr: "Tıkırdayan bir saati", de: "Eine tickende Uhr" }
+    answer: 0
+    fact:
+      en: "Above the plucked raindrops the solo violin sings one of Vivaldi’s most famous melodies, in E-flat major."
+      tr: "Parmakla çekilen yağmur damlalarının üstünde solo keman, Mi bemol majörde Vivaldi’nin en ünlü ezgilerinden birini söyler."
+      de: "Über den gezupften Regentropfen singt die Solovioline eine der berühmtesten Melodien Vivaldis, in Es-Dur."
+    links: [vivaldi-four-seasons-winter]
+    source: "app: content/en/pieces/vivaldi-four-seasons-winter.md (II. Largo)"
+
+  - id: vivaldi-four-seasons-winter-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The finale of Winter begins with the solo violin taking small, careful steps, then slipping and falling. Where are we?"
+      tr: "Kış’ın finali solo kemanın küçük, dikkatli adımlarıyla başlar; sonra kayar ve düşer. Neredeyiz?"
+      de: "Das Finale des Winters beginnt mit kleinen, vorsichtigen Schritten der Solovioline, dann rutscht sie aus und stürzt. Wo sind wir?"
+    options:
+      - { en: "On the ice", tr: "Buzun üstünde", de: "Auf dem Eis" }
+      - { en: "In deep snow", tr: "Derin karda", de: "Im tiefen Schnee" }
+      - { en: "On a mountain path", tr: "Bir dağ yolunda", de: "Auf einem Bergpfad" }
+      - { en: "In a muddy field", tr: "Çamurlu bir tarlada", de: "Auf einem schlammigen Feld" }
+    answer: 0
+    fact:
+      en: "DailyClassical pairs Winter with Avercamp’s frozen Dutch river, where one skater lies sprawled flat on the ice."
+      tr: "DailyClassical Kış’ı, Avercamp’ın donmuş Hollanda nehri tablosuyla eşleştirir; ortada bir patenci buza boylu boyunca serilmiştir."
+      de: "DailyClassical kombiniert den Winter mit Avercamps zugefrorenem holländischem Fluss, auf dem ein Eisläufer der Länge nach daliegt."
+    links: [vivaldi-four-seasons-winter]
+    source: "app: content/en/pieces/vivaldi-four-seasons-winter.md (III. Allegro; painting pairing_note)"
+
+  - id: vivaldi-four-seasons-winter-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Near the end of Winter’s first movement the solo violin plays rapid repeated notes on two strings. What do they depict?"
+      tr: "Kış’ın ilk bölümünün sonuna doğru solo keman iki telde hızla yinelenen notalar çalar. Neyi anlatırlar?"
+      de: "Gegen Ende des ersten Satzes im Winter spielt die Solovioline schnelle Tonwiederholungen auf zwei Saiten. Was stellen sie dar?"
+    options:
+      - { en: "Chattering teeth", tr: "Takırdayan dişleri", de: "Klappernde Zähne" }
+      - { en: "A crackling fire", tr: "Çatırdayan bir ateşi", de: "Ein knisterndes Feuer" }
+      - { en: "Galloping horses", tr: "Dörtnala koşan atları", de: "Galoppierende Pferde" }
+      - { en: "Church bells", tr: "Kilise çanlarını", de: "Kirchenglocken" }
+    answer: 0
+    fact:
+      en: "The movement opens with quiet repeated notes that pile up into harsh, clashing chords: the sound of shivering."
+      tr: "Bölüm, üst üste binerek sert, çatışan akorlara dönüşen sessiz, yinelenen notalarla açılır: titremenin sesi."
+      de: "Der Satz beginnt mit leisen Tonwiederholungen, die sich zu harten, reibenden Akkorden auftürmen: dem Klang des Zitterns."
+    links: [vivaldi-four-seasons-winter]
+    source: "app: content/en/pieces/vivaldi-four-seasons-winter.md (I. Allegro non molto)"
+
+  - id: vivaldi-four-seasons-winter-q4
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? The sonnet of Vivaldi’s Winter ends by calling winter a season that brings only misery."
+      tr: "Efsane mi, gerçek mi? Vivaldi’nin Kış sonesi, kışı yalnızca sefalet getiren bir mevsim diye anarak biter."
+      de: "Mythos oder Wahrheit? Das Sonett zu Vivaldis Winter endet damit, dass der Winter nur Elend bringe."
+    answer: myth
+    verdict:
+      en: "Myth. It ends: “This is winter, but of a kind that brings joy.”"
+      tr: "Efsane. Şöyle biter: “İşte kış; ama kendi sevinçlerini de getirir.”"
+      de: "Mythos. Es endet: „Das ist der Winter, doch einer, der Freude bringt.“"
+    fact:
+      en: "Two fast movements in F minor frame a slow one in warm E-flat major: outside and inside."
+      tr: "Fa minördeki iki hızlı bölüm, sıcak bir Mi bemol majördeki yavaş bölümü çerçeveler: dışarısı ve içerisi."
+      de: "Zwei schnelle Sätze in f-Moll rahmen einen langsamen in warmem Es-Dur: draußen und drinnen."
+    links: [vivaldi-four-seasons-winter]
+    source: "app: content/en/pieces/vivaldi-four-seasons-winter.md (The big picture; Threads)"
+
+  - id: vivaldi-four-seasons-winter-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Vivaldi reused Winter’s first movement in the aria “Gelido in ogni vena”. Which of his operas did he put it into in 1731?"
+      tr: "Vivaldi, Kış’ın ilk bölümünü “Gelido in ogni vena” aryasında yeniden kullandı. 1731’de bu aryayı hangi operasına ekledi?"
+      de: "Vivaldi verwendete den ersten Satz des Winters in der Arie „Gelido in ogni vena“ wieder. In welche seiner Opern fügte er sie 1731 ein?"
+    options:
+      - { en: "Farnace", tr: "Farnace", de: "Farnace" }
+      - { en: "Orlando furioso", tr: "Orlando furioso", de: "Orlando furioso" }
+      - { en: "L’Olimpiade", tr: "L’Olimpiade", de: "L’Olimpiade" }
+      - { en: "Griselda", tr: "Griselda", de: "Griselda" }
+    answer: 0
+    fact:
+      en: "The aria’s title means “I feel my blood run cold in every vein”, a fitting home for music about freezing."
+      tr: "Aryanın adı “Her damarımda kanımın donduğunu duyuyorum” demektir; donmayı anlatan bir müzik için yerinde bir yuva."
+      de: "Der Titel der Arie bedeutet „Eiskalt fühle ich das Blut in jeder Ader“, ein passender Ort für Musik über die Kälte."
+    links: [vivaldi-four-seasons-winter]
+    source: "app: content/en/pieces/vivaldi-four-seasons-winter.md (The big picture)"

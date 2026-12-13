@@ -1,0 +1,102 @@
+piece: elgar-symphony-2
+questions:
+  - id: elgar-symphony-2-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The score of Elgar’s Second Symphony is headed “Rarely, rarely, comest thou, / Spirit of Delight!” Which poet wrote these lines?"
+      tr: "Elgar’ın 2. Senfoni’sinin partisyonunun başında “Ne seyrek, ne seyrek gelirsin, / Sevinç Ruhu!” dizeleri var. Bu dizeler hangi şairin?"
+      de: "Über der Partitur von Elgars 2. Sinfonie stehen die Verse „Rarely, rarely, comest thou, / Spirit of Delight!“. Von welchem Dichter stammen sie?"
+    options:
+      - { en: John Keats, tr: John Keats, de: John Keats }
+      - { en: Percy Bysshe Shelley, tr: Percy Bysshe Shelley, de: Percy Bysshe Shelley }
+      - { en: Lord Byron, tr: Lord Byron, de: Lord Byron }
+      - { en: William Wordsworth, tr: William Wordsworth, de: William Wordsworth }
+    answer: 1
+    fact:
+      en: "The “Spirit of Delight” is the leaping, then plunging motto of the first bars; it returns all through the symphony and once more at the very end."
+      tr: "“Sevinç Ruhu”, ilk ölçülerdeki önce sıçrayıp sonra aşağı dalan mottodur; senfoni boyunca döner durur, en sonda bir kez daha gelir."
+      de: "Der „Spirit of Delight“ ist das aufspringende, dann abstürzende Motto der ersten Takte; es kehrt in der ganzen Sinfonie wieder, ein letztes Mal ganz am Schluss."
+    links: [elgar-symphony-2]
+    source: "app: content/en/pieces/elgar-symphony-2.md (The big picture; Threads); content/research/elgar-symphony-2.md §4"
+
+  - id: elgar-symphony-2-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Elgar’s Second Symphony is dedicated to the memory of someone who died in May 1910, while Elgar was at work on it. Who?"
+      tr: "Elgar’ın 2. Senfoni’si, Elgar eser üzerinde çalışırken Mayıs 1910’da ölen birinin anısına adanmıştır. Kimin?"
+      de: "Elgars 2. Sinfonie ist dem Andenken an jemanden gewidmet, der im Mai 1910 starb, während Elgar an ihr arbeitete. An wen?"
+    options:
+      - { en: Queen Victoria, tr: Kraliçe Victoria, de: Königin Victoria }
+      - { en: King George V, tr: Kral V. George, de: König Georg V. }
+      - { en: Prince Albert, tr: Prens Albert, de: Prinz Albert }
+      - { en: King Edward VII, tr: Kral VII. Edward, de: König Eduard VII. }
+    answer: 3
+    fact:
+      en: "The slow movement sounds like a funeral march, but Elgar told his publisher he had conceived it before the king’s death."
+      tr: "Yavaş bölüm bir cenaze marşı gibi duyulur, ama Elgar yayıncısına onu kralın ölümünden önce tasarladığını söyledi."
+      de: "Der langsame Satz klingt wie ein Trauermarsch, doch Elgar erklärte seinem Verleger, er habe ihn schon vor dem Tod des Königs entworfen."
+    links: [elgar-symphony-2]
+    source: "app: content/en/pieces/elgar-symphony-2.md (The big picture); content/research/elgar-symphony-2.md §4"
+
+  - id: elgar-symphony-2-q3
+    format: painting
+    difficulty: friendly
+    image: elgar-symphony-2
+    prompt:
+      en: "This dim, gold-lit church interior in Venice goes with a symphony in DailyClassical. Which one?"
+      tr: "Venedik’teki bu loş, altın ışıklı kilise içi, DailyClassical’da bir senfoniye eşlik ediyor. Hangisine?"
+      de: "Dieser dämmrige, goldschimmernde Kirchenraum in Venedig gehört in DailyClassical zu einer Sinfonie. Zu welcher?"
+    options:
+      - { en: "Elgar – Symphony No. 2 in E-flat major", tr: "Elgar – Mi bemol majör 2. Senfoni", de: "Elgar – Sinfonie Nr. 2 Es-Dur", piece: elgar-symphony-2 }
+      - { en: "Bruckner – Symphony No. 7 in E major", tr: "Bruckner – Mi majör 7. Senfoni", de: "Bruckner – Sinfonie Nr. 7 E-Dur", piece: bruckner-symphony-7 }
+      - { en: "Mahler – Symphony No. 5", tr: "Mahler – 5. Senfoni", de: "Mahler – Sinfonie Nr. 5", piece: mahler-symphony-5 }
+      - { en: "Sibelius – Symphony No. 2 in D major", tr: "Sibelius – Re majör 2. Senfoni", de: "Sibelius – Sinfonie Nr. 2 D-Dur", piece: sibelius-symphony-2 }
+    answer: 0
+    fact:
+      en: "David Dalhoff Neal painted St Mark’s in 1869; Elgar said the step from the Larghetto to the Rondo was the step from this interior into the sunlit square."
+      tr: "David Dalhoff Neal, San Marco’yu 1869’da resmetti; Elgar, Larghetto’dan Rondo’ya geçişin bu iç mekândan güneşli meydana çıkmak olduğunu söyledi."
+      de: "David Dalhoff Neal malte San Marco 1869; Elgar sagte, der Schritt vom Larghetto zum Rondo sei der Schritt aus diesem Innenraum auf den sonnigen Platz."
+    links: [elgar-symphony-2]
+    source: "app: content/en/pieces/elgar-symphony-2.md (painting, pairing_note; II. Summary; III. Summary); content/research/elgar-symphony-2.md §3"
+
+  - id: elgar-symphony-2-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The 1911 premiere won only polite applause. To what did Elgar compare the audience, speaking to the violinist W. H. Reed?"
+      tr: "1911’deki ilk seslendirme yalnızca kibar bir alkış aldı. Elgar, kemancı W. H. Reed’le konuşurken dinleyicileri neye benzetti?"
+      de: "Die Uraufführung 1911 bekam nur höflichen Beifall. Womit verglich Elgar danach im Gespräch mit dem Geiger W. H. Reed das Publikum?"
+    options:
+      - { en: A row of wax dolls, tr: Bir sıra balmumu bebek, de: Eine Reihe Wachspuppen }
+      - { en: Sheep waiting to be shorn, tr: Kırkılmayı bekleyen koyunlar, de: Schafe vor der Schur }
+      - { en: A lot of stuffed pigs, tr: Bir sürü doldurulmuş domuz, de: Ein Haufen ausgestopfter Schweine }
+      - { en: Stone saints in a church, tr: Bir kilisedeki taş azizler, de: Steinheilige in einer Kirche }
+    answer: 2
+    fact:
+      en: "The symphony took years to find its public; after Adrian Boult’s 1920 performance, Elgar said his reputation was safe in Boult’s hands."
+      tr: "Senfoni dinleyicisini yıllar içinde buldu; Adrian Boult’un 1920’deki yorumundan sonra Elgar, ününün onun ellerinde güvende olduğunu söyledi."
+      de: "Die Sinfonie brauchte Jahre, um ihr Publikum zu finden; nach Adrian Boults Aufführung von 1920 sagte Elgar, sein Ruf sei in Boults Händen sicher."
+    links: [elgar-symphony-2]
+    source: "app: content/en/pieces/elgar-symphony-2.md (The big picture); content/research/elgar-symphony-2.md §4"
+
+  - id: elgar-symphony-2-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "At the foot of the score Elgar wrote two place names. One was Venice; the other was a village in Cornwall. Which?"
+      tr: "Elgar partisyonun altına iki yer adı yazdı. Biri Venedik’ti, öteki Cornwall’da bir köy. Hangisi?"
+      de: "Unter die Partitur schrieb Elgar zwei Ortsnamen. Der eine war Venedig, der andere ein Dorf in Cornwall. Welches?"
+    options:
+      - { en: Polperro, tr: Polperro, de: Polperro }
+      - { en: Tintagel, tr: Tintagel, de: Tintagel }
+      - { en: Mousehole, tr: Mousehole, de: Mousehole }
+      - { en: Zennor, tr: Zennor, de: Zennor }
+    answer: 1
+    fact:
+      en: "In April 1910 Elgar had stayed in Tintagel at the summer home of his close friend Alice Stuart-Wortley."
+      tr: "Elgar Nisan 1910’da Tintagel’de, yakın dostu Alice Stuart-Wortley’nin yazlık evinde kalmıştı."
+      de: "Im April 1910 hatte Elgar in Tintagel im Ferienhaus seiner engen Freundin Alice Stuart-Wortley gewohnt."
+    links: [elgar-symphony-2]
+    source: "app: content/en/pieces/elgar-symphony-2.md (The big picture; Threads); content/research/elgar-symphony-2.md §4"

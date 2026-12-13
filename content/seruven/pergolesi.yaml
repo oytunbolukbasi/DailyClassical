@@ -1,0 +1,174 @@
+# Generated from content/drafts/seruven/pergolesi.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: pergolesi
+moments:
+- id: pergolesi-a
+  letter: A
+  free: true
+  year: 1736
+  title:
+    en: The house by the bay
+    tr: Körfezdeki ev
+    de: Das Haus an der Bucht
+  place:
+    en: Pozzuoli · early 1736
+    tr: Pozzuoli · 1736’nın başı
+    de: Pozzuoli · Anfang 1736
+  hook_image: pergolesi-A
+  cards:
+  - kind: hook
+    text:
+      en: A composer of 26, ill with tuberculosis, leaves Naples for a quiet place on the bay. He will not go back.
+      tr: Veremli, 26 yaşında bir besteci Napoli’den ayrılıp körfez kıyısında sessiz bir yere çekiliyor. Bir daha geri dönmeyecek.
+      de: Ein 26-jähriger Komponist, an Tuberkulose erkrankt, verlässt Neapel und zieht sich an einen stillen Ort am Golf zurück. Er wird nicht zurückkehren.
+    status: D
+  - kind: text
+    text:
+      en: 'Giovanni Battista Pergolesi had come to Naples from Jesi, in the Marche, at about fifteen to study music. In 1734 the Roman artist Pier Leone Ghezzi drew him: a thin young man whose lame left leg made him limp.'
+      tr: 'Giovanni Battista Pergolesi, Marche bölgesindeki Jesi’den Napoli’ye on beş yaşlarında, müzik okumak için gelmişti. 1734’te Romalı sanatçı Pier Leone Ghezzi onu çizdi: Sol bacağındaki sakatlık yüzünden aksayan, zayıf bir genç adam.'
+      de: 'Giovanni Battista Pergolesi war mit etwa fünfzehn aus Jesi in den Marken nach Neapel gekommen, um Musik zu studieren. 1734 zeichnete ihn der römische Künstler Pier Leone Ghezzi: einen schmalen jungen Mann, der wegen seines lahmen linken Beins hinkte.'
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Pergolesi_caricatura_di_P.L.Ghezzi.png
+      credit: Ghezzi’s caricature
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Naples took to him quickly. Noble patrons, among them the Duke of Maddaloni, commissioned his music, and in 1733 his comic intermezzo *La serva padrona*, *The Maid as Mistress*, was played between the acts of one of his serious operas.
+      tr: Napoli onu çabuk benimsedi. Aralarında Maddaloni Dükü’nün de bulunduğu soylu koruyucular ondan eser ısmarladı. 1733’te komik intermezzosu *La serva padrona* (*Hanım Olan Hizmetçi*), ciddi operalarından birinin perde aralarında oynandı.
+      de: Neapel nahm ihn rasch auf. Adlige Gönner, darunter der Herzog von Maddaloni, bestellten Werke bei ihm, und 1733 wurde sein komisches Intermezzo *La serva padrona* (*Die Magd als Herrin*) zwischen den Akten einer seiner ernsten Opern gespielt.
+    status: D
+  - kind: text
+    text:
+      en: Early in 1736 the illness forced him to stop. He moved to Pozzuoli, just west of Naples, probably to a house of the Duke of Maddaloni beside the Capuchin friary, where it was hoped the air would help him.
+      tr: 1736’nın başında hastalık onu durmaya zorladı. Napoli’nin hemen batısındaki Pozzuoli’ye taşındı; büyük olasılıkla Maddaloni Dükü’ne ait, Kapuçin manastırının yanındaki bir eve. Oranın havasının ona iyi geleceği umuluyordu.
+      de: Anfang 1736 zwang ihn die Krankheit zum Innehalten. Er zog nach Pozzuoli, gleich westlich von Neapel, wahrscheinlich in ein Haus des Herzogs von Maddaloni neben dem Kapuzinerkloster. Man hoffte, die Luft dort werde ihm guttun.
+    status: P
+  - kind: text
+    text:
+      en: There he set the *Stabat Mater*, the medieval poem of Mary at the cross, for a Neapolitan brotherhood that already owned a setting by Alessandro Scarlatti. It needs only two voices and strings. His own handwritten score survives at Monte Cassino.
+      tr: Orada, Meryem’in çarmıhın dibindeki acısını anlatan Orta Çağ şiiri *Stabat Mater*’i besteledi. Eser, elinde Alessandro Scarlatti’nin bir bestesi zaten bulunan Napolili bir kardeşlik derneği içindi. Yalnızca iki ses ve yaylı çalgılar istiyor. Pergolesi’nin kendi el yazması Monte Cassino’da duruyor.
+      de: Dort vertonte er das *Stabat Mater*, das mittelalterliche Gedicht von Maria unter dem Kreuz, für eine neapolitanische Bruderschaft, die schon eine Vertonung von Alessandro Scarlatti besaß. Es braucht nur zwei Singstimmen und Streicher. Pergolesis eigenhändige Partitur liegt in Monte Cassino.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Pergolesi_Stabat_Mater_Autograph.jpg
+      credit: Autograph of the third movement, “O quam tristis”
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: He died on 16 or 17 March 1736, aged 26, and was buried in the common grave of Pozzuoli Cathedral. He had doctors and priests around him; the later picture of a genius dying poor and abandoned is not supported.
+      tr: 16 ya da 17 Mart 1736’da, 26 yaşında öldü ve Pozzuoli Katedrali’nin ortak mezarına gömüldü. Yanında doktorlar ve din adamları vardı; yoksulluk içinde, kimsesiz ölen bir deha imgesi sonradan doğdu ve belgelere dayanmıyor.
+      de: Er starb am 16. oder 17. März 1736 mit 26 Jahren und wurde im Gemeinschaftsgrab der Kathedrale von Pozzuoli beigesetzt. Ärzte und Geistliche standen ihm bei; das spätere Bild vom arm und verlassen sterbenden Genie ist nicht belegt.
+    status: P
+  - kind: text
+    text:
+      en: Then the legends grew. He was said to have finished the last page on the day he died, or to have been poisoned by jealous rivals. In 1854 the painter Domenico Morelli drew him dying over the score. Neither story is documented.
+      tr: Sonra efsaneler büyüdü. Son sayfayı öldüğü gün bitirdiği, ya da kıskanç rakipleri tarafından zehirlendiği anlatıldı. 1854’te ressam Domenico Morelli onu partisyonun başında ölürken çizdi. İki hikâye de belgelere dayanmıyor.
+      de: Dann wuchsen die Legenden. Er habe die letzte Seite an seinem Todestag vollendet, hieß es, oder neidische Rivalen hätten ihn vergiftet. 1854 zeichnete der Maler Domenico Morelli ihn, wie er über der Partitur stirbt. Belegt ist keine der beiden Geschichten.
+    status: L
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Domenico_Morelli,_La_morte_di_Pergolesi.jpg
+      credit: Domenico Morelli, La morte di Pergolese scrivendo lo Stabat Mater, 1854, charcoal, pencil and white chalk on ochre paper, GAM, Turin
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: His fame came after his death. *La serva padrona* set off a quarrel over French and Italian opera in Paris in 1752. The *Stabat Mater* became the most often printed music of the century, and publishers sold hundreds of other composers’ works under his name.
+      tr: Ünü ölümünden sonra geldi. *La serva padrona* 1752’de Paris’te Fransız ve İtalyan operası üzerine bir kavga başlattı. *Stabat Mater* yüzyılın en çok basılan müzik eseri oldu; yayıncılar başka bestecilerin yüzlerce eserini onun adıyla sattı.
+      de: Sein Ruhm kam erst nach seinem Tod. *La serva padrona* löste 1752 in Paris einen Streit über französische und italienische Oper aus. Das *Stabat Mater* wurde zur meistgedruckten Musik des Jahrhunderts, und Verlage verkauften Hunderte Werke anderer Komponisten unter seinem Namen.
+    status: D
+  - kind: listen
+    piece: pergolesi-stabat-mater
+    text:
+      en: 'The music of his last weeks at Pozzuoli: two voices, a few strings, and a mother at the cross.'
+      tr: 'Pozzuoli’deki son haftalarının müziği: İki ses, birkaç yaylı çalgı ve çarmıhın dibinde bir anne.'
+      de: 'Die Musik seiner letzten Wochen in Pozzuoli: zwei Singstimmen, ein paar Streicher und eine Mutter unter dem Kreuz.'
+    status: D
+  - kind: sources
+    items:
+    - Wikipedia (Italian and English), “Giovanni Battista Pergolesi” and “Stabat Mater (Pergolesi)”
+    - Pier Leone Ghezzi’s caricature, 1734 (British Museum)
+    - Centro Studi Pergolesi, University of Milan
+- id: pergolesi-b
+  letter: B
+  free: false
+  year: 1752
+  title:
+    en: The maid who divided Paris
+    tr: Paris’i ikiye bölen hizmetçi
+    de: Die Magd, die Paris spaltete
+  place:
+    en: Paris · 1 August 1752
+    tr: Paris · 1 Ağustos 1752
+    de: Paris · 1. August 1752
+  hook_image: pergolesi-B
+  cards:
+  - kind: hook
+    text:
+      en: Sixteen years after his death, an Italian troupe sings his little comedy at the Paris Opéra. Within months, the city is split in two.
+      tr: Ölümünün üzerinden on altı yıl geçmiş. Bir İtalyan topluluğu Paris Operası’nda onun küçük komedisini söylüyor. Birkaç ay içinde şehir ikiye bölünecek.
+      de: Sechzehn Jahre nach seinem Tod singt eine italienische Truppe seine kleine Komödie an der Pariser Oper. Binnen weniger Monate ist die Stadt gespalten.
+    status: D
+  - kind: text
+    text:
+      en: "*La serva padrona* needs only two singers and a silent servant. Serpina, a maid, tricks her bachelor master Uberto into marrying her. Paris had heard it once before, in 1746, without anyone taking much notice."
+      tr: "*La serva padrona* yalnızca iki şarkıcı ve konuşmayan bir uşak istiyor. Hizmetçi Serpina, bekâr efendisi Uberto’yu kandırıp onunla evlenmeyi başarır. Paris eseri 1746’da bir kez dinlemiş, pek kimse ilgilenmemişti."
+      de: "*La serva padrona* braucht nur zwei Sänger und einen stummen Diener. Die Magd Serpina bringt ihren Junggesellen-Herrn Uberto mit List dazu, sie zu heiraten. Paris hatte das Stück schon 1746 gehört, ohne dass es viel Aufsehen erregte."
+    status: D
+  - kind: text
+    text:
+      en: In 1752 it came back with Eustachio Bambini’s Italian troupe, the “Bouffons”, onto the stage of the Opéra itself. Light, quick and sung in Italian, it was played on the same evenings as the grand French tragedies in the style of Lully and Rameau.
+      tr: 1752’de eser, Eustachio Bambini’nin “Bouffons” denen İtalyan topluluğuyla geri döndü, hem de doğrudan Opera’nın sahnesine. Hafif, hızlı ve İtalyanca söylenen bu komedi, Lully ve Rameau tarzındaki görkemli Fransız trajedileriyle aynı akşamlarda oynandı.
+      de: 1752 kam es mit Eustachio Bambinis italienischer Truppe, den „Bouffons“, zurück, und zwar auf die Bühne der Oper selbst. Leicht, rasch und italienisch gesungen, stand es an denselben Abenden auf dem Programm wie die großen französischen Tragödien in der Art Lullys und Rameaus.
+    status: D
+  - kind: text
+    text:
+      en: 'The audience took sides. Rousseau recalled that the friends of French music gathered under the king’s box and the friends of Italian music under the queen’s: the “King’s Corner” and the “Queen’s Corner”. Some forty pamphlets followed.'
+      tr: 'Seyirciler taraf tuttu. Rousseau’nun anlattığına göre Fransız müziğinin dostları kralın locasının altında, İtalyan müziğinin dostları kraliçeninkinin altında toplanıyordu: “Kralın Köşesi” ve “Kraliçenin Köşesi”. Ardından kırk kadar broşür yayımlandı.'
+      de: 'Das Publikum ergriff Partei. Rousseau erinnerte sich, dass sich die Freunde der französischen Musik unter der Loge des Königs sammelten, die der italienischen unter der Loge der Königin: die „Ecke des Königs“ und die „Ecke der Königin“. Rund vierzig Streitschriften folgten.'
+    status: D
+  - kind: text
+    text:
+      en: Writers joined in. Friedrich Melchior Grimm mocked French opera in a little satire, *The Little Prophet of Boehmischbroda*. Rousseau, whose own one-act opera *Le devin du village* shared a bill with *La serva padrona* in March 1753, went much further.
+      tr: Yazarlar da kavgaya katıldı. Friedrich Melchior Grimm, *Boehmischbroda’lı Küçük Peygamber* adlı kısa bir hicivle Fransız operasıyla alay etti. Kendi tek perdelik operası *Le devin du village* Mart 1753’te *La serva padrona* ile aynı akşam sahnelenen Rousseau ise çok daha ileri gitti.
+      de: Die Schriftsteller mischten sich ein. Friedrich Melchior Grimm verspottete die französische Oper in einer kleinen Satire, *Der kleine Prophet von Böhmischbroda*. Rousseau, dessen eigene einaktige Oper *Le devin du village* im März 1753 zusammen mit *La serva padrona* gegeben wurde, ging viel weiter.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Jean-Jacques_Rousseau_(painted_portrait).jpg
+      credit: La Tour’s pastel of Rousseau
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: quote
+    text:
+      en: "“The French have no music and cannot have any; or if they ever have, it will be so much the worse for them.”"
+      tr: "“Fransızların müziği yoktur ve olamaz; olur da bir gün olursa, kendileri için o kadar kötü.”"
+      de: "„Die Franzosen haben keine Musik und können keine haben; oder wenn sie je eine haben, umso schlimmer für sie.“"
+    original: "«les François n’ont point de Musique et n’en peuvent avoir ; ou que si jamais ils en ont une, ce sera tant pis pour eux.»"
+    attribution:
+      en: Rousseau, *Letter on French Music*, 1753
+      tr: Rousseau, *Fransız Müziği Üzerine Mektup*, 1753
+      de: Rousseau, *Brief über die französische Musik*, 1753
+    status: D
+  - kind: text
+    text:
+      en: Paris took it personally. In his *Confessions* Rousseau wrote that the Opéra’s orchestra “humanely resolved” to murder him as he left the theatre. The city authorities withdrew his free entry, and he was refused at the door.
+      tr: Paris bunu kişisel algıladı. Rousseau *İtiraflar*’da, Opera orkestrasının kendisini tiyatrodan çıkarken öldürmeye “insanca” karar verdiğini yazdı. Şehir yönetimi ücretsiz giriş hakkını geri aldı ve kapıdan çevrildi.
+      de: Paris nahm es persönlich. In seinen *Bekenntnissen* schrieb Rousseau, das Orchester der Oper habe „menschenfreundlich“ beschlossen, ihn beim Verlassen des Theaters umzubringen. Die Stadtverwaltung entzog ihm den freien Eintritt, und man wies ihn an der Tür ab.
+    status: P
+  - kind: text
+    text:
+      en: The Bouffons gave their last performance in March 1754, and the quarrel burned itself out. A young man who had died almost unknown in Pozzuoli had become, for two years, the battle flag of one half of Paris.
+      tr: Bouffons son temsilini Mart 1754’te verdi ve kavga kendiliğinden söndü. Pozzuoli’de neredeyse tanınmadan ölen genç bir adam, iki yıl boyunca Paris’in bir yarısının bayrağı olmuştu.
+      de: Im März 1754 spielten die Bouffons zum letzten Mal, und der Streit erlosch von selbst. Ein junger Mann, der in Pozzuoli fast unbekannt gestorben war, war zwei Jahre lang die Fahne einer Hälfte von Paris gewesen.
+    status: D
+  - kind: listen
+    piece: pergolesi-stabat-mater
+    text:
+      en: 'Rousseau admired Pergolesi’s last work even more: he called the opening duet of the *Stabat Mater* the most perfect and touching ever written.'
+      tr: 'Rousseau, Pergolesi’nin son eserine daha da hayrandı: *Stabat Mater*’in açılış düetini yazılmış en kusursuz ve en dokunaklı düet saydı.'
+      de: 'Pergolesis letztes Werk bewunderte Rousseau noch mehr: Das Eröffnungsduett des *Stabat Mater* nannte er das vollkommenste und rührendste, das je geschrieben wurde.'
+    status: D
+  - kind: sources
+    items:
+    - Jean-Jacques Rousseau, *Confessions*, Book VIII, and *Lettre sur la musique françoise*, 1753
+    - Opéra-Comique, chronology of the Querelle des Bouffons
+    - Dictéco (Pierre Saby)
+    - Wikipedia, “Querelle des Bouffons” and “La serva padrona”

@@ -1,0 +1,100 @@
+piece: stravinsky-firebird-suite
+questions:
+  - id: stravinsky-firebird-suite-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The Firebird was Stravinsky’s first ballet. Which impresario commissioned it for his Ballets Russes?"
+      tr: "Ateş Kuşu, Stravinski’nin ilk balesiydi. Onu Rus Baleleri için hangi impresaryo ısmarladı?"
+      de: "Der Feuervogel war Strawinskys erstes Ballett. Welcher Impresario gab es für seine Ballets Russes in Auftrag?"
+    options:
+      - { en: "Sergei Diaghilev", tr: "Sergey Diaghilev", de: "Sergei Djagilew" }
+      - { en: "Michel Fokine", tr: "Michel Fokine", de: "Michel Fokine" }
+      - { en: "Nikolai Rimsky-Korsakov", tr: "Nikolay Rimski-Korsakov", de: "Nikolai Rimski-Korsakow" }
+      - { en: "Robert Shaw", tr: "Robert Shaw", de: "Robert Shaw" }
+    answer: 0
+    fact:
+      en: "Diaghilev first asked other composers; Stravinsky was 27 and almost unknown when the commission came to him."
+      tr: "Diaghilev önce başka bestecilere sordu; iş Stravinski’ye kaldığında 27 yaşındaydı ve neredeyse hiç tanınmıyordu."
+      de: "Djagilew fragte zuerst andere Komponisten; Strawinsky war 27 und fast unbekannt, als der Auftrag an ihn ging."
+    links: [stravinsky-firebird-suite]
+    source: "app: content/en/pieces/stravinsky-firebird-suite.md (The big picture); content/research/stravinsky-firebird-suite.md §4"
+
+  - id: stravinsky-firebird-suite-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the Berceuse, the Firebird sings the exhausted monsters to sleep. Which instrument plays the lullaby first?"
+      tr: "Ninni’de Ateş Kuşu bitkin canavarları uyutur. Ninniyi ilk hangi çalgı çalar?"
+      de: "In der Berceuse singt der Feuervogel die erschöpften Ungeheuer in den Schlaf. Welches Instrument spielt das Wiegenlied zuerst?"
+    options:
+      - { en: "Bassoon", tr: "Fagot", de: "Fagott" }
+      - { en: "Trumpet", tr: "Trompet", de: "Trompete" }
+      - { en: "Clarinet", tr: "Klarinet", de: "Klarinette" }
+      - { en: "Flute", tr: "Flüt", de: "Flöte" }
+    answer: 0
+    fact:
+      en: "The bassoon usually gets low, comic or gruff parts, which makes this tender lullaby sound strange and beautiful."
+      tr: "Fagota genellikle pes, komik ya da hırçın partiler düşer; bu yüzden bu yumuşak ninni tuhaf ve güzel duyulur."
+      de: "Das Fagott bekommt sonst meist tiefe, komische oder brummige Partien; gerade deshalb klingt dieses zarte Wiegenlied so eigenartig schön."
+    links: [stravinsky-firebird-suite]
+    source: "app: content/en/pieces/stravinsky-firebird-suite.md (V. Berceuse)"
+
+  - id: stravinsky-firebird-suite-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the Firebird story, how does Prince Ivan destroy the immortal sorcerer Kashchei?"
+      tr: "Ateş Kuşu masalında Prens İvan ölümsüz büyücü Kaşçey’i nasıl yok eder?"
+      de: "Wie besiegt Prinz Iwan in der Geschichte vom Feuervogel den unsterblichen Zauberer Kastschei?"
+    options:
+      - { en: "He breaks the egg holding his soul", tr: "Ruhunu saklayan yumurtayı kırar", de: "Er zerbricht das Ei mit seiner Seele" }
+      - { en: "He burns the Firebird’s feather", tr: "Ateş Kuşu’nun tüyünü yakar", de: "Er verbrennt die Feder des Vogels" }
+      - { en: "He strikes him with a magic sword", tr: "Onu büyülü bir kılıçla vurur", de: "Er trifft ihn mit einem Zauberschwert" }
+      - { en: "He wins a dance contest", tr: "Bir dans yarışmasını kazanır", de: "Er gewinnt einen Tanzwettstreit" }
+    answer: 0
+    fact:
+      en: "Ivan had caught the Firebird and let her go in return for a feather; waving it later summons her to save him."
+      tr: "İvan, Ateş Kuşu’nu yakalamış ve bir tüyü karşılığında serbest bırakmıştı; sonra o tüyü sallayınca kuş onu kurtarmaya gelir."
+      de: "Iwan hatte den Feuervogel gefangen und gegen eine Feder freigelassen; als er sie später schwenkt, eilt ihm der Vogel zu Hilfe."
+    links: [stravinsky-firebird-suite]
+    source: "app: content/en/pieces/stravinsky-firebird-suite.md (The big picture)"
+
+  - id: stravinsky-firebird-suite-q4
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Stravinsky’s 1919 concert suite needs a bigger orchestra than the full Firebird ballet."
+      tr: "Efsane mi, gerçek mi? Stravinski’nin 1919 konser süiti, Ateş Kuşu balesinin tamamından daha büyük bir orkestra ister."
+      de: "Mythos oder Wahrheit? Strawinskys Konzertsuite von 1919 braucht ein größeres Orchester als das ganze Feuervogel-Ballett."
+    answer: myth
+    verdict:
+      en: "Myth. He made the suite for a smaller orchestra, while living in Switzerland."
+      tr: "Efsane. Süiti İsviçre’de yaşarken daha küçük bir orkestra için yazdı."
+      de: "Mythos. Er schrieb die Suite für ein kleineres Orchester, als er in der Schweiz lebte."
+    fact:
+      en: "The full ballet lasts about 45 minutes; the 21-minute 1919 suite is the version heard most often today."
+      tr: "Balenin tamamı yaklaşık 45 dakika sürer; bugün en sık çalınan versiyon 21 dakikalık 1919 süitidir."
+      de: "Das ganze Ballett dauert etwa 45 Minuten; die 21-minütige Suite von 1919 ist heute die meistgespielte Fassung."
+    links: [stravinsky-firebird-suite]
+    source: "app: content/en/pieces/stravinsky-firebird-suite.md (The big picture); content/research/stravinsky-firebird-suite.md §4"
+
+  - id: stravinsky-firebird-suite-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Which composer told Stravinsky that The Firebird should have opened with a crash to astonish the audience?"
+      tr: "Hangi besteci Stravinski’ye, Ateş Kuşu’nun seyirciyi şaşırtmak için bir gürlemeyle başlaması gerektiğini söyledi?"
+      de: "Welcher Komponist sagte Strawinsky, der Feuervogel hätte mit einem Krach beginnen sollen, um das Publikum zu verblüffen?"
+    options:
+      - { en: "Richard Strauss", tr: "Richard Strauss", de: "Richard Strauss" }
+      - { en: "Nikolai Rimsky-Korsakov", tr: "Nikolay Rimski-Korsakov", de: "Nikolai Rimski-Korsakow" }
+      - { en: "Claude Debussy", tr: "Claude Debussy", de: "Claude Debussy" }
+      - { en: "Pyotr Ilyich Tchaikovsky", tr: "Pyotr İlyiç Çaykovski", de: "Pjotr Iljitsch Tschaikowsky" }
+    answer: 0
+    fact:
+      en: "Three years after The Firebird’s triumph in 1910, Stravinsky shocked the same Paris audience with The Rite of Spring."
+      tr: "Ateş Kuşu’nun 1910’daki zaferinden üç yıl sonra Stravinski aynı Paris seyircisini Bahar Ayini ile sarstı."
+      de: "Drei Jahre nach dem Triumph des Feuervogels 1910 schockierte Strawinsky dasselbe Pariser Publikum mit Le Sacre du printemps."
+    links: [stravinsky-firebird-suite]
+    source: "app: content/en/pieces/stravinsky-firebird-suite.md (I. Introduction, Things to notice; The big picture); content/research/stravinsky-firebird-suite.md §4"

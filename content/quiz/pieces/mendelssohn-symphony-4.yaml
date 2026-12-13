@@ -1,0 +1,100 @@
+piece: mendelssohn-symphony-4
+questions:
+  - id: mendelssohn-symphony-4-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The finale of the “Italian” Symphony takes its title from a jumping dance from Rome. Which one?"
+      tr: "“İtalyan” Senfonisi’nin finali adını Roma’nın sıçramalı bir dansından alır. Hangisi?"
+      de: "Das Finale der „Italienischen“ trägt den Namen eines Springtanzes aus Rom. Welches?"
+    options:
+      - { en: Saltarello, tr: Saltarello, de: Saltarello }
+      - { en: Siciliana, tr: Siciliana, de: Siciliano }
+      - { en: Bolero, tr: Bolero, de: Bolero }
+      - { en: Polonaise, tr: Polonez, de: Polonaise }
+    answer: 0
+    fact:
+      en: "Later in the movement Mendelssohn adds the whirling tarantella of Naples, an unbroken stream of quick notes in the strings."
+      tr: "Bölümün ilerleyen kısmında Mendelssohn, yaylılarda hiç kesilmeyen hızlı notalarla Napoli’nin fırıl fırıl dönen tarantellasını da ekler."
+      de: "Später fügt Mendelssohn die wirbelnde Tarantella Neapels hinzu, einen ununterbrochenen Strom rascher Töne in den Streichern."
+    links: [mendelssohn-symphony-4]
+    source: "app: content/en/pieces/mendelssohn-symphony-4.md (The big picture; IV. Saltarello)"
+
+  - id: mendelssohn-symphony-4-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The “Italian” Symphony begins in sunny A major. In which key does it end?"
+      tr: "“İtalyan” Senfonisi güneşli bir La majörde başlar. Hangi tonda biter?"
+      de: "Die „Italienische“ beginnt in sonnigem A-Dur. In welcher Tonart endet sie?"
+    options:
+      - { en: A minor, tr: La minör, de: a-Moll }
+      - { en: A major, tr: La majör, de: A-Dur }
+      - { en: D major, tr: Re majör, de: D-Dur }
+      - { en: E major, tr: Mi majör, de: E-Dur }
+    answer: 0
+    fact:
+      en: "From Rome he wrote to his sister Fanny that it would be “the jolliest piece I have ever done, especially the last movement”."
+      tr: "Roma’dan kız kardeşi Fanny’ye bunun “şimdiye dek yaptığım en neşeli parça” olacağını, özellikle de son bölümünün, diye yazdı."
+      de: "Aus Rom schrieb er seiner Schwester Fanny, die Sinfonie werde „das lustigste Stück, das ich gemacht habe, namentlich das letzte“."
+    links: [mendelssohn-symphony-4]
+    source: "app: content/en/pieces/mendelssohn-symphony-4.md (The big picture; IV; Things to notice)"
+
+  - id: mendelssohn-symphony-4-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Mendelssohn published his “Italian” Symphony soon after its premiere in 1833."
+      tr: "Efsane mi, gerçek mi? Mendelssohn “İtalyan” Senfonisi’ni 1833’teki ilk seslendirmeden kısa süre sonra yayımladı."
+      de: "Mythos oder Wahrheit? Mendelssohn veröffentlichte seine „Italienische“ kurz nach der Uraufführung 1833."
+    answer: myth
+    verdict:
+      en: "Myth. He was never satisfied with it; it appeared only in 1851, four years after his death."
+      tr: "Efsane. Eserden hiç memnun kalmadı; ancak 1851’de, ölümünden dört yıl sonra yayımlandı."
+      de: "Mythos. Er war nie zufrieden damit; sie erschien erst 1851, vier Jahre nach seinem Tod."
+    fact:
+      en: "That late publication is why it carries a higher number than symphonies he wrote after it."
+      tr: "Bu geç yayın yüzünden, kendisinden sonra yazılan senfonilerden daha yüksek bir numara taşır."
+      de: "Wegen dieser späten Veröffentlichung trägt sie eine höhere Nummer als Sinfonien, die er danach schrieb."
+    links: [mendelssohn-symphony-4]
+    source: "app: content/en/pieces/mendelssohn-symphony-4.md (The big picture)"
+
+  - id: mendelssohn-symphony-4-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Mendelssohn finished the “Italian” Symphony for a concert society and conducted its premiere in 1833. In which city?"
+      tr: "Mendelssohn “İtalyan” Senfonisi’ni bir konser derneği için bitirdi ve 1833’te ilk seslendirmesini yönetti. Hangi şehirde?"
+      de: "Mendelssohn vollendete die „Italienische“ für eine Konzertgesellschaft und dirigierte 1833 die Uraufführung. In welcher Stadt?"
+    options:
+      - { en: London, tr: Londra, de: London }
+      - { en: Rome, tr: Roma, de: Rom }
+      - { en: Leipzig, tr: Leipzig, de: Leipzig }
+      - { en: Paris, tr: Paris, de: Paris }
+    answer: 0
+    fact:
+      en: "He was 24, and that premiere stayed the only time he conducted the symphony himself."
+      tr: "24 yaşındaydı; senfoniyi kendisinin yönettiği tek konser bu ilk seslendirme olarak kaldı."
+      de: "Er war 24, und es blieb das einzige Mal, dass er die Sinfonie selbst dirigierte."
+    links: [mendelssohn-symphony-4]
+    source: "app: content/en/pieces/mendelssohn-symphony-4.md (The big picture; Threads); content/research/mendelssohn-symphony-4.md §4"
+
+  - id: mendelssohn-symphony-4-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In the trio of the third movement, a soft fanfare sounds as if from far away. Which instruments play it?"
+      tr: "Üçüncü bölümün triosunda uzaktan geliyormuş gibi yumuşak bir fanfar duyulur. Hangi çalgılar çalar?"
+      de: "Im Trio des dritten Satzes erklingt eine leise Fanfare wie aus der Ferne. Welche Instrumente spielen sie?"
+    options:
+      - { en: Horns and bassoons, tr: Kornolar ve fagotlar, de: Hörner und Fagotte }
+      - { en: Trumpets and timpani, tr: Trompetler ve timpani, de: Trompeten und Pauken }
+      - { en: Flutes and oboes, tr: Flütler ve obualar, de: Flöten und Oboen }
+      - { en: Violas and cellos, tr: Viyolalar ve viyolonseller, de: Bratschen und Celli }
+    answer: 0
+    fact:
+      en: "The slow second movement is often heard as a procession of pilgrims, over a bass line that never stops walking."
+      tr: "Yavaş ikinci bölüm çoğu zaman, hiç durmadan yürüyen bir bas çizgisi üzerinde ilerleyen bir hacılar alayı gibi duyulur."
+      de: "Im langsamen zweiten Satz hört man oft eine Pilgerprozession, über einer Basslinie, die nie aufhört zu schreiten."
+    links: [mendelssohn-symphony-4]
+    source: "app: content/en/pieces/mendelssohn-symphony-4.md (II; III. Con moto moderato)"

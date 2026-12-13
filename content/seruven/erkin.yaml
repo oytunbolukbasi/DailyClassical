@@ -1,0 +1,156 @@
+# Generated from content/drafts/seruven/erkin.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: erkin
+moments:
+- id: erkin-b
+  letter: B
+  free: false
+  year: 1932
+  title:
+    en: Two pianists
+    tr: İki piyanist
+    de: Zwei Pianisten
+  place:
+    en: Ankara · 29 September 1932
+    tr: Ankara · 29 Eylül 1932
+    de: Ankara · 29. September 1932
+  hook_image: erkin-B
+  cards:
+  - kind: hook
+    text:
+      en: Two young piano teachers from the same school marry. The groom is twenty-six and composes. The bride is twenty-three and already known as a concert pianist.
+      tr: Aynı okulun iki genç piyano öğretmeni evleniyor. Damat yirmi altı yaşında ve beste yapıyor. Gelin yirmi üç yaşında ve şimdiden konser piyanisti olarak tanınıyor.
+      de: Zwei junge Klavierlehrer derselben Schule heiraten. Der Bräutigam ist sechsundzwanzig und komponiert. Die Braut ist dreiundzwanzig und schon als Konzertpianistin bekannt.
+    status: P
+  - kind: text
+    text:
+      en: Ferhunde Remzi was an officer’s daughter. She began the piano in 1915, in wartime Bandırma, and gave concerts as a child with her brother Necdet, a violinist. In 1926, after a concert in Ankara, Atatürk received the brother and sister.
+      tr: Ferhunde Remzi bir subay kızıydı. Piyanoya 1915’te, savaş yıllarının Bandırma’sında başladı ve daha çocukken kemancı kardeşi Necdet’le konserler verdi. 1926’da Ankara’da verdikleri bir konserden sonra Atatürk iki kardeşi köşkte kabul etti.
+      de: Ferhunde Remzi war eine Offizierstochter. Sie begann 1915, mitten im Krieg, in Bandırma mit dem Klavier und gab schon als Kind Konzerte mit ihrem Bruder Necdet, einem Geiger. 1926, nach einem Konzert in Ankara, empfing Atatürk die Geschwister.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:1926_08_01_Aylik_Mecmua_Ferhunde_Remzi_ve_Necdet_Bey.jpg
+      credit: 'Aylık Mecmua, 1 August 1926: Ferhunde Remzi and Necdet (İBB Atatürk Kitaplığı)'
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: In 1928 the two went to Leipzig on a Humboldt Foundation scholarship. Ferhunde studied with Otto Weinreich and graduated from the conservatory in 1930. In April 1931 she began teaching piano at the Musiki Muallim Mektebi in Ankara.
+      tr: 1928’de iki kardeş Alexander von Humboldt Vakfı bursuyla Leipzig’e gitti. Ferhunde, Otto Weinreich ile çalıştı ve 1930’da konservatuvarı bitirdi. Nisan 1931’de Ankara’daki Musiki Muallim Mektebi’nde piyano öğretmeye başladı.
+      de: 1928 gingen die beiden mit einem Stipendium der Humboldt-Stiftung nach Leipzig. Ferhunde studierte bei Otto Weinreich und schloss 1930 am Konservatorium ab. Im April 1931 begann sie, an der Musiki Muallim Mektebi in Ankara Klavier zu unterrichten.
+    status: D
+  - kind: text
+    text:
+      en: Ulvi Cemal Erkin had taught piano there since September 1930, back from five years in Paris. They met at the school and married in 1932. From then on she was the leading interpreter of his piano music, alone and with orchestra.
+      tr: Ulvi Cemal Erkin, Paris’teki beş yılın ardından Eylül 1930’dan beri orada piyano öğretmenliği yapıyordu. Okulda tanıştılar ve 1932’de evlendiler. O günden sonra Ferhunde, Erkin’in piyano eserlerinin, solo ya da orkestralı, en önde gelen yorumcusu oldu.
+      de: Ulvi Cemal Erkin unterrichtete dort seit September 1930 Klavier, nach fünf Jahren in Paris. Sie lernten sich an der Schule kennen und heirateten 1932. Von da an war sie die maßgebliche Interpretin seiner Klaviermusik, solo und mit Orchester.
+    status: D
+  - kind: text
+    text:
+      en: His Piano Concerto, with Ferhunde as soloist, shared a national composition prize in 1943. The same year, by the family’s account, she played it in wartime Berlin with the city orchestra under Fritz Zaun, while bombs fell on the city.
+      tr: Ferhunde’nin solist olduğu Piyano Konçertosu 1943’te bir ulusal beste ödülünü paylaştı. Ailenin anlattığına göre Ferhunde aynı yıl eseri savaş içindeki Berlin’de, Fritz Zaun yönetimindeki şehir orkestrasıyla çaldı; şehir o sırada bombalanıyordu.
+      de: Sein Klavierkonzert, mit Ferhunde als Solistin, teilte sich 1943 einen nationalen Kompositionspreis. Im selben Jahr spielte sie es nach dem Bericht der Familie im Kriegs-Berlin, mit dem Städtischen Orchester unter Fritz Zaun, während Bomben auf die Stadt fielen.
+    status: P
+  - kind: text
+    text:
+      en: She taught at the school, later the State Conservatory, for thirty-six years and gave the first Turkish performances of more than twenty concertos. He died in 1972; she lived to ninety-eight. They lie side by side in Ankara’s Karşıyaka Cemetery.
+      tr: Sonradan Devlet Konservatuvarı olan okulda otuz altı yıl ders verdi ve yirmiyi aşkın konçertoyu Türkiye’de ilk kez seslendirdi. Erkin 1972’de öldü; Ferhunde doksan sekiz yaşına dek yaşadı. Ankara’daki Karşıyaka Mezarlığı’nda yan yana yatıyorlar.
+      de: Sie unterrichtete sechsunddreißig Jahre an der Schule, dem späteren Staatskonservatorium, und spielte mehr als zwanzig Konzerte zum ersten Mal in der Türkei. Er starb 1972, sie wurde achtundneunzig. Sie liegen nebeneinander auf dem Karşıyaka-Friedhof in Ankara.
+    status: D
+  - kind: listen
+    piece: erkin-violin-concerto
+    text:
+      en: She also played chamber music with the violinist Licco Amar, who in 1948, on the opera house’s opening night, gave the first performance of her husband’s Violin Concerto.
+      tr: Ferhunde, kemancı Licco Amar ile oda müziği konserleri de verdi. Amar, 1948’de operanın açılış gecesinde eşinin Keman Konçertosu’nu ilk kez seslendiren kemancıydı.
+      de: Sie spielte auch Kammermusik mit dem Geiger Licco Amar, der 1948, am Eröffnungsabend der Oper, das Violinkonzert ihres Mannes uraufführte.
+    status: D
+  - kind: sources
+    items:
+    - Ulvi Cemal Erkin and Ferhunde Erkin official websites, “Yaşam Öyküsü” (after Koral Çalgan)
+    - "*Aylık Mecmua*, 1 August 1926"
+    - Doğan Hızlan, *Hürriyet* (2007)
+    - Wikipedia, *Ferhunde Erkin*
+- id: erkin-a
+  letter: A
+  free: true
+  year: 1948
+  title:
+    en: A concerto for the opening night
+    tr: Açılış gecesi için bir konçerto
+    de: Ein Konzert für den Eröffnungsabend
+  place:
+    en: Ankara · 2 April 1948
+    tr: Ankara · 2 Nisan 1948
+    de: Ankara · 2. April 1948
+  hook_image: erkin-A
+  cards:
+  - kind: hook
+    text:
+      en: The young capital’s exhibition hall reopens as an opera house. On the first night, a violin concerto by a forty-two-year-old teacher is heard for the first time.
+      tr: Genç başkentin Sergi Evi, opera binası olarak yeniden açılıyor. İlk gece, kırk iki yaşındaki bir öğretmenin keman konçertosu ilk kez seslendiriliyor.
+      de: Die Ausstellungshalle der jungen Hauptstadt öffnet neu als Opernhaus. Am ersten Abend erklingt zum ersten Mal ein Violinkonzert eines zweiundvierzigjährigen Lehrers.
+    status: D
+  - kind: text
+    text:
+      en: Ulvi Cemal Erkin had come to Ankara in 1930, back from five years in Paris on a scholarship from the young Republic. He taught piano and harmony at the Musiki Muallim Mektebi, a school for music teachers, in a capital still being built.
+      tr: Ulvi Cemal Erkin, genç Cumhuriyet’in bursuyla Paris’te geçirdiği beş yılın ardından 1930’da Ankara’ya gelmişti. Müzik öğretmeni yetiştiren Musiki Muallim Mektebi’nde, hâlâ inşa edilmekte olan bir başkentte piyano ve armoni öğretti.
+      de: Ulvi Cemal Erkin war 1930 nach Ankara gekommen, nach fünf Jahren in Paris mit einem Stipendium der jungen Republik. An der Musiki Muallim Mektebi, einer Schule für Musiklehrer, unterrichtete er Klavier und Harmonielehre, in einer Hauptstadt, die noch im Bau war.
+    status: D
+  - kind: text
+    text:
+      en: In the 1930s the school became the State Conservatory, reorganised on the advice of Paul Hindemith. Musicians who had left Nazi Germany came to teach there. One was the violinist Licco Amar, who in the 1920s had led Hindemith’s string quartet.
+      tr: 1930’larda okul, Paul Hindemith’in önerileriyle yeniden düzenlenerek Devlet Konservatuvarı oldu. Nazi Almanyası’ndan ayrılmak zorunda kalan müzisyenler burada ders vermeye geldi. Bunlardan biri, 1920’lerde Hindemith’in yaylı çalgılar dörtlüsünü yönetmiş olan kemancı Licco Amar’dı.
+      de: In den 1930er-Jahren wurde die Schule, nach Vorschlägen Paul Hindemiths neu geordnet, zum Staatlichen Konservatorium. Musiker, die Nazi-Deutschland verlassen hatten, kamen als Lehrer. Einer von ihnen war der Geiger Licco Amar, der in den 1920er-Jahren Hindemiths Streichquartett geleitet hatte.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Amar_Quartet_1922.jpg
+      credit: Unknown photographer, the Amar Quartet, 1922 (Wiener Bilder)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Amar was born in Budapest in 1891, an Ottoman citizen. After the Nazis came to power in 1933, he could no longer work in Germany. He moved to Turkey in 1934, and from 1935 he taught in Ankara for twenty years.
+      tr: Amar 1891’de Budapeşte’de, bir Osmanlı tebaası olarak doğmuştu. Naziler 1933’te iktidara gelince Almanya’da çalışamaz hâle geldi. 1934’te Türkiye’ye taşındı ve 1935’ten itibaren yirmi yıl boyunca Ankara’da ders verdi.
+      de: Amar war 1891 in Budapest zur Welt gekommen, als osmanischer Staatsbürger. Nach der Machtübernahme der Nationalsozialisten 1933 konnte er in Deutschland nicht mehr arbeiten. 1934 zog er in die Türkei und unterrichtete ab 1935 zwanzig Jahre lang in Ankara.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Licco_Amar_1922.jpg
+      credit: Unknown photographer, Licco Amar, 1922
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Erkin wrote his Violin Concerto in 1946–47, after his dance rhapsody *Köçekçe* and his First Symphony. A first performance planned for a festival in Vienna in 1947 fell through. The concerto would be heard first at home, with Amar as soloist.
+      tr: Erkin Keman Konçertosu’nu 1946–47’de, *Köçekçe* adlı dans rapsodisinden ve Birinci Senfoni’sinden sonra yazdı. 1947’de Viyana’da bir festivalde yapılması düşünülen ilk seslendirme gerçekleşmedi. Konçerto ilk kez yurtta, solist Amar’la duyulacaktı.
+      de: Erkin schrieb sein Violinkonzert 1946–1947, nach seiner Tanzrhapsodie *Köçekçe* und seiner 1. Sinfonie. Eine für 1947 geplante Uraufführung bei einem Festival in Wien kam nicht zustande. Zuerst erklingen sollte das Konzert nun in der Heimat, mit Amar als Solisten.
+    status: P
+  - kind: text
+    text:
+      en: The building on Atatürk Boulevard had opened in 1934 as an exhibition hall for national products, designed by the architect Şevki Balmumcu. From 1946 the German architect Paul Bonatz turned it into a theatre and opera house.
+      tr: Atatürk Bulvarı’ndaki bina 1934’te yerli malların sergilendiği bir Sergi Evi olarak açılmıştı; mimarı Şevki Balmumcu’ydu. 1946’dan itibaren Alman mimar Paul Bonatz onu bir tiyatro ve opera binasına dönüştürdü.
+      de: Das Gebäude am Atatürk-Boulevard war 1934 als Ausstellungshalle für einheimische Erzeugnisse eröffnet worden, entworfen von dem Architekten Şevki Balmumcu. Ab 1946 baute der deutsche Architekt Paul Bonatz es zu einem Theater- und Opernhaus um.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Atat%C3%BCrk_Boulevard,_Exhibition_House_(Sergi_Evi),_1934_(16826593236).jpg
+      credit: Directorate General of Press and Information, Atatürk Boulevard, Exhibition House (Sergi Evi), 1934
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: On 2 April 1948, with President İsmet İnönü in the audience, the Presidential orchestra played new works by Erkin and his colleagues Ahmed Adnan Saygun, Necil Kâzım Akses and Cemal Reşit Rey. Amar played the concerto.
+      tr: 2 Nisan 1948’de, Cumhurbaşkanı İsmet İnönü’nün de izlediği gecede Riyaset-i Cumhur Filarmoni Orkestrası, Erkin’in ve meslektaşları Ahmed Adnan Saygun, Necil Kâzım Akses ve Cemal Reşit Rey’in yeni eserlerini çaldı. Konçertoyu Amar seslendirdi.
+      de: Am 2. April 1948 spielte das Orchester des Staatspräsidenten, im Beisein von Präsident İsmet İnönü, neue Werke von Erkin und seinen Kollegen Ahmed Adnan Saygun, Necil Kâzım Akses und Cemal Reşit Rey. Amar spielte das Konzert.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Atat%C3%BCrk_Boulevard,_Great_Theatre_(Ankara_Opera_House),_1952_(17051400276).jpg
+      credit: Directorate General of Press and Information, the Great Theatre (Ankara Opera House), 1952
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: listen
+    piece: erkin-violin-concerto
+    text:
+      en: The concerto ends with a horon, the fast dance of the Black Sea coast. Ten years later the Turkish violinist Ayla Erduran played it in Brussels, with Erkin conducting.
+      tr: Konçerto, Karadeniz kıyılarının hızlı dansı horonla biter. On yıl sonra Türk kemancı Ayla Erduran eseri Brüksel’de, Erkin’in yönetiminde seslendirdi.
+      de: Das Konzert endet mit einem Horon, dem schnellen Tanz der Schwarzmeerküste. Zehn Jahre später spielte die türkische Geigerin Ayla Erduran es in Brüssel, unter Erkins Leitung.
+    status: D
+  - kind: sources
+    items:
+    - Ulvi Cemal Erkin official website, “Yaşam Öyküsü” (after Koral Çalgan)
+    - Directorate General of Press and Information, photo archive
+    - Wikipedia, *Ulvi Cemal Erkin* (Turkish) and *Licco Amar*
+    - Birsen Gürdil, *24 Saat* (2018)

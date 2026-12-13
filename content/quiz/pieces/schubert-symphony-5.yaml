@@ -1,0 +1,97 @@
+piece: schubert-symphony-5
+questions:
+  - id: schubert-symphony-5-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Schubert finished his Symphony No. 5 on 3 October 1816. How old was he?"
+      tr: "Schubert 5. Senfoni’sini 3 Ekim 1816’da bitirdi. Kaç yaşındaydı?"
+      de: "Schubert vollendete seine Sinfonie Nr. 5 am 3. Oktober 1816. Wie alt war er?"
+    options:
+      - { en: "15", tr: "15", de: "15" }
+      - { en: "19", tr: "19", de: "19" }
+      - { en: "24", tr: "24", de: "24" }
+      - { en: "28", tr: "28", de: "28" }
+    answer: 1
+    fact:
+      en: "He wrote it for an amateur orchestra in Vienna founded by Otto Hatwig, which gave the first performance that autumn."
+      tr: "Senfoniyi Otto Hatwig’in Viyana’da kurduğu amatör bir orkestra için yazdı; ilk seslendirmeyi de o sonbahar bu orkestra yaptı."
+      de: "Er schrieb sie für ein Wiener Liebhaberorchester, das Otto Hatwig gegründet hatte und das sie noch im selben Herbst uraufführte."
+    links: [schubert-symphony-5]
+    source: "app: content/en/pieces/schubert-symphony-5.md (The big picture); content/research/schubert-symphony-5.md"
+  - id: schubert-symphony-5-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The Fifth uses the smallest orchestra of all Schubert’s symphonies. Which of these does it leave out?"
+      tr: "5. Senfoni, Schubert’in bütün senfonileri içinde en küçük orkestrayı kullanıyor. Bunlardan hangisi yok?"
+      de: "Die Fünfte hat das kleinste Orchester aller Sinfonien Schuberts. Welches dieser Instrumente fehlt?"
+    options:
+      - { en: Flute, tr: Flüt, de: Flöte }
+      - { en: Oboes, tr: Obualar, de: Oboen }
+      - { en: Horns, tr: Kornolar, de: Hörner }
+      - { en: Trumpets, tr: Trompetler, de: Trompeten }
+    answer: 3
+    fact:
+      en: "There are no clarinets or timpani either, so even the loud moments stay light."
+      tr: "Klarnet ve timpani de yok; bu yüzden en gürültülü anlar bile hafif kalıyor."
+      de: "Auch Klarinetten und Pauken fehlen, deshalb bleiben selbst die lauten Stellen leicht."
+    links: [schubert-symphony-5]
+    source: "app: content/en/pieces/schubert-symphony-5.md (The big picture, Threads); content/research/schubert-symphony-5.md"
+  - id: schubert-symphony-5-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In June 1816, a few months before this symphony, Schubert wrote in his diary: “O … ! immortal … !” Which composer was he praising?"
+      tr: "Haziran 1816’da, bu senfoniden birkaç ay önce Schubert günlüğüne şöyle yazdı: “Ey …! Ölümsüz …!” Hangi besteciyi övüyordu?"
+      de: "Im Juni 1816, wenige Monate vor dieser Sinfonie, schrieb Schubert in sein Tagebuch: „O …! unsterblicher …!“ Wen pries er?"
+    options:
+      - { en: Joseph Haydn, tr: Joseph Haydn, de: Joseph Haydn }
+      - { en: Ludwig van Beethoven, tr: Ludwig van Beethoven, de: Ludwig van Beethoven }
+      - { en: Wolfgang Amadeus Mozart, tr: Wolfgang Amadeus Mozart, de: Wolfgang Amadeus Mozart }
+      - { en: Christoph Willibald Gluck, tr: Christoph Willibald Gluck, de: Christoph Willibald Gluck }
+    answer: 2
+    fact:
+      en: "The symphony’s clarity recalls Mozart, but its sudden slides into distant keys are Schubert’s own."
+      tr: "Senfonideki berraklık Mozart’ı hatırlatıyor, ama uzak tonlara ani kaymalar tamamen Schubert’e ait."
+      de: "Die Klarheit der Sinfonie erinnert an Mozart, doch die plötzlichen Wendungen in entfernte Tonarten sind ganz Schubert."
+    links: [schubert-symphony-5]
+    source: "app: content/en/pieces/schubert-symphony-5.md (The big picture, Threads); content/research/schubert-symphony-5.md (diary, 13 June 1816)"
+  - id: schubert-symphony-5-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Schubert played in the amateur orchestra that first performed his Fifth. Which instrument did he play?"
+      tr: "Schubert, 5. Senfoni’sini ilk kez çalan amatör orkestrada kendisi de çalıyordu. Hangi çalgıyı?"
+      de: "Schubert spielte selbst in dem Liebhaberorchester, das seine Fünfte uraufführte. Welches Instrument?"
+    options:
+      - { en: Violin, tr: Keman, de: Violine }
+      - { en: Viola, tr: Viyola, de: Bratsche }
+      - { en: Cello, tr: Viyolonsel, de: Cello }
+      - { en: Flute, tr: Flüt, de: Flöte }
+    answer: 1
+    fact:
+      en: "His brother Ferdinand played the violin in the same orchestra."
+      tr: "Ağabeyi Ferdinand da aynı orkestrada keman çalıyordu."
+      de: "Sein Bruder Ferdinand spielte im selben Orchester Violine."
+    links: [schubert-symphony-5]
+    source: "app: content/en/pieces/schubert-symphony-5.md (The big picture); content/research/schubert-symphony-5.md"
+  - id: schubert-symphony-5-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "The Fifth was first printed in the 1880s, in the first complete edition of Schubert’s works. Which composer edited its symphony volumes?"
+      tr: "5. Senfoni ilk kez 1880’lerde, Schubert’in eserlerinin ilk tam baskısında basıldı. Senfoni ciltlerini hangi besteci yayına hazırladı?"
+      de: "Die Fünfte erschien erst in den 1880er-Jahren in der ersten Gesamtausgabe von Schuberts Werken. Wer gab deren Sinfoniebände heraus?"
+    options:
+      - { en: Felix Mendelssohn, tr: Felix Mendelssohn, de: Felix Mendelssohn Bartholdy }
+      - { en: Robert Schumann, tr: Robert Schumann, de: Robert Schumann }
+      - { en: Johannes Brahms, tr: Johannes Brahms, de: Johannes Brahms }
+      - { en: Franz Liszt, tr: Franz Liszt, de: Franz Liszt }
+    answer: 2
+    fact:
+      en: "Its first public performance had come on 17 October 1841, thirteen years after Schubert’s death."
+      tr: "Eserin ilk halka açık seslendirmesi 17 Ekim 1841’de, Schubert’in ölümünden on üç yıl sonra yapılmıştı."
+      de: "Öffentlich erklungen war sie zum ersten Mal am 17. Oktober 1841, dreizehn Jahre nach Schuberts Tod."
+    links: [schubert-symphony-5]
+    source: "app: content/en/pieces/schubert-symphony-5.md (The big picture); content/research/schubert-symphony-5.md"

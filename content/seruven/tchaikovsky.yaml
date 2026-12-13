@@ -1,0 +1,539 @@
+# Generated from content/drafts/seruven/tchaikovsky.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: tchaikovsky
+moments:
+- id: tchaikovsky-a
+  letter: A
+  free: true
+  year: 1863
+  title:
+    en: From clerk to composer
+    tr: Memurluktan besteciliğe
+    de: Vom Beamten zum Komponisten
+  place:
+    en: St Petersburg · April 1863
+    tr: St. Petersburg · Nisan 1863
+    de: Sankt Petersburg · April 1863
+  hook_image: tchaikovsky-A
+  cards:
+  - kind: hook
+    text:
+      en: A clerk at the Ministry of Justice, aged 22, tells his sister he will give up his salary for music.
+      tr: Adalet Bakanlığı’nda çalışan 22 yaşındaki bir memur, kız kardeşine müzik için maaşından vazgeçeceğini yazıyor.
+      de: Ein 22-jähriger Beamter im Justizministerium schreibt seiner Schwester, dass er für die Musik auf sein Gehalt verzichten will.
+    status: D
+  - kind: text
+    text:
+      en: His family wanted a safe career for him. At ten he was sent to the Imperial School of Jurisprudence in St Petersburg, a boarding school for future civil servants. In 1859, aged 19, he graduated and joined the Ministry of Justice as a clerk.
+      tr: Ailesi onun için güvenli bir meslek istiyordu. On yaşında, devlet memuru yetiştiren yatılı bir okul olan St. Petersburg’daki İmparatorluk Hukuk Okulu’na gönderildi. 1859’da, 19 yaşında mezun oldu ve Adalet Bakanlığı’nda memur olarak çalışmaya başladı.
+      de: Die Familie wünschte ihm eine sichere Laufbahn. Mit zehn Jahren kam er an die Kaiserliche Rechtsschule in Sankt Petersburg, ein Internat für künftige Staatsbeamte. 1859 schloss er mit 19 Jahren ab und trat als Beamter in das Justizministerium ein.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Twentieth_graduating_class_of_the_Imperial_School_of_Jurisprudence_(Saint_Petersburg,_1859).gif
+      credit: The twentieth graduating class of the Imperial School of Jurisprudence, 10 June 1859 (Tchaikovsky seated in the front row)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'The work meant little to him. His brother Modest later passed on a story that he himself called “traditional”: carrying a signed document, Tchaikovsky stopped for a chat, absent-mindedly tore off scraps of it and chewed them. It had to be copied out again.'
+      tr: 'Bu iş ona pek bir şey ifade etmiyordu. Kardeşi Modest sonradan, kendisinin de “geleneksel” dediği bir hikâye aktardı: İmzalı bir belgeyi götüren Çaykovski, yolda sohbete dalmış, farkında olmadan kâğıttan parçalar koparıp çiğnemiş. Belgenin yeniden yazılması gerekmiş.'
+      de: 'Die Arbeit bedeutete ihm wenig. Sein Bruder Modest gab später eine Geschichte weiter, die er selbst eine überlieferte Anekdote nannte: Mit einem unterschriebenen Schriftstück in der Hand blieb Tschaikowsky zu einem Gespräch stehen, riss gedankenverloren Fetzen davon ab und kaute darauf. Es musste neu abgeschrieben werden.'
+    status: L
+  - kind: text
+    text:
+      en: Music had been a pastime. In 1861 he joined theory classes run by the Russian Musical Society, and in September 1862 he entered the new St Petersburg Conservatory, founded by Anton Rubinstein. For a while he kept his ministry post as well.
+      tr: Müzik o güne dek bir uğraştan ibaretti. 1861’de Rus Müzik Derneği’nin teori derslerine katıldı, Eylül 1862’de de Anton Rubinstein’ın kurduğu yeni St. Petersburg Konservatuvarı’na girdi. Bir süre bakanlıktaki görevini de sürdürdü.
+      de: Musik war bis dahin ein Zeitvertreib gewesen. 1861 besuchte er die Theoriekurse der Russischen Musikgesellschaft, und im September 1862 trat er in das neue Sankt Petersburger Konservatorium ein, das Anton Rubinstein gegründet hatte. Eine Zeit lang behielt er daneben seine Stelle im Ministerium.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Tchaikovsky_in_1860_as_Ministry_of_Justice_employee.gif
+      credit: Tchaikovsky in Ministry of Justice uniform, June 1860
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'His elder brother Nikolai doubted him: he would never have the genius of a Glinka, the father of Russian music. Perhaps not, Peter answered, as Modest tells it, “but you will be proud some day to own me as a brother.”'
+      tr: 'Ağabeyi Nikolay ona pek inanmıyordu: Rus müziğinin babası Glinka’nın dehasına hiçbir zaman sahip olamayacaktı. Modest’in anlattığına göre Pyotr, belki olamayacağını söyledi, “ama bir gün kardeşin olmakla gurur duyacaksın.”'
+      de: 'Sein älterer Bruder Nikolai zweifelte an ihm: Das Genie eines Glinka, des Vaters der russischen Musik, werde er nie haben. Vielleicht nicht, antwortete Peter, so erzählt es Modest, aber eines Tages werde Nikolai stolz sein, ihn seinen Bruder zu nennen.'
+    status: P
+  - kind: text
+    text:
+      en: 'In April 1863 he wrote to his sister Alexandra: “My musical talent – you cannot deny it – is my only one.” He had resolved to give up the salary and resign. He would be a good musician, he added, and earn his daily bread.'
+      tr: 'Nisan 1863’te kız kardeşi Aleksandra’ya şöyle yazdı: “Müzik yeteneğim, bunu inkâr edemezsin, benim tek yeteneğim.” Maaşından vazgeçip görevinden ayrılmaya karar vermişti. İyi bir müzisyen olacağını ve ekmeğini kazanabileceğini de ekledi.'
+      de: Im April 1863 schrieb er seiner Schwester Alexandra, sein musikalisches Talent sei sein einziges, das könne sie nicht bestreiten. Er habe beschlossen, auf das Gehalt zu verzichten und den Dienst zu quittieren. Er werde ein guter Musiker werden und sein Brot verdienen.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Tchaikovsky_in_1863.JPG
+      credit: Tchaikovsky in 1863
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: His graduation piece, a cantata on Schiller’s ode “To Joy”, was performed in January 1866. Days later he left for Moscow, to teach harmony at the new conservatory that Nikolai Rubinstein was about to open there.
+      tr: Mezuniyet eseri, Schiller’in “Neşeye Övgü” şiiri üzerine bir kantat, Ocak 1866’da seslendirildi. Birkaç gün sonra Moskova’ya gitti; Nikolay Rubinstein’ın orada açmak üzere olduğu yeni konservatuvarda armoni öğretecekti.
+      de: Sein Abschlusswerk, eine Kantate auf Schillers Ode „An die Freude“, wurde im Januar 1866 aufgeführt. Wenige Tage später ging er nach Moskau, um an dem neuen Konservatorium, das Nikolai Rubinstein dort eröffnen wollte, Harmonielehre zu unterrichten.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Ciaikovskij_nel_1866.JPG
+      credit: Tchaikovsky in Moscow, late 1866, aged 26
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: listen
+    piece: tchaikovsky-romeo-and-juliet
+    text:
+      en: Three years later, in Moscow, he began a fantasy-overture on *Romeo and Juliet*. He revised it twice; this is the final version.
+      tr: Üç yıl sonra Moskova’da *Romeo ve Juliet* üzerine bir fantezi-uvertüre başladı. Eseri iki kez elden geçirdi; bu, son versiyonu.
+      de: Drei Jahre später begann er in Moskau eine Fantasie-Ouvertüre über *Romeo und Julia*. Er überarbeitete sie zweimal; dies ist die letzte Fassung.
+    status: D
+  - kind: sources
+    items:
+    - Tchaikovsky’s letters of 1862–63 and Modest Tchaikovsky’s biography, in *The Life & Letters of Peter Ilich Tchaikovsky*, trans. Rosa Newmarch (1906)
+- id: tchaikovsky-b
+  letter: B
+  free: false
+  year: 1874
+  title:
+    en: The concerto Rubinstein tore apart
+    tr: Rubinstein’ın yerden yere vurduğu konçerto
+    de: Das Konzert, das Rubinstein verriss
+  place:
+    en: Moscow Conservatory · Christmas Eve 1874
+    tr: Moskova Konservatuvarı · Noel arifesi, 1874
+    de: Moskauer Konservatorium · Heiligabend 1874
+  hook_image: tchaikovsky-B
+  cards:
+  - kind: hook
+    text:
+      en: Tchaikovsky plays his new piano concerto to the pianist he most hopes will perform it.
+      tr: Çaykovski yeni piyano konçertosunu, çalmasını en çok istediği piyaniste dinletiyor.
+      de: Tschaikowsky spielt sein neues Klavierkonzert dem Pianisten vor, von dem er es am liebsten uraufgeführt sähe.
+    status: D
+  - kind: text
+    text:
+      en: 'Nikolai Rubinstein ran the Moscow Conservatory and was the city’s great pianist. Tchaikovsky, no virtuoso himself, wanted his verdict on the solo part: was it playable? They met in a classroom, with the teacher Nikolai Hubert there too.'
+      tr: Nikolay Rubinstein, Moskova Konservatuvarı’nın yöneticisi ve şehrin en büyük piyanistiydi. Kendisi virtüöz olmayan Çaykovski, solo partinin çalınabilir olup olmadığını ondan duymak istiyordu. Bir derslikte buluştular; öğretmen Nikolay Hubert de oradaydı.
+      de: 'Nikolai Rubinstein leitete das Moskauer Konservatorium und war der große Pianist der Stadt. Tschaikowsky, selbst kein Virtuose, wollte sein Urteil über den Solopart: War er spielbar? Man traf sich in einem Unterrichtsraum; auch der Lehrer Nikolai Hubert war dabei.'
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Nikolai_Rubinstein_1872.jpg
+      credit: Nikolai Rubinstein, photograph by Fritz Luckhardt, Vienna, 1872 (BnF, Gallica btv1b10219333b)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'Tchaikovsky played the first movement. Rubinstein said nothing at all. Three years later Tchaikovsky still remembered that silence: “Oh, for a single word, for friendly abuse, for anything to break the silence!”'
+      tr: 'Çaykovski ilk bölümü çaldı. Rubinstein tek kelime etmedi. Çaykovski üç yıl sonra bile o sessizliği unutmamıştı: “Tek bir söz, dostça bir azar, bu sessizliği bozacak herhangi bir şey olsaydı!”'
+      de: 'Tschaikowsky spielte den ersten Satz. Rubinstein schwieg. Noch drei Jahre später erinnerte sich Tschaikowsky an dieses Schweigen: Hätte Rubinstein doch nur ein einziges Wort gesagt, und sei es ein freundschaftlicher Tadel.'
+    status: D
+  - kind: text
+    text:
+      en: Then the storm broke. The concerto, as Tchaikovsky reported it, was “worthless, absolutely unplayable”, and vulgar in places. He left the room without a word and went upstairs.
+      tr: Sonra fırtına koptu. Çaykovski’nin aktardığına göre konçerto “değersiz, kesinlikle çalınamaz” ve yer yer bayağıydı. Çaykovski tek söz etmeden odadan çıkıp üst kata gitti.
+      de: Dann brach das Gewitter los. Das Konzert sei, so gibt Tschaikowsky es wieder, wertlos, völlig unspielbar und stellenweise vulgär. Er verließ wortlos den Raum und ging nach oben.
+    status: D
+  - kind: text
+    text:
+      en: 'Later Rubinstein offered a deal: rework the concerto to his wishes and he would play it at his concert. “I shall not alter a single note,” Tchaikovsky replied, “I shall publish the work precisely as it stands.”'
+      tr: 'Rubinstein sonra bir teklifte bulundu: Konçerto onun istediği gibi elden geçirilirse kendi konserinde çalacaktı. Çaykovski şu cevabı verdi: “Tek bir notasını bile değiştirmeyeceğim. Eseri tam olduğu gibi yayımlayacağım.”'
+      de: 'Später machte Rubinstein ein Angebot: Wenn Tschaikowsky das Konzert nach seinen Wünschen umarbeite, werde er es in seinem Konzert spielen. Tschaikowsky lehnte ab: Er werde keine einzige Note ändern und das Werk genau so veröffentlichen, wie es sei.'
+    status: D
+  - kind: text
+    text:
+      en: The first performance went to the German pianist Hans von Bülow, who had praised the score. He played it in Boston on 25 October 1875, and the audience made him repeat the finale. The concerto is dedicated to him.
+      tr: İlk seslendirme, partisyonu çok beğenen Alman piyanist Hans von Bülow’a kaldı. Bülow konçertoyu 25 Ekim 1875’te Boston’da çaldı; dinleyiciler finali tekrarlattı. Eser ona ithaf edilmiştir.
+      de: Die Uraufführung übernahm der deutsche Pianist Hans von Bülow, der die Partitur gelobt hatte. Er spielte das Konzert am 25. Oktober 1875 in Boston, und das Publikum verlangte das Finale noch einmal. Das Konzert ist ihm gewidmet.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Hans_von_B%C3%BClow.jpg
+      credit: Hans von Bülow, carte-de-visite (Woodburytype), 19th century
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'Tchaikovsky did publish it as it stood. Later he revised it himself, in 1879 and 1888. And Rubinstein changed his mind: from 1878 he played the solo part in Moscow, Paris and St Petersburg.'
+      tr: 'Çaykovski eseri gerçekten olduğu gibi yayımladı. Sonradan, 1879’da ve 1888’de, kendisi elden geçirdi. Rubinstein da fikrini değiştirdi: 1878’den itibaren solo partiyi Moskova’da, Paris’te ve St. Petersburg’da kendisi çaldı.'
+      de: 'Tschaikowsky veröffentlichte das Werk tatsächlich unverändert. Später überarbeitete er es selbst, 1879 und 1888. Und Rubinstein änderte seine Meinung: Ab 1878 spielte er den Solopart in Moskau, Paris und Sankt Petersburg.'
+    status: D
+  - kind: listen
+    piece: tchaikovsky-piano-concerto-1
+    text:
+      en: Hear the concerto he refused to change, at least that winter.
+      tr: O kış tek bir notasını bile değiştirmeyi reddettiği konçertoyu dinleyin.
+      de: Hören Sie das Konzert, an dem er damals keine Note ändern wollte.
+  - kind: sources
+    items:
+    - Tchaikovsky to Nadezhda von Meck, San Remo, 2 February 1878, in *The Life & Letters of Peter Ilich Tchaikovsky*, trans. Rosa Newmarch (1906)
+    - concert reports, Boston, October 1875
+- id: tchaikovsky-c
+  letter: C
+  free: false
+  year: 1876
+  title:
+    en: Letters, never a meeting
+    tr: Mektuplar, ama hiç buluşma yok
+    de: Briefe, nie eine Begegnung
+  place:
+    en: Moscow · December 1876
+    tr: Moskova · Aralık 1876
+    de: Moskau · Dezember 1876
+  hook_image: tchaikovsky-C
+  cards:
+  - kind: hook
+    text:
+      en: A rich widow writes to a composer she has never met. For almost fourteen years they will write to each other, and never talk.
+      tr: Varlıklı bir dul, hiç tanımadığı bir besteciye mektup yazıyor. Neredeyse on dört yıl mektuplaşacak, ama bir kez bile konuşmayacaklar.
+      de: Eine reiche Witwe schreibt einem Komponisten, dem sie nie begegnet ist. Fast vierzehn Jahre lang werden die beiden einander schreiben, ohne je miteinander zu sprechen.
+    status: D
+  - kind: text
+    text:
+      en: 'Nadezhda von Meck had ordered some small arrangements through the violinist Iosif Kotek, a former student of Tchaikovsky’s. Her first letter thanked him: his music, she wrote, “makes life easier and pleasanter to live”.'
+      tr: 'Nadejda von Meck, Çaykovski’nin eski öğrencisi kemancı Iosif Kotek aracılığıyla ondan birkaç küçük düzenleme istemişti. İlk mektubunda teşekkür ediyordu: Onun müziğinin hayatı “daha kolay ve daha güzel” kıldığını yazdı.'
+      de: 'Nadeschda von Meck hatte über den Geiger Iossif Kotek, einen früheren Schüler Tschaikowskys, einige kleine Bearbeitungen bestellt. In ihrem ersten Brief dankte sie ihm: Seine Musik mache das Leben leichter und angenehmer.'
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Nadezhda_von_Meck.jpeg
+      credit: Nadezhda von Meck, photograph
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'In 1877 she gave him an allowance of 6,000 roubles a year. In time it let him give up teaching and live for composing. Both seem to have welcomed the condition that came with it: they would never meet.'
+      tr: '1877’de ona yılda 6.000 rublelik bir maaş bağladı. Bu para zamanla öğretmenliği bırakıp kendini tamamen besteciliğe vermesini sağladı. Beraberindeki koşul ikisinin de işine gelmiş görünüyor: Hiç yüz yüze görüşmeyeceklerdi.'
+      de: '1877 setzte sie ihm eine jährliche Zuwendung von 6.000 Rubel aus. Mit der Zeit konnte er dadurch das Unterrichten aufgeben und ganz für das Komponieren leben. Die Bedingung, die daran geknüpft war, scheint beiden recht gewesen zu sein: Die beiden würden einander nie begegnen.'
+    status: P
+  - kind: text
+    text:
+      en: 'Instead they wrote: more than a thousand letters in all. He told her about his work, his travels, his moods. He called the Fourth Symphony “our symphony”, and dedicated it, without her name, “to my best friend”.'
+      tr: Bunun yerine yazıştılar; toplam binden fazla mektup. Ona işini, yolculuklarını, ruh hâllerini anlattı. 4. Senfoni’ye “bizim senfonimiz” dedi ve onu, adını anmadan, “en iyi dostuma” ithaf etti.
+      de: Stattdessen schrieben sie einander, insgesamt mehr als tausend Briefe. Er erzählte ihr von seiner Arbeit, seinen Reisen, seinen Stimmungen. Die 4. Sinfonie nannte er „unsere Sinfonie“ und widmete sie, ohne ihren Namen zu nennen, „Meinem besten Freund“.
+    status: D
+  - kind: text
+    text:
+      en: In late spring 1878 he spent two weeks at Brailov, her estate in Ukraine, as her guest while she was away. He finished three violin pieces there and left the manuscript for her. The title means “Memory of a dear place”.
+      tr: 1878 baharının sonunda, Ukrayna’daki Brailov malikânesinde, Nadejda von Meck yokken iki hafta onun konuğu olarak kaldı. Orada üç keman parçasını bitirdi ve el yazmasını ona bıraktı. Başlığın anlamı “Sevgili bir yerin anısı”.
+      de: Im späten Frühjahr 1878 verbrachte er zwei Wochen als ihr Gast auf Brailow, ihrem Landgut in der Ukraine, während sie selbst nicht dort war. Er vollendete dort drei Violinstücke und ließ das Manuskript für sie zurück. Der Titel bedeutet „Erinnerung an einen teuren Ort“.
+    status: P
+  - kind: text
+    text:
+      en: Only once did they come face to face. In August 1879, staying at Simaki, one of her houses, he went for a walk and met her carriage on a forest road. For a moment they looked at each other. No word was spoken.
+      tr: Yalnızca bir kez karşı karşıya geldiler. Ağustos 1879’da, onun Simaki’deki evlerinden birinde kalırken yürüyüşe çıktı ve orman yolunda onun arabasıyla karşılaştı. Bir an birbirlerine baktılar. Tek kelime edilmedi.
+      de: Nur ein einziges Mal standen sie einander gegenüber. Im August 1879 wohnte er in Simaki, einem ihrer Häuser. Auf einem Spaziergang begegnete er auf einem Waldweg ihrer Kutsche. Einen Augenblick lang sahen sie einander an. Kein Wort fiel.
+    status: P
+  - kind: text
+    text:
+      en: 'In September 1890 a letter came: she was ruined, she wrote, and could no longer pay him or write. His later letters went unanswered. She died in January 1894, two months after him.'
+      tr: 'Eylül 1890’da bir mektup geldi: İflas ettiğini, artık ne para gönderebileceğini ne de yazabileceğini bildiriyordu. Çaykovski’nin sonraki mektupları cevapsız kaldı. Nadejda von Meck, Ocak 1894’te, ondan iki ay sonra öldü.'
+      de: Im September 1890 schrieb sie ihm, sie sei ruiniert und könne ihm weder Geld schicken noch weiter schreiben. Seine späteren Briefe blieben unbeantwortet. Nadeschda von Meck starb im Januar 1894, zwei Monate nach ihm.
+    status: P
+  - kind: listen
+    piece: tchaikovsky-souvenir-dun-lieu-cher
+    text:
+      en: Hear the three pieces he left for her at Brailov.
+      tr: Brailov’da ona bıraktığı üç parçayı dinleyin.
+      de: Hören Sie die drei Stücke, die er ihr auf Brailow hinterließ.
+    status: D
+  - kind: sources
+    items:
+    - the Tchaikovsky – von Meck correspondence, 1876–1890
+    - "*The Life & Letters of Peter Ilich Tchaikovsky*, trans. Rosa Newmarch (1906)"
+    - Tchaikovsky Research
+- id: tchaikovsky-d
+  letter: D
+  free: false
+  year: 1877
+  title:
+    en: A marriage of weeks
+    tr: Birkaç haftalık evlilik
+    de: Eine Ehe von wenigen Wochen
+  place:
+    en: St George’s Church, Moscow · 18 July 1877
+    tr: Aziz Georgi Kilisesi, Moskova · 18 Temmuz 1877
+    de: Georgskirche, Moskau · 18. Juli 1877
+  hook_image: tchaikovsky-D
+  cards:
+  - kind: hook
+    text:
+      en: Tchaikovsky, 37, marries a woman he has known for a few weeks.
+      tr: 37 yaşındaki Çaykovski, birkaç haftadır tanıdığı bir kadınla evleniyor.
+      de: Tschaikowsky, 37 Jahre alt, heiratet eine Frau, die er seit wenigen Wochen kennt.
+    status: D
+  - kind: text
+    text:
+      en: That spring Antonina Milyukova, 28, a former student at the Moscow Conservatory, had written to declare her love. He answered, visited her, and soon proposed. He told her, he wrote later, that he could offer only gratitude and sympathy.
+      tr: O bahar, Moskova Konservatuvarı’nın eski öğrencilerinden 28 yaşındaki Antonina Milyukova, ona aşkını itiraf eden bir mektup yazmıştı. Çaykovski cevap verdi, onu ziyaret etti ve kısa süre sonra evlenme teklif etti. Sonradan yazdığına göre ona yalnızca minnet ve yakınlık sunabileceğini söylemişti.
+      de: In jenem Frühjahr hatte ihm Antonina Miljukowa, 28 Jahre alt und früher Studentin am Moskauer Konservatorium, ihre Liebe gestanden. Er antwortete, besuchte sie und machte ihr bald einen Antrag. Er habe ihr gesagt, schrieb er später, er könne ihr nur Dankbarkeit und Zuneigung bieten.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Tchaikovsky_with_wife_Antonina_Miliukova.jpg
+      credit: Tchaikovsky and Antonina, July 1877, photograph by Ivan Dyagovchenko
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: That same spring he had begun an opera, *Eugene Onegin*, in which a young woman writes a love letter to a man who turns her down. With the wedding ahead of him, he told his brother, he had written two-thirds of it.
+      tr: Aynı bahar, genç bir kadının bir erkeğe aşk mektubu yazdığı ve reddedildiği *Yevgeni Onegin* operasına başlamıştı. Kardeşine yazdığına göre, düğün yaklaşırken operanın üçte ikisini bitirmişti.
+      de: 'Im selben Frühjahr hatte er eine Oper begonnen, *Eugen Onegin*: Eine junge Frau schreibt darin einem Mann einen Liebesbrief und wird abgewiesen. Mit der Hochzeit vor Augen, schrieb er seinem Bruder, habe er zwei Drittel davon geschrieben.'
+    status: D
+  - kind: text
+    text:
+      en: The marriage failed almost at once. In early August he left for six weeks at his sister’s home at Kamenka, in Ukraine. In late September he came back to Moscow and their new flat. Within two weeks he was gone again.
+      tr: Evlilik neredeyse hemen çöktü. Ağustos başında altı haftalığına kız kardeşinin Ukrayna’daki Kamenka’daki evine gitti. Eylül sonunda Moskova’ya, yeni evlerine döndü. İki hafta geçmeden yine gitmişti.
+      de: Die Ehe scheiterte fast sofort. Anfang August reiste er für sechs Wochen zu seiner Schwester nach Kamjanka in der Ukraine. Ende September kehrte er nach Moskau in die neue gemeinsame Wohnung zurück. Keine zwei Wochen später war er wieder fort.
+    status: D
+  - kind: text
+    text:
+      en: On 6 October he left for St Petersburg. His family spoke of a nervous collapse; some historians think the illness was at least partly staged, to explain his flight. Either way, he never lived with Antonina again.
+      tr: 6 Ekim’de St. Petersburg’a gitti. Ailesi bir sinir krizinden söz etti; bazı tarihçiler ise bu hastalığın, kaçışını açıklamak için en azından kısmen sahnelendiğini düşünüyor. Her hâlükârda Antonina’yla bir daha hiç birlikte yaşamadı.
+      de: Am 6. Oktober reiste er nach Sankt Petersburg ab. Die Familie sprach von einem Nervenzusammenbruch; manche Fachleute halten die Krankheit für zumindest teilweise inszeniert, um die Flucht zu begründen. So oder so lebte er nie wieder mit Antonina zusammen.
+    status: P
+  - kind: text
+    text:
+      en: 'Years later his friend Nikolai Kashkin wrote that Tchaikovsky had told him something darker: that he had waded into the cold Moskva river at night, hoping to catch a fatal chill. No one else reports it, and historians disagree on whether to believe it.'
+      tr: 'Yıllar sonra dostu Nikolay Kaşkin, Çaykovski’nin ona daha karanlık bir şey anlattığını yazdı: Gece vakti soğuk Moskova Nehri’ne girmiş, ölümcül bir soğuk algınlığına yakalanmayı ummuş. Bunu başka kimse anlatmıyor; tarihçiler de inanıp inanmamak konusunda bölünmüş durumda.'
+      de: 'Jahre später schrieb sein Freund Nikolai Kaschkin, Tschaikowsky habe ihm etwas Dunkleres anvertraut: Er sei nachts in die kalte Moskwa gewatet, in der Hoffnung, sich tödlich zu erkälten. Niemand sonst berichtet davon, und die Forschung ist uneins, ob man es glauben soll.'
+    status: L
+  - kind: text
+    text:
+      en: 'His brother Anatoly took him abroad, to Clarens on Lake Geneva. There was never a divorce: Antonina refused, and the law made divorce very hard. She outlived him by 23 years.'
+      tr: 'Kardeşi Anatoli onu yurt dışına, Cenevre Gölü kıyısındaki Clarens’a götürdü. Hiç boşanmadılar: Antonina kabul etmedi, yasa da boşanmayı çok zorlaştırıyordu. Antonina ondan 23 yıl fazla yaşadı.'
+      de: 'Sein Bruder Anatoli brachte ihn ins Ausland, nach Clarens am Genfer See. Zu einer Scheidung kam es nie: Antonina lehnte ab, und das Gesetz machte eine Scheidung sehr schwer. Antonina überlebte ihn um 23 Jahre.'
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Kotek_iosif.jpg
+      credit: Tchaikovsky with Iosif Kotek, 1877 (Kotek was a witness at the wedding and later joined him in Clarens)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: listen
+    piece: tchaikovsky-violin-concerto
+    text:
+      en: Back in Clarens in spring 1878, he wrote his Violin Concerto in about a month.
+      tr: 1878 baharında yeniden Clarens’taydı; Keman Konçertosu’nu yaklaşık bir ayda yazdı.
+      de: Im Frühjahr 1878, wieder in Clarens, schrieb er sein Violinkonzert in etwa einem Monat.
+    status: D
+  - kind: sources
+    items:
+    - Tchaikovsky’s letters of 1877, in *The Life & Letters of Peter Ilich Tchaikovsky*, trans. Rosa Newmarch (1906)
+    - N. Kashkin, *Recollections of Tchaikovsky* (1896)
+    - Tchaikovsky Research
+- id: tchaikovsky-e
+  letter: E
+  free: false
+  year: 1878
+  title:
+    en: "“This is Fate”"
+    tr: "“Bu kaderdir”"
+    de: "„Das ist das Fatum“"
+  place:
+    en: Florence · 1 March 1878
+    tr: Floransa · 1 Mart 1878
+    de: Florenz · 1. März 1878
+  hook_image: tchaikovsky-E
+  cards:
+  - kind: hook
+    text:
+      en: Tchaikovsky tries to put into words what his new symphony means, for the friend it is dedicated to.
+      tr: Çaykovski yeni senfonisinin ne anlattığını, onu ithaf ettiği dostuna sözcüklerle açıklamaya çalışıyor.
+      de: Tschaikowsky versucht, der Freundin, der seine neue Sinfonie gewidmet ist, in Worten zu erklären, was die Sinfonie bedeutet.
+    status: D
+  - kind: text
+    text:
+      en: Nadezhda von Meck had asked whether the Fourth Symphony had a programme. It had been played for the first time in Moscow a week earlier, under Nikolai Rubinstein. Tchaikovsky, still abroad months after his failed marriage, answered at length.
+      tr: Nadejda von Meck, 4. Senfoni’nin bir programı olup olmadığını sormuştu. Senfoni bir hafta önce Moskova’da, Nikolay Rubinstein yönetiminde ilk kez çalınmıştı. Evliliğinin çöküşünden aylar sonra hâlâ yurt dışında olan Çaykovski uzun uzun cevap verdi.
+      de: Nadeschda von Meck hatte gefragt, ob die 4. Sinfonie ein Programm habe. Eine Woche zuvor war die Sinfonie in Moskau unter Nikolai Rubinstein uraufgeführt worden. Tschaikowsky, Monate nach dem Scheitern seiner Ehe noch immer im Ausland, antwortete ausführlich.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:%C4%8Cajkovskij_a_Sanremo_tra_il_dicembre_1877_e_febbraio_1878,_seduto_su_una_panchina_in_corso_Imperatrice_e_davanti_all%27allora_Hotel_Bellevue.png
+      credit: Tchaikovsky in San Remo, where he finished the symphony, winter 1877–78
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: The brass fanfare at the very start, he wrote, is “the germ, the leading idea of the whole work”. It breaks in again and again, in the first movement and in the finale. Then he gave it a name.
+      tr: Başlangıçtaki bakır üflemeli fanfar, diye yazdı, “bütün eserin tohumu, ana fikri”ydi. Fanfar birinci bölümde ve finalde tekrar tekrar araya girer. Sonra ona bir ad verdi.
+      de: Die Blechbläserfanfare ganz am Anfang sei, schrieb er, der Keim, der Leitgedanke des ganzen Werks. Die Fanfare bricht im ersten Satz und im Finale immer wieder herein. Dann gab er ihr einen Namen.
+    status: D
+  - kind: quote
+    text:
+      en: "“This is Fate, that inevitable force which checks our aspirations towards happiness ere they reach the goal …”"
+      tr: "“Bu kaderdir; mutluluğa doğru atılımımızın hedefine ulaşmasını engelleyen o uğursuz güç…”"
+      de: "„Das ist das Fatum, jene verhängnisvolle Macht, die verhindert, dass der Drang nach Glück sein Ziel erreicht …“"
+    original: "«Это фатум, это та роковая сила, которая мешает порыву к счастью дойти до цели…»"
+    attribution:
+      en: Tchaikovsky to Nadezhda von Meck, Florence, 1 March 1878 (translated by Rosa Newmarch, 1906)
+      tr: Çaykovski’den Nadejda von Meck’e, Floransa, 1 Mart 1878
+      de: Tschaikowsky an Nadeschda von Meck, Florenz, 1. März 1878 (aus dem Russischen übersetzt)
+    status: D
+  - kind: text
+    text:
+      en: All life, he went on, is “a continual alternation between grim truth and fleeting dreams of happiness”. The slow movement is an evening alone, a book slipping from the hand, old memories; the scherzo, stray images drifting by after a little wine.
+      tr: Bütün hayat, diye devam etti, “acı gerçekle gelip geçici mutluluk düşleri arasında bitmeyen bir gidip gelme”ydi. Yavaş bölüm yalnız geçen bir akşam, elden kayan bir kitap ve eski anılardı; scherzo ise biraz şaraptan sonra akıldan geçen dağınık görüntüler.
+      de: Das ganze Leben, fuhr er fort, sei ein ständiger Wechsel zwischen harter Wirklichkeit und flüchtigen Träumen vom Glück. Der langsame Satz sei ein einsamer Abend, ein Buch, das aus der Hand gleitet, alte Erinnerungen; das Scherzo flüchtige Bilder, wie nach ein wenig Wein.
+    status: D
+  - kind: text
+    text:
+      en: 'For the finale his advice was simple. If you find no joy in yourself, go out among the people and watch them celebrate. Fate breaks in once more, but the advice stands: “Be glad in others’ gladness.”'
+      tr: 'Final için öğüdü basitti: İçinizde sevinç bulamıyorsanız insanların arasına karışın ve onların eğlencesini izleyin. Kader bir kez daha araya girer, ama öğüt geçerliliğini korur: “Başkalarının sevinciyle sevinin.”'
+      de: 'Für das Finale gab er einen einfachen Rat: Wer in sich selbst keine Freude findet, soll unter die Leute gehen und ihnen beim Feiern zusehen. Das Schicksal bricht noch einmal herein, doch der Rat bleibt: sich an der Freude der anderen freuen.'
+    status: D
+  - kind: text
+    text:
+      en: 'Then he hedged. Instrumental music, he added, does not lend itself to detailed analysis. The printed score carries no programme at all, only a dedication without a name: “to my best friend”.'
+      tr: 'Sonra sözünü biraz geri aldı: Çalgı müziği ayrıntılı bir çözümlemeye pek gelmezdi. Basılı partisyonda hiçbir program yer almaz; yalnızca isim vermeyen bir ithaf vardır: “En iyi dostuma”.'
+      de: 'Dann schränkte er ein: Instrumentalmusik lasse sich nicht im Einzelnen erklären. Die gedruckte Partitur enthält kein Programm, nur eine Widmung ohne Namen: „Meinem besten Freund“.'
+    status: D
+  - kind: listen
+    piece: tchaikovsky-symphony-4
+    text:
+      en: Hear the fanfare he called Fate, and the festival that cannot quite drown it out.
+      tr: Kader adını verdiği fanfarı ve onu bastırmaya tam güç yetiremeyen şenliği dinleyin.
+      de: Hören Sie die Fanfare, die er Fatum nannte, und das Volksfest, das sie nicht ganz übertönt.
+  - kind: sources
+    items:
+    - Tchaikovsky to Nadezhda von Meck, Florence, 1 March 1878, in *The Life & Letters of Peter Ilich Tchaikovsky*, trans. Rosa Newmarch (1906)
+    - P. I. Tchaikovsky, *Correspondence with N. F. von Meck* (Moscow, 1934–36)
+- id: tchaikovsky-f
+  letter: F
+  free: false
+  year: 1891
+  title:
+    en: Opening night at Carnegie Hall
+    tr: Carnegie Hall’da açılış gecesi
+    de: Eröffnungsabend in der Carnegie Hall
+  place:
+    en: New York · 5 May 1891
+    tr: New York · 5 Mayıs 1891
+    de: New York · 5. Mai 1891
+  hook_image: tchaikovsky-F
+  cards:
+  - kind: hook
+    text:
+      en: A new concert hall opens on 57th Street. Its star guest has crossed the Atlantic to conduct.
+      tr: 57. Cadde’de yeni bir konser salonu açılıyor. Onur konuğu, orkestra yönetmek için Atlantik’i aşıp gelmiş.
+      de: An der 57th Street wird ein neuer Konzertsaal eröffnet. Sein Ehrengast hat den Atlantik überquert, um zu dirigieren.
+    status: D
+  - kind: text
+    text:
+      en: 'Tchaikovsky, about to turn 51, had been invited to conduct at the opening festival of Andrew Carnegie’s Music Hall. The crossing on the steamer *La Bretagne* was rough, and he hated it: “I curse this voyage,” he wrote in his diary.'
+      tr: 51 yaşına girmek üzere olan Çaykovski, Andrew Carnegie’nin Music Hall’unun açılış festivalinde orkestra yönetmeye davet edilmişti. *La Bretagne* vapuruyla yaptığı yolculuk fırtınalı geçti ve ondan nefret etti. Günlüğüne “Bu yolculuğa lanet olsun” diye yazdı.
+      de: Tschaikowsky, kurz vor seinem 51. Geburtstag, war eingeladen worden, beim Eröffnungsfestival von Andrew Carnegies Music Hall zu dirigieren. Die Überfahrt auf dem Dampfer *La Bretagne* war stürmisch, und er hasste sie; er verfluche diese Reise, notierte er im Tagebuch.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Music_festival_under_the_direction_of_Walter_Damrosch,_for_the_inauguration_of_%22Music_hall,%22_founded_by_Andrew_Carnegie,_May_5-9,_1891_(IA_musicfestivalund00carn).pdf
+      credit: Programme book of the inaugural festival, 5–9 May 1891 (Internet Archive, Boston Public Library copy)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: New York surprised him. He was wined and dined everywhere and pursued for autographs. “I am convinced that I am ten times more famous in America than in Europe,” he wrote to his nephew Vladimir Davydov.
+      tr: New York onu şaşırttı. Her yerde ağırlandı, imza isteyenler peşini bırakmadı. Yeğeni Vladimir Davıdov’a “Amerika’da Avrupa’dakinden on kat daha ünlü olduğuma eminim” diye yazdı.
+      de: New York überraschte ihn. Überall wurde er bewirtet und um Autogramme gebeten. Er sei überzeugt, schrieb er seinem Neffen Wladimir Dawydow, in Amerika zehnmal berühmter zu sein als in Europa.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Tchaikovsky_by_Reutlinger.jpg
+      credit: Tchaikovsky, cabinet card by Émile Reutlinger, Paris, 1888
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: On opening night Walter Damrosch conducted Beethoven, and Tchaikovsky his own festive march. “The March went splendidly. Great success,” he noted. Over five days he conducted five of his works in the new hall.
+      tr: Açılış gecesi Walter Damrosch Beethoven yönetti, Çaykovski de kendi tören marşını. Günlüğüne “Marş harika geçti. Büyük başarı” diye not düştü. Beş gün içinde yeni salonda kendi eserlerinden beşini yönetti.
+      de: Am Eröffnungsabend dirigierte Walter Damrosch Beethoven, Tschaikowsky seinen eigenen Festmarsch. Der Marsch sei glänzend gegangen, ein großer Erfolg, notierte er. In fünf Tagen dirigierte er im neuen Saal fünf seiner Werke.
+    status: D
+  - kind: text
+    text:
+      en: On 7 May, his 51st birthday, he conducted his Third Suite. Two days later the pianist Adele aus der Ohe played his First Piano Concerto. “My Concerto went magnificently,” he wrote, thanks to her brilliant playing.
+      tr: 7 Mayıs’ta, 51. doğum gününde, 3. Süit’ini yönetti. İki gün sonra piyanist Adele aus der Ohe 1. Piyano Konçertosu’nu çaldı. “Konçertom muhteşem geçti” diye yazdı; bunu onun parlak yorumuna borçluydu.
+      de: Am 7. Mai, seinem 51. Geburtstag, dirigierte er seine 3. Suite. Zwei Tage später spielte die Pianistin Adele aus der Ohe sein 1. Klavierkonzert. Das Konzert sei großartig gelaufen, schrieb er, dank ihrer glänzenden Interpretation.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Adele_aus_der_Ohe.jpg
+      credit: Adele aus der Ohe, lithograph (Muller Collection, NYPL)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: At dinner Andrew Carnegie took both his hands and declared that, though not crowned, he was “a genuine king of music”. Then came Niagara Falls, concerts in Baltimore and Philadelphia, and on 21 May the ship home.
+      tr: Bir akşam yemeğinde Andrew Carnegie iki elini birden tuttu ve taç giymemiş olsa da onun “gerçek bir müzik kralı” olduğunu söyledi. Ardından Niagara Şelalesi, Baltimore ve Philadelphia’daki konserler, 21 Mayıs’ta da eve dönüş vapuru geldi.
+      de: Beim Abendessen nahm Andrew Carnegie seine beiden Hände und erklärte, er sei, wenn auch ungekrönt, ein wahrer König der Musik. Dann folgten die Niagarafälle, Konzerte in Baltimore und Philadelphia und am 21. Mai das Schiff nach Hause.
+    status: D
+  - kind: text
+    text:
+      en: A few years later the Music Hall was renamed Carnegie Hall. Tchaikovsky never returned to America. He died in St Petersburg two and a half years after that opening night.
+      tr: Music Hall birkaç yıl sonra Carnegie Hall adını aldı. Çaykovski Amerika’ya bir daha hiç gitmedi. O açılış gecesinden iki buçuk yıl sonra St. Petersburg’da öldü.
+      de: Einige Jahre später erhielt die Music Hall den Namen Carnegie Hall. Tschaikowsky kam nie wieder nach Amerika. Zweieinhalb Jahre nach jenem Eröffnungsabend starb er in Sankt Petersburg.
+    status: D
+  - kind: listen
+    piece: tchaikovsky-piano-concerto-1
+    text:
+      en: Hear the concerto that went “magnificently” in New York on 9 May 1891.
+      tr: 9 Mayıs 1891’de New York’ta “muhteşem geçen” konçertoyu dinleyin.
+      de: Hören Sie das Konzert, das am 9. Mai 1891 in New York so großartig gelang.
+    status: D
+  - kind: sources
+    items:
+    - Tchaikovsky’s American diary and letters, April–May 1891, in *The Life & Letters of Peter Ilich Tchaikovsky*, trans. Rosa Newmarch (1906)
+    - festival programme, Music Hall, New York, 5–9 May 1891
+- id: tchaikovsky-g
+  letter: G
+  free: false
+  year: 1893
+  title:
+    en: The last symphony
+    tr: Son senfoni
+    de: Die letzte Sinfonie
+  place:
+    en: St Petersburg · 28 October 1893
+    tr: St. Petersburg · 28 Ekim 1893
+    de: Sankt Petersburg · 28. Oktober 1893
+  hook_image: tchaikovsky-G
+  cards:
+  - kind: hook
+    text:
+      en: Tchaikovsky conducts the first performance of his Sixth Symphony. Nine days later he is dead.
+      tr: Çaykovski 6. Senfoni’sinin ilk seslendirilişini yönetiyor. Dokuz gün sonra hayatta olmayacak.
+      de: Tschaikowsky dirigiert die Uraufführung seiner 6. Sinfonie. Neun Tage später ist er tot.
+    status: D
+  - kind: text
+    text:
+      en: He had written the symphony in 1893 and dedicated it to his nephew, Vladimir Davydov. To him he wrote that he regarded it as “quite the best – and especially the ‘most sincere’ – of all my works”.
+      tr: Senfoniyi 1893’te yazmış ve yeğeni Vladimir Davıdov’a ithaf etmişti. Ona, bu eseri “bütün eserlerimin en iyisi ve hele en ‘içten’i” saydığını yazdı.
+      de: Er hatte die Sinfonie 1893 geschrieben und seinem Neffen Wladimir Dawydow gewidmet. Ihm schrieb er, er halte sie für das beste und vor allem das „aufrichtigste“ all seiner Werke.
+    status: D
+  - kind: text
+    text:
+      en: The premiere, at a Russian Musical Society concert, met with respect rather than enthusiasm. Many listeners seem to have been puzzled by a symphony that ends not in triumph but slowly, fading into silence.
+      tr: Rus Müzik Derneği konserindeki ilk seslendirme coşkudan çok saygıyla karşılandı. Dinleyicilerin çoğu, zaferle değil, yavaş yavaş sessizliğe karışarak biten bir senfoni karşısında şaşırmış görünüyordu.
+      de: Die Uraufführung in einem Konzert der Russischen Musikgesellschaft wurde eher mit Respekt als mit Begeisterung aufgenommen. Viele im Publikum waren offenbar ratlos vor einer Sinfonie, die nicht im Triumph endet, sondern langsam verklingt.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Tchaikovsky_in_Cambridge_(1893).gif
+      credit: Tchaikovsky in Cambridge, 13 June 1893, in doctoral robes, photograph by Florence Darwin
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: quote
+    text:
+      en: "“As far as I am concerned, I am prouder of it than of any of my previous works.”"
+      tr: "“Bana gelince, onunla diğer bütün eserlerimden daha çok gurur duyuyorum.”"
+      de: "„Was mich selbst betrifft, so bin ich auf sie stolzer als auf irgendein anderes meiner Werke.“"
+    original: "«Что касается меня самого, то я ею горжусь более, чем каким-либо другим моим сочинением.»"
+    attribution:
+      en: Tchaikovsky to his publisher Pyotr Jurgenson, 30 October 1893 (translated by Rosa Newmarch, 1906)
+      tr: Çaykovski’den yayıncısı Pyotr Jurgenson’a, 30 Ekim 1893
+      de: Tschaikowsky an seinen Verleger Pjotr Jurgenson, 30. Oktober 1893 (18. Oktober nach julianischem Kalender; aus dem Russischen übersetzt)
+    status: D
+  - kind: text
+    text:
+      en: On 2 November, his brother Modest wrote, he drank a glass of unboiled water at lunch. The city was in the middle of a cholera epidemic. That evening doctors diagnosed cholera. He died at three in the morning on 6 November, aged 53.
+      tr: Kardeşi Modest’in yazdığına göre 2 Kasım’da öğle yemeğinde kaynatılmamış bir bardak su içti. Şehirde kolera salgını vardı. Aynı akşam doktorlar kolera teşhisi koydu. 6 Kasım sabahı saat üçte, 53 yaşında öldü.
+      de: Am 2. November, so schrieb sein Bruder Modest, trank er beim Mittagessen ein Glas unabgekochtes Wasser. In der Stadt herrschte eine Cholera-Epidemie. Am Abend stellten die Ärzte Cholera fest. Er starb am 6. November um drei Uhr morgens, 53 Jahre alt.
+    status: P
+  - kind: text
+    text:
+      en: Rumours began almost at once. In 1979 the musicologist Alexandra Orlova published a story, passed on at second and third hand, that a “court of honour” of his old schoolmates had ordered him to kill himself to avoid a scandal.
+      tr: 'Söylentiler hemen başladı. 1979’da müzikolog Aleksandra Orlova, ikinci ve üçüncü ağızdan aktarılmış bir hikâye yayımladı: Eski okul arkadaşlarından oluşan bir “onur mahkemesi”, bir skandalı önlemek için ondan canına kıymasını istemişti.'
+      de: 'Gerüchte kamen fast sofort auf. 1979 veröffentlichte die Musikwissenschaftlerin Alexandra Orlowa eine Geschichte aus zweiter und dritter Hand: Ein „Ehrengericht“ früherer Mitschüler habe ihm befohlen, sich das Leben zu nehmen, um einen Skandal zu verhindern.'
+    status: L
+  - kind: text
+    text:
+      en: 'Many specialists reject the story; Alexander Poznansky, for one, has taken its details apart. The doctors who treated him described cholera. The most careful verdict comes from the scholar Roland John Wiley: “We do not know how Tchaikovsky died.”'
+      tr: 'Pek çok uzman bu hikâyeyi reddediyor; örneğin Aleksandr Poznanski ayrıntılarını tek tek çürüttü. Onu tedavi eden doktorlar koleradan söz etti. En temkinli hüküm araştırmacı Roland John Wiley’den geliyor: “Çaykovski’nin nasıl öldüğünü bilmiyoruz.”'
+      de: 'Viele Fachleute lehnen die Geschichte ab; Alexander Poznansky etwa hat ihre Einzelheiten widerlegt. Die Ärzte, die ihn behandelten, beschrieben Cholera. Das vorsichtigste Urteil stammt von dem Musikwissenschaftler Roland John Wiley: Wir wissen nicht, wie Tschaikowsky starb.'
+    status: P
+  - kind: listen
+    piece: tchaikovsky-symphony-6
+    text:
+      en: Three weeks after the premiere it was played again, at a concert in his memory.
+      tr: İlk seslendirmeden üç hafta sonra, onun anısına verilen bir konserde yeniden çalındı.
+      de: Drei Wochen nach der Uraufführung erklang die Sinfonie erneut, in einem Gedenkkonzert für ihn.
+    status: D
+  - kind: sources
+    items:
+    - Tchaikovsky’s letters of 1893 and Modest Tchaikovsky’s account, in *The Life & Letters of Peter Ilich Tchaikovsky*, trans. Rosa Newmarch (1906)
+    - 'A. Poznansky, “Tchaikovsky’s Suicide: Myth and Reality” (1988)'
+    - R. J. Wiley, *Tchaikovsky* (2009)

@@ -1,0 +1,100 @@
+piece: vaughan-williams-lark-ascending
+questions:
+  - id: vaughan-williams-lark-ascending-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The Lark Ascending takes its title and idea from an 1881 poem about the skylark’s song. Who wrote the poem?"
+      tr: "Yükselen Tarlakuşu adını ve fikrini, tarlakuşunun şarkısı üzerine 1881’de yazılmış bir şiirden alır. Şiiri kim yazdı?"
+      de: "The Lark Ascending verdankt Titel und Idee einem Gedicht von 1881 über den Gesang der Feldlerche. Wer schrieb es?"
+    options:
+      - { en: "George Meredith", tr: "George Meredith", de: "George Meredith" }
+      - { en: "Percy Bysshe Shelley", tr: "Percy Bysshe Shelley", de: "Percy Bysshe Shelley" }
+      - { en: "William Wordsworth", tr: "William Wordsworth", de: "William Wordsworth" }
+      - { en: "Thomas Hardy", tr: "Thomas Hardy", de: "Thomas Hardy" }
+    answer: 0
+    fact:
+      en: "Vaughan Williams copied twelve lines of Meredith’s poem at the head of his score."
+      tr: "Vaughan Williams, Meredith’in şiirinden on iki dizeyi partisyonun başına yazdı."
+      de: "Zwölf Verse aus Merediths Gedicht stellte Vaughan Williams seiner Partitur voran."
+    links: [vaughan-williams-lark-ascending]
+    source: "app: content/en/pieces/vaughan-williams-lark-ascending.md (The big picture)"
+
+  - id: vaughan-williams-lark-ascending-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Vaughan Williams first wrote The Lark Ascending in 1914 for which combination?"
+      tr: "Vaughan Williams, Yükselen Tarlakuşu’nu 1914’te ilk olarak hangi çalgılar için yazdı?"
+      de: "Für welche Besetzung schrieb Vaughan Williams The Lark Ascending 1914 zuerst?"
+    options:
+      - { en: "Violin and piano", tr: "Keman ve piyano", de: "Violine und Klavier" }
+      - { en: "Flute and harp", tr: "Flüt ve arp", de: "Flöte und Harfe" }
+      - { en: "Voice and piano", tr: "Ses ve piyano", de: "Singstimme und Klavier" }
+      - { en: "String quartet", tr: "Yaylı dörtlü", de: "Streichquartett" }
+    answer: 0
+    fact:
+      en: "He called the piece “A Romance”, his word for quiet, contemplative music."
+      tr: "Esere “Bir Romans” alt başlığını verdi; sakin, dalgın müzikler için sevdiği bir sözcüktü bu."
+      de: "Er nannte das Werk eine „Romanze“, sein Wort für stille, nachdenkliche Musik."
+    links: [vaughan-williams-lark-ascending]
+    source: "app: content/en/pieces/vaughan-williams-lark-ascending.md (The big picture)"
+
+  - id: vaughan-williams-lark-ascending-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? The tunes of The Lark Ascending are English folk songs that Vaughan Williams collected."
+      tr: "Efsane mi, gerçek mi? Yükselen Tarlakuşu’nun ezgileri, Vaughan Williams’ın derlediği İngiliz halk şarkılarıdır."
+      de: "Mythos oder Wahrheit? Die Melodien von The Lark Ascending sind englische Volkslieder, die Vaughan Williams gesammelt hatte."
+    answer: myth
+    verdict:
+      en: "Myth. Nothing in it is borrowed from folk song, though its tunes sound as if they could be."
+      tr: "Efsane. İçinde halk şarkısından alınmış tek bir ezgi yoktur, ama ezgiler sanki halk şarkısıymış gibi duyulur."
+      de: "Mythos. Nichts darin ist dem Volkslied entlehnt, auch wenn die Melodien so klingen."
+    fact:
+      en: "The orchestra is small, and a triangle is its only percussion."
+      tr: "Orkestra küçüktür ve tek vurmalı çalgısı bir üçgendir."
+      de: "Das Orchester ist klein; ein Triangel ist sein einziges Schlaginstrument."
+    links: [vaughan-williams-lark-ascending]
+    source: "app: content/en/pieces/vaughan-williams-lark-ascending.md (The big picture); content/research/vaughan-williams-lark-ascending.md (facts table)"
+
+  - id: vaughan-williams-lark-ascending-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "War broke out soon after Vaughan Williams wrote The Lark Ascending. How did he serve, aged nearly 42?"
+      tr: "Vaughan Williams Yükselen Tarlakuşu’nu yazdıktan kısa süre sonra savaş çıktı. 42 yaşına girmek üzereyken nasıl görev yaptı?"
+      de: "Kurz nachdem Vaughan Williams The Lark Ascending geschrieben hatte, brach der Krieg aus. Wie diente der fast 42-Jährige?"
+    options:
+      - { en: "Stretcher-bearer, then gunner officer", tr: "Sedyeci, sonra topçu subayı", de: "Krankenträger, dann Artillerieoffizier" }
+      - { en: "Army bandmaster in London", tr: "Londra’da askerî bando şefi", de: "Militärkapellmeister in London" }
+      - { en: "Naval officer at sea", tr: "Denizde deniz subayı", de: "Marineoffizier auf See" }
+      - { en: "Codebreaker for the navy", tr: "Donanmada şifre çözücü", de: "Codeknacker der Marine" }
+    answer: 0
+    fact:
+      en: "The piece waited until after the war: the orchestral version was first heard in London in June 1921, conducted by Adrian Boult."
+      tr: "Eser savaşın bitmesini bekledi: Orkestra versiyonu ilk kez Haziran 1921’de Londra’da, Adrian Boult yönetiminde duyuldu."
+      de: "Das Werk musste bis nach dem Krieg warten: Die Orchesterfassung erklang erstmals im Juni 1921 in London unter Adrian Boult."
+    links: [vaughan-williams-lark-ascending]
+    source: "app: content/en/pieces/vaughan-williams-lark-ascending.md (The big picture)"
+
+  - id: vaughan-williams-lark-ascending-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "For which violinist did Vaughan Williams write The Lark Ascending? She also gave its first performance in 1920."
+      tr: "Vaughan Williams Yükselen Tarlakuşu’nu hangi kemancı için yazdı? İlk seslendirmeyi 1920’de o yaptı."
+      de: "Für welche Geigerin schrieb Vaughan Williams The Lark Ascending? Sie spielte 1920 auch die Uraufführung."
+    options:
+      - { en: "Marie Hall", tr: "Marie Hall", de: "Marie Hall" }
+      - { en: "Iona Brown", tr: "Iona Brown", de: "Iona Brown" }
+      - { en: "Jelly d’Arányi", tr: "Jelly d’Arányi", de: "Jelly d’Arányi" }
+      - { en: "Kyung Wha Chung", tr: "Kyung Wha Chung", de: "Kyung Wha Chung" }
+    answer: 0
+    fact:
+      en: "Reviewing the 1921 orchestral premiere, The Times heard in it “the clean countryside, not … the sophisticated concert-room”."
+      tr: "The Times, 1921’deki orkestralı ilk seslendirilişte şık konser salonunu değil “temiz kırları” duyduğunu yazdı."
+      de: "Die Times hörte bei der Orchester-Uraufführung 1921 darin die reine Landschaft, nicht den kultivierten Konzertsaal."
+    links: [vaughan-williams-lark-ascending]
+    source: "app: content/en/pieces/vaughan-williams-lark-ascending.md (The big picture; In this recording); content/research/vaughan-williams-lark-ascending.md (facts table)"

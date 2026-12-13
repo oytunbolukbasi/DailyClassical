@@ -1,0 +1,100 @@
+piece: beethoven-string-quartet-15
+questions:
+  - id: beethoven-string-quartet-15-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "At the heart of Beethoven’s Quartet No. 15 is a slow hymn of thanks. What was Beethoven giving thanks for?"
+      tr: "Beethoven’ın 15. Dörtlüsü’nün kalbinde yavaş bir şükran ilahisi var. Beethoven neye şükrediyordu?"
+      de: "Im Zentrum von Beethovens Quartett Nr. 15 steht ein langsamer Dankgesang. Wofür dankte Beethoven?"
+    options:
+      - { en: His recovery from an illness, tr: Bir hastalıktan iyileşmesine, de: Seine Genesung von einer Krankheit }
+      - { en: The end of a war, tr: Bir savaşın bitmesine, de: Das Ende eines Krieges }
+      - { en: A friend’s wedding, tr: Bir dostunun düğününe, de: Die Hochzeit eines Freundes }
+      - { en: A gift from a patron, tr: Bir haminin hediyesine, de: Ein Geschenk eines Gönners }
+    answer: 0
+    fact:
+      en: "Between the hymn’s slow sections comes brighter music that Beethoven marked “Neue Kraft fühlend”: “Feeling new strength”."
+      tr: "İlahinin yavaş kesitleri arasında, Beethoven’ın “Neue Kraft fühlend” (“Yeni güç duyarak”) diye işaretlediği daha aydınlık bir müzik gelir."
+      de: "Zwischen den langsamen Abschnitten des Hymnus erklingt hellere Musik, die Beethoven mit „Neue Kraft fühlend“ überschrieb."
+    links: [beethoven-string-quartet-15]
+    source: "app: content/en/pieces/beethoven-string-quartet-15.md (The big picture; III); content/research/beethoven-string-quartet-15.md"
+
+  - id: beethoven-string-quartet-15-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Beethoven wrote the hymn of thanks in an old church scale and named it in the heading. Which one?"
+      tr: "Beethoven şükran ilahisini eski bir kilise dizisinde yazdı ve adını başlığa koydu. Hangi dizi?"
+      de: "Beethoven schrieb den Dankgesang in einer alten Kirchentonart und nannte sie in der Überschrift. Welche?"
+    options:
+      - { en: The Lydian mode, tr: Lidya modu, de: Der lydische Modus }
+      - { en: The Dorian mode, tr: Dor modu, de: Der dorische Modus }
+      - { en: The Phrygian mode, tr: Frig modu, de: Der phrygische Modus }
+      - { en: The Mixolydian mode, tr: Miksolidya modu, de: Der mixolydische Modus }
+    answer: 0
+    fact:
+      en: "It sounds almost like F major, but one note, B, is a semitone higher, which gives it a floating, otherworldly colour."
+      tr: "Neredeyse Fa majör gibi duyulur, ama bir nota, Si, yarım ses daha tizdir; bu da ona havada asılı, dünya dışı bir renk verir."
+      de: "Er klingt fast wie F-Dur, doch ein Ton liegt einen Halbton höher, H statt B, und das gibt ihm einen schwebenden, entrückten Klang."
+    links: [beethoven-string-quartet-15]
+    source: "app: content/en/pieces/beethoven-string-quartet-15.md (The big picture; III, Main ideas); content/research/beethoven-string-quartet-15.md"
+
+  - id: beethoven-string-quartet-15-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The passionate main tune of the quartet’s finale was first sketched for another work. Which one?"
+      tr: "Dörtlünün finalindeki tutkulu ana ezgi önce başka bir eser için tasarlanmıştı. Hangisi?"
+      de: "Das leidenschaftliche Hauptthema des Finales war zuerst für ein anderes Werk skizziert. Für welches?"
+    options:
+      - { en: The Ninth Symphony’s finale, tr: Dokuzuncu Senfoni’nin finali, de: Das Finale der 9. Sinfonie }
+      - { en: The Missa solemnis, tr: Missa solemnis, de: Die Missa solemnis }
+      - { en: The Violin Concerto, tr: Keman Konçertosu, de: Das Violinkonzert }
+      - { en: The opera Fidelio, tr: Fidelio operası, de: Die Oper Fidelio }
+    answer: 0
+    fact:
+      en: "Beethoven moved the tune to the quartet once he decided to end the Ninth with voices; at its close the finale turns to A major."
+      tr: "Dokuzuncu’yu seslerle bitirmeye karar verince ezgiyi dörtlüye aldı; final sonunda La majöre döner."
+      de: "Beethoven nahm das Thema ins Quartett, als er beschloss, die Neunte mit Singstimmen zu beenden; am Schluss wendet sich das Finale nach A-Dur."
+    links: [beethoven-string-quartet-15, beethoven-symphony-9]
+    source: "app: content/en/pieces/beethoven-string-quartet-15.md (V); content/research/beethoven-string-quartet-15.md"
+
+  - id: beethoven-string-quartet-15-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Quartet No. 15 is one of three quartets a Russian music lover asked Beethoven to write. Who was he?"
+      tr: "15. Dörtlü, Rus bir müzikseverin Beethoven’dan istediği üç dörtlüden biri. Bu kişi kimdi?"
+      de: "Das Quartett Nr. 15 ist eines von drei Quartetten, um die ein russischer Musikliebhaber Beethoven bat. Wer war es?"
+    options:
+      - { en: Prince Nikolai Galitzin, tr: Prens Nikolay Galitzin, de: Fürst Nikolai Golizyn }
+      - { en: Count Razumovsky, tr: Kont Razumovsky, de: Graf Rasumowsky }
+      - { en: Prince Lichnowsky, tr: Prens Lichnowsky, de: Fürst Lichnowsky }
+      - { en: Prince Esterházy, tr: Prens Esterházy, de: Fürst Esterházy }
+    answer: 0
+    fact:
+      en: "It is numbered 15 although it was written before Nos. 13 and 14, because it appeared in print only after Beethoven’s death."
+      tr: "13 ve 14 numaralı dörtlülerden önce yazıldığı hâlde 15 numarayı taşır, çünkü ancak Beethoven’ın ölümünden sonra basıldı."
+      de: "Es trägt die Nummer 15, obwohl es vor Nr. 13 und 14 entstand, denn es erschien erst nach Beethovens Tod im Druck."
+    links: [beethoven-string-quartet-15]
+    source: "app: content/en/pieces/beethoven-string-quartet-15.md (The big picture); content/research/beethoven-string-quartet-15.md"
+
+  - id: beethoven-string-quartet-15-q5
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Beethoven’s String Quartet No. 15 was first played only after his death."
+      tr: "Efsane mi, gerçek mi? Beethoven’ın 15. Yaylı Dörtlüsü ilk kez ancak ölümünden sonra çalındı."
+      de: "Mythos oder Wahrheit? Beethovens Streichquartett Nr. 15 wurde erst nach seinem Tod zum ersten Mal gespielt."
+    answer: myth
+    verdict:
+      en: "Myth. It was played twice in private in September 1825, in a Vienna inn with Beethoven present."
+      tr: "Efsane. Eylül 1825’te Viyana’da bir handa, Beethoven’ın da bulunduğu iki özel seslendirmede çalındı."
+      de: "Mythos. Es erklang im September 1825 zweimal privat in einem Wiener Gasthaus, im Beisein Beethovens."
+    fact:
+      en: "The poet T. S. Eliot wrote to a friend that he had the A minor quartet on the gramophone and found it inexhaustible."
+      tr: "Şair T. S. Eliot bir arkadaşına, La minör dörtlüyü gramofonda dinlediğini ve onu tüketilemez bulduğunu yazmıştı."
+      de: "Der Dichter T. S. Eliot schrieb einem Freund, er habe das a-Moll-Quartett auf dem Grammophon und finde es unerschöpflich."
+    links: [beethoven-string-quartet-15]
+    source: "app: content/en/pieces/beethoven-string-quartet-15.md (The big picture; Threads); content/research/beethoven-string-quartet-15.md"

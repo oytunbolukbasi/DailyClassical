@@ -1,0 +1,336 @@
+# Generated from content/drafts/seruven/elgar.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: elgar
+moments:
+- id: elgar-a
+  letter: A
+  free: true
+  year: 1898
+  title:
+    en: A tune at the piano
+    tr: Piyanoda bir ezgi
+    de: Eine Melodie am Klavier
+  place:
+    en: Malvern · 21 October 1898
+    tr: Malvern · 21 Ekim 1898
+    de: Malvern · 21. Oktober 1898
+  hook_image: elgar-A
+  cards:
+  - kind: hook
+    text:
+      en: After a long day of violin lessons, Edward Elgar, 41, sits down at the piano and plays without thinking. His wife looks up.
+      tr: Uzun bir keman dersi gününün ardından 41 yaşındaki Edward Elgar piyanonun başına oturuyor ve aklına geleni çalıyor. Karısı başını kaldırıyor.
+      de: Nach einem langen Tag mit Geigenstunden setzt sich Edward Elgar, 41, ans Klavier und spielt einfach drauflos. Seine Frau blickt auf.
+    status: P
+  - kind: text
+    text:
+      en: Elgar was a piano tuner’s son who had taught himself almost everything. At forty-one he still lived by teaching the violin in Malvern. His choral works had done modestly well at festivals in the Midlands, but he was far from famous.
+      tr: Elgar, neredeyse her şeyi kendi kendine öğrenmiş bir piyano akortçusunun oğluydu. Kırk bir yaşında hâlâ Malvern’de keman dersi vererek geçiniyordu. Koro eserleri Midlands’deki festivallerde ölçülü bir başarı görmüştü, ama ünlü olmaktan çok uzaktı.
+      de: Elgar war der Sohn eines Klavierstimmers und hatte sich fast alles selbst beigebracht. Mit 41 lebte er noch immer vom Geigenunterricht in Malvern. Seine Chorwerke hatten bei Festivals in den Midlands mäßigen Erfolg gehabt, doch berühmt war er noch lange nicht.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Edward_Elgar,_ca._1903,_by_Charles_Frederick_Grindrod.jpg
+      credit: Grindrod’s photograph, c. 1903
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Alice liked the melody and asked him to play it again, as Elgar later told the story. He began to play with it, imitating how this or that friend might play it, and asked her each time whom it reminded her of.
+      tr: Elgar’ın sonradan anlattığına göre Alice ezgiyi beğendi ve yeniden çalmasını istedi. Elgar ezgiyle oynamaya başladı; onu şu ya da bu dostunun çalacağı gibi çaldı ve her seferinde Alice’e bunun kimi hatırlattığını sordu.
+      de: Alice gefiel die Melodie, und sie bat ihn, sie noch einmal zu spielen, so erzählte es Elgar später. Er begann damit zu spielen, ahmte nach, wie dieser oder jener Freund sie spielen würde, und fragte sie jedes Mal, an wen sie das erinnere.
+    status: P
+  - kind: text
+    text:
+      en: Three days later he wrote to August Jaeger, his friend at the publisher Novello. He had sketched a set of variations, he said, each labelled with a friend’s nickname, as if that friend had written it. Jaeger was “Nimrod”.
+      tr: Üç gün sonra Novello yayınevindeki dostu August Jaeger’e yazdı. Bir dizi varyasyonun taslağını çıkardığını, her birine bir dostunun lakabını verdiğini ve onu sanki o dostu yazmış gibi yazdığını anlattı. Jaeger, “Nimrod”du.
+      de: Drei Tage später schrieb er seinem Freund August Jaeger beim Verlag Novello. Er habe eine Reihe von Variationen skizziert, jede mit dem Spitznamen eines Freundes versehen, als hätte dieser sie selbst geschrieben. Jaeger war „Nimrod“.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:A-J-Jaeger.jpg
+      credit: August Jaeger, photograph credited to E. T. Holding, published 1 February 1910
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: In the end there were fourteen. The first is Alice. Another gently mimics a young friend’s stammer. One more, Elgar said, began with a cathedral organist’s bulldog, Dan, tumbling down a steep bank into the River Wye and paddling out.
+      tr: Sonunda on dört varyasyon oldu. İlki Alice’ti. Bir başkası genç bir dostun kekemeliğine şefkatle öykünüyor. Elgar’ın dediğine göre bir diğeri de bir katedral orgcusunun buldoğu Dan’in dik bir yamaçtan Wye Nehri’ne yuvarlanıp yüzerek kıyıya çıkmasıyla başlıyordu.
+      de: Am Ende waren es vierzehn. Die erste Variation ist Alice. Eine andere ahmt liebevoll das Stottern einer jungen Freundin nach. Eine weitere begann, so Elgar, mit Dan, der Bulldogge eines Domorganisten, die eine steile Böschung hinab in den Wye fiel und ans Ufer paddelte.
+    status: D
+  - kind: text
+    text:
+      en: "“Nimrod” starts very quietly and slowly builds. Elgar said it recalled a long talk with Jaeger about Beethoven’s slow movements. A friend later wrote that Jaeger had once found him ready to give up composing, and urged him on."
+      tr: "“Nimrod” çok sessiz başlıyor ve yavaş yavaş yükseliyor. Elgar, bu varyasyonun Jaeger’le Beethoven’ın ağır bölümleri üzerine yaptığı uzun bir konuşmayı hatırlattığını söylemişti. Bir dostu sonradan, Jaeger’in bir keresinde onu besteciliği bırakmanın eşiğinde bulduğunu ve yüreklendirdiğini yazdı."
+      de: "„Nimrod“ beginnt ganz leise und steigert sich langsam. Elgar sagte, die Variation erinnere an ein langes Gespräch mit Jaeger über Beethovens langsame Sätze. Eine Freundin schrieb später, Jaeger habe ihn einmal kurz davor gefunden, das Komponieren aufzugeben, und ihm Mut gemacht."
+    status: P
+  - kind: text
+    text:
+      en: Hans Richter conducted the premiere at St James’s Hall in London on 19 June 1899, and Elgar was called to the platform twice. The work made him the leading British composer of his generation. He never gave away its riddle.
+      tr: Prömiyeri 19 Haziran 1899’da Londra’daki St James’s Hall’da Hans Richter yönetti; Elgar iki kez sahneye çağrıldı. Bu eser onu kuşağının önde gelen İngiliz bestecisi yaptı. Elgar bilmecenin cevabını hiç açıklamadı.
+      de: Hans Richter dirigierte die Uraufführung am 19. Juni 1899 in der St James’s Hall in London, und Elgar wurde zweimal aufs Podium gerufen. Das Werk machte ihn zum führenden britischen Komponisten seiner Generation. Sein Rätsel verriet er nie.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:St_James%27s_Hall.jpg
+      credit: St James’s Hall, Piccadilly, 1858
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: quote
+    text:
+      en: "“The Enigma I will not explain – its ‘dark saying’ must be left unguessed.”"
+      tr: "“Bilmeceyi açıklamayacağım; onun ‘karanlık sözü’ tahmin edilmeden kalmalı.”"
+      de: "„Das Rätsel werde ich nicht erklären – sein ‚dunkles Wort‘ muss ungeraten bleiben.“"
+    original: "“The Enigma I will not explain – its ‘dark saying’ must be left unguessed.”"
+    attribution:
+      en: Edward Elgar, programme note for the first performance, 1899
+      tr: Edward Elgar, ilk seslendirmenin program notu, 1899
+      de: Edward Elgar, Programmtext zur Uraufführung, 1899
+    status: D
+  - kind: listen
+    piece: elgar-serenade-for-strings
+    text:
+      en: Six years before the Variations, Elgar gave Alice a serenade for strings for their wedding anniversary. It was the first of his works he said he liked.
+      tr: Varyasyonlardan altı yıl önce Elgar, evlilik yıl dönümlerinde Alice’e yaylı çalgılar için bir serenat armağan etmişti. Beğendiğini söylediği ilk eseri buydu.
+      de: Sechs Jahre vor den Variationen hatte Elgar Alice zum Hochzeitstag eine Serenade für Streicher geschenkt. Es war das erste seiner Werke, das ihm nach eigenen Worten gefiel.
+    status: D
+  - kind: sources
+    items:
+    - Elgar to A. J. Jaeger, 24 October 1898 (British Library)
+    - C. A. Barry, programme note, 19 June 1899
+    - Elgar, *My Friends Pictured Within* (Novello, 1946)
+    - 'Dora M. Powell, *Edward Elgar: Memories of a Variation* (1937)'
+- id: elgar-d
+  letter: D
+  free: false
+  year: 1900
+  title:
+    en: "“This is the best of me”"
+    tr: "“Benim en iyi yanım bu”"
+    de: "„Das ist das Beste von mir“"
+  place:
+    en: Birmingham Town Hall · 3 October 1900
+    tr: Birmingham Town Hall · 3 Ekim 1900
+    de: Birmingham Town Hall · 3. Oktober 1900
+  hook_image: elgar-D
+  cards:
+  - kind: hook
+    text:
+      en: At the city’s festival, Hans Richter conducts Elgar’s new choral work. The choir is lost, and the composer, 43, can hear it.
+      tr: Şehrin festivalinde Hans Richter, Elgar’ın yeni koro eserini yönetiyor. Koro yolunu kaybetmiş durumda ve 43 yaşındaki besteci bunu duyuyor.
+      de: Beim Musikfest der Stadt dirigiert Hans Richter Elgars neues Chorwerk. Der Chor ist überfordert, und der Komponist, 43, hört es.
+    status: D
+  - kind: text
+    text:
+      en: The work was *The Dream of Gerontius*, a poem by Cardinal John Henry Newman that follows a dying man’s soul beyond death. Elgar had known it for years. A copy he received as a wedding present carried notes copied from General Gordon’s own.
+      tr: Eser, Kardinal John Henry Newman’ın, ölmek üzere olan bir adamın ruhunu ölümün ötesine kadar izleyen şiiri *Gerontius’un Rüyası*’ydı. Elgar şiiri yıllardır tanıyordu. Düğün hediyesi olarak aldığı bir nüshada, General Gordon’un notlarından elle yapılmış kopyalar vardı.
+      de: Es war *The Dream of Gerontius*, ein Gedicht von Kardinal John Henry Newman, das die Seele eines Sterbenden über den Tod hinaus begleitet. Elgar kannte es seit Jahren. Ein Exemplar, das er zur Hochzeit geschenkt bekam, enthielt Abschriften von Notizen General Gordons.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:John_Henry_Newman_by_Sir_John_Everett_Millais,_1st_Bt.jpg
+      credit: John Everett Millais, John Henry Newman, 1881, National Portrait Gallery, London (NPG 5295)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Birmingham had asked him for a major work in 1898, but he began only in autumn 1899. Then he wrote fast, writing almost daily to Jaeger at Novello. At the end of the manuscript he copied a passage by John Ruskin.
+      tr: Birmingham ondan 1898’de büyük bir eser istemişti, ama Elgar ancak 1899 sonbaharında işe koyulabildi. Sonra hızla yazdı; Novello’daki Jaeger’le neredeyse her gün mektuplaştı. El yazmasının sonuna John Ruskin’den bir bölüm kopyaladı.
+      de: Birmingham hatte ihn 1898 um ein großes Werk gebeten, doch er begann erst im Herbst 1899. Dann schrieb er schnell und wechselte fast täglich Briefe mit Jaeger bei Novello. Ans Ende des Manuskripts schrieb er eine Passage von John Ruskin ab.
+    status: D
+  - kind: quote
+    text:
+      en: "“This is the best of me; … this, if anything of mine, is worth your memory.”"
+      tr: "“Bu, benim en iyi yanım; … bana ait bir şey hatırlanmaya değerse, o budur.”"
+      de: "„Dies ist das Beste von mir; … dies, wenn überhaupt etwas von mir, ist Ihrer Erinnerung wert.“"
+    original: "“This is the best of me; … this, if anything of mine, is worth your memory.”"
+    attribution:
+      en: John Ruskin, *Sesame and Lilies* (1865), copied by Elgar at the end of his score, 1900
+      tr: John Ruskin, *Sesame and Lilies* (1865); Elgar’ın 1900’de partisyonunun sonuna kopyaladığı satırlar
+      de: John Ruskin, *Sesame and Lilies* (1865), von Elgar 1900 ans Ende seiner Partitur geschrieben
+    status: D
+  - kind: text
+    text:
+      en: Then things went wrong. In June the festival’s chorus master, Charles Swinnerton Heap, died suddenly. His replacement, William Stockley, was seventy and had already retired, and the music was beyond him. The amateur choir struggled with a score unlike anything it knew.
+      tr: Sonra işler ters gitti. Haziranda festivalin koro şefi Charles Swinnerton Heap ansızın öldü. Yerine geçen William Stockley yetmiş yaşındaydı, çoktan emekliye ayrılmıştı ve bu müzik onu aşıyordu. Amatör koro, tanıdığı hiçbir şeye benzemeyen bir partisyonla boğuştu.
+      de: Dann ging einiges schief. Im Juni starb plötzlich der Chordirektor des Festivals, Charles Swinnerton Heap. Sein Nachfolger William Stockley war siebzig, längst im Ruhestand und der Musik nicht gewachsen. Der Laienchor mühte sich mit einer Partitur, die nichts glich, was er kannte.
+    status: D
+  - kind: text
+    text:
+      en: Richter received the full score only on the eve of the first orchestral rehearsal. On the night the choir faltered, and two of the three soloists were in poor voice. Elgar told Jaeger he had shut his heart to religious feeling for ever.
+      tr: Richter tam partisyonu ancak ilk orkestra provasından bir gün önce eline alabildi. O gece koro bocaladı, üç solistten ikisinin de sesi iyi değildi. Elgar, Jaeger’e yazdığı mektupta yüreğini dinsel duygulara sonsuza dek kapattığını söyledi.
+      de: Richter erhielt die Partitur erst am Vorabend der ersten Orchesterprobe. Bei der Aufführung geriet der Chor ins Wanken, und zwei der drei Solostimmen waren indisponiert. Elgar schrieb an Jaeger, er habe sein Herz für immer gegen jedes religiöse Gefühl verschlossen.
+    status: D
+  - kind: text
+    text:
+      en: 'Some critics heard past the performance. So did a visitor from Düsseldorf, its music director Julius Buths. He translated the text into German and conducted it there on 19 December 1901. Elgar was present: it bore out his idea of the work completely, he wrote.'
+      tr: 'Bazı eleştirmenler kötü seslendirmenin ötesini görebildi. Düsseldorf’tan gelen bir konuk da öyle: şehrin müzik direktörü Julius Buths. Buths metni Almancaya çevirdi ve eseri 19 Aralık 1901’de orada yönetti. Elgar da oradaydı; eserin tam da tasarladığı gibi çıktığını yazdı.'
+      de: 'Manche Kritiker hörten über die Aufführung hinweg, ebenso ein Gast aus Düsseldorf: der dortige Musikdirektor Julius Buths. Er übersetzte den Text ins Deutsche und dirigierte das Werk dort am 19. Dezember 1901. Elgar war dabei und schrieb, die Aufführung habe seine Vorstellung vom Werk ganz bestätigt.'
+    status: D
+  - kind: text
+    text:
+      en: In May 1902 Buths gave it again, at the Lower Rhine Music Festival. Elgar was called to the stage, by one account, twenty times. At the banquet afterwards Richard Strauss raised his glass to the first English progressive musician, Master Elgar.
+      tr: Mayıs 1902’de Buths eseri Aşağı Ren Müzik Festivali’nde yeniden seslendirdi. Bir anlatıma göre Elgar yirmi kez sahneye çağrıldı. Ardından verilen ziyafette Richard Strauss kadehini ilk ilerici İngiliz müzisyene, Meister Elgar’a kaldırdı.
+      de: Im Mai 1902 führte Buths das Werk beim Niederrheinischen Musikfest erneut auf. Elgar wurde, so ein Bericht, zwanzigmal auf die Bühne gerufen. Beim anschließenden Bankett erhob Richard Strauss sein Glas auf den ersten englischen Fortschrittsmusiker, Meister Elgar.
+    status: P
+  - kind: listen
+    piece: elgar-cello-concerto
+    text:
+      en: 'Nineteen years later, after a war that changed his world, Elgar wrote his last major work. Hear the Cello Concerto: quiet, autumnal and private.'
+      tr: 'On dokuz yıl sonra, dünyasını değiştiren bir savaşın ardından Elgar son büyük eserini yazdı. Viyolonsel Konçertosu’nu dinleyin: sessiz, sonbahar renginde ve içe dönük.'
+      de: 'Neunzehn Jahre später, nach einem Krieg, der seine Welt verändert hatte, schrieb Elgar sein letztes großes Werk. Hören Sie das Cellokonzert: leise, herbstlich und ganz privat.'
+    status: D
+  - kind: sources
+    items:
+    - 'Jerrold Northrop Moore, *Edward Elgar: A Creative Life* (1984)'
+    - W. H. Reed, *Elgar* (1946)
+    - "*The Musical Times*, 1 November 1900"
+    - John Ruskin, *Sesame and Lilies* (1865)
+- id: elgar-b
+  letter: B
+  free: false
+  year: 1901
+  title:
+    en: "“Land of Hope and Glory”"
+    tr: "“Land of Hope and Glory”"
+    de: "„Land of Hope and Glory“"
+  place:
+    en: London · Queen’s Hall · October 1901
+    tr: Londra · Queen’s Hall · Ekim 1901
+    de: London · Queen’s Hall · Oktober 1901
+  hook_image: elgar-B
+  cards:
+  - kind: hook
+    text:
+      en: Henry Wood conducts a new march by Elgar at a Promenade concert. When it ends, the audience will not let the concert go on.
+      tr: Henry Wood bir Promenade konserinde Elgar’ın yeni bir marşını yönetiyor. Marş bittiğinde dinleyiciler konserin devam etmesine izin vermiyor.
+      de: Henry Wood dirigiert bei einem Promenadenkonzert einen neuen Marsch von Elgar. Als er verklingt, lässt das Publikum das Konzert nicht weitergehen.
+    status: P
+  - kind: text
+    text:
+      en: 'The title came from Shakespeare’s *Othello*: “Pride, pomp, and circumstance of glorious war!” Elgar planned a set of marches. In May 1901 he told a young friend he had a tune that would “knock ’em flat”.'
+      tr: 'Başlık Shakespeare’in *Othello*’sundan geliyordu: “Şanlı savaşın gururu, görkemi, debdebesi!” Elgar bir dizi marş tasarlıyordu. Mayıs 1901’de genç bir dostuna, herkesi yerinden oynatacak bir ezgisi olduğunu söyledi.'
+      de: Der Titel stammt aus Shakespeares *Othello*, aus einer Zeile über Stolz, Pomp und Gepränge des glorreichen Krieges. Elgar plante eine Reihe von Märschen. Im Mai 1901 erzählte er einer jungen Freundin, er habe eine Melodie, die alle umhauen werde.
+    status: P
+  - kind: text
+    text:
+      en: The first march was heard in Liverpool on 19 October 1901. Days later Henry Wood conducted it in London. The audience jumped up and shouted, Wood recalled. He played it again, and then a third time, just to restore order.
+      tr: İlk marş 19 Ekim 1901’de Liverpool’da çalındı. Birkaç gün sonra Henry Wood onu Londra’da yönetti. Wood’un anlattığına göre dinleyiciler ayağa fırlayıp bağırdı. Wood marşı yeniden çaldı, sonra salonu yatıştırmak için bir kez daha.
+      de: Der erste Marsch erklang am 19. Oktober 1901 in Liverpool. Wenige Tage später dirigierte ihn Henry Wood in London. Das Publikum sprang auf und schrie, erinnerte sich Wood. Er spielte den Marsch noch einmal und dann ein drittes Mal, nur um wieder Ruhe herzustellen.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Henry_Wood_(1869%E2%80%931944)_b.1908.jpg
+      credit: Henry Wood, photograph, before 1908
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: It was, Wood wrote, the only time in the history of the Proms that an orchestral piece got a double encore. At the heart of the march lies a broad, slow tune in its middle section, the trio.
+      tr: 'Wood’a göre bu, Promenade konserlerinin tarihinde bir orkestra eserinin iki kez bis edildiği tek seferdi. Marşın kalbinde, orta bölümündeki geniş ve ağır bir ezgi yatıyor: trio.'
+      de: Es sei das einzige Mal in der Geschichte der Proms gewesen, schrieb Wood, dass ein Orchesterstück zweimal wiederholt werden musste. Im Herzen des Marsches liegt eine breite, langsame Melodie im Mittelteil, dem Trio.
+    status: P
+  - kind: text
+    text:
+      en: 'Elgar later said King Edward VII told him the tune would make a great song; the Elgar Society doubts the story. The contralto Clara Butt certainly wanted it. A. C. Benson wrote the words: “Land of Hope and Glory”.'
+      tr: 'Elgar sonradan, Kral VII. Edward’ın ona bu ezginin harika bir şarkı olacağını söylediğini anlattı; Elgar Society bu hikâyeden kuşkulu. Kontralto Clara Butt’ın ezgiyi istediği ise kesin. Sözleri A. C. Benson yazdı: “Land of Hope and Glory” (Umut ve Şan Ülkesi).'
+      de: 'Elgar erzählte später, König Eduard VII. habe ihm gesagt, die Melodie gäbe ein großartiges Lied ab; die Elgar Society bezweifelt das. Die Altistin Clara Butt jedenfalls wollte sie singen. A. C. Benson schrieb den Text: „Land of Hope and Glory“.'
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Clara-butt-crop.jpg
+      credit: Clara Butt, photograph, Bain News Service (Library of Congress), undated
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Benson’s words became the finale of Elgar’s *Coronation Ode*, written for a royal gala at Covent Garden in June 1902. Two days before his coronation the King needed an emergency operation. The gala was cancelled, and the Ode was first heard in Sheffield that October.
+      tr: Benson’ın sözleri, Elgar’ın Haziran 1902’de Covent Garden’da yapılacak bir kraliyet galası için yazdığı *Coronation Ode*’un finali oldu. Taç giyme töreninden iki gün önce Kral acil bir ameliyat geçirdi. Gala iptal edildi; eser ilk kez o ekim Sheffield’da seslendirildi.
+      de: Bensons Text wurde zum Finale von Elgars *Coronation Ode*, geschrieben für eine königliche Galavorstellung in Covent Garden im Juni 1902. Zwei Tage vor der Krönung musste der König notoperiert werden. Die Gala fiel aus, und die Ode erklang erstmals im Oktober in Sheffield.
+    status: D
+  - kind: text
+    text:
+      en: As a song, made popular by Clara Butt, the tune outgrew its composer. In 1904 Elgar was knighted. During the First World War “Land of Hope and Glory” was sung everywhere, and Elgar wished, in vain, for new and less nationalistic words.
+      tr: Clara Butt’ın sevdirdiği şarkı, bestecisini aştı. 1904’te Elgar şövalye unvanı aldı. Birinci Dünya Savaşı sırasında “Land of Hope and Glory” her yerde söylendi; Elgar ise boşuna yeni ve daha az milliyetçi sözler diledi.
+      de: Als Lied, bekannt geworden durch Clara Butt, wuchs die Melodie ihrem Komponisten über den Kopf. 1904 wurde Elgar zum Ritter geschlagen. Im Ersten Weltkrieg sang man „Land of Hope and Glory“ überall, und Elgar wünschte sich vergeblich neue, weniger nationalistische Worte.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Land_of_Hope_and_Glory_by_Elgar_song_cover_1902.jpg
+      credit: Cover of the song “Land of Hope and Glory”, Boosey & Co., 1902
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: listen
+    piece: elgar-symphony-2
+    text:
+      en: When Edward VII died in 1910, Elgar dedicated his Second Symphony to the King’s memory. Its slow movement moves like a funeral march.
+      tr: VII. Edward 1910’da öldüğünde Elgar, 2. Senfoni’sini Kral’ın anısına adadı. Ağır bölümü bir cenaze marşı gibi ilerliyor.
+      de: Als Eduard VII. 1910 starb, widmete Elgar seine 2. Sinfonie dem Andenken des Königs. Ihr langsamer Satz schreitet wie ein Trauermarsch.
+    status: D
+  - kind: sources
+    items:
+    - Henry J. Wood, *My Life of Music* (1938)
+    - 'Dora M. Powell, *Edward Elgar: Memories of a Variation* (1937)'
+    - Elgar Society, notes on the *Pomp and Circumstance* Marches (2021)
+- id: elgar-c
+  letter: C
+  free: false
+  year: 1931
+  title:
+    en: The old man and the gramophone
+    tr: Yaşlı adam ve gramofon
+    de: Der alte Mann und das Grammophon
+  place:
+    en: London · Abbey Road · 12 November 1931
+    tr: Londra · Abbey Road · 12 Kasım 1931
+    de: London · Abbey Road · 12. November 1931
+  hook_image: elgar-C
+  cards:
+  - kind: hook
+    text:
+      en: A new recording studio opens. Sir Edward Elgar, 74, steps onto the podium, and a newsreel camera is running.
+      tr: Yeni bir kayıt stüdyosu açılıyor. 74 yaşındaki Sir Edward Elgar şef kürsüsüne çıkıyor; bir haber filmi kamerası çalışıyor.
+      de: Ein neues Aufnahmestudio wird eröffnet. Sir Edward Elgar, 74, tritt ans Pult, und eine Wochenschau-Kamera läuft.
+    status: D
+  - kind: text
+    text:
+      en: Elgar had made records for His Master’s Voice since 1914. When electrical microphones arrived in 1925, he was the first composer to make full use of them, recording most of his major orchestral works with his own baton.
+      tr: Elgar 1914’ten beri His Master’s Voice için plak dolduruyordu. 1925’te elektrikli mikrofonlar gelince bunlardan tam olarak yararlanan ilk besteci o oldu ve büyük orkestra eserlerinin çoğunu kendi yönetiminde kaydetti.
+      de: Seit 1914 nahm Elgar Schallplatten für His Master’s Voice auf. Als 1925 elektrische Mikrofone aufkamen, nutzte er sie als erster Komponist voll aus und spielte die meisten seiner großen Orchesterwerke unter eigener Leitung ein.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Edward_Elgar,_posing_for_the_camera_(1931).jpg
+      credit: Herbert Lambert, Elgar seated, 1931
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: On the opening day the camera caught him conducting the first *Pomp and Circumstance* march, the tune of “Land of Hope and Glory”. Before the first beat he asked the London Symphony Orchestra to play it as if they had never heard it before.
+      tr: Açılış günü kamera onu ilk *Pomp and Circumstance* marşını, “Land of Hope and Glory”nin ezgisini yönetirken görüntüledi. Elgar başlamadan önce Londra Senfoni Orkestrası’ndan, marşı daha önce hiç duymamışlar gibi çalmalarını istedi.
+      de: Am Eröffnungstag filmte die Kamera ihn mit dem ersten *Pomp and Circumstance*-Marsch, der Melodie von „Land of Hope and Glory“. Vor dem ersten Schlag bat er das London Symphony Orchestra, ihn so zu spielen, als hätten sie ihn nie zuvor gehört.
+    status: D
+  - kind: text
+    text:
+      en: 'In July 1932 HMV found a soloist for his Violin Concerto: Yehudi Menuhin, aged sixteen. Fritz Kreisler, who had premiered it, had proved elusive. The producer, Fred Gaisberg, wanted a young player who would follow the composer’s lead.'
+      tr: 'Temmuz 1932’de HMV, Elgar’ın Keman Konçertosu için bir solist buldu: 16 yaşındaki Yehudi Menuhin. Konçertonun ilk seslendiricisi Fritz Kreisler’e bir türlü ulaşılamamıştı. Yapımcı Fred Gaisberg, bestecinin yönlendirmesine açık genç bir kemancı istiyordu.'
+      de: 'Im Juli 1932 fand HMV für sein Violinkonzert einen Solisten: den 16-jährigen Yehudi Menuhin. Fritz Kreisler, der das Werk uraufgeführt hatte, war nicht zu gewinnen gewesen. Der Produzent Fred Gaisberg wollte einen jungen Geiger, der sich vom Komponisten führen ließ.'
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Yehudi_Menuhin_(15_ans)_dans_sa_villa_de_Ville_d%27Avray_avec_ses_deux_soeurs_-_Hephzibach_(11ans)_et_Yaltah_(10_ans)_-_btv1b9036145x.jpg
+      credit: Yehudi Menuhin (15) with his sisters Hephzibah and Yaltah at Ville-d’Avray, 1932, Agence Mondial Photo-Presse (BnF)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Before the sessions they met at a London hotel, with a pianist. As Menuhin told it, Elgar listened to the first few pages, decided that it would do, and went off to the races. The recording took two days.
+      tr: Kayıtlardan önce Londra’da bir otelde, bir piyanistle buluştular. Menuhin’in anlattığına göre Elgar ilk birkaç sayfayı dinledi, bu kadarının yeteceğine karar verdi ve at yarışlarına gitti. Kayıt iki gün sürdü.
+      de: Vor den Aufnahmen trafen sie sich mit einem Pianisten in einem Londoner Hotel. Wie Menuhin erzählte, hörte sich Elgar die ersten Seiten an, befand, das genüge, und fuhr zum Pferderennen. Die Aufnahme dauerte zwei Tage.
+    status: P
+  - kind: text
+    text:
+      en: The old composer and the young violinist became friends. In 1933 Elgar flew to Paris to conduct the concerto for Menuhin again; while in France he visited Frederick Delius. That October an operation found a cancer that could not be cured.
+      tr: Yaşlı besteciyle genç kemancı dost oldular. 1933’te Elgar, konçertoyu Menuhin’le yeniden yönetmek için uçakla Paris’e gitti; Fransa’dayken Frederick Delius’u da ziyaret etti. O ekim geçirdiği bir ameliyatta tedavisi olmayan bir kanser bulundu.
+      de: Der alte Komponist und der junge Geiger wurden Freunde. 1933 flog Elgar nach Paris, um das Konzert noch einmal mit Menuhin zu dirigieren; in Frankreich besuchte er auch Frederick Delius. Im Oktober stellte man bei einer Operation eine unheilbare Krebserkrankung fest.
+    status: D
+  - kind: text
+    text:
+      en: In January 1934, too ill to leave his bed, he supervised one last session. HMV ran a telephone line from his bedside to the studio, where the orchestra recorded two pieces from his cantata *Caractacus*. He died on 23 February, aged 76.
+      tr: Ocak 1934’te, yatağından çıkamayacak kadar hastayken, son bir kaydı yönetti. HMV yatağının başından stüdyoya bir telefon hattı çekti; orkestra orada *Caractacus* kantatından iki parça kaydetti. Elgar 23 Şubat’ta, 76 yaşında öldü.
+      de: Im Januar 1934, zu krank, um das Bett zu verlassen, überwachte er eine letzte Aufnahme. HMV legte eine Telefonleitung von seinem Krankenbett ins Studio, wo das Orchester zwei Stücke aus seiner Kantate *Caractacus* einspielte. Er starb am 23. Februar, 76 Jahre alt.
+    status: P
+  - kind: listen
+    piece: elgar-violin-concerto
+    text:
+      en: The 1932 recording has never left the catalogue. Hear the concerto the sixteen-year-old learned from the man who wrote it.
+      tr: 1932 kaydı o günden beri hiç katalogdan düşmedi. On altı yaşındaki kemancının, onu yazan adamdan öğrendiği konçertoyu dinleyin.
+      de: Die Aufnahme von 1932 ist seither nie aus dem Katalog verschwunden. Hören Sie das Konzert, das der 16-Jährige von seinem Komponisten selbst lernte.
+    status: D
+  - kind: sources
+    items:
+    - Pathé newsreel, Abbey Road, November 1931
+    - Yehudi Menuhin, interview in *Gramophone*, April 1976, and *Unfinished Journey* (1977)
+    - Fred Gaisberg, *Music on Record* (1946)

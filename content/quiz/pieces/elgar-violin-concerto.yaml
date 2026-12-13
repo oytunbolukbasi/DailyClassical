@@ -1,0 +1,100 @@
+piece: elgar-violin-concerto
+questions:
+  - id: elgar-violin-concerto-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In 1907 a famous violinist, who had called Elgar the greatest living composer, asked him for a concerto. Who was he?"
+      tr: "1907’de, Elgar’ı yaşayan en büyük besteci ilan etmiş ünlü bir kemancı ondan bir konçerto istedi. Kimdi?"
+      de: "1907 bat ein berühmter Geiger, der Elgar den größten lebenden Komponisten genannt hatte, ihn um ein Konzert. Wer war es?"
+    options:
+      - { en: Eugène Ysaÿe, tr: Eugène Ysaÿe, de: Eugène Ysaÿe }
+      - { en: Jan Kubelík, tr: Jan Kubelík, de: Jan Kubelík }
+      - { en: Fritz Kreisler, tr: Fritz Kreisler, de: Fritz Kreisler }
+      - { en: Jacques Thibaud, tr: Jacques Thibaud, de: Jacques Thibaud }
+    answer: 2
+    fact:
+      en: "Kreisler gave the premiere in London on 10 November 1910, with Elgar conducting; W. H. Reed remembered it as a complete triumph."
+      tr: "İlk seslendirmeyi Kreisler 10 Kasım 1910’da Londra’da, Elgar’ın yönetiminde yaptı; W. H. Reed o akşamı tam bir zafer olarak hatırlar."
+      de: "Kreisler spielte die Uraufführung am 10. November 1910 in London unter Elgars Leitung; W. H. Reed erinnerte sich an einen vollkommenen Triumph."
+    links: [elgar-violin-concerto]
+    source: "app: content/en/pieces/elgar-violin-concerto.md (The big picture); content/research/elgar-violin-concerto.md §4"
+
+  - id: elgar-violin-concerto-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The score carries a riddle: “Herein is enshrined the soul of .....”. In which language did Elgar write it?"
+      tr: "Partisyonda bir bilmece var: “Burada ..... ruhu saklıdır.” Elgar bunu hangi dilde yazdı?"
+      de: "In der Partitur steht ein Rätsel: „Hier ist die Seele von ..... eingeschlossen.“ In welcher Sprache schrieb Elgar es?"
+    options:
+      - { en: Spanish, tr: İspanyolca, de: Spanisch }
+      - { en: Latin, tr: Latince, de: Latein }
+      - { en: Italian, tr: İtalyanca, de: Italienisch }
+      - { en: French, tr: Fransızca, de: Französisch }
+    answer: 0
+    fact:
+      en: "The words come from the novel *Gil Blas*: “Aquí está encerrada el alma de .....”."
+      tr: "Sözler *Gil Blas* romanından alınmadır: “Aquí está encerrada el alma de .....”."
+      de: "Die Worte stammen aus dem Roman *Gil Blas*: „Aquí está encerrada el alma de .....“."
+    links: [elgar-violin-concerto]
+    source: "app: content/en/pieces/elgar-violin-concerto.md (hook; The big picture); content/research/elgar-violin-concerto.md §4"
+
+  - id: elgar-violin-concerto-q3
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Elgar revealed that the five dots in the concerto’s riddle hide the name of Alice Stuart-Wortley."
+      tr: "Efsane mi, gerçek mi? Elgar, konçertonun bilmecesindeki beş noktanın Alice Stuart-Wortley’nin adını gizlediğini açıkladı."
+      de: "Mythos oder Wahrheit? Elgar verriet, dass sich hinter den fünf Punkten im Rätsel des Konzerts Alice Stuart-Wortley verbirgt."
+    answer: myth
+    verdict:
+      en: "Myth. Elgar never said whose soul it was; she is only the favourite answer, and there is no proof."
+      tr: "Efsane. Elgar bunun kimin ruhu olduğunu hiç söylemedi; Alice yalnızca en sevilen yanıt, kanıtı yok."
+      de: "Mythos. Elgar hat nie gesagt, wessen Seele gemeint ist; sie ist nur die beliebteste Antwort, ein Beweis fehlt."
+    fact:
+      en: "Elgar called her “Windflower” and gave that name to several of the concerto’s themes; she was a daughter of the painter John Everett Millais."
+      tr: "Elgar ona “Rüzgârçiçeği” derdi ve konçertonun birkaç temasına bu adı verdi; Alice, ressam John Everett Millais’nin kızıydı."
+      de: "Elgar nannte sie „Windflower“ (Windröschen) und gab diesen Namen mehreren Themen des Konzerts; sie war eine Tochter des Malers John Everett Millais."
+    links: [elgar-violin-concerto]
+    source: "app: content/en/pieces/elgar-violin-concerto.md (The big picture; Threads); content/research/elgar-violin-concerto.md §3, §4"
+
+  - id: elgar-violin-concerto-q4
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Near the end of the finale the violin has a long cadenza, the concerto’s most famous moment. What is unusual about it?"
+      tr: "Finalin sonlarına doğru kemanın uzun bir kadansı var, konçertonun en ünlü anı. Bu kadansın alışılmadık yanı ne?"
+      de: "Gegen Ende des Finales hat die Violine eine lange Kadenz, den berühmtesten Moment des Konzerts. Was ist daran ungewöhnlich?"
+    options:
+      - { en: Elgar left it to be improvised, tr: Elgar onu doğaçlamaya bıraktı, de: Elgar überließ sie der Improvisation }
+      - { en: The orchestra softly accompanies it, tr: Orkestra ona usulca eşlik ediyor, de: Das Orchester begleitet sie leise }
+      - { en: A second violin joins the soloist, tr: Solist kemana ikinci bir keman katılıyor, de: Eine zweite Violine spielt mit }
+      - { en: It comes at the very start, tr: Konçertonun en başında yer alıyor, de: Sie steht ganz am Anfang }
+    answer: 1
+    fact:
+      en: "The string players strum across the strings with their fingers, a soft thrumming that Elgar marks *pizzicato tremolando*."
+      tr: "Yaylı çalgıcılar telleri parmaklarıyla tıngırdatır; Elgar bu yumuşak sesi *pizzicato tremolando* diye işaretler."
+      de: "Die Streicher fahren mit den Fingern über die Saiten, ein leises Schwirren, das Elgar mit *pizzicato tremolando* bezeichnet."
+    links: [elgar-violin-concerto]
+    source: "app: content/en/pieces/elgar-violin-concerto.md (The big picture; III. Summary, Things to notice); content/research/elgar-violin-concerto.md §4"
+
+  - id: elgar-violin-concerto-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In 1932 Elgar himself conducted a recording of his Violin Concerto with a young soloist. Who played?"
+      tr: "Elgar 1932’de Keman Konçertosu’nun bir kaydını genç bir solistle bizzat yönetti. Solist kimdi?"
+      de: "1932 dirigierte Elgar selbst eine Aufnahme seines Violinkonzerts mit einem jungen Solisten. Wer spielte?"
+    options:
+      - { en: Jascha Heifetz, tr: Jascha Heifetz, de: Jascha Heifetz }
+      - { en: Isaac Stern, tr: Isaac Stern, de: Isaac Stern }
+      - { en: Mischa Elman, tr: Mischa Elman, de: Mischa Elman }
+      - { en: Yehudi Menuhin, tr: Yehudi Menuhin, de: Yehudi Menuhin }
+    answer: 3
+    fact:
+      en: "Elgar once said he would like the broad *nobilmente* theme of the slow movement inscribed on his tomb."
+      tr: "Elgar bir keresinde ağır bölümdeki geniş *nobilmente* temasının mezarına yazılmasını istediğini söylemişti."
+      de: "Elgar sagte einmal, er wünsche sich das breite *nobilmente*-Thema des langsamen Satzes als Inschrift auf seinem Grab."
+    links: [elgar-violin-concerto]
+    source: "app: content/en/pieces/elgar-violin-concerto.md (I. In this recording; II. Main ideas); content/research/elgar-violin-concerto.md §4"

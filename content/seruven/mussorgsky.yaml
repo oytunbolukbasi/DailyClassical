@@ -1,0 +1,152 @@
+# Generated from content/drafts/seruven/mussorgsky.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: mussorgsky
+moments:
+- id: mussorgsky-b
+  letter: B
+  free: false
+  year: 1873
+  title:
+    en: Pictures for a friend
+    tr: Bir dost için tablolar
+    de: Bilder für einen Freund
+  place:
+    en: St Petersburg · June 1874
+    tr: St. Petersburg · Haziran 1874
+    de: Sankt Petersburg · Juni 1874
+  hook_image: mussorgsky-B
+  cards:
+  - kind: hook
+    text:
+      en: 'In three weeks Mussorgsky writes a piano suite: a walk through an exhibition of his dead friend’s pictures. He is thirty-five.'
+      tr: 'Musorgski üç haftada bir piyano süiti yazıyor: Ölen dostunun resimlerinden oluşan bir sergide bir gezinti. Otuz beş yaşında.'
+      de: 'In drei Wochen schreibt Mussorgski eine Klaviersuite: einen Gang durch eine Ausstellung mit den Bildern seines verstorbenen Freundes. Er ist fünfunddreißig.'
+    status: D
+  - kind: text
+    text:
+      en: Viktor Hartmann, an architect and painter, was a close friend of Modest Mussorgsky. In the summer of 1873 he died suddenly of an aneurysm, aged thirty-nine. The loss threw Mussorgsky into deep despair.
+      tr: Mimar ve ressam Viktor Hartmann, Modest Musorgski’nin yakın dostuydu. 1873 yazında, otuz dokuz yaşında, bir anevrizma yüzünden ansızın öldü. Bu kayıp Musorgski’yi derin bir umutsuzluğa sürükledi.
+      de: Viktor Hartmann, Architekt und Maler, war ein enger Freund von Modest Mussorgski. Im Sommer 1873 starb er plötzlich an einem Aneurysma, mit neununddreißig Jahren. Der Verlust stürzte Mussorgski in tiefe Verzweiflung.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Viktor_Hartmann.jpg
+      credit: Portrait of Viktor Hartmann
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'Early in 1874 the critic Vladimir Stasov helped to put on a memorial exhibition at the Academy of Arts in St Petersburg: some four hundred of Hartmann’s drawings, watercolours and designs. Mussorgsky lent two pictures Hartmann had given him, and went to see it.'
+      tr: '1874’ün başında eleştirmen Vladimir Stasov, St. Petersburg’daki Sanat Akademisi’nde bir anma sergisinin açılmasına yardım etti: Hartmann’ın dört yüz kadar çizimi, suluboyası ve tasarımı. Musorgski, Hartmann’ın ona armağan ettiği iki resmi sergiye ödünç verdi ve sergiyi gezdi.'
+      de: 'Anfang 1874 half der Kritiker Wladimir Stassow, an der Akademie der Künste in Sankt Petersburg eine Gedenkausstellung auszurichten: rund vierhundert Zeichnungen, Aquarelle und Entwürfe Hartmanns. Mussorgski lieh zwei Bilder aus, die Hartmann ihm geschenkt hatte, und sah sich die Ausstellung an.'
+    status: D
+  - kind: text
+    text:
+      en: 'In June he sat down to write, and the music came faster than he could get it onto paper. He told Stasov that his own face could be seen in the interludes: the Promenade, music for walking from one picture to the next.'
+      tr: 'Haziranda yazmaya oturdu; müzik, kâğıda geçirebileceğinden hızlı geliyordu. Stasov’a, ara bölümlerde kendi yüzünün görülebildiğini yazdı: Bir resimden ötekine yürümenin müziği olan “Promenad”da.'
+      de: 'Im Juni setzte er sich an die Arbeit, und die Musik kam schneller, als er sie zu Papier bringen konnte. Stassow schrieb er, in den Zwischenspielen sei sein eigenes Gesicht zu sehen: in der Promenade, der Musik für den Gang von Bild zu Bild.'
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Mussorgsky_letter_to_Stasov_June_1974.jpg
+      credit: Mussorgsky’s letter to Stasov about the work, June 1874
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: quote
+    text:
+      en: "“Hartmann is boiling, as Boris boiled.”"
+      tr: "“Hartmann kaynıyor, tıpkı Boris’in kaynadığı gibi.”"
+      de: "„Hartmann brodelt, wie Boris brodelte.“"
+    original: "«Гартман кипит, как кипел „Борис“»"
+    attribution:
+      en: Mussorgsky to Vladimir Stasov, June 1874
+      tr: Musorgski’den Vladimir Stasov’a, Haziran 1874
+      de: Mussorgski an Wladimir Stassow, Juni 1874 (übersetzt)
+    status: D
+  - kind: text
+    text:
+      en: "*Boris* was his opera *Boris Godunov*, which had at last reached the stage that February. The suite was finished on 22 June, in about three weeks. He dedicated it to Stasov, thanking him for the exhibition."
+      tr: Sözünü ettiği *Boris*, o şubat nihayet sahneye çıkan operası *Boris Godunov*’du. Süit üç hafta kadar içinde, 22 Haziran’da bitti. Musorgski eseri, sergi için teşekkür ederek Stasov’a ithaf etti.
+      de: Mit *Boris* meinte er seine Oper *Boris Godunow*, die im Februar endlich auf die Bühne gekommen war. Am 22. Juni, nach etwa drei Wochen, war die Suite fertig. Er widmete sie Stassow, mit Dank für die Ausstellung.
+    status: D
+  - kind: text
+    text:
+      en: The suite was not played in public in his lifetime, and it was printed only in 1886, five years after his death, in an edition by Rimsky-Korsakov. Most of Hartmann’s pictures are now lost; only a handful can be matched to the music.
+      tr: Süit onun sağlığında hiç konserde çalınmadı; ancak 1886’da, ölümünden beş yıl sonra, Rimski-Korsakov’un hazırladığı bir baskıyla yayımlandı. Hartmann’ın resimlerinin çoğu bugün kayıp; müzikle eşleştirilebilen yalnızca bir avuç resim var.
+      de: Zu seinen Lebzeiten wurde die Suite nie öffentlich gespielt; gedruckt wurde sie erst 1886, fünf Jahre nach seinem Tod, in einer Ausgabe Rimski-Korsakows. Die meisten Bilder Hartmanns sind heute verschollen; nur wenige lassen sich der Musik zuordnen.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Viktor_Hartmann_-_Catacombs.jpg
+      credit: Viktor Hartmann, Catacombs (the picture behind “Catacombae”)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: listen
+    piece: mussorgsky-night-on-bald-mountain
+    text:
+      en: Among the Pictures is the witch Baba Yaga’s hut on hen’s legs. For a whole night of witches, go to *Night on Bald Mountain*.
+      tr: Tablolar arasında cadı Baba Yaga’nın tavuk ayakları üstündeki kulübesi de var. Bütün bir cadılar gecesi için *Kel Dağda Bir Gece*’ye buyurun.
+      de: Unter den Bildern ist auch die Hütte der Hexe Baba Jaga auf Hühnerfüßen. Eine ganze Hexennacht bietet *Eine Nacht auf dem kahlen Berge*.
+    status: D
+  - kind: sources
+    items:
+    - Modest Mussorgsky, letters to Vladimir Stasov, June 1874
+    - Alexandra Orlova, *Musorgsky’s Days and Works* (1983)
+    - Alfred Frankenstein, “Victor Hartmann and Modeste Musorgsky”, *The Musical Quarterly* (1939)
+- id: mussorgsky-a
+  letter: A
+  free: true
+  year: 1881
+  title:
+    en: Four days with Repin
+    tr: Repin’le dört gün
+    de: Vier Tage mit Repin
+  place:
+    en: St Petersburg · March 1881
+    tr: Sankt Petersburg · Mart 1881
+    de: Sankt Petersburg · März 1881
+  hook_image: mussorgsky-A
+  cards:
+  - kind: hook
+    text:
+      en: In a military hospital, a painter sets up at a small table by a patient’s bed. The patient, a composer, has less than a fortnight to live.
+      tr: Bir askeri hastanede bir ressam, bir hastanın yatağının yanındaki küçük bir masaya yerleşiyor. Hasta bir besteci ve iki haftadan az ömrü kaldı.
+      de: In einem Militärkrankenhaus richtet sich ein Maler an einem kleinen Tisch neben dem Bett eines Patienten ein. Der Patient ist Komponist; ihm bleiben keine zwei Wochen mehr.
+    status: D
+  - kind: text
+    text:
+      en: By 1881 heavy drinking had badly damaged Modest Mussorgsky’s health. Early in February he could still improvise a funeral knell at the piano, at an evening in memory of Dostoevsky. Days later, after an attack of delirium tremens, he was taken to hospital.
+      tr: 1881’e gelindiğinde ağır içki, Modest Musorgski’nin sağlığını ciddi biçimde bozmuştu. Şubat başında, Dostoyevski’nin anısına düzenlenen bir gecede piyanoda doğaçlama bir cenaze çanı çalabiliyordu hâlâ. Birkaç gün sonra, bir delirium tremens krizinin ardından hastaneye kaldırıldı.
+      de: 1881 hatte schwerer Alkoholkonsum Modest Mussorgskis Gesundheit bereits stark zerrüttet. Anfang Februar improvisierte er bei einem Gedenkabend für Dostojewski noch ein Totengeläut am Klavier. Wenige Tage später kam er nach einem Anfall von Delirium tremens ins Krankenhaus.
+    status: D
+  - kind: text
+    text:
+      en: 'The Nikolaevsky Military Hospital had no place for a civilian. His doctor, Lev Bertenson, found a way: Mussorgsky was entered on the books as a hired orderly. He was given a room of his own and, for a short while, seemed to rally.'
+      tr: 'Nikolayevski Askeri Hastanesi’nde bir sivile yer yoktu. Doktoru Lev Bertenson bir yolunu buldu: Musorgski, kayıtlara ücretli bir hastabakıcı olarak geçirildi. Kendine ait bir oda verildi ve kısa bir süre toparlanır gibi oldu.'
+      de: 'Im Nikolai-Militärkrankenhaus war für einen Zivilisten kein Platz. Sein Arzt Lev Bertenson fand einen Ausweg: Mussorgski wurde als angestellter Sanitätsgehilfe in die Bücher eingetragen. Er bekam ein eigenes Zimmer und schien sich für kurze Zeit zu erholen.'
+    status: P
+  - kind: text
+    text:
+      en: The critic Vladimir Stasov asked Ilya Repin to paint him. Repin came on 2 March, the day after Tsar Alexander II was killed by a bomb. With no easel in the ward, he worked at a small table for four days.
+      tr: Eleştirmen Vladimir Stasov, İlya Repin’den onun portresini yapmasını istedi. Repin 2 Mart’ta geldi; Çar II. Aleksandr bir gün önce bir bombayla öldürülmüştü. Koğuşta şövale olmadığı için dört gün boyunca küçük bir masada çalıştı.
+      de: Der Kritiker Wladimir Stassow bat Ilja Repin, ihn zu malen. Repin kam am 2. März, einen Tag nachdem Zar Alexander II. einem Bombenanschlag zum Opfer gefallen war. Da es im Krankenzimmer keine Staffelei gab, arbeitete er vier Tage lang an einem kleinen Tisch.
+    status: D
+  - kind: text
+    text:
+      en: Mussorgsky sat in a hospital dressing gown over an embroidered Russian shirt, his hair uncombed, his eyes turned away from the painter. On 16 March, a week after his forty-second birthday, he died in the hospital.
+      tr: Musorgski, işlemeli bir Rus gömleğinin üstüne giydiği hastane sabahlığıyla oturdu; saçları dağınıktı, gözleri ressamdan uzağa bakıyordu. 16 Mart’ta, 42. doğum gününden bir hafta sonra, hastanede öldü.
+      de: Mussorgski saß in einem Krankenhausmantel über einem bestickten russischen Hemd, das Haar ungekämmt, den Blick vom Maler abgewandt. Am 16. März, eine Woche nach seinem 42. Geburtstag, starb er im Krankenhaus.
+    status: D
+  - kind: text
+    text:
+      en: 'The portrait was shown that spring at the Wanderers’ exhibition in St Petersburg. Pavel Tretyakov bought it unseen for 400 roubles. Repin did not keep the money: most accounts say he gave it towards a monument to his friend.'
+      tr: Portre o bahar Sankt Petersburg’daki Gezginler sergisinde gösterildi. Pavel Tretyakov onu görmeden 400 rubleye satın aldı. Repin parayı kendine saklamadı; anlatımların çoğuna göre dostu için dikilecek bir anıta bağışladı.
+      de: Im selben Frühjahr war das Bildnis in der Ausstellung der Peredwischniki in Sankt Petersburg zu sehen. Pawel Tretjakow kaufte es ungesehen für 400 Rubel. Repin behielt das Geld nicht; die meisten Berichte sagen, er habe es für ein Denkmal seines Freundes gegeben.
+    status: P
+  - kind: listen
+    piece: mussorgsky-night-on-bald-mountain
+    text:
+      en: Five years after his death, Rimsky-Korsakov turned one of Mussorgsky’s unplayed scores into the orchestral piece the world now knows.
+      tr: Ölümünden beş yıl sonra Rimski-Korsakov, Musorgski’nin hiç çalınmamış bir partisyonunu bugün herkesin bildiği orkestra eserine dönüştürdü.
+      de: Fünf Jahre nach seinem Tod machte Rimski-Korsakow aus einer nie gespielten Partitur Mussorgskis das Orchesterwerk, das heute alle Welt kennt.
+    status: D
+  - kind: sources
+    items:
+    - Alexandra Orlova (ed.), *Musorgsky Remembered* (1991)
+    - 'David Brown, *Mussorgsky: His Life and Works* (2002)'
+    - Henryk Swolkień, *Musorgski* (1970)
+    - State Tretyakov Gallery

@@ -1,0 +1,101 @@
+piece: mozart-clarinet-quintet
+questions:
+  - id: mozart-clarinet-quintet-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In a letter of April 1790 Mozart called his Clarinet Quintet after the friend he wrote it for. What did he call it?"
+      tr: "Mozart Nisan 1790 tarihli bir mektubunda Klarnet Beşlisi’ni onu yazdığı dostunun adıyla andı. Ne dedi?"
+      de: "In einem Brief vom April 1790 benannte Mozart sein Klarinettenquintett nach dem Freund, für den er es schrieb. Wie?"
+    options:
+      - { en: Stadler’s quintet, tr: Stadler’in beşlisi, de: Stadlers Quintett }
+      - { en: Haydn’s quintet, tr: Haydn’ın beşlisi, de: Haydns Quintett }
+      - { en: Leutgeb’s quintet, tr: Leutgeb’in beşlisi, de: Leutgebs Quintett }
+      - { en: Constanze’s quintet, tr: Constanze’nin beşlisi, de: Constanzes Quintett }
+    answer: 0
+    fact:
+      en: "Anton Stadler was the clarinettist for whom Mozart later also wrote his Clarinet Concerto."
+      tr: "Anton Stadler, Mozart’ın daha sonra Klarnet Konçertosu’nu da yazacağı klarnetçiydi."
+      de: "Anton Stadler war der Klarinettist, für den Mozart später auch sein Klarinettenkonzert schrieb."
+    links: [mozart-clarinet-quintet, mozart-clarinet-concerto]
+    source: "app: content/en/pieces/mozart-clarinet-quintet.md (The big picture)"
+
+  - id: mozart-clarinet-quintet-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Which instruments play alongside the clarinet in Mozart’s Clarinet Quintet?"
+      tr: "Mozart’ın Klarnet Beşlisi’nde klarnetin yanında hangi çalgılar çalar?"
+      de: "Welche Instrumente spielen in Mozarts Klarinettenquintett neben der Klarinette?"
+    options:
+      - { en: "Two violins, viola and cello", tr: "İki keman, viyola ve viyolonsel", de: "Zwei Violinen, Bratsche und Cello" }
+      - { en: "Piano, violin, viola and cello", tr: "Piyano, keman, viyola ve viyolonsel", de: "Klavier, Violine, Bratsche und Cello" }
+      - { en: "Flute, oboe, horn and bassoon", tr: "Flüt, obua, korno ve fagot", de: "Flöte, Oboe, Horn und Fagott" }
+      - { en: "Four violins", tr: "Dört keman", de: "Vier Violinen" }
+    answer: 0
+    fact:
+      en: "It is not a concerto: the strings often have the tune, and the five players share the music."
+      tr: "Bu bir konçerto değil: ezgi çoğu zaman yaylılarda ve müzik beş çalgıcı arasında paylaşılıyor."
+      de: "Ein Konzert ist es nicht: Oft liegt die Melodie bei den Streichern, und die fünf teilen sich die Musik."
+    links: [mozart-clarinet-quintet]
+    source: "app: content/en/pieces/mozart-clarinet-quintet.md (The big picture; Threads)"
+
+  - id: mozart-clarinet-quintet-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The quintet’s minuet has two trios. What is special about the first one?"
+      tr: "Beşlinin menuetinde iki trio var. Birincisinin özelliği ne?"
+      de: "Das Menuett des Quintetts hat zwei Trios. Was ist am ersten besonders?"
+    options:
+      - { en: The clarinet stays silent, tr: Klarnet susar, de: Die Klarinette schweigt }
+      - { en: The clarinet plays alone, tr: Klarnet tek başına çalar, de: Die Klarinette spielt allein }
+      - { en: It is a slow fugue, tr: Yavaş bir füg, de: Es ist eine langsame Fuge }
+      - { en: All five play in unison, tr: Beşi birden unisono çalar, de: Alle fünf spielen unisono }
+    answer: 0
+    fact:
+      en: "The second trio brings the clarinet back with a lilting, rustic country-dance tune."
+      tr: "İkinci trio, klarneti salınan, kırsal bir köy dansı ezgisiyle geri getirir."
+      de: "Das zweite Trio holt die Klarinette mit einer wiegenden, ländlichen Tanzweise zurück."
+    links: [mozart-clarinet-quintet]
+    source: "app: content/en/pieces/mozart-clarinet-quintet.md (III. Menuetto – Trio I – Trio II)"
+
+  - id: mozart-clarinet-quintet-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In the finale’s third variation, an instrument usually hidden in the middle of the strings takes the tune. Which one?"
+      tr: "Finalin üçüncü varyasyonunda, genellikle yaylıların ortasında gizli kalan bir çalgı ezgiyi üstlenir. Hangisi?"
+      de: "In der dritten Variation des Finales übernimmt ein Instrument die Melodie, das sonst in der Mitte der Streicher verborgen ist. Welches?"
+    options:
+      - { en: Viola, tr: Viyola, de: Bratsche }
+      - { en: Cello, tr: Viyolonsel, de: Cello }
+      - { en: Second violin, tr: İkinci keman, de: Zweite Violine }
+      - { en: Double bass, tr: Kontrbas, de: Kontrabass }
+    answer: 0
+    fact:
+      en: "That variation is in A minor, a sobbing lament in the middle of an otherwise cheerful set."
+      tr: "Bu varyasyon La minördedir: neşeli bir dizinin ortasında hıçkırır gibi bir ağıt."
+      de: "Diese Variation steht in a-Moll, eine schluchzende Klage inmitten einer sonst heiteren Folge."
+    links: [mozart-clarinet-quintet]
+    source: "app: content/en/pieces/mozart-clarinet-quintet.md (IV. Allegretto con variazioni); content/research/mozart-clarinet-quintet.md §3"
+
+  - id: mozart-clarinet-quintet-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The quintet was first played in Vienna on 22 December 1789 at a charity concert. For whom?"
+      tr: "Beşli ilk kez 22 Aralık 1789’da Viyana’da bir yardım konserinde çalındı. Kimin yararına?"
+      de: "Das Quintett erklang zum ersten Mal am 22. Dezember 1789 in Wien bei einem Wohltätigkeitskonzert. Zugunsten wessen?"
+    options:
+      - { en: Musicians’ widows and orphans, tr: Müzisyenlerin dul ve yetimleri, de: Witwen und Waisen von Musikern }
+      - { en: Wounded soldiers, tr: Yaralı askerler, de: Verwundete Soldaten }
+      - { en: The city’s poorhouse, tr: Şehrin düşkünler evi, de: Das städtische Armenhaus }
+      - { en: A new opera house, tr: Yeni bir opera binası, de: Ein neues Opernhaus }
+    answer: 0
+    fact:
+      en: "Stadler was the soloist, and the quintet was played between the two halves of a cantata by another composer."
+      tr: "Solist Stadler’di; beşli başka bir bestecinin kantatının iki yarısı arasında çalındı."
+      de: "Stadler war der Solist, und das Quintett erklang zwischen den beiden Hälften einer Kantate eines anderen Komponisten."
+    links: [mozart-clarinet-quintet]
+    source: "app: content/en/pieces/mozart-clarinet-quintet.md (The big picture)"

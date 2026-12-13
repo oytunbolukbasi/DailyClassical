@@ -1,0 +1,100 @@
+piece: saint-saens-introduction-and-rondo-capriccioso
+questions:
+  - id: saint-saens-introduction-and-rondo-capriccioso-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Saint-Saëns wrote his Introduction and Rondo capriccioso in 1863 for a young Spanish violinist. Who?"
+      tr: "Saint-Saëns Introduction ve Rondo capriccioso’yu 1863’te genç bir İspanyol kemancı için yazdı. Kimdi?"
+      de: "Saint-Saëns schrieb Introduction et Rondo capriccioso 1863 für einen jungen spanischen Geiger. Für wen?"
+    options:
+      - { en: Pablo de Sarasate, tr: Pablo de Sarasate, de: Pablo de Sarasate }
+      - { en: Niccolò Paganini, tr: Niccolò Paganini, de: Niccolò Paganini }
+      - { en: Joseph Joachim, tr: Joseph Joachim, de: Joseph Joachim }
+      - { en: Eugène Ysaÿe, tr: Eugène Ysaÿe, de: Eugène Ysaÿe }
+    answer: 0
+    fact:
+      en: "Saint-Saëns had already written a concerto for him in 1859, when Sarasate was only 15."
+      tr: "Saint-Saëns ona daha 1859’da, Sarasate henüz 15 yaşındayken bir konçerto yazmıştı."
+      de: "Bereits 1859 hatte Saint-Saëns ein Violinkonzert für ihn geschrieben, als Sarasate erst 15 war."
+    links: [saint-saens-introduction-and-rondo-capriccioso]
+    source: "app: content/en/pieces/saint-saens-introduction-and-rondo-capriccioso.md (The big picture)"
+
+  - id: saint-saens-introduction-and-rondo-capriccioso-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "What does the word capriccioso in the title mean?"
+      tr: "Eserin adındaki capriccioso sözcüğü ne demek?"
+      de: "Was bedeutet das Wort capriccioso im Titel?"
+    options:
+      - { en: Whimsical, tr: Kaprisli, de: Launisch }
+      - { en: Sorrowful, tr: Kederli, de: Kummervoll }
+      - { en: Stately, tr: Ağırbaşlı, de: Feierlich }
+      - { en: Very fast, tr: Çok hızlı, de: Sehr schnell }
+    answer: 0
+    fact:
+      en: "The rondo tune lives up to it: it hesitates, skips and lands on the wrong beats."
+      tr: "Rondo ezgisi bu adı hak ediyor: duraksıyor, sekerek ilerliyor, yanlış vuruşlara basıyor."
+      de: "Das Rondothema macht dem Namen Ehre: Es zögert, hüpft und landet auf den falschen Zählzeiten."
+    links: [saint-saens-introduction-and-rondo-capriccioso]
+    source: "app: content/en/pieces/saint-saens-introduction-and-rondo-capriccioso.md (The big picture)"
+
+  - id: saint-saens-introduction-and-rondo-capriccioso-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Paris in the 1860s loved the music of one country, and Saint-Saëns’s rondo has the lilt of its dances. Which country?"
+      tr: "1860’ların Paris’i bir ülkenin müziğine bayılıyordu; Saint-Saëns’ın rondosunda da o ülkenin danslarının salınımı var. Hangi ülke?"
+      de: "Paris liebte in den 1860er-Jahren die Musik eines Landes, und Saint-Saëns’ Rondo hat den Schwung seiner Tänze. Welches Land?"
+    options:
+      - { en: Spain, tr: İspanya, de: Spanien }
+      - { en: Hungary, tr: Macaristan, de: Ungarn }
+      - { en: Poland, tr: Polonya, de: Polen }
+      - { en: Scotland, tr: İskoçya, de: Schottland }
+    answer: 0
+    fact:
+      en: "Lalo’s Symphonie espagnole, also written for Sarasate, and Bizet’s Carmen come from the same French fascination with Spain."
+      tr: "Lalo’nun yine Sarasate için yazdığı Symphonie espagnole’u ve Bizet’nin Carmen’i de aynı Fransız İspanya tutkusunun ürünü."
+      de: "Lalos Symphonie espagnole, ebenfalls für Sarasate geschrieben, und Bizets Carmen entspringen derselben französischen Begeisterung für Spanien."
+    links: [saint-saens-introduction-and-rondo-capriccioso]
+    source: "app: content/en/pieces/saint-saens-introduction-and-rondo-capriccioso.md (The big picture; Threads)"
+
+  - id: saint-saens-introduction-and-rondo-capriccioso-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Which composer arranged the Introduction and Rondo capriccioso for violin and piano, printed in 1869?"
+      tr: "Introduction ve Rondo capriccioso’yu keman ve piyano için düzenleyen ve 1869’da basılan versiyonun bestecisi kim?"
+      de: "Welcher Komponist bearbeitete Introduction et Rondo capriccioso für Violine und Klavier, 1869 im Druck erschienen?"
+    options:
+      - { en: Georges Bizet, tr: Georges Bizet, de: Georges Bizet }
+      - { en: Gabriel Fauré, tr: Gabriel Fauré, de: Gabriel Fauré }
+      - { en: Franz Liszt, tr: Franz Liszt, de: Franz Liszt }
+      - { en: César Franck, tr: César Franck, de: César Franck }
+    answer: 0
+    fact:
+      en: "The future composer of Carmen saw his version printed ten years before the orchestral score."
+      tr: "Sonradan Carmen’i yazacak olan Bizet’nin versiyonu, orkestra partisyonundan on yıl önce basıldı."
+      de: "Die Fassung des späteren Carmen-Komponisten erschien zehn Jahre vor der Orchesterpartitur im Druck."
+    links: [saint-saens-introduction-and-rondo-capriccioso]
+    source: "app: content/en/pieces/saint-saens-introduction-and-rondo-capriccioso.md (The big picture); content/research/saint-saens-introduction-and-rondo-capriccioso.md (Facts)"
+
+  - id: saint-saens-introduction-and-rondo-capriccioso-q5
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Sarasate gave the first performance of the Introduction and Rondo capriccioso in 1863, the year it was written."
+      tr: "Efsane mi, gerçek mi? Sarasate, Introduction ve Rondo capriccioso’nun ilk seslendirilişini eserin yazıldığı yıl, 1863’te yaptı."
+      de: "Mythos oder Wahrheit? Sarasate spielte die Uraufführung von Introduction et Rondo capriccioso 1863, im Jahr der Entstehung."
+    answer: myth
+    verdict:
+      en: "Myth. The premiere came four years later, in Paris on 4 April 1867, with Saint-Saëns conducting."
+      tr: "Efsane. Prömiyer dört yıl sonra, 4 Nisan 1867’de Paris’te, Saint-Saëns’ın yönetiminde yapıldı."
+      de: "Mythos. Die Uraufführung fand vier Jahre später statt, am 4. April 1867 in Paris; Saint-Saëns dirigierte."
+    fact:
+      en: "Saint-Saëns also wrote his First and Third Violin Concertos for Sarasate, whose light, pure tone is built into the music."
+      tr: "Saint-Saëns 1. ve 3. Keman Konçertolarını da Sarasate için yazdı; kemancının hafif, saf tonu müziğin içine işlenmiş."
+      de: "Auch sein 1. und 3. Violinkonzert schrieb Saint-Saëns für Sarasate, dessen leichter, reiner Ton in die Musik eingeschrieben ist."
+    links: [saint-saens-introduction-and-rondo-capriccioso]
+    source: "app: content/en/pieces/saint-saens-introduction-and-rondo-capriccioso.md (The big picture; Threads)"

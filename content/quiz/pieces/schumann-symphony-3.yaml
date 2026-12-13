@@ -1,0 +1,96 @@
+piece: schumann-symphony-3
+questions:
+  - id: schumann-symphony-3-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The solemn fourth movement of the “Rhenish” remembers a great cathedral, still unfinished when Schumann visited it in 1850. Which?"
+      tr: "“Ren” Senfonisi’nin ağırbaşlı dördüncü bölümü, Schumann 1850’de ziyaret ettiğinde hâlâ bitmemiş olan büyük bir katedrali anıyor. Hangisi?"
+      de: "Der feierliche vierte Satz der „Rheinischen“ erinnert an einen großen Dom, der 1850, bei Schumanns Besuch, noch unvollendet war. Welchen?"
+    options:
+      - { en: Mainz Cathedral, tr: Mainz Katedrali, de: Mainzer Dom }
+      - { en: Cologne Cathedral, tr: Köln Katedrali, de: Kölner Dom }
+      - { en: Speyer Cathedral, tr: Speyer Katedrali, de: Speyerer Dom }
+      - { en: Aachen Cathedral, tr: Aachen Katedrali, de: Aachener Dom }
+    answer: 1
+    fact:
+      en: "The movement was first headed “in the character of the accompaniment to a solemn ceremony”."
+      tr: "Bölümün ilk başlığı “ağırbaşlı bir törene eşlik eder gibi” idi."
+      de: "Der Satz trug zuerst die Überschrift „Im Charakter der Begleitung einer feierlichen Ceremonie“."
+    links: [schumann-symphony-3]
+    source: "app: content/en/pieces/schumann-symphony-3.md (The big picture, Threads); content/research/schumann-symphony-3.md"
+  - id: schumann-symphony-3-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "How many movements does Schumann’s “Rhenish” Symphony have?"
+      tr: "Schumann’ın “Ren” Senfonisi kaç bölümden oluşuyor?"
+      de: "Wie viele Sätze hat Schumanns „Rheinische“ Sinfonie?"
+    options:
+      - { en: Three, tr: Üç, de: Drei }
+      - { en: Four, tr: Dört, de: Vier }
+      - { en: Five, tr: Beş, de: Fünf }
+      - { en: Six, tr: Altı, de: Sechs }
+    answer: 2
+    fact:
+      en: "Between the country dance and the finale come two slow movements of very different weight: a light interlude and a solemn ceremony."
+      tr: "Köy dansıyla final arasında ağırlığı çok farklı iki yavaş bölüm var: hafif bir ara müzik ve ağırbaşlı bir tören."
+      de: "Zwischen dem ländlichen Tanz und dem Finale stehen zwei langsame Sätze von ganz unterschiedlichem Gewicht: ein leichtes Zwischenspiel und eine feierliche Zeremonie."
+    links: [schumann-symphony-3]
+    source: "app: content/en/pieces/schumann-symphony-3.md (The big picture, Threads)"
+  - id: schumann-symphony-3-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Schumann himself gave his Third Symphony the name “Rhenish”."
+      tr: "Efsane mi, gerçek mi? 3. Senfoni’ye “Ren” adını Schumann’ın kendisi verdi."
+      de: "Mythos oder Wahrheit? Schumann selbst gab seiner Dritten den Namen „Rheinische“."
+    answer: myth
+    verdict:
+      en: "Myth. The name goes back to his first biographer, Wilhelm Joseph von Wasielewski."
+      tr: "Efsane. Ad, ilk biyografi yazarı Wilhelm Joseph von Wasielewski’den geliyor."
+      de: "Mythos. Der Beiname geht auf seinen ersten Biografen zurück, Wilhelm Joseph von Wasielewski."
+    fact:
+      en: "Schumann even removed his own descriptive headings: once the eye is pointed at something, he felt, the ear can no longer judge freely."
+      tr: "Schumann kendi betimleyici başlıklarını bile kaldırdı; ona göre göz bir şeye yöneltilince kulak artık özgürce yargılayamazdı."
+      de: "Schumann strich sogar seine eigenen Überschriften: Sei das Auge einmal auf etwas gerichtet, könne das Ohr nicht mehr frei urteilen."
+    links: [schumann-symphony-3]
+    source: "app: content/en/pieces/schumann-symphony-3.md (The big picture, Threads); content/research/schumann-symphony-3.md"
+  - id: schumann-symphony-3-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The “Rhenish” was the last symphony Schumann composed. Why is it numbered 3?"
+      tr: "“Ren”, Schumann’ın bestelediği son senfoniydi. Neden 3 numaralı?"
+      de: "Die „Rheinische“ war die letzte Sinfonie, die Schumann komponierte. Warum trägt sie die Nummer 3?"
+    options:
+      - { en: An earlier one was published later, tr: Daha eski biri sonra yayımlandı, de: Eine frühere erschien erst später }
+      - { en: The publisher mixed up the numbers, tr: Yayıncı numaraları karıştırdı, de: Der Verlag vertauschte die Nummern }
+      - { en: Clara asked him to renumber it, tr: Clara numarayı değiştirmesini istedi, de: Clara bat ihn um eine neue Nummer }
+      - { en: He counted only Düsseldorf works, tr: Yalnızca Düsseldorf eserlerini saydı, de: Er zählte nur Düsseldorfer Werke }
+    answer: 0
+    fact:
+      en: "His D minor symphony of 1841 was revised and published later, as No. 4."
+      tr: "1841 tarihli Re minör senfonisi gözden geçirildi ve daha sonra 4. Senfoni olarak yayımlandı."
+      de: "Seine d-Moll-Sinfonie von 1841 wurde überarbeitet und später als Nr. 4 veröffentlicht."
+    links: [schumann-symphony-3, schumann-symphony-4]
+    source: "app: content/en/pieces/schumann-symphony-3.md (The big picture); content/research/schumann-symphony-3.md"
+  - id: schumann-symphony-3-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In the cathedral movement, which instruments, silent in the symphony until then, begin the solemn theme with the horns?"
+      tr: "Katedral bölümünde, senfonide o ana kadar susan hangi çalgılar kornolarla birlikte ağırbaşlı temayı başlatıyor?"
+      de: "Welche Instrumente, die bis dahin in der Sinfonie geschwiegen haben, beginnen im Domsatz mit den Hörnern das feierliche Thema?"
+    options:
+      - { en: Trumpets, tr: Trompetler, de: Trompeten }
+      - { en: Trombones, tr: Trombonlar, de: Posaunen }
+      - { en: Timpani, tr: Timpaniler, de: Pauken }
+      - { en: Harps, tr: Arplar, de: Harfen }
+    answer: 1
+    fact:
+      en: "Schumann builds the theme as strict counterpoint in the style of Bach, until it fills the orchestra like an organ under high vaults."
+      tr: "Schumann temayı Bach üslubunda sıkı bir kontrpuanla kuruyor; sonunda tema, yüksek kubbeler altındaki bir org gibi orkestrayı dolduruyor."
+      de: "Schumann baut das Thema in strengem Kontrapunkt nach Bachs Art auf, bis es das Orchester füllt wie eine Orgel unter hohen Gewölben."
+    links: [schumann-symphony-3]
+    source: "app: content/en/pieces/schumann-symphony-3.md (IV. Summary); content/research/schumann-symphony-3.md"

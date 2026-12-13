@@ -1,0 +1,100 @@
+piece: mendelssohn-violin-concerto
+questions:
+  - id: mendelssohn-violin-concerto-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Mendelssohn wrote his Violin Concerto for the leader of his Leipzig orchestra, a friend since childhood. Who?"
+      tr: "Mendelssohn Keman Konçertosu’nu Leipzig’deki orkestrasının başkemancısı olan çocukluk arkadaşı için yazdı. Kimdi?"
+      de: "Mendelssohn schrieb sein Violinkonzert für den Konzertmeister seines Leipziger Orchesters, einen Freund aus Kindertagen. Für wen?"
+    options:
+      - { en: Ferdinand David, tr: Ferdinand David, de: Ferdinand David }
+      - { en: Niccolò Paganini, tr: Niccolò Paganini, de: Niccolò Paganini }
+      - { en: Joseph Joachim, tr: Joseph Joachim, de: Joseph Joachim }
+      - { en: Louis Spohr, tr: Louis Spohr, de: Louis Spohr }
+    answer: 0
+    fact:
+      en: "The two had been born a year apart in the same house in Hamburg."
+      tr: "İkisi Hamburg’da aynı evde, bir yıl arayla doğmuştu."
+      de: "Die beiden waren im Abstand eines Jahres im selben Haus in Hamburg geboren worden."
+    links: [mendelssohn-violin-concerto]
+    source: "app: content/en/pieces/mendelssohn-violin-concerto.md (The big picture); content/research/mendelssohn-violin-concerto.md §4"
+
+  - id: mendelssohn-violin-concerto-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Concertos of the time often began with a long orchestral introduction. When does the violin enter in Mendelssohn’s?"
+      tr: "O dönemin konçertoları çoğu zaman uzun bir orkestra girişiyle başlardı. Mendelssohn’un konçertosunda keman ne zaman girer?"
+      de: "Konzerte jener Zeit begannen oft mit einer langen Orchestereinleitung. Wann setzt die Violine bei Mendelssohn ein?"
+    options:
+      - { en: "Almost at once, in the second bar", tr: "Hemen, ikinci ölçüde", de: "Fast sofort, im zweiten Takt" }
+      - { en: After a three-minute introduction, tr: Üç dakikalık bir girişten sonra, de: Nach drei Minuten Einleitung }
+      - { en: Only in the second movement, tr: Ancak ikinci bölümde, de: Erst im zweiten Satz }
+      - { en: After the orchestra’s fanfare, tr: Orkestranın fanfarından sonra, de: Nach einer Orchesterfanfare }
+    answer: 0
+    fact:
+      en: "The three movements are joined without pauses, so nobody applauds between them."
+      tr: "Üç bölüm ara vermeden birbirine bağlanır; böylece aralarda kimse alkışlamaz."
+      de: "Die drei Sätze gehen ohne Pausen ineinander über, so dass niemand zwischen ihnen applaudiert."
+    links: [mendelssohn-violin-concerto]
+    source: "app: content/en/pieces/mendelssohn-violin-concerto.md (The big picture; Threads)"
+
+  - id: mendelssohn-violin-concerto-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Mendelssohn conducted the premiere of his Violin Concerto in Leipzig in 1845."
+      tr: "Efsane mi, gerçek mi? Mendelssohn Keman Konçertosu’nun 1845’teki Leipzig prömiyerini kendisi yönetti."
+      de: "Mythos oder Wahrheit? Mendelssohn dirigierte die Uraufführung seines Violinkonzerts 1845 in Leipzig selbst."
+    answer: myth
+    verdict:
+      en: "Myth. He was ill, so the Danish composer Niels Gade conducted."
+      tr: "Efsane. Mendelssohn hastaydı; orkestrayı Danimarkalı besteci Niels Gade yönetti."
+      de: "Mythos. Mendelssohn war krank, deshalb dirigierte der dänische Komponist Niels Gade."
+    fact:
+      en: "The concerto took six years; Mendelssohn kept asking the violinist how to make the solo part work on the instrument."
+      tr: "Konçerto altı yıl sürdü; Mendelssohn solo partinin kemanda nasıl işleyeceğini kemancıya durmadan sordu."
+      de: "Das Konzert brauchte sechs Jahre; immer wieder fragte Mendelssohn den Geiger, wie die Solostimme auf dem Instrument funktionieren könne."
+    links: [mendelssohn-violin-concerto]
+    source: "app: content/en/pieces/mendelssohn-violin-concerto.md (The big picture)"
+
+  - id: mendelssohn-violin-concerto-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Mendelssohn wrote out the first movement’s cadenza himself and put it somewhere unusual. Where?"
+      tr: "Mendelssohn birinci bölümün kadansını kendisi yazdı ve alışılmadık bir yere koydu. Nereye?"
+      de: "Mendelssohn schrieb die Kadenz des ersten Satzes selbst aus und setzte sie an eine ungewöhnliche Stelle. Wohin?"
+    options:
+      - { en: In the middle of the movement, tr: Bölümün ortasına, de: In die Mitte des Satzes }
+      - { en: At the very start, tr: En başa, de: An den Anfang }
+      - { en: Into the finale, tr: Finale, de: Ins Finale }
+      - { en: Between the movements, tr: Bölümlerin arasına, de: Zwischen die Sätze }
+    answer: 0
+    fact:
+      en: "At its end the violin keeps bouncing chords across its strings as the orchestra returns: the soloist becomes the accompanist."
+      tr: "Kadansın sonunda orkestra geri gelirken keman tellerin üzerinde sekip zıplayan akorları sürdürür: solist birden eşlikçi olur."
+      de: "Am Ende springen die Akkorde der Violine weiter, während das Orchester zurückkehrt: Plötzlich begleitet das Solo."
+    links: [mendelssohn-violin-concerto]
+    source: "app: content/en/pieces/mendelssohn-violin-concerto.md (The big picture; I, Things to notice)"
+
+  - id: mendelssohn-violin-concerto-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "As the first movement ends, one instrument holds a single note and carries it into the slow movement. Which one?"
+      tr: "Birinci bölüm biterken bir çalgı tek bir notayı tutar ve onu yavaş bölüme taşır. Hangisi?"
+      de: "Am Ende des ersten Satzes hält ein Instrument einen einzelnen Ton aus und trägt ihn in den langsamen Satz hinüber. Welches?"
+    options:
+      - { en: Bassoon, tr: Fagot, de: Fagott }
+      - { en: Horn, tr: Korno, de: Horn }
+      - { en: Solo violin, tr: Solo keman, de: Solovioline }
+      - { en: Timpani, tr: Timpani, de: Pauken }
+    answer: 0
+    fact:
+      en: "The finale is announced by a fanfare for trumpets, horns and timpani, then the violin takes off in a bright E major."
+      tr: "Finali trompet, korno ve timpanilerin fanfarı haber verir; ardından keman parlak bir Mi majörde havalanır."
+      de: "Das Finale kündigt eine Fanfare von Trompeten, Hörnern und Pauken an, dann hebt die Violine in hellem E-Dur ab."
+    links: [mendelssohn-violin-concerto]
+    source: "app: content/en/pieces/mendelssohn-violin-concerto.md (I stops; III; Threads)"

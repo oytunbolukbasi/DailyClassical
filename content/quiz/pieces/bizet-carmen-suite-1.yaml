@@ -1,0 +1,100 @@
+piece: bizet-carmen-suite-1
+questions:
+  - id: bizet-carmen-suite-1-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The Carmen suites are not by Bizet himself. Which friend of his assembled them from the opera after his death?"
+      tr: "Carmen süitleri Bizet’nin kendi eseri değil. Ölümünden sonra onları operadan hangi dostu derledi?"
+      de: "Die Carmen-Suiten stammen nicht von Bizet selbst. Welcher Freund stellte sie nach seinem Tod aus der Oper zusammen?"
+    options:
+      - { en: "Ernest Guiraud", tr: "Ernest Guiraud", de: "Ernest Guiraud" }
+      - { en: "Camille Saint-Saëns", tr: "Camille Saint-Saëns", de: "Camille Saint-Saëns" }
+      - { en: "Fromental Halévy", tr: "Fromental Halévy", de: "Fromental Halévy" }
+      - { en: "Jules Massenet", tr: "Jules Massenet", de: "Jules Massenet" }
+    answer: 0
+    fact:
+      en: "The version usually played today is a later German edition by Fritz Hoffmann, with almost the same pieces."
+      tr: "Bugün genellikle çalınan, aynı parçaları neredeyse aynen içeren, Fritz Hoffmann’ın daha sonraki Alman edisyonu."
+      de: "Gespielt wird heute meist eine spätere deutsche Ausgabe von Fritz Hoffmann mit fast denselben Stücken."
+    links: [bizet-carmen-suite-1]
+    source: "app: content/en/pieces/bizet-carmen-suite-1.md (The big picture); content/research/bizet-carmen-suite-1.md §4"
+
+  - id: bizet-carmen-suite-1-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In “Les dragons d’Alcala”, two instruments of the same kind play the soldier’s little march side by side. Which?"
+      tr: "“Les dragons d’Alcala”da askerin küçük marşını aynı türden iki çalgı yan yana çalıyor. Hangisi?"
+      de: "In „Les dragons d’Alcala“ spielen zwei gleiche Instrumente den kleinen Soldatenmarsch Seite an Seite. Welche?"
+    options:
+      - { en: "Two bassoons", tr: "İki fagot", de: "Zwei Fagotte" }
+      - { en: "Two oboes", tr: "İki obua", de: "Zwei Oboen" }
+      - { en: "Two horns", tr: "İki korno", de: "Zwei Hörner" }
+      - { en: "Two trumpets", tr: "İki trompet", de: "Zwei Trompeten" }
+    answer: 0
+    fact:
+      en: "In the opera José sings this tune offstage on his way back to Carmen, after a spell in prison for letting her escape."
+      tr: "Operada José bu ezgiyi, Carmen’i kaçırdığı için yattığı hapisten çıkıp ona dönerken sahne dışında söyler."
+      de: "In der Oper singt José diese Weise hinter der Bühne auf dem Weg zurück zu Carmen, nach einer Haft, weil er sie entkommen ließ."
+    links: [bizet-carmen-suite-1]
+    source: "app: content/en/pieces/bizet-carmen-suite-1.md (IV. Les dragons d'Alcala); content/research/bizet-carmen-suite-1.md §4"
+
+  - id: bizet-carmen-suite-1-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Bizet travelled through Spain to collect the dance rhythms he used in Carmen."
+      tr: "Efsane mi, gerçek mi? Bizet, Carmen’de kullandığı dans ritimlerini toplamak için İspanya’yı gezdi."
+      de: "Mythos oder Wahrheit? Bizet bereiste Spanien, um die Tanzrhythmen für Carmen zu sammeln."
+    answer: myth
+    verdict:
+      en: "Myth. Bizet never went to Spain; he found his Spain in songbooks and in the Spanish fashion of Paris."
+      tr: "Efsane. Bizet İspanya’ya hiç gitmedi; İspanya’sını şarkı kitaplarında ve Paris’teki İspanyol modasında buldu."
+      de: "Mythos. Bizet war nie in Spanien; sein Spanien fand er in Liederbüchern und in der Spanienmode von Paris."
+    fact:
+      en: "The Habanera borrows a tune by Sebastián Yradier; Bizet took it for a folk song and credited him once the truth came out."
+      tr: "Habanera, Sebastián Yradier’in bir ezgisini ödünç alır; Bizet onu halk şarkısı sanmış, gerçeği öğrenince Yradier’in adını eklemişti."
+      de: "Die Habanera borgt eine Melodie von Sebastián Yradier; Bizet hielt sie für ein Volkslied und nannte Yradier, als die Wahrheit herauskam."
+    links: [bizet-carmen-suite-1]
+    source: "app: content/en/pieces/bizet-carmen-suite-1.md (The big picture, Threads); content/composers.yaml › Bizet birthday_note; content/research/bizet-carmen-suite-1.md §4"
+
+  - id: bizet-carmen-suite-1-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The suite’s Intermezzo is the prelude to Act III, the gentlest music in the opera. Where are the smugglers when the curtain rises?"
+      tr: "Süitteki Intermezzo, operanın en yumuşak müziği olan III. Perde prelüdü. Perde açıldığında kaçakçılar nerede?"
+      de: "Das Intermezzo der Suite ist das Vorspiel zum dritten Akt, die sanfteste Musik der Oper. Wo sind die Schmuggler, als sich der Vorhang hebt?"
+    options:
+      - { en: "In the mountains at night", tr: "Gece, dağlarda", de: "Nachts in den Bergen" }
+      - { en: "Outside the bullring", tr: "Arenanın önünde", de: "Vor der Stierkampfarena" }
+      - { en: "In Lillas Pastia’s tavern", tr: "Lillas Pastia’nın meyhanesinde", de: "In Lillas Pastias Schenke" }
+      - { en: "In the cigarette factory", tr: "Sigara fabrikasında", de: "In der Zigarettenfabrik" }
+    answer: 0
+    fact:
+      en: "A flute sings the melody over a rippling harp, and the other woodwinds take it up one by one."
+      tr: "Melodiyi dalgalanan bir arpın üzerinde flüt söyler; öbür tahta üflemeliler onu birer birer devralır."
+      de: "Eine Flöte singt die Melodie über einer perlenden Harfe, dann übernehmen die anderen Holzbläser sie nacheinander."
+    links: [bizet-carmen-suite-1]
+    source: "app: content/en/pieces/bizet-carmen-suite-1.md (II. Intermezzo); content/research/bizet-carmen-suite-1.md §4"
+
+  - id: bizet-carmen-suite-1-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Carmen opened in Paris on 3 March 1875 to mostly hostile reviews. At which theatre?"
+      tr: "Carmen 3 Mart 1875’te Paris’te, çoğu olumsuz eleştirilerle sahneye çıktı. Hangi tiyatroda?"
+      de: "Carmen wurde am 3. März 1875 in Paris uraufgeführt, die Kritiken waren überwiegend feindselig. In welchem Theater?"
+    options:
+      - { en: "Opéra-Comique", tr: "Opéra-Comique", de: "Opéra-Comique" }
+      - { en: "Palais Garnier", tr: "Palais Garnier", de: "Palais Garnier" }
+      - { en: "Théâtre-Lyrique", tr: "Théâtre-Lyrique", de: "Théâtre-Lyrique" }
+      - { en: "Théâtre des Champs-Élysées", tr: "Théâtre des Champs-Élysées", de: "Théâtre des Champs-Élysées" }
+    answer: 0
+    fact:
+      en: "That same day Bizet’s appointment to the Legion of Honour was announced; he died three months later, aged 36."
+      tr: "Aynı gün Bizet’nin Legion d’honneur nişanına layık görüldüğü duyuruldu; üç ay sonra, 36 yaşında öldü."
+      de: "Am selben Tag wurde Bizets Aufnahme in die Ehrenlegion bekannt gegeben; drei Monate später starb er mit 36 Jahren."
+    links: [bizet-carmen-suite-1]
+    source: "app: content/en/pieces/bizet-carmen-suite-1.md (The big picture); content/composers.yaml › Bizet bio; content/research/bizet-carmen-suite-1.md §4"

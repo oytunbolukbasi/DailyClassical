@@ -1,0 +1,101 @@
+piece: brahms-piano-concerto-2
+questions:
+  - id: brahms-piano-concerto-2-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Brahms called it “a very small piano concerto”. How many movements does his Second Piano Concerto have?"
+      tr: "Brahms ona “çok küçük bir piyano konçertosu” dedi. 2. Piyano Konçertosu’nda kaç bölüm var?"
+      de: "Brahms nannte es „ein ganz ein kleines Klavierkonzert“. Wie viele Sätze hat sein 2. Klavierkonzert?"
+    options:
+      - { en: Four, tr: Dört, de: Vier }
+      - { en: Three, tr: Üç, de: Drei }
+      - { en: Two, tr: İki, de: Zwei }
+      - { en: Five, tr: Beş, de: Fünf }
+    answer: 0
+    fact:
+      en: "It lasts about 50 minutes and came 22 years after his First Piano Concerto."
+      tr: "Yaklaşık 50 dakika sürer ve 1. Piyano Konçertosu’ndan 22 yıl sonra geldi."
+      de: "Es dauert etwa 50 Minuten und entstand 22 Jahre nach seinem 1. Klavierkonzert."
+    links: [brahms-piano-concerto-2]
+    source: "app: content/en/pieces/brahms-piano-concerto-2.md (The big picture); content/research/brahms-piano-concerto-2.md"
+
+  - id: brahms-piano-concerto-2-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Which instrument opens the concerto with a calm call, before the piano answers?"
+      tr: "Piyano yanıt vermeden önce konçertoyu sakin bir çağrıyla hangi çalgı açar?"
+      de: "Welches Instrument eröffnet das Konzert mit einem ruhigen Ruf, bevor das Klavier antwortet?"
+    options:
+      - { en: Horn, tr: Korno, de: Horn }
+      - { en: Trumpet, tr: Trompet, de: Trompete }
+      - { en: Oboe, tr: Obua, de: Oboe }
+      - { en: Clarinet, tr: Klarnet, de: Klarinette }
+    answer: 0
+    fact:
+      en: "The horn call comes back at every turning point of the first movement, and each time the piano answers it differently."
+      tr: "Korno çağrısı ilk bölümün her dönüm noktasında geri gelir; piyanonun yanıtı her seferinde farklıdır."
+      de: "Der Hornruf kehrt an jedem Wendepunkt des ersten Satzes wieder, und jedes Mal antwortet das Klavier anders."
+    links: [brahms-piano-concerto-2]
+    source: "app: content/en/pieces/brahms-piano-concerto-2.md (I. Allegro non troppo); content/research/brahms-piano-concerto-2.md"
+
+  - id: brahms-piano-concerto-2-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The slow movement opens with a long song, and not for the piano. Which solo instrument sings it?"
+      tr: "Yavaş bölüm uzun bir şarkıyla açılır, ama piyano için değil. Onu hangi solo çalgı söyler?"
+      de: "Der langsame Satz beginnt mit einem langen Gesang, aber nicht für das Klavier. Welches Soloinstrument singt ihn?"
+    options:
+      - { en: Cello, tr: Viyolonsel, de: Violoncello }
+      - { en: Oboe, tr: Obua, de: Oboe }
+      - { en: Violin, tr: Keman, de: Violine }
+      - { en: Clarinet, tr: Klarnet, de: Klarinette }
+    answer: 0
+    fact:
+      en: "Brahms later turned the melody into a song, “Immer leiser wird mein Schlummer” (“My slumber grows ever lighter”)."
+      tr: "Brahms bu melodiyi sonradan bir şarkıya dönüştürdü: “Immer leiser wird mein Schlummer” (“Uykum giderek hafifliyor”)."
+      de: "Brahms machte aus der Melodie später ein Lied: „Immer leiser wird mein Schlummer“."
+    links: [brahms-piano-concerto-2]
+    source: "app: content/en/pieces/brahms-piano-concerto-2.md (III. Andante); content/research/brahms-piano-concerto-2.md (Op. 105 No. 2)"
+
+  - id: brahms-piano-concerto-2-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Brahms played the solo part himself at the premiere on 9 November 1881. In which city?"
+      tr: "Brahms, 9 Kasım 1881’deki ilk seslendirmede solo partiyi kendisi çaldı. Hangi şehirde?"
+      de: "Bei der Uraufführung am 9. November 1881 spielte Brahms den Solopart selbst. In welcher Stadt?"
+    options:
+      - { en: Budapest, tr: Budapeşte, de: Budapest }
+      - { en: Vienna, tr: Viyana, de: Wien }
+      - { en: Hamburg, tr: Hamburg, de: Hamburg }
+      - { en: Leipzig, tr: Leipzig, de: Leipzig }
+    answer: 0
+    fact:
+      en: "He dedicated the concerto to his old teacher, Eduard Marxsen."
+      tr: "Brahms konçertoyu eski hocası Eduard Marxsen’e ithaf etti."
+      de: "Brahms widmete das Konzert seinem alten Lehrer Eduard Marxsen."
+    links: [brahms-piano-concerto-2]
+    source: "app: content/en/pieces/brahms-piano-concerto-2.md (The big picture); content/research/brahms-piano-concerto-2.md"
+
+  - id: brahms-piano-concerto-2-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "After the second movement, two kinds of instrument fall silent and never return in the concerto. Which?"
+      tr: "İkinci bölümden sonra iki çalgı türü susar ve konçertoda bir daha hiç duyulmaz. Hangileri?"
+      de: "Nach dem zweiten Satz verstummen zwei Instrumentengruppen und kehren im Konzert nicht mehr zurück. Welche?"
+    options:
+      - { en: "Trumpets and timpani", tr: "Trompetler ve timpani", de: "Trompeten und Pauken" }
+      - { en: "Horns and oboes", tr: "Kornolar ve obualar", de: "Hörner und Oboen" }
+      - { en: "Clarinets and bassoons", tr: "Klarnetler ve fagotlar", de: "Klarinetten und Fagotte" }
+      - { en: "Violas and cellos", tr: "Viyolalar ve viyolonseller", de: "Bratschen und Celli" }
+    answer: 0
+    fact:
+      en: "In the slow movement’s Più adagio, two clarinets and the piano play so softly and slowly that time seems to stop."
+      tr: "Yavaş bölümün Più adagio kısmında iki klarnet ve piyano öyle yumuşak ve yavaş çalar ki zaman durmuş gibidir."
+      de: "Im Più adagio des langsamen Satzes spielen zwei Klarinetten und das Klavier so leise und langsam, dass die Zeit stillzustehen scheint."
+    links: [brahms-piano-concerto-2]
+    source: "app: content/en/pieces/brahms-piano-concerto-2.md (II, Things to notice; III); content/research/brahms-piano-concerto-2.md (trumpets and timpani only in I–II)"

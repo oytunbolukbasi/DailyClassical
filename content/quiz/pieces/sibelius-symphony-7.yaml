@@ -1,0 +1,96 @@
+piece: sibelius-symphony-7
+questions:
+  - id: sibelius-symphony-7-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "How many movements does Sibelius’s Symphony No. 7 have?"
+      tr: "Sibelius’un 7. Senfonisi kaç bölümden oluşuyor?"
+      de: "Wie viele Sätze hat Sibelius’ Sinfonie Nr. 7?"
+    options:
+      - { en: One, tr: Bir, de: Einen }
+      - { en: Three, tr: Üç, de: Drei }
+      - { en: Four, tr: Dört, de: Vier }
+      - { en: Five, tr: Beş, de: Fünf }
+    answer: 0
+    fact:
+      en: "It lasts a little over twenty minutes and never stops; the tempo changes so gradually you barely notice."
+      tr: "Yirmi dakikadan biraz uzun sürüyor ve hiç durmuyor; tempo öyle yavaş değişiyor ki neredeyse fark edilmiyor."
+      de: "Sie dauert gut zwanzig Minuten und hält nie an; das Tempo wechselt so allmählich, dass man es kaum bemerkt."
+    links: [sibelius-symphony-7]
+    source: "app: content/en/pieces/sibelius-symphony-7.md (The big picture, Threads)"
+  - id: sibelius-symphony-7-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Three times in Sibelius’s Seventh, a noble theme rises above the orchestra on one instrument. Which?"
+      tr: "Sibelius’un 7. Senfonisi’nde üç kez, tek bir çalgıda soylu bir tema orkestranın üstüne yükseliyor. Hangi çalgı?"
+      de: "Dreimal erhebt sich in Sibelius’ Siebter ein edles Thema auf einem einzigen Instrument über das Orchester. Auf welchem?"
+    options:
+      - { en: Horn, tr: Korno, de: Horn }
+      - { en: Trombone, tr: Trombon, de: Posaune }
+      - { en: Trumpet, tr: Trompet, de: Trompete }
+      - { en: Solo violin, tr: Solo keman, de: Solovioline }
+    answer: 1
+    fact:
+      en: "The theme comes back in three moods, majestic, stormy in C minor, then triumphant in C major: the pillars of the whole work."
+      tr: "Tema üç farklı ruh hâliyle dönüyor: görkemli, Do minörde fırtınalı, sonra Do majörde zafer dolu; bunlar bütün eserin taşıyıcı sütunları."
+      de: "Das Thema kehrt in drei Stimmungen wieder, majestätisch, stürmisch in c-Moll, triumphal in C-Dur: die Pfeiler des ganzen Werks."
+    links: [sibelius-symphony-7]
+    source: "app: content/en/pieces/sibelius-symphony-7.md (The big picture, Threads); content/research/sibelius-symphony-7.md"
+  - id: sibelius-symphony-7-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? The Seventh was Sibelius’s last symphony, although he lived until 1957."
+      tr: "Efsane mi, gerçek mi? Sibelius 1957’ye kadar yaşamasına rağmen 7. Senfoni onun son senfonisi oldu."
+      de: "Mythos oder Wahrheit? Die Siebte war Sibelius’ letzte Sinfonie, obwohl er bis 1957 lebte."
+    answer: fact
+    verdict:
+      en: "Fact. He worked on an Eighth for years but destroyed it."
+      tr: "Gerçek. Yıllarca bir Sekizinci üzerinde çalıştı, ama onu yok etti."
+      de: "Wahrheit. Jahrelang arbeitete er an einer Achten, vernichtete sie aber."
+    fact:
+      en: "After the tone poem “Tapiola” (1926) he wrote little more of significance in the three decades he still lived."
+      tr: "“Tapiola” senfonik şiirinden (1926) sonra, yaşadığı otuz yılda önemli pek bir şey yazmadı."
+      de: "Nach der sinfonischen Dichtung „Tapiola“ (1926) schrieb er in den drei Jahrzehnten, die ihm blieben, kaum noch Bedeutendes."
+    links: [sibelius-symphony-7]
+    source: "app: content/en/pieces/sibelius-symphony-7.md (The big picture); content/research/sibelius-symphony-7.md"
+  - id: sibelius-symphony-7-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "At its first performance in 1924, Sibelius’s Seventh was not yet called a symphony. What was its title?"
+      tr: "Sibelius’un 7. Senfonisi 1924’teki ilk seslendirmesinde henüz senfoni diye anılmıyordu. Adı neydi?"
+      de: "Bei der Uraufführung 1924 hieß Sibelius’ Siebte noch nicht Sinfonie. Wie lautete ihr Titel?"
+    options:
+      - { en: Poema sinfonico, tr: Poema sinfonico, de: Poema sinfonico }
+      - { en: Fantasia sinfonica, tr: Fantasia sinfonica, de: Fantasia sinfonica }
+      - { en: Sinfonia breve, tr: Sinfonia breve, de: Sinfonia breve }
+      - { en: Rapsodia finlandese, tr: Rapsodia finlandese, de: Rapsodia finlandese }
+    answer: 1
+    fact:
+      en: "Only later, when it was published, did it become Symphony No. 7."
+      tr: "Eser ancak daha sonra, yayımlandığında 7. Senfoni oldu."
+      de: "Erst später, bei der Veröffentlichung, wurde daraus die Sinfonie Nr. 7."
+    links: [sibelius-symphony-7]
+    source: "app: content/en/pieces/sibelius-symphony-7.md (The big picture); content/research/sibelius-symphony-7.md (BIS booklet)"
+  - id: sibelius-symphony-7-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In which city did Sibelius conduct the premiere of his Seventh Symphony, in March 1924?"
+      tr: "Sibelius 7. Senfonisi’nin Mart 1924’teki ilk seslendirmesini hangi kentte yönetti?"
+      de: "In welcher Stadt dirigierte Sibelius im März 1924 die Uraufführung seiner Siebten?"
+    options:
+      - { en: Helsinki, tr: Helsinki, de: Helsinki }
+      - { en: Stockholm, tr: Stockholm, de: Stockholm }
+      - { en: Berlin, tr: Berlin, de: Berlin }
+      - { en: Copenhagen, tr: Kopenhag, de: Kopenhagen }
+    answer: 1
+    fact:
+      en: "He had finished the score only three weeks earlier, on 2 March 1924, often working at night."
+      tr: "Partisyonu yalnızca üç hafta önce, 2 Mart 1924’te, çoğu zaman geceleri çalışarak bitirmişti."
+      de: "Die Partitur hatte er erst drei Wochen zuvor beendet, am 2. März 1924, oft in nächtlicher Arbeit."
+    links: [sibelius-symphony-7]
+    source: "app: content/en/pieces/sibelius-symphony-7.md (The big picture); content/research/sibelius-symphony-7.md"

@@ -1,0 +1,97 @@
+piece: mahler-das-lied-von-der-erde
+questions:
+  - id: mahler-das-lied-von-der-erde-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Mahler called Das Lied von der Erde a symphony but gave it no number. Why?"
+      tr: "Mahler, Das Lied von der Erde’ye senfoni dedi ama ona numara vermedi. Neden?"
+      de: "Mahler nannte Das Lied von der Erde eine Sinfonie, gab ihr aber keine Nummer. Warum?"
+    options:
+      - { en: "He feared the “curse of the ninth”", tr: "“Dokuzuncunun laneti”nden korktu", de: "Er fürchtete den „Fluch der Neunten“" }
+      - { en: "Symphonies could not have singers", tr: "Senfonide şarkıcı olamazdı", de: "Sinfonien durften keine Sänger haben" }
+      - { en: "His publisher refused", tr: "Yayıncısı kabul etmedi", de: "Sein Verlag lehnte ab" }
+      - { en: "It began as an opera", tr: "Bir opera olarak başlamıştı", de: "Es begann als Oper" }
+    answer: 0
+    fact:
+      en: "Since Beethoven, no major composer had completed more than nine. Mahler wrote a Ninth anyway, and died in 1911 without hearing either work."
+      tr: "Beethoven’dan beri hiçbir büyük besteci dokuzdan fazla senfoni tamamlamamıştı. Mahler yine de bir Dokuzuncu yazdı ve 1911’de ikisini de duymadan öldü."
+      de: "Seit Beethoven hatte kein bedeutender Komponist mehr als neun vollendet. Mahler schrieb trotzdem eine Neunte und starb 1911, ohne eines der beiden Werke zu hören."
+    links: [mahler-das-lied-von-der-erde]
+    source: "app: content/en/pieces/mahler-das-lied-von-der-erde.md"
+  - id: mahler-das-lied-von-der-erde-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The six songs set German versions of old poems from one country. Which?"
+      tr: "Altı şarkı, tek bir ülkenin eski şiirlerinin Almanca versiyonlarını besteler. Hangi ülkenin?"
+      de: "Die sechs Lieder vertonen deutsche Fassungen alter Gedichte aus einem Land. Aus welchem?"
+    options:
+      - { en: "China", tr: "Çin", de: "China" }
+      - { en: "Japan", tr: "Japonya", de: "Japan" }
+      - { en: "Persia", tr: "İran", de: "Persien" }
+      - { en: "India", tr: "Hindistan", de: "Indien" }
+    answer: 0
+    fact:
+      en: "Hans Bethge’s free versions appeared in 1907 as The Chinese Flute; four of Mahler’s six songs set poems by Li Bai."
+      tr: "Hans Bethge’nin serbest çevirileri 1907’de “Çin Flütü” adıyla yayımlandı; Mahler’in altı şarkısından dördü Li Bai’nin şiirleridir."
+      de: "Hans Bethges freie Nachdichtungen erschienen 1907 als Die chinesische Flöte; vier der sechs Lieder vertonen Gedichte von Li Bai."
+    links: [mahler-das-lied-von-der-erde]
+    source: "app: content/en/pieces/mahler-das-lied-von-der-erde.md"
+  - id: mahler-das-lied-von-der-erde-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The work ends with one German word, “ewig”, repeated until it fades into silence. What does it mean?"
+      tr: "Eser, sessizliğe karışana dek tekrarlanan tek bir Almanca sözcükle biter: “ewig”. Anlamı ne?"
+      de: "Das Werk endet mit einem einzigen Wort, das wiederholt wird, bis es in der Stille verklingt. Mit welchem?"
+    options:
+      - { en: "Forever", tr: "Sonsuza dek", de: "„ewig“" }
+      - { en: "Farewell", tr: "Elveda", de: "„Abschied“" }
+      - { en: "Earth", tr: "Yeryüzü", de: "„Erde“" }
+      - { en: "Spring", tr: "İlkbahar", de: "„Frühling“" }
+    answer: 0
+    fact:
+      en: "The last lines are Mahler’s own, and the final chord never quite resolves; Britten said it seemed “printed on the atmosphere”."
+      tr: "Son dizeler Mahler’in kendisine ait ve son akor hiç tam çözülmez; Britten onun “havaya basılmış” gibi durduğunu söyledi."
+      de: "Die letzten Zeilen stammen von Mahler selbst, und der Schlussakkord löst sich nie ganz auf; Britten sagte, er scheine der Luft eingeprägt."
+    links: [mahler-das-lied-von-der-erde]
+    source: "app: content/en/pieces/mahler-das-lied-von-der-erde.md"
+  - id: mahler-das-lied-von-der-erde-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In the opening drinking song, which nightmare picture comes just before the last refrain?"
+      tr: "Açılıştaki içki şarkısında son nakaratın hemen öncesinde hangi kâbus görüntüsü gelir?"
+      de: "Welches Albtraumbild erscheint im eröffnenden Trinklied kurz vor dem letzten Refrain?"
+    options:
+      - { en: "An ape howling on the graves", tr: "Mezarlarda uluyan bir maymun", de: "Ein Affe heult auf den Gräbern" }
+      - { en: "A wolf at the door", tr: "Kapıda bir kurt", de: "Ein Wolf vor der Tür" }
+      - { en: "A skeleton dancing", tr: "Dans eden bir iskelet", de: "Ein tanzendes Skelett" }
+      - { en: "A raven on a coffin", tr: "Tabutun üstünde bir kuzgun", de: "Ein Rabe auf einem Sarg" }
+    answer: 0
+    fact:
+      en: "The refrain, “Dunkel ist das Leben, ist der Tod” (Dark is life, and dark is death), comes back each time a semitone higher."
+      tr: "“Dunkel ist das Leben, ist der Tod” (Hayat karanlık, ölüm karanlık) nakaratı her dönüşünde yarım ton daha tizden gelir."
+      de: "Der Refrain „Dunkel ist das Leben, ist der Tod“ kehrt jedes Mal einen Halbton höher wieder."
+    links: [mahler-das-lied-von-der-erde]
+    source: "app: content/en/pieces/mahler-das-lied-von-der-erde.md"
+  - id: mahler-das-lied-von-der-erde-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Who conducted the first performance of Das Lied von der Erde, in Munich in November 1911?"
+      tr: "Das Lied von der Erde’nin Kasım 1911’de Münih’teki ilk seslendirmesini kim yönetti?"
+      de: "Wer dirigierte die Uraufführung von Das Lied von der Erde im November 1911 in München?"
+    options:
+      - { en: "Bruno Walter", tr: "Bruno Walter", de: "Bruno Walter" }
+      - { en: "Richard Strauss", tr: "Richard Strauss", de: "Richard Strauss" }
+      - { en: "Willem Mengelberg", tr: "Willem Mengelberg", de: "Willem Mengelberg" }
+      - { en: "Otto Klemperer", tr: "Otto Klemperer", de: "Otto Klemperer" }
+    answer: 0
+    fact:
+      en: "The premiere came six months after Mahler’s death; he never heard the work."
+      tr: "Prömiyer Mahler’in ölümünden altı ay sonraydı; Mahler eseri hiç duymadı."
+      de: "Die Uraufführung fand ein halbes Jahr nach Mahlers Tod statt; er hat das Werk nie gehört."
+    links: [mahler-das-lied-von-der-erde]
+    source: "app: content/en/pieces/mahler-das-lied-von-der-erde.md; content/research/mahler-das-lied-von-der-erde.md"

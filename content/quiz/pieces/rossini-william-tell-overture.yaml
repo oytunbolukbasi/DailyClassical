@@ -1,0 +1,100 @@
+piece: rossini-william-tell-overture
+questions:
+  - id: rossini-william-tell-overture-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The galloping finale of Rossini’s William Tell Overture became the theme of which radio, TV and film hero?"
+      tr: "Rossini’nin Guillaume Tell Uvertürü’nün dörtnala finali radyoda, televizyonda ve sinemada hangi kahramanın tema müziği oldu?"
+      de: "Der Schlussgalopp von Rossinis Ouvertüre zu Wilhelm Tell wurde zur Titelmusik welches Helden aus Radio, Fernsehen und Kino?"
+    options:
+      - { en: The Lone Ranger, tr: The Lone Ranger, de: The Lone Ranger }
+      - { en: Zorro, tr: Zorro, de: Zorro }
+      - { en: Robin Hood, tr: Robin Hood, de: Robin Hood }
+      - { en: Superman, tr: Süpermen, de: Superman }
+    answer: 0
+    fact:
+      en: "Long before that, in 1838, Liszt had arranged the whole overture for piano."
+      tr: "Bundan çok önce, 1838’de, Liszt uvertürün tamamını piyanoya uyarlamıştı."
+      de: "Lange davor, 1838, hatte Liszt die ganze Ouvertüre für Klavier bearbeitet."
+    links: [rossini-william-tell-overture]
+    source: "app: content/en/pieces/rossini-william-tell-overture.md (The big picture)"
+
+  - id: rossini-william-tell-overture-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The William Tell Overture opens with a quiet dawn scene. Which instruments play it?"
+      tr: "Guillaume Tell Uvertürü sessiz bir şafak sahnesiyle açılıyor. Bu sahneyi hangi çalgılar çalıyor?"
+      de: "Die Ouvertüre zu Wilhelm Tell beginnt mit einer stillen Morgenszene. Welche Instrumente spielen sie?"
+    options:
+      - { en: Five solo cellos and basses, tr: Beş solo viyolonsel ve kontrbaslar, de: Fünf Solocelli und Kontrabässe }
+      - { en: Trumpets and horns, tr: Trompetler ve kornolar, de: Trompeten und Hörner }
+      - { en: A string quartet, tr: Bir yaylı dörtlüsü, de: Ein Streichquartett }
+      - { en: Flute and harp, tr: Flüt ve arp, de: Flöte und Harfe }
+    answer: 0
+    fact:
+      en: "Hector Berlioz, who usually disliked Rossini, called the overture “a symphony in four parts”: dawn, storm, pasture and march."
+      tr: "Rossini’yi genelde sevmeyen Hector Berlioz uvertüre “dört bölümlük bir senfoni” dedi: şafak, fırtına, otlak ve marş."
+      de: "Hector Berlioz, der Rossini sonst wenig schätzte, nannte die Ouvertüre „eine Sinfonie in vier Teilen“: Morgen, Gewitter, Weide und Marsch."
+    links: [rossini-william-tell-overture]
+    source: "app: content/en/pieces/rossini-william-tell-overture.md (Summary; The big picture)"
+
+  - id: rossini-william-tell-overture-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "After the storm, a Swiss herdsman’s call is played on a solo instrument. Which?"
+      tr: "Fırtınadan sonra İsviçreli bir çobanın çağrısı solo bir çalgıda duyuluyor. Hangisinde?"
+      de: "Nach dem Gewitter erklingt der Ruf eines Schweizer Hirten auf einem Soloinstrument. Auf welchem?"
+    options:
+      - { en: Cor anglais, tr: İngiliz kornosu, de: Englischhorn }
+      - { en: Trumpet, tr: Trompet, de: Trompete }
+      - { en: Bassoon, tr: Fagot, de: Fagott }
+      - { en: Solo violin, tr: Solo keman, de: Solovioline }
+    answer: 0
+    fact:
+      en: "The tune is a ranz des vaches; the flute echoes it, with a tinkling triangle."
+      tr: "Bu ezgi bir ranz des vaches; flüt onu yankılıyor, bir üçgen de çınlıyor."
+      de: "Die Weise ist ein Kuhreigen (Ranz des vaches); die Flöte antwortet als Echo, dazu klingelt die Triangel."
+    links: [rossini-william-tell-overture]
+    source: "app: content/en/pieces/rossini-william-tell-overture.md (Main ideas)"
+
+  - id: rossini-william-tell-overture-q4
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? After William Tell, Rossini went on to write several more operas."
+      tr: "Efsane mi, gerçek mi? Rossini, Guillaume Tell’den sonra birkaç opera daha yazdı."
+      de: "Mythos oder Wahrheit? Nach Wilhelm Tell schrieb Rossini noch mehrere Opern."
+    answer: myth
+    verdict:
+      en: "Myth. It was his last opera; he lived almost forty more years without writing another."
+      tr: "Efsane. Bu onun son operasıydı; kırk yıla yakın daha yaşadı ama bir daha opera yazmadı."
+      de: "Mythos. Es war seine letzte Oper; er lebte noch fast vierzig Jahre, ohne je wieder eine zu schreiben."
+    fact:
+      en: "He was 37 at the premiere, at the Paris Opéra in 1829; afterwards he wrote sacred music, songs and piano pieces."
+      tr: "Paris Operası’ndaki 1829 prömiyerinde 37 yaşındaydı; sonrasında kilise müziği, şarkılar ve piyano parçaları yazdı."
+      de: "Bei der Uraufführung 1829 an der Pariser Opéra war er 37; danach schrieb er geistliche Musik, Lieder und Klavierstücke."
+    links: [rossini-william-tell-overture]
+    source: "app: content/en/pieces/rossini-william-tell-overture.md (The big picture; Threads); content/research/rossini-william-tell-overture.md (Facts)"
+
+  - id: rossini-william-tell-overture-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Rossini’s opera William Tell is based on a play of 1804 about the Swiss archer. Who wrote it?"
+      tr: "Rossini’nin Guillaume Tell operası, İsviçreli okçuyu anlatan 1804 tarihli bir oyuna dayanıyor. Oyunu kim yazdı?"
+      de: "Rossinis Oper Wilhelm Tell beruht auf einem Schauspiel von 1804 über den Schweizer Schützen. Wer schrieb es?"
+    options:
+      - { en: Friedrich Schiller, tr: Friedrich Schiller, de: Friedrich Schiller }
+      - { en: Johann Wolfgang von Goethe, tr: Johann Wolfgang von Goethe, de: Johann Wolfgang von Goethe }
+      - { en: Victor Hugo, tr: Victor Hugo, de: Victor Hugo }
+      - { en: Pierre Beaumarchais, tr: Pierre Beaumarchais, de: Pierre Beaumarchais }
+    answer: 0
+    fact:
+      en: "With about four hours of music, the opera is rarely staged complete, and the overture is far better known than the opera itself."
+      tr: "Dört saate yakın müziğiyle opera nadiren eksiksiz sahneleniyor; uvertür ise operanın kendisinden çok daha tanınır."
+      de: "Mit rund vier Stunden Musik wird die Oper selten vollständig gespielt; die Ouvertüre ist weit bekannter als die Oper selbst."
+    links: [rossini-william-tell-overture]
+    source: "app: content/en/pieces/rossini-william-tell-overture.md (The big picture)"

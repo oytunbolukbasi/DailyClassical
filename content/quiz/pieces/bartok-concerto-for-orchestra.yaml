@@ -1,0 +1,120 @@
+piece: bartok-concerto-for-orchestra
+questions:
+  - id: bartok-concerto-for-orchestra-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Why did Bartók call this work a “concerto” for orchestra?"
+      tr: "Bartók bu esere neden orkestra için “konçerto” dedi?"
+      de: "Warum nannte Bartók dieses Werk ein „Konzert“ für Orchester?"
+    options:
+      - { en: "Every section gets solo turns", tr: "Her çalgı grubu solo sırası alıyor", de: "Jede Gruppe kommt solistisch zum Zug" }
+      - { en: "It has a solo piano part", tr: "Solo bir piyano partisi var", de: "Es hat einen Solopart für Klavier" }
+      - { en: "The conductor plays a solo", tr: "Şef de solo çalıyor", de: "Der Dirigent spielt ein Solo" }
+      - { en: "It was written for a contest", tr: "Bir yarışma için yazıldı", de: "Es entstand für einen Wettbewerb" }
+    answer: 0
+    fact:
+      en: "In his own note Bartók said the work treats single instruments or groups “in a concertant or soloistic manner”."
+      tr: "Bartók kendi notunda eserin tek tek çalgıları ya da grupları “konçerto gibi, solist gibi” ele aldığını yazdı."
+      de: "In seiner eigenen Einführung schrieb Bartók, das Werk behandle einzelne Instrumente oder Gruppen „konzertierend oder solistisch“."
+    links: [bartok-concerto-for-orchestra]
+    source: "app: content/en/pieces/bartok-concerto-for-orchestra.md (The big picture)"
+
+  - id: bartok-concerto-for-orchestra-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In 1943 a conductor visited the ill Bartók in hospital and offered him $1,000 for a new orchestral work. Who?"
+      tr: "1943’te bir şef hastanede yatan Bartók’u ziyaret etti ve yeni bir orkestra eseri için ona 1.000 dolar önerdi. Kim?"
+      de: "1943 besuchte ein Dirigent den kranken Bartók im Krankenhaus und bot ihm 1.000 Dollar für ein neues Orchesterwerk. Wer?"
+    options:
+      - { en: "Serge Koussevitzky", tr: "Serge Koussevitzky", de: "Serge Koussevitzky" }
+      - { en: "Fritz Reiner", tr: "Fritz Reiner", de: "Fritz Reiner" }
+      - { en: "Arturo Toscanini", tr: "Arturo Toscanini", de: "Arturo Toscanini" }
+      - { en: "Eugene Ormandy", tr: "Eugene Ormandy", de: "Eugene Ormandy" }
+    answer: 0
+    fact:
+      en: "The work was to honour the memory of his wife, Natalie; Koussevitzky conducted the Boston premiere on 1 December 1944."
+      tr: "Eser, Koussevitzky’nin eşi Natalie’nin anısına yazılacaktı; Boston’daki ilk seslendirmeyi 1 Aralık 1944’te Koussevitzky yönetti."
+      de: "Das Werk sollte dem Andenken an seine Frau Natalie gelten; Koussevitzky dirigierte die Bostoner Uraufführung am 1. Dezember 1944."
+    links: [bartok-concerto-for-orchestra]
+    source: "app: content/en/pieces/bartok-concerto-for-orchestra.md (The big picture)"
+
+  - id: bartok-concerto-for-orchestra-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Bartók, ill and nearly silent as a composer, wrote the Concerto for Orchestra in about eight weeks."
+      tr: "Efsane mi, gerçek mi? Hasta olan ve neredeyse beste yapmayı bırakmış Bartók, Orkestra için Konçerto’yu sekiz hafta kadar sürede yazdı."
+      de: "Mythos oder Wahrheit? Bartók, krank und als Komponist fast verstummt, schrieb das Konzert für Orchester in etwa acht Wochen."
+    answer: fact
+    verdict:
+      en: "Fact. He wrote it from 15 August to 8 October 1943, at Saranac Lake in upstate New York."
+      tr: "Gerçek. Eseri 15 Ağustos – 8 Ekim 1943 arasında, New York eyaletinin kuzeyindeki Saranac Lake’te yazdı."
+      de: "Wahrheit. Er schrieb es vom 15. August bis 8. Oktober 1943 in Saranac Lake im Norden des Bundesstaats New York."
+    fact:
+      en: "His illness was later identified as leukaemia; in February 1945 he wrote a new ending for the finale."
+      tr: "Hastalığının lösemi olduğu sonradan anlaşıldı; Şubat 1945’te finale yeni bir son yazdı."
+      de: "Seine Krankheit wurde später als Leukämie erkannt; im Februar 1945 schrieb er einen neuen Schluss für das Finale."
+    links: [bartok-concerto-for-orchestra]
+    source: "app: content/en/pieces/bartok-concerto-for-orchestra.md (The big picture)"
+
+  - id: bartok-concerto-for-orchestra-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The second movement, “The game of pairs”, begins with one instrument alone, tapping out a rhythm. Which?"
+      tr: "İkinci bölüm, “Çiftlerin oyunu”, tek başına bir ritim vuran bir çalgıyla başlıyor. Hangisi?"
+      de: "Der zweite Satz, „Das Spiel der Paare“, beginnt mit einem einzelnen Instrument, das einen Rhythmus klopft. Mit welchem?"
+    options:
+      - { en: "Side drum", tr: "Trampet", de: "Kleine Trommel" }
+      - { en: "Timpani", tr: "Timpani", de: "Pauken" }
+      - { en: "Xylophone", tr: "Ksilofon", de: "Xylofon" }
+      - { en: "Harp", tr: "Arp", de: "Harfe" }
+    answer: 0
+    fact:
+      en: "Then five pairs of wind instruments take turns, each pair playing in parallel at its own fixed distance."
+      tr: "Ardından beş çift üflemeli çalgı sırayla çalıyor; her çift, kendine özgü sabit bir aralıkla paralel ilerliyor."
+      de: "Dann wechseln sich fünf Bläserpaare ab, jedes Paar spielt parallel in seinem eigenen festen Abstand."
+    links: [bartok-concerto-for-orchestra]
+    source: "app: content/en/pieces/bartok-concerto-for-orchestra.md (II. Giuoco delle coppie)"
+
+  - id: bartok-concerto-for-orchestra-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In the fourth movement a jaunty tune breaks in and is mocked with jeering trills. It is widely heard as a parody of a march from which work?"
+      tr: "Dördüncü bölümde neşeli bir ezgi araya giriyor ve alaycı trillerle dalga geçiliyor. Genellikle hangi eserdeki bir marşın parodisi sayılıyor?"
+      de: "Im vierten Satz platzt eine flotte Melodie herein und wird mit höhnischen Trillern verspottet. Man hört darin eine Parodie – auf einen Marsch aus welchem Werk?"
+    options:
+      - { en: "Shostakovich’s Seventh Symphony", tr: "Şostakoviç’in 7. Senfonisi", de: "Schostakowitschs 7. Sinfonie" }
+      - { en: "Mahler’s Fifth Symphony", tr: "Mahler’in 5. Senfonisi", de: "Mahlers 5. Sinfonie" }
+      - { en: "Tchaikovsky’s Sixth Symphony", tr: "Çaykovski’nin 6. Senfonisi", de: "Tschaikowskys 6. Sinfonie" }
+      - { en: "Beethoven’s Third Symphony", tr: "Beethoven’ın 3. Senfonisi", de: "Beethovens 3. Sinfonie" }
+    answer: 0
+    fact:
+      en: "The tune also recalls Lehár’s operetta The Merry Widow; afterwards the violas’ nostalgic melody returns."
+      tr: "Ezgi Lehár’ın Şen Dul operetini de hatırlatıyor; ardından violaların nostaljik ezgisi geri dönüyor."
+      de: "Die Melodie erinnert auch an Lehárs Operette Die lustige Witwe; danach kehrt die wehmütige Weise der Bratschen zurück."
+    links: [bartok-concerto-for-orchestra]
+    source: "app: content/en/pieces/bartok-concerto-for-orchestra.md (IV. Intermezzo interrotto)"
+
+  - id: bartok-concerto-for-orchestra-q6
+    format: four
+    difficulty: hard
+    prompt:
+      en: "The central Elegia uses a kind of sound Bartók made his own: soft, strange noises like a night outdoors. What is it called?"
+      tr: "Ortadaki Elegia, Bartók’un kendine mal ettiği bir ses türünü kullanıyor: açık havada bir gecenin sesleri gibi yumuşak, tuhaf sesler. Adı ne?"
+      de: "Die Elegia in der Mitte nutzt einen Klang, den Bartók zu seinem eigenen machte: leise, seltsame Geräusche wie in einer Nacht im Freien. Wie heißt er?"
+    options:
+      - { en: "Night music", tr: "Gece müziği", de: "Nachtmusik" }
+      - { en: "Musique concrète", tr: "Somut müzik", de: "Musique concrète" }
+      - { en: "Sound mass", tr: "Ses kütlesi", de: "Klangfläche" }
+      - { en: "Impressionism", tr: "İzlenimcilik", de: "Impressionismus" }
+    answer: 0
+    fact:
+      en: "Bartók called the Elegia the work’s “lugubrious death-song”, the dark centre between a stern opening and a life-affirming finale."
+      tr: "Bartók Elegia’yı eserin “kasvetli ölüm şarkısı” diye tanımladı: sert bir açılışla yaşamı olumlayan final arasındaki karanlık merkez."
+      de: "Bartók nannte die Elegia den „düsteren Totengesang“ des Werks, die dunkle Mitte zwischen strengem Beginn und lebensbejahendem Finale."
+    links: [bartok-concerto-for-orchestra]
+    source: "app: content/en/pieces/bartok-concerto-for-orchestra.md (III. Elegia; The big picture)"

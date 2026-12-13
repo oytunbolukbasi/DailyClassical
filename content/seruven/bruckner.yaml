@@ -1,0 +1,337 @@
+# Generated from content/drafts/seruven/bruckner.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: bruckner
+moments:
+- id: bruckner-a
+  letter: A
+  free: true
+  year: 1861
+  title:
+    en: The examiners’ examiner
+    tr: Sınav yapanları sınavdan geçiren
+    de: Der Prüfer der Prüfer
+  place:
+    en: Vienna, Piaristenkirche · 21 November 1861
+    tr: Viyana, Piaristenkirche · 21 Kasım 1861
+    de: Wien, Piaristenkirche · 21. November 1861
+  hook_image: bruckner-A
+  cards:
+  - kind: hook
+    text:
+      en: The cathedral organist of Linz, 37, sits down at a church organ. Today he is the one being examined.
+      tr: Linz Katedrali’nin 37 yaşındaki orgcusu bir kilise orgunun başına oturuyor. Bugün sınava giren o.
+      de: Der Linzer Domorganist, 37 Jahre alt, setzt sich an eine Kirchenorgel. Heute wird er selbst geprüft.
+    status: D
+  - kind: text
+    text:
+      en: In 1855, the year he became cathedral organist in Linz, Bruckner turned to Simon Sechter, Vienna’s great teacher of harmony and counterpoint. For six years he studied with him, mostly by post, and spent weeks in Vienna every Lent and Advent.
+      tr: Linz Katedrali’ne orgcu olduğu 1855’te Bruckner, Viyana’nın armoni ve kontrpuan ustası Simon Sechter’e öğrenci oldu. Altı yıl boyunca çoğunlukla mektupla ders aldı; her yıl Paskalya öncesi perhiz döneminde ve Noel öncesinde haftalarca Viyana’da kaldı.
+      de: 1855, im Jahr seiner Ernennung zum Linzer Domorganisten, wurde Bruckner Schüler Simon Sechters, des großen Wiener Lehrers für Harmonielehre und Kontrapunkt. Sechs Jahre lang lernte er bei ihm, meist auf dem Postweg, und verbrachte jede Fasten- und Adventszeit einige Wochen in Wien.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Sechter.jpg
+      credit: Simon Sechter, lithograph by Joseph Kriehuber, 1840
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: He filled workbook after workbook. Hundreds of pages of his exercises survive, more than 600 in Vienna alone. In 1860 Sechter wrote that he had never had so industrious a pupil, and begged him to rest and not ruin his health.
+      tr: Defter defter alıştırma doldurdu. Bu alıştırmaların yüzlerce sayfası bugün hâlâ duruyor; yalnızca Viyana’da 600’ü aşkın sayfa var. Sechter 1860’ta ona, hiç bu kadar çalışkan bir öğrencisi olmadığını yazdı ve dinlenmesini, sağlığını bozmamasını rica etti.
+      de: Er füllte Heft um Heft. Hunderte Seiten seiner Übungen sind erhalten, allein in Wien mehr als 600. 1860 schrieb ihm Sechter, einen so fleißigen Schüler habe er nie gehabt, und bat ihn, sich zu schonen und seine Gesundheit nicht zu ruinieren.
+    status: D
+  - kind: text
+    text:
+      en: Meanwhile he composed almost nothing. In November 1861, applying to the Vienna Conservatory for a diploma, he explained that his studies had left no time for free composition. He would start, he promised, straight after the examination.
+      tr: Bu arada neredeyse hiç beste yapmadı. Kasım 1861’de Viyana Konservatuvarı’na diploma için başvururken, çalışmalarının serbest besteye vakit bırakmadığını açıkladı. Sınavdan hemen sonra başlayacağına söz verdi.
+      de: Komponiert hat er in dieser Zeit fast nichts. Als er sich im November 1861 am Wiener Konservatorium um ein Diplom bewarb, erklärte er, das Studium habe ihm keine Zeit zum freien Komponieren gelassen. Gleich nach der Prüfung, versprach er, werde er damit beginnen.
+    status: D
+  - kind: text
+    text:
+      en: 'On 19 November four men tested his theory: the Conservatory’s director Josef Hellmesberger, the conductor Johann Herbeck, the opera conductor Otto Dessoff and the registrar. Bruckner later said they hardly knew what to ask next. Herbeck proposed the organ.'
+      tr: '19 Kasım’da dört kişi onu kuramdan sınadı: Konservatuvar müdürü Josef Hellmesberger, şef Johann Herbeck, opera şefi Otto Dessoff ve okulun kayıt sorumlusu. Bruckner’in sonradan anlattığına göre ne soracaklarını bilemez olmuşlardı. Herbeck org sınavını önerdi.'
+      de: 'Am 19. November prüften ihn vier Herren in der Theorie: der Konservatoriumsdirektor Josef Hellmesberger, der Dirigent Johann Herbeck, der Operndirigent Otto Dessoff und der Sekretär des Hauses. Sie wussten, so erzählte Bruckner später, kaum noch, was sie fragen sollten. Herbeck schlug die Orgel vor.'
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Johann_von_Herbeck_Litho.jpg
+      credit: Johann Herbeck, lithograph by Eduard Kaiser, 1858 (Herbeck aged 26–27)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Two days later, in the church, Sechter wrote out a theme of four bars and Herbeck stretched it to eight. Bruckner stared at the sheet for a long time. Then he improvised an introduction and a fugue on it that astonished the examiners.
+      tr: İki gün sonra kilisede Sechter dört ölçülük bir tema yazdı, Herbeck de onu sekiz ölçüye uzattı. Bruckner kâğıda uzun uzun baktı. Sonra bu tema üzerine bir giriş ve bir füg doğaçladı; sınav kurulu hayretler içinde kaldı.
+      de: Zwei Tage später, in der Kirche, schrieb Sechter ein Thema von vier Takten auf, und Herbeck erweiterte es auf acht. Bruckner starrte lange auf das Blatt. Dann improvisierte er darüber eine Einleitung und eine Fuge, die die Prüfer in Staunen versetzte.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Piaristenkirche_Maria_Treu_Wien_2014_06_Bruckner-Gedenktafel.jpg
+      credit: The memorial plaque on the church (1961), photographed 2014. Manfred Werner (Tsui), CC BY-SA 3.0
+      license_url: https://creativecommons.org/licenses/by-sa/3.0/
+  - kind: quote
+    text:
+      en: "“He should have examined us!”"
+      tr: "“Asıl o bizi sınamalıydı!”"
+      de: "„Er hätte uns prüfen sollen.“"
+    original: "„Er hätte uns prüfen sollen.“"
+    attribution:
+      en: Johann Herbeck, after the organ examination, as Bruckner later told it
+      tr: Johann Herbeck, org sınavından sonra; Bruckner’in sonradan anlattığına göre
+      de: Johann Herbeck nach der Orgelprüfung, wie Bruckner es später erzählte
+    status: P
+  - kind: text
+    text:
+      en: The diploma praised his counterpoint and his organ playing. Bruckner kept his promise. With the young conductor Otto Kitzler he studied form and orchestration, and through him discovered Wagner. In 1868 Herbeck brought him to Vienna as a professor.
+      tr: Diploma onun kontrpuanını ve org çalışını övüyordu. Bruckner sözünü tuttu. Genç şef Otto Kitzler’le form ve orkestrasyon çalıştı, onun sayesinde Wagner’i keşfetti. 1868’de Herbeck onu profesör olarak Viyana’ya getirdi.
+      de: Das Diplom lobte seinen Kontrapunkt und sein Orgelspiel. Bruckner hielt Wort. Bei dem jungen Dirigenten Otto Kitzler studierte er Formenlehre und Instrumentation und lernte durch ihn Wagner kennen. 1868 holte ihn Herbeck als Professor nach Wien.
+    status: D
+  - kind: listen
+    piece: bruckner-symphony-4
+    text:
+      en: The organist never left his music. In the Fourth Symphony whole groups of instruments take turns, like an organist changing stops.
+      tr: Orgcu, müziğinden hiç çıkmadı. 4. Senfoni’de bütün çalgı grupları, registerlerini değiştiren bir orgcu gibi sırayla devreye giriyor.
+      de: Der Organist blieb in seiner Musik immer gegenwärtig. In der 4. Sinfonie lösen ganze Instrumentengruppen einander ab, als zöge ein Organist neue Register.
+    status: D
+  - kind: sources
+    items:
+    - 'Crawford Howie, *Anton Bruckner: A Documentary Biography* (2002)'
+    - August Göllerich and Max Auer, *Anton Bruckner*, vol. III/1
+    - Ernst Decsey, *Bruckner. Versuch eines Lebens* (1919)
+- id: bruckner-b
+  letter: B
+  free: false
+  year: 1873
+  title:
+    en: The Wagner Symphony
+    tr: Wagner Senfonisi
+    de: Die Wagner-Sinfonie
+  place:
+    en: Bayreuth · September 1873
+    tr: Bayreuth · Eylül 1873
+    de: Bayreuth · September 1873
+  hook_image: bruckner-B
+  cards:
+  - kind: hook
+    text:
+      en: A Viennese organ professor arrives at Richard Wagner’s door with two symphonies. He wants to dedicate one of them to him.
+      tr: Viyanalı bir org profesörü, elinde iki senfoniyle Richard Wagner’in kapısına geliyor. Bunlardan birini ona ithaf etmek istiyor.
+      de: Ein Wiener Orgelprofessor steht mit zwei Sinfonien vor Richard Wagners Tür. Eine davon möchte er ihm widmen.
+    status: D
+  - kind: text
+    text:
+      en: Wagner was building his festival theatre and said he had no time. Bruckner asked only for a glance at the themes. Wagner found the Second Symphony “really good” but tame. Then he opened the Third, in D minor, and stopped at the trumpet.
+      tr: Wagner festival tiyatrosunu yaptırıyordu; vakti olmadığını söyledi. Bruckner yalnızca temalara bir göz atmasını istedi. Wagner 2. Senfoni’yi “gerçekten iyi” ama fazla uysal buldu. Sonra Re minör 3. Senfoni’yi açtı ve trompette durdu.
+      de: Wagner baute an seinem Festspielhaus und erklärte, er habe keine Zeit. Bruckner bat nur um einen Blick auf die Themen. Die 2. Sinfonie fand Wagner recht gut, aber zu zahm. Dann schlug er die Dritte in d-Moll auf und blieb bei der Trompete hängen.
+    status: P
+  - kind: text
+    text:
+      en: That evening, Bruckner remembered, Wagner embraced him and accepted the dedication. For two and a half hours they talked about music in Vienna. Wagner kept filling his glass with beer, and showed him the spot in the garden where he meant to be buried.
+      tr: Bruckner’in anlattığına göre o akşam Wagner onu kucakladı ve ithafı kabul etti. İki buçuk saat boyunca Viyana’daki müzik hayatını konuştular. Wagner bardağını bira ile doldurup durdu, sonra ona bahçede gömülmek istediği yeri gösterdi.
+      de: Am Abend, so erinnerte sich Bruckner, umarmte ihn Wagner und nahm die Widmung an. Zweieinhalb Stunden sprachen sie über das Wiener Musikleben. Wagner schenkte ihm immer wieder Bier ein und zeigte ihm im Garten die Stelle, an der er begraben sein wollte.
+    status: P
+  - kind: text
+    text:
+      en: 'The next morning Bruckner could not remember which symphony Wagner had chosen. He sent up a note: “Symphony in D minor, where the trumpet begins the theme?” Wagner wrote underneath: “Yes! Yes! Best wishes!” The slip of paper survives in Vienna.'
+      tr: 'Ertesi sabah Bruckner, Wagner’in hangi senfoniyi seçtiğini hatırlayamadı. Bir not gönderdi: “Trompetin temayı başlattığı Re minör senfoni mi?” Wagner altına şunu yazdı: “Evet! Evet! Selamlar!” O kâğıt parçası bugün Viyana’da duruyor.'
+      de: Am nächsten Morgen wusste Bruckner nicht mehr, welche Sinfonie Wagner gewählt hatte. Er schickte einen Zettel hinauf und fragte, ob es die Sinfonie in d-Moll sei, in der die Trompete das Thema beginnt. Wagner schrieb darunter sein Ja, zweimal, mit herzlichen Grüßen. Der Zettel ist in Wien erhalten.
+    status: P
+  - kind: text
+    text:
+      en: Vienna was harder. The Philharmonic turned the Third down more than once. Herbeck put it into a Gesellschaft concert for 16 December 1877, then died seven weeks before. Bruckner, more at home with choirs than orchestras, had to conduct it himself.
+      tr: Viyana daha zorlu çıktı. Filarmoni, 3. Senfoni’yi birden fazla kez geri çevirdi. Herbeck senfoniyi 16 Aralık 1877’deki bir Gesellschaft der Musikfreunde konserine aldı, ama konserden yedi hafta önce öldü. Orkestradan çok korolara alışkın olan Bruckner eseri kendisi yönetmek zorunda kaldı.
+      de: Wien war schwieriger. Die Philharmoniker lehnten die Dritte mehrmals ab. Herbeck setzte sie für den 16. Dezember 1877 auf das Programm eines Gesellschaftskonzerts, starb aber sieben Wochen vorher. Bruckner, im Umgang mit Chören erfahrener als mit Orchestern, musste selbst dirigieren.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Johann_von_Herbeck_Litho.jpg
+      credit: Johann Herbeck
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Some players laughed at him in rehearsal. At the concert the audience drifted out during the finale. At the end only a few remained, among them a seventeen-year-old admirer, Gustav Mahler. Eduard Hanslick wrote that he had not understood the “gigantic symphony”.
+      tr: Provalarda bazı müzisyenler ona güldü. Konserde dinleyiciler finale sırasında birer ikişer salonu terk etti. Sonunda yalnızca birkaç kişi kalmıştı; aralarında on yedi yaşındaki hayranı Gustav Mahler de vardı. Eduard Hanslick bu “dev senfoniyi” anlayamadığını yazdı.
+      de: Bei den Proben lachten einige Musiker über ihn. Im Konzert verließ das Publikum während des Finales nach und nach den Saal. Am Ende waren nur noch wenige da, unter ihnen ein siebzehnjähriger Verehrer, Gustav Mahler. Eduard Hanslick schrieb, er habe die riesige Sinfonie nicht verstanden.
+    status: D
+  - kind: text
+    text:
+      en: 'Bruckner, the publisher Theodor Rättig recalled, begged to be left alone: people wanted nothing to do with him. Rättig had sat through the rehearsals. On the spot he offered to publish the symphony at his own expense, and he did.'
+      tr: 'Yayıncı Theodor Rättig’in anlattığına göre Bruckner yalnız bırakılmak istedi: İnsanlar onunla hiçbir şey yapmak istemiyordu. Rättig provaları baştan sona izlemişti. Oracıkta senfoniyi kendi cebinden basmayı önerdi ve dediğini yaptı.'
+      de: 'Bruckner, so erinnerte sich der Verleger Theodor Rättig, wollte nur noch allein gelassen werden: Die Leute wollten nichts von ihm wissen. Rättig hatte fast alle Proben miterlebt. Noch an Ort und Stelle bot er an, die Sinfonie auf eigene Kosten zu drucken, und tat es.'
+    status: P
+  - kind: listen
+    piece: bruckner-symphony-7
+    text:
+      en: Wagner died in February 1883, while Bruckner was writing the slow movement of his Seventh. Its last pages became a lament for him.
+      tr: Wagner, Bruckner 7. Senfoni’sinin ağır bölümünü yazarken, Şubat 1883’te öldü. O bölümün son sayfaları onun için bir ağıta dönüştü.
+      de: Wagner starb im Februar 1883, während Bruckner am langsamen Satz seiner 7. Sinfonie schrieb. Dessen letzte Seiten wurden zur Totenklage für ihn.
+    status: D
+  - kind: sources
+    items:
+    - Bruckner’s recollection in Hans von Wolzogen, *Erinnerungen an Richard Wagner* (1891)
+    - Theodor Rättig’s account, in Göllerich–Auer, *Anton Bruckner*, vol. IV/1
+    - 'Crawford Howie, *Anton Bruckner: A Documentary Biography* (2002)'
+- id: bruckner-c
+  letter: C
+  free: false
+  year: 1887
+  title:
+    en: "“Hallelujah!” and a closed book"
+    tr: "“Hallelujah!” ve kapanan bir sayfa"
+    de: "„Halleluja!“ und ein geschlossenes Buch"
+  place:
+    en: St. Florian · 4 September 1887
+    tr: Aziz Florian · 4 Eylül 1887
+    de: St. Florian · 4. September 1887
+  hook_image: bruckner-C
+  cards:
+  - kind: hook
+    text:
+      en: On his 63rd birthday Bruckner writes to Munich. His Eighth Symphony is finished at last.
+      tr: Bruckner 63. doğum gününde Münih’e bir mektup yazıyor. 8. Senfonisi sonunda bitti.
+      de: An seinem 63. Geburtstag schreibt Bruckner nach München. Seine 8. Sinfonie ist endlich fertig.
+    status: D
+  - kind: text
+    text:
+      en: The letter went to Hermann Levi, court conductor in Munich, who had given the Seventh a great success there in 1885. Bruckner called him his “artistic father” and asked him to conduct the premiere. Levi answered warmly and asked for the score.
+      tr: Mektup, 1885’te Münih’te 7. Senfoni’yi büyük bir başarıyla yöneten saray şefi Hermann Levi’yeydi. Bruckner ona “sanatçı babam” diyor, ilk seslendirmeyi yönetmesini rica ediyordu. Levi sıcak bir yanıt verdi ve partisyonu istedi.
+      de: Der Brief ging an Hermann Levi, den Münchner Hofkapellmeister, der dort 1885 mit der 7. Sinfonie großen Erfolg gehabt hatte. Bruckner nannte ihn seinen „künstlerischen Vater“ und bat ihn, die Uraufführung zu dirigieren. Levi antwortete herzlich und bat um die Partitur.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Hermann_Levi,_kgl._Hofkapellmeister_in_M%C3%BCnchen,_1875.jpg
+      credit: Hermann Levi, photograph, 1875
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: quote
+    text:
+      en: "“Hallelujah! The Eighth is finished at last, and my artistic father must be the first to hear the news.”"
+      tr: "“Hallelujah! Sekizinci sonunda bitti; bu haberi ilk duyan, sanatçı babam olmalı.”"
+      de: "„Halleluja! Endlich ist die Achte fertig und mein künstlerischer Vater muss der Erste sein, dem diese Kunde wird.“"
+    original: "„Halleluja! Endlich ist die Achte fertig und mein künstlerischer Vater muss der Erste sein, dem diese Kunde wird.“"
+    attribution:
+      en: Bruckner to Hermann Levi, 4 September 1887
+      tr: Bruckner’den Hermann Levi’ye, 4 Eylül 1887
+      de: Bruckner an Hermann Levi, 4. September 1887
+    status: P
+  - kind: text
+    text:
+      en: 'Levi studied the score for days and could not find his way in. On 30 September he wrote to Bruckner’s pupil Josef Schalk: the instrumentation seemed impossible, and the finale was a closed book to him. He dreaded telling Bruckner.'
+      tr: 'Levi partisyonu günlerce inceledi ama içine giremedi. 30 Eylül’de Bruckner’in öğrencisi Josef Schalk’a yazdı: Orkestrasyon ona imkânsız görünüyordu, finale ise tümüyle kapalı bir kutuydu. Bunu Bruckner’e nasıl söyleyeceğini bilemiyordu.'
+      de: Levi studierte die Partitur tagelang und fand keinen Zugang. Am 30. September schrieb er Bruckners Schüler Josef Schalk, die Instrumentation erscheine ihm unmöglich, das Finale sei ihm ganz verschlossen. Er fürchtete sich davor, es Bruckner zu sagen.
+    status: D
+  - kind: text
+    text:
+      en: 'On 7 October Levi wrote to Bruckner himself, as gently as he could: the themes were magnificent, but he could not perform the work as it stood. Schalk reported back that Bruckner was in despair and no longer able to believe in himself.'
+      tr: '7 Ekim’de Levi, olabildiğince yumuşak bir dille Bruckner’in kendisine yazdı: Temalar muhteşemdi, ama eseri bu haliyle seslendiremezdi. Schalk’ın Levi’ye bildirdiğine göre Bruckner umutsuzluk içindeydi ve artık kendine inanamıyordu.'
+      de: 'Am 7. Oktober schrieb Levi an Bruckner selbst, so behutsam er konnte: Die Themen seien großartig, doch so, wie das Werk dastehe, könne er es nicht aufführen. Schalk berichtete, Bruckner sei verzweifelt und könne nicht mehr an sich glauben.'
+    status: D
+  - kind: text
+    text:
+      en: Within weeks he was revising. The new Eighth took until 1890. Along the way he reworked the Fourth and the Third, and then the First. In 1888 he admitted to Levi that Levi had been right.
+      tr: Birkaç hafta içinde düzeltmelere başlamıştı. Yeni 8. Senfoni 1890’a kadar sürdü. Bu arada 4. ve 3. Senfoni’yi, ardından da 1. Senfoni’yi yeniden ele aldı. 1888’de Levi’ye, haklı olduğunu itiraf etti.
+      de: Wenige Wochen später überarbeitete er bereits. Die neue Achte dauerte bis 1890. Nebenbei nahm er sich die Vierte und die Dritte vor, danach die Erste. 1888 gab er Levi gegenüber zu, dass dieser recht gehabt hatte.
+    status: D
+  - kind: text
+    text:
+      en: The revised Eighth triumphed in Vienna in December 1892. But the years of revision had cost him time. The Ninth, begun in August 1887, was still unfinished when he died on 11 October 1896.
+      tr: Yeniden yazılan 8. Senfoni Aralık 1892’de Viyana’da zafer kazandı. Ama düzeltmelerle geçen yıllar ona zaman kaybettirmişti. Ağustos 1887’de başladığı 9. Senfoni, 11 Ekim 1896’da öldüğünde hâlâ bitmemişti.
+      de: Die neue Achte wurde im Dezember 1892 in Wien ein Triumph. Doch die Jahre des Umarbeitens hatten ihn Zeit gekostet. Die Neunte, begonnen im August 1887, war noch unvollendet, als er am 11. Oktober 1896 starb.
+    status: D
+  - kind: listen
+    piece: bruckner-symphony-9
+    text:
+      en: Its slow third movement, finished in November 1894, was the last he completed.
+      tr: Kasım 1894’te biten ağır üçüncü bölüm, tamamlayabildiği son bölüm oldu.
+      de: Ihr langsamer dritter Satz, vollendet im November 1894, war der letzte, den er abschloss.
+    status: D
+  - kind: sources
+    items:
+    - Bruckner’s letters to Hermann Levi, 1887–88
+    - Levi’s letters to Bruckner and Josef Schalk, 1887
+    - 'Crawford Howie, *Anton Bruckner: A Documentary Biography* (2002)'
+- id: bruckner-d
+  letter: D
+  free: false
+  year: 1891
+  title:
+    en: The rector bows
+    tr: Rektör eğiliyor
+    de: Der Rektor verneigt sich
+  place:
+    en: Vienna, Sophiensaal · 11 December 1891
+    tr: Viyana, Sophiensaal · 11 Aralık 1891
+    de: Wien, Sophiensaal · 11. Dezember 1891
+  hook_image: bruckner-D
+  cards:
+  - kind: hook
+    text:
+      en: About three thousand people fill a Vienna ballroom for a new honorary doctor of sixty-seven. Fifty years earlier he carted dung for a village schoolmaster.
+      tr: Yaklaşık üç bin kişi, altmış yedi yaşındaki yeni bir fahri doktor için Viyana’da bir balo salonunu dolduruyor. Elli yıl önce bu adam bir köy öğretmeninin ahırından gübre taşıyordu.
+      de: Rund dreitausend Menschen füllen einen Wiener Ballsaal für einen neuen Ehrendoktor von siebenundsechzig Jahren. Fünfzig Jahre zuvor fuhr er für einen Dorfschulmeister Stallmist aus.
+    status: P
+  - kind: text
+    text:
+      en: 'In October 1841 Bruckner, just seventeen, became assistant teacher in Windhaag, a remote village near the Bohemian border. He rang the church bell at four on summer mornings, played the organ at Mass and taught the youngest children. His cash wage: twelve gulden a year.'
+      tr: Ekim 1841’de, henüz on yedi yaşındaki Bruckner, Bohemya sınırına yakın, ücra bir köy olan Windhaag’da yardımcı öğretmen oldu. Yaz sabahları saat dörtte kilise çanını çalıyor, ayinde org çalıyor, en küçük çocuklara ders veriyordu. Eline geçen para yılda on iki guldendi.
+      de: 'Im Oktober 1841 wurde der gerade siebzehnjährige Bruckner Schulgehilfe in Windhaag, einem abgelegenen Dorf nahe der böhmischen Grenze. Im Sommer läutete er um vier Uhr früh die Kirchenglocke, spielte bei der Messe die Orgel und unterrichtete die Kleinsten. Sein Barlohn: zwölf Gulden im Jahr.'
+    status: P
+  - kind: text
+    text:
+      en: Schoolmaster Franz Fuchs also set him to farm work, even carting dung. The two did not get on. After sixteen months Bruckner asked the abbey of St. Florian for a transfer. In Kronstorf, from January 1843, he felt, he said, as if in heaven.
+      tr: Okulun öğretmeni Franz Fuchs onu tarla işlerinde de çalıştırıyor, ahırdan gübre bile taşıtıyordu. İkisi anlaşamadı. On altı ay sonra Bruckner, Aziz Florian Manastırı’ndan tayinini istedi. Ocak 1843’ten itibaren çalıştığı Kronstorf’ta, kendi deyişiyle, cennette gibiydi.
+      de: Schulmeister Franz Fuchs zog ihn auch zur Arbeit in seiner kleinen Landwirtschaft heran, bis hin zum Ausfahren von Stallmist. Die beiden verstanden sich nicht. Nach sechzehn Monaten bat Bruckner das Stift St. Florian um Versetzung. In Kronstorf, ab Januar 1843, fühlte er sich nach eigenen Worten wie im Himmel.
+    status: P
+  - kind: text
+    text:
+      en: 'Thirty years later, a professor at the Vienna Conservatory, he applied to teach harmony at the university. In May 1874 Eduard Hanslick, its professor of music history, advised against him: Bruckner, he wrote, lacked the education a university required. The faculty voted no.'
+      tr: 'Otuz yıl sonra, artık Viyana Konservatuvarı’nda profesörken, üniversitede armoni dersi vermek için başvurdu. Mayıs 1874’te üniversitenin müzik tarihi profesörü Eduard Hanslick başvurunun reddedilmesini önerdi: Ona göre Bruckner, bir üniversitenin gerektirdiği eğitimden yoksundu. Fakülte hayır dedi.'
+      de: 'Dreißig Jahre später, inzwischen Professor am Wiener Konservatorium, bewarb er sich um einen Lehrauftrag für Harmonielehre an der Universität. Im Mai 1874 riet Eduard Hanslick, dort Professor für Musikgeschichte, ab: Bruckner fehle die Bildung, die eine Universität verlange. Die Fakultät lehnte ab.'
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Eduard_Hanslick_1880.jpg
+      credit: Portrait of Eduard Hanslick, partly coloured wood engraving, 1880
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: He applied again in 1875, with friends of the minister behind him. This time Hanslick had to declare he had no objection, and in November Bruckner became a lecturer, unpaid. His Monday-evening classes filled up; students came there to applaud him after his concerts.
+      tr: 1875’te, bakanın dostlarının desteğiyle yeniden başvurdu. Bu kez Hanslick bir itirazı olmadığını bildirmek zorunda kaldı ve Bruckner kasımda ücretsiz öğretim görevlisi oldu. Pazartesi akşamları verdiği dersler doldu taştı; öğrenciler konserlerinden sonra onu derste alkışlamaya geliyordu.
+      de: 1875 bewarb er sich erneut, diesmal mit Freunden des Ministers im Rücken. Nun musste Hanslick erklären, er habe keine Einwände, und im November wurde Bruckner Lektor, unbesoldet. Seine Montagabend-Vorlesungen füllten sich, und nach seinen Konzerten kamen Studenten, um ihn dort zu beklatschen.
+    status: P
+  - kind: text
+    text:
+      en: In 1891 the university made him an honorary doctor of philosophy. On 7 November the rector, Adolf Exner, handed him the diploma, and Bruckner, it was reported, replied in a touchingly awkward way. It was the first such doctorate the university had given a composer.
+      tr: 1891’de üniversite ona fahri felsefe doktorası verdi. 7 Kasım’da rektör Adolf Exner diplomasını eline verdi; anlatıldığına göre Bruckner dokunaklı bir beceriksizlikle karşılık verdi. Üniversitenin bir besteciye verdiği ilk fahri doktoraydı bu.
+      de: 1891 ernannte ihn die Universität zum Ehrendoktor der Philosophie. Am 7. November überreichte ihm Rektor Adolf Exner das Diplom, und Bruckner antwortete, wie berichtet wird, in rührend unbeholfener Weise. Es war das erste Ehrendoktorat der Universität für einen Komponisten.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Adolf_Exner.JPG
+      credit: Photograph of Adolf Exner
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: quote
+    text:
+      en: "“I bow before the former assistant teacher of Windhaag.”"
+      tr: "“Windhaag’ın eski yardımcı öğretmeninin önünde eğiliyorum.”"
+      de: "„Ich beuge mich vor dem ehemaligen Unterlehrer von Windhaag.“"
+    original: "„Ich beuge mich vor dem ehemaligen Unterlehrer von Windhaag.“"
+    attribution:
+      en: Rector Adolf Exner, Vienna, 11 December 1891, as handed down
+      tr: Rektör Adolf Exner, Viyana, 11 Aralık 1891 (aktarıldığı biçimiyle)
+      de: Rektor Adolf Exner, Wien, 11. Dezember 1891, wie überliefert
+    status: P
+  - kind: text
+    text:
+      en: That night the students’ choral society sang, speeches were made, and telegrams from many cities were read out. Bruckner thanked them in a few simple words. To the university he dedicated his First Symphony, newly revised.
+      tr: O gece öğrenci korosu şarkılar söyledi, konuşmalar yapıldı, pek çok şehirden gelen telgraflar okundu. Bruckner birkaç yalın sözle teşekkür etti. Yeni elden geçirdiği 1. Senfonisi’ni üniversiteye ithaf etti.
+      de: An jenem Abend sang der Akademische Gesangverein, es wurden Reden gehalten und Telegramme aus vielen Städten verlesen. Bruckner dankte mit wenigen schlichten Worten. Der Universität widmete er seine 1. Sinfonie, die er gerade überarbeitet hatte.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Redoute-Die_Gartenlaube_(1888)_077.jpg
+      credit: "“Wiener Fasching: Maskenredoute in dem Sofiensaale”, Die Gartenlaube 1888, p. 77"
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: listen
+    piece: bruckner-symphony-4
+    text:
+      en: With his 1874 application he had sent the faculty two movements of a symphony he had just written, his Fourth. The recording in the app was made in the Sophiensaal.
+      tr: '1874’teki başvurusuyla birlikte fakülteye yeni yazdığı bir senfoninin iki bölümünü göndermişti: 4. Senfonisi’nin. Uygulamadaki kayıt da Sophiensaal’da yapıldı.'
+      de: 'Mit seiner Bewerbung hatte er der Fakultät 1874 zwei Sätze einer gerade entstandenen Sinfonie geschickt: seiner Vierten. Die Aufnahme in der App entstand im Sophiensaal.'
+    status: D
+  - kind: sources
+    items:
+    - 'Crawford Howie, *Anton Bruckner: A Documentary Biography* (2002)'
+    - Ernst Decsey, *Bruckner. Versuch eines Lebens* (1919)
+    - Wilhelm J. Hochreiter, *Anton Bruckner als Lehrer* (2024)
+    - "*Anton Bruckner Chronologie* (Austrian Academy of Sciences)"
+    - University of Vienna, *650 plus*

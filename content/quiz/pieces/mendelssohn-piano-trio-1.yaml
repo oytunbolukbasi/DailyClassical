@@ -1,0 +1,100 @@
+piece: mendelssohn-piano-trio-1
+questions:
+  - id: mendelssohn-piano-trio-1-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Which composer reviewed Mendelssohn’s Piano Trio No. 1 as “the master trio of our time”?"
+      tr: "Mendelssohn’un 1. Piyano Triosu için “zamanımızın usta triosu” diyen besteci kimdi?"
+      de: "Welcher Komponist nannte Mendelssohns Klaviertrio Nr. 1 „das Meistertrio der Gegenwart“?"
+    options:
+      - { en: Robert Schumann, tr: Robert Schumann, de: Robert Schumann }
+      - { en: Franz Liszt, tr: Franz Liszt, de: Franz Liszt }
+      - { en: Frédéric Chopin, tr: Frédéric Chopin, de: Frédéric Chopin }
+      - { en: Richard Wagner, tr: Richard Wagner, de: Richard Wagner }
+    answer: 0
+    fact:
+      en: "He set it beside the great trios of Beethoven and Schubert, which had held that place in their own day."
+      tr: "Onu, kendi zamanlarında bu yeri tutmuş Beethoven ve Schubert’in büyük triolarının yanına koydu."
+      de: "Er stellte es neben die großen Trios von Beethoven und Schubert, die diesen Rang zu ihrer Zeit innehatten."
+    links: [mendelssohn-piano-trio-1]
+    source: "app: content/en/pieces/mendelssohn-piano-trio-1.md (The big picture); content/research/mendelssohn-piano-trio-1.md (Henle preface)"
+
+  - id: mendelssohn-piano-trio-1-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The trio opens with a long, dark song over restless piano chords. Which instrument sings it?"
+      tr: "Trio, huzursuz piyano akorlarının üzerinde uzun, karanlık bir şarkıyla açılır. Bu şarkıyı hangi çalgı söyler?"
+      de: "Das Trio beginnt mit einem langen, dunklen Gesang über unruhigen Klavierakkorden. Welches Instrument singt ihn?"
+    options:
+      - { en: Cello, tr: Viyolonsel, de: Cello }
+      - { en: Violin, tr: Keman, de: Violine }
+      - { en: Piano, tr: Piyano, de: Klavier }
+      - { en: Violin and piano together, tr: Keman ve piyano birlikte, de: Violine und Klavier zusammen }
+    answer: 0
+    fact:
+      en: "The piano’s hands alternate so quickly underneath that the accompaniment seems to shiver."
+      tr: "Altta piyanonun iki eli öyle hızlı sırayla çalar ki eşlik titriyormuş gibi duyulur."
+      de: "Darunter wechseln die Hände des Klaviers so schnell, dass die Begleitung zu zittern scheint."
+    links: [mendelssohn-piano-trio-1]
+    source: "app: content/en/pieces/mendelssohn-piano-trio-1.md (I. Molto allegro agitato)"
+
+  - id: mendelssohn-piano-trio-1-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? The winter view of Leipzig paired with this trio in DailyClassical was painted by Mendelssohn himself."
+      tr: "Efsane mi, gerçek mi? DailyClassical’da bu trioya eşlik eden kış manzaralı Leipzig resmini Mendelssohn’un kendisi yaptı."
+      de: "Mythos oder Wahrheit? Die Winteransicht von Leipzig, die in DailyClassical zu diesem Trio gehört, hat Mendelssohn selbst gemalt."
+    answer: fact
+    verdict:
+      en: "Fact. He was a gifted watercolourist and painted it in 1836 from his first Leipzig lodgings."
+      tr: "Gerçek. Yetenekli bir suluboya ressamıydı; resmi 1836’da Leipzig’deki ilk evinden yaptı."
+      de: "Wahrheit. Er war ein begabter Aquarellmaler und malte das Bild 1836 aus seiner ersten Leipziger Wohnung."
+    fact:
+      en: "Mendelssohn himself played the piano at the trio’s first public performance, at the Leipzig Gewandhaus in February 1840."
+      tr: "Trionun Şubat 1840’ta Leipzig Gewandhaus’taki ilk halka açık seslendirmesinde piyanoyu Mendelssohn kendisi çaldı."
+      de: "Bei der ersten öffentlichen Aufführung im Leipziger Gewandhaus im Februar 1840 saß Mendelssohn selbst am Klavier."
+    links: [mendelssohn-piano-trio-1]
+    source: "app: content/en/pieces/mendelssohn-piano-trio-1.md (painting; The big picture); content/research/mendelssohn-piano-trio-1.md (Painting)"
+
+  - id: mendelssohn-piano-trio-1-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The slow movement sounds like one of Mendelssohn’s short piano pieces shaped like songs. What did he call them?"
+      tr: "Yavaş bölüm, Mendelssohn’un şarkı biçimindeki kısa piyano parçalarından biri gibi duyulur. Bu parçalara ne ad verdi?"
+      de: "Der langsame Satz klingt wie eines von Mendelssohns kurzen Klavierstücken in Liedform. Wie nannte er sie?"
+    options:
+      - { en: Songs without Words, tr: Sözsüz Şarkılar, de: Lieder ohne Worte }
+      - { en: Nocturnes, tr: Noktürnler, de: Nocturnes }
+      - { en: Bagatelles, tr: Bagateller, de: Bagatellen }
+      - { en: Impromptus, tr: Empromptular, de: Impromptus }
+    answer: 0
+    fact:
+      en: "In the Andante the melody passes from piano to violin to cello; Mendelssohn never lets one instrument keep it for long."
+      tr: "Andante’de melodi piyanodan kemana, kemandan viyolonsele geçer; Mendelssohn onu hiçbir çalgıda uzun süre bırakmaz."
+      de: "Im Andante wandert die Melodie vom Klavier zur Violine und zum Cello; kein Instrument darf sie lange behalten."
+    links: [mendelssohn-piano-trio-1]
+    source: "app: content/en/pieces/mendelssohn-piano-trio-1.md (II. Andante con moto tranquillo)"
+
+  - id: mendelssohn-piano-trio-1-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "A composer friend told Mendelssohn that some of the trio’s piano writing sounded old-fashioned, so he rewrote it. Who?"
+      tr: "Besteci bir dostu Mendelssohn’a trionun bazı piyano pasajlarının eski moda durduğunu söyledi; o da bunları yeniden yazdı. Kimdi bu dost?"
+      de: "Ein befreundeter Komponist fand manche Klavierpassagen des Trios altmodisch, und Mendelssohn schrieb sie neu. Wer war es?"
+    options:
+      - { en: Ferdinand Hiller, tr: Ferdinand Hiller, de: Ferdinand Hiller }
+      - { en: Robert Schumann, tr: Robert Schumann, de: Robert Schumann }
+      - { en: Louis Spohr, tr: Louis Spohr, de: Louis Spohr }
+      - { en: Carl Loewe, tr: Carl Loewe, de: Carl Loewe }
+    answer: 0
+    fact:
+      en: "Hiller was a friend of Chopin and Liszt; after his advice the piano part became richer, much harder and the heart of the work."
+      tr: "Hiller, Chopin’in ve Liszt’in dostuydu; onun önerisinden sonra piyano partisi daha zengin, çok daha zor oldu ve eserin kalbine dönüştü."
+      de: "Hiller war ein Freund Chopins und Liszts; nach seinem Rat wurde die Klavierstimme reicher, viel schwerer und zum Herzstück des Werks."
+    links: [mendelssohn-piano-trio-1]
+    source: "app: content/en/pieces/mendelssohn-piano-trio-1.md (The big picture; Threads); content/research/mendelssohn-piano-trio-1.md (Henle preface)"

@@ -1,0 +1,100 @@
+piece: mozart-oboe-concerto
+questions:
+  - id: mozart-oboe-concerto-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "For more than a century, Mozart’s Oboe Concerto was known only as a concerto for another instrument. Which?"
+      tr: "Mozart’ın Obua Konçertosu yüz yılı aşkın bir süre yalnızca başka bir çalgının konçertosu olarak bilindi. Hangi çalgının?"
+      de: "Mehr als ein Jahrhundert lang kannte man Mozarts Oboenkonzert nur als Konzert für ein anderes Instrument. Für welches?"
+    options:
+      - { en: Flute, tr: Flüt, de: Flöte }
+      - { en: Clarinet, tr: Klarnet, de: Klarinette }
+      - { en: Violin, tr: Keman, de: Violine }
+      - { en: Bassoon, tr: Fagot, de: Fagott }
+    answer: 0
+    fact:
+      en: "In 1778, short of time for a Dutch amateur flautist’s commission, Mozart seems to have turned it into a flute concerto in D major."
+      tr: "1778’de Hollandalı amatör bir flütçünün siparişine yetişmekte zorlanan Mozart, eseri Re majörde bir flüt konçertosuna çevirmiş görünüyor."
+      de: "1778 machte Mozart daraus offenbar unter Zeitdruck ein Flötenkonzert in D-Dur, für den Auftrag eines niederländischen Laienflötisten."
+    links: [mozart-oboe-concerto]
+    source: "app: content/en/pieces/mozart-oboe-concerto.md (The big picture)"
+
+  - id: mozart-oboe-concerto-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Mozart wrote the Oboe Concerto in Salzburg in 1777. How old was he?"
+      tr: "Mozart Obua Konçertosu’nu 1777’de Salzburg’da yazdı. Kaç yaşındaydı?"
+      de: "Mozart schrieb das Oboenkonzert 1777 in Salzburg. Wie alt war er?"
+    options:
+      - { en: "14", tr: "14", de: "14" }
+      - { en: "21", tr: "21", de: "21" }
+      - { en: "28", tr: "28", de: "28" }
+      - { en: "33", tr: "33", de: "33" }
+    answer: 1
+    fact:
+      en: "He wrote it for Giuseppe Ferlendis, an oboist from Bergamo who had just joined the Archbishop of Salzburg’s court orchestra."
+      tr: "Eseri, Salzburg Başpiskoposu’nun saray orkestrasına yeni katılan Bergamolu obuacı Giuseppe Ferlendis için yazdı."
+      de: "Er schrieb es für Giuseppe Ferlendis, einen Oboisten aus Bergamo, der gerade in die Salzburger Hofkapelle eingetreten war."
+    links: [mozart-oboe-concerto]
+    source: "app: content/en/pieces/mozart-oboe-concerto.md (The big picture)"
+
+  - id: mozart-oboe-concerto-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Five years later Mozart reused almost the same tune as the concerto’s finale in one of his operas. Which?"
+      tr: "Beş yıl sonra Mozart, konçertonun finalindeki ezginin neredeyse aynısını operalarından birinde yeniden kullandı. Hangisinde?"
+      de: "Fünf Jahre später verwendete Mozart fast dieselbe Melodie wie im Finale des Konzerts in einer seiner Opern. In welcher?"
+    options:
+      - { en: The Abduction from the Seraglio, tr: Saraydan Kız Kaçırma, de: Die Entführung aus dem Serail }
+      - { en: The Marriage of Figaro, tr: Figaro’nun Düğünü, de: Die Hochzeit des Figaro }
+      - { en: Don Giovanni, tr: Don Giovanni, de: Don Giovanni }
+      - { en: The Magic Flute, tr: Sihirli Flüt, de: Die Zauberflöte }
+    answer: 0
+    fact:
+      en: "It became Blonde’s aria “Welche Wonne, welche Lust” (“What joy, what delight”)."
+      tr: "Ezgi, Blonde’un “Welche Wonne, welche Lust” (“Ne mutluluk, ne sevinç”) aryasına dönüştü."
+      de: "Daraus wurde Blondes Arie „Welche Wonne, welche Lust“."
+    links: [mozart-oboe-concerto]
+    source: "app: content/en/pieces/mozart-oboe-concerto.md (III. Rondo)"
+
+  - id: mozart-oboe-concerto-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In Mannheim, a court oboist played the concerto so often that Mozart called it his “cheval de bataille”, his war-horse. Who?"
+      tr: "Mannheim’da bir saray obuacısı konçertoyu o kadar sık çaldı ki Mozart onu bu obuacının “cheval de bataille”ı, savaş atı diye andı. Kimdi?"
+      de: "In Mannheim spielte ein Hofoboist das Konzert so oft, dass Mozart es dessen „Cheval de Bataille“ nannte, sein Paradestück. Wer?"
+    options:
+      - { en: Friedrich Ramm, tr: Friedrich Ramm, de: Friedrich Ramm }
+      - { en: Giuseppe Ferlendis, tr: Giuseppe Ferlendis, de: Giuseppe Ferlendis }
+      - { en: Anton Stadler, tr: Anton Stadler, de: Anton Stadler }
+      - { en: Joseph Leutgeb, tr: Joseph Leutgeb, de: Joseph Leutgeb }
+    answer: 0
+    fact:
+      en: "In February 1778 Mozart wrote home that Ramm had played it for the fifth time and that it was “making a great sensation”."
+      tr: "Mozart Şubat 1778’de babasına, Ramm’ın eseri beşinci kez çaldığını ve “büyük ses getirdiğini” yazdı."
+      de: "Im Februar 1778 schrieb Mozart nach Hause, Ramm habe das Konzert zum fünften Mal gespielt, es mache dort großes Aufsehen."
+    links: [mozart-oboe-concerto]
+    source: "app: content/en/pieces/mozart-oboe-concerto.md (The big picture); content/research/mozart-oboe-concerto.md §4 (Henle preface)"
+
+  - id: mozart-oboe-concerto-q5
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Mozart’s own score of the oboe version survives."
+      tr: "Efsane mi, gerçek mi? Mozart’ın obua versiyonu için kendi eliyle yazdığı partisyon günümüze ulaştı."
+      de: "Mythos oder Wahrheit? Mozarts eigene Partitur der Oboenfassung ist erhalten."
+    answer: myth
+    verdict:
+      en: "Myth. It was lost; in 1920 an old set of parts for the oboe version turned up in the Mozarteum archive in Salzburg."
+      tr: "Efsane. Partisyon kayboldu; 1920’de Salzburg’daki Mozarteum’un arşivinde obua versiyonunun eski bir partiler takımı bulundu."
+      de: "Mythos. Sie ging verloren; 1920 tauchte im Archiv des Mozarteums in Salzburg ein alter Stimmensatz der Oboenfassung auf."
+    fact:
+      en: "An eight-bar sketch in Mozart’s hand, found in 1971, confirmed that the oboe version came first."
+      tr: "1971’de bulunan, Mozart’ın elinden sekiz ölçülük bir taslak, obua versiyonunun önce geldiğini doğruladı."
+      de: "Eine achttaktige Skizze von Mozarts Hand, 1971 entdeckt, bestätigte, dass die Oboenfassung zuerst da war."
+    links: [mozart-oboe-concerto]
+    source: "app: content/en/pieces/mozart-oboe-concerto.md (The big picture)"

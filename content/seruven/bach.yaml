@@ -1,0 +1,498 @@
+# Generated from content/drafts/seruven/bach.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: bach
+moments:
+- id: bach-a
+  letter: A
+  free: true
+  year: 1705
+  title:
+    en: A brawl in Arnstadt
+    tr: Arnstadt’ta bir kavga
+    de: Eine Rauferei in Arnstadt
+  place:
+    en: Arnstadt, Thuringia · 4 August 1705
+    tr: Arnstadt, Thüringen · 4 Ağustos 1705
+    de: Arnstadt, Thüringen · 4. August 1705
+  hook_image: bach-A
+  cards:
+  - kind: hook
+    text:
+      en: The town’s organist, aged 20, walks his cousin home late in the evening. A student with a stick steps into his path.
+      tr: Kasabanın 20 yaşındaki orgcusu, akşamın geç saatinde kuzenini evine bırakıyor. Elinde sopayla bir öğrenci yolunu kesiyor.
+      de: Der Organist der Stadt, 20 Jahre alt, begleitet spätabends seine Cousine nach Hause. Ein Schüler mit einem Stock stellt sich ihm in den Weg.
+    status: D
+  - kind: text
+    text:
+      en: Bach had been organist of Arnstadt’s New Church since 1703. Part of the job was rehearsing the school pupils who sang and played in church, and it went badly. Some of them were hardly younger than he was, and discipline at the school was poor.
+      tr: Bach 1703’ten beri Arnstadt’taki Yeni Kilise’nin orgcusuydu. İşin bir parçası, kilisede şarkı söyleyen ve çalgı çalan okul öğrencilerini çalıştırmaktı ve bu hiç iyi gitmiyordu. Öğrencilerin bazıları ondan pek de küçük değildi, okulda disiplin de zayıftı.
+      de: Seit 1703 war Bach Organist der Neuen Kirche in Arnstadt. Zu seinen Aufgaben gehörte es, mit den Schülern zu proben, die in der Kirche sangen und spielten, und das ging schlecht. Manche von ihnen waren kaum jünger als er, und an der Schule fehlte es an Disziplin.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Arnstadt_1650.jpg
+      credit: Matthäus Merian, view of Arnstadt, from Topographia Superioris Saxoniae (1650)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: The student was Heinrich Geyersbach, a bassoonist. He demanded to know why Bach had insulted him. It came out later that at a rehearsal Bach had called him a “Zippel Fagottist”, a rude name for a bad bassoon player.
+      tr: 'Öğrencinin adı Heinrich Geyersbach’tı, fagot çalıyordu. Bach’tan kendisine neden hakaret ettiğinin hesabını sordu. Sonradan anlaşıldı ki Bach bir provada ona “Zippel Fagottist” demişti: kötü bir fagotçuya söylenen kaba bir lakap.'
+      de: Der Schüler hieß Heinrich Geyersbach und spielte Fagott. Er stellte Bach zur Rede, warum er ihn beleidigt habe. Wie sich später zeigte, hatte Bach ihn bei einer Probe einen „Zippel Fagottist“ genannt, ein derbes Schimpfwort für einen schlechten Fagottisten.
+    status: D
+  - kind: text
+    text:
+      en: Geyersbach struck at him with the stick. Bach went for the sword at his side, and the two grappled until other students pulled them apart. His cousin Barbara Catharina saw it all and later gave evidence for him.
+      tr: Geyersbach ona sopayla saldırdı. Bach belindeki kılıca davrandı, ikisi diğer öğrenciler onları ayırana dek boğuştu. Kuzeni Barbara Catharina her şeyi gördü ve sonra onun lehine tanıklık etti.
+      de: Geyersbach schlug mit dem Stock nach ihm. Bach griff nach dem Degen an seiner Seite, und die beiden rangen miteinander, bis andere Schüler sie trennten. Seine Cousine Barbara Catharina sah alles mit an und sagte später für ihn aus.
+    status: P
+  - kind: text
+    text:
+      en: 'Bach took the matter to the church consistory. It found that Geyersbach had started it: he had spoken first and struck first. But Bach was told he should not have insulted the student, and must learn to get along with his pupils.'
+      tr: 'Bach meseleyi kilise kuruluna taşıdı. Kurul kavgayı Geyersbach’ın başlattığına karar verdi: Önce o laf atmış, önce o vurmuştu. Ama Bach’a da öğrenciye hakaret etmemesi gerektiği, öğrencileriyle geçinmeyi öğrenmesi gerektiği söylendi.'
+      de: 'Bach brachte die Sache vor das Konsistorium. Es stellte fest, dass Geyersbach angefangen hatte: Er hatte zuerst gesprochen und zuerst zugeschlagen. Doch auch Bach bekam zu hören, er hätte den Schüler nicht beleidigen dürfen und müsse lernen, mit seinen Schülern auszukommen.'
+    status: P
+  - kind: text
+    text:
+      en: It did not settle him. That autumn he left on a long journey north without proper leave, and the quarrels with the consistory went on. In 1707 he left Arnstadt for a new post in Mühlhausen.
+      tr: Bu olay onu durultmadı. O sonbahar doğru dürüst izin almadan kuzeye uzun bir yolculuğa çıktı, kurulla tartışmaları da sürdü. 1707’de Arnstadt’tan ayrılıp Mühlhausen’de yeni bir göreve geçti.
+      de: Zur Ruhe brachte ihn das nicht. Im Herbst brach er ohne ausreichenden Urlaub zu einer langen Reise nach Norden auf, und die Streitigkeiten mit dem Konsistorium gingen weiter. 1707 verließ er Arnstadt und trat eine neue Stelle in Mühlhausen an.
+    status: D
+  - kind: listen
+    piece: bach-orchestral-suite-3
+    text:
+      en: Some 25 years later, the hot-headed young organist of Arnstadt wrote the calm Air at the centre of this suite.
+      tr: Yaklaşık 25 yıl sonra, Arnstadt’ın bu öfkeli genç orgcusu, bu süitin ortasındaki sakin Air’i yazdı.
+      de: Etwa 25 Jahre später schrieb der hitzköpfige junge Organist aus Arnstadt das ruhige Air in der Mitte dieser Suite.
+    status: P
+  - kind: sources
+    items:
+    - protocol of the Arnstadt consistory, August 1705
+    - 'Christoph Wolff, *Johann Sebastian Bach: The Learned Musician* (2000)'
+    - Anatoly Milka, “Which of J. S. Bach’s Two Cousins …?”, *Min-Ad* 18 (2021)
+    - Philipp Spitta, *Johann Sebastian Bach* (English edition, 1884)
+- id: bach-b
+  letter: B
+  free: false
+  year: 1705
+  title:
+    en: The walk to Lübeck
+    tr: Lübeck’e yürüyüş
+    de: Der Fußweg nach Lübeck
+  place:
+    en: Arnstadt · autumn 1705
+    tr: Arnstadt · 1705 sonbaharı
+    de: Arnstadt · Herbst 1705
+  hook_image: bach-B
+  cards:
+  - kind: hook
+    text:
+      en: Bach asks for four weeks’ leave to hear a famous organist. He comes back four months later.
+      tr: Bach ünlü bir orgcuyu dinlemek için dört haftalık izin istiyor. Dört ay sonra dönecek.
+      de: Bach bittet um vier Wochen Urlaub, um einen berühmten Organisten zu hören. Zurück kommt er nach vier Monaten.
+    status: D
+  - kind: text
+    text:
+      en: The organist was Dieterich Buxtehude of St Mary’s Church in Lübeck, nearly 70, famous across northern Germany. Lübeck lay about 450 kilometres from Arnstadt. Bach, his obituary says, went on foot.
+      tr: Bu orgcu, Lübeck’teki Meryem Ana Kilisesi’nin orgcusu, 70’ine yaklaşmış, bütün kuzey Almanya’da ünlü Dieterich Buxtehude’ydi. Lübeck, Arnstadt’a 450 kilometre kadar uzaktaydı. Ölüm ilanında yazdığına göre Bach bu yolu yürüyerek gitti.
+      de: Der Organist war Dieterich Buxtehude von der Marienkirche in Lübeck, fast 70 Jahre alt und in ganz Norddeutschland berühmt. Lübeck lag rund 450 Kilometer von Arnstadt entfernt. Bach ging, so sein Nachruf, zu Fuß.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Musical_Company_by_Johannes_Voorhout_(1674).jpg
+      credit: Johannes Voorhout, Musical Company, 1674, Museum für Hamburgische Geschichte; the viol player is presumed to be Buxtehude, Johann Adam Reincken is at the harpsichord
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: He left a cousin, Johann Ernst Bach, to play in his place. Buxtehude’s evening concerts in St Mary’s were famous, and in December 1705 he gave two grand ones, mourning one emperor and honouring the next. Bach almost certainly heard them.
+      tr: Yerine çalması için kuzeni Johann Ernst Bach’ı bıraktı. Buxtehude’nin Meryem Ana Kilisesi’ndeki akşam konserleri ünlüydü; Aralık 1705’te biri ölen imparatorun yasını tutan, öteki yenisini selamlayan iki büyük konser verdi. Bach onları büyük olasılıkla dinledi.
+      de: Als Vertretung ließ er seinen Vetter Johann Ernst Bach zurück. Buxtehudes Abendmusiken in der Marienkirche waren berühmt, und im Dezember 1705 gab er zwei große, eine zur Trauer um den verstorbenen Kaiser, eine zu Ehren des neuen. Bach hat sie mit großer Wahrscheinlichkeit gehört.
+    status: P
+  - kind: text
+    text:
+      en: 'A story goes with Buxtehude’s post: his successor had to marry his eldest daughter. Handel and his friend Mattheson came to look in 1703 and left the next day. Whether the offer was ever put to Bach, no document says.'
+      tr: 'Buxtehude’nin göreviyle ilgili bir hikâye anlatılır: Yerine geçecek kişi onun en büyük kızıyla evlenmek zorundaydı. Händel ve arkadaşı Mattheson 1703’te bakmaya geldi ve ertesi gün döndü. Bu teklifin Bach’a yapılıp yapılmadığını hiçbir belge söylemiyor.'
+      de: 'Um Buxtehudes Amt rankt sich eine Geschichte: Sein Nachfolger musste seine älteste Tochter heiraten. Händel und sein Freund Mattheson sahen sich die Sache 1703 an und reisten am nächsten Tag wieder ab. Ob man das Angebot je Bach machte, sagt kein Dokument.'
+    status: L
+  - kind: text
+    text:
+      en: By early February 1706 he was back. On 21 February the consistory asked where he had been so long. In Lübeck, he said, to learn things about his art. He had asked for four weeks, they replied, and stayed four times as long.
+      tr: Şubat 1706’nın başında dönmüştü. 21 Şubat’ta kilise kurulu ona bu kadar zamandır nerede olduğunu sordu. Lübeck’te, dedi, sanatıyla ilgili bazı şeyleri öğrenmek için. Kurul, dört hafta izin istediğini ve bunun dört katı kaldığını hatırlattı.
+      de: Anfang Februar 1706 war er zurück. Am 21. Februar wollte das Konsistorium wissen, wo er so lange gewesen sei. In Lübeck, sagte er, um in seiner Kunst einiges zu lernen. Er habe nur um vier Wochen gebeten, hielt man ihm vor, und sei viermal so lange fortgeblieben.
+    status: D
+  - kind: text
+    text:
+      en: Then came the real complaints. In the hymns he made surprising variations and mixed in strange notes, so that the congregation was confused. His preludes were too long, and once told, too short. And he still would not rehearse with the pupils.
+      tr: Asıl şikâyetler bundan sonra geldi. İlahilerde şaşırtıcı varyasyonlar yapıyor, araya tuhaf sesler katıyordu; cemaat şaşırıp kalıyordu. Girişleri çok uzundu, uyarılınca da çok kısa. Üstelik öğrencilerle prova yapmaya hâlâ yanaşmıyordu.
+      de: Dann kamen die eigentlichen Klagen. In den Chorälen mache er sonderbare Variationen und mische fremde Töne hinein, sodass die Gemeinde verwirrt werde. Seine Vorspiele seien zu lang gewesen, nach einer Ermahnung zu kurz. Und mit den Schülern probe er noch immer nicht.
+    status: D
+  - kind: listen
+    piece: bach-violin-partita-2
+    text:
+      en: Buxtehude wrote organ chaconnes, music built over a short bass line repeated again and again. Hear the one Bach wrote some fifteen years later, for a single violin.
+      tr: 'Buxtehude org için çakonlar yazmıştı: Kısa bir bas çizgisinin defalarca yinelenmesi üzerine kurulan parçalar. Bach’ın yaklaşık on beş yıl sonra tek bir keman için yazdığı çakonu dinleyin.'
+      de: Buxtehude schrieb Chaconnen für Orgel, Musik über einer kurzen Bassfigur, die immer wieder erklingt. Hören Sie die Chaconne, die Bach etwa fünfzehn Jahre später für eine einzige Violine schrieb.
+    status: D
+  - kind: sources
+    items:
+    - protocol of the Arnstadt consistory, 21 February 1706
+    - obituary by C. P. E. Bach and J. F. Agricola, in Mizler’s *Musikalische Bibliothek* (1754)
+    - Philipp Spitta, *Johann Sebastian Bach* (English edition, 1884)
+- id: bach-c
+  letter: C
+  free: false
+  year: 1717
+  title:
+    en: The contest that never happened
+    tr: Hiç yapılmayan yarışma
+    de: Der Wettstreit, der nie stattfand
+  place:
+    en: Dresden · autumn 1717
+    tr: Dresden · 1717 sonbaharı
+    de: Dresden · Herbst 1717
+  hook_image: bach-C
+  cards:
+  - kind: hook
+    text:
+      en: A grand room fills with courtiers. They have come to hear Bach, 32, take on a celebrated French keyboard player.
+      tr: Görkemli bir salon saray erkânıyla doluyor. Hepsi, 32 yaşındaki Bach’ın ünlü bir Fransız klavye virtüözüyle yarışını dinlemeye gelmiş.
+      de: Ein prächtiger Saal füllt sich mit Gästen vom Hof. Sie wollen hören, wie sich Bach, 32 Jahre alt, mit einem gefeierten französischen Tastenvirtuosen misst.
+    status: P
+  - kind: text
+    text:
+      en: Louis Marchand, organist to the King of France, had come to Dresden and won great praise at the Saxon court. The court’s concertmaster, Jean-Baptiste Volumier, knew Bach, then organist and concertmaster at Weimar, and wanted the two men to compete.
+      tr: Fransa Kralı’nın orgcusu Louis Marchand Dresden’e gelmiş, Saksonya sarayında büyük beğeni toplamıştı. Sarayın konsertmaystırı Jean-Baptiste Volumier, o sırada Weimar’da orgcu ve konsertmaystır olan Bach’ı tanıyordu ve iki adamı yarıştırmak istiyordu.
+      de: Louis Marchand, Organist des französischen Königs, war nach Dresden gekommen und am sächsischen Hof sehr gefeiert worden. Der Konzertmeister des Hofes, Jean-Baptiste Volumier, kannte Bach, damals Organist und Konzertmeister in Weimar, und wollte die beiden gegeneinander antreten lassen.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Louis_Marchand_-_Organiste_du_Roy_-_N%C3%A9_%C3%A0_Lion,_Mort_%C3%A0_Paris_le_17_F%C3%A9vrier_-_1732._Ag%C3%A9_de_61_ans_-_estampe_-_Robert_Pinx._;_Ch._Dupuis_Sculp._-_btv1b8422231g.jpg
+      credit: Charles Dupuis after Robert, engraved portrait of Louis Marchand, 1732, Bibliothèque nationale de France (Gallica btv1b8422231g)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'According to the accounts that later came from Bach’s circle, he first listened to Marchand in secret. Then he sent him a polite note: he would play at sight anything Marchand put before him, if Marchand would do the same.'
+      tr: 'Sonradan Bach’ın çevresinden gelen anlatılara göre, önce Marchand’ı gizlice dinledi. Sonra ona nazik bir not gönderdi: Marchand önüne ne koyarsa ilk görüşte çalacaktı, yeter ki Marchand da aynısını yapsın.'
+      de: 'Nach den Berichten, die später aus Bachs Umfeld kamen, hörte er Marchand zunächst heimlich zu. Dann schickte er ihm ein höfliches Billett: Er werde alles vom Blatt spielen, was Marchand ihm vorlege, wenn Marchand umgekehrt dasselbe tue.'
+    status: P
+  - kind: text
+    text:
+      en: 'A day and a place were fixed: the house of a high minister, probably Count Flemming. A large company gathered. Bach and the judges came on time. Marchand did not. At last someone was sent to his lodgings.'
+      tr: 'Bir gün ve bir yer belirlendi: yüksek rütbeli bir bakanın, büyük olasılıkla Kont Flemming’in konağı. Kalabalık bir topluluk toplandı. Bach ve hakemler vaktinde geldi. Marchand gelmedi. Sonunda kaldığı yere birini gönderdiler.'
+      de: 'Tag und Ort wurden festgelegt: das Haus eines hohen Ministers, wahrscheinlich des Grafen Flemming. Eine große Gesellschaft versammelte sich. Bach und die Schiedsrichter kamen pünktlich, Marchand nicht. Schließlich schickte man jemanden zu seinem Quartier.'
+    status: P
+  - kind: text
+    text:
+      en: 'Marchand had left Dresden early that morning by the fast mail coach. So Bach played alone, to great admiration. A royal gift of 500 thalers, the obituary adds, never reached him: a court servant kept it for himself.'
+      tr: 'Marchand o sabah erkenden hızlı posta arabasıyla Dresden’den ayrılmıştı. Böylece Bach tek başına çaldı ve büyük hayranlık uyandırdı. Ölüm ilanı bir de şunu ekliyor: Kralın gönderdiği 500 taler ona hiç ulaşmadı, saraydan bir görevli parayı cebine indirdi.'
+      de: 'Marchand hatte Dresden am frühen Morgen mit der Extrapost verlassen. So spielte Bach allein und erntete große Bewunderung. Ein königliches Geschenk von 500 Talern, fügt der Nachruf hinzu, erreichte ihn nie: Ein Bediensteter des Hofes behielt es für sich.'
+    status: P
+  - kind: text
+    text:
+      en: 'Every account we have comes from Bach’s side: his son’s obituary, his defender Birnbaum in 1739, his pupil Adlung, who heard it from Bach himself. And Bach, the obituary says, always praised Marchand’s beautiful, very neat playing.'
+      tr: 'Elimizdeki bütün anlatılar Bach’ın tarafından geliyor: oğlunun yazdığı ölüm ilanı, 1739’da onu savunan Birnbaum ve olayı Bach’ın kendi ağzından dinleyen öğrencisi Adlung. Ölüm ilanına göre Bach da Marchand’ın güzel ve çok temiz çalışını hep övdü.'
+      de: 'Alle Berichte, die wir haben, stammen von Bachs Seite: der Nachruf seines Sohnes, sein Verteidiger Birnbaum 1739, sein Schüler Adlung, der die Geschichte von Bach selbst gehört hatte. Und Bach, so der Nachruf, lobte stets Marchands schönes, sehr sauberes Spiel.'
+    status: D
+  - kind: listen
+    piece: bach-keyboard-concerto-1
+    text:
+      en: Hear Bach the keyboard virtuoso, in a concerto that may also have been played for the Dresden court.
+      tr: Klavye virtüözü Bach’ı, belki Dresden sarayında da çalınmış bir konçertoda dinleyin.
+      de: Hören Sie Bach als Tastenvirtuosen, in einem Konzert, das womöglich auch am Dresdner Hof erklang.
+    status: P
+  - kind: sources
+    items:
+    - J. A. Birnbaum, defence of Bach against Scheibe (1739)
+    - obituary by C. P. E. Bach and J. F. Agricola (1754)
+    - Jakob Adlung, *Anleitung zu der musikalischen Gelahrtheit* (1758)
+    - J. N. Forkel, *Über Johann Sebastian Bachs Leben* (1802)
+- id: bach-d
+  letter: D
+  free: false
+  year: 1717
+  title:
+    en: Four weeks under arrest
+    tr: Dört hafta tutukluluk
+    de: Vier Wochen Arrest
+  place:
+    en: Weimar · 6 November 1717
+    tr: Weimar · 6 Kasım 1717
+    de: Weimar · 6. November 1717
+  hook_image: bach-D
+  cards:
+  - kind: hook
+    text:
+      en: 'The duke’s court organist, Bach, 32, is placed under arrest. His offence: insisting on leaving.'
+      tr: 'Dükün saray orgcusu, 32 yaşındaki Bach tutuklanıyor. Suçu: gitmekte direnmek.'
+      de: 'Bach, 32 Jahre alt, Hoforganist des Herzogs, wird in Arrest genommen. Sein Vergehen: Er besteht darauf zu gehen.'
+    status: D
+  - kind: text
+    text:
+      en: Bach had served Duke Wilhelm Ernst of Saxe-Weimar since 1708, from 1714 as concertmaster too. When the old Kapellmeister died in December 1716, the post went not to Bach but to the dead man’s son.
+      tr: Bach 1708’den beri Saksonya-Weimar Dükü Wilhelm Ernst’in hizmetindeydi, 1714’ten itibaren konsertmaystır olarak da. Yaşlı kapelmayster Aralık 1716’da ölünce görev Bach’a değil, ölen adamın oğluna verildi.
+      de: Bach diente Herzog Wilhelm Ernst von Sachsen-Weimar seit 1708, ab 1714 auch als Konzertmeister. Als der alte Kapellmeister im Dezember 1716 starb, ging das Amt nicht an Bach, sondern an den Sohn des Verstorbenen.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Portret_van_Wilhelm_Ernst_von_Sachsen-Weimar,_RP-P-1911-5166.jpg
+      credit: Martin Bernigeroth, engraved portrait of Duke Wilhelm Ernst of Saxe-Weimar, Leipzig, 1683–1733, Rijksmuseum (RP-P-1911-5166)
+      license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  - kind: text
+    text:
+      en: 'In August 1717 Bach accepted a better offer: Kapellmeister to the young Prince Leopold of Anhalt-Köthen. The duke would not release him. Bach kept asking for his dismissal, and kept asking more bluntly.'
+      tr: 'Ağustos 1717’de Bach daha iyi bir teklifi kabul etti: Anhalt-Köthen’in genç prensi Leopold’ün kapelmaysterliği. Dük onu bırakmadı. Bach azledilmesini istemeyi sürdürdü, hem de giderek daha açık sözlülükle.'
+      de: 'Im August 1717 nahm Bach ein besseres Angebot an: Kapellmeister beim jungen Fürsten Leopold von Anhalt-Köthen. Der Herzog wollte ihn nicht ziehen lassen. Bach verlangte weiter seine Entlassung, und das immer unverblümter.'
+    status: D
+  - kind: text
+    text:
+      en: On 6 November, the court secretary noted, Bach was locked in the county judge’s room for stubbornly forcing the issue of his dismissal. He was held there for almost four weeks.
+      tr: Saray kâtibinin notuna göre Bach 6 Kasım’da, azledilmek için inatla diretmesi yüzünden kadı odasına kapatıldı. Orada dört haftaya yakın tutuldu.
+      de: Am 6. November, so vermerkte der Hofsekretär, wurde Bach wegen seiner „Halßstarrigen Bezeugung“ in der Landrichterstube in Arrest genommen. Dort blieb er fast vier Wochen.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Taler_von_Wilhelm_Ernst,_Herzog_von_Sachsen-Weimar,_mit_Ansicht_des_Weimarer_Residenzschlosses,_1717,_Klassik_Stiftung_Weimar,_Museen,_Inv._MM-2022-5004_(Vorderseite).jpg
+      credit: Thaler of Duke Wilhelm Ernst, 1717, with a view of the Weimar palace, Klassik Stiftung Weimar (MM-2022-5004)
+      license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  - kind: text
+    text:
+      en: On 2 December he was set free and dismissed, the record says, in disgrace. Within weeks he was at work in Köthen, at a court with fine musicians and little need for church music.
+      tr: 2 Aralık’ta serbest bırakıldı ve kayda göre gözden düşmüş olarak görevden alındı. Birkaç hafta içinde Köthen’de, iyi müzisyenleri olan ve kilise müziğine pek ihtiyaç duymayan bir sarayda çalışmaya başlamıştı.
+      de: Am 2. Dezember wurde er freigelassen und, so der Vermerk, in Ungnade entlassen. Wenige Wochen später arbeitete er schon in Köthen, an einem Hof mit guten Musikern, der kaum Kirchenmusik brauchte.
+    status: P
+  - kind: text
+    text:
+      en: Did he compose in that room? In 1790 the lexicographer Ernst Ludwig Gerber wrote that Bach wrote *The Well-Tempered Clavier* somewhere that boredom and the lack of any instrument drove him to it. Gerber named no place. The Weimar room is a later guess.
+      tr: O odada beste yaptı mı? Sözlük yazarı Ernst Ludwig Gerber 1790’da, Bach’ın *İyi Düzenlenmiş Klavye*’yi canının sıkıldığı ve elinde hiçbir çalgı olmadığı bir yerde yazdığını ileri sürdü. Gerber bir yer adı vermedi. Weimar’daki oda sonradan yapılmış bir tahmin.
+      de: Hat er in diesem Raum komponiert? Der Lexikograph Ernst Ludwig Gerber schrieb 1790, Bach habe *Das Wohltemperierte Klavier* an einem Ort verfasst, wo ihn Unmut, Langeweile und der Mangel an jedem Instrument dazu getrieben hätten. Einen Ort nannte Gerber nicht. Die Weimarer Arreststube ist eine spätere Vermutung.
+    status: L
+  - kind: listen
+    piece: bach-cello-suite-1
+    text:
+      en: At Köthen, with no organ to play in church, he probably wrote his six suites for cello alone.
+      tr: Köthen’de, kilisede çalacak bir orgu olmadan, solo çello için altı süitini büyük olasılıkla orada yazdı.
+      de: In Köthen, ohne Orgeldienst in der Kirche, schrieb er wahrscheinlich seine sechs Suiten für Violoncello allein.
+    status: P
+  - kind: sources
+    items:
+    - Weimar court secretary’s record, 6 November and 2 December 1717
+    - E. L. Gerber, *Historisch-biographisches Lexicon der Tonkünstler* (1790)
+    - Charles Sanford Terry, notes to his translation of Forkel (1920)
+- id: bach-e
+  letter: E
+  free: false
+  year: 1730
+  title:
+    en: "“Incorrigible”"
+    tr: "“Düzelmez”"
+    de: "„Unverbesserlich“"
+  place:
+    en: Leipzig · 28 October 1730
+    tr: Leipzig · 28 Ekim 1730
+    de: Leipzig · 28. Oktober 1730
+  hook_image: bach-E
+  cards:
+  - kind: hook
+    text:
+      en: Seven years into his post as Thomaskantor, Bach, 45, writes to an old school friend in faraway Danzig. He wants to leave.
+      tr: Thomaskantor olarak yedinci yılındaki 45 yaşındaki Bach, uzak Danzig’deki eski bir okul arkadaşına yazıyor. Gitmek istiyor.
+      de: Im siebten Jahr als Thomaskantor schreibt Bach, 45 Jahre alt, einem alten Schulfreund im fernen Danzig. Er will fort.
+    status: D
+  - kind: text
+    text:
+      en: Leipzig had chosen him in 1723, after Telemann declined and Graupner’s employer refused to let him go. Bach was to provide music for the city’s main churches and teach at St Thomas School. He paid a colleague to take his Latin lessons.
+      tr: Leipzig onu 1723’te, Telemann teklifi geri çevirdikten ve Graupner’in efendisi onu bırakmayı reddettikten sonra seçmişti. Bach kentin başlıca kiliselerinin müziğini sağlayacak, Thomas Okulu’nda ders verecekti. Latince derslerini kendi parasıyla bir meslektaşına devretti.
+      de: Leipzig hatte ihn 1723 gewählt, nachdem Telemann abgesagt und Graupners Dienstherr diesen nicht freigegeben hatte. Bach sollte die Musik der Hauptkirchen besorgen und an der Thomasschule unterrichten. Seine Lateinstunden überließ er gegen Bezahlung einem Kollegen.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Thomaskirche_und_-schule_1723.jpg
+      credit: Johann Gottfried Krügner, St Thomas Church and School, engraving, 1723, Stadtgeschichtliches Museum Leipzig (via Deutsche Fotothek)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: On 2 August 1730 the town council discussed him. He had gone on journeys without leave, they complained; he neglected his singing classes; he did nothing. The minutes call him incorrigible. The council voted to hold back part of his income.
+      tr: '2 Ağustos 1730’da kent meclisi onu görüştü. Şikâyetler sıralandı: İzin almadan yolculuğa çıkmış, şan derslerini savsaklamış, hiçbir şey yapmamıştı. Tutanakta onun için “düzelmez” deniyor. Meclis gelirinin bir kısmını kesme kararı aldı.'
+      de: Am 2. August 1730 befasste sich der Rat der Stadt mit ihm. Er sei ohne Erlaubnis verreist, hieß es, vernachlässige den Gesangsunterricht und tue nichts. Das Protokoll nennt ihn unverbesserlich. Der Rat beschloss, einen Teil seiner Einkünfte einzubehalten.
+    status: D
+  - kind: text
+    text:
+      en: 'Three weeks later Bach handed the council a memorandum on what well-ordered church music needed. He listed his pupils by name: seventeen usable, twenty not yet usable, seventeen useless. The council let it drop.'
+      tr: 'Üç hafta sonra Bach meclise, düzgün bir kilise müziğinin nelere ihtiyaç duyduğunu anlatan bir muhtıra sundu. Öğrencilerini tek tek adlarıyla sıraladı: on yedisi işe yarar, yirmisi henüz işe yaramaz, on yedisi işe yaramaz. Meclis konuyu kapattı.'
+      de: 'Drei Wochen später reichte Bach dem Rat einen „Entwurff einer wohlbestallten Kirchen Music“ ein. Er führte seine Schüler namentlich auf: siebzehn brauchbare, zwanzig noch nicht brauchbare, siebzehn untüchtige. Der Rat ließ die Sache auf sich beruhen.'
+    status: D
+  - kind: text
+    text:
+      en: To Georg Erdmann, who had travelled north with him to school in Lüneburg as boys, he set out his grievances. The post paid less than promised, Leipzig was expensive, and the authorities were “very strange folks, with small love for music”.
+      tr: Çocukken onunla birlikte Lüneburg’daki okula gitmek için kuzeye yolculuk etmiş olan Georg Erdmann’a dertlerini tek tek yazdı. Görev söylendiği kadar kazandırmıyordu, Leipzig pahalıydı, yöneticiler de “müziğe pek gönül vermemiş, çok tuhaf insanlar”dı.
+      de: Georg Erdmann, der als Junge mit ihm nach Lüneburg auf die Schule gezogen war, schilderte er seine Klagen. Das Amt bringe weniger ein als versprochen, Leipzig sei teuer, und die Obrigkeit sei wunderlich und der Musik wenig ergeben.
+    status: D
+  - kind: text
+    text:
+      en: Even the city’s good health cost him. Funerals brought him fees, he explained, but the air was healthy, and in the past year he had lost over 100 thalers of them. Could Erdmann find him a post in Danzig?
+      tr: Kentin sağlıklı olması bile ona pahalıya patlıyordu. Cenazelerden ücret aldığını, ama hava sağlıklı olduğu için geçen yıl bu ücretlerden 100 talerden fazla kaybettiğini anlattı. Erdmann ona Danzig’de bir görev bulabilir miydi?
+      de: Sogar die gesunde Stadt kostete ihn Geld. Beerdigungen brachten ihm Gebühren, erklärte er, doch die Luft sei gesund, und im vergangenen Jahr seien ihm über 100 Taler davon entgangen. Ob Erdmann ihm eine Stelle in Danzig verschaffen könne?
+    status: D
+  - kind: text
+    text:
+      en: Nothing came of it. Bach stayed in Leipzig for twenty more years. Much of his freedom he found outside the churches, with the Collegium Musicum, students and professional musicians who gave weekly concerts at Zimmermann’s coffee house.
+      tr: Bundan bir şey çıkmadı. Bach yirmi yıl daha Leipzig’de kaldı. Özgürlüğünün büyük kısmını kiliselerin dışında, Zimmermann’ın kahvehanesinde her hafta konser veren öğrenci ve profesyonel müzisyenlerden oluşan Collegium Musicum’la buldu.
+      de: Daraus wurde nichts. Bach blieb noch zwanzig Jahre in Leipzig. Viel von seiner Freiheit fand er außerhalb der Kirchen, im Collegium musicum, einer Gesellschaft von Studenten und Berufsmusikern, die wöchentlich in Zimmermanns Kaffeehaus spielte.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Zimmermannsches_Caffeehaus.jpg
+      credit: Johann Georg Schreiber, Zimmermann’s coffee house in the Katharinenstraße, Leipzig, engraving, c. 1720 (detail)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: listen
+    piece: bach-double-violin-concerto
+    text:
+      en: Bach probably wrote this concerto for those coffee-house concerts, in 1730 or soon after.
+      tr: Bach bu konçertoyu büyük olasılıkla o kahvehane konserleri için, 1730’da ya da hemen sonrasında yazdı.
+      de: Dieses Konzert schrieb Bach wahrscheinlich für die Konzerte im Kaffeehaus, 1730 oder kurz danach.
+    status: P
+  - kind: sources
+    items:
+    - minutes of the Leipzig town council, 2 August 1730
+    - Bach’s memorandum to the council, 23 August 1730
+    - Bach to Georg Erdmann, 28 October 1730
+    - Philipp Spitta, *Johann Sebastian Bach* (English edition, 1884)
+- id: bach-f
+  letter: F
+  free: false
+  year: 1747
+  title:
+    en: "“Old Bach has arrived”"
+    tr: "“Yaşlı Bach geldi”"
+    de: "„Der alte Bach ist gekommen“"
+  place:
+    en: Potsdam · 7 May 1747
+    tr: Potsdam · 7 Mayıs 1747
+    de: Potsdam · 7. Mai 1747
+  hook_image: bach-F
+  cards:
+  - kind: hook
+    text:
+      en: King Frederick II of Prussia is about to play the flute with his musicians. Then he reads the list of new arrivals.
+      tr: Prusya Kralı II. Friedrich müzisyenleriyle flüt çalmak üzere. Sonra şehre yeni gelenlerin listesini okuyor.
+      de: König Friedrich II. von Preußen will gerade mit seinen Musikern Flöte spielen. Da liest er die Liste der neu Angekommenen.
+    status: P
+  - kind: text
+    text:
+      en: Bach, 62, had come to see his son Carl Philipp Emanuel, the king’s harpsichordist, bringing his eldest, Wilhelm Friedemann. Frederick, a keen flautist, had asked more than once when the father would come.
+      tr: 62 yaşındaki Bach, en büyük oğlu Wilhelm Friedemann’la birlikte, kralın klavsenciliğini yapan oğlu Carl Philipp Emanuel’i görmeye gelmişti. Hevesli bir flütçü olan Friedrich, babanın ne zaman geleceğini birkaç kez sormuştu.
+      de: Bach, 62 Jahre alt, war gekommen, um seinen Sohn Carl Philipp Emanuel zu besuchen, Cembalist des Königs, und hatte seinen Ältesten, Wilhelm Friedemann, mitgebracht. Friedrich, ein eifriger Flötist, hatte mehrmals gefragt, wann der Vater komme.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Friedrich_der_Gro%C3%9Fe_(1746)_-_Google_Art_Project.jpg
+      credit: Antoine Pesne, Friedrich der Große, 1746, Sanssouci (Stiftung Preußische Schlösser und Gärten)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'As Friedemann later told it, the king turned to his musicians and said: “Gentlemen, Old Bach has arrived.” The concert was called off, and Bach was sent for at once, still in his travelling clothes.'
+      tr: Friedemann’ın sonradan anlattığına göre kral müzisyenlerine dönüp “Beyler, yaşlı Bach geldi” dedi. Konser iptal edildi, Bach hemen, daha yol kıyafetlerini bile değiştirmeden saraya çağrıldı.
+      de: Wie Friedemann später erzählte, wandte sich der König an seine Musiker und verkündete, der alte Bach sei gekommen. Das Konzert fiel aus, und Bach wurde sofort geholt, noch in Reisekleidern.
+    status: P
+  - kind: text
+    text:
+      en: The king led him from room to room to try his new fortepianos by Gottfried Silbermann. Then Frederick gave him a theme and asked for a fugue on it, made up on the spot. Bach played one. A Berlin newspaper reported it days later.
+      tr: Kral onu odadan odaya dolaştırıp Gottfried Silbermann’ın yaptığı yeni fortepiyanlarını denetti. Sonra Friedrich ona bir tema verdi ve bunun üzerine o anda doğaçlanmış bir füg istedi. Bach çaldı. Birkaç gün sonra bir Berlin gazetesi olayı haber yaptı.
+      de: Der König führte ihn von Raum zu Raum, um seine neuen Fortepianos von Gottfried Silbermann auszuprobieren. Dann gab Friedrich ihm ein Thema und verlangte eine Fuge darüber, aus dem Stegreif. Bach spielte sie. Eine Berliner Zeitung berichtete wenige Tage später davon.
+    status: P
+  - kind: text
+    text:
+      en: 'Asked for a fugue in six voices, Bach chose a theme of his own. Back in Leipzig he went further: he worked the king’s theme into a six-part fugue, a set of canons and a trio sonata with a flute part, the king’s instrument.'
+      tr: 'Altı sesli bir füg istenince Bach kendi temasını seçti. Leipzig’e dönünce daha da ileri gitti: Kralın temasını altı sesli bir füge, bir dizi kanona ve kralın çalgısı flütün de yer aldığı bir triyo sonata dönüştürdü.'
+      de: 'Um eine sechsstimmige Fuge gebeten, wählte Bach ein eigenes Thema. Zurück in Leipzig ging er weiter: Er verarbeitete das Thema des Königs zu einer sechsstimmigen Fuge, einer Reihe von Kanons und einer Triosonate mit einer Flötenstimme, dem Instrument des Königs.'
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Ricercar_a_6_BWV_1079.jpg
+      credit: First page of Bach’s autograph of the six-part Ricercar, 1747, Staatsbibliothek zu Berlin
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: quote
+    text:
+      en: "“a musical offering, of which the noblest portion is the work of Your Majesty’s illustrious hand.”"
+      tr: "“En soylu bölümü bizzat Majestelerinin yüce elinden çıkan bir müzik sunusu.”"
+      de: "„ein Musicalisches Opfer, dessen edelster Theil von Deroselben hoher Hand selbst herrühret“"
+    original: "„ein Musicalisches Opfer, dessen edelster Theil von Deroselben hoher Hand selbst herrühret“"
+    attribution:
+      en: Bach, dedication to Frederick II, 7 July 1747 (translated by C. S. Terry, 1920)
+      tr: Bach, II. Friedrich’e ithaf, 7 Temmuz 1747
+      de: Bach, Widmung an Friedrich II., 7. Juli 1747
+    status: D
+  - kind: text
+    text:
+      en: Bach had the work engraved and printed in 200 copies. He gave most of them away to friends. No reply from the king is known.
+      tr: Bach eseri gravürle bastırdı, 200 kopya. Çoğunu dostlarına hediye etti. Kraldan gelmiş bir yanıt bilinmiyor.
+      de: Bach ließ das Werk stechen und in 200 Exemplaren drucken. Die meisten verschenkte er an Freunde. Eine Antwort des Königs ist nicht bekannt.
+    status: P
+  - kind: listen
+    piece: bach-brandenburg-concerto-5
+    text:
+      en: Flute, violin and harpsichord, the same trio as the king’s sonata, lead this concerto.
+      tr: 'Bu konçertoyu, kralın sonatındaki üçlünün aynısı yönetiyor: flüt, keman ve klavsen.'
+      de: Flöte, Violine und Cembalo, dieselbe Besetzung wie in der Sonate für den König, führen dieses Konzert an.
+    status: D
+  - kind: sources
+    items:
+    - report in the *Berlinische Nachrichten*, 11 May 1747
+    - Bach’s dedication of the *Musical Offering*, 7 July 1747
+    - J. N. Forkel, *Über Johann Sebastian Bachs Leben* (1802), translated by C. S. Terry (1920)
+- id: bach-g
+  letter: G
+  free: false
+  year: 1750
+  title:
+    en: The oculist
+    tr: Göz doktoru
+    de: Der Okulist
+  place:
+    en: Leipzig · end of March 1750
+    tr: Leipzig · Mart 1750 sonu
+    de: Leipzig · Ende März 1750
+  hook_image: bach-G
+  cards:
+  - kind: hook
+    text:
+      en: Bach, 65 and nearly blind, lets a travelling English eye surgeon operate on him.
+      tr: 65 yaşındaki, gözleri neredeyse görmeyen Bach, gezgin bir İngiliz göz cerrahının kendisini ameliyat etmesine razı oluyor.
+      de: Bach, 65 Jahre alt und fast blind, lässt sich von einem reisenden englischen Augenarzt operieren.
+    status: D
+  - kind: text
+    text:
+      en: His sight had been failing for some time. In spring 1750 the English oculist John Taylor, who toured Europe advertising his cures, came to Leipzig. He operated on Bach at the end of March, and again about a week later.
+      tr: Gözleri bir süredir zayıflıyordu. 1750 baharında, Avrupa’yı dolaşıp tedavilerinin reklamını yapan İngiliz göz doktoru John Taylor Leipzig’e geldi. Bach’ı mart sonunda ameliyat etti, yaklaşık bir hafta sonra da yeniden.
+      de: Sein Augenlicht hatte schon länger nachgelassen. Im Frühjahr 1750 kam der englische Okulist John Taylor nach Leipzig, der durch Europa reiste und für seine Kuren warb. Er operierte Bach Ende März und etwa eine Woche später ein zweites Mal.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Joannes_Taylor_Medicus.jpg
+      credit: Anonymous engraved portrait of John Taylor, first half of the 18th century, National Library of Medicine
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'Taylor’s method was couching: pushing the clouded lens aside inside the eye with a needle. Both operations failed. Bach was left blind, and the treatment that followed, his biographer Forkel wrote, undermined his strong constitution.'
+      tr: Taylor’ın yöntemi, bulanıklaşmış merceği bir iğneyle gözün içinde yana itmekti. İki ameliyat da başarısız oldu. Bach tamamen kör kaldı ve biyografisini yazan Forkel’e göre ardından gelen tedavi onun sağlam bünyesini çökertti.
+      de: 'Taylor arbeitete mit dem Starstich: Er drückte die getrübte Linse mit einer Nadel im Auge beiseite. Beide Operationen misslangen. Bach blieb blind, und die anschließende Behandlung, schrieb sein Biograph Forkel, untergrub seine kräftige Natur.'
+    status: P
+  - kind: text
+    text:
+      en: On 18 July, his obituary says, he could suddenly see again and bear the light. A few hours later he had a stroke, followed by a high fever. He died on the evening of 28 July 1750.
+      tr: Ölüm ilanına göre 18 Temmuz’da birdenbire yeniden görmeye ve ışığa dayanabilmeye başladı. Birkaç saat sonra felç geçirdi, ardından yüksek ateş geldi. 28 Temmuz 1750 akşamı öldü.
+      de: Am 18. Juli, so der Nachruf, konnte er plötzlich wieder sehen und das Licht vertragen. Wenige Stunden später erlitt er einen Schlaganfall, gefolgt von hohem Fieber. Er starb am Abend des 28. Juli 1750.
+    status: P
+  - kind: text
+    text:
+      en: He was buried in St John’s churchyard in Leipzig, in a grave without a stone. In 1894 remains thought to be his were dug up there. Since 1950 they have lain in St Thomas Church.
+      tr: Leipzig’deki Aziz Yahya Mezarlığı’na, taşı olmayan bir mezara gömüldü. 1894’te orada onun olduğu düşünülen kemikler çıkarıldı. 1950’den beri Thomas Kilisesi’nde yatıyorlar.
+      de: Er wurde auf dem Johannisfriedhof in Leipzig begraben, in einem Grab ohne Stein. 1894 grub man dort Gebeine aus, die man für seine hielt. Seit 1950 ruhen sie in der Thomaskirche.
+    status: D
+  - kind: text
+    text:
+      en: Taylor kept touring. In 1758 he seems to have operated on Handel in England too; Handel, like Bach, ended his life blind. Taylor claimed complete success in both cases.
+      tr: Taylor gezmeyi sürdürdü. 1758’de İngiltere’de Händel’i de ameliyat ettiği anlaşılıyor; Händel de Bach gibi hayatının sonunu kör geçirdi. Taylor iki vakada da tam başarı iddia etti.
+      de: Taylor reiste weiter. 1758 operierte er in England offenbar auch Händel, der wie Bach sein Leben blind beendete. Taylor behauptete in beiden Fällen vollen Erfolg.
+    status: P
+  - kind: listen
+    piece: bach-mass-in-b-minor
+    text:
+      en: In the last years before the operations, Bach completed his only full setting of the Latin Mass.
+      tr: Ameliyatlardan önceki son yıllarında Bach, Latince Missa’nın tek eksiksiz bestesini tamamladı.
+      de: In den letzten Jahren vor den Operationen vollendete Bach seine einzige vollständige Vertonung der lateinischen Messe.
+    status: D
+  - kind: sources
+    items:
+    - obituary by C. P. E. Bach and J. F. Agricola (1754)
+    - J. N. Forkel, *Über Johann Sebastian Bachs Leben* (1802), translated by C. S. Terry (1920)
+    - Leipzig and Berlin newspaper reports on Taylor, spring 1750

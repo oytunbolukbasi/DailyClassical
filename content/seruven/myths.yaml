@@ -1,0 +1,793 @@
+# Generated from content/drafts/seruven/myths.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+moments:
+- id: myth-e
+  letter: E
+  composer: allegri
+  free: true
+  year: 1630
+  title:
+    en: Allegri’s high C
+    tr: Allegri’nin tiz do’su
+    de: Allegris hohes C
+  hook_image: myth-E
+  cards:
+  - kind: claim
+    text:
+      en: The famous high C that a solo soprano sings in Allegri’s *Miserere* was written by Allegri.
+      tr: Allegri’nin *Miserere*’sinde solo sopranonun söylediği o ünlü tiz do’yu Allegri yazdı.
+      de: Das berühmte hohe C, das der Solosopran in Allegris *Miserere* singt, stammt von Allegri.
+    status: L
+  - kind: verdict
+    verdict: myth
+    label:
+      en: Myth
+      tr: Efsane
+      de: Mythos
+    text:
+      en: Allegri wrote the *Miserere* for the Sistine Chapel in the 1630s, and his solo verses never climb that high. The high C comes from a 19th-century copying error that moved part of a verse up a fourth.
+      tr: Allegri *Miserere*’yi 1630’larda Sistina Şapeli için yazdı; solo dizeleri hiçbir zaman o kadar yükselmez. Tiz do, 19. yüzyılda bir dizenin bir bölümünü dörtlü yukarı taşıyan bir kopya hatasından geliyor.
+      de: Allegri schrieb das *Miserere* in den 1630er-Jahren für die Sixtinische Kapelle, und seine Soloverse steigen nie so hoch. Das hohe C geht auf einen Abschreibfehler des 19. Jahrhunderts zurück, der einen Teil eines Verses um eine Quarte nach oben versetzte.
+    status: P
+  - kind: listen
+    piece: allegri-miserere
+    text:
+      en: 'The error was printed in Grove’s *Dictionary of Music and Musicians* in 1880. An English edition of 1951 and a 1963 recording by King’s College, Cambridge, with the treble Roy Goodman, made it famous. The app’s recording keeps it: listen for it five times.'
+      tr: 'Hata 1880’de Grove’un *Dictionary of Music and Musicians* sözlüğünde basıldı. 1951 tarihli İngilizce bir edisyon ve King’s College, Cambridge korosunun 1963’te çocuk solist Roy Goodman’la yaptığı kayıt onu ünlü yaptı. Uygulamadaki kayıt da onu koruyor: Beş kez dinleyin.'
+      de: 'Gedruckt wurde der Fehler 1880 in Groves *Dictionary of Music and Musicians*. Eine englische Ausgabe von 1951 und eine Aufnahme des Chors des King’s College in Cambridge von 1963, mit dem Knabensopran Roy Goodman, machten ihn berühmt. Die Aufnahme in der App behält ihn bei: Achten Sie fünfmal darauf.'
+    status: D
+  - kind: sources
+    items:
+    - W. S. Rockstro, “Miserere”, in G. Grove (ed.), *A Dictionary of Music and Musicians* (1880)
+    - I. Atkins, English edition (1951)
+    - King’s College, Cambridge, recording (1963)
+- id: myth-f
+  letter: F
+  composer: pachelbel
+  free: true
+  year: 1690
+  title:
+    en: Pachelbel’s Canon, a hit in its day
+    tr: Pachelbel’in Kanon’u, kendi zamanının hiti
+    de: Pachelbels Kanon, ein Erfolg seiner Zeit
+  hook_image: myth-F
+  cards:
+  - kind: claim
+    text:
+      en: Pachelbel’s Canon was a hit in his own lifetime.
+      tr: Pachelbel’in Kanon’u daha kendi zamanında sevilen bir eserdi.
+      de: Pachelbels Kanon war schon zu seinen Lebzeiten ein Erfolg.
+    status: L
+  - kind: verdict
+    verdict: myth
+    label:
+      en: Myth, as far as we can tell
+      tr: Anlaşıldığı kadarıyla efsane
+      de: Soweit wir wissen, ein Mythos
+    text:
+      en: 'Pachelbel was famous, but for his organ music. No copy of the Canon from his own time survives: the only source is a copy made around 1840, now in Berlin. Nobody knows when he wrote it.'
+      tr: 'Pachelbel ünlüydü, ama org müziğiyle. Kanon’un onun zamanından kalma tek bir kopyası bile yok: Tek kaynak, 1840 dolaylarında yapılmış ve bugün Berlin’de duran bir kopya. Ne zaman yazıldığını kimse bilmiyor.'
+      de: 'Pachelbel war berühmt, aber für seine Orgelmusik. Aus seiner Zeit ist keine Abschrift des Kanons erhalten: Die einzige Quelle ist eine Kopie von etwa 1840, heute in Berlin. Wann er ihn schrieb, weiß niemand.'
+    status: D
+  - kind: listen
+    piece: pachelbel-canon
+    text:
+      en: It was first printed in 1919 and first recorded in 1938. Fame came with a slow, lush recording by Jean-François Paillard’s chamber orchestra in 1968. By the late 1970s it was everywhere, from weddings to advertisements.
+      tr: İlk kez 1919’da basıldı, ilk kaydı 1938’de yapıldı. Ün, Jean-François Paillard’ın oda orkestrasının 1968’deki ağır ve gösterişli kaydıyla geldi. 1970’lerin sonunda düğünlerden reklamlara kadar her yerdeydi.
+      de: Gedruckt wurde er erstmals 1919, die erste Aufnahme entstand 1938. Berühmt wurde er durch eine langsame, üppige Einspielung des Kammerorchesters von Jean-François Paillard aus dem Jahr 1968. Ende der 1970er-Jahre war er überall zu hören, von Hochzeiten bis zur Werbung.
+    status: D
+  - kind: sources
+    items:
+    - Berlin State Library, Mus.ms. 16481/8
+    - G. Beckmann’s edition (1919)
+    - Jean-François Paillard Chamber Orchestra, recording (Erato, 1968)
+- id: myth-t
+  letter: T
+  composer: handel
+  free: true
+  year: 1710
+  title:
+    en: The Harmonious Blacksmith
+    tr: Ahenkli Demirci
+    de: Der harmonische Grobschmied
+  hook_image: myth-T
+  cards:
+  - kind: claim
+    text:
+      en: Handel wrote “The Harmonious Blacksmith” after hearing a blacksmith sing at his anvil near London.
+      tr: Händel “The Harmonious Blacksmith”i (“Ahenkli Demirci”), Londra yakınlarında örsünün başında şarkı söyleyen bir demirciyi dinledikten sonra yazdı.
+      de: Händel schrieb den „Harmonischen Grobschmied“, nachdem er bei London einen Schmied an seinem Amboss hatte singen hören.
+    status: L
+  - kind: verdict
+    verdict: myth
+    label:
+      en: Myth
+      tr: Efsane
+      de: Mythos
+    text:
+      en: 'The piece closes Handel’s Fifth Harpsichord Suite, published in 1720. The nickname is not his: it first appears in print around 1819, sixty years after his death. The blacksmith story first surfaced in 1835–36, spread by Richard Clark in his *Reminiscences of Handel*.'
+      tr: 'Parça, Händel’in 1720’de yayımlanan 5. Klavsen Süiti’ni kapatıyor. Takma ad onun değil: Basılı olarak ilk kez 1819 dolaylarında, ölümünden altmış yıl sonra görülüyor. Demirci hikâyesi ilk kez 1835–36’da ortaya çıktı; onu yayan, *Reminiscences of Handel* kitabıyla Richard Clark’tı.'
+      de: 'Das Stück beschließt Händels 5. Cembalosuite, gedruckt 1720. Der Name stammt nicht von ihm: Im Druck taucht er erst um 1819 auf, sechzig Jahre nach seinem Tod. Die Schmiedegeschichte kam 1835–1836 auf; verbreitet hat sie Richard Clark in seinen *Reminiscences of Handel*.'
+    status: D
+  - kind: listen
+    piece: handel-music-for-the-royal-fireworks
+    text:
+      en: In 1868 a gravestone at Whitchurch, near Edgware, honoured William Powell as “the Harmonious Blacksmith”; he seems in fact to have been the parish clerk. The likelier source is a Bath music seller, Lintern, a former blacksmith’s apprentice, who first printed it under that name.
+      tr: 1868’de Edgware yakınlarındaki Whitchurch’te dikilen bir mezar taşı, William Powell’ı “Ahenkli Demirci” olarak andı; Powell aslında kilise kâtibi olmuş görünüyor. Adın daha akla yatkın kaynağı, eskiden demirci çırağı olan Bath’lı müzik satıcısı Lintern; parçayı bu adla ilk o bastı.
+      de: 1868 erhielt William Powell in Whitchurch bei Edgware einen Grabstein als „the Harmonious Blacksmith“; tatsächlich war er wohl Küster der Gemeinde. Wahrscheinlicher stammt der Name von Lintern, einem Musikalienhändler in Bath, der als Schmiedelehrling begonnen hatte und das Stück als Erster unter diesem Titel druckte.
+    status: P
+  - kind: sources
+    items:
+    - G. F. Handel, *Suites de pièces pour le clavecin* (London, 1720)
+    - R. Clark, *Reminiscences of Handel* (1836)
+    - W. Chappell, “Harmonious Blacksmith”, in G. Grove (ed.), *A Dictionary of Music and Musicians* (1889)
+- id: myth-g
+  letter: G
+  composer: vivaldi
+  free: true
+  year: 1720
+  title:
+    en: Vivaldi’s one concerto
+    tr: Vivaldi’nin tek konçertosu
+    de: Vivaldis eines Konzert
+  hook_image: myth-G
+  cards:
+  - kind: claim
+    text:
+      en: Vivaldi wrote the same concerto 500 times.
+      tr: Vivaldi aynı konçertoyu 500 kez yazdı.
+      de: Vivaldi hat 500-mal dasselbe Konzert geschrieben.
+    status: L
+  - kind: verdict
+    verdict: myth
+    label:
+      en: A good joke, not a fact
+      tr: İyi bir espri, ama gerçek değil
+      de: Ein guter Witz, aber keine Tatsache
+    text:
+      en: 'Vivaldi did write more than 500 concertos. The line is pinned on Stravinsky or on the Italian composer Luigi Dallapiccola, and the number changes with each telling. What Stravinsky said in print was milder: overrated, and too fond of one form.'
+      tr: 'Vivaldi gerçekten de 500’den fazla konçerto yazdı. Söz kimine göre Stravinski’nin, kimine göre İtalyan besteci Luigi Dallapiccola’nın; sayı da her anlatışta değişiyor. Stravinski’nin basılı sözleri daha yumuşaktı: Vivaldi abartılıyordu ve aynı kalıbı fazla tekrarlıyordu.'
+      de: 'Vivaldi schrieb tatsächlich mehr als 500 Konzerte. Der Spruch wird Strawinsky oder dem italienischen Komponisten Luigi Dallapiccola zugeschrieben, und die Zahl wechselt mit jeder Erzählung. Gedruckt äußerte sich Strawinsky milder: Vivaldi werde überschätzt und wiederhole dieselbe Form zu oft.'
+    status: P
+  - kind: listen
+    piece: vivaldi-four-seasons-spring
+    text:
+      en: About 230 of the concertos are for violin; others are for bassoon, cello, oboe, flute, recorder, lute or mandolin. In *The Four Seasons* every scene follows a line of a sonnet. Much of this music lay unknown until 1926, when volumes of his manuscripts turned up in a Piedmont monastery.
+      tr: Konçertoların yaklaşık 230’u keman için; ötekiler fagot, viyolonsel, obua, flüt, blok flüt, lavta ya da mandolin için. *Dört Mevsim*’de her sahne bir sonenin bir dizesini izler. Bu müziğin büyük bölümü, el yazmalarından ciltlerin Piedmont’taki bir manastırda ortaya çıktığı 1926’ya kadar bilinmiyordu.
+      de: Etwa 230 der Konzerte sind für Violine; andere für Fagott, Violoncello, Oboe, Flöte, Blockflöte, Laute oder Mandoline. In den *Vier Jahreszeiten* folgt jede Szene einer Zeile eines Sonetts. Vieles davon war unbekannt, bis 1926 in einem Kloster im Piemont Bände mit seinen Handschriften auftauchten.
+    status: D
+  - kind: sources
+    items:
+    - M. Talbot, *Vivaldi* (Master Musicians)
+    - the Turin manuscripts (Biblioteca Nazionale Universitaria, Turin)
+    - I. Stravinsky and R. Craft, *Conversations with Igor Stravinsky*
+- id: myth-i
+  letter: I
+  composer: bach
+  free: true
+  year: 1780
+  title:
+    en: Bach, forgotten until Mendelssohn
+    tr: Mendelssohn’a kadar unutulan Bach
+    de: Bach, vergessen bis Mendelssohn
+  hook_image: myth-I
+  cards:
+  - kind: claim
+    text:
+      en: After his death in 1750, Bach was forgotten until Mendelssohn revived him in 1829.
+      tr: Bach 1750’deki ölümünden sonra unutuldu; onu 1829’da Mendelssohn yeniden canlandırana kadar.
+      de: Nach seinem Tod 1750 geriet Bach in Vergessenheit, bis Mendelssohn ihn 1829 wiederentdeckte.
+    status: L
+  - kind: verdict
+    verdict: half
+    label:
+      en: Half true
+      tr: Yarı yarıya doğru
+      de: Halb wahr
+    text:
+      en: 'His great choral works were hardly heard for decades, and Mendelssohn’s *St Matthew Passion* in 1829 did set off a revival. But musicians never forgot his keyboard music: copies of *The Well-Tempered Clavier* passed from hand to hand.'
+      tr: 'Büyük koro eserleri on yıllarca neredeyse hiç seslendirilmedi ve Mendelssohn’un 1829’daki *Matta Pasyonu* gerçekten de bir canlanma başlattı. Ama müzisyenler klavye müziğini hiç unutmadı: *Eşit Düzenli Klavye*’nin kopyaları elden ele dolaştı.'
+      de: 'Seine großen Chorwerke erklangen jahrzehntelang kaum, und Mendelssohns *Matthäus-Passion* von 1829 löste tatsächlich eine Wiederentdeckung aus. Seine Klaviermusik aber vergaßen Musikerinnen und Musiker nie: Abschriften des *Wohltemperierten Klaviers* gingen von Hand zu Hand.'
+    status: D
+  - kind: listen
+    piece: bach-keyboard-partita-6
+    text:
+      en: Baron van Swieten brought copies to Vienna, and Mozart arranged fugues from it for him. Beethoven played it as a boy in Bonn. It was printed in 1801, and Johann Nikolaus Forkel’s Bach biography followed in 1802, 27 years before Mendelssohn.
+      tr: Baron van Swieten kopyaları Viyana’ya getirdi; Mozart onun için bu eserdeki fügleri düzenledi. Beethoven onu Bonn’da çocukken çalıyordu. Eser 1801’de basıldı; Johann Nikolaus Forkel’in Bach biyografisi 1802’de, Mendelssohn’dan 27 yıl önce geldi.
+      de: Baron van Swieten brachte Abschriften nach Wien, und Mozart bearbeitete für ihn Fugen daraus. Beethoven spielte es als Junge in Bonn. 1801 erschien es im Druck, und 1802 folgte Johann Nikolaus Forkels Bach-Biographie, 27 Jahre vor Mendelssohn.
+    status: P
+  - kind: sources
+    items:
+    - J. N. Forkel, *Über Johann Sebastian Bachs Leben, Kunst und Kunstwerke* (1802)
+    - C. G. Neefe’s report on the young Beethoven, *Magazin der Musik* (1783)
+- id: myth-j
+  letter: J
+  composer: mozart
+  free: true
+  year: 1780
+  title:
+    en: Mozart’s “Twinkle, Twinkle”
+    tr: Mozart’ın “Twinkle, Twinkle”ı
+    de: Mozarts „Twinkle, Twinkle“
+  hook_image: myth-J
+  cards:
+  - kind: claim
+    text:
+      en: Mozart wrote the tune of “Twinkle, Twinkle, Little Star”.
+      tr: "“Twinkle, Twinkle, Little Star” şarkısının ezgisini Mozart yazdı."
+      de: Mozart hat die Melodie von „Morgen kommt der Weihnachtsmann“ komponiert, im Englischen „Twinkle, Twinkle, Little Star“.
+    status: L
+  - kind: verdict
+    verdict: myth
+    label:
+      en: Myth
+      tr: Efsane
+      de: Mythos
+    text:
+      en: The tune is French, printed in 1761 as “Ah! vous dirai-je, maman”, when Mozart was five. Around 1781–82, in Vienna, he wrote twelve piano variations on it, published in 1785. That is where the mix-up comes from.
+      tr: Ezgi Fransız; Mozart beş yaşındayken, 1761’de “Ah! vous dirai-je, maman” adıyla basılmıştı. Mozart 1781–82 dolaylarında, Viyana’da, onun üzerine on iki piyano çeşitlemesi yazdı; bunlar 1785’te yayımlandı. Karışıklık oradan geliyor.
+      de: Die Melodie ist französisch und erschien 1761 als „Ah! vous dirai-je, maman“ im Druck, als Mozart fünf Jahre alt war. Um 1781–1782 schrieb er in Wien zwölf Klaviervariationen darüber, gedruckt 1785. Daher rührt die Verwechslung.
+    status: D
+  - kind: listen
+    piece: mozart-piano-sonata-11
+    text:
+      en: 'The English words are Jane Taylor’s poem “The Star”, printed in 1806 and first set to the tune in 1838, long after Mozart’s death. Germans sing it as “Morgen kommt der Weihnachtsmann”. For Mozart’s own art of variation, a sonata that opens with six:'
+      tr: 'İngilizce sözler Jane Taylor’ın “The Star” şiirinden; şiir 1806’da basıldı, ezgiyle ilk kez 1838’de, Mozart’ın ölümünden çok sonra buluştu. Almanlar onu “Morgen kommt der Weihnachtsmann” diye söylüyor. Mozart’ın kendi çeşitleme sanatı için altı çeşitlemeyle açılan bir sonat:'
+      de: 'Der englische Text ist Jane Taylors Gedicht „The Star“, gedruckt 1806 und erst 1838, lange nach Mozarts Tod, mit der Melodie veröffentlicht. Im Deutschen singt man auf sie „Morgen kommt der Weihnachtsmann“ (Hoffmann von Fallersleben). Mozarts eigene Kunst der Variation zeigt eine Sonate, die mit sechs Variationen beginnt:'
+    status: P
+  - kind: sources
+    items:
+    - Mozart, Twelve Variations, K. 265 (Torricella, Vienna, 1785)
+    - A. and J. Taylor, *Rhymes for the Nursery* (1806)
+- id: myth-k
+  letter: K
+  composer: mozart
+  free: true
+  year: 1780
+  title:
+    en: Mozart never corrected a note
+    tr: Mozart hiç düzeltme yapmazdı
+    de: Mozart korrigierte nie eine Note
+  hook_image: myth-K
+  cards:
+  - kind: claim
+    text:
+      en: Mozart heard whole works in his head and wrote them down without a single correction.
+      tr: Mozart eserlerin tamamını kafasında duyar ve tek bir düzeltme yapmadan kâğıda dökerdi.
+      de: Mozart hörte ganze Werke im Kopf und schrieb sie ohne eine einzige Korrektur nieder.
+    status: L
+  - kind: verdict
+    verdict: myth
+    label:
+      en: Mostly a myth
+      tr: Büyük ölçüde efsane
+      de: Größtenteils ein Mythos
+    text:
+      en: Its best-known source is a letter printed in 1815 by the editor Friedrich Rochlitz, now considered a fake. About 320 of Mozart’s sketches and drafts survive, and his widow, Constanze, destroyed many others.
+      tr: Bu inancın en bilinen kaynağı, editör Friedrich Rochlitz’in 1815’te yayımladığı ve bugün sahte sayılan bir mektup. Mozart’ın yaklaşık 320 eskiz ve taslağı bugüne kaldı; dul eşi Constanze ise daha birçoğunu yok etti.
+      de: Die bekannteste Quelle ist ein Brief, den der Herausgeber Friedrich Rochlitz 1815 druckte und der heute als Fälschung gilt. Rund 320 Skizzen und Entwürfe Mozarts sind erhalten, und seine Witwe Constanze vernichtete noch viele weitere.
+    status: D
+  - kind: listen
+    piece: mozart-requiem
+    text:
+      en: 'There is a grain of truth. He did work out a great deal in his head: in 1780 he wrote of an opera, “Everything is composed, but not yet written.” Then came sketches, a draft score of melody and bass, and the full score. His *Requiem* stopped at the draft.'
+      tr: 'İşin içinde bir doğruluk payı var. Mozart pek çok şeyi gerçekten kafasında kuruyordu: 1780’de bir opera için “Her şey bestelendi, ama henüz yazılmadı” diye yazmıştı. Sonra eskizler, ezgi ve bastan oluşan bir taslak partisyon ve tam partisyon gelirdi. *Requiem* taslak aşamasında kaldı.'
+      de: 'Ein Körnchen Wahrheit steckt darin. Vieles arbeitete er tatsächlich im Kopf aus: 1780 schrieb er über eine Oper, komponiert sei schon alles, nur noch nicht geschrieben. Dann folgten Skizzen, eine Entwurfspartitur aus Melodie und Bass und die vollständige Partitur. Sein *Requiem* blieb im Entwurf stehen.'
+    status: D
+  - kind: sources
+    items:
+    - Mozart to his father, 30 December 1780
+    - U. Konrad, studies of the sketches (1992)
+    - M. Solomon on the Rochlitz anecdotes (1991)
+- id: myth-l
+  letter: L
+  composer: salieri
+  free: true
+  year: 1790
+  title:
+    en: Salieri poisoned Mozart
+    tr: Salieri Mozart’ı zehirledi
+    de: Salieri vergiftete Mozart
+  hook_image: myth-L
+  cards:
+  - kind: claim
+    text:
+      en: Salieri poisoned Mozart out of envy.
+      tr: Salieri, Mozart’ı kıskançlıktan zehirledi.
+      de: Salieri hat Mozart aus Neid vergiftet.
+    status: L
+  - kind: verdict
+    verdict: myth
+    label:
+      en: Myth
+      tr: Efsane
+      de: Mythos
+    text:
+      en: There is no evidence, and Mozart’s symptoms do not point to poison. The rumour spread decades later. In 1823 the old, confused Salieri was said to have accused himself; his former pupil Ignaz Moscheles recorded him denying it.
+      tr: Hiçbir kanıt yok; Mozart’ın belirtileri de zehirlenmeye işaret etmiyor. Söylenti on yıllar sonra yayıldı. 1823’te yaşlı ve zihni bulanık Salieri’nin kendini suçladığı anlatıldı; eski öğrencisi Ignaz Moscheles ise onun bunu reddettiğini kaydetti.
+      de: Es gibt keinen Beweis, und Mozarts Symptome deuten nicht auf Gift. Das Gerücht verbreitete sich erst Jahrzehnte später. 1823 soll sich der alte, verwirrte Salieri selbst bezichtigt haben; sein früherer Schüler Ignaz Moscheles hielt fest, dass er es bestritt.
+    status: P
+  - kind: listen
+    piece: salieri-requiem
+    text:
+      en: They competed for posts, but in 1785 they wrote a cantata together, rediscovered in 2016. In October 1791 Mozart took Salieri to *The Magic Flute*, and reported a “Bravo” for every number. Pushkin, Rimsky-Korsakov and *Amadeus* did the rest.
+      tr: Makamlar için yarıştılar, ama 1785’te birlikte bir kantat yazdılar; eser 2016’da yeniden bulundu. Ekim 1791’de Mozart, Salieri’yi *Sihirli Flüt*’e götürdü ve her parçada ondan bir “Bravo” duyduğunu yazdı. Gerisini Puşkin, Rimski-Korsakov ve *Amadeus* tamamladı.
+      de: Sie konkurrierten um Stellen, doch 1785 schrieben sie gemeinsam eine Kantate, die 2016 wiederentdeckt wurde. Im Oktober 1791 nahm Mozart Salieri in die *Zauberflöte* mit und berichtete von einem „Bravo“ nach jeder Nummer. Den Rest besorgten Puschkin, Rimski-Korsakow und *Amadeus*.
+    status: D
+  - kind: sources
+    items:
+    - Mozart to Constanze, 14 October 1791
+    - Salieri and Mozart, *Per la ricuperata salute di Ofelia* (Artaria, 1785)
+    - "*Aus Moscheles’ Leben* (1872)"
+- id: myth-d
+  letter: D
+  composer: beethoven
+  free: true
+  year: 1800
+  title:
+    en: "“Thus Fate knocks at the door”"
+    tr: "“Kader kapıyı çalıyor”"
+    de: "„So pocht das Schicksal an die Pforte“"
+  hook_image: myth-D
+  cards:
+  - kind: claim
+    text:
+      en: 'Beethoven pointed to the opening of his Fifth Symphony and said: “Thus Fate knocks at the door!”'
+      tr: Beethoven 5. Senfoni’nin girişini göstererek “Kader kapıyı işte böyle çalar!” dedi.
+      de: 'Beethoven zeigte auf den Beginn seiner 5. Sinfonie und sagte: „So pocht das Schicksal an die Pforte!“'
+    status: L
+  - kind: verdict
+    verdict: myth
+    label:
+      en: Probably a myth
+      tr: Büyük olasılıkla efsane
+      de: Wohl ein Mythos
+    text:
+      en: The only source is Anton Schindler, who knew Beethoven only from 1814, years after the symphony, and printed the line in his biography. In 1977 Peter Stadlen showed that Schindler had forged entries in Beethoven’s conversation books.
+      tr: Tek kaynak, Beethoven’ı ancak 1814’te, senfoniden yıllar sonra tanıyan ve bu sözü yazdığı biyografide aktaran Anton Schindler. 1977’de Peter Stadlen, Schindler’in Beethoven’ın konuşma defterlerine sahte notlar eklediğini gösterdi.
+      de: Einzige Quelle ist Anton Schindler, der Beethoven erst 1814 kennenlernte, Jahre nach der Sinfonie, und den Satz in seiner Biographie überlieferte. 1977 wies Peter Stadlen nach, dass Schindler Einträge in Beethovens Konversationshefte gefälscht hatte.
+    status: D
+  - kind: listen
+    piece: beethoven-symphony-5
+    text:
+      en: 'Carl Czerny, Beethoven’s pupil, had a quieter story: the rhythm came from a yellowhammer’s song heard on a walk. That one is unproven too. The four notes do not need either.'
+      tr: 'Beethoven’ın öğrencisi Carl Czerny’nin daha sakin bir hikâyesi vardı: Ritim, bir yürüyüşte duyulan bir sarı kiraz kuşunun ötüşünden geliyordu. Bu da kanıtlanmış değil. Dört notanın ikisine de ihtiyacı yok.'
+      de: 'Beethovens Schüler Carl Czerny erzählte es leiser: Der Rhythmus stamme vom Ruf einer Goldammer, den Beethoven auf einem Spaziergang gehört habe. Auch das ist unbewiesen. Die vier Töne brauchen keine der beiden Geschichten.'
+    status: P
+  - kind: sources
+    items:
+    - Schindler, *Biographie von Ludwig van Beethoven* (3rd ed., 1860)
+    - P. Stadlen, “Schindler’s Beethoven Forgeries”, *The Musical Times*, 1977
+- id: myth-n
+  letter: "N"
+  composer: beethoven
+  free: true
+  year: 1810
+  title:
+    en: "“Für Elise” was for Therese"
+    tr: "“Für Elise” aslında Therese içindi"
+    de: "„Für Elise“ war für Therese"
+  hook_image: myth-N
+  cards:
+  - kind: claim
+    text:
+      en: "“Für Elise” was really written for Therese Malfatti."
+      tr: "“Für Elise” aslında Therese Malfatti için yazıldı."
+      de: "„Für Elise“ wurde eigentlich für Therese Malfatti geschrieben."
+    status: P
+  - kind: verdict
+    verdict: unknown
+    label:
+      en: Nobody knows
+      tr: Kimse bilmiyor
+      de: Das weiß niemand
+    text:
+      en: The manuscript is lost. Our only source is Ludwig Nohl, who copied it in 1865 and printed it in 1867, dated 27 April 1810, “Für Elise”. The scholar Max Unger later suggested that Nohl had misread “Therese”.
+      tr: 'El yazması kayıp. Tek kaynağımız, onu 1865’te kopyalayıp 1867’de yayımlayan Ludwig Nohl: 27 Nisan 1810 tarihli, “Für Elise” notuyla. Araştırmacı Max Unger daha sonra Nohl’un “Therese” adını yanlış okuduğunu öne sürdü.'
+      de: Die Handschrift ist verloren. Einzige Quelle ist Ludwig Nohl, der sie 1865 abschrieb und 1867 veröffentlichte, datiert auf den 27. April 1810, „Für Elise“. Der Musikforscher Max Unger vermutete später, Nohl habe „Therese“ falsch gelesen.
+    status: D
+  - kind: listen
+    piece: beethoven-egmont-overture
+    text:
+      en: 'For Therese: she was Beethoven’s pupil, and the lost manuscript seems to have passed through her papers. Against: two other candidates. Klaus Martin Kopitz argued for the singer Elisabeth Röckel, known as Elise (2010); Rita Steblin, cautiously, for the young Elise Barensfeld (2014). From the same year, 1810:'
+      tr: 'Therese’den yana: Beethoven’ın öğrencisiydi ve kayıp el yazması onun kâğıtları arasından geçmiş görünüyor. Karşısında: iki aday daha. Klaus Martin Kopitz, Elise diye anılan şarkıcı Elisabeth Röckel’i öne sürdü (2010); Rita Steblin ise temkinle genç Elise Barensfeld’i (2014). Aynı yıldan, 1810’dan:'
+      de: 'Für Therese spricht: Sie war Beethovens Schülerin, und die verlorene Handschrift ging offenbar durch ihren Nachlass. Dagegen stehen zwei weitere Namen. Klaus Martin Kopitz sprach sich für die Sängerin Elisabeth Röckel aus, die Elise genannt wurde (2010), Rita Steblin vorsichtig für die junge Elise Barensfeld (2014). Aus demselben Jahr 1810:'
+    status: D
+  - kind: sources
+    items:
+    - L. Nohl, *Neue Briefe Beethovens* (1867)
+    - M. Lorenz on Babette Bredl (2011)
+    - K. M. Kopitz (2010)
+    - R. Steblin (2014)
+- id: myth-o
+  letter: O
+  composer: beethoven
+  free: true
+  year: 1810
+  title:
+    en: Beethoven’s ear trumpet
+    tr: Beethoven’ın kulak borusu
+    de: Beethovens Hörrohr
+  hook_image: myth-O
+  cards:
+  - kind: claim
+    text:
+      en: Beethoven composed with an ear trumpet.
+      tr: Beethoven bir kulak borusuyla beste yapardı.
+      de: Beethoven komponierte mit einem Hörrohr.
+    status: P
+  - kind: verdict
+    verdict: half
+    label:
+      en: Half true
+      tr: Yarı yarıya doğru
+      de: Halb wahr
+    text:
+      en: He did own ear trumpets, made around 1813 by Johann Nepomuk Mälzel, the man behind the metronome. Several survive, most in the Beethoven-Haus in Bonn. But they were for conversation, and they helped less and less.
+      tr: Beethoven’ın gerçekten de kulak boruları vardı; onları 1813 dolaylarında, metronomun arkasındaki isim Johann Nepomuk Mälzel yapmıştı. Birkaçı bugüne kaldı, çoğu Bonn’daki Beethoven-Haus’ta. Ama sohbet içindi ve giderek daha az işe yaradılar.
+      de: Er besaß tatsächlich Hörrohre, um 1813 angefertigt von Johann Nepomuk Mälzel, dem Mann hinter dem Metronom. Mehrere sind erhalten, die meisten im Beethoven-Haus Bonn. Doch sie dienten dem Gespräch, und sie halfen immer weniger.
+    status: P
+  - kind: listen
+    piece: beethoven-piano-sonata-32
+    text:
+      en: 'He composed at his desk, in sketchbooks, hearing the music in his head. By 1818 visitors were writing their side of the talk in notebooks. A wooden rod between his teeth, touching the piano, is often mentioned too: plausible, but poorly documented.'
+      tr: 'Masasında, eskiz defterlerinde, müziği kafasında duyarak beste yapıyordu. 1818’e gelindiğinde ziyaretçiler konuşmanın kendi payına düşen kısmını defterlere yazıyordu. Dişlerinin arasında tutup piyanoya değdirdiği tahta bir çubuktan da sık söz edilir: Akla yatkın, ama belgesi zayıf.'
+      de: 'Er komponierte am Schreibtisch, in Skizzenbüchern, und hörte die Musik im Kopf. Ab 1818 schrieben Besucherinnen und Besucher ihren Teil des Gesprächs in Hefte. Oft erwähnt wird auch ein Holzstab zwischen den Zähnen, der das Klavier berührte: denkbar, aber schlecht belegt.'
+    status: L
+  - kind: sources
+    items:
+    - ear trumpets by J. N. Mälzel (Beethoven-Haus Bonn)
+    - Beethoven’s sketchbooks and conversation books (Staatsbibliothek zu Berlin)
+- id: myth-p
+  letter: P
+  composer:
+  free: true
+  year: 1820
+  title:
+    en: Paganini and the devil
+    tr: Paganini ve şeytan
+    de: Paganini und der Teufel
+  hook_image: myth-P
+  cards:
+  - kind: claim
+    text:
+      en: Paganini sold his soul to the devil in exchange for his violin playing.
+      tr: Paganini, kemanı böyle çalabilmek için ruhunu şeytana sattı.
+      de: Paganini verkaufte seine Seele dem Teufel, um so Geige spielen zu können.
+    status: L
+  - kind: verdict
+    verdict: myth
+    label:
+      en: A legend, and one he did not always discourage
+      tr: Bir efsane, ve Paganini’nin her zaman karşı çıkmadığı bir efsane
+      de: Eine Legende, und eine, der er nicht immer widersprach
+    text:
+      en: In Vienna a listener claimed to have seen the devil guiding his bow. Paganini answered in a letter printed in the Paris *Revue musicale*, and even published a letter from his mother to show he had human parents.
+      tr: Viyana’da bir dinleyici, yayını şeytanın yönettiğini gördüğünü iddia etti. Paganini buna Paris’teki *Revue musicale*’de basılan bir mektupla karşılık verdi; insan bir anne babası olduğunu göstermek için annesinden gelen bir mektubu bile yayımladı.
+      de: In Wien wollte ein Zuhörer den Teufel gesehen haben, der ihm den Bogen führte. Paganini antwortete in einem Brief, den die Pariser *Revue musicale* druckte, und veröffentlichte sogar einen Brief seiner Mutter, um zu zeigen, dass er menschliche Eltern hatte.
+    status: P
+  - kind: listen
+    piece: saint-saens-danse-macabre
+    text:
+      en: 'The legend outlived him. He died in Nice in 1840 without the last rites, and the bishop refused him burial in consecrated ground; his body waited years for a grave. In music the devil’s fiddler lives on: Death tunes his violin to “the devil in music” in Saint-Saëns.'
+      tr: 'Efsane ondan uzun yaşadı. 1840’ta Nice’te son ayinler yapılmadan öldü; piskopos kutsanmış toprağa gömülmesine izin vermedi ve cesedi yıllarca bir mezar bekledi. Müzikte şeytanın kemancısı yaşamaya devam ediyor: Saint-Saëns’ın eserinde Ölüm, kemanını “müzikteki şeytan” aralığına akort ediyor.'
+      de: 'Die Legende überlebte ihn. Er starb 1840 in Nizza ohne die Sterbesakramente, und der Bischof verweigerte ihm ein Begräbnis in geweihter Erde; jahrelang wartete sein Leichnam auf ein Grab. In der Musik lebt der Teufelsgeiger weiter: Bei Saint-Saëns stimmt der Tod seine Geige auf den „Teufel in der Musik“.'
+    status: D
+  - kind: sources
+    items:
+    - Paganini to F.-J. Fétis, *Revue musicale*
+    - G. Grove (ed.), *A Dictionary of Music and Musicians* (1900)
+- id: myth-w
+  letter: W
+  composer: liszt
+  free: true
+  year: 1820
+  title:
+    en: Beethoven’s kiss
+    tr: Beethoven’ın öpücüğü
+    de: Beethovens Kuss
+  hook_image: myth-W
+  cards:
+  - kind: claim
+    text:
+      en: In Vienna in 1823, Beethoven went on stage after the boy Liszt’s concert and kissed him.
+      tr: 1823’te Viyana’da Beethoven, küçük Liszt’in konserinden sonra sahneye çıkıp onu öptü.
+      de: 1823 stieg Beethoven in Wien nach einem Konzert des kleinen Liszt auf das Podium und küsste ihn.
+    status: L
+  - kind: verdict
+    verdict: myth
+    label:
+      en: Probably a myth, at least on the stage
+      tr: Büyük olasılıkla efsane, en azından sahnedeki hali
+      de: Wohl ein Mythos, jedenfalls auf dem Podium
+    text:
+      en: The concert, on 13 April 1823 in Vienna’s small Redoutensaal, is real. In Beethoven’s conversation books his helper Anton Schindler urges him to come. But Beethoven was nearly deaf, and most scholars now agree he was not there.
+      tr: 'Konser gerçek: 13 Nisan 1823’te, Viyana’daki küçük Redoutensaal’da. Beethoven’ın konuşma defterlerinde yardımcısı Anton Schindler onu gelmeye çağırıyor. Ama Beethoven neredeyse tamamen sağırdı ve araştırmacıların çoğu bugün onun orada olmadığı görüşünde.'
+      de: 'Das Konzert gab es: am 13. April 1823 im kleinen Redoutensaal in Wien. In Beethovens Konversationsheften drängt ihn sein Helfer Anton Schindler hinzugehen. Doch Beethoven war fast taub, und die Forschung ist sich heute weitgehend einig, dass er nicht dort war.'
+    status: P
+  - kind: listen
+    piece: liszt-piano-concerto-1
+    text:
+      en: 'Liszt himself told it differently in 1875, to his pupil Ilka Horowitz-Barnay: a morning visit with his teacher Carl Czerny, a Bach fugue, a kiss on the forehead. Printed in 1898, his account places the visit in a flat Beethoven only moved into in 1825. Scholars still disagree.'
+      tr: 'Liszt 1875’te öğrencisi Ilka Horowitz-Barnay’a hikâyeyi başka türlü anlattı: öğretmeni Carl Czerny’yle bir sabah ziyareti, bir Bach fügü, alnına bir öpücük. 1898’de basılan anlatı, ziyareti Beethoven’ın ancak 1825’te taşındığı bir eve yerleştiriyor. Araştırmacılar hâlâ anlaşamıyor.'
+      de: 'Liszt selbst erzählte es 1875 seiner Schülerin Ilka Horowitz-Barnay anders: ein Besuch am Vormittag mit seinem Lehrer Carl Czerny, eine Fuge von Bach, ein Kuss auf die Stirn. Der Bericht, gedruckt 1898, verlegt den Besuch in eine Wohnung, die Beethoven erst 1825 bezog. Die Forschung ist bis heute uneins.'
+    status: P
+  - kind: sources
+    items:
+    - "*Ludwig van Beethovens Konversationshefte*, vol. 3 (1983)"
+    - I. Horowitz-Barnay, “Im Hause Franz Liszts”, *Deutsche Revue* (1898)
+    - 'A. Walker, *Franz Liszt: The Virtuoso Years* (1987)'
+- id: myth-u
+  letter: U
+  composer: chopin
+  free: true
+  year: 1830
+  title:
+    en: The “Raindrop” Prelude
+    tr: "“Yağmur Damlası” Prelüdü"
+    de: Das „Regentropfen“-Prélude
+  hook_image: myth-U
+  cards:
+  - kind: claim
+    text:
+      en: Chopin wrote his “Raindrop” Prelude during a storm on Mallorca, imitating the drops on the roof.
+      tr: Chopin “Yağmur Damlası” Prelüdü’nü Mallorca’da bir fırtına sırasında, damdaki damlaları taklit ederek yazdı.
+      de: Chopin schrieb sein „Regentropfen-Prélude“ während eines Unwetters auf Mallorca und ahmte darin die Tropfen auf dem Dach nach.
+    status: L
+  - kind: verdict
+    verdict: myth
+    label:
+      en: Mostly a myth
+      tr: Büyük ölçüde efsane
+      de: Größtenteils ein Mythos
+    text:
+      en: 'George Sand does tell of a stormy night at Valldemossa: back from Palma late, she found him at the piano, distraught. He had dreamed he was drowning, with icy drops falling on his chest. But she never says which prelude he played.'
+      tr: 'George Sand, Valldemossa’daki fırtınalı bir geceyi gerçekten anlatır: Palma’dan geç saatte dönünce onu piyanonun başında perişan halde bulmuştu. Chopin boğulduğunu, göğsüne buz gibi damlalar düştüğünü düşlemişti. Ama Sand hangi prelüdü çaldığını hiç söylemez.'
+      de: 'George Sand erzählt tatsächlich von einer stürmischen Nacht in Valldemossa: Als sie spät aus Palma zurückkam, fand sie ihn verstört am Klavier. Er hatte geträumt, er ertrinke, eiskalte Tropfen fielen ihm auf die Brust. Welches Prélude er spielte, sagt sie aber nicht.'
+    status: D
+  - kind: listen
+    piece: chopin-piano-sonata-2
+    text:
+      en: 'And the imitation he denied. When Sand pointed out the rain on the roof, he said he had not heard it, and he protested against such childish imitations for the ear. Most of the preludes were in fact written before the trip. From the same year:'
+      tr: 'Taklit fikrini ise reddetti. Sand damdaki yağmuru gösterdiğinde onu duymadığını söyledi ve kulağa yönelik böyle çocukça taklitlere karşı çıktı. Prelüdlerin çoğu aslında yolculuktan önce yazılmıştı. Aynı yıldan:'
+      de: 'Und die Nachahmung bestritt er. Als Sand ihn auf den Regen auf dem Dach hinwies, sagte er, er habe ihn nicht gehört, und verwahrte sich gegen solche kindischen Nachahmungen für das Ohr. Die meisten Préludes waren tatsächlich schon vor der Reise geschrieben. Aus demselben Jahr:'
+    status: D
+  - kind: sources
+    items:
+    - G. Sand, *Histoire de ma vie* (1854–1855)
+    - F. Chopin, *24 Préludes*, Op. 28 (Paris and Leipzig, 1839)
+- id: myth-q
+  letter: Q
+  composer: chopin
+  free: true
+  year: 1840
+  title:
+    en: The Minute Waltz
+    tr: Dakika Valsi
+    de: Der Minutenwalzer
+  hook_image: myth-Q
+  cards:
+  - kind: claim
+    text:
+      en: Chopin’s “Minute Waltz” is meant to last one minute.
+      tr: Chopin’in “Dakika Valsi” bir dakika sürsün diye yazıldı.
+      de: Chopins „Minutenwalzer“ soll eine Minute dauern.
+    status: L
+  - kind: verdict
+    verdict: myth
+    label:
+      en: Myth
+      tr: Efsane
+      de: Mythos
+    text:
+      en: "“Minute” here means small. The nickname is not Chopin’s; he wrote the waltz in 1847, the first of three published as his Op. 64, and dedicated it to Countess Delfina Potocka. Played well, it lasts between one and a half and two and a half minutes."
+      tr: Buradaki “minute” sözcüğü İngilizcede “minik” anlamında. Takma ad Chopin’in değil; Chopin valsi 1847’de yazdı, Op. 64 ile yayımlanan üç valsin ilki oldu ve Kontes Delfina Potocka’ya ithaf etti. İyi çalındığında bir buçuk ile iki buçuk dakika arası sürer.
+      de: "„Minute“ bedeutet im englischen Spitznamen „winzig“. Der Name stammt nicht von Chopin; er schrieb den Walzer 1847 als ersten von dreien, die als op. 64 erschienen, und widmete ihn der Gräfin Delfina Potocka. Gut gespielt dauert er anderthalb bis zweieinhalb Minuten."
+    status: P
+  - kind: listen
+    piece: chopin-piano-sonata-3
+    text:
+      en: 'In French it is the “little dog waltz”: the story goes that Chopin watched George Sand’s dog chasing its tail. That one is unproven too. From the same years at Sand’s house in Nohant comes his Third Sonata.'
+      tr: 'Fransızcada adı “küçük köpeğin valsi”: Anlatıya göre Chopin, George Sand’ın köpeğinin kendi kuyruğunu kovalayışını izlemişti. Bu da kanıtlanmış değil. Sand’ın Nohant’taki evinde geçen aynı yıllardan 3. Sonat:'
+      de: 'Im Französischen heißt er „Walzer des kleinen Hundes“: Chopin soll George Sands Hund zugesehen haben, wie er seinem Schwanz nachjagte. Auch das ist unbewiesen. Aus denselben Jahren in Sands Haus in Nohant stammt seine 3. Sonate.'
+    status: L
+  - kind: sources
+    items:
+    - F. Chopin, *Trois Valses*, Op. 64 (Breitkopf & Härtel, 1847)
+- id: myth-r
+  letter: R
+  composer: tchaikovsky
+  free: true
+  year: 1882
+  title:
+    en: The *1812* cannons
+    tr: "*1812*’nin topları"
+    de: Die Kanonen der *1812*
+  hook_image: myth-R
+  cards:
+  - kind: claim
+    text:
+      en: Real cannons were fired at the premiere of Tchaikovsky’s *1812* Overture.
+      tr: Çaykovski’nin *1812* Uvertürü’nün prömiyerinde gerçek toplar ateşlendi.
+      de: Bei der Uraufführung von Tschaikowskys Ouvertüre *1812* wurden echte Kanonen abgefeuert.
+    status: L
+  - kind: verdict
+    verdict: myth
+    label:
+      en: Probably a myth
+      tr: Büyük olasılıkla efsane
+      de: Wohl ein Mythos
+    text:
+      en: The premiere, in Moscow on 20 August 1882, took place in a tent near the unfinished Cathedral of Christ the Saviour. A grand open-air version, with cannon fired from an electric switchboard, was planned but never happened.
+      tr: Prömiyer 20 Ağustos 1882’de Moskova’da, henüz bitmemiş Kurtarıcı İsa Katedrali’nin yakınındaki bir çadırda yapıldı. Topların elektrikli bir panodan ateşleneceği görkemli bir açık hava gösterisi planlanmıştı, ama hiç gerçekleşmedi.
+      de: Die Uraufführung fand am 20. August 1882 in Moskau in einem Zelt nahe der unvollendeten Christ-Erlöser-Kathedrale statt. Eine große Aufführung unter freiem Himmel, mit Kanonen, die von einer elektrischen Schalttafel aus gezündet werden sollten, war geplant, kam aber nie zustande.
+    status: D
+  - kind: listen
+    piece: tchaikovsky-1812-overture
+    text:
+      en: Tchaikovsky’s note in the score says the “cannon” is the theatre’s instrument for a cannon shot, a large drum. Real artillery is a later habit; the app’s 1979 recording uses it. He expected the piece to be “very loud and noisy”, and written without love.
+      tr: Çaykovski’nin partisyondaki notuna göre “top”, tiyatrolarda top atışını taklit eden çalgı, yani büyük bir davul. Gerçek toplar sonradan gelen bir alışkanlık; uygulamadaki 1979 kaydı da onları kullanıyor. Çaykovski eserin “çok gürültülü ve patırtılı” olacağını, sevgi duymadan yazıldığını söylemişti.
+      de: 'Laut Tschaikowskys Anmerkung in der Partitur ist die „Kanone“ das Instrument, mit dem man im Theater einen Kanonenschuss darstellt: eine große Trommel. Echte Geschütze kamen erst später; die Aufnahme von 1979 in der App setzt sie ein. Er selbst rechnete mit einem Stück, das „sehr laut und lärmend“ werde, ohne Liebe geschrieben.'
+    status: D
+  - kind: sources
+    items:
+    - Tchaikovsky to Nadezhda von Meck, 1880
+    - score of *1812* (Jurgenson, 1882)
+- id: myth-s
+  letter: S
+  composer: stravinsky
+  free: true
+  year: 1913
+  title:
+    en: The *Rite of Spring* riot
+    tr: "*Bahar Ayini* arbedesi"
+    de: Der Skandal um *Le sacre du printemps*
+  hook_image: myth-S
+  cards:
+  - kind: claim
+    text:
+      en: The premiere of Stravinsky’s *Rite of Spring* ended in a full-scale riot.
+      tr: Stravinski’nin *Bahar Ayini*’nin prömiyeri tam bir isyanla sona erdi.
+      de: Die Uraufführung von Strawinskys *Le Sacre du printemps* endete in einer regelrechten Saalschlacht.
+    status: P
+  - kind: verdict
+    verdict: half
+    label:
+      en: Half true
+      tr: Yarı yarıya doğru
+      de: Halb wahr
+    text:
+      en: 'On 29 May 1913, in Paris, there was uproar: laughter, catcalls, shouting matches, noise that at times drowned the orchestra. But the performance went on to the end, with several curtain calls. The word “riot” only took hold about ten years later.'
+      tr: '29 Mayıs 1913’te Paris’te ortalık gerçekten karıştı: kahkahalar, yuhalar, tartışmalar ve zaman zaman orkestrayı bastıran bir gürültü. Ama gösteri sonuna kadar sürdü ve birkaç kez selamlamaya çıkıldı. “İsyan” sözcüğü ancak on yıl kadar sonra yerleşti.'
+      de: 'Am 29. Mai 1913 gab es in Paris einen Tumult: Gelächter, Pfiffe, lautstarke Wortgefechte, Lärm, der das Orchester zeitweise übertönte. Doch die Vorstellung lief bis zum Ende weiter, mit mehreren Vorhängen. Das Wort „Krawall“ setzte sich erst rund zehn Jahre später durch.'
+    status: D
+  - kind: listen
+    piece: stravinsky-firebird-suite
+    text:
+      en: 'Some famous details are doubtful: the forty people said to have been thrown out, the police, Saint-Saëns walking out (Stravinsky said he was not there). Many blamed the dancing more than the music. A year later, in a concert, the music alone triumphed.'
+      tr: 'Bazı ünlü ayrıntılar şüpheli: dışarı atıldığı söylenen kırk kişi, polis, Saint-Saëns’ın salonu terk etmesi (Stravinski onun orada olmadığını söyledi). Pek çok kişi müzikten çok dansı suçladı. Bir yıl sonra bir konserde müzik tek başına zafer kazandı.'
+      de: 'Manche berühmte Einzelheit ist zweifelhaft: die vierzig Leute, die hinausgeworfen worden sein sollen, die Polizei, Saint-Saëns, der den Saal verlassen habe (laut Strawinsky war er gar nicht da). Viele störten sich mehr am Tanz als an der Musik. Ein Jahr später triumphierte die Musik allein im Konzert.'
+    status: P
+  - kind: sources
+    items:
+    - reviews in *Le Figaro* and other Paris papers, May 1913
+    - R. Taruskin, *Stravinsky and the Russian Traditions* (1996)
+- id: myth-v
+  letter: V
+  composer: ravel
+  free: true
+  year: 1930
+  title:
+    en: Ravel and *Boléro*
+    tr: Ravel ve *Boléro*
+    de: Ravel und der *Boléro*
+  hook_image: myth-V
+  cards:
+  - kind: claim
+    text:
+      en: Ravel thought *Boléro* was his finest work.
+      tr: Ravel *Boléro*’yu en iyi eseri sayıyordu.
+      de: Ravel hielt den *Boléro* für sein bestes Werk.
+    status: L
+  - kind: verdict
+    verdict: myth
+    label:
+      en: Myth
+      tr: Efsane
+      de: Mythos
+    text:
+      en: In a 1931 interview he called it an experiment “in a very special and limited direction”, with practically no invention beyond the plan. He reportedly told Arthur Honegger he had written one masterpiece, *Boléro*, and that it had no music in it.
+      tr: 1931’deki bir söyleşide onu “çok özel ve sınırlı bir yönde” bir deney olarak tanımladı; plan dışında neredeyse hiçbir buluş içermediğini söyledi. Anlatıldığına göre Arthur Honegger’e tek bir başyapıt yazdığını, onun da *Boléro* olduğunu, ama içinde hiç müzik bulunmadığını söylemişti.
+      de: In einem Interview von 1931 nannte er ihn ein Experiment „in einer ganz besonderen und begrenzten Richtung“, mit kaum einer Erfindung außer dem Plan. Arthur Honegger soll er gesagt haben, er habe ein einziges Meisterwerk geschrieben, den *Boléro*, und darin sei keine Musik.
+    status: P
+  - kind: listen
+    piece: ravel-bolero
+    text:
+      en: 'A story, perhaps invented, has a woman at the 1928 premiere crying that he was mad; Ravel is said to have replied that she had understood. About the tempo he was strict: when Toscanini took it fast in Paris in 1930, Ravel would not acknowledge him in the applause.'
+      tr: 'Belki de uydurma bir hikâyeye göre 1928’deki prömiyerde bir kadın, Ravel’in deli olduğunu haykırmış; Ravel de onun eseri anladığını söylemiş. Tempo konusunda ise titizdi: Toscanini 1930’da Paris’te eseri hızlı çalınca Ravel alkışlar sırasında onu selamlamadı.'
+      de: 'Einer vielleicht erfundenen Geschichte zufolge rief bei der Premiere 1928 eine Frau, Ravel sei verrückt; er soll erwidert haben, sie habe das Werk verstanden. Beim Tempo war er streng: Als Toscanini den *Boléro* 1930 in Paris schnell dirigierte, verweigerte Ravel ihm im Beifall die Geste der Anerkennung.'
+    status: L
+  - kind: sources
+    items:
+    - M. D. Calvocoressi, interview with Ravel, *The Daily Telegraph*, 11 July 1931
+    - A. Honegger, *Incantation aux fossiles* (1948)
+    - A. Orenstein, *A Ravel Reader* (2003 ed.)
+- id: myth-h
+  letter: H
+  composer: albinoni
+  free: true
+  year: 1950
+  title:
+    en: Albinoni’s Adagio
+    tr: Albinoni’nin Adagio’su
+    de: Albinonis Adagio
+  hook_image: myth-H
+  cards:
+  - kind: claim
+    text:
+      en: The famous Adagio in G minor is by Albinoni.
+      tr: Ünlü Sol minör Adagio’yu Albinoni yazdı.
+      de: Das berühmte Adagio g-Moll stammt von Albinoni.
+    status: L
+  - kind: verdict
+    verdict: myth
+    label:
+      en: Mostly a myth
+      tr: Büyük ölçüde efsane
+      de: Größtenteils ein Mythos
+    text:
+      en: The Adagio was published in 1958 by Remo Giazotto, an Italian musicologist who had written a book on Albinoni. He said he had built it on a fragment, a bass line and a few bars of melody, from the Dresden state library.
+      tr: Adagio 1958’de, Albinoni üzerine bir kitap yazmış İtalyan müzikolog Remo Giazotto tarafından yayımlandı. Giazotto onu Dresden devlet kütüphanesinden aldığı bir parçaya, bir bas partisiyle birkaç ölçülük bir ezgiye dayandırdığını söyledi.
+      de: 'Veröffentlicht wurde das Adagio 1958 von Remo Giazotto, einem italienischen Musikwissenschaftler, der ein Buch über Albinoni geschrieben hatte. Er gab an, es beruhe auf einem Fragment aus der Dresdner Landesbibliothek: einer Basslinie und ein paar Takten Melodie.'
+    status: D
+  - kind: listen
+    piece: albinoni-concerto-op-7-3
+    text:
+      en: Giazotto never showed the fragment, and no record of it has been found in the library. Even his 1958 title claimed only two themes and a figured bass by Albinoni. For the real Albinoni, try an oboe concerto from 1715, played here on trumpet.
+      tr: Giazotto parçayı hiç göstermedi ve kütüphanede ondan bir iz bulunamadı. 1958’deki başlığı bile Albinoni’ye yalnızca iki tema ve bir şifreli bas atfediyordu. Gerçek Albinoni için 1715 tarihli bir obua konçertosunu deneyin; burada trompetle çalınıyor.
+      de: Das Fragment hat Giazotto nie vorgelegt, und in der Bibliothek fand sich keine Spur davon. Schon sein Titel von 1958 schrieb Albinoni nur zwei Themen und einen bezifferten Bass zu. Den echten Albinoni hören Sie in einem Oboenkonzert von 1715, hier auf der Trompete gespielt.
+    status: D
+  - kind: sources
+    items:
+    - R. Giazotto, *Adagio in sol minore* (Ricordi, 1958)
+    - W. D. Lugert and V. Schütz, article in *Praxis des Musikunterrichts* (1998), with the library’s letter of 1990
+- id: myth-m
+  letter: M
+  composer: mozart
+  free: true
+  year: 1990
+  title:
+    en: The Mozart effect
+    tr: Mozart etkisi
+    de: Der Mozart-Effekt
+  hook_image: myth-M
+  cards:
+  - kind: claim
+    text:
+      en: Listening to Mozart makes babies smarter.
+      tr: Mozart dinlemek bebekleri daha zeki yapar.
+      de: Mozart zu hören macht Babys klüger.
+    status: L
+  - kind: verdict
+    verdict: myth
+    label:
+      en: Myth
+      tr: Efsane
+      de: Mythos
+    text:
+      en: The 1993 study behind it tested 36 college students, not babies. After about ten minutes of a Mozart sonata for two pianos, they did slightly better at one spatial task, for some fifteen minutes. IQ in general was never measured.
+      tr: Bu inancın dayandığı 1993 araştırması bebeklerle değil, 36 üniversite öğrencisiyle yapıldı. Mozart’ın iki piyano için sonatını yaklaşık on dakika dinledikten sonra öğrenciler, tek bir uzamsal görevde on beş dakika kadar biraz daha başarılı oldu. Genel zekâ hiç ölçülmedi.
+      de: Die Studie von 1993, auf die er zurückgeht, testete 36 Studierende, keine Babys. Nach etwa zehn Minuten einer Mozart-Sonate für zwei Klaviere lösten sie eine einzige räumliche Aufgabe etwas besser, für rund eine Viertelstunde. Den IQ insgesamt maß niemand.
+    status: P
+  - kind: listen
+    piece: mozart-eine-kleine-nachtmusik
+    text:
+      en: The press made it “Mozart makes you smart”; in 1998 Georgia’s governor proposed a classical CD for every newborn. A 2010 review of 39 studies found little evidence. In another test, listeners who preferred a Stephen King story did better after the story.
+      tr: Basın bunu “Mozart insanı zeki yapar”a çevirdi; 1998’de Georgia valisi her yeni doğana bir klasik müzik CD’si verilmesini önerdi. 39 araştırmayı inceleyen 2010 tarihli bir değerlendirme pek kanıt bulamadı. Başka bir deneyde, Stephen King öyküsünü tercih eden dinleyiciler öyküden sonra daha başarılıydı.
+      de: Die Presse machte daraus „Mozart macht klug“; 1998 schlug der Gouverneur von Georgia eine Klassik-CD für jedes Neugeborene vor. Eine Auswertung von 39 Studien fand 2010 kaum Belege. In einem anderen Versuch schnitt besser ab, wer eine Erzählung von Stephen King lieber hörte, nach der Erzählung.
+    status: D
+  - kind: sources
+    items:
+    - F. Rauscher, G. Shaw and K. Ky, *Nature* (1993)
+    - K. Nantais and E. G. Schellenberg, *Psychological Science* (1999)
+    - J. Pietschnig, M. Voracek and A. Formann, *Intelligence* (2010)

@@ -1,0 +1,138 @@
+# Generated from content/drafts/seruven/rodrigo.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: rodrigo
+moments:
+- id: rodrigo-a
+  letter: A
+  free: true
+  year: 1929
+  title:
+    en: A letter in German
+    tr: Almanca bir mektup
+    de: Ein Brief auf Deutsch
+  place:
+    en: Paris · 28 March 1929
+    tr: Paris · 28 Mart 1929
+    de: Paris · 28. März 1929
+  hook_image: rodrigo-A
+  cards:
+  - kind: hook
+    text:
+      en: An orchestra plays a work by a blind Spanish student of twenty-seven. In the hall sits the pianist from Istanbul who got the score back.
+      tr: Bir orkestra, yirmi yedi yaşındaki kör bir İspanyol öğrencinin bir eserini çalıyor. Salonda, partisyonu geri getiren İstanbullu piyanist oturuyor.
+      de: Ein Orchester spielt ein Werk eines blinden spanischen Studenten von siebenundzwanzig. Im Saal sitzt die Pianistin aus Istanbul, die die Partitur zurückgeholt hat.
+    status: P
+  - kind: text
+    text:
+      en: Joaquín Rodrigo had lost almost all his sight to diphtheria at the age of three. Since 1927 he had studied composition with Paul Dukas in Paris. He wrote his music in Braille, and a copyist turned it into ordinary notation.
+      tr: Joaquín Rodrigo üç yaşında geçirdiği difteri yüzünden görme yetisini neredeyse tamamen yitirmişti. 1927’den beri Paris’te Paul Dukas’tan kompozisyon dersi alıyordu. Müziğini Braille alfabesiyle yazıyor, bir kopist de onu olağan nota yazısına aktarıyordu.
+      de: Joaquín Rodrigo hatte mit drei Jahren durch Diphtherie fast sein ganzes Augenlicht verloren. Seit 1927 studierte er in Paris Komposition bei Paul Dukas. Er schrieb seine Musik in Brailleschrift, und ein Kopist übertrug sie in gewöhnliche Noten.
+    status: D
+  - kind: text
+    text:
+      en: 'He had sent the score of his Five Children’s Pieces to a conductor in Wiesbaden, who kept it and ignored his letters in Spanish and French. A classmate knew a pianist who wrote good German: Victoria Kamhi. She wrote, and the score came back.'
+      tr: "*Beş Çocuk Parçası*’nın partisyonunu Wiesbaden’deki bir şefe göndermişti; şef partisyonu geri yollamamış, İspanyolca ve Fransızca mektupları yanıtsız bırakmıştı. Bir sınıf arkadaşı, iyi Almanca yazan bir piyanist tanıyordu: Victoria Kamhi. Victoria mektubu yazdı ve partisyon geri geldi."
+      de: 'Er hatte die Partitur seiner *Fünf Kinderstücke* an einen Dirigenten in Wiesbaden geschickt, der sie behielt und seine Briefe auf Spanisch und Französisch nicht beantwortete. Ein Studienkollege kannte eine Pianistin, die gut Deutsch schrieb: Victoria Kamhi. Sie schrieb, und die Partitur kam zurück.'
+    status: P
+  - kind: text
+    text:
+      en: Victoria came from a Sephardic Jewish family in Istanbul; she was born in Beşiktaş, by the Bosphorus. She had studied the piano in Vienna and Paris, with Ricardo Viñes among her teachers. Rodrigo’s music, she later wrote, won her before he did.
+      tr: Victoria, İstanbullu Sefarad Yahudisi bir aileden geliyordu; Boğaziçi kıyısında, Beşiktaş’ta doğmuştu. Viyana’da ve Paris’te piyano okumuştu; hocaları arasında Ricardo Viñes de vardı. Sonradan yazdığına göre önce Rodrigo’nun müziği onu fethetmişti, sonra kendisi.
+      de: Victoria stammte aus einer sephardisch-jüdischen Familie in Istanbul; geboren war sie in Beşiktaş am Bosporus. Sie hatte in Wien und Paris Klavier studiert, unter anderem bei Ricardo Viñes. Erst habe sie seine Musik gewonnen, schrieb sie später, dann er selbst.
+    status: P
+  - kind: text
+    text:
+      en: At the premiere the critic of Le Figaro wrote that the Straram Orchestra had revealed “a charming work and a name that deserves to be remembered”. Rodrigo, Victoria recalled, dedicated the music to her in thanks.
+      tr: İlk seslendirmenin ardından *Le Figaro*’nun eleştirmeni, Straram Orkestrası’nın dinleyicilere “hoş bir eser ve akılda tutulmaya değer bir isim” tanıttığını yazdı. Victoria’nın anlattığına göre Rodrigo, teşekkür olarak müziği ona ithaf etti.
+      de: Nach der Aufführung schrieb der Kritiker des *Figaro*, das Orchestre Straram habe „ein reizendes Werk und einen Namen, den man sich merken sollte“ vorgestellt. Rodrigo, so erinnerte sich Victoria, widmete ihr die Musik zum Dank.
+    status: P
+    original: "« une œuvre charmante et un nom qui mérite d’être retenu »"
+  - kind: text
+    text:
+      en: 'Her family and friends had doubts, and money was short. They married in Valencia on 19 January 1933. Victoria gave up her own career to work at his side: copying his music, correcting proofs, writing and translating texts for his songs.'
+      tr: 'Ailesinin ve dostlarının kuşkuları vardı; para da kıttı. 19 Ocak 1933’te Valencia’da evlendiler. Victoria kendi kariyerinden vazgeçip onun yanında çalıştı: Müziğini kopya etti, provaları düzeltti, şarkıları için metinler yazdı ve çevirdi.'
+      de: 'Ihre Familie und ihre Freunde hatten Zweifel, und das Geld war knapp. Am 19. Januar 1933 heirateten sie in Valencia. Victoria gab ihre eigene Laufbahn auf, um an seiner Seite zu arbeiten: Sie kopierte seine Musik, las Korrektur, schrieb und übersetzte Texte für seine Lieder.'
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Plaque_Joaqu%C3%ADn_Rodrigo_159_rue_Saint-Jacques.jpg
+      credit: Commemorative plaque for Rodrigo at 159 rue Saint-Jacques, Paris. Celette, 2018, CC BY-SA 4.0
+      license_url: https://creativecommons.org/licenses/by-sa/4.0/
+  - kind: listen
+    piece: rodrigo-concierto-de-aranjuez
+    text:
+      en: Ten years later, in Paris again, Rodrigo wrote a guitar concerto. Late in life, Victoria tied its slow movement to their honeymoon in Aranjuez.
+      tr: On yıl sonra, yine Paris’te, Rodrigo bir gitar konçertosu yazdı. Victoria, hayatının son yıllarında, ağır bölümünü Aranjuez’deki balayılarına bağladı.
+      de: Zehn Jahre später, wieder in Paris, schrieb Rodrigo ein Gitarrenkonzert. Spät im Leben verband Victoria seinen langsamen Satz mit ihren Flitterwochen in Aranjuez.
+    status: D
+  - kind: sources
+    items:
+    - 'Victoria Kamhi, *Hand in Hand with Joaquín Rodrigo: My Life at the Maestro’s Side* (1992'
+    - Spanish 1986)
+    - Fundación Victoria y Joaquín Rodrigo, chronology
+    - Library of Congress, NLS Music Notes (2021)
+- id: rodrigo-b
+  letter: B
+  free: false
+  year: 1938
+  title:
+    en: Two glasses of Rioja
+    tr: İki kadeh Rioja
+    de: Zwei Gläser Rioja
+  place:
+    en: San Sebastián · September 1938
+    tr: San Sebastián · Eylül 1938
+    de: San Sebastián · September 1938
+  hook_image: rodrigo-B
+  cards:
+  - kind: hook
+    text:
+      en: Over dinner, a guitarist asks a blind composer for a guitar concerto. Joaquín Rodrigo, thirty-six, has never played the guitar. After two glasses of Rioja, he says yes.
+      tr: Bir akşam yemeğinde bir gitarist, kör bir besteciden gitar konçertosu istiyor. Otuz altı yaşındaki Joaquín Rodrigo hayatında hiç gitar çalmamış. İki kadeh Rioja’dan sonra “evet” diyor.
+      de: Bei einem Abendessen bittet ein Gitarrist einen blinden Komponisten um ein Gitarrenkonzert. Joaquín Rodrigo, sechsunddreißig, hat nie Gitarre gespielt. Nach zwei Gläsern Rioja sagt er zu.
+    status: P
+  - kind: text
+    text:
+      en: Spain was at war with itself. Since 1936 Rodrigo and his wife Victoria had lived abroad, in France and Germany, with little work and less money. In September 1938 they were in Spain only for a short while, on their way back to Paris.
+      tr: İspanya kendi içinde savaşıyordu. Rodrigo ile eşi Victoria 1936’dan beri yurt dışında, Fransa’da ve Almanya’da, işsiz ve parasız yaşıyordu. Eylül 1938’de İspanya’da yalnızca kısa bir süre için, Paris’e dönerken bulunuyorlardı.
+      de: Spanien lag im Bürgerkrieg. Seit 1936 lebten Rodrigo und seine Frau Victoria im Ausland, in Frankreich und Deutschland, mit wenig Arbeit und noch weniger Geld. Im September 1938 waren sie nur kurz in Spanien, auf dem Rückweg nach Paris.
+    status: P
+  - kind: text
+    text:
+      en: The dinner was given by the Marqués de Bolarque. At the table sat Regino Sainz de la Maza, one of Spain’s leading guitarists. He urged Rodrigo not to come back from Paris without a concerto for guitar and orchestra.
+      tr: Yemeği Bolarque Markizi vermişti. Masada İspanya’nın önde gelen gitaristlerinden Regino Sainz de la Maza da vardı. Rodrigo’yu, Paris’ten bir gitar ve orkestra konçertosu olmadan dönmemesi için sıkıştırdı.
+      de: Gastgeber war der Marqués de Bolarque. Mit am Tisch saß Regino Sainz de la Maza, einer der führenden Gitarristen Spaniens. Er drängte Rodrigo, nicht ohne ein Konzert für Gitarre und Orchester aus Paris zurückzukommen.
+    status: D
+  - kind: text
+    text:
+      en: Rodrigo later recalled the wine and the evening’s mood of daring daydreams. Back in Paris, at 159 rue Saint-Jacques, he set to work. By his account the slow movement’s theme came first, then the finale’s; the first movement he wrote last, by careful calculation.
+      tr: Rodrigo sonradan şarabı ve o akşamın cüretkâr hayallere açık havasını anlattı. Paris’e dönünce, 159 rue Saint-Jacques’taki evinde işe koyuldu. Anlattığına göre önce ağır bölümün teması geldi, sonra finalinki; ilk bölümü en sona, dikkatli hesaplarla yazdı.
+      de: Rodrigo erinnerte sich später an den Wein und an die Stimmung kühner Träumereien an jenem Abend. Zurück in Paris, in der Rue Saint-Jacques 159, machte er sich an die Arbeit. Nach seiner Darstellung kam zuerst das Thema des langsamen Satzes, dann das des Finales; den ersten Satz schrieb er zuletzt, sorgfältig berechnet.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Plaque_Joaqu%C3%ADn_Rodrigo_159_rue_Saint-Jacques.jpg
+      credit: Commemorative plaque for Rodrigo at 159 rue Saint-Jacques, Paris (CC BY-SA 4.0)
+      license_url: https://creativecommons.org/licenses/by-sa/4.0/
+  - kind: text
+    text:
+      en: In September 1939, as a new war began in Europe, the Rodrigos crossed back into Spain with little more than their suitcases. In one of them was the manuscript of the concerto, written in Braille.
+      tr: Eylül 1939’da, Avrupa’da yeni bir savaş başlarken, Rodrigo çifti neredeyse yalnızca bavullarıyla İspanya’ya geri döndü. Bavullardan birinde konçertonun Braille alfabesiyle yazılmış el yazması vardı.
+      de: Im September 1939, als in Europa ein neuer Krieg begann, kehrten die Rodrigos mit kaum mehr als ihren Koffern nach Spanien zurück. In einem davon lag die Handschrift des Konzerts, in Brailleschrift.
+    status: D
+  - kind: text
+    text:
+      en: Sainz de la Maza gave the premiere at the Palau de la Música Catalana in Barcelona on 9 November 1940, with César Mendoza Lasalle conducting, and played it in Madrid a month later. It made Rodrigo famous almost overnight.
+      tr: İlk seslendirmeyi 9 Kasım 1940’ta Barselona’daki Palau de la Música Catalana’da, César Mendoza Lasalle yönetiminde Sainz de la Maza yaptı; bir ay sonra eseri Madrid’de de çaldı. Konçerto Rodrigo’yu neredeyse bir gecede ünlü yaptı.
+      de: Sainz de la Maza spielte die Uraufführung am 9. November 1940 im Palau de la Música Catalana in Barcelona unter César Mendoza Lasalle und einen Monat später in Madrid. Das Konzert machte Rodrigo fast über Nacht berühmt.
+    status: D
+  - kind: listen
+    piece: rodrigo-concierto-de-aranjuez
+    text:
+      en: The concerto promised over dinner, for an instrument its composer never played.
+      tr: Bir akşam yemeğinde söz verilen, bestecisinin hiç çalmadığı bir çalgı için yazılmış konçerto.
+      de: Das Konzert, versprochen bei einem Abendessen, für ein Instrument, das sein Komponist nie spielte.
+    status: D
+  - kind: sources
+    items:
+    - Fundación Victoria y Joaquín Rodrigo, *Concierto de Aranjuez*
+    - Victoria Kamhi, *Hand in Hand with Joaquín Rodrigo* (1992
+    - Spanish 1986)

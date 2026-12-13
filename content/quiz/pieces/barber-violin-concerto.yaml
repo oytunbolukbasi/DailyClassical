@@ -1,0 +1,101 @@
+piece: barber-violin-concerto
+questions:
+  - id: barber-violin-concerto-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Barber wrote his Violin Concerto for the young Iso Briselli, who then gave it up. Which part was the problem?"
+      tr: "Barber, Keman Konçertosu’nu genç Iso Briselli için yazdı, ama Briselli konçertoyu bıraktı. Sorun hangi bölümdeydi?"
+      de: "Barber schrieb sein Violinkonzert für den jungen Iso Briselli, der es dann aufgab. Woran lag es?"
+    options:
+      - { en: "The fast finale", tr: "Hızlı finalde", de: "Am schnellen Finale" }
+      - { en: "The first movement", tr: "İlk bölümde", de: "Am ersten Satz" }
+      - { en: "The oboe solo", tr: "Obua solosunda", de: "Am Oboensolo" }
+      - { en: "The long cadenza", tr: "Uzun kadansta", de: "An der langen Kadenz" }
+    answer: 0
+    fact:
+      en: "According to Barber, Briselli found the finale unidiomatic and slight; Barber refused to replace it, and it is now the part audiences remember."
+      tr: "Barber’a göre Briselli finali çalgıya uygun düşmeyen ve hafif buldu; Barber onu değiştirmeyi reddetti ve bugün dinleyicilerin hatırladığı bölüm o."
+      de: "Laut Barber fand Briselli das Finale ungeigerisch und leichtgewichtig; Barber weigerte sich, es zu ersetzen, und heute ist es der Teil, den das Publikum im Ohr behält."
+    links: [barber-violin-concerto]
+    source: "app: content/en/pieces/barber-violin-concerto.md (The big picture; Threads)"
+
+  - id: barber-violin-concerto-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "How does Barber’s Violin Concerto begin?"
+      tr: "Barber’ın Keman Konçertosu nasıl başlıyor?"
+      de: "Wie beginnt Barbers Violinkonzert?"
+    options:
+      - { en: "The violin, at once, with a song", tr: "Keman hemen bir ezgiyle", de: "Sofort mit der Violine und einer Melodie" }
+      - { en: "A long orchestral introduction", tr: "Uzun bir orkestra girişiyle", de: "Mit langer Orchestereinleitung" }
+      - { en: "A drum roll", tr: "Bir davul tremolosuyla", de: "Mit einem Trommelwirbel" }
+      - { en: "A piano solo", tr: "Bir piyano solosuyla", de: "Mit einem Klaviersolo" }
+    answer: 0
+    fact:
+      en: "Barber said the first movement is closer to a sonata than a concerto: soloist and orchestra share the ideas instead of competing."
+      tr: "Barber ilk bölümün bir konçertodan çok sonata yakın olduğunu söyledi: Solist ve orkestra yarışmak yerine fikirleri paylaşıyor."
+      de: "Barber sagte, der erste Satz sei eher eine Sonate als ein Konzert: Solo und Orchester teilen sich die Gedanken, statt zu wetteifern."
+    links: [barber-violin-concerto]
+    source: "app: content/en/pieces/barber-violin-concerto.md (I. Allegro)"
+
+  - id: barber-violin-concerto-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The slow movement of Barber’s Violin Concerto opens with a long solo, but not for the violin. For which instrument?"
+      tr: "Barber’ın Keman Konçertosu’nun ağır bölümü uzun bir soloyla açılıyor, ama keman için değil. Hangi çalgı için?"
+      de: "Der langsame Satz von Barbers Violinkonzert beginnt mit einem langen Solo, aber nicht für die Violine. Für welches Instrument?"
+    options:
+      - { en: "Oboe", tr: "Obua", de: "Oboe" }
+      - { en: "Clarinet", tr: "Klarnet", de: "Klarinette" }
+      - { en: "Horn", tr: "Korno", de: "Horn" }
+      - { en: "Cello", tr: "Viyolonsel", de: "Violoncello" }
+    answer: 0
+    fact:
+      en: "The violin enters with a different, more rhapsodic theme, grows passionate, and later takes over the oboe’s melody."
+      tr: "Keman farklı, daha rapsodik bir temayla giriyor, tutkulu bir hâl alıyor ve sonra obuanın ezgisini devralıyor."
+      de: "Die Violine setzt mit einem anderen, freieren Thema ein, wird leidenschaftlich und übernimmt später die Melodie der Oboe."
+    links: [barber-violin-concerto]
+    source: "app: content/en/pieces/barber-violin-concerto.md (II. Andante)"
+
+  - id: barber-violin-concerto-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Barber began the concerto abroad in the summer of 1939, until the threat of war sent him home. Where was he?"
+      tr: "Barber konçertoya 1939 yazında yurt dışında başladı, ta ki savaş tehlikesi onu eve dönmeye zorlayana dek. Neredeydi?"
+      de: "Barber begann das Konzert im Sommer 1939 im Ausland, bis ihn die Kriegsgefahr nach Hause trieb. Wo war er?"
+    options:
+      - { en: "Switzerland", tr: "İsviçre", de: "In der Schweiz" }
+      - { en: "England", tr: "İngiltere", de: "In England" }
+      - { en: "Italy", tr: "İtalya", de: "In Italien" }
+      - { en: "Norway", tr: "Norveç", de: "In Norwegen" }
+    answer: 0
+    fact:
+      en: "He sailed home at the end of August and finished the concerto in Pennsylvania."
+      tr: "Ağustos sonunda gemiyle eve döndü ve konçertoyu Pennsylvania’da bitirdi."
+      de: "Ende August fuhr er mit dem Schiff nach Hause und vollendete das Konzert in Pennsylvania."
+    links: [barber-violin-concerto]
+    source: "app: content/en/pieces/barber-violin-concerto.md (The big picture; painting pairing_note)"
+
+  - id: barber-violin-concerto-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Barber’s small orchestra for the concerto includes one instrument you might not expect. Which?"
+      tr: "Barber’ın bu konçerto için kullandığı küçük orkestrada belki beklemeyeceğin bir çalgı var. Hangisi?"
+      de: "Barbers kleines Orchester für dieses Konzert enthält ein Instrument, das man nicht unbedingt erwartet. Welches?"
+    options:
+      - { en: "Piano", tr: "Piyano", de: "Klavier" }
+      - { en: "Saxophone", tr: "Saksofon", de: "Saxofon" }
+      - { en: "Harpsichord", tr: "Klavsen", de: "Cembalo" }
+      - { en: "Accordion", tr: "Akordeon", de: "Akkordeon" }
+    answer: 0
+    fact:
+      en: "The public premiere was in February 1941, with Albert Spalding and the Philadelphia Orchestra under Eugene Ormandy."
+      tr: "Halka açık ilk seslendirme Şubat 1941’de, Albert Spalding ve Eugene Ormandy yönetimindeki Philadelphia Orkestrası’yla yapıldı."
+      de: "Die öffentliche Uraufführung fand im Februar 1941 statt, mit Albert Spalding und dem Philadelphia Orchestra unter Eugene Ormandy."
+    links: [barber-violin-concerto]
+    source: "app: content/en/pieces/barber-violin-concerto.md (The big picture; Threads)"

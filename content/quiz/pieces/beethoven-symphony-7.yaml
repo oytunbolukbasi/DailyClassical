@@ -1,0 +1,100 @@
+piece: beethoven-symphony-7
+questions:
+  - id: beethoven-symphony-7-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Which composer called Beethoven’s Seventh “the apotheosis of the dance”?"
+      tr: "Beethoven’ın Yedinci’sine “dansın apoteozu” diyen besteci kim?"
+      de: "Welcher Komponist nannte Beethovens Siebte die „Apotheose des Tanzes“?"
+    options:
+      - { en: Richard Wagner, tr: Richard Wagner, de: Richard Wagner }
+      - { en: Robert Schumann, tr: Robert Schumann, de: Robert Schumann }
+      - { en: Hector Berlioz, tr: Hector Berlioz, de: Hector Berlioz }
+      - { en: Johannes Brahms, tr: Johannes Brahms, de: Johannes Brahms }
+    answer: 0
+    fact:
+      en: "Each movement is driven by one rhythm, from the skipping long-short-long of the first to the stamping finale."
+      tr: "Her bölümü tek bir ritim sürükler: ilk bölümde sekerek ilerleyen bir uzun-kısa-uzun, finalde tepinen bir vuruş."
+      de: "Jeden Satz treibt ein einziger Rhythmus an, vom hüpfenden Lang-kurz-lang des ersten bis zum stampfenden Finale."
+    links: [beethoven-symphony-7]
+    source: "app: content/en/pieces/beethoven-symphony-7.md (hook, The big picture, Threads); content/research/beethoven-symphony-7.md"
+
+  - id: beethoven-symphony-7-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "At the 1813 premiere, the audience demanded one movement again on the spot. Which one?"
+      tr: "1813’teki ilk seslendirmede dinleyiciler bir bölümün hemen oracıkta yeniden çalınmasını istedi. Hangisinin?"
+      de: "Bei der Uraufführung 1813 verlangte das Publikum einen Satz sofort noch einmal. Welchen?"
+    options:
+      - { en: The Allegretto (second), tr: Allegretto (ikinci), de: Das Allegretto (zweiter) }
+      - { en: The Vivace (first), tr: Vivace (birinci), de: Das Vivace (erster) }
+      - { en: The Presto (third), tr: Presto (üçüncü), de: Das Presto (dritter) }
+      - { en: The finale (fourth), tr: Final (dördüncü), de: Das Finale (vierter) }
+    answer: 0
+    fact:
+      en: "The Allegretto begins and ends on the same soft, unfinished-sounding chord in the woodwinds and horns."
+      tr: "Allegretto, tahta üflemeliler ve kornolarda yumuşak, bitmemiş gibi duyulan aynı akorla başlar ve biter."
+      de: "Das Allegretto beginnt und endet mit demselben leisen, unaufgelöst klingenden Akkord der Holzbläser und Hörner."
+    links: [beethoven-symphony-7]
+    source: "app: content/en/pieces/beethoven-symphony-7.md (The big picture; II. Allegretto); content/research/beethoven-symphony-7.md"
+
+  - id: beethoven-symphony-7-q3
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The Seventh was first performed at a charity concert in Vienna in December 1813. Who was it for?"
+      tr: "Yedinci ilk kez Aralık 1813’te Viyana’da bir yardım konserinde çalındı. Konser kimin yararınaydı?"
+      de: "Die Siebte wurde im Dezember 1813 in Wien bei einem Wohltätigkeitskonzert uraufgeführt. Für wen?"
+    options:
+      - { en: Soldiers wounded at Hanau, tr: Hanau’da yaralanan askerler, de: Bei Hanau verwundete Soldaten }
+      - { en: Vienna’s orphans, tr: Viyana’nın yetimleri, de: Wiener Waisenkinder }
+      - { en: Victims of a city fire, tr: Bir şehir yangınının kurbanları, de: Opfer eines Stadtbrands }
+      - { en: Retired court musicians, tr: Emekli saray müzisyenleri, de: Ehemalige Hofmusiker }
+    answer: 0
+    fact:
+      en: "Louis Spohr, Hummel, Meyerbeer and Salieri all played in the orchestra that night."
+      tr: "O gece orkestrada Louis Spohr, Hummel, Meyerbeer ve Salieri de çaldı."
+      de: "Im Orchester spielten an diesem Abend Louis Spohr, Hummel, Meyerbeer und Salieri."
+    links: [beethoven-symphony-7]
+    source: "app: content/en/pieces/beethoven-symphony-7.md (The big picture); content/research/beethoven-symphony-7.md (premiere, orchestra)"
+
+  - id: beethoven-symphony-7-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The slow, glowing trio of the third movement is said to be based on what kind of tune?"
+      tr: "Üçüncü bölümün yavaş, ışıldayan triosunun hangi tür bir ezgiye dayandığı söylenir?"
+      de: "Das langsame, leuchtende Trio des dritten Satzes soll auf welcher Art von Melodie beruhen?"
+    options:
+      - { en: An Austrian pilgrims’ hymn, tr: Bir Avusturya hacı ilahisi, de: Ein österreichisches Pilgerlied }
+      - { en: A Viennese waltz, tr: Bir Viyana valsi, de: Ein Wiener Walzer }
+      - { en: A French revolutionary song, tr: Bir Fransız devrim şarkısı, de: Ein französisches Revolutionslied }
+      - { en: A Bohemian drinking song, tr: Bir Bohemya içki şarkısı, de: Ein böhmisches Trinklied }
+    answer: 0
+    fact:
+      en: "While the woodwinds and horns sing the hymn, the violins hold one high note throughout, like a drone."
+      tr: "Tahta üflemeliler ve kornolar ilahiyi söylerken kemanlar baştan sona tek bir tiz notayı, bir dem gibi tutar."
+      de: "Während Holzbläser und Hörner den Hymnus singen, halten die Violinen durchgehend einen hohen Ton, wie einen Bordun."
+    links: [beethoven-symphony-7]
+    source: "app: content/en/pieces/beethoven-symphony-7.md (III. Presto – Assai meno presto); content/research/beethoven-symphony-7.md (“based on an Austrian pilgrims’ hymn”, told as “said to be”)"
+
+  - id: beethoven-symphony-7-q5
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Beethoven wrote part of the Seventh while taking a cure at a spa town."
+      tr: "Efsane mi, gerçek mi? Beethoven Yedinci’nin bir kısmını bir kaplıca kasabasında tedavi görürken yazdı."
+      de: "Mythos oder Wahrheit? Beethoven schrieb einen Teil der Siebten während einer Kur in einem Badeort."
+    answer: fact
+    verdict:
+      en: "Fact. He worked on it in 1811–12, partly in the Bohemian spa town of Teplitz."
+      tr: "Gerçek. Eser üzerinde 1811–12’de, kısmen Bohemya’daki kaplıca kasabası Teplitz’de çalıştı."
+      de: "Wahrheit. Er arbeitete 1811–1812 daran, zum Teil im böhmischen Badeort Teplitz."
+    fact:
+      en: "The symphony is dedicated to Count Moritz von Fries, who had also received the “Spring” Sonata."
+      tr: "Senfoni, “Bahar” Sonatı’nın da ithaf edildiği Kont Moritz von Fries’e ithaf edilmiştir."
+      de: "Gewidmet ist die Sinfonie dem Grafen Moritz von Fries, dem Beethoven schon die „Frühlingssonate“ zugeeignet hatte."
+    links: [beethoven-symphony-7, beethoven-violin-sonata-5]
+    source: "app: content/en/pieces/beethoven-symphony-7.md (The big picture); content/en/pieces/beethoven-violin-sonata-5.md (dedication); content/research/beethoven-symphony-7.md"

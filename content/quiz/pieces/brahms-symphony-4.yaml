@@ -1,0 +1,102 @@
+piece: brahms-symphony-4
+questions:
+  - id: brahms-symphony-4-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The finale of Brahms’s Fourth is thirty short variations over an eight-bar theme. What is this old Baroque form called?"
+      tr: "Brahms’ın Dördüncüsünün finali, sekiz ölçülük bir tema üzerinde otuz kısa varyasyondur. Bu eski Barok biçiminin adı ne?"
+      de: "Das Finale von Brahms’ Vierter besteht aus dreißig kurzen Variationen über ein achttaktiges Thema. Wie heißt diese alte Barockform?"
+    options:
+      - { en: Passacaglia, tr: Passacaglia, de: Passacaglia }
+      - { en: Rondo, tr: Rondo, de: Rondo }
+      - { en: Fugue, tr: Füg, de: Fuge }
+      - { en: Scherzo, tr: Scherzo, de: Scherzo }
+    answer: 0
+    fact:
+      en: "The theme’s eight stern chords are also the first time the trombones play in the whole symphony."
+      tr: "Temanın sekiz sert akoru, trombonların bütün senfonide ilk kez çaldığı andır."
+      de: "Mit den acht strengen Akkorden des Themas spielen auch die Posaunen zum ersten Mal in der ganzen Sinfonie."
+    links: [brahms-symphony-4]
+    source: "app: content/en/pieces/brahms-symphony-4.md (The big picture; IV)"
+
+  - id: brahms-symphony-4-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The eight-bar theme of the finale is adapted from a cantata. Which composer wrote it?"
+      tr: "Finaldeki sekiz ölçülük tema bir kantatadan uyarlanmıştır. Kantatayı hangi besteci yazdı?"
+      de: "Das achttaktige Thema des Finales stammt aus einer Kantate. Welcher Komponist hat sie geschrieben?"
+    options:
+      - { en: Johann Sebastian Bach, tr: Johann Sebastian Bach, de: Johann Sebastian Bach }
+      - { en: George Frideric Handel, tr: Georg Friedrich Händel, de: Georg Friedrich Händel }
+      - { en: Georg Philipp Telemann, tr: Georg Philipp Telemann, de: Georg Philipp Telemann }
+      - { en: Heinrich Schütz, tr: Heinrich Schütz, de: Heinrich Schütz }
+    answer: 0
+    fact:
+      en: "Old forms run through the symphony: the slow movement opens with horns alone in an old church scale."
+      tr: "Senfoninin her yerinde eski biçimler var: Yavaş bölüm, eski bir kilise dizisinde tek başına çalan kornolarla açılır."
+      de: "Alte Formen ziehen sich durch die Sinfonie: Der langsame Satz beginnt mit den Hörnern allein, in einer alten Kirchentonart."
+    links: [brahms-symphony-4]
+    source: "app: content/en/pieces/brahms-symphony-4.md (The big picture; II; Threads)"
+
+  - id: brahms-symphony-4-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The third movement is the loudest, most boisterous Brahms put in a symphony. Which instrument jingles through it?"
+      tr: "Üçüncü bölüm, Brahms’ın bir senfoniye koyduğu en gürültülü, en şamatacı bölümdür. İçinde hangi çalgı şıngırdar?"
+      de: "Der dritte Satz ist der lauteste, ausgelassenste, den Brahms in eine Sinfonie gesetzt hat. Welches Instrument klingelt darin?"
+    options:
+      - { en: Triangle, tr: Üçgen, de: Triangel }
+      - { en: Tambourine, tr: Tef, de: Tamburin }
+      - { en: Glockenspiel, tr: Glockenspiel, de: Glockenspiel }
+      - { en: Castanets, tr: Kastanyet, de: Kastagnetten }
+    answer: 0
+    fact:
+      en: "Piccolo and contrabassoon join the orchestra for this movement too."
+      tr: "Pikolo ve kontrfagot da bu bölüm için orkestraya katılır."
+      de: "Auch Piccoloflöte und Kontrafagott kommen für diesen Satz zum Orchester hinzu."
+    links: [brahms-symphony-4]
+    source: "app: content/en/pieces/brahms-symphony-4.md (III)"
+
+  - id: brahms-symphony-4-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "How does Brahms’s Fourth Symphony end, which was unusual for a symphony of its time?"
+      tr: "Brahms’ın 4. Senfonisi, döneminin bir senfonisi için alışılmadık bir biçimde nasıl biter?"
+      de: "Wie endet Brahms’ 4. Sinfonie, was für eine Sinfonie ihrer Zeit ungewöhnlich war?"
+    options:
+      - { en: "In E minor, without consolation", tr: "Mi minörde, tesellisiz", de: "In e-Moll, ohne Trost" }
+      - { en: "In E major, in blazing triumph", tr: "Mi majörde, parlak bir zaferle", de: "In E-Dur, in strahlendem Triumph" }
+      - { en: "Softly, on a solo flute", tr: "Yumuşakça, solo bir flütle", de: "Leise, mit einer Soloflöte" }
+      - { en: "With a choir joining in", tr: "Koronun katılmasıyla", de: "Mit einsetzendem Chor" }
+    answer: 0
+    fact:
+      en: "Its opening theme is a chain of falling thirds, and that pattern returns in the final variations."
+      tr: "Açılış teması aşağı inen üçlülerden bir zincirdir ve bu kalıp son varyasyonlarda geri döner."
+      de: "Das Anfangsthema ist eine Kette fallender Terzen, und dieses Muster kehrt in den letzten Variationen zurück."
+    links: [brahms-symphony-4]
+    source: "app: content/en/pieces/brahms-symphony-4.md (The big picture; Threads)"
+
+  - id: brahms-symphony-4-q5
+    format: painting
+    difficulty: medium
+    image: brahms-symphony-4
+    prompt:
+      en: "This painting goes with one of Brahms’s symphonies in DailyClassical. Which one?"
+      tr: "Bu tablo DailyClassical’da Brahms’ın senfonilerinden birine eşlik ediyor. Hangisine?"
+      de: "Dieses Gemälde gehört in DailyClassical zu einer von Brahms’ Sinfonien. Zu welcher?"
+    options:
+      - { en: "Symphony No. 4 in E minor", tr: "Mi minör 4. Senfoni", de: "Sinfonie Nr. 4 e-Moll" }
+      - { en: "Symphony No. 1 in C minor", tr: "Do minör 1. Senfoni", de: "Sinfonie Nr. 1 c-Moll" }
+      - { en: "Symphony No. 2 in D major", tr: "Re majör 2. Senfoni", de: "Sinfonie Nr. 2 D-Dur" }
+      - { en: "Symphony No. 3 in F major", tr: "Fa majör 3. Senfoni", de: "Sinfonie Nr. 3 F-Dur" }
+    answer: 0
+    fact:
+      en: "Arnold Böcklin’s Isle of the Dead, third version, was painted in 1883, two years before the symphony."
+      tr: "Arnold Böcklin’in Ölüler Adası’nın üçüncü versiyonu 1883’te, senfoniden iki yıl önce yapıldı."
+      de: "Arnold Böcklins Die Toteninsel, dritte Fassung, entstand 1883, zwei Jahre vor der Sinfonie."
+    links: [brahms-symphony-4]
+    source: "app: content/en/pieces/brahms-symphony-4.md (painting, pairing note); content/paintings.yaml (brahms-symphony-4)"

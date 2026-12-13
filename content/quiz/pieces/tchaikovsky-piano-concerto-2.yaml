@@ -1,0 +1,100 @@
+piece: tchaikovsky-piano-concerto-2
+questions:
+  - id: tchaikovsky-piano-concerto-2-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the slow movement of Tchaikovsky’s Second Piano Concerto, two more soloists join the piano. Which instruments?"
+      tr: "Çaykovski’nin 2. Piyano Konçertosu’nun yavaş bölümünde piyanoya iki solist daha katılır. Hangi çalgılar?"
+      de: "Im langsamen Satz von Tschaikowskys 2. Klavierkonzert treten zwei weitere Solostimmen zum Klavier. Welche Instrumente?"
+    options:
+      - { en: "Violin and cello", tr: "Keman ve çello", de: "Violine und Violoncello" }
+      - { en: "Flute and oboe", tr: "Flüt ve obua", de: "Flöte und Oboe" }
+      - { en: "Clarinet and horn", tr: "Klarinet ve korno", de: "Klarinette und Horn" }
+      - { en: "Viola and harp", tr: "Viyola ve arp", de: "Bratsche und Harfe" }
+    answer: 0
+    fact:
+      en: "For long stretches the three play almost like a piano trio inside the orchestra."
+      tr: "Üçü uzun bölümler boyunca neredeyse orkestranın içindeki bir piyanolu üçlü gibi çalar."
+      de: "Über weite Strecken spielen die drei fast wie ein Klaviertrio inmitten des Orchesters."
+    links: [tchaikovsky-piano-concerto-2]
+    source: "app: content/en/pieces/tchaikovsky-piano-concerto-2.md (The big picture; II. Andante non troppo)"
+
+  - id: tchaikovsky-piano-concerto-2-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Where was Tchaikovsky’s Second Piano Concerto first performed, in November 1881?"
+      tr: "Çaykovski’nin 2. Piyano Konçertosu ilk kez Kasım 1881’de nerede seslendirildi?"
+      de: "Wo wurde Tschaikowskys 2. Klavierkonzert im November 1881 uraufgeführt?"
+    options:
+      - { en: "New York", tr: "New York", de: "New York" }
+      - { en: "Moscow", tr: "Moskova", de: "Moskau" }
+      - { en: "Boston", tr: "Boston", de: "Boston" }
+      - { en: "Paris", tr: "Paris", de: "Paris" }
+    answer: 0
+    fact:
+      en: "Its dedicatee, Nikolai Rubinstein, died in March 1881 before he could play it."
+      tr: "Eserin ithaf edildiği Nikolay Rubinstein, onu çalamadan Mart 1881’de öldü."
+      de: "Der Widmungsträger Nikolai Rubinstein starb im März 1881, bevor er das Konzert spielen konnte."
+    links: [tchaikovsky-piano-concerto-2]
+    source: "app: content/en/pieces/tchaikovsky-piano-concerto-2.md (The big picture); content/research/tchaikovsky-piano-concerto-2.md (facts table)"
+
+  - id: tchaikovsky-piano-concerto-2-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Late in life, Tchaikovsky wrote that he liked his Second Piano Concerto far more than the first."
+      tr: "Efsane mi, gerçek mi? Çaykovski hayatının son yıllarında 2. Piyano Konçertosu’nu birincisinden çok daha fazla sevdiğini yazdı."
+      de: "Mythos oder Wahrheit? Spät im Leben schrieb Tschaikowsky, er möge sein 2. Klavierkonzert weit mehr als das erste."
+    answer: fact
+    verdict:
+      en: "Fact. He was disappointed that it never caught on, but liked it “far more than the first”."
+      tr: "Gerçek. Eserin tutmamasına üzülmüştü ama onu “birincisinden çok daha fazla” seviyordu."
+      de: "Wahrheit. Er bedauerte, dass es sich nie durchsetzte, mochte es aber „weit mehr als das erste“."
+    fact:
+      en: "Tchaikovsky scored this concerto without trombones or tuba."
+      tr: "Çaykovski bu konçertoyu trombon ve tuba kullanmadan orkestraladı."
+      de: "Tschaikowsky instrumentierte dieses Konzert ohne Posaunen und Tuba."
+    links: [tchaikovsky-piano-concerto-2]
+    source: "app: content/en/pieces/tchaikovsky-piano-concerto-2.md (The big picture); content/research/tchaikovsky-piano-concerto-2.md (letter to Siloti)"
+
+  - id: tchaikovsky-piano-concerto-2-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Whose cut edition of the Second Piano Concerto, published after Tchaikovsky’s death, was played for decades instead of the original?"
+      tr: "2. Piyano Konçertosu’nun Çaykovski’nin ölümünden sonra yayımlanan ve onlarca yıl özgün versiyonun yerine çalınan kısaltılmış edisyonu kimindi?"
+      de: "Wessen gekürzte Ausgabe des 2. Klavierkonzerts, nach Tschaikowskys Tod erschienen, spielte man jahrzehntelang statt des Originals?"
+    options:
+      - { en: "Alexander Siloti", tr: "Aleksandr Siloti", de: "Alexander Siloti" }
+      - { en: "Sergei Taneyev", tr: "Sergey Taneyev", de: "Sergei Tanejew" }
+      - { en: "Nikolai Rubinstein", tr: "Nikolay Rubinstein", de: "Nikolai Rubinstein" }
+      - { en: "Sergei Rachmaninoff", tr: "Sergey Rahmaninov", de: "Sergei Rachmaninow" }
+    answer: 0
+    fact:
+      en: "Tchaikovsky’s original version was not published until 1955."
+      tr: "Çaykovski’nin özgün versiyonu ancak 1955’te yayımlandı."
+      de: "Tschaikowskys Originalfassung erschien erst 1955 im Druck."
+    links: [tchaikovsky-piano-concerto-2]
+    source: "app: content/en/pieces/tchaikovsky-piano-concerto-2.md (The big picture)"
+
+  - id: tchaikovsky-piano-concerto-2-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Which choreographer set his 1941 ballet Ballet Imperial to the Second Piano Concerto?"
+      tr: "Hangi koreograf 1941 tarihli Ballet Imperial balesini 2. Piyano Konçertosu üzerine kurdu?"
+      de: "Welcher Choreograf schuf 1941 sein Ballett Ballet Imperial zum 2. Klavierkonzert?"
+    options:
+      - { en: "George Balanchine", tr: "George Balanchine", de: "George Balanchine" }
+      - { en: "Michel Fokine", tr: "Michel Fokine", de: "Michel Fokine" }
+      - { en: "Marius Petipa", tr: "Marius Petipa", de: "Marius Petipa" }
+      - { en: "Frederick Ashton", tr: "Frederick Ashton", de: "Frederick Ashton" }
+    answer: 0
+    fact:
+      en: "Tchaikovsky’s former pupil Sergei Taneyev, who gave the first Russian performance, criticised the big violin and cello parts."
+      tr: "Eseri Rusya’da ilk kez çalan eski öğrencisi Sergey Taneyev, büyük keman ve çello partilerini eleştirdi."
+      de: "Tschaikowskys früherer Schüler Sergei Tanejew, der die russische Erstaufführung spielte, kritisierte die großen Violin- und Cellopartien."
+    links: [tchaikovsky-piano-concerto-2]
+    source: "app: content/en/pieces/tchaikovsky-piano-concerto-2.md (Threads); content/research/tchaikovsky-piano-concerto-2.md (facts table)"

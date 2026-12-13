@@ -1,0 +1,100 @@
+piece: bach-keyboard-partita-6
+questions:
+  - id: bach-keyboard-partita-6-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Bach’s Sixth Partita opens with a weighty movement that holds a long fugue at its heart. What is it called?"
+      tr: "Bach’ın 6. Partita’sı, ortasında uzun bir füg barındıran ağırbaşlı bir bölümle açılıyor. Bu bölümün adı ne?"
+      de: "Bachs 6. Partita beginnt mit einem gewichtigen Satz, in dessen Mitte eine lange Fuge steht. Wie heißt er?"
+    options:
+      - { en: "Toccata", tr: "Toccata", de: "Toccata" }
+      - { en: "Sinfonia", tr: "Sinfonia", de: "Sinfonia" }
+      - { en: "Ouverture", tr: "Uvertür", de: "Ouverture" }
+      - { en: "Fantasia", tr: "Fantezi", de: "Fantasia" }
+    answer: 0
+    fact:
+      en: "A toccata is a “touch piece” meant to show off the player; Bach’s is weighty rather than brilliant."
+      tr: "Toccata, çalanı göstermek için yazılmış bir “dokunuş parçası”; Bach’ınki parlak olmaktan çok ağırbaşlı."
+      de: "Eine Toccata ist ein „Berührungsstück“, das zeigen soll, was man auf dem Instrument kann; Bachs Toccata ist eher gewichtig als brillant."
+    links: [bach-keyboard-partita-6]
+    source: "app: content/en/pieces/bach-keyboard-partita-6.md (The big picture; I. Toccata)"
+
+  - id: bach-keyboard-partita-6-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In 1731 Bach published his six keyboard partitas together and called the volume his Opus 1. Why “Opus 1”?"
+      tr: "Bach 1731’de altı klavye partitasını birlikte yayımladı ve bu cilde Opus 1 dedi. Neden “Opus 1”?"
+      de: "1731 veröffentlichte Bach seine sechs Partiten gemeinsam und nannte den Band sein Opus 1. Warum „Opus 1“?"
+    options:
+      - { en: "His first self-published work", tr: "Kendi yayımladığı ilk eseriydi", de: "Sein erstes selbst verlegtes Werk" }
+      - { en: "His first keyboard piece", tr: "İlk klavye parçasıydı", de: "Sein erstes Stück für Tasten" }
+      - { en: "His first work in Leipzig", tr: "Leipzig’deki ilk eseriydi", de: "Sein erstes Werk in Leipzig" }
+      - { en: "His first work for a prince", tr: "Bir prens için ilk eseriydi", de: "Sein erstes Werk für einen Fürsten" }
+    answer: 0
+    fact:
+      en: "The volume was called Clavier-Übung, “keyboard practice”, and was meant “for music lovers, to refresh their spirits”."
+      tr: "Cildin adı Clavier-Übung, yani “klavye alıştırması”ydı ve “müzikseverlerin gönüllerini ferahlatmak için” yazılmıştı."
+      de: "Der Band hieß Clavier-Übung und war laut Titelblatt „Denen Liebhabern zur Gemüths Ergoetzung verfertiget“."
+    links: [bach-keyboard-partita-6]
+    source: "app: content/en/pieces/bach-keyboard-partita-6.md (The big picture); German title-page wording: content/de/pieces/bach-keyboard-partita-6.md"
+
+  - id: bach-keyboard-partita-6-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? An early version of the Sixth Partita is in the music notebook Bach began for his wife, Anna Magdalena, in 1725."
+      tr: "Efsane mi, gerçek mi? 6. Partita’nın ilk bir versiyonu, Bach’ın 1725’te eşi Anna Magdalena için başlattığı nota defterinde yer alır."
+      de: "Mythos oder Wahrheit? Eine frühe Fassung der 6. Partita steht im Notenbuch, das Bach 1725 für seine Frau Anna Magdalena anlegte."
+    answer: fact
+    verdict:
+      en: "Fact. It stands near the beginning of the notebook, just after the Third Partita."
+      tr: "Gerçek. Defterin başlarında, 3. Partita’nın hemen ardından yer alıyor."
+      de: "Wahrheit. Sie steht am Anfang des Notenbuchs, gleich nach der 3. Partita."
+    fact:
+      en: "Bach published the partitas one by one from 1726 before gathering all six in 1731."
+      tr: "Bach partitaları 1726’dan itibaren tek tek yayımladı, 1731’de altısını bir araya topladı."
+      de: "Bach veröffentlichte die Partiten ab 1726 einzeln, bevor er 1731 alle sechs zusammenfasste."
+    links: [bach-keyboard-partita-6]
+    source: "app: content/en/pieces/bach-keyboard-partita-6.md (The big picture; painting pairing_note)"
+
+  - id: bach-keyboard-partita-6-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The partita’s last movement is a jig written as a fugue. What does Bach do to its theme in the second half?"
+      tr: "Partita’nın son bölümü füg olarak yazılmış bir gigue. Bach ikinci yarıda temaya ne yapıyor?"
+      de: "Der letzte Satz der Partita ist eine Gigue in Form einer Fuge. Was macht Bach in der zweiten Hälfte mit dem Thema?"
+    options:
+      - { en: "Turns it upside down", tr: "Tersine çeviriyor", de: "Er kehrt es um" }
+      - { en: "Plays it backwards", tr: "Sondan başa çalıyor", de: "Er spielt es rückwärts" }
+      - { en: "Doubles its speed", tr: "Hızını ikiye katlıyor", de: "Er verdoppelt das Tempo" }
+      - { en: "Moves it into a major key", tr: "Majör bir tona taşıyor", de: "Er versetzt es nach Dur" }
+    answer: 0
+    fact:
+      en: "Where the theme rose, it now falls; the partita begins and ends with fugues, one inside the Toccata and one disguised as a jig."
+      tr: "Temanın yükseldiği yerde artık iniyor; partita fügle açılıp fügle bitiyor: biri Toccata’nın içinde, öbürü gigue kılığında."
+      de: "Wo das Thema stieg, fällt es nun; die Partita beginnt und endet mit Fugen, eine in der Toccata, eine als Gigue verkleidet."
+    links: [bach-keyboard-partita-6]
+    source: "app: content/en/pieces/bach-keyboard-partita-6.md (VII. Gigue; Threads)"
+
+  - id: bach-keyboard-partita-6-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Between the dances of the Sixth Partita stands a short, quick movement called Air. What does “Air” mean here?"
+      tr: "6. Partita’nın dansları arasında Air adlı kısa ve hızlı bir bölüm var. “Air” burada ne demek?"
+      de: "Zwischen den Tänzen der 6. Partita steht ein kurzer, schneller Satz namens Air. Was bedeutet „Air“ hier?"
+    options:
+      - { en: "Simply a tune", tr: "Sadece bir ezgi", de: "Einfach eine Melodie" }
+      - { en: "A slow song", tr: "Ağır bir şarkı", de: "Ein langsames Lied" }
+      - { en: "A pause for breath", tr: "Nefes molası", de: "Eine Atempause" }
+      - { en: "A dance from Spain", tr: "İspanya’dan bir dans", de: "Ein Tanz aus Spanien" }
+    answer: 0
+    fact:
+      en: "The slow heart of the partita is the Sarabande, so densely ornamented that the ornaments become the music."
+      tr: "Partita’nın ağır kalbi Sarabande; öylesine yoğun süslenmiş ki süslemeler müziğin kendisi oluyor."
+      de: "Das langsame Herz der Partita ist die Sarabande, so dicht verziert, dass die Verzierungen selbst zur Musik werden."
+    links: [bach-keyboard-partita-6]
+    source: "app: content/en/pieces/bach-keyboard-partita-6.md (IV. Air; V. Sarabande)"

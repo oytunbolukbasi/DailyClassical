@@ -1,0 +1,102 @@
+piece: beethoven-symphony-5
+questions:
+  - id: beethoven-symphony-5-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The Fifth opens with the most famous four-note motto in music. What is its rhythm?"
+      tr: "Beşinci, müziğin en ünlü dört notalık motosuyla açılır. Ritmi nedir?"
+      de: "Die Fünfte beginnt mit dem berühmtesten Vier-Ton-Motiv der Musik. Welchen Rhythmus hat es?"
+    options:
+      - { en: "Short, short, short, long", tr: "Kısa, kısa, kısa, uzun", de: "Kurz, kurz, kurz, lang" }
+      - { en: "Long, long, long, short", tr: "Uzun, uzun, uzun, kısa", de: "Lang, lang, lang, kurz" }
+      - { en: "Long, short, short, short", tr: "Uzun, kısa, kısa, kısa", de: "Lang, kurz, kurz, kurz" }
+      - { en: "Short, long, short, long", tr: "Kısa, uzun, kısa, uzun", de: "Kurz, lang, kurz, lang" }
+    answer: 0
+    fact:
+      en: "The rhythm appears in all four movements, even in disguise in the bright fanfare of the slow movement."
+      tr: "Bu ritim dört bölümün hepsinde karşımıza çıkar; yavaş bölümdeki parlak fanfarda bile kılık değiştirmiş olarak."
+      de: "Der Rhythmus erscheint in allen vier Sätzen, verkleidet sogar in der hellen Fanfare des langsamen Satzes."
+    links: [beethoven-symphony-5]
+    source: "app: content/en/pieces/beethoven-symphony-5.md (The big picture; II, Things to notice)"
+
+  - id: beethoven-symphony-5-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Beethoven saves three instruments for the finale of the Fifth; they play there for the first time. Which three?"
+      tr: "Beethoven Beşinci’de üç çalgıyı finale saklar; ilk kez orada çalarlar. Hangi üçü?"
+      de: "Beethoven spart in der Fünften drei Instrumente für das Finale auf; dort spielen sie zum ersten Mal. Welche drei?"
+    options:
+      - { en: "Trombones, piccolo, contrabassoon", tr: "Trombonlar, pikolo, kontrfagot", de: "Posaunen, Piccolo, Kontrafagott" }
+      - { en: "Trumpets, timpani, horns", tr: "Trompetler, timpani, kornolar", de: "Trompeten, Pauken, Hörner" }
+      - { en: "Harp, cymbals, triangle", tr: "Arp, ziller, üçgen", de: "Harfe, Becken, Triangel" }
+      - { en: "Tuba, bass drum, organ", tr: "Tuba, büyük davul, org", de: "Tuba, große Trommel, Orgel" }
+    answer: 0
+    fact:
+      en: "The finale is in C major: the symphony travels from C minor, from struggle to blazing light."
+      tr: "Final Do majördedir: senfoni Do minörden yola çıkar, mücadeleden göz kamaştırıcı ışığa varır."
+      de: "Das Finale steht in C-Dur: Die Sinfonie führt von c-Moll aus, vom Kampf ins strahlende Licht."
+    links: [beethoven-symphony-5]
+    source: "app: content/en/pieces/beethoven-symphony-5.md (The big picture; IV)"
+
+  - id: beethoven-symphony-5-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Just after the recapitulation begins in the first movement, everything stops for one lone instrument. Which one?"
+      tr: "Birinci bölümde yeniden serim başladıktan hemen sonra her şey durur ve tek bir çalgı kalır. Hangisi?"
+      de: "Kurz nach Beginn der Reprise im ersten Satz hält alles inne für ein einzelnes Instrument. Welches?"
+    options:
+      - { en: Oboe, tr: Obua, de: Oboe }
+      - { en: Flute, tr: Flüt, de: Flöte }
+      - { en: Horn, tr: Korno, de: Horn }
+      - { en: Cello, tr: Viyolonsel, de: Violoncello }
+    answer: 0
+    fact:
+      en: "In the third movement the scherzo returns plucked, in pizzicato, as if afraid to wake someone."
+      tr: "Üçüncü bölümde scherzo parmakla çekilerek, pizzicato olarak geri gelir; sanki birini uyandırmaktan korkar gibi."
+      de: "Im dritten Satz kehrt das Scherzo gezupft wieder, im Pizzicato, als fürchte es, jemanden zu wecken."
+    links: [beethoven-symphony-5]
+    source: "app: content/en/pieces/beethoven-symphony-5.md (I, Listening stops; III)"
+
+  - id: beethoven-symphony-5-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The Fifth was first heard on 22 December 1808 in a four-hour Vienna concert. Which other symphony premiered that night?"
+      tr: "Beşinci ilk kez 22 Aralık 1808’de Viyana’da dört saatlik bir konserde duyuldu. O gece başka hangi senfoni ilk kez çalındı?"
+      de: "Die Fünfte erklang erstmals am 22. Dezember 1808 in einem vierstündigen Wiener Konzert. Welche Sinfonie wurde an diesem Abend auch uraufgeführt?"
+    options:
+      - { en: The Sixth, tr: Altıncı, de: Die Sechste }
+      - { en: The Fourth, tr: Dördüncü, de: Die Vierte }
+      - { en: The Seventh, tr: Yedinci, de: Die Siebte }
+      - { en: The Third, tr: Üçüncü, de: Die Dritte }
+    answer: 0
+    fact:
+      en: "The same concert also introduced Beethoven’s Fourth Piano Concerto."
+      tr: "Aynı konserde Beethoven’ın Dördüncü Piyano Konçertosu da ilk kez çalındı."
+      de: "Im selben Konzert erklang auch Beethovens 4. Klavierkonzert zum ersten Mal."
+    links: [beethoven-symphony-5, beethoven-symphony-6]
+    source: "app: content/en/pieces/beethoven-symphony-5.md (The big picture)"
+
+  - id: beethoven-symphony-5-q5
+    format: painting
+    difficulty: medium
+    image: beethoven-symphony-5
+    prompt:
+      en: "This painting goes with one of Beethoven’s symphonies in DailyClassical. Which one?"
+      tr: "Bu tablo DailyClassical’da Beethoven’ın senfonilerinden birine eşlik ediyor. Hangisine?"
+      de: "Dieses Gemälde gehört in DailyClassical zu einer von Beethovens Sinfonien. Zu welcher?"
+    options:
+      - { en: Symphony No. 5, tr: 5. Senfoni, de: Sinfonie Nr. 5 }
+      - { en: "Symphony No. 3, “Eroica”", tr: "3. Senfoni, “Eroica”", de: "Sinfonie Nr. 3 „Eroica“" }
+      - { en: Symphony No. 4, tr: 4. Senfoni, de: Sinfonie Nr. 4 }
+      - { en: Symphony No. 7, tr: 7. Senfoni, de: Sinfonie Nr. 7 }
+    answer: 0
+    fact:
+      en: "Turner’s Snow Storm: Hannibal and his Army Crossing the Alps, exhibited in 1812, shows light breaking at the edge of a storm."
+      tr: "Turner’ın 1812’de sergilenen “Kar Fırtınası: Hannibal ve Ordusu Alpleri Geçerken” tablosu, fırtınanın kenarında beliren ışığı gösterir."
+      de: "Turners 1812 ausgestelltes Bild „Schneesturm: Hannibal und sein Heer überqueren die Alpen“ zeigt Licht, das am Rand des Sturms durchbricht."
+    links: [beethoven-symphony-5]
+    source: "app: content/en/pieces/beethoven-symphony-5.md (painting, pairing_note); content/paintings.yaml"

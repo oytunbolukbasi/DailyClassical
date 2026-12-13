@@ -1,0 +1,540 @@
+# Generated from content/drafts/seruven/schubert.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: schubert
+moments:
+- id: schubert-a
+  letter: A
+  free: true
+  year: 1815
+  title:
+    en: "*Erlkönig* and Goethe’s silence"
+    tr: "*Erlkönig* ve Goethe’nin sessizliği"
+    de: "*Erlkönig* und Goethes Schweigen"
+  place:
+    en: Himmelpfortgrund, Vienna · 1815
+    tr: Himmelpfortgrund, Viyana · 1815
+    de: Himmelpfortgrund, Wien · 1815
+  hook_image: schubert-A
+  cards:
+  - kind: hook
+    text:
+      en: Schubert, 18, a teacher at his father’s school, is reading a ballad by Goethe aloud.
+      tr: Babasının okulunda öğretmenlik yapan 18 yaşındaki Schubert, Goethe’nin bir baladını yüksek sesle okuyor.
+      de: Schubert, 18 Jahre alt und Lehrer an der Schule seines Vaters, liest eine Ballade von Goethe laut vor.
+    status: P
+  - kind: text
+    text:
+      en: His friend Joseph von Spaun remembered that afternoon decades later. He and the poet Johann Mayrhofer found Schubert pacing up and down with the book. Suddenly he sat down, and *Erlkönig* was on paper as fast as he could write.
+      tr: Arkadaşı Joseph von Spaun o öğleden sonrayı onlarca yıl sonra anlattı. Şair Johann Mayrhofer’le birlikte gittiklerinde Schubert’i elinde kitapla odada bir aşağı bir yukarı yürürken bulmuşlar. Birden oturmuş ve *Erlkönig*, kalemin yetişebildiği hızla kâğıda dökülmüş.
+      de: Sein Freund Joseph von Spaun erinnerte sich Jahrzehnte später an diesen Nachmittag. Mit dem Dichter Johann Mayrhofer fand er Schubert, wie er mit dem Buch auf und ab ging. Plötzlich setzte er sich, und so schnell er schreiben konnte, stand der *Erlkönig* auf dem Papier.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Josef_von_Spaun_Litho.jpg
+      credit: Faustin Herr after Leopold Kupelwieser, lithograph portrait of Josef von Spaun, c. 1840, ÖNB
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: That same evening, Spaun says, they took it to the Konvikt, Schubert’s old boarding school, and it was sung there. In Goethe’s poem a father rides through the night with his son in his arms. Only the boy hears the Erlking calling.
+      tr: Spaun’a göre aynı akşam şarkıyı Schubert’in eski yatılı okulu Konvikt’e götürdüler ve orada seslendirildi. Goethe’nin şiirinde bir baba, oğlunu kollarında taşıyarak gece at sürer. Elf Kralı’nın, Erlkönig’in çağrısını yalnızca çocuk duyar.
+      de: Noch am selben Abend, so Spaun, brachten sie das Lied ins Konvikt, Schuberts frühere Internatsschule, und dort wurde es gesungen. In Goethes Gedicht reitet ein Vater mit seinem Sohn im Arm durch die Nacht. Nur der Knabe hört den Erlkönig rufen.
+    status: P
+  - kind: text
+    text:
+      en: On 17 April 1816 Spaun sent Goethe a bound fair copy of Schubert’s Goethe songs, *Erlkönig* among them, with a polite letter. The parcel came back without a word. Why Goethe never answered, no one knows for certain.
+      tr: 17 Nisan 1816’da Spaun, Schubert’in Goethe şiirleri üzerine yazdığı şarkıların temize çekilmiş, ciltli bir kopyasını, aralarında *Erlkönig* de olmak üzere, nazik bir mektupla Goethe’ye gönderdi. Paket tek kelime cevapsız geri döndü. Goethe’nin neden hiç cevap vermediğini kimse kesin olarak bilmiyor.
+      de: Am 17. April 1816 schickte Spaun Goethe eine gebundene Reinschrift von Schuberts Goethe-Liedern, darunter den *Erlkönig*, mit einem höflichen Brief. Das Paket kam ohne ein Wort zurück. Warum Goethe nie antwortete, weiß niemand sicher.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Goethe_(Stieler_1828).jpg
+      credit: Joseph Karl Stieler, Johann Wolfgang von Goethe, 1828, Neue Pinakothek, Munich
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Publishers held back too. On 7 March 1821 the baritone Johann Michael Vogl sang *Erlkönig* at a public concert in Vienna’s Kärntnertortheater. Weeks later it appeared as Schubert’s Opus 1, printed on commission, at his side’s risk rather than the publisher’s.
+      tr: Yayıncılar da çekingen davrandı. 7 Mart 1821’de bariton Johann Michael Vogl, *Erlkönig*’i Viyana’daki Kärntnertor Tiyatrosu’nda halka açık bir konserde söyledi. Birkaç hafta sonra şarkı Schubert’in 1. opusu olarak basıldı; masrafı yayıncı değil, Schubert’in tarafı üstlenmişti.
+      de: 'Auch die Verlage zögerten. Am 7. März 1821 sang der Bariton Johann Michael Vogl den *Erlkönig* in einem öffentlichen Konzert im Wiener Kärntnertortheater. Wenige Wochen später erschien er als Schuberts Opus 1, in Kommission gedruckt: Das Risiko trug nicht der Verlag.'
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Erlkonig1sted.jpg
+      credit: Title page of the first edition, Cappi & Diabelli, 1821 (dedicated to Count Moritz von Dietrichstein)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Goethe really heard the song only in 1830, sung by Wilhelmine Schröder-Devrient. The actor Eduard Genast reported that Goethe admitted it had not appealed to him before; sung like this, it became a picture. Schubert had been dead over a year.
+      tr: Goethe şarkıyı gerçekten ancak 1830’da, Wilhelmine Schröder-Devrient’in sesinden dinledi. Oyuncu Eduard Genast’ın aktardığına göre Goethe, şarkının daha önce hiç hoşuna gitmediğini, ama böyle söylenince gözünün önünde bir resme dönüştüğünü kabul etti. Schubert öleli bir yılı geçmişti.
+      de: Richtig hörte Goethe das Lied erst 1830, gesungen von Wilhelmine Schröder-Devrient. Der Schauspieler Eduard Genast berichtete, Goethe habe zugegeben, es habe ihm früher gar nicht gefallen; so vorgetragen, werde das Ganze zu einem Bild. Schubert war da schon über ein Jahr tot.
+    status: P
+  - kind: quote
+    text:
+      en: "“We found Schubert all aglow, reading the *Erlkönig* aloud from the book.”"
+      tr: "“Schubert’i ateş gibi yanarken, *Erlkönig*’i kitaptan yüksek sesle okurken bulduk.”"
+      de: "„Wir fanden Schubert ganz glühend, den Erlkönig aus dem Buche laut lesend.“"
+    original: "„Wir fanden Schubert ganz glühend, den Erlkönig aus dem Buche laut lesend.“"
+    attribution:
+      en: Joseph von Spaun, in his memoir of Schubert
+      tr: Joseph von Spaun, Schubert üzerine anılarından
+      de: Joseph von Spaun, in seinen Erinnerungen an Schubert
+    status: P
+  - kind: listen
+    piece: schubert-symphony-5
+    text:
+      en: In 1816, the year the parcel came back, Schubert, 19, finished a symphony for the amateur orchestra he played in.
+      tr: 1816’da, paketin geri döndüğü yıl, 19 yaşındaki Schubert viyola çaldığı amatör orkestra için bir senfoni bitirdi.
+      de: 1816, im Jahr, als das Paket zurückkam, vollendete der 19-jährige Schubert eine Sinfonie für das Laienorchester, in dem er mitspielte.
+    status: D
+  - kind: sources
+    items:
+    - 'Joseph von Spaun, memoir of Schubert (in O. E. Deutsch, *Schubert: Die Erinnerungen seiner Freunde*)'
+    - Spaun to Goethe, 17 April 1816
+    - first edition of *Erlkönig*, Op. 1 (Cappi & Diabelli, 1821)
+    - Eduard Genast, memoirs
+    - George Grove, *Dictionary of Music and Musicians* (1883)
+- id: schubert-b
+  letter: B
+  free: false
+  year: 1822
+  title:
+    en: The *Unfinished* and Anselm Hüttenbrenner
+    tr: "*Bitmemiş* ve Anselm Hüttenbrenner"
+    de: Die *Unvollendete* und Anselm Hüttenbrenner
+  place:
+    en: Vienna · 30 October 1822
+    tr: Viyana · 30 Ekim 1822
+    de: Wien · 30. Oktober 1822
+  hook_image: schubert-B
+  cards:
+  - kind: hook
+    text:
+      en: Schubert, 25, dates the title page of a new symphony. He will never finish it.
+      tr: 25 yaşındaki Schubert yeni bir senfoninin başlık sayfasına tarih atıyor. Senfoniyi hiçbir zaman bitirmeyecek.
+      de: Schubert, 25 Jahre alt, datiert das Titelblatt einer neuen Sinfonie. Vollenden wird er sie nie.
+    status: D
+  - kind: text
+    text:
+      en: He wrote out two complete movements in full score, both in triple time. A third, a scherzo, got no further than a piano sketch and the first pages of orchestration. Then he stopped, and he never explained why.
+      tr: İki bölümü eksiksiz, tam partisyon olarak yazdı; ikisi de üç zamanlı. Üçüncü bölüm, bir scherzo, piyano taslağından ve orkestrasyonun ilk sayfalarından öteye geçmedi. Sonra bıraktı ve nedenini hiç açıklamadı.
+      de: Zwei Sätze schrieb er vollständig in Partitur, beide im Dreiertakt. Ein dritter, ein Scherzo, kam über eine Klavierskizze und die ersten Partiturseiten nicht hinaus. Dann hörte er auf und erklärte nie, warum.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Franz_Schubert_-_Symphony_No._8_in_B_Minor_(Unfinished)_-_Andante_con_moto.png
+      credit: First page of the second movement, Andante con moto, from the autograph (via IMSLP)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'Was it the illness that began that autumn? Other work? Or did two movements simply feel complete? Scholars still argue. Some even doubt the date: one recent study argues that the symphony was written later.'
+      tr: 'Sebebi o sonbahar başlayan hastalık mıydı? Başka işler mi? Yoksa iki bölüm ona tamamlanmış mı geldi? Araştırmacılar hâlâ tartışıyor. Bazıları tarihten bile şüpheli: Yeni bir çalışma, senfoninin daha sonra yazıldığını ileri sürüyor.'
+      de: 'Lag es an der Krankheit, die in jenem Herbst begann? An anderer Arbeit? Oder wirkten zwei Sätze einfach vollständig? Die Forschung streitet bis heute. Manche bezweifeln sogar das Datum: Eine neuere Studie hält eine spätere Entstehung für wahrscheinlich.'
+    status: P
+  - kind: text
+    text:
+      en: In 1823 the music society in Graz made Schubert an honorary member. Around then the score passed to his friend Anselm Hüttenbrenner in Graz, perhaps as thanks, perhaps through Anselm’s brother Josef. Exactly how is unclear.
+      tr: 1823’te Graz’daki müzik derneği Schubert’i onur üyeliğine seçti. Aşağı yukarı o sıralarda partisyon, Graz’da yaşayan dostu Anselm Hüttenbrenner’in eline geçti; belki bir teşekkür olarak, belki Anselm’in kardeşi Josef aracılığıyla. Tam olarak nasıl olduğu belli değil.
+      de: 1823 ernannte der Steiermärkische Musikverein in Graz Schubert zum Ehrenmitglied. Etwa zu dieser Zeit gelangte die Partitur zu seinem Freund Anselm Hüttenbrenner in Graz, vielleicht als Dank, vielleicht über Anselms Bruder Josef. Wie genau, ist ungeklärt.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Anselm_H%C3%BCttenbrenner_Litho.jpg
+      credit: Josef Eduard Teltscher, lithograph portrait of Anselm Hüttenbrenner, c. 1830, Albertina
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: And there it stayed. Hüttenbrenner kept the manuscript for more than forty years and never had it played. Schubert died in 1828; all that time, the symphony he had put aside lay in a friend’s house in Graz.
+      tr: Ve orada kaldı. Hüttenbrenner el yazmasını kırk yılı aşkın bir süre sakladı ve hiç çaldırmadı. Schubert 1828’de öldü; bunca zaman, bir kenara bıraktığı senfoni Graz’da bir dostun evinde bekledi.
+      de: Und dort blieb sie. Hüttenbrenner verwahrte das Manuskript über vierzig Jahre lang und ließ es nie spielen. Schubert starb 1828; all die Zeit lag die Sinfonie, die er beiseitegelegt hatte, im Haus eines Freundes in Graz.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Jenger,_H%C3%BCttenbrenner_and_Franz_Schubert,_drawing_by_Joseph_Teltscher,_1827.jpg
+      credit: Josef Eduard Teltscher, Johann Baptist Jenger, Anselm Hüttenbrenner and Franz Schubert, drawing, 1827, ÖNB
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: In the early 1860s the Viennese conductor Johann von Herbeck heard about it. On 1 May 1865 he visited the old man in Graz, and Hüttenbrenner let him take the original. A copy, Herbeck recalled, would have satisfied him.
+      tr: 1860’ların başında Viyanalı şef Johann von Herbeck bundan haberdar oldu. 1 Mayıs 1865’te Graz’da yaşlı adamı ziyaret etti; Hüttenbrenner ona el yazmasının aslını verdi. Herbeck sonradan bir kopyayla da yetineceğini anlattı.
+      de: Anfang der 1860er-Jahre erfuhr der Wiener Dirigent Johann von Herbeck davon. Am 1. Mai 1865 besuchte er den alten Mann in Graz, und Hüttenbrenner überließ ihm das Original. Eine Abschrift, erinnerte sich Herbeck, hätte ihm genügt.
+    status: P
+  - kind: text
+    text:
+      en: 'On 17 December 1865 Herbeck conducted the first performance in Vienna, 43 years after Schubert dated the score and 37 years after his death. Two years later it was printed, and the name stuck: the *Unfinished*.'
+      tr: '17 Aralık 1865’te Herbeck eserin ilk seslendirilişini Viyana’da yönetti; Schubert’in partisyona tarih atmasından 43, ölümünden 37 yıl sonra. İki yıl sonra senfoni basıldı ve adı yerleşti: *Bitmemiş*.'
+      de: 'Am 17. Dezember 1865 dirigierte Herbeck in Wien die Uraufführung, 43 Jahre nachdem Schubert die Partitur datiert hatte, 37 Jahre nach seinem Tod. Zwei Jahre später erschien sie im Druck, und der Name blieb: die *Unvollendete*.'
+    status: D
+  - kind: listen
+    piece: schubert-symphony-8
+    text:
+      en: Hear the two movements that waited 43 years for an audience.
+      tr: Dinleyicisini 43 yıl bekleyen iki bölümü dinleyin.
+      de: Hören Sie die zwei Sätze, die 43 Jahre auf ihr Publikum warteten.
+  - kind: sources
+    items:
+    - Schubert’s autograph score, dated 30 October 1822 (Gesellschaft der Musikfreunde, Vienna)
+    - George Grove, *Dictionary of Music and Musicians* (1883)
+    - Ludwig Herbeck, *Johann Herbeck. Ein Lebensbild* (1885)
+- id: schubert-c
+  letter: C
+  free: false
+  year: 1823
+  title:
+    en: The illness
+    tr: Hastalık
+    de: Die Krankheit
+  place:
+    en: Vienna · 28 February 1823
+    tr: Viyana · 28 Şubat 1823
+    de: Wien · 28. Februar 1823
+  hook_image: schubert-C
+  cards:
+  - kind: hook
+    text:
+      en: Schubert, 26, writes that his health does not allow him to leave the house.
+      tr: 26 yaşındaki Schubert, sağlığının evden çıkmasına izin vermediğini yazıyor.
+      de: Schubert, 26 Jahre alt, schreibt, sein Gesundheitszustand erlaube ihm nicht, das Haus zu verlassen.
+    status: D
+  - kind: text
+    text:
+      en: It is the first sign in his letters of an illness he never named. Most scholars believe it was syphilis, which at the time had no cure. The usual treatment was mercury, itself a poison.
+      tr: Mektuplarında, adını hiç koymadığı bir hastalığın ilk izi bu. Araştırmacıların çoğu bunun, o dönemde tedavisi olmayan frengi olduğunu düşünüyor. Olağan tedavi cıvaydı; cıvanın kendisi de bir zehirdir.
+      de: Es ist das erste Zeichen in seinen Briefen für eine Krankheit, die er nie beim Namen nannte. Die meisten Fachleute halten sie für Syphilis, die damals nicht heilbar war. Die übliche Behandlung war Quecksilber, selbst ein Gift.
+    status: P
+  - kind: text
+    text:
+      en: That autumn his head was shaved because of a rash, and he wore a wig. On Christmas Eve his friend Moritz von Schwind wrote that Schubert was better and would soon go out with his own hair again.
+      tr: O sonbahar bir döküntü yüzünden saçları kazındı ve peruk taktı. Noel arifesinde dostu Moritz von Schwind, Schubert’in daha iyi olduğunu ve yakında yine kendi saçlarıyla sokağa çıkacağını yazdı.
+      de: In jenem Herbst wurde ihm wegen eines Ausschlags der Kopf geschoren, und er trug eine Perücke. Am Heiligen Abend schrieb sein Freund Moritz von Schwind, Schubert gehe es besser, bald werde er wieder mit eigenen Haaren ausgehen.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:FranzvonSchoberLeopoldKupelwieser1821.jpg
+      credit: Leopold Kupelwieser, pencil portrait of Franz von Schober, 1821, ÖNB (Schwind’s letters went to Schober)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: He was probably treated in Vienna’s General Hospital for a time, though no record of the stay survives. Parts of the song cycle *Die schöne Müllerin*, about a miller’s apprentice in love, may have been written there.
+      tr: Bir süre Viyana Genel Hastanesi’nde tedavi görmüş olması muhtemel, ama bu kalışa dair hiçbir kayıt kalmadı. Âşık bir değirmenci çırağını anlatan *Die schöne Müllerin* (*Güzel Değirmenci Kızı*) şarkı döngüsünün bazı bölümleri orada yazılmış olabilir.
+      de: Vermutlich wurde er eine Zeit lang im Wiener Allgemeinen Krankenhaus behandelt, doch kein Dokument über den Aufenthalt ist erhalten. Teile des Liederzyklus *Die schöne Müllerin* über einen verliebten Müllergesellen könnten dort entstanden sein.
+    status: P
+  - kind: text
+    text:
+      en: In early March 1824 his friends thought the worst was over. Schubert did not. On 31 March he wrote to the painter Leopold Kupelwieser in Rome that his health would never be right again.
+      tr: Mart 1824’ün başında dostları en kötüsünün geride kaldığını düşünüyordu. Schubert öyle düşünmüyordu. 31 Mart’ta Roma’daki ressam Leopold Kupelwieser’e, sağlığının bir daha asla düzelmeyeceğini yazdı.
+      de: Anfang März 1824 glaubten seine Freunde, das Schlimmste sei überstanden. Schubert glaubte es nicht. Am 31. März schrieb er dem Maler Leopold Kupelwieser nach Rom, seine Gesundheit werde nie wieder gut werden.
+    status: D
+  - kind: text
+    text:
+      en: 'Yet in the same letter he listed new work: two string quartets and an octet. In this way, he wrote, he meant to pave his way towards a grand symphony.'
+      tr: 'Ama aynı mektupta yeni eserlerini de sıraladı: iki yaylı dörtlüsü ve bir sekizli. Böylece, diye yazdı, büyük bir senfoniye giden yolu açmayı düşünüyordu.'
+      de: 'Doch im selben Brief zählte er neue Werke auf: zwei Streichquartette und ein Oktett. Auf diese Weise, schrieb er, wolle er sich den Weg zur großen Sinfonie bahnen.'
+    status: D
+  - kind: quote
+    text:
+      en: "“I feel myself to be the most unhappy, most wretched person in the world.”"
+      tr: "“Kendimi dünyanın en mutsuz, en sefil insanı gibi hissediyorum.”"
+      de: "„Ich fühle mich als den unglücklichsten, elendsten Menschen auf der Welt.“"
+    original: "„Ich fühle mich als den unglücklichsten, elendsten Menschen auf der Welt.“"
+    attribution:
+      en: Schubert to Leopold Kupelwieser, 31 March 1824
+      tr: Schubert’ten Leopold Kupelwieser’e, 31 Mart 1824
+      de: Schubert an Leopold Kupelwieser, 31. März 1824
+    status: D
+  - kind: listen
+    piece: schubert-string-quartet-14
+    text:
+      en: Hear the quartet he wrote that March, built on his song of Death coming for a young girl.
+      tr: O mart ayında yazdığı, Ölüm’ün genç bir kıza gelişini anlatan şarkısı üzerine kurulu dörtlüyü dinleyin.
+      de: Hören Sie das Quartett aus jenem März, gebaut auf sein Lied vom Tod, der zu einem jungen Mädchen kommt.
+    status: D
+  - kind: sources
+    items:
+    - Schubert to Ignaz von Mosel, 28 February 1823
+    - Moritz von Schwind to Franz von Schober, 24 December 1823 and 6 March 1824
+    - 'Schubert to Leopold Kupelwieser, 31 March 1824 (all in O. E. Deutsch, *Schubert: Die Dokumente seines Lebens*)'
+- id: schubert-d
+  letter: D
+  free: false
+  year: 1826
+  title:
+    en: A Schubertiade at Spaun’s
+    tr: Spaun’un evinde bir Schubertiade
+    de: Eine Schubertiade bei Spaun
+  place:
+    en: Spaun’s home, Vienna · 15 December 1826
+    tr: Spaun’un evi, Viyana · 15 Aralık 1826
+    de: Bei Spaun, Wien · 15. Dezember 1826
+  hook_image: schubert-D
+  cards:
+  - kind: hook
+    text:
+      en: Schubert, 29, sits at the piano. His friends have gathered for an evening of his music.
+      tr: 29 yaşındaki Schubert piyanonun başında. Dostları, onun müziğiyle geçecek bir akşam için toplanmış.
+      de: Schubert, 29 Jahre alt, sitzt am Klavier. Seine Freunde sind zu einem Abend mit seiner Musik zusammengekommen.
+    status: D
+  - kind: text
+    text:
+      en: 'His friends had a name for such evenings: Schubertiades. The first on record was in January 1821. There were songs, piano duets, readings, parlour games, sometimes dancing. Schubert played, and the baritone Johann Michael Vogl often sang.'
+      tr: 'Dostları bu akşamlara bir ad vermişti: Schubertiade. Kayda geçen ilki Ocak 1821’deydi. Şarkılar, dört elle piyano parçaları, okumalar, salon oyunları, bazen de dans olurdu. Schubert çalar, bariton Johann Michael Vogl da çoğu zaman şarkı söylerdi.'
+      de: 'Seine Freunde hatten einen Namen für solche Abende: Schubertiaden. Die erste ist für Januar 1821 belegt. Es gab Lieder, Klaviermusik zu vier Händen, Lesungen, Gesellschaftsspiele, manchmal Tanz. Schubert spielte, und oft sang der Bariton Johann Michael Vogl.'
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Kupelwieser-Country_outing_of_the_Schubertianer,_1820.jpg
+      credit: Leopold Kupelwieser, Country outing of the Schubertianer from Atzenbrugg to Aumühl, 1820, watercolour
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'That December evening, Franz von Hartmann noted, the rooms were packed: civil servants, painters, the poet Franz Grillparzer. Vogl sang almost thirty songs. Schubert also played piano duets with his friend Josef von Gahy.'
+      tr: 'Franz von Hartmann’ın notlarına göre o aralık akşamı odalar tıklım tıklımdı: devlet memurları, ressamlar, şair Franz Grillparzer. Vogl otuza yakın şarkı söyledi. Schubert dostu Josef von Gahy ile dört elle de çaldı.'
+      de: 'An jenem Dezemberabend, notierte Franz von Hartmann, waren die Räume übervoll: Beamte, Maler, der Dichter Franz Grillparzer. Vogl sang fast dreißig Lieder. Schubert spielte außerdem mit seinem Freund Josef von Gahy vierhändig.'
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Karikatur_von_Johann_Michael_Voglund_Franz_Schubert,_circa_1825.jpg
+      credit: Caricature of Vogl and Schubert, c. 1825, attributed to Franz von Schober, ÖNB
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Then came a big supper, and dancing. Around half past midnight some of the guests moved on to the Anchor inn, where they found Schubert again with his friends. Hartmann was home in bed by one.
+      tr: Ardından büyük bir yemek ve dans geldi. Gece yarısını yarım saat geçe bazı konuklar Anker (Çapa) meyhanesine geçti ve Schubert’i dostlarıyla orada yeniden buldu. Hartmann saat birde evinde yatıyordu.
+      de: Danach gab es ein großes Essen und Tanz. Gegen halb eins zogen einige Gäste weiter ins Gasthaus „Zum Anker“, wo sie Schubert mit seinen Freunden wiederfanden. Um eins lag Hartmann zu Hause im Bett.
+    status: D
+  - kind: text
+    text:
+      en: 'His friends called him “Schwammerl”, Viennese for little mushroom. For most of his short life their living rooms were his real stage: there, not in concert halls, most listeners first heard his songs.'
+      tr: 'Dostları ona “Schwammerl”, yani Viyana ağzıyla küçük mantar derdi. Kısa hayatının büyük kısmında asıl sahnesi onların oturma odalarıydı: Dinleyicilerin çoğu şarkılarını ilk kez konser salonlarında değil, orada duydu.'
+      de: 'Seine Freunde nannten ihn „Schwammerl“, wienerisch für Pilzchen. Fast sein ganzes kurzes Leben lang waren ihre Wohnzimmer seine eigentliche Bühne: Dort, nicht im Konzertsaal, hörten die meisten seine Lieder zum ersten Mal.'
+    status: P
+  - kind: text
+    text:
+      en: 'In 1868, forty-two years later, Moritz von Schwind, who had been there, drew such an evening from memory: Schubert at the piano, Vogl singing, the friends around them. It is still the best-known picture of a Schubertiade.'
+      tr: 'Kırk iki yıl sonra, 1868’de, o akşam orada bulunan Moritz von Schwind böyle bir geceyi hafızasından çizdi: piyanoda Schubert, şarkı söyleyen Vogl, çevrelerinde dostlar. Bu çizim bugün hâlâ bir Schubertiade’nin en tanınmış resmi.'
+      de: '1868, zweiundvierzig Jahre später, zeichnete Moritz von Schwind, der dabei gewesen war, einen solchen Abend aus der Erinnerung: Schubert am Klavier, Vogl singend, ringsum die Freunde. Bis heute ist es das bekannteste Bild einer Schubertiade.'
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Moritz_von_Schwind_Schubertiade_large.jpg
+      credit: Moritz von Schwind, Ein Schubert-Abend bei Joseph von Spaun, sepia drawing, 1868
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: listen
+    piece: schubert-piano-quintet-trout
+    text:
+      en: 'Music for friends to play: the quintet Schubert wrote in 1819 for an amateur cellist, on one of his own songs.'
+      tr: 'Dostların birlikte çalması için müzik: Schubert’in 1819’da amatör bir çellist için, kendi şarkılarından biri üzerine yazdığı beşli.'
+      de: 'Musik zum gemeinsamen Spielen: das Quintett, das Schubert 1819 für einen Amateurcellisten schrieb, über eines seiner eigenen Lieder.'
+    status: D
+  - kind: sources
+    items:
+    - 'diary of Franz von Hartmann, 15 December 1826 (in O. E. Deutsch, *Schubert: A Documentary Biography*, 1946)'
+    - Moritz von Schwind, *Ein Schubert-Abend bei Joseph von Spaun* (1868)
+    - George Grove, *Dictionary of Music and Musicians* (1883)
+- id: schubert-e
+  letter: E
+  free: false
+  year: 1827
+  title:
+    en: Torchbearer at Beethoven’s funeral
+    tr: Beethoven’ın cenazesinde meşale taşıyan
+    de: Fackelträger bei Beethovens Begräbnis
+  place:
+    en: Vienna · 29 March 1827
+    tr: Viyana · 29 Mart 1827
+    de: Wien · 29. März 1827
+  hook_image: schubert-E
+  cards:
+  - kind: hook
+    text:
+      en: Thousands line the streets for Beethoven’s funeral. Among the torchbearers walks Schubert, 30.
+      tr: Beethoven’ın cenazesi için binlerce kişi sokaklarda. Meşale taşıyanların arasında 30 yaşındaki Schubert de yürüyor.
+      de: Tausende säumen die Straßen bei Beethovens Begräbnis. Unter den Fackelträgern geht Schubert, 30 Jahre alt.
+    status: D
+  - kind: text
+    text:
+      en: Beethoven had died three days earlier, aged 56. Estimates of the crowd that followed his coffin from his last home to the church range from ten to thirty thousand. Vienna’s theatres closed for the day.
+      tr: Beethoven üç gün önce, 56 yaşında ölmüştü. Tabutunu son evinden kiliseye kadar izleyen kalabalık için verilen tahminler on binle otuz bin arasında değişiyor. Viyana’nın tiyatroları o gün kapalıydı.
+      de: Beethoven war drei Tage zuvor gestorben, mit 56 Jahren. Die Schätzungen der Menge, die seinem Sarg von der letzten Wohnung zur Kirche folgte, reichen von zehn- bis dreißigtausend. Die Wiener Theater blieben an diesem Tag geschlossen.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Beethoven_Funerals_(without_frame).jpg
+      credit: Franz Xaver Stöber, Beethoven’s funeral procession, watercolour, 1827, Beethoven-Haus Bonn
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Schubert walked in the procession with a burning torch, one of the torchbearers, among them the pianist Carl Czerny. At the cemetery in Währing an actor read out a funeral speech written by Franz Grillparzer.
+      tr: Schubert alayda elinde yanan bir meşaleyle yürüdü; meşale taşıyanlar arasında piyanist Carl Czerny de vardı. Währing’deki mezarlıkta bir oyuncu, Franz Grillparzer’in yazdığı cenaze konuşmasını okudu.
+      de: Schubert ging mit einer brennenden Fackel im Trauerzug, einer der Fackelträger, darunter auch der Pianist Carl Czerny. Auf dem Friedhof in Währing trug ein Schauspieler eine Trauerrede von Franz Grillparzer vor.
+    status: D
+  - kind: text
+    text:
+      en: Had the two ever really talked? The accounts disagree. Later stories have Schubert visiting the dying Beethoven, and Anton Schindler claimed Beethoven had read Schubert’s songs in his last weeks and praised them. None of it can be checked.
+      tr: İkisi gerçekten hiç konuşmuş muydu? Anlatılar birbirini tutmuyor. Sonraki bazı hikâyelere göre Schubert ölmekte olan Beethoven’ı ziyaret etti; Anton Schindler ise Beethoven’ın son haftalarında Schubert’in şarkılarını okuyup övdüğünü ileri sürdü. Bunların hiçbiri doğrulanamıyor.
+      de: Hatten die beiden je wirklich miteinander gesprochen? Die Berichte widersprechen sich. Spätere Erzählungen lassen Schubert den sterbenden Beethoven besuchen, und Anton Schindler behauptete, Beethoven habe in seinen letzten Wochen Schuberts Lieder gelesen und gelobt. Nachprüfen lässt sich nichts davon.
+    status: L
+  - kind: text
+    text:
+      en: 'After the funeral, the story goes, Schubert sat in a tavern with friends and raised two glasses: one to Beethoven, one to whichever of them would follow him first. The tale was written down long afterwards.'
+      tr: 'Anlatılana göre cenazeden sonra Schubert dostlarıyla bir meyhanede oturdu ve iki kadeh kaldırdı: biri Beethoven’a, biri de aralarından onun ardından ilk gidecek olana. Hikâye çok sonra kâğıda geçirildi.'
+      de: 'Nach dem Begräbnis, so wird erzählt, saß Schubert mit Freunden im Wirtshaus und erhob zwei Gläser: eines auf Beethoven, eines auf den, der ihm als Erster folgen werde. Aufgeschrieben wurde die Geschichte erst lange danach.'
+    status: L
+  - kind: text
+    text:
+      en: Twenty months later it was Schubert’s turn. As his brother understood his last wish, he was buried at Währing, a few graves from Beethoven. In 1888 both were moved to Vienna’s Central Cemetery, where they lie close together.
+      tr: Yirmi ay sonra sıra Schubert’e geldi. Ağabeyinin onun son isteği olarak anladığı üzere Währing’de, Beethoven’ın birkaç mezar ötesine gömüldü. 1888’de ikisi de Viyana Merkez Mezarlığı’na taşındı; bugün birbirlerine yakın yatıyorlar.
+      de: Zwanzig Monate später war Schubert an der Reihe. So wie sein Bruder seinen letzten Wunsch verstand, wurde er in Währing begraben, wenige Gräber von Beethoven entfernt. 1888 wurden beide auf den Wiener Zentralfriedhof überführt, wo sie nahe beieinander liegen.
+    status: P
+  - kind: listen
+    piece: schubert-symphony-9
+    text:
+      en: 'Hear the grand symphony Schubert had finished the year before: Vienna set it aside, and it was first heard in Leipzig in 1839.'
+      tr: 'Schubert’in bir yıl önce bitirdiği büyük senfoniyi dinleyin: Viyana onu bir kenara koydu, ilk kez 1839’da Leipzig’de çalındı.'
+      de: 'Hören Sie die große Sinfonie, die Schubert im Jahr zuvor vollendet hatte: Wien legte sie beiseite, erst 1839 erklang sie in Leipzig.'
+    status: D
+  - kind: sources
+    items:
+    - printed invitation to Beethoven’s funeral, March 1827
+    - Franz Grillparzer, funeral oration (1827)
+    - George Grove, *Dictionary of Music and Musicians* (1883)
+    - A. W. Thayer, *Life of Beethoven*
+- id: schubert-f
+  letter: F
+  free: false
+  year: 1828
+  title:
+    en: The only concert
+    tr: Tek konser
+    de: Das einzige Konzert
+  place:
+    en: Vienna · 26 March 1828
+    tr: Viyana · 26 Mart 1828
+    de: Wien · 26. März 1828
+  hook_image: schubert-F
+  cards:
+  - kind: hook
+    text:
+      en: A year to the day after Beethoven’s death, Schubert, 31, gives a public concert of his own music. It will be his only one.
+      tr: Beethoven’ın ölümünün tam birinci yılında, 31 yaşındaki Schubert yalnızca kendi eserlerinden oluşan bir konser veriyor. Bu, verdiği tek konser olacak.
+      de: Auf den Tag ein Jahr nach Beethovens Tod gibt Schubert, 31 Jahre alt, ein öffentliches Konzert mit eigener Musik. Es bleibt sein einziges.
+    status: D
+  - kind: text
+    text:
+      en: The hall belonged to Vienna’s music society, in a house on the Tuchlauben called the Red Hedgehog. The concert began at seven. Tickets cost three florins, and the hall was full.
+      tr: Salon, Viyana’nın müzik derneğine aitti; Tuchlauben’de “Kırmızı Kirpi” (Zum roten Igel) adlı bir binadaydı. Konser saat yedide başladı. Biletler üç florindi ve salon doldu.
+      de: Der Saal gehörte der Gesellschaft der Musikfreunde und lag im Haus „Zum roten Igel“ an den Tuchlauben. Beginn war um sieben Uhr. Eine Karte kostete drei Gulden, und der Saal war voll.
+    status: D
+  - kind: text
+    text:
+      en: 'On the programme: a movement from a new string quartet, songs sung by Vogl with Schubert at the piano, two choral pieces, a song with horn, and, at its centre, the new Piano Trio in E-flat.'
+      tr: Programda yeni bir yaylı dörtlüsünden bir bölüm, Vogl’un söyleyip Schubert’in piyanoda eşlik ettiği şarkılar, iki koro eseri, kornolu bir şarkı ve programın merkezinde yeni Mi bemol majör Piyano Üçlüsü vardı.
+      de: Auf dem Programm standen ein Satz aus einem neuen Streichquartett, Lieder mit Vogl und Schubert am Klavier, zwei Chorstücke, ein Lied mit Horn und im Mittelpunkt das neue Klaviertrio Es-Dur.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Franz_Schubert_Teltscher_Litho.jpg
+      credit: Josef Eduard Teltscher, lithograph portrait of Schubert, c. 1826–28, Albertina
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: The audience applauded and asked for repeats. Schubert cleared about 800 florins, a large sum for him. Three days later the violinist Niccolò Paganini gave his first concert in Vienna, and the city talked of little else.
+      tr: Dinleyiciler alkışladı, bazı parçaların tekrarını istedi. Schubert’e yaklaşık 800 florin kaldı; onun için büyük bir para. Üç gün sonra kemancı Niccolò Paganini Viyana’daki ilk konserini verdi ve şehir neredeyse başka hiçbir şey konuşmaz oldu.
+      de: Das Publikum applaudierte und verlangte Wiederholungen. Schubert blieben rund 800 Gulden, viel Geld für ihn. Drei Tage später gab der Geiger Niccolò Paganini sein erstes Wiener Konzert, und die Stadt sprach kaum noch von etwas anderem.
+    status: D
+  - kind: text
+    text:
+      en: 'Vienna’s papers had announced Schubert’s concert but did not review it. The only report known appeared months later in a Berlin music paper: a short, cool notice that mentioned the applause.'
+      tr: 'Viyana gazeteleri Schubert’in konserini duyurmuş ama hakkında yazmamıştı. Bilinen tek haber aylar sonra Berlin’de bir müzik gazetesinde çıktı: alkışlardan söz eden kısa ve soğuk bir not.'
+      de: 'Die Wiener Blätter hatten Schuberts Konzert angekündigt, besprachen es aber nicht. Der einzige bekannte Bericht erschien Monate später in einer Berliner Musikzeitung: eine kurze, kühle Notiz, die den Beifall erwähnte.'
+    status: P
+  - kind: text
+    text:
+      en: 'He sent the trio to a publisher in Leipzig, after cutting about a hundred bars from the finale. Asked to whom it should be dedicated, he replied: to no one, except those who find pleasure in it.'
+      tr: 'Üçlüyü, finalden yüz kadar ölçü çıkardıktan sonra Leipzig’de bir yayıncıya gönderdi. Kime ithaf edileceği sorulunca şöyle cevap verdi: Kimseye, ondan hoşlananlar dışında.'
+      de: Das Trio schickte er an einen Leipziger Verlag, nachdem er im Finale rund hundert Takte gestrichen hatte. Auf die Frage nach einer Widmung antwortete er, es sei niemandem gewidmet außer jenen, die Gefallen daran finden.
+    status: D
+  - kind: quote
+    text:
+      en: "“All the pieces of music are of the concert-giver’s own composition.”"
+      tr: "“Bütün müzik parçaları konseri verenin kendi bestesidir.”"
+      de: "„Sämmtliche Musikstücke sind von der Composition des Concertgebers.“"
+    original: "„Sämmtliche Musikstücke sind von der Composition des Concertgebers.“"
+    attribution:
+      en: Schubert’s invitation to the concert, March 1828
+      tr: Schubert’in konser davetiyesi, Mart 1828
+      de: Schuberts Einladung zum Konzert, März 1828
+    status: D
+  - kind: listen
+    piece: schubert-piano-trio-2
+    text:
+      en: Hear the trio at the heart of that evening, with its slow march on a Swedish song.
+      tr: O akşamın merkezindeki, ağır yürüyüşü bir İsveç şarkısına dayanan üçlüyü dinleyin.
+      de: Hören Sie das Trio, das im Mittelpunkt jenes Abends stand, mit seinem langsamen Marsch über ein schwedisches Lied.
+    status: D
+  - kind: sources
+    items:
+    - Schubert’s printed invitation, March 1828
+    - Schubert to H. A. Probst, 1 August 1828
+    - 'report in the Berlin *Allgemeine musikalische Zeitung*, 2 July 1828 (all in O. E. Deutsch, *Schubert: Die Dokumente seines Lebens*)'
+    - George Grove, *Dictionary of Music and Musicians* (1883)
+- id: schubert-g
+  letter: G
+  free: false
+  year: 1828
+  title:
+    en: The last weeks
+    tr: Son haftalar
+    de: Die letzten Wochen
+  place:
+    en: Neue Wieden, Vienna · November 1828
+    tr: Neue Wieden, Viyana · Kasım 1828
+    de: Neue Wieden, Wien · November 1828
+  hook_image: schubert-G
+  cards:
+  - kind: hook
+    text:
+      en: In his brother’s flat, Schubert, 31, lies ill, correcting the proofs of *Winterreise*.
+      tr: Ağabeyinin evinde hasta yatan 31 yaşındaki Schubert, *Kış Yolculuğu*’nun (*Winterreise*) baskı provalarını düzeltiyor.
+      de: In der Wohnung seines Bruders liegt Schubert, 31 Jahre alt, krank und korrigiert die Druckfahnen der *Winterreise*.
+    status: D
+  - kind: text
+    text:
+      en: At the end of August he had moved in with his brother Ferdinand in the suburb of Wieden, partly for the fresher air. In September he finished three piano sonatas and, around the same time, a string quintet.
+      tr: Ağustos sonunda, biraz da daha temiz hava için, ağabeyi Ferdinand’ın Wieden’deki evine taşınmıştı. Eylülde üç piyano sonatını, aşağı yukarı aynı günlerde de bir yaylı beşlisini bitirdi.
+      de: Ende August war er zu seinem Bruder Ferdinand in die Vorstadt Wieden gezogen, auch der besseren Luft wegen. Im September vollendete er drei Klaviersonaten und etwa zur selben Zeit ein Streichquintett.
+    status: D
+  - kind: text
+    text:
+      en: He was still making plans. On 4 November he and a fellow musician went to Simon Sechter, Vienna’s great teacher of counterpoint, to begin lessons. He missed the second one because he felt too ill.
+      tr: Hâlâ planlar yapıyordu. 4 Kasım’da bir müzisyen arkadaşıyla birlikte Viyana’nın ünlü kontrpuan hocası Simon Sechter’e gidip derslere başladı. İkinci derse, kendini fazla hasta hissettiği için gidemedi.
+      de: Er machte noch Pläne. Am 4. November ging er mit einem befreundeten Musiker zu Simon Sechter, dem großen Wiener Lehrer des Kontrapunkts, um Unterricht zu nehmen. Die zweite Stunde versäumte er, weil er sich zu krank fühlte.
+    status: D
+  - kind: text
+    text:
+      en: Around 11 November he wrote to his friend Franz von Schober. He was ill, had eaten and drunk nothing for eleven days, and could only stagger between chair and bed. Could Schober send more novels by James Fenimore Cooper?
+      tr: 11 Kasım sularında dostu Franz von Schober’e yazdı. Hastaydı, on bir gündür ne bir şey yemiş ne içmişti, ancak sandalyeyle yatak arasında sendeleyerek gidip gelebiliyordu. Schober ona James Fenimore Cooper’ın başka romanlarını gönderebilir miydi?
+      de: Um den 11. November schrieb er seinem Freund Franz von Schober. Er sei krank, habe seit elf Tagen nichts gegessen und nichts getrunken und wanke nur zwischen Sessel und Bett hin und her. Ob Schober ihm weitere Romane von James Fenimore Cooper schicken könne?
+    status: D
+  - kind: text
+    text:
+      en: From the 14th he stayed in bed. The doctors spoke of a “nervous fever”; today most think it was typhoid. By the 17th he was delirious. He died on the afternoon of 19 November 1828, aged 31.
+      tr: 14’ünden itibaren yataktan çıkmadı. Doktorlar “sinir humması”ndan söz etti; bugün çoğu araştırmacı bunun tifo olduğunu düşünüyor. 17’sinde sayıklıyordu. 19 Kasım 1828 öğleden sonra, 31 yaşında öldü.
+      de: Ab dem 14. blieb er im Bett. Die Ärzte sprachen von „Nervenfieber“; heute hält man es meist für Typhus. Am 17. fantasierte er. Er starb am Nachmittag des 19. November 1828, mit 31 Jahren.
+    status: D
+  - kind: text
+    text:
+      en: In his delirium he asked where he was, and said that Beethoven did not lie there. Ferdinand took it as a wish. Schubert was buried at Währing, near Beethoven. The second part of *Winterreise* came out six weeks later.
+      tr: Sayıklarken nerede olduğunu sordu ve Beethoven’ın orada yatmadığını söyledi. Ferdinand bunu bir istek olarak anladı. Schubert Währing’de, Beethoven’ın yakınına gömüldü. *Kış Yolculuğu*’nun ikinci bölümü altı hafta sonra yayımlandı.
+      de: Im Fieber fragte er, wo er sei, und sagte, hier liege Beethoven nicht. Ferdinand verstand das als Wunsch. Schubert wurde in Währing begraben, nahe bei Beethoven. Der zweite Teil der *Winterreise* erschien sechs Wochen später.
+    status: P
+  - kind: quote
+    text:
+      en: "“Music has here entombed a rich treasure, but much fairer hopes.”"
+      tr: "“Musiki sanatı burada zengin bir hazineyi, ama çok daha güzel umutları gömdü.”"
+      de: "„Die Tonkunst begrub hier einen reichen Besitz, aber noch viel schönere Hoffnungen.“"
+    original: "„Die Tonkunst begrub hier einen reichen Besitz, aber noch viel schönere Hoffnungen.“"
+    attribution:
+      en: Franz Grillparzer, inscription for Schubert’s grave (translated by George Grove, 1883)
+      tr: Franz Grillparzer, Schubert’in mezar yazıtı
+      de: Franz Grillparzer, Inschrift auf Schuberts Grab
+    status: D
+  - kind: listen
+    piece: schubert-piano-sonata-21
+    text:
+      en: Hear the last of the three sonatas, finished on 26 September, eight weeks before he died.
+      tr: Ölümünden sekiz hafta önce, 26 Eylül’de bitirdiği üç sonatın sonuncusunu dinleyin.
+      de: Hören Sie die letzte der drei Sonaten, vollendet am 26. September, acht Wochen vor seinem Tod.
+    status: D
+  - kind: sources
+    items:
+    - Schubert to Franz von Schober, November 1828
+    - 'Ferdinand Schubert to his father, 21 November 1828 (both in O. E. Deutsch, *Schubert: Die Dokumente seines Lebens*)'
+    - R. Steblin and F. Stocken, “Studying with Sechter”, *Music & Letters* (2007)
+    - George Grove, *Dictionary of Music and Musicians* (1883)

@@ -1,0 +1,549 @@
+# Generated from content/drafts/seruven/mozart.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: mozart
+moments:
+- id: mozart-a
+  letter: A
+  free: true
+  year: 1765
+  title:
+    en: The boy who was tested
+    tr: Sınanan çocuk
+    de: Der Junge, der geprüft wurde
+  place:
+    en: London · 1765
+    tr: Londra · 1765
+    de: London · 1765
+  hook_image: mozart-A
+  cards:
+  - kind: hook
+    text:
+      en: A member of the Royal Society sets out to test the famous child prodigy, and to find out whether the boy is really as young as his father claims.
+      tr: Royal Society üyesi bir bilgin, ünlü harika çocuğu sınamaya karar veriyor. Çocuk gerçekten babasının söylediği kadar küçük mü?
+      de: Ein Mitglied der Royal Society will das berühmte Wunderkind prüfen und herausfinden, ob der Junge wirklich so jung ist, wie sein Vater behauptet.
+    status: P
+  - kind: text
+    text:
+      en: 'The Mozarts had arrived in London in April 1764: Leopold, his wife, Nannerl, 12, and Wolfgang, 8. Four days later the two children played for King George III and Queen Charlotte.'
+      tr: 'Mozart ailesi Nisan 1764’te Londra’ya gelmişti: Leopold, eşi, 12 yaşındaki Nannerl ve 8 yaşındaki Wolfgang. Dört gün sonra iki çocuk Kral III. George ve Kraliçe Charlotte’a çaldı.'
+      de: 'Im April 1764 war die Familie Mozart in London angekommen: Leopold, seine Frau, die zwölfjährige Nannerl und der achtjährige Wolfgang. Vier Tage später spielten die beiden Kinder vor König Georg III. und Königin Charlotte.'
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Louis_Carrogis_dit_Carmontelle_-_Portrait_de_Wolfgang_Amadeus_Mozart_(Salzbourg,_1756-Vienne,_1791)_jouant_%C3%A0_Paris_avec_son_p%C3%A8re_Jean..._-_Google_Art_Project.jpg
+      credit: Carmontelle, Leopold Mozart with Wolfgang and Nannerl, 1763, Musée Carnavalet version (Google Art Project)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: They stayed more than a year, playing at court and in concert rooms. When Leopold fell ill that summer, the concerts stopped for weeks. Near the end, visitors paid half a crown to hear the children at a tavern in Cornhill.
+      tr: Bir yıldan uzun kaldılar; sarayda ve konser salonlarında çaldılar. O yaz Leopold hastalanınca konserlere haftalarca ara verildi. Sona doğru ziyaretçiler, çocukları Cornhill’deki bir meyhanede dinlemek için yarım kron ödüyordu.
+      de: Sie blieben über ein Jahr und spielten bei Hof und in Konzertsälen. Als Leopold im Sommer erkrankte, ruhten die Konzerte wochenlang. Gegen Ende zahlte das Publikum eine halbe Krone, um die Kinder in einer Taverne in Cornhill zu hören.
+    status: D
+  - kind: text
+    text:
+      en: Daines Barrington, a lawyer and naturalist, brought a duet in five parts that the boy had never seen. Wolfgang played it at sight and sang the upper part. When his father slipped in the lower one, he turned round crossly and set him right.
+      tr: Hukukçu ve doğa bilimci Daines Barrington, çocuğun daha önce hiç görmediği beş partili bir düet getirdi. Wolfgang onu ilk görüşte çaldı ve üst partiyi söyledi. Alt partiyi söyleyen babası bir iki kez şaşırınca dönüp sinirle onu düzeltti.
+      de: Daines Barrington, Jurist und Naturforscher, brachte ein fünfstimmiges Duett mit, das der Junge nie gesehen hatte. Wolfgang spielte es vom Blatt und sang die Oberstimme. Als sich der Vater in der Unterstimme vertat, drehte er sich ärgerlich um und wies ihn zurecht.
+    status: D
+  - kind: text
+    text:
+      en: Then Barrington asked for an improvised opera song of rage. The boy chose the word “Perfido” and worked himself up until, Barrington wrote, he beat the harpsichord “like a person possessed”, rising at times in his chair.
+      tr: Ardından Barrington, doğaçlama bir öfke aryası istedi. Çocuk “Perfido” sözcüğünü seçti ve kendini öyle kaptırdı ki, Barrington’ın yazdığına göre klavsene “cin çarpmış gibi” vurmaya başladı, zaman zaman sandalyesinden doğruldu.
+      de: Dann bat Barrington um eine improvisierte Opernarie des Zorns. Der Junge wählte das Wort „Perfido“ und steigerte sich so hinein, dass er, wie Barrington schrieb, das Cembalo „wie ein Besessener“ schlug und sich dabei immer wieder vom Stuhl erhob.
+    status: D
+  - kind: text
+    text:
+      en: And yet he was a child. When a favourite cat came into the room, he left the harpsichord at once, and for a long time nobody could bring him back to it.
+      tr: Yine de bir çocuktu. Odaya sevdiği bir kedi girince klavseni hemen bıraktı ve uzun süre kimse onu yeniden başına oturtamadı.
+      de: Und doch war er ein Kind. Als eine Lieblingskatze ins Zimmer kam, verließ er sofort das Cembalo, und lange Zeit konnte ihn niemand dorthin zurückholen.
+    status: D
+  - kind: quote
+    text:
+      en: "“He would also sometimes run about the room with a stick between his legs by way of horse.”"
+      tr: "“Bazen de bacaklarının arasına bir değnek alıp at yerine koyarak odada koşturuyordu.”"
+      de: "„Manchmal lief er auch mit einem Stock zwischen den Beinen als Steckenpferd im Zimmer herum.“"
+    original: "“He would also sometimes run about the room with a stick between his legs by way of horse.”"
+    attribution:
+      en: Daines Barrington, *Philosophical Transactions*, 1770
+      tr: Daines Barrington, *Philosophical Transactions*, 1770
+      de: Daines Barrington, *Philosophical Transactions*, 1770 (übersetzt)
+    status: D
+  - kind: text
+    text:
+      en: Later, Barrington obtained a copy of the boy’s baptism record from Salzburg. It showed that the father had not lied about his age in England. Barrington’s report appeared in the Royal Society’s *Philosophical Transactions* in 1770.
+      tr: Barrington daha sonra Salzburg’dan çocuğun vaftiz kaydının bir örneğini getirtti. Kayıt, babanın İngiltere’de oğlunun yaşı konusunda yalan söylemediğini gösteriyordu. Barrington’ın raporu 1770’te Royal Society’nin dergisi *Philosophical Transactions*’da yayımlandı.
+      de: Später ließ sich Barrington aus Salzburg eine Abschrift des Taufeintrags kommen. Sie zeigte, dass der Vater in England beim Alter seines Sohnes nicht geschwindelt hatte. Barringtons Bericht erschien 1770 in den *Philosophical Transactions* der Royal Society.
+    status: D
+  - kind: listen
+    piece: mozart-symphony-41
+    text:
+      en: In London, aged eight, he wrote what is counted as his first symphony. Twenty-four years later, in Vienna, he wrote his last.
+      tr: Londra’da, sekiz yaşındayken, ilk senfonisi sayılan eseri yazdı. Yirmi dört yıl sonra Viyana’da sonuncusunu yazdı.
+      de: In London schrieb er mit acht Jahren, was als seine erste Sinfonie gilt. 24 Jahre später schrieb er in Wien seine letzte.
+    status: D
+  - kind: sources
+    items:
+    - Daines Barrington, “Account of a very remarkable young musician”, *Philosophical Transactions* 60 (1770)
+    - Leopold Mozart’s letters from London, 1764–65
+    - 'Otto Erich Deutsch, *Mozart: A Documentary Biography*'
+- id: mozart-b
+  letter: B
+  free: false
+  year: 1770
+  title:
+    en: The Miserere
+    tr: Miserere
+    de: Das Miserere
+  place:
+    en: Sistine Chapel, Rome · Holy Week 1770
+    tr: Sistina Şapeli, Roma · Paskalya Haftası 1770
+    de: Sixtinische Kapelle, Rom · Karwoche 1770
+  hook_image: mozart-B
+  cards:
+  - kind: hook
+    text:
+      en: A boy of 14 hears music that the Pope’s singers are forbidden to give away.
+      tr: 14 yaşında bir çocuk, Papa’nın şarkıcılarının dışarıya vermesi yasak olan bir müziği dinliyor.
+      de: Ein 14-Jähriger hört eine Musik, die die Sänger des Papstes nicht herausgeben dürfen.
+    status: D
+  - kind: text
+    text:
+      en: Gregorio Allegri’s *Miserere*, written in the 1630s, was sung in the Sistine Chapel in Holy Week. The chapel’s musicians, Leopold Mozart wrote home, were forbidden on pain of excommunication to copy a single part or take it out.
+      tr: Gregorio Allegri’nin 1630’larda yazdığı *Miserere*, Paskalya Haftası’nda Sistina Şapeli’nde söylenirdi. Leopold Mozart’ın eve yazdığına göre şapelin müzisyenlerinin tek bir partisini bile kopyalaması ya da dışarı çıkarması, aforoz cezasıyla yasaktı.
+      de: Gregorio Allegris *Miserere*, in den 1630er-Jahren entstanden, wurde in der Karwoche in der Sixtinischen Kapelle gesungen. Den Musikern der Kapelle, so schrieb Leopold Mozart nach Hause, war es bei Strafe der Exkommunikation verboten, auch nur eine Stimme abzuschreiben oder mitzunehmen.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Mozart_Verona_1770.jpg
+      credit: Portrait of Mozart in Verona, January 1770
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Father and son went to hear it on the Wednesday and again on the Thursday. On 14 April, the day before Easter, Leopold wrote to his wife in Salzburg with the news.
+      tr: Baba oğul, *Miserere*’yi çarşamba günü dinlemeye gittiler, perşembe günü bir kez daha. Paskalya’dan bir gün önce, 14 Nisan’da Leopold Salzburg’daki eşine haberi yazdı.
+      de: Vater und Sohn gingen am Mittwoch hin, um es zu hören, und am Donnerstag noch einmal. Am 14. April, dem Tag vor Ostern, schrieb Leopold seiner Frau in Salzburg die Neuigkeit.
+    status: D
+  - kind: quote
+    text:
+      en: "“But we have it already. Wolfgang has already written it down.”"
+      tr: "“Ama o artık bizde. Wolfgang onu çoktan yazıya geçirdi.”"
+      de: "„Allein, wir haben es schon. der Wolfgang hat es schon aufgeschrieben“"
+    original: "„Allein, wir haben es schon. der Wolfgang hat es schon aufgeschrieben“"
+    attribution:
+      en: Leopold Mozart, Rome, 14 April 1770
+      tr: Leopold Mozart, Roma, 14 Nisan 1770
+      de: Leopold Mozart, Rom, 14. April 1770
+    status: D
+  - kind: text
+    text:
+      en: He would not send it in the post, he added. The way the singers performed it mattered more than the notes, and since it was one of Rome’s secrets, it must not fall into the wrong hands.
+      tr: Notayı postayla göndermeyeceğini de ekledi. Eseri şarkıcıların nasıl söylediği notalardan daha önemliydi; üstelik Roma’nın sırlarından biri olduğu için yanlış ellere düşmemeliydi.
+      de: Mit der Post wolle er es nicht schicken, fügte er hinzu. Auf die Art des Vortrags komme es mehr an als auf die Komposition selbst, und weil es eines der Geheimnisse Roms sei, dürfe es nicht in fremde Hände gelangen.
+    status: D
+  - kind: text
+    text:
+      en: 'The story grew with each retelling: a second visit to correct the copy, a secret kept for centuries. In fact copies already existed, and in 1771 the English music historian Charles Burney printed the work in London. What no score showed was the singers’ ornaments.'
+      tr: 'Hikâye anlatıldıkça büyüdü: Kopyayı düzeltmek için ikinci bir ziyaret, yüzyıllarca saklanan bir sır… Oysa eserin kopyaları zaten vardı ve İngiliz müzik tarihçisi Charles Burney onu 1771’de Londra’da bastı. Hiçbir notanın göstermediği şey, şarkıcıların süslemeleriydi.'
+      de: 'Mit jeder Nacherzählung wuchs die Geschichte: ein zweiter Besuch, um die Abschrift zu verbessern, ein jahrhundertelang gehütetes Geheimnis. Tatsächlich gab es bereits Abschriften, und 1771 druckte der englische Musikhistoriker Charles Burney das Werk in London. Was keine Partitur zeigte, waren die Verzierungen der Sänger.'
+    status: L
+  - kind: text
+    text:
+      en: As far as we know, no one held it against him. In July that year Pope Clement XIV made the 14-year-old a Knight of the Golden Spur.
+      tr: Bildiğimiz kadarıyla kimse bunu ona kusur saymadı. Aynı yılın temmuzunda Papa XIV. Clemens, 14 yaşındaki Wolfgang’a Altın Mahmuz şövalyeliği verdi.
+      de: Soweit bekannt, nahm ihm das niemand übel. Im Juli desselben Jahres ernannte Papst Clemens XIV. den 14-Jährigen zum Ritter vom Goldenen Sporn.
+    status: P
+  - kind: listen
+    piece: mozart-ave-verum-corpus
+    text:
+      en: Twenty-one years later Mozart wrote his own short, hushed piece for a church choir.
+      tr: Yirmi bir yıl sonra Mozart da bir kilise korosu için kısa, fısıltı gibi bir eser yazdı.
+      de: 21 Jahre später schrieb Mozart selbst ein kurzes, ganz leises Stück für einen Kirchenchor.
+    status: D
+  - kind: sources
+    items:
+    - Leopold Mozart to his wife, Rome, 14 April 1770 (Österreichische Nationalbibliothek
+    - Digital Mozart Edition, BD 176)
+    - Charles Burney’s edition of the *Miserere* (London, 1771)
+- id: mozart-c
+  letter: C
+  free: false
+  year: 1777
+  title:
+    en: Letters to the “Bäsle”
+    tr: "“Bäsle”ye mektuplar"
+    de: Briefe an das „Bäsle“
+  place:
+    en: Mannheim · 5 November 1777
+    tr: Mannheim · 5 Kasım 1777
+    de: Mannheim · 5. November 1777
+  hook_image: mozart-C
+  cards:
+  - kind: hook
+    text:
+      en: Mozart, 21, writes to his cousin. Nearly every phrase comes with a nonsense rhyme attached.
+      tr: 21 yaşındaki Mozart kuzenine mektup yazıyor. Neredeyse her cümlenin ucunda anlamsız bir kafiye var.
+      de: Mozart, 21 Jahre alt, schreibt seiner Cousine. Fast an jedem Satz hängt ein unsinniger Reim.
+    status: D
+  - kind: text
+    text:
+      en: That autumn he had left Salzburg with his mother to look for a better post. On the way they spent two weeks in Augsburg, his father’s home town, where he met his cousin Maria Anna Thekla, 19.
+      tr: O sonbahar daha iyi bir iş bulmak için annesiyle Salzburg’dan yola çıkmıştı. Yolda babasının memleketi Augsburg’da iki hafta kaldılar; burada 19 yaşındaki kuzeni Maria Anna Thekla’yla tanıştı.
+      de: In diesem Herbst hatte er Salzburg mit seiner Mutter verlassen, um eine bessere Stelle zu suchen. Unterwegs verbrachten sie zwei Wochen in Augsburg, der Heimatstadt seines Vaters. Dort lernte er seine 19-jährige Cousine Maria Anna Thekla kennen.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:MariaAnnaTheklaMozart.PNG
+      credit: Maria Anna Thekla Mozart, pencil self-portrait, 1777 or 1778
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: He called her his “Bäsle”, his little cousin. From Mannheim he answered her letter in a torrent of puns, rhymes and invented words, signing himself “the old young pig’s tail” and “wolfgang Amadé Rosenkranz”.
+      tr: Ona “Bäsle”, yani “küçük kuzen” diyordu. Mannheim’dan mektubuna kelime oyunları, kafiyeler ve uydurma sözcüklerle dolu bir yanıt yazdı. Altına “ihtiyar genç domuz kuyruğu” ve “wolfgang Amadé Rosenkranz” diye imza attı.
+      de: Er nannte sie sein „Bäsle“. Aus Mannheim beantwortete er ihren Brief mit einer Flut von Wortspielen, Reimen und erfundenen Wörtern und unterschrieb als „der alte junge Sauschwanz“ und „wolfgang Amadé Rosenkranz“.
+    status: D
+  - kind: quote
+    text:
+      en: "“I have duly received, deceived, your most esteemed letter.”"
+      tr: "“Pek kıymetli mektubunuzu sağ salim aldım, daldım.”"
+      de: "„Ich habe dero mir so werthes schreiben richtig erhalten falten“"
+    original: "„Ich habe dero mir so werthes schreiben richtig erhalten falten“"
+    attribution:
+      en: Mozart to his cousin, Mannheim, 5 November 1777 (free translation of a rhyming joke)
+      tr: Mozart’tan kuzenine, Mannheim, 5 Kasım 1777 (kafiyeli bir şakanın serbest çevirisi)
+      de: Mozart an seine Cousine, Mannheim, 5. November 1777
+    status: D
+  - kind: text
+    text:
+      en: 'Other passages are coarser: jokes about bottoms and bodily functions that later readers found shocking. It was family humour. His mother sent her husband rhymes of the same kind, and Leopold and Nannerl used such words too.'
+      tr: 'Bazı satırlar daha kaba: sonraki kuşakların okurlarını şaşırtan, poposuyla ve tuvaletle ilgili şakalar. Bu bir aile esprisiydi. Annesi de kocasına aynı türden kafiyeler gönderiyordu; Leopold ve Nannerl de bu tür sözcükler kullanırdı.'
+      de: 'Andere Stellen sind derber: Witze über den Hintern und die Verdauung, die spätere Leserinnen und Leser schockierten. Es war Familienhumor. Seine Mutter schickte ihrem Mann Reime derselben Art, und auch Leopold und Nannerl gebrauchten solche Wörter.'
+    status: D
+  - kind: text
+    text:
+      en: Editors long cut these letters or left them out. In the twentieth century the writer Stefan Zweig owned this one and had it printed in 1931. Today it is in the British Library in London.
+      tr: Yayıncılar bu mektupları uzun süre kırptı ya da hiç basmadı. 20. yüzyılda bu mektup yazar Stefan Zweig’ın elindeydi; Zweig onu 1931’de bastırdı. Bugün Londra’daki British Library’de.
+      de: Lange kürzten Herausgeber diese Briefe oder ließen sie weg. Im 20. Jahrhundert besaß der Schriftsteller Stefan Zweig diesen Brief und ließ ihn 1931 drucken. Heute liegt er in der British Library in London.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Mozart_B%C3%A4sle-Brief.jpg
+      credit: A page of another Bäsle letter (Salzburg, 10 May 1779; also in the Zweig collection)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Ten of his letters to her survive. In January 1779, on his way home, he brought her with him from Munich to Salzburg, where she stayed for about two and a half months.
+      tr: Kuzenine yazdığı mektuplardan on tanesi bugüne ulaştı. Ocak 1779’da eve dönerken kuzenini Münih’ten Salzburg’a getirdi; Maria Anna Thekla orada iki buçuk ay kadar kaldı.
+      de: Zehn seiner Briefe an sie sind erhalten. Im Januar 1779 nahm er sie auf dem Heimweg von München mit nach Salzburg, wo sie etwa zweieinhalb Monate blieb.
+    status: D
+  - kind: listen
+    piece: mozart-oboe-concerto
+    text:
+      en: In his luggage on that journey was a new oboe concerto. In Mannheim the court oboist made it his showpiece.
+      tr: O yolculukta bavulunda yeni bir obua konçertosu vardı. Mannheim’da saray obuacısı onu en sevdiği gösteri parçası yaptı.
+      de: Im Gepäck dieser Reise hatte er ein neues Oboenkonzert. In Mannheim machte der Hofoboist es zu seinem Paradestück.
+    status: D
+  - kind: sources
+    items:
+    - Mozart to Maria Anna Thekla Mozart, Mannheim, 5 November 1777 (British Library, Zweig MS 64
+    - Digital Mozart Edition, BD 364)
+    - Stefan Zweig (ed.), *Ein Brief von Wolfgang Amadeus Mozart an seine Augsburger Bäsle* (1931)
+- id: mozart-d
+  letter: D
+  free: false
+  year: 1778
+  title:
+    en: Two letters in one night
+    tr: Bir gecede iki mektup
+    de: Zwei Briefe in einer Nacht
+  place:
+    en: Paris · night of 3 July 1778
+    tr: Paris · 3 Temmuz 1778 gecesi
+    de: Paris · Nacht zum 4. Juli 1778
+  hook_image: mozart-D
+  cards:
+  - kind: hook
+    text:
+      en: Mozart, 22, writes two letters. Only one of them tells the truth.
+      tr: 22 yaşındaki Mozart iki mektup yazıyor. Yalnızca biri gerçeği söylüyor.
+      de: Mozart, 22 Jahre alt, schreibt zwei Briefe. Nur einer davon sagt die Wahrheit.
+    status: D
+  - kind: text
+    text:
+      en: Mozart and his mother had reached Paris in March, still looking for a post. In April she wrote home that she sat alone in their room all day “as if under arrest”, and that it was so dark she never saw the sun.
+      tr: Mozart ve annesi mart ayında Paris’e varmıştı; hâlâ bir iş arıyorlardı. Annesi nisanda eve yazdığı mektupta bütün gün odada “tutuklu gibi” yalnız oturduğunu, odanın güneşi hiç görmeyecek kadar karanlık olduğunu anlattı.
+      de: Im März waren Mozart und seine Mutter in Paris angekommen, noch immer auf der Suche nach einer Stelle. Im April schrieb sie nach Hause, sie sitze den ganzen Tag allein im Zimmer „wie in Arrest“, und es sei so dunkel, dass man die Sonne nie sehe.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Anna_Maria_Mozart.jpg
+      credit: Rosa Hagenauer-Barducci (attr.), Anna Maria Mozart, c. 1775, International Mozarteum Foundation
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'In mid-June she fell ill: headaches, then fever. On 18 June his new symphony was a success at the Concert Spirituel. Afterwards, he wrote, he went to the Palais Royal and treated himself to an ice.'
+      tr: 'Haziran ortasında hastalandı: önce baş ağrısı, sonra ateş. 18 Haziran’da Mozart’ın yeni senfonisi Concert Spirituel’de büyük beğeni topladı. Yazdığına göre konserden sonra Palais Royal’e gidip kendine bir dondurma ısmarladı.'
+      de: Mitte Juni erkrankte sie, erst mit Kopfschmerzen, dann mit Fieber. Am 18. Juni hatte seine neue Sinfonie beim Concert spirituel Erfolg. Danach, so schrieb er, ging er ins Palais Royal und gönnte sich ein Eis.
+    status: D
+  - kind: text
+    text:
+      en: On 3 July, at 10.21 in the evening, Anna Maria Mozart died, aged 57. That night her son wrote to his father that she was very ill. In the same letter he described the symphony’s success.
+      tr: Anna Maria Mozart 3 Temmuz akşamı saat 22.21’de, 57 yaşında öldü. O gece oğlu babasına, annesinin çok hasta olduğunu yazdı. Aynı mektupta senfoninin başarısını da anlattı.
+      de: Am 3. Juli um 22.21 Uhr starb Anna Maria Mozart, 57 Jahre alt. In derselben Nacht schrieb ihr Sohn dem Vater, sie sei sehr krank. Im selben Brief schilderte er den Erfolg der Sinfonie.
+    status: D
+  - kind: text
+    text:
+      en: Then, at two in the morning, he wrote to Joseph Bullinger, a priest and a friend of the family in Salzburg, and told him the truth. He asked him to prepare his father, gently, for the news.
+      tr: Ardından gece saat ikide, Salzburg’dan bir aile dostu olan rahip Joseph Bullinger’e yazdı ve ona gerçeği anlattı. Babasını bu habere yavaş yavaş hazırlamasını rica etti.
+      de: Dann, um zwei Uhr nachts, schrieb er an Joseph Bullinger, einen Geistlichen und Freund der Familie in Salzburg, und sagte ihm die Wahrheit. Er bat ihn, den Vater ganz behutsam auf die Nachricht vorzubereiten.
+    status: D
+  - kind: quote
+    text:
+      en: "“My mother, my darling mother, is no more.”"
+      tr: "“Annem, sevgili annem artık yok!”"
+      de: "„meine Mutter, Meine liebe Mutter ist nicht mehr!“"
+    original: "„meine Mutter, Meine liebe Mutter ist nicht mehr!“"
+    attribution:
+      en: Mozart to Joseph Bullinger, Paris, 3 July 1778 (translated by Lady Wallace, 1865)
+      tr: Mozart’tan Joseph Bullinger’e, Paris, 3 Temmuz 1778
+      de: Mozart an Joseph Bullinger, Paris, 3. Juli 1778
+    status: D
+  - kind: text
+    text:
+      en: Six days later he wrote to his father again and told him everything. She had lost consciousness that afternoon, he wrote, and died peacefully five hours later.
+      tr: Altı gün sonra babasına yeniden yazdı ve her şeyi anlattı. Annesi o öğleden sonra bilincini yitirmiş, beş saat sonra da huzur içinde ölmüştü.
+      de: Sechs Tage später schrieb er dem Vater erneut und sagte ihm alles. Am Nachmittag habe sie das Bewusstsein verloren, schrieb er, und sei fünf Stunden später friedlich gestorben.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Mozart_Family_Croce.jpg
+      credit: 'The Mozart family portrait attributed to della Croce, 1780–81: the dead mother appears as a portrait on the wall'
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: listen
+    piece: mozart-flute-and-harp-concerto
+    text:
+      en: That April, while she sat in the dark room, he had written a concerto for a duke who played the flute and his daughter, a harpist.
+      tr: O nisan, annesi karanlık odada otururken, flüt çalan bir dük ve arp çalan kızı için bir konçerto yazmıştı.
+      de: In jenem April, als sie im dunklen Zimmer saß, hatte er ein Konzert für einen flötespielenden Herzog und dessen Tochter, eine Harfenistin, geschrieben.
+    status: D
+  - kind: sources
+    items:
+    - Anna Maria Mozart to Leopold Mozart, Paris, 5 April 1778
+    - Mozart to Leopold Mozart, 3 and 9 July 1778, and to Joseph Bullinger, 3 July 1778 (Digital Mozart Edition, BD 440, 458, 459, 462)
+    - "*The Letters of Wolfgang Amadeus Mozart*, trans. Lady Wallace (1865)"
+- id: mozart-e
+  letter: E
+  free: false
+  year: 1781
+  title:
+    en: Shown the door
+    tr: Kapı dışarı
+    de: Vor die Tür gesetzt
+  place:
+    en: Vienna · 9 May 1781
+    tr: Viyana · 9 Mayıs 1781
+    de: Wien · 9. Mai 1781
+  hook_image: mozart-E
+  cards:
+  - kind: hook
+    text:
+      en: His employer points him to the door. Mozart, 25, walks through it, and out of his job.
+      tr: İşvereni ona kapıyı gösteriyor. 25 yaşındaki Mozart o kapıdan çıkıyor; işinden de.
+      de: Sein Dienstherr zeigt ihm die Tür. Mozart, 25 Jahre alt, geht hinaus, und damit aus seiner Stellung.
+    status: P
+  - kind: text
+    text:
+      en: For years Mozart had been a court musician to Hieronymus Colloredo, Prince-Archbishop of Salzburg. In March 1781 Colloredo summoned him to Vienna, where he was staying with his household.
+      tr: Mozart yıllardır Salzburg Prens-Başpiskoposu Hieronymus Colloredo’nun saray müzisyeniydi. Mart 1781’de Colloredo, maiyetiyle birlikte kaldığı Viyana’ya onu da çağırdı.
+      de: Seit Jahren stand Mozart als Hofmusiker im Dienst von Hieronymus Colloredo, dem Fürsterzbischof von Salzburg. Im März 1781 befahl ihn Colloredo nach Wien, wo er sich mit seinem Hofstaat aufhielt.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Hieronymus_Graf_von_Colloredo_01.jpg
+      credit: Johann Michael Greiter, Hieronymus Graf von Colloredo, c. 1780
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: At midday he ate with the household staff. The two valets sat at the top of the table, he told his father; he at least had the honour of sitting above the cooks.
+      tr: Öğle yemeklerini saraydaki hizmetkârlarla yiyordu. Babasına yazdığına göre masanın başında iki oda uşağı oturuyordu; kendisine de hiç değilse aşçıların üstünde oturma onuru düşüyordu.
+      de: Mittags aß er mit der Dienerschaft. Oben an der Tafel, schrieb er dem Vater, säßen die beiden Kammerdiener; er habe immerhin die Ehre, vor den Köchen zu sitzen.
+    status: D
+  - kind: text
+    text:
+      en: On 9 May, at an audience, Colloredo lost his temper. By Mozart’s account he called him a scoundrel and a wretched boy, pointed to the door and said he wanted nothing more to do with him.
+      tr: 9 Mayıs’taki bir görüşmede Colloredo öfkesine yenik düştü. Mozart’ın anlattığına göre ona “alçak” ve “sefil oğlan” dedi, kapıyı gösterdi ve onunla artık hiçbir işi olmadığını söyledi.
+      de: Am 9. Mai verlor Colloredo bei einer Audienz die Beherrschung. Nach Mozarts Bericht nannte er ihn einen Lumpen und elenden Buben, wies auf die Tür und sagte, er wolle mit ihm nichts mehr zu tun haben.
+    status: P
+  - kind: quote
+    text:
+      en: "“And I want nothing more to do with you either.”"
+      tr: "“Benim de sizinle artık hiçbir işim yok.”"
+      de: "„und ich mit ihnen auch nichts mehr“"
+    original: "„und ich mit ihnen auch nichts mehr“"
+    attribution:
+      en: Mozart’s reply, as he reported it to his father, Vienna, 9 May 1781
+      tr: Mozart’ın yanıtı, babasına anlattığı biçimiyle, Viyana, 9 Mayıs 1781
+      de: Mozarts Antwort, nach seinem Brief an den Vater, Wien, 9. Mai 1781
+    status: D
+  - kind: text
+    text:
+      en: The archbishop’s steward, Count Arco, refused for weeks to accept his written resignation. In early June, Mozart wrote, Arco threw him out of the room with a kick in the backside.
+      tr: Başpiskoposun kâhyası Kont Arco, Mozart’ın yazılı istifasını haftalarca kabul etmedi. Mozart’ın yazdığına göre haziran başında Arco onu bir tekmeyle odadan dışarı attı.
+      de: Der Oberstküchenmeister des Erzbischofs, Graf Arco, nahm sein Entlassungsgesuch wochenlang nicht an. Anfang Juni, so schrieb Mozart, warf Arco ihn mit einem Tritt in den Hintern zur Tür hinaus.
+    status: P
+  - kind: text
+    text:
+      en: He stayed in Vienna and lived by teaching, giving concerts and selling his music. In August 1782 he married Constanze Weber there, in St Stephen’s Cathedral.
+      tr: Viyana’da kaldı; ders vererek, konser düzenleyerek ve eserlerini satarak geçindi. Ağustos 1782’de orada, Aziz Stephan Katedrali’nde Constanze Weber’le evlendi.
+      de: Er blieb in Wien und lebte vom Unterrichten, von Konzerten und vom Verkauf seiner Werke. Im August 1782 heiratete er dort im Stephansdom Constanze Weber.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Joseph_Lange_(1751-1831)_-_Constanze_Mozart_(1762%E2%80%931842)_(wife_of_Wolfgang_Amadeus_Mozart)_-_GLAHA-43746_-_Hunterian_Museum_and_Art_Gallery.jpg
+      credit: Joseph Lange, Constanze Mozart, 1782–83, Hunterian Art Gallery, Glasgow
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: listen
+    piece: mozart-piano-concerto-20
+    text:
+      en: In February 1785 he played a new piano concerto at his own concert in Vienna. His father, just arrived on a visit, was there to hear it.
+      tr: Şubat 1785’te Viyana’da kendi konserinde yeni bir piyano konçertosu çaldı. Ziyarete yeni gelmiş olan babası da onu dinleyenler arasındaydı.
+      de: Im Februar 1785 spielte er in Wien in einem eigenen Konzert ein neues Klavierkonzert. Sein Vater, eben zu Besuch angekommen, hörte zu.
+    status: D
+  - kind: sources
+    items:
+    - Mozart to Leopold Mozart, Vienna, 17 March, 9 May, 9 and 13 June 1781 (Digital Mozart Edition, BD 583, 592, 604, 605)
+- id: mozart-f
+  letter: F
+  free: false
+  year: 1787
+  title:
+    en: "“Nothing but Figaro”"
+    tr: "“Figaro’dan başka hiçbir şey”"
+    de: "„Nichts als Figaro“"
+  place:
+    en: Prague · 11 January 1787
+    tr: Prag · 11 Ocak 1787
+    de: Prag · 11. Januar 1787
+  hook_image: mozart-F
+  cards:
+  - kind: hook
+    text:
+      en: Mozart arrives at noon. That evening, at a ball, he watches the guests dance to his music.
+      tr: Mozart öğle vakti şehre varıyor. Akşam bir baloda, konukların onun müziğiyle dans ettiğini izliyor.
+      de: Mozart kommt mittags an. Am Abend sieht er auf einem Ball zu, wie die Gäste zu seiner Musik tanzen.
+    status: D
+  - kind: text
+    text:
+      en: His opera *The Marriage of Figaro* had opened in Vienna on 1 May 1786. It did well there, but after nine performances that year it left the Vienna stage until 1789.
+      tr: Operası *Figaro’nun Düğünü* 1 Mayıs 1786’da Viyana’da sahnelenmişti. Orada iyi karşılandı, ama o yıl dokuz temsilden sonra 1789’a kadar Viyana sahnesine dönmedi.
+      de: Seine Oper *Die Hochzeit des Figaro* war am 1. Mai 1786 in Wien uraufgeführt worden. Sie kam gut an, verschwand aber nach neun Vorstellungen in jenem Jahr bis 1789 vom Wiener Spielplan.
+    status: D
+  - kind: text
+    text:
+      en: In December Pasquale Bondini’s company staged it in Prague, and the city took it to heart. Musicians and music lovers there invited Mozart, and in January he set off with his wife, Constanze.
+      tr: Aralıkta Pasquale Bondini’nin topluluğu operayı Prag’da sahneledi ve şehir onu bağrına bastı. Oradaki müzisyenler ve müzikseverler Mozart’ı davet etti; ocak ayında Mozart eşi Constanze’yle yola çıktı.
+      de: Im Dezember brachte die Truppe von Pasquale Bondini die Oper in Prag heraus, und die Stadt schloss sie ins Herz. Musiker und Musikfreunde luden Mozart ein, und im Januar reiste er mit seiner Frau Constanze ab.
+    status: D
+  - kind: text
+    text:
+      en: 'At the Breitfeld ball that first evening, he wrote, people danced to the music of his *Figaro*, turned into contredanses and German dances. Four days later he wrote to a friend in Vienna:'
+      tr: 'Yazdığına göre, o ilk akşam Breitfeld balosunda insanlar *Figaro*’nun kontrdanslara ve Alman danslarına dönüştürülmüş müziğiyle dans ediyordu. Dört gün sonra Viyana’daki bir arkadaşına şunları yazdı:'
+      de: 'Auf dem Breitfeldschen Ball an jenem ersten Abend, so schrieb er, tanzte man zur Musik seines *Figaro*, verwandelt in lauter Contretänze und Deutsche. Vier Tage später schrieb er einem Freund in Wien:'
+    status: D
+  - kind: quote
+    text:
+      en: "“Here they talk about nothing but – Figaro; nothing is played, blown, sung or whistled but – Figaro.”"
+      tr: "“Burada – Figaro’dan başka hiçbir şey konuşulmuyor; – Figaro’dan başka hiçbir şey çalınmıyor, üflenmiyor, söylenmiyor, ıslıkla çalınmıyor.”"
+      de: "„hier wird von nichts gesprochen als vom – figaro; nichts gespielt, geblasen, gesungen und gepfiffen als – figaro“"
+    original: "„hier wird von nichts gesprochen als vom – figaro; nichts gespielt, geblasen, gesungen und gepfiffen als – figaro“"
+    attribution:
+      en: Mozart to Gottfried von Jacquin, Prague, 15 January 1787
+      tr: Mozart’tan Gottfried von Jacquin’e, Prag, 15 Ocak 1787
+      de: Mozart an Gottfried von Jacquin, Prag, 15. Januar 1787
+    status: D
+  - kind: text
+    text:
+      en: On 19 January he gave a concert of his own, where his new symphony in D was heard for the first time; it is now called the “Prague”. Three days later he conducted *Figaro* himself.
+      tr: 19 Ocak’ta kendi konserini verdi; yeni Re majör senfonisi ilk kez orada çalındı. Bugün “Prag” adıyla anılıyor. Üç gün sonra *Figaro*’yu kendisi yönetti.
+      de: Am 19. Januar gab er ein eigenes Konzert, in dem seine neue D-Dur-Sinfonie zum ersten Mal erklang; heute heißt sie „Prager“. Drei Tage später dirigierte er den *Figaro* selbst.
+    status: D
+  - kind: text
+    text:
+      en: The success brought him a commission from Bondini for a new opera for Prague. Mozart came back that autumn, and *Don Giovanni* had its first performance there on 29 October 1787.
+      tr: Bu başarı, Bondini’den Prag için yeni bir opera siparişi getirdi. Mozart o sonbahar geri döndü; *Don Giovanni* ilk kez 29 Ekim 1787’de orada sahnelendi.
+      de: Der Erfolg brachte ihm von Bondini den Auftrag für eine neue Oper für Prag. Im Herbst kam Mozart zurück, und am 29. Oktober 1787 wurde dort *Don Giovanni* uraufgeführt.
+    status: D
+  - kind: listen
+    piece: mozart-symphony-38
+    text:
+      en: Hear the symphony that Prague heard first.
+      tr: Prag’ın ilk dinlediği senfoniyi dinleyin.
+      de: Hören Sie die Sinfonie, die Prag als Erstes hörte.
+  - kind: sources
+    items:
+    - Mozart to Gottfried von Jacquin, Prague, 15 January 1787 (Digital Mozart Edition, BD 1022)
+    - Mozart’s own catalogue of his works (entry of 6 December 1786)
+- id: mozart-g
+  letter: G
+  free: false
+  year: 1791
+  title:
+    en: The Requiem, and the grave
+    tr: Requiem ve mezar
+    de: Das Requiem und das Grab
+  place:
+    en: Vienna · 5 December 1791
+    tr: Viyana · 5 Aralık 1791
+    de: Wien · 5. Dezember 1791
+  hook_image: mozart-G
+  cards:
+  - kind: hook
+    text:
+      en: Mozart dies, aged 35, shortly before one in the morning. The *Requiem* he has been paid to write is unfinished.
+      tr: Mozart gece saat bire doğru, 35 yaşında ölüyor. Yazması için para aldığı *Requiem* yarım kalmış.
+      de: Mozart stirbt kurz vor ein Uhr nachts, 35 Jahre alt. Das *Requiem*, für das er bezahlt worden ist, bleibt unvollendet.
+    status: D
+  - kind: text
+    text:
+      en: That summer a Requiem had been commissioned from him through an intermediary, with half the fee in advance. The client was Count Franz von Walsegg, whose young wife had died in February, aged 20.
+      tr: O yaz bir aracı aracılığıyla ondan bir *Requiem* istenmiş, ücretin yarısı peşin ödenmişti. Eseri isteyen, genç karısını şubatta, 20 yaşında kaybetmiş olan Kont Franz von Walsegg’di.
+      de: Im Sommer war über einen Mittelsmann ein Requiem bei ihm bestellt worden, die Hälfte des Honorars im Voraus bezahlt. Auftraggeber war Graf Franz von Walsegg, dessen junge Frau im Februar mit 20 Jahren gestorben war.
+    status: D
+  - kind: text
+    text:
+      en: 'Walsegg liked to pass off works he commissioned as his own. Mozart had other music to finish first: *The Magic Flute*, *La clemenza di Tito*, the Clarinet Concerto. He worked on the *Requiem* mainly from October.'
+      tr: 'Walsegg, ısmarladığı eserleri kendi eseriymiş gibi göstermeyi severdi. Mozart’ın önce bitirmesi gereken başka işleri vardı: *Sihirli Flüt*, *Titus’un Merhameti* ve Klarnet Konçertosu. *Requiem* üzerinde asıl ekimden itibaren çalıştı.'
+      de: 'Walsegg gab bestellte Werke gern als eigene aus. Mozart musste zuerst anderes fertigstellen: *Die Zauberflöte*, *La clemenza di Tito*, das Klarinettenkonzert. Am *Requiem* arbeitete er vor allem ab Oktober.'
+    status: D
+  - kind: text
+    text:
+      en: On 20 November he took to his bed. When he died, only the opening movement was complete. For much of the rest he had left the voice parts and the bass; the Lacrimosa breaks off after eight bars.
+      tr: 20 Kasım’da yatağa düştü. Öldüğünde yalnızca ilk bölüm tamamdı. Geri kalanın büyük kısmı için ses partilerini ve basso partisini bırakmıştı; “Lacrimosa” sekizinci ölçüde kesiliyor.
+      de: Am 20. November wurde er bettlägerig. Als er starb, war nur der erste Satz vollständig. Für vieles Weitere hatte er die Singstimmen und den Bass hinterlassen; das „Lacrimosa“ bricht nach acht Takten ab.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Mozart_K626_Arbeitspartitur_last_page.jpg
+      credit: Last page of Mozart’s working score of the Requiem (end of the Offertorium, words “fac eas, Domine, de morte transire ad vitam”), Österreichische Nationalbibliothek
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: His widow, Constanze, needed the rest of the fee. She had the work completed in secret, in the end by his pupil Franz Xaver Süssmayr, and delivered to the count as Mozart’s.
+      tr: Dul eşi Constanze’nin ücretin kalanına ihtiyacı vardı. Eseri gizlice tamamlattı; sonunda bu işi Mozart’ın öğrencisi Franz Xaver Süssmayr üstlendi. *Requiem* konta Mozart’ın eseri olarak teslim edildi.
+      de: Seine Witwe Constanze brauchte den Rest des Honorars. Sie ließ das Werk heimlich vollenden, am Ende von seinem Schüler Franz Xaver Süßmayr, und dem Grafen als Werk Mozarts übergeben.
+    status: D
+  - kind: text
+    text:
+      en: 'A popular picture followed: a pauper’s grave, a storm, no one at the graveside. In fact he was buried on 7 December at St Marx, outside the city, in an ordinary grave, as the Viennese custom of the time required.'
+      tr: 'Ardından yaygın bir tablo doğdu: yoksul mezarı, fırtına, mezar başında kimse yok. Gerçekte 7 Aralık’ta şehrin dışındaki St. Marx Mezarlığı’na, dönemin Viyana âdetlerine uygun sıradan bir mezara gömüldü.'
+      de: 'Daraus wurde ein verbreitetes Bild: ein Armengrab, ein Unwetter, niemand am Grab. Tatsächlich wurde er am 7. Dezember auf dem Friedhof St. Marx vor der Stadt in einem gewöhnlichen Grab bestattet, wie es der Wiener Brauch der Zeit verlangte.'
+    status: L
+  - kind: text
+    text:
+      en: The storm comes from a recollection printed in 1856; a Viennese diarist noted mild weather and mist. Later searches, his widow’s among them, failed to find the grave. Its exact place is unknown.
+      tr: Fırtına, 1856’da basılmış bir anı yazısından geliyor; Viyana’da günlük tutan biri o gün havanın ılık ve sisli olduğunu not etmişti. Sonraki aramalar, dul eşininki de dahil, mezarı bulamadı. Tam yeri bilinmiyor.
+      de: Das Unwetter stammt aus einer 1856 gedruckten Erinnerung; ein Wiener Tagebuchschreiber notierte mildes Wetter und Nebel. Spätere Suchen, auch die seiner Witwe, fanden das Grab nicht. Wo es genau lag, weiß man nicht.
+    status: D
+  - kind: listen
+    piece: mozart-requiem
+    text:
+      en: Hear the *Requiem* in Süssmayr’s completion, with Mozart’s own sketch for an Amen after the Lacrimosa.
+      tr: "*Requiem*’i Süssmayr’in tamamladığı hâliyle, “Lacrimosa”dan sonra Mozart’ın kendi “Amen” taslağıyla dinleyin."
+      de: Hören Sie das *Requiem* in Süßmayrs Vollendung, mit Mozarts eigener Skizze zu einem Amen nach dem „Lacrimosa“.
+    status: D
+  - kind: sources
+    items:
+    - Constanze Mozart’s and Süssmayr’s accounts of the completion
+    - parish records of St Stephen’s Cathedral, Vienna, December 1791
+    - Count Karl von Zinzendorf’s diary
+    - Joseph Deiner, *Morgen-Post*, Vienna, 1856

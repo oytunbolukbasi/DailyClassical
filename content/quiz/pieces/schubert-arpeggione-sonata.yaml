@@ -1,0 +1,96 @@
+piece: schubert-arpeggione-sonata
+questions:
+  - id: schubert-arpeggione-sonata-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Schubert’s “Arpeggione” Sonata was written for a new instrument that soon disappeared. What was the arpeggione?"
+      tr: "Schubert’in “Arpeggione” Sonatı, kısa sürede kaybolan yeni bir çalgı için yazıldı. Arpeggione neydi?"
+      de: "Schuberts „Arpeggione“-Sonate entstand für ein neues Instrument, das bald wieder verschwand. Was war der Arpeggione?"
+    options:
+      - { en: A bowed guitar, tr: Yayla çalınan bir gitar, de: Eine Gitarre mit Bogen }
+      - { en: A small pedal harp, tr: Küçük bir pedallı arp, de: Eine kleine Pedalharfe }
+      - { en: A glass harmonica, tr: Bir cam armonika, de: Eine Glasharmonika }
+      - { en: A keyed trumpet, tr: Klapalı bir trompet, de: Eine Klappentrompete }
+    answer: 0
+    fact:
+      en: "It had six strings and frets, was tuned like a guitar and held between the knees like a cello; the Viennese maker Johann Georg Staufer built it."
+      tr: "Altı teli ve perdeleri vardı, gitar gibi akort ediliyor, viyolonsel gibi dizlerin arasında tutuluyordu; Viyanalı usta Johann Georg Staufer yapmıştı."
+      de: "Er hatte sechs Saiten und Bünde, war wie eine Gitarre gestimmt und wurde wie ein Cello zwischen den Knien gehalten; gebaut hat ihn der Wiener Johann Georg Staufer."
+    links: [schubert-arpeggione-sonata]
+    source: "app: content/en/pieces/schubert-arpeggione-sonata.md (The big picture); content/research/schubert-arpeggione-sonata.md"
+  - id: schubert-arpeggione-sonata-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The arpeggione never caught on. On which instruments is Schubert’s sonata usually played today?"
+      tr: "Arpeggione hiç tutmadı. Schubert’in sonatı bugün genellikle hangi çalgılarla çalınıyor?"
+      de: "Der Arpeggione setzte sich nie durch. Auf welchen Instrumenten wird Schuberts Sonate heute meist gespielt?"
+    options:
+      - { en: Cello or viola, tr: Viyolonsel ya da viyola, de: Cello oder Bratsche }
+      - { en: Guitar or lute, tr: Gitar ya da lavta, de: Gitarre oder Laute }
+      - { en: Flute or oboe, tr: Flüt ya da obua, de: Flöte oder Oboe }
+      - { en: Clarinet or bassoon, tr: Klarnet ya da fagot, de: Klarinette oder Fagott }
+    answer: 0
+    fact:
+      en: "Both have four strings instead of six, tuned further apart, so players move some passages up or down an octave."
+      tr: "İkisinin de altı yerine dört teli var ve teller daha geniş aralıklarla akort ediliyor; bu yüzden çalıcılar bazı pasajları bir oktav kaydırıyor."
+      de: "Beide haben vier statt sechs Saiten in weiteren Abständen, deshalb verlegen die Spieler manche Passagen eine Oktave nach oben oder unten."
+    links: [schubert-arpeggione-sonata]
+    source: "app: content/en/pieces/schubert-arpeggione-sonata.md (The big picture)"
+  - id: schubert-arpeggione-sonata-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Schubert wrote the “Arpeggione” Sonata for a virtuoso on the instrument, Vincenz Schuster."
+      tr: "Efsane mi, gerçek mi? Schubert “Arpeggione” Sonatı’nı bu çalgının virtüözü Vincenz Schuster için yazdı."
+      de: "Mythos oder Wahrheit? Schubert schrieb die „Arpeggione“-Sonate für Vincenz Schuster, einen Virtuosen auf diesem Instrument."
+    answer: fact
+    verdict:
+      en: "Fact. Schuster was a virtuoso on the new instrument, and Schubert wrote the sonata for him."
+      tr: "Gerçek. Schuster bu yeni çalgının virtüözüydü ve Schubert sonatı onun için yazdı."
+      de: "Wahrheit. Schuster war ein Virtuose auf dem neuen Instrument, und Schubert schrieb die Sonate für ihn."
+    fact:
+      en: "Schubert’s sonata is almost the only reason anyone still remembers the arpeggione."
+      tr: "Arpeggione bugün hatırlanıyorsa, bunun neredeyse tek sebebi Schubert’in sonatı."
+      de: "Schuberts Sonate ist fast der einzige Grund, warum man sich an den Arpeggione überhaupt noch erinnert."
+    links: [schubert-arpeggione-sonata]
+    source: "app: content/en/pieces/schubert-arpeggione-sonata.md (The big picture); content/research/schubert-arpeggione-sonata.md (Henle preface)"
+  - id: schubert-arpeggione-sonata-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Schubert wrote the sonata in 1824. When was it first published?"
+      tr: "Schubert sonatı 1824’te yazdı. Eser ilk kez ne zaman basıldı?"
+      de: "Schubert schrieb die Sonate 1824. Wann erschien sie zum ersten Mal im Druck?"
+    options:
+      - { en: "1825", tr: "1825", de: "1825" }
+      - { en: "1828", tr: "1828", de: "1828" }
+      - { en: "1871", tr: "1871", de: "1871" }
+      - { en: "1897", tr: "1897", de: "1897" }
+    answer: 2
+    fact:
+      en: "By the time it appeared, more than forty years after Schubert’s death, the arpeggione had long fallen out of use."
+      tr: "Eser, Schubert’in ölümünden kırk yılı aşkın süre sonra yayımlandığında arpeggione çoktan unutulmuştu."
+      de: "Als sie mehr als vierzig Jahre nach Schuberts Tod erschien, war der Arpeggione längst außer Gebrauch."
+    links: [schubert-arpeggione-sonata]
+    source: "app: content/en/pieces/schubert-arpeggione-sonata.md (The big picture); content/research/schubert-arpeggione-sonata.md"
+  - id: schubert-arpeggione-sonata-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Just before writing the sonata, Schubert spent the summer of 1824 at Zseliz as music teacher to which noble family?"
+      tr: "Schubert sonatı yazmadan hemen önce, 1824 yazını Zseliz’de hangi soylu ailenin müzik öğretmeni olarak geçirdi?"
+      de: "Kurz vor der Sonate verbrachte Schubert den Sommer 1824 in Zseliz als Musiklehrer welcher Adelsfamilie?"
+    options:
+      - { en: The Esterházy family, tr: Esterházy ailesi, de: Familie Esterházy }
+      - { en: The Lichnowsky family, tr: Lichnowsky ailesi, de: Familie Lichnowsky }
+      - { en: The Razumovsky family, tr: Razumovski ailesi, de: Familie Rasumowsky }
+      - { en: The Lobkowitz family, tr: Lobkowitz ailesi, de: Familie Lobkowitz }
+    answer: 0
+    fact:
+      en: "Zseliz was then in Hungary; today it is Želiezovce in Slovakia."
+      tr: "Zseliz o zamanlar Macaristan’daydı; bugün Slovakya’daki Želiezovce."
+      de: "Zseliz lag damals in Ungarn; heute ist es Želiezovce in der Slowakei."
+    links: [schubert-arpeggione-sonata]
+    source: "app: content/en/pieces/schubert-arpeggione-sonata.md (The big picture); content/research/schubert-arpeggione-sonata.md"

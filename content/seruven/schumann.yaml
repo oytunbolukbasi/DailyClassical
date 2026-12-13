@@ -1,0 +1,406 @@
+# Generated from content/drafts/seruven/schumann.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: schumann
+moments:
+- id: schumann-a
+  letter: A
+  free: true
+  year: 1830
+  title:
+    en: The law student and the violinist
+    tr: Hukuk öğrencisi ve kemancı
+    de: Der Jurastudent und der Geiger
+  place:
+    en: Frankfurt · April 1830
+    tr: Frankfurt · Nisan 1830
+    de: Frankfurt · April 1830
+  hook_image: schumann-A
+  cards:
+  - kind: hook
+    text:
+      en: A nineteen-year-old law student from Heidelberg goes to hear Paganini. Three months later he asks his mother to let him give up law.
+      tr: Heidelberg’de hukuk okuyan on dokuz yaşında bir genç, Paganini’yi dinlemeye gidiyor. Üç ay sonra annesinden hukuku bırakmak için izin isteyecek.
+      de: Ein neunzehnjähriger Jurastudent aus Heidelberg fährt zu einem Konzert Paganinis. Drei Monate später bittet er seine Mutter, die Jurisprudenz aufgeben zu dürfen.
+    status: D
+  - kind: text
+    text:
+      en: Robert Schumann was the son of a bookseller in Zwickau. After his father’s death, his mother persuaded him to study law. In Leipzig and then Heidelberg he rarely went to lectures. Hearing Paganini spurred him to practise the piano harder than ever.
+      tr: Robert Schumann, Zwickau’lu bir kitapçının oğluydu. Babası ölünce annesi onu hukuk okumaya ikna etti. Önce Leipzig’de, sonra Heidelberg’de derslere pek gitmedi. Paganini’yi dinlemek onu piyanoya her zamankinden sıkı çalışmaya kışkırttı.
+      de: Robert Schumann war der Sohn eines Buchhändlers in Zwickau. Nach dem Tod des Vaters überredete ihn die Mutter zum Jurastudium. In Leipzig und dann in Heidelberg besuchte er die Vorlesungen selten. Paganini spornte ihn an, fleißiger denn je Klavier zu üben.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Kersting_-_Der_Geiger_Nicolo_Paganini.jpg
+      credit: Georg Friedrich Kersting, The Violinist Niccolò Paganini, 1829
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: On 30 July 1830 he asked his mother to let him give up law for music. She turned to Friedrich Wieck, his piano teacher in Leipzig. Wieck promised that with hard work Robert could be one of the leading pianists within three years.
+      tr: 30 Temmuz 1830’da annesinden, hukuku bırakıp müziğe yönelmesine izin vermesini istedi. Annesi, oğlunun Leipzig’deki piyano hocası Friedrich Wieck’e danıştı. Wieck, çok çalışırsa Robert’in üç yıl içinde önde gelen piyanistlerden biri olabileceğine söz verdi.
+      de: Am 30. Juli 1830 bat er die Mutter, die Jurisprudenz für die Musik aufgeben zu dürfen. Sie wandte sich an Friedrich Wieck, seinen Klavierlehrer in Leipzig. Wieck versprach, mit harter Arbeit könne Robert in drei Jahren zu den führenden Pianisten gehören.
+    status: D
+  - kind: text
+    text:
+      en: In October he moved into the Wieck house in Leipzig. Wieck’s daughter Clara, eleven years old, was already a celebrated child pianist. Then Schumann’s right hand began to fail. One finger grew numb, then stiff, however hard he practised.
+      tr: Ekimde Leipzig’de Wieck’lerin evine taşındı. Wieck’in on bir yaşındaki kızı Clara şimdiden ünlü bir çocuk piyanistti. Sonra Schumann’ın sağ eli onu yarı yolda bırakmaya başladı. Ne kadar çalışırsa çalışsın, bir parmağı önce uyuştu, sonra kaskatı kesildi.
+      de: Im Oktober zog er in Wiecks Haus in Leipzig. Wiecks elfjährige Tochter Clara war schon ein gefeiertes Wunderkind am Klavier. Dann begann Schumanns rechte Hand zu versagen. Ein Finger wurde taub, dann steif, so sehr er auch übte.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Friedrich_Wieck_age_45.jpg
+      credit: Friedrich Wieck at about 45 (c. 1830), painting by an unknown artist, Robert-Schumann-Haus Zwickau
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: In his diary he describes a home-made contraption meant to strengthen the weak finger. Wieck later blamed such devices. Treatments with electricity and baths failed. In August 1832 Schumann wrote to his mother that there was no point in going on.
+      tr: Günlüğünde, güçsüz parmağı kuvvetlendirmek için kendi yaptığı bir düzenekten söz ediyor. Wieck sonradan suçu bu tür aletlere yükledi. Elektrikle ve banyolarla yapılan tedaviler sonuç vermedi. Ağustos 1832’de Schumann annesine, piyano çalışmayı sürdürmenin artık anlamı olmadığını yazdı.
+      de: In seinem Tagebuch beschreibt er eine selbst gebaute Vorrichtung, die den schwachen Finger kräftigen sollte. Wieck machte später solche Geräte verantwortlich. Behandlungen mit Elektrizität und Bädern blieben erfolglos. Im August 1832 schrieb Schumann der Mutter, das Klavierstudium fortzusetzen habe keinen Sinn mehr.
+    status: D
+  - kind: text
+    text:
+      en: The cause is still uncertain. A claim that he was treated with mercury for syphilis has no firm evidence. Many doctors now think of focal dystonia, a loss of control that strikes musicians. Schumann turned to composing and to writing about music.
+      tr: Nedeni bugün de belirsiz. Frengi için cıvayla tedavi edildiği iddiası sağlam bir kanıta dayanmıyor. Bugün pek çok hekim, müzisyenlerde görülen ve kas denetimini bozan fokal distoniyi düşünüyor. Schumann besteciliğe ve müzik üzerine yazmaya yöneldi.
+      de: Die Ursache ist bis heute ungeklärt. Für die Behauptung, er sei mit Quecksilber gegen Syphilis behandelt worden, gibt es keinen sicheren Beleg. Viele Fachleute denken heute an eine fokale Dystonie, einen Kontrollverlust, der Musiker trifft. Schumann wandte sich dem Komponieren zu und dem Schreiben über Musik.
+    status: D
+  - kind: quote
+    text:
+      en: "“My whole life has been a twenty-year struggle between poetry and prose, or call it music and law.”"
+      tr: "“Bütün hayatım, şiirle düzyazı arasında, ya da istersen müzikle hukuk de, yirmi yıllık bir savaş oldu.”"
+      de: "„Mein ganzes Leben war ein zwanzigjähriger Kampf zwischen Poesie und Prosa, oder nenn’s Musik und Jus.“"
+    original: "„Mein ganzes Leben war ein zwanzigjähriger Kampf zwischen Poesie und Prosa, oder nenn’s Musik und Jus.“"
+    attribution:
+      en: Robert Schumann to his mother, 30 July 1830
+      tr: Robert Schumann’dan annesine, 30 Temmuz 1830
+      de: Robert Schumann an seine Mutter, 30. Juli 1830
+    status: D
+  - kind: listen
+    piece: schumann-piano-quintet
+    text:
+      en: 'He never became the virtuoso. Twelve years later he wrote a piano part for one who did: Clara, by then his wife.'
+      tr: 'Hiçbir zaman virtüöz olamadı. On iki yıl sonra, virtüöz olmuş birine bir piyano partisi yazdı: Artık eşi olan Clara’ya.'
+      de: 'Ein Virtuose wurde er nie. Zwölf Jahre später schrieb er einen Klavierpart für eine, die es geworden war: Clara, inzwischen seine Frau.'
+    status: D
+  - kind: sources
+    items:
+    - Robert Schumann’s letters and diaries, as quoted in biographies
+    - Hektoen International, “Robert Schumann’s hand injury” (2020)
+    - E. Altenmüller on musician’s dystonia
+- id: schumann-b
+  letter: B
+  free: false
+  year: 1831
+  title:
+    en: "“Hats off, gentlemen”"
+    tr: "“Şapkalar çıkarılsın beyler”"
+    de: "„Hut ab, ihr Herren“"
+  place:
+    en: Leipzig · December 1831
+    tr: Leipzig · Aralık 1831
+    de: Leipzig · Dezember 1831
+  hook_image: schumann-B
+  cards:
+  - kind: hook
+    text:
+      en: A young unknown publishes a review of a piece by an unknown Pole. It begins with an imaginary friend walking in.
+      tr: Adı sanı duyulmamış bir genç, adı sanı duyulmamış bir Polonyalının eseri üzerine bir eleştiri yayımlıyor. Yazı, hayalî bir arkadaşın içeri girmesiyle başlıyor.
+      de: Ein junger Unbekannter veröffentlicht eine Kritik über das Werk eines unbekannten Polen. Sie beginnt damit, dass ein erfundener Freund ins Zimmer tritt.
+    status: D
+  - kind: text
+    text:
+      en: Schumann was twenty-one. So was Frédéric Chopin, a Polish pianist whose Variations on “Là ci darem la mano”, a duet from Mozart’s *Don Giovanni*, had recently appeared in print. Schumann had been practising them that summer.
+      tr: Schumann yirmi bir yaşındaydı. Polonyalı piyanist Frédéric Chopin de öyle. Chopin’in, Mozart’ın *Don Giovanni*’sindeki “Là ci darem la mano” düetinin üzerine yazdığı varyasyonlar kısa süre önce basılmıştı. Schumann o yaz bu varyasyonlar üzerinde çalışmıştı.
+      de: Schumann war einundzwanzig, ebenso Frédéric Chopin, ein polnischer Pianist, dessen Variationen über „Là ci darem la mano“, ein Duett aus Mozarts *Don Giovanni*, kurz zuvor im Druck erschienen waren. Schumann hatte sie in jenem Sommer geübt.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Fryderyk_Chopin.jpg
+      credit: Ambroży Mieroszewski, Frédéric Chopin, 1829
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: His review, printed in Leipzig’s *Allgemeine musikalische Zeitung*, is a little scene. The narrator, Julius, tells how his friend Eusebius came quietly through the door one evening, laid the music on the piano and announced it.
+      tr: Leipzig’deki *Allgemeine musikalische Zeitung*’da çıkan eleştirisi küçük bir sahne gibi. Anlatıcı Julius, arkadaşı Eusebius’un bir akşam kapıdan sessizce girip notaları piyanonun üzerine koyduğunu ve eseri nasıl tanıttığını anlatıyor.
+      de: Seine Kritik in der Leipziger *Allgemeinen musikalischen Zeitung* ist eine kleine Szene. Der Erzähler Julius berichtet, wie sein Freund Eusebius neulich leise zur Tür hereinkam, die Noten aufs Klavier legte und das Werk ankündigte.
+    status: D
+  - kind: text
+    text:
+      en: Eusebius and the fiery Florestan were Schumann’s inventions, the dreamy and the impetuous sides of himself. In the review the friends also visit a third, older figure, Master Raro. For years these characters would sign his writing.
+      tr: 'Eusebius ve ateşli Florestan, Schumann’ın icadıydı: Kendisinin hayalci ve atılgan iki yanı. Eleştiride arkadaşlar üçüncü, daha yaşlı bir figürü, Usta Raro’yu da ziyaret ediyor. Bu karakterler yıllarca onun yazılarının altına imza atacaktı.'
+      de: Eusebius und der feurige Florestan waren Schumanns Erfindungen, die träumerische und die ungestüme Seite seiner selbst. In der Kritik besuchen die Freunde auch eine dritte, ältere Gestalt, Meister Raro. Jahrelang sollten diese Figuren seine Texte unterzeichnen.
+    status: D
+  - kind: text
+    text:
+      en: On 3 April 1834 Schumann and three friends, Wieck among them, launched a journal of their own in Leipzig. Soon almost all the work fell to him. For ten years he wrote much of it himself, as Florestan, Eusebius and others.
+      tr: 3 Nisan 1834’te Schumann, aralarında Wieck’in de bulunduğu üç arkadaşıyla Leipzig’de kendi dergilerini çıkardı. Kısa süre sonra işin neredeyse tamamı ona kaldı. On yıl boyunca derginin büyük kısmını Florestan, Eusebius ve başka adlarla kendisi yazdı.
+      de: Am 3. April 1834 gründete Schumann mit drei Freunden, darunter Wieck, in Leipzig eine eigene Zeitschrift. Bald lag fast die ganze Arbeit bei ihm. Zehn Jahre lang schrieb er einen großen Teil selbst, als Florestan, Eusebius und unter anderen Namen.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Neue_Leipziger_Zeitschrift_fuer_Musik.jpg
+      credit: First issue, 3 April 1834
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: The *Neue Zeitschrift für Musik*, as it was called from 1835, fought for new music against what Schumann called the Philistines. It championed Chopin and Schubert, and long after he left it, it printed his salute to the young Brahms.
+      tr: 1835’ten itibaren *Neue Zeitschrift für Musik* adını alan dergi, Schumann’ın “darkafalılar” dediği kesime karşı yeni müziği savundu. Chopin’i ve Schubert’i destekledi; Schumann dergiden ayrıldıktan çok sonra da onun genç Brahms’ı selamlayan yazısını yayımladı.
+      de: Die *Neue Zeitschrift für Musik*, wie sie ab 1835 hieß, kämpfte für neue Musik gegen die, die Schumann Philister nannte. Sie trat für Chopin und Schubert ein, und lange nach seinem Abschied druckte sie seinen Gruß an den jungen Brahms.
+    status: D
+  - kind: quote
+    text:
+      en: "“Hats off, gentlemen, a genius!”"
+      tr: "“Şapkalar çıkarılsın beyler, bir dâhi!”"
+      de: "„Hut ab, ihr Herren, ein Genie“"
+    original: "„Hut ab, ihr Herren, ein Genie“"
+    attribution:
+      en: Eusebius, in Robert Schumann’s review of Chopin’s Op. 2, 1831
+      tr: Eusebius, Robert Schumann’ın Chopin’in 2. Opus’u üzerine eleştirisinde, 1831
+      de: Eusebius, in Robert Schumanns Kritik über Chopins op. 2, 1831
+    status: D
+  - kind: listen
+    piece: schumann-piano-concerto
+    text:
+      en: 'Both of his voices are in his Piano Concerto: Florestan in the fierce opening chords, Eusebius in the gentle oboe tune that answers them.'
+      tr: 'Piyano Konçertosu’nda iki sesi de var: Florestan sert açılış akorlarında, Eusebius da onlara karşılık veren yumuşak obua ezgisinde.'
+      de: 'In seinem Klavierkonzert sind beide Stimmen zu hören: Florestan in den heftigen Akkorden des Beginns, Eusebius in der sanften Oboenmelodie, die ihnen antwortet.'
+    status: D
+  - kind: sources
+    items:
+    - Robert Schumann, “Ein Werk II” (1831), in *Gesammelte Schriften über Musik und Musiker* (1854)
+    - "*Neue Zeitschrift für Musik*, 1834–1844"
+- id: schumann-c
+  letter: C
+  free: false
+  year: 1837
+  title:
+    en: Clara, against her father
+    tr: Babasına rağmen Clara
+    de: Clara, gegen den Willen ihres Vaters
+  place:
+    en: Leipzig · 13 September 1837
+    tr: Leipzig · 13 Eylül 1837
+    de: Leipzig · 13. September 1837
+  hook_image: schumann-C
+  cards:
+  - kind: hook
+    text:
+      en: On Clara Wieck’s eighteenth birthday, Robert Schumann writes to her father to ask for her hand. The answer is no.
+      tr: Clara Wieck’in on sekizinci doğum gününde Robert Schumann, babasına mektup yazıp kızını istiyor. Cevap hayır.
+      de: An Clara Wiecks achtzehntem Geburtstag schreibt Robert Schumann ihrem Vater und hält um ihre Hand an. Die Antwort ist nein.
+    status: D
+  - kind: text
+    text:
+      en: They had known each other since 1828, when Clara was eight and already performing. Robert lodged in the Wieck house from 1830. In November 1835 they kissed for the first time. She was sixteen; he was twenty-five.
+      tr: 1828’den beri tanışıyorlardı; Clara o zaman sekiz yaşındaydı ve şimdiden konser veriyordu. Robert 1830’dan itibaren Wieck’lerin evinde kaldı. Kasım 1835’te ilk kez öpüştüler. Clara on altı, Robert yirmi beş yaşındaydı.
+      de: Die beiden kannten sich seit 1828, als Clara acht Jahre alt war und schon auftrat. Ab 1830 wohnte Robert im Haus der Wiecks. Im November 1835 küssten sie sich zum ersten Mal. Sie war sechzehn, er fünfundzwanzig.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Julius_Giere_-_Clara_Wieck_im_Alter_von_15_Jahren_(Lithographie_1835).jpg
+      credit: Julius Giere, Clara Wieck at 15, lithograph, 1835
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Wieck wanted a great career for his daughter, not marriage to a struggling composer. He sent her on long concert tours, kept her under watch and banned their letters. In June 1837 he took her to friends near Dresden to keep them apart.
+      tr: Wieck kızı için büyük bir kariyer istiyordu, geçinmekte zorlanan bir besteciyle evlilik değil. Onu uzun konser turnelerine gönderdi, sıkı denetim altında tuttu ve mektuplaşmalarını yasakladı. Haziran 1837’de onları ayırmak için kızını Dresden yakınlarındaki dostlarının yanına götürdü.
+      de: Wieck wollte für seine Tochter eine große Laufbahn, keine Ehe mit einem Komponisten ohne sichere Einkünfte. Er schickte sie auf lange Konzertreisen, ließ sie überwachen und verbot den Briefwechsel. Im Juni 1837 brachte er sie zu Freunden bei Dresden, um die beiden zu trennen.
+    status: D
+  - kind: text
+    text:
+      en: In July 1839 the couple went to court to marry without his consent. Wieck fought back with a long list of charges; among other things he called Schumann a drunkard. Schumann answered with certificates of good conduct from the Leipzig authorities.
+      tr: Temmuz 1839’da çift, babanın rızası olmadan evlenebilmek için mahkemeye başvurdu. Wieck uzun bir suçlama listesiyle karşılık verdi; başka şeylerin yanında Schumann’ı ayyaşlıkla suçladı. Schumann, Leipzig makamlarından aldığı iyi hal belgeleriyle yanıt verdi.
+      de: Im Juli 1839 zogen die beiden vor Gericht, um ohne seine Einwilligung heiraten zu können. Wieck wehrte sich mit einer langen Liste von Vorwürfen; unter anderem nannte er Schumann einen Trinker. Schumann antwortete mit Leumundszeugnissen der Leipziger Behörden.
+    status: P
+  - kind: text
+    text:
+      en: In February 1840 the University of Jena awarded Schumann a doctorate, which strengthened his case. On 1 August the court gave its consent. They married on 12 September 1840 near Leipzig, the day before Clara turned twenty-one.
+      tr: Şubat 1840’ta Jena Üniversitesi Schumann’a doktora unvanı verdi; bu, davadaki konumunu güçlendirdi. 1 Ağustos’ta mahkeme evliliğe izin verdi. 12 Eylül 1840’ta, Clara’nın yirmi bir yaşına girmesinden bir gün önce, Leipzig yakınlarında evlendiler.
+      de: Im Februar 1840 verlieh die Universität Jena Schumann die Doktorwürde, was seine Stellung vor Gericht stärkte. Am 1. August erteilte das Gericht die Heiratserlaubnis. Am 12. September 1840 heirateten sie bei Leipzig, einen Tag vor Claras einundzwanzigstem Geburtstag.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Andreas_Staub_-_Clara_Wieck_(Lithographie_1839).jpg
+      credit: Andreas Staub, Clara Wieck, lithograph, c. 1839 (CC BY-SA 4.0)
+      license_url: https://creativecommons.org/licenses/by-sa/4.0/
+  - kind: text
+    text:
+      en: 'That year Schumann, who had written almost only for the piano, poured out songs, well over a hundred. As a wedding present he gave Clara a set of twenty-six, *Myrthen*: myrtle was the plant of bridal wreaths.'
+      tr: 'O yıl, o güne dek neredeyse yalnızca piyano için yazmış olan Schumann’dan şarkılar fışkırdı; yüzü aşkın şarkı. Clara’ya düğün hediyesi olarak yirmi altı şarkılık bir derleme verdi: *Myrthen* (*Mersin Çiçekleri*). Mersin, gelin tacının bitkisiydi.'
+      de: 'In diesem Jahr schrieb Schumann, der bis dahin fast nur für Klavier komponiert hatte, Lied um Lied, weit über hundert. Als Hochzeitsgeschenk gab er Clara eine Sammlung von sechsundzwanzig, *Myrthen*: Die Myrte war die Pflanze des Brautkranzes.'
+    status: P
+  - kind: quote
+    text:
+      en: "“Last evening, blissful time together with Clara – perhaps the last.”"
+      tr: "“Dün akşam Clara’yla mutlu bir birliktelik – belki de sonuncusu.”"
+      de: "„Gestern Abend seliges Beisammensein mit Clara, vielleicht letztes.“"
+    original: "„Gestern Abend seliges Beisammensein mit Clara, vielleicht letztes.“"
+    attribution:
+      en: Robert Schumann, diary, 4 October 1837
+      tr: Robert Schumann, günlük, 4 Ekim 1837
+      de: Robert Schumann, Tagebuch, 4. Oktober 1837
+    status: D
+  - kind: listen
+    piece: schumann-symphony-1
+    text:
+      en: Clara longed for him to write for orchestra. In their first winter together he sketched a symphony in four days.
+      tr: Clara onun orkestra için yazmasını çok istiyordu. Evliliklerinin ilk kışında Schumann dört günde bir senfoninin taslağını çıkardı.
+      de: Clara wünschte sich sehr, dass er für Orchester schreibe. Im ersten gemeinsamen Winter skizzierte er in vier Tagen eine Sinfonie.
+    status: D
+  - kind: sources
+    items:
+    - Robert Schumann’s diaries
+    - Berthold Litzmann, *Clara Schumann. Ein Künstlerleben*, vol. 1
+    - documents of the Wieck lawsuit, as summarised in biographies
+- id: schumann-d
+  letter: D
+  free: false
+  year: 1838
+  title:
+    en: A steel pen on Beethoven’s grave
+    tr: Beethoven’ın mezarında çelik bir kalem
+    de: Eine Stahlfeder auf Beethovens Grab
+  place:
+    en: Vienna · 1838
+    tr: Viyana · 1838
+    de: Wien · 1838
+  hook_image: schumann-D
+  cards:
+  - kind: hook
+    text:
+      en: In the village cemetery at Währing, Robert Schumann finds a steel pen lying on Beethoven’s grave. He keeps it.
+      tr: Robert Schumann, Währing köy mezarlığında Beethoven’ın mezarının üzerinde bir çelik kalem ucu buluyor. Onu saklıyor.
+      de: Auf dem Währinger Ortsfriedhof findet Robert Schumann eine Stahlfeder auf Beethovens Grab. Er behält sie.
+    status: P
+  - kind: text
+    text:
+      en: Schumann had come to Vienna in October 1838, hoping to move his journal there and make a home for himself and Clara. Publishers and censors stood in the way. One day he visited the graves of Beethoven and Schubert at Währing.
+      tr: Schumann Ekim 1838’de Viyana’ya gelmişti; dergisini oraya taşımayı, kendisine ve Clara’ya bir yuva kurmayı umuyordu. Yayıncılar ve sansür önüne engel çıkardı. Bir gün Währing’de Beethoven’ın ve Schubert’in mezarlarını ziyaret etti.
+      de: Schumann war im Oktober 1838 nach Wien gekommen, in der Hoffnung, seine Zeitschrift dorthin zu verlegen und für sich und Clara ein Zuhause zu finden. Verleger und Zensur legten ihm Steine in den Weg. Eines Tages besuchte er in Währing die Gräber Beethovens und Schuberts.
+    status: D
+  - kind: text
+    text:
+      en: Someone had planted a wild rose on Beethoven’s grave, he noted; Schubert’s was unadorned. The visit reminded him that Schubert’s brother Ferdinand still lived in Vienna, a brother Franz had held in high regard. Schumann went to see him.
+      tr: Beethoven’ın mezarına birinin yabani bir gül diktiğini not etti; Schubert’inki ise süssüzdü. Ziyaret ona, Schubert’in çok değer verdiği ağabeyi Ferdinand’ın hâlâ Viyana’da yaşadığını hatırlattı. Schumann onu görmeye gitti.
+      de: Auf Beethovens Grab, notierte er, habe jemand einen wilden Rosenstrauch gepflanzt; Schuberts Ruhestätte war ungeschmückt. Der Besuch erinnerte ihn daran, dass Schuberts Bruder Ferdinand noch in Wien lebte, auf den Franz große Stücke gehalten hatte. Schumann suchte ihn auf.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Ferdinand_Schubert.jpg
+      credit: Josef Kriehuber, Ferdinand Schubert, lithograph, about 1850
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Ten years after Franz’s death, Ferdinand still kept a pile of his brother’s manuscripts. He let Schumann see these treasures. Among them was a great symphony in C major that had never been performed in full.
+      tr: Franz’ın ölümünün üzerinden on yıl geçmişti; Ferdinand kardeşinin el yazmalarından bir yığını hâlâ saklıyordu. Bu hazineleri Schumann’a gösterdi. Aralarında, o güne dek hiç eksiksiz seslendirilmemiş büyük bir Do majör senfoni vardı.
+      de: Zehn Jahre nach dem Tod von Franz bewahrte Ferdinand noch immer einen Stapel Handschriften seines Bruders auf. Er ließ Schumann diese Schätze sehen. Darunter war eine große Sinfonie in C-Dur, die noch nie vollständig aufgeführt worden war.
+    status: D
+  - kind: text
+    text:
+      en: Schumann arranged for the score to go to Leipzig, to Mendelssohn and the Gewandhaus Orchestra. Mendelssohn conducted the first performance on 21 March 1839. Schumann was still in Vienna and could not be there.
+      tr: Schumann partisyonun Leipzig’e, Mendelssohn’a ve Gewandhaus Orkestrası’na gönderilmesini sağladı. İlk seslendirmeyi 21 Mart 1839’da Mendelssohn yönetti. Schumann hâlâ Viyana’daydı; orada bulunamadı.
+      de: Schumann sorgte dafür, dass die Partitur nach Leipzig kam, zu Mendelssohn und dem Gewandhausorchester. Mendelssohn dirigierte die Uraufführung am 21. März 1839. Schumann war noch in Wien und konnte nicht dabei sein.
+    status: D
+  - kind: text
+    text:
+      en: In March 1840 he wrote about the symphony in his journal and praised its “heavenly length”, like a thick novel in four volumes. He wrote the essay, he said, with a pen he used only on festive occasions.
+      tr: Mart 1840’ta dergisinde bu senfoni üzerine yazdı ve onun “ilahi uzunluğunu”, dört ciltlik kalın bir romana benzeterek övdü. Yazıyı, dediğine göre, yalnızca özel günlerde kullandığı bir kalemle yazmıştı.
+      de: Im März 1840 schrieb er in seiner Zeitschrift über die Sinfonie und rühmte ihre „himmlische Länge“, wie ein dicker Roman in vier Bänden. Den Aufsatz, so schrieb er, verfasste er mit einer Feder, die er nur bei festlichen Gelegenheiten benutzte.
+    status: D
+  - kind: quote
+    text:
+      en: "“On Beethoven’s grave I found – a steel pen, which I have kept as a treasure.”"
+      tr: "“Beethoven’ın mezarında buldum – bir çelik kalem ucu; onu bir hazine gibi saklıyorum.”"
+      de: "„… ich fand auf Beethovens Grab – eine Stahlfeder, die ich mir teuer aufbewahrt.“"
+    original: "„ich fand auf Beethoven’s Grab — eine Stahlfeder, die ich mir theuer aufbewahrt.“"
+    attribution:
+      en: Robert Schumann, *Neue Zeitschrift für Musik*, 1840
+      tr: Robert Schumann, *Neue Zeitschrift für Musik*, 1840
+      de: Robert Schumann, *Neue Zeitschrift für Musik*, 1840
+    status: D
+  - kind: listen
+    piece: schubert-symphony-9
+    text:
+      en: In the slow movement a horn seems to call from far away. To Schumann it sounded as if it had come down from another sphere.
+      tr: Ağır bölümde bir korno sanki uzaklardan sesleniyor. Schumann’a göre bu ses başka bir âlemden inmiş gibiydi.
+      de: Im langsamen Satz ruft ein Horn wie aus der Ferne. Schumann schien es, als sei es aus einer anderen Sphäre herabgekommen.
+    status: D
+  - kind: sources
+    items:
+    - Robert Schumann, “Die C Dur-Symphonie von Franz Schubert”, *Neue Zeitschrift für Musik*, 10 March 1840
+    - Schumann’s Vienna letters and diaries, as summarised in biographies
+- id: schumann-e
+  letter: E
+  free: false
+  year: 1850
+  title:
+    en: Torches in Rotterdam
+    tr: Rotterdam’da meşaleler
+    de: Fackeln in Rotterdam
+  place:
+    en: Rotterdam · 1 December 1853
+    tr: Rotterdam · 1 Aralık 1853
+    de: Rotterdam · 1. Dezember 1853
+  hook_image: schumann-E
+  cards:
+  - kind: hook
+    text:
+      en: Late at night, in bitter cold, a hundred singers with torches gather outside Robert and Clara Schumann’s hotel to serenade them.
+      tr: Gece geç saatte, dondurucu soğukta, ellerinde meşalelerle yüz şarkıcı Robert ve Clara Schumann’ın kaldığı otelin önünde toplanıp onlara serenat yapıyor.
+      de: Spät in der Nacht, bei klirrender Kälte, versammeln sich hundert Sängerinnen und Sänger mit Fackeln vor dem Hotel von Robert und Clara Schumann, um ihnen ein Ständchen zu bringen.
+    status: D
+  - kind: text
+    text:
+      en: 'Three years earlier, in September 1850, Düsseldorf had welcomed its new music director with flowers, a serenade and a concert in his honour. It was the first and only public post of Schumann’s life: ten concerts a year with the city’s orchestra and choir.'
+      tr: 'Üç yıl önce, Eylül 1850’de Düsseldorf yeni müzik direktörünü çiçeklerle, bir serenatla ve onun onuruna verilen bir konserle karşılamıştı. Bu, Schumann’ın hayatındaki ilk ve tek resmî görevdi: Şehrin orkestrası ve korosuyla yılda on konser.'
+      de: 'Drei Jahre zuvor, im September 1850, hatte Düsseldorf seinen neuen Musikdirektor mit Blumen, einem Ständchen und einem Konzert zu seinen Ehren empfangen. Es war Schumanns erstes und einziges öffentliches Amt: zehn Konzerte im Jahr mit dem städtischen Orchester und dem Chor.'
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Schumann-photo1850.jpg
+      credit: Johann Anton Völlner, daguerreotype of Robert Schumann, Hamburg, March 1850
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: The harmony did not last. Schumann was a quiet, inward conductor, and the choir grew lax. In 1852 he fell ill, and a local musician, Julius Tausch, stood in. On his return three choir committee members asked him to resign; they were made to apologise.
+      tr: Uyum uzun sürmedi. Schumann sessiz, içine dönük bir şefti; koro gevşedi. 1852’de hastalandı ve yerine şehrin müzisyenlerinden Julius Tausch geçti. Schumann döndüğünde koro yönetiminden üç kişi istifa etmesini istedi; sonra özür dilemek zorunda kaldılar.
+      de: Die Eintracht hielt nicht. Schumann war ein stiller, nach innen gekehrter Dirigent, und die Disziplin im Chor ließ nach. 1852 erkrankte er, und der Düsseldorfer Musiker Julius Tausch sprang ein. Nach seiner Rückkehr forderten ihn drei Mitglieder des Chorvorstands zum Rücktritt auf; sie mussten sich entschuldigen.
+    status: D
+  - kind: text
+    text:
+      en: On 7 November 1853 two committee members called on Clara. In future, they said, Robert should conduct only his own works; Tausch would take the rest. Clara called it an infamous intrigue. Robert refused and told the committee he would conduct no more.
+      tr: 7 Kasım 1853’te yönetimden iki kişi Clara’yı ziyaret etti. Bundan böyle Robert’in yalnızca kendi eserlerini yönetmesini, gerisini Tausch’un üstleneceğini söylediler. Clara bunu alçakça bir entrika olarak niteledi. Robert kabul etmedi ve yönetime artık hiç yönetmeyeceğini bildirdi.
+      de: Am 7. November 1853 suchten zwei Mitglieder des Vorstands Clara auf. Künftig, sagten sie, solle Robert nur noch seine eigenen Werke dirigieren; alles Übrige übernehme Tausch. Clara nannte das eine niederträchtige Intrige. Robert lehnte ab und erklärte dem Vorstand, er werde nicht mehr dirigieren.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:03_Bonaventure_Laurens_Clara_Schumann_1853.jpg
+      credit: Jean-Joseph Bonaventure Laurens, Clara Schumann, 18 October 1853
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: On 24 November they left for Holland, and the tour became a triumph. In Utrecht the audience kept shouting “Doctor, doctor!” until Schumann came forward. In Rotterdam he conducted his Third Symphony, and Clara played his Piano Concerto. Then came the torches.
+      tr: 24 Kasım’da Hollanda’ya doğru yola çıktılar ve turne bir zafere dönüştü. Utrecht’te dinleyiciler, Schumann öne çıkana dek “Doktor, doktor!” diye bağırdı. Rotterdam’da Schumann 3. Senfoni’sini yönetti, Clara da onun Piyano Konçertosu’nu çaldı. Ardından meşaleler geldi.
+      de: Am 24. November reisten sie nach Holland, und die Tournee wurde ein Triumph. In Utrecht rief das Publikum so lange „Doktor, Doktor!“, bis Schumann hervortrat. In Rotterdam dirigierte er seine 3. Sinfonie, und Clara spielte sein Klavierkonzert. Dann kamen die Fackeln.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Rotterdam,_Boompjes,_RP-F-F11985.jpg
+      credit: Pieter Oosterhuis, the Boompjes, Rotterdam, stereo photograph, 1852–1865 (Rijksmuseum)
+      license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  - kind: text
+    text:
+      en: 'Only the court was cool. At a soirée at The Hague the guests talked through Clara’s playing, and their royal host asked Schumann: “Are you musical, too?” Yes, he said, and was asked which instrument he played. He only smiled.'
+      tr: Yalnızca saray soğuktu. Lahey’deki bir suarede davetliler Clara çalarken konuşmayı sürdürdü; ev sahibi prens de Schumann’a “Siz de müzisyen misiniz?” diye sordu. Schumann evet deyince bu kez hangi çalgıyı çaldığı soruldu. Schumann yalnızca gülümsedi.
+      de: Kühl blieb nur der Hof. Bei einer Soiree in Den Haag plauderten die Gäste während Claras Spiel, und der fürstliche Gastgeber fragte Schumann, ob er auch musikalisch sei. Als er bejahte, wollte man wissen, welches Instrument er spiele. Er lächelte nur.
+    status: P
+  - kind: text
+    text:
+      en: They came home at Christmas, planning a move to Vienna. How the Düsseldorf post really ended is still debated. Older biographies see a sick man pushed aside; a recent study argues that Schumann, still healthy that autumn, chose to resign and seek work elsewhere.
+      tr: Noel’de, Viyana’ya taşınmayı planlayarak eve döndüler. Düsseldorf’taki görevin gerçekte nasıl sona erdiği hâlâ tartışılıyor. Eski biyografiler kenara itilen hasta bir adam görür; yeni bir araştırma ise o sonbahar hâlâ sağlıklı olan Schumann’ın istifa edip başka yerde iş aramayı kendisinin seçtiğini savunuyor.
+      de: Zu Weihnachten kehrten sie heim, mit dem Plan, nach Wien zu ziehen. Wie das Düsseldorfer Amt wirklich endete, ist bis heute umstritten. Ältere Biographien sehen einen kranken Mann, der beiseitegeschoben wurde; eine neuere Studie meint, Schumann, in jenem Herbst noch gesund, habe sich selbst für den Rücktritt entschieden, um anderswo Arbeit zu suchen.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:03_Bonaventure_Laurens_Robert_Schumann.jpg
+      credit: Jean-Joseph Bonaventure Laurens, Robert Schumann, autumn 1853
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: listen
+    piece: schumann-symphony-3
+    text:
+      en: The symphony that Rotterdam and Utrecht cheered was the one he had written in his first happy weeks on the Rhine, in 1850.
+      tr: Rotterdam ve Utrecht’in alkışladığı senfoni, Ren kıyısındaki ilk mutlu haftalarında, 1850’de yazdığı senfoniydi.
+      de: Die Sinfonie, der Rotterdam und Utrecht zujubelten, hatte er 1850 in seinen ersten glücklichen Wochen am Rhein geschrieben.
+    status: D
+  - kind: sources
+    items:
+    - 'Berthold Litzmann, *Clara Schumann: An Artist’s Life*, vol. 2, trans. Grace E. Hadow (1913)'
+    - Schumann-Portal (Schumann-Netzwerk), “Robert Schumann in Düsseldorf”
+    - David Ferris, “Schumann and the Myth of Madness” (2021)

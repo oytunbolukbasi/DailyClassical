@@ -1,0 +1,100 @@
+piece: mozart-symphony-41
+questions:
+  - id: mozart-symphony-41-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The finale of the “Jupiter” Symphony ends with several short tunes played at the same time. How many?"
+      tr: "“Jüpiter” Senfonisi’nin finali, birkaç kısa ezginin aynı anda çalınmasıyla biter. Kaç ezgi?"
+      de: "Das Finale der „Jupiter“-Sinfonie endet damit, dass mehrere kurze Themen gleichzeitig erklingen. Wie viele?"
+    options:
+      - { en: Two, tr: İki, de: Zwei }
+      - { en: Three, tr: Üç, de: Drei }
+      - { en: Five, tr: Beş, de: Fünf }
+      - { en: Twelve, tr: On iki, de: Zwölf }
+    answer: 2
+    fact:
+      en: "The first of them, four long notes (C, D, F, E), is previewed in the trio of the minuet."
+      tr: "İlki, dört uzun notadan (Do, Re, Fa, Mi) oluşan tema, menuetin triosunda önceden duyulur."
+      de: "Das erste davon, vier lange Töne (C, D, F, E), klingt schon im Trio des Menuetts an."
+    links: [mozart-symphony-41]
+    source: "app: content/en/pieces/mozart-symphony-41.md (The big picture; III; IV; Threads)"
+
+  - id: mozart-symphony-41-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The nickname “Jupiter” is not Mozart’s. According to his son, who probably coined it?"
+      tr: "“Jüpiter” adı Mozart’a ait değil. Oğlunun anlattığına göre bu adı büyük olasılıkla kim koydu?"
+      de: "Der Beiname „Jupiter“ stammt nicht von Mozart. Auf wen geht er nach Auskunft seines Sohnes wahrscheinlich zurück?"
+    options:
+      - { en: Johann Peter Salomon, tr: Johann Peter Salomon, de: Johann Peter Salomon }
+      - { en: Joseph Haydn, tr: Joseph Haydn, de: Joseph Haydn }
+      - { en: Lorenzo Da Ponte, tr: Lorenzo Da Ponte, de: Lorenzo Da Ponte }
+      - { en: Constanze Mozart, tr: Constanze Mozart, de: Constanze Mozart }
+    answer: 0
+    fact:
+      en: "Salomon was a London concert manager, and the name was in use in London early in the 19th century."
+      tr: "Salomon Londralı bir konser düzenleyicisiydi; senfoni 19. yüzyılın başında Londra’da bu adla anılıyordu."
+      de: "Salomon war ein Londoner Konzertunternehmer, und in London war der Name schon zu Beginn des 19. Jahrhunderts gebräuchlich."
+    links: [mozart-symphony-41]
+    source: "app: content/en/pieces/mozart-symphony-41.md (The big picture)"
+
+  - id: mozart-symphony-41-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? After the “Jupiter” Mozart wrote one more symphony, left unfinished at his death."
+      tr: "Efsane mi, gerçek mi? Mozart “Jüpiter”den sonra bir senfoni daha yazdı ve ölünce yarım kaldı."
+      de: "Mythos oder Wahrheit? Nach der „Jupiter“ schrieb Mozart noch eine Sinfonie, die bei seinem Tod unvollendet blieb."
+    answer: myth
+    verdict:
+      en: "Myth. The “Jupiter”, entered in his catalogue on 10 August 1788, was the last symphony he ever wrote."
+      tr: "Efsane. Kataloğuna 10 Ağustos 1788’de kaydettiği “Jüpiter”, yazdığı son senfoniydi."
+      de: "Mythos. Die „Jupiter“, am 10. August 1788 in sein Werkverzeichnis eingetragen, war seine letzte Sinfonie."
+    fact:
+      en: "Nobody knows for certain whether Mozart ever heard it performed."
+      tr: "Mozart’ın eseri hiç dinleyip dinlemediği kesin olarak bilinmiyor."
+      de: "Ob Mozart sie je aufgeführt hörte, weiß niemand sicher."
+    links: [mozart-symphony-41]
+    source: "app: content/en/pieces/mozart-symphony-41.md (The big picture)"
+
+  - id: mozart-symphony-41-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In the slow movement of the “Jupiter”, what gives the violins their soft, veiled, distant sound?"
+      tr: "“Jüpiter”in yavaş bölümünde kemanlara yumuşak, örtülü, uzaktan gelen sesini veren ne?"
+      de: "Was gibt den Violinen im langsamen Satz der „Jupiter“ ihren weichen, verschleierten, fernen Klang?"
+    options:
+      - { en: Mutes, tr: Sordin, de: Dämpfer }
+      - { en: Plucking the strings, tr: Telleri parmakla çekmek, de: Zupfen der Saiten }
+      - { en: Bowing near the bridge, tr: Eşiğe yakın yay çekmek, de: Streichen nahe am Steg }
+      - { en: Tuning the strings down, tr: Telleri pes akort etmek, de: Tiefer gestimmte Saiten }
+    answer: 0
+    fact:
+      en: "Trumpets and drums are silent in this movement, though twice the calm turns suddenly dark and restless."
+      tr: "Bu bölümde trompetler ve davullar susar; yine de sakinlik iki kez birden kararıp huzursuzlaşır."
+      de: "Trompeten und Pauken schweigen in diesem Satz, doch zweimal schlägt die Ruhe plötzlich in Dunkles und Unruhiges um."
+    links: [mozart-symphony-41]
+    source: "app: content/en/pieces/mozart-symphony-41.md (II. Andante cantabile)"
+
+  - id: mozart-symphony-41-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Near the end of the first movement’s exposition, Mozart slips in a light, tripping tune. Where does it come from?"
+      tr: "Mozart birinci bölümün seriminin sonuna doğru hafif, sekerek ilerleyen bir ezgi yerleştirir. Ezgi nereden geliyor?"
+      de: "Gegen Ende der Exposition des ersten Satzes schiebt Mozart eine leichte, trippelnde Melodie ein. Woher stammt sie?"
+    options:
+      - { en: One of his own comic arias, tr: Kendi komik aryalarından biri, de: Aus einer eigenen komischen Arie }
+      - { en: A Haydn symphony, tr: Bir Haydn senfonisi, de: Aus einer Haydn-Sinfonie }
+      - { en: An Austrian folk song, tr: Bir Avusturya halk şarkısı, de: Aus einem österreichischen Volkslied }
+      - { en: A Lutheran hymn, tr: Bir Luther ilahisi, de: Aus einem lutherischen Choral }
+    answer: 0
+    fact:
+      en: "The aria, Un bacio di mano, was written a few months earlier for a comic opera singer; in the development its tune becomes the main material."
+      tr: "Un bacio di mano adlı arya birkaç ay önce bir komik opera şarkıcısı için yazılmıştı; gelişme bölümünde ezgisi ana malzeme olur."
+      de: "Die Arie Un bacio di mano entstand wenige Monate zuvor für einen Buffosänger; in der Durchführung wird ihre Melodie zum Hauptmaterial."
+    links: [mozart-symphony-41]
+    source: "app: content/en/pieces/mozart-symphony-41.md (I. Allegro vivace); content/research/mozart-symphony-41.md (K. 541)"

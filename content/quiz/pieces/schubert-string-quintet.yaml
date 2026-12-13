@@ -1,0 +1,96 @@
+piece: schubert-string-quintet
+questions:
+  - id: schubert-string-quintet-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Schubert’s String Quintet adds a fifth player to the string quartet. Which instrument?"
+      tr: "Schubert’in Yaylı Beşlisi, yaylı dörtlüye beşinci bir çalıcı ekliyor. Hangi çalgı?"
+      de: "Schuberts Streichquintett ergänzt das Streichquartett um einen fünften Spieler. Mit welchem Instrument?"
+    options:
+      - { en: "A second viola", tr: "İkinci bir viyola", de: "Eine zweite Bratsche" }
+      - { en: "A second cello", tr: "İkinci bir viyolonsel", de: "Ein zweites Cello" }
+      - { en: "A double bass", tr: "Bir kontrbas", de: "Ein Kontrabass" }
+      - { en: "A third violin", tr: "Üçüncü bir keman", de: "Eine dritte Violine" }
+    answer: 1
+    fact:
+      en: "Most quintets of the time, including Mozart’s in C major, added a second viola; Schubert’s extra cello makes the low register dark and full."
+      tr: "Dönemin çoğu beşlisi, Mozart’ın Do majör beşlisi de dahil, ikinci bir viyola eklerdi; Schubert’in fazladan viyolonseli pes bölgeyi koyu ve dolgun yapıyor."
+      de: "Die meisten Quintette der Zeit, auch Mozarts C-Dur-Quintett, nahmen eine zweite Bratsche; Schuberts zweites Cello macht die Tiefe dunkel und voll."
+    links: [schubert-string-quintet]
+    source: "app: content/en/pieces/schubert-string-quintet.md (The big picture, Threads); content/research/schubert-string-quintet.md"
+  - id: schubert-string-quintet-q2
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Schubert heard his String Quintet performed shortly before he died."
+      tr: "Efsane mi, gerçek mi? Schubert, Yaylı Beşlisi’nin çalındığını ölümünden kısa süre önce dinledi."
+      de: "Mythos oder Wahrheit? Schubert hörte sein Streichquintett kurz vor seinem Tod noch aufgeführt."
+    answer: myth
+    verdict:
+      en: "Myth. No performance in his lifetime is known; the first known public one came in 1850."
+      tr: "Efsane. Hayattayken çalındığı bilinmiyor; bilinen ilk halka açık seslendirme 1850’de yapıldı."
+      de: "Mythos. Eine Aufführung zu seinen Lebzeiten ist nicht bekannt; die erste bekannte öffentliche fand 1850 statt."
+    fact:
+      en: "The quintet was published in 1853, and Schubert’s manuscript is lost."
+      tr: "Beşli 1853’te yayımlandı; Schubert’in el yazması kayıp."
+      de: "Das Quintett erschien 1853 im Druck; Schuberts Handschrift ist verschollen."
+    links: [schubert-string-quintet]
+    source: "app: content/en/pieces/schubert-string-quintet.md (The big picture); content/research/schubert-string-quintet.md"
+  - id: schubert-string-quintet-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "How does Schubert’s String Quintet begin?"
+      tr: "Schubert’in Yaylı Beşlisi nasıl başlıyor?"
+      de: "Wie beginnt Schuberts Streichquintett?"
+    options:
+      - { en: "With a solo cello tune", tr: "Solo bir viyolonsel ezgisiyle", de: "Mit einer Melodie des Solocellos" }
+      - { en: "With a long chord that swells", tr: "Kabaran uzun bir akorla", de: "Mit einem langen, anschwellenden Akkord" }
+      - { en: "With a loud, fast unison run", tr: "Yüksek sesli, hızlı bir unisonla", de: "Mit einem lauten, schnellen Unisono" }
+      - { en: "With a slow fugue", tr: "Ağır bir fügle", de: "Mit einer langsamen Fuge" }
+    answer: 1
+    fact:
+      en: "The chord swells and then turns sour; the movement’s heart is its second theme, a long, tender duet for the two cellos."
+      tr: "Akor kabarıp sonra ekşiyor; bölümün kalbi ise ikinci tema: iki viyolonsel için uzun, şefkatli bir düet."
+      de: "Der Akkord schwillt an und wird dann herb; das Herz des Satzes ist das zweite Thema, ein langes, zärtliches Duett der beiden Celli."
+    links: [schubert-string-quintet]
+    source: "app: content/en/pieces/schubert-string-quintet.md (I. Summary); content/research/schubert-string-quintet.md"
+  - id: schubert-string-quintet-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Schubert offered the quintet to the publisher Probst. What did Probst ask for instead?"
+      tr: "Schubert beşliyi yayıncı Probst’a önerdi. Probst bunun yerine ne istedi?"
+      de: "Schubert bot das Quintett dem Verleger Probst an. Was wollte Probst stattdessen?"
+    options:
+      - { en: "A new symphony", tr: "Yeni bir senfoni", de: "Eine neue Sinfonie" }
+      - { en: "An opera", tr: "Bir opera", de: "Eine Oper" }
+      - { en: "Songs and easier piano music", tr: "Şarkılar ve kolay piyano eserleri", de: "Lieder und leichtere Klaviermusik" }
+      - { en: "A mass", tr: "Bir missa", de: "Eine Messe" }
+    answer: 2
+    fact:
+      en: "Schubert wrote the quintet alongside his last three piano sonatas, in the late summer or early autumn of 1828."
+      tr: "Schubert beşliyi son üç piyano sonatıyla birlikte, 1828’in yaz sonunda ya da sonbahar başında yazdı."
+      de: "Schubert schrieb das Quintett im Spätsommer oder Frühherbst 1828, zusammen mit seinen letzten drei Klaviersonaten."
+    links: [schubert-string-quintet, schubert-piano-sonata-21]
+    source: "app: content/en/pieces/schubert-string-quintet.md (The big picture); content/research/schubert-string-quintet.md"
+  - id: schubert-string-quintet-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The quintet’s last two notes, D-flat then C, are a famous shock. How far apart are they?"
+      tr: "Beşlinin son iki notası, önce Re bemol sonra Do, ünlü bir sarsıntı. Aralarındaki mesafe ne kadar?"
+      de: "Die letzten beiden Töne des Quintetts, Des und dann C, sind ein berühmter Schock. Wie weit liegen sie auseinander?"
+    options:
+      - { en: "A semitone", tr: "Yarım ses", de: "Ein Halbton" }
+      - { en: "A whole tone", tr: "Tam ses", de: "Ein Ganzton" }
+      - { en: "A fifth", tr: "Tam beşli", de: "Eine Quinte" }
+      - { en: "An octave", tr: "Bir oktav", de: "Eine Oktave" }
+    answer: 0
+    fact:
+      en: "The same small step shapes the whole work: E major against F minor in the Adagio, C major against D-flat in the scherzo."
+      tr: "Aynı küçük adım bütün eseri biçimlendiriyor: Adagio’da Mi majöre karşı Fa minör, scherzoda Do majöre karşı Re bemol."
+      de: "Derselbe kleine Schritt prägt das ganze Werk: E-Dur gegen f-Moll im Adagio, C-Dur gegen Des-Dur im Scherzo."
+    links: [schubert-string-quintet]
+    source: "app: content/en/pieces/schubert-string-quintet.md (IV, Threads); content/research/schubert-string-quintet.md"

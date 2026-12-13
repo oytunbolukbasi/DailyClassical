@@ -1,0 +1,98 @@
+piece: schubert-string-quartet-14
+questions:
+  - id: schubert-string-quartet-14-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The second movement of the “Death and the Maiden” Quartet is a set of variations on music from which earlier Schubert work?"
+      tr: "“Ölüm ve Genç Kız” Dörtlüsü’nün ikinci bölümü, Schubert’in daha önceki hangi eseri üzerine varyasyonlar?"
+      de: "Der zweite Satz des Quartetts „Der Tod und das Mädchen“ besteht aus Variationen über Musik aus welchem früheren Werk Schuberts?"
+    options:
+      - { en: "His song “Die Forelle”", tr: "“Die Forelle” şarkısı", de: "Sein Lied „Die Forelle“" }
+      - { en: "His song “Erlkönig”", tr: "“Erlkönig” şarkısı", de: "Sein Lied „Erlkönig“" }
+      - { en: "His song “Der Wanderer”", tr: "“Der Wanderer” şarkısı", de: "Sein Lied „Der Wanderer“" }
+      - { en: "His song of the same name", tr: "Aynı adı taşıyan şarkısı", de: "Sein gleichnamiges Lied" }
+    answer: 3
+    fact:
+      en: "Schubert wrote the song in 1817, seven years before the quartet, and the variations are built on its piano part."
+      tr: "Schubert şarkıyı 1817’de, dörtlüden yedi yıl önce yazdı; varyasyonlar şarkının piyano partisi üzerine kurulu."
+      de: "Schubert schrieb das Lied 1817, sieben Jahre vor dem Quartett; die Variationen beruhen auf seiner Klavierstimme."
+    links: [schubert-string-quartet-14]
+    source: "app: content/en/pieces/schubert-string-quartet-14.md (The big picture); content/research/schubert-string-quartet-14.md"
+  - id: schubert-string-quartet-14-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The quartet’s finale is a relentless, whirling dance in 6/8. Which dance?"
+      tr: "Dörtlünün finali 6/8’lik, durmak bilmeyen, fırıl fırıl dönen bir dans. Hangi dans?"
+      de: "Das Finale des Quartetts ist ein rastloser, wirbelnder Tanz im 6/8-Takt. Welcher Tanz?"
+    options:
+      - { en: "Polonaise", tr: "Polonez", de: "Polonaise" }
+      - { en: "Tarantella", tr: "Tarantella", de: "Tarantella" }
+      - { en: "Mazurka", tr: "Mazurka", de: "Mazurka" }
+      - { en: "Waltz", tr: "Vals", de: "Walzer" }
+    answer: 1
+    fact:
+      en: "A rhythm of three quick notes, a triplet, runs through all four movements, from the first bar to the galloping finale."
+      tr: "Üç hızlı notadan oluşan bir ritim, triole, dört bölümün hepsinde var: ilk ölçüden dörtnala koşan finale kadar."
+      de: "Ein Rhythmus aus drei schnellen Noten, eine Triole, zieht sich durch alle vier Sätze, vom ersten Takt bis ins galoppierende Finale."
+    links: [schubert-string-quartet-14]
+    source: "app: content/en/pieces/schubert-string-quartet-14.md (The big picture, Threads); content/research/schubert-string-quartet-14.md"
+  - id: schubert-string-quartet-14-q3
+    format: painting
+    difficulty: friendly
+    image: schubert-string-quartet-14
+    prompt:
+      en: "Which Schubert piece does this painting go with in DailyClassical?"
+      tr: "DailyClassical’da bu tablo Schubert’in hangi eseriyle eşleşiyor?"
+      de: "Zu welchem Werk von Schubert gehört dieses Gemälde in DailyClassical?"
+    options:
+      - { piece: schubert-symphony-8, en: "Symphony No. 8, “Unfinished”", tr: "8. Senfoni, “Bitmemiş”", de: "Sinfonie Nr. 8 „Unvollendete“" }
+      - { piece: schubert-string-quartet-14, en: "“Death and the Maiden” Quartet", tr: "“Ölüm ve Genç Kız” Dörtlüsü", de: "„Der Tod und das Mädchen“" }
+      - { piece: schubert-string-quintet, en: String Quintet in C major, tr: Do majör Yaylı Beşlisi, de: Streichquintett C-Dur }
+      - { piece: schubert-piano-sonata-21, en: Piano Sonata No. 21, tr: 21. Piyano Sonatı, de: Klaviersonate Nr. 21 }
+    answer: 1
+    fact:
+      en: "Egon Schiele painted it in Vienna in 1915 under the same title: a girl clinging to a dark-robed figure of Death."
+      tr: "Egon Schiele tabloyu 1915’te Viyana’da aynı adla yaptı: koyu cüppeli Ölüm figürüne sarılan bir kız."
+      de: "Egon Schiele malte es 1915 in Wien unter demselben Titel: ein Mädchen, das sich an die dunkel gewandete Gestalt des Todes klammert."
+    links: [schubert-string-quartet-14]
+    source: "app: content/en/pieces/schubert-string-quartet-14.md (painting, pairing_note); content/paintings.yaml"
+  - id: schubert-string-quartet-14-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In Matthias Claudius’s poem behind the quartet’s song, a girl begs Death to pass her by. How does Death answer?"
+      tr: "Dörtlünün dayandığı şarkının sözlerini yazan Matthias Claudius’un şiirinde bir kız Ölüm’e geçip gitmesi için yalvarıyor. Ölüm ne cevap veriyor?"
+      de: "In Matthias Claudius’ Gedicht, auf dem das Lied beruht, fleht ein Mädchen den Tod an, vorüberzugehen. Was antwortet der Tod?"
+    options:
+      - { en: "He will come back in spring", tr: "Baharda geri döneceğini", de: "Er komme im Frühling wieder" }
+      - { en: "He comes gently, as a friend", tr: "Bir dost olarak geldiğini", de: "Er komme sanft, als Freund" }
+      - { en: "He is only a dream", tr: "Yalnızca bir rüya olduğunu", de: "Er sei nur ein Traum" }
+      - { en: "She must dance with him first", tr: "Önce onunla dans etmesi gerektiğini", de: "Sie müsse erst mit ihm tanzen" }
+    answer: 1
+    fact:
+      en: "In the quartet, the theme is Death’s slow, solemn music from the song, played as quiet chords."
+      tr: "Dörtlüde tema, şarkıdaki Ölüm’ün ağır, ciddi müziği; sessiz akorlarla çalınıyor."
+      de: "Im Quartett ist das Thema die langsame, feierliche Musik des Todes aus dem Lied, gespielt als leise Akkorde."
+    links: [schubert-string-quartet-14]
+    source: "app: content/en/pieces/schubert-string-quartet-14.md (The big picture, II); content/research/schubert-string-quartet-14.md (Claudius’s poem)"
+  - id: schubert-string-quartet-14-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Schubert wrote the quartet in 1824. When was it published?"
+      tr: "Schubert dörtlüyü 1824’te yazdı. Eser ne zaman yayımlandı?"
+      de: "Schubert schrieb das Quartett 1824. Wann wurde es veröffentlicht?"
+    options:
+      - { en: "1828", tr: "1828", de: "1828" }
+      - { en: "1826", tr: "1826", de: "1826" }
+      - { en: "1831", tr: "1831", de: "1831" }
+      - { en: "1865", tr: "1865", de: "1865" }
+    answer: 2
+    fact:
+      en: "That was three years after Schubert’s death; it had first been played in January 1826 at a private house in Vienna."
+      tr: "Bu, Schubert’in ölümünden üç yıl sonraydı; eser ilk kez Ocak 1826’da Viyana’da özel bir evde çalınmıştı."
+      de: "Das war drei Jahre nach Schuberts Tod; zum ersten Mal erklungen war es im Januar 1826 in einem Wiener Privathaus."
+    links: [schubert-string-quartet-14]
+    source: "app: content/en/pieces/schubert-string-quartet-14.md (The big picture); content/research/schubert-string-quartet-14.md"

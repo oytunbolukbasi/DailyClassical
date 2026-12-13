@@ -1,0 +1,97 @@
+piece: khachaturian-masquerade-suite
+questions:
+  - id: khachaturian-masquerade-suite-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Khachaturian wrote his Masquerade music for a verse play about a masked ball that ends in murder. Who wrote the play?"
+      tr: "Haçaturyan, Maskeli Balo müziğini cinayetle biten bir maskeli balo üzerine manzum bir oyun için yazdı. Oyunun yazarı kim?"
+      de: "Chatschaturjan schrieb seine Maskerade-Musik für ein Versdrama über einen Maskenball, der mit einem Mord endet. Wer schrieb das Stück?"
+    options:
+      - { en: "Mikhail Lermontov", tr: "Mihail Lermontov", de: "Michail Lermontow" }
+      - { en: "Alexander Pushkin", tr: "Aleksandr Puşkin", de: "Alexander Puschkin" }
+      - { en: "Nikolai Gogol", tr: "Nikolay Gogol", de: "Nikolai Gogol" }
+      - { en: "Anton Chekhov", tr: "Anton Çehov", de: "Anton Tschechow" }
+    answer: 0
+    fact:
+      en: "He wrote it in 1835, aged 21. The censor objected, and the play was staged in full only after his death."
+      tr: "Oyunu 1835’te, 21 yaşındayken yazdı. Sansür itiraz etti ve oyun ancak ölümünden sonra eksiksiz sahnelenebildi."
+      de: "Er schrieb es 1835 mit 21 Jahren. Die Zensur erhob Einwände, und vollständig aufgeführt wurde das Stück erst nach seinem Tod."
+    links: [khachaturian-masquerade-suite]
+    source: "app: content/en/pieces/khachaturian-masquerade-suite.md"
+  - id: khachaturian-masquerade-suite-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In Masquerade, Nina loses something at the ball, and her jealous husband becomes sure she has betrayed him. What does she lose?"
+      tr: "Maskeli Balo’da Nina baloda bir şey kaybeder ve kıskanç kocası ona ihanet ettiğinden emin olur. Ne kaybeder?"
+      de: "In Maskerade verliert Nina auf dem Ball etwas, und ihr eifersüchtiger Mann ist überzeugt, dass sie ihn betrogen hat. Was verliert sie?"
+    options:
+      - { en: "A bracelet", tr: "Bir bilezik", de: "Ein Armband" }
+      - { en: "A fan", tr: "Bir yelpaze", de: "Einen Fächer" }
+      - { en: "A glove", tr: "Bir eldiven", de: "Einen Handschuh" }
+      - { en: "Her mask", tr: "Maskesi", de: "Ihre Maske" }
+    answer: 0
+    fact:
+      en: "Arbenin poisons Nina; her innocence is proved too late and he goes mad. The play has been called a Russian Othello."
+      tr: "Arbenin Nina’yı zehirler; kadının masumiyeti çok geç anlaşılır ve Arbenin aklını yitirir. Oyuna “Rus Othello’su” denmiştir."
+      de: "Arbenin vergiftet Nina; ihre Unschuld erweist sich zu spät, und er verfällt dem Wahnsinn. Man hat das Stück einen russischen Othello genannt."
+    links: [khachaturian-masquerade-suite]
+    source: "app: content/en/pieces/khachaturian-masquerade-suite.md"
+  - id: khachaturian-masquerade-suite-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the play, Nina says a new waltz filled her heart with something between two feelings. Which two?"
+      tr: "Oyunda Nina, yeni bir valsin yüreğini iki duygu arasında bir şeyle doldurduğunu söyler. Hangi iki duygu?"
+      de: "Im Drama sagt Nina, ein neuer Walzer habe ihr Herz mit etwas zwischen zwei Gefühlen erfüllt. Zwischen welchen?"
+    options:
+      - { en: "Sorrow and joy", tr: "Hüzün ve sevinç", de: "Trauer und Freude" }
+      - { en: "Fear and hope", tr: "Korku ve umut", de: "Angst und Hoffnung" }
+      - { en: "Love and hate", tr: "Aşk ve nefret", de: "Liebe und Hass" }
+      - { en: "Dream and waking", tr: "Rüya ve uyanıklık", de: "Traum und Wachen" }
+    answer: 0
+    fact:
+      en: "Khachaturian’s Waltz is now second in fame among his works only to the “Sabre Dance”."
+      tr: "Haçaturyan’ın Vals’i bugün eserleri arasında ünde yalnızca “Kılıç Dansı”nın gerisinde."
+      de: "Chatschaturjans Walzer steht heute unter seinen Werken an Berühmtheit nur hinter dem „Säbeltanz“."
+    links: [khachaturian-masquerade-suite]
+    source: "app: content/en/pieces/khachaturian-masquerade-suite.md"
+  - id: khachaturian-masquerade-suite-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The Vakhtangov Theatre production with Khachaturian’s music opened in Moscow on 21 June 1941. What happened the next day?"
+      tr: "Haçaturyan’ın müziğiyle Vahtangov Tiyatrosu’nun yaptığı prodüksiyon 21 Haziran 1941’de Moskova’da açıldı. Ertesi gün ne oldu?"
+      de: "Die Inszenierung des Wachtangow-Theaters mit Chatschaturjans Musik hatte am 21. Juni 1941 in Moskau Premiere. Was geschah am Tag danach?"
+    options:
+      - { en: "Germany invaded the Soviet Union", tr: "Almanya Sovyetler Birliği’ni işgal etti", de: "Deutschland überfiel die Sowjetunion" }
+      - { en: "The censor banned the play", tr: "Sansür oyunu yasakladı", de: "Die Zensur verbot das Stück" }
+      - { en: "The lead actress fell ill", tr: "Başrol oyuncusu hastalandı", de: "Die Hauptdarstellerin erkrankte" }
+      - { en: "Khachaturian left Moscow", tr: "Haçaturyan Moskova’dan ayrıldı", de: "Chatschaturjan verließ Moskau" }
+    answer: 0
+    fact:
+      en: "In July the theatre was destroyed by bombs. The production marked a century since Lermontov’s death."
+      tr: "Temmuzda tiyatro bombalarla yıkıldı. Prodüksiyon, Lermontov’un ölümünün yüzüncü yılı içindi."
+      de: "Im Juli zerstörten Bomben das Theater. Die Inszenierung galt dem 100. Todestag Lermontows."
+    links: [khachaturian-masquerade-suite]
+    source: "app: content/en/pieces/khachaturian-masquerade-suite.md; content/research/khachaturian-masquerade-suite.md"
+  - id: khachaturian-masquerade-suite-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "To whom did Khachaturian dedicate the Masquerade Waltz?"
+      tr: "Haçaturyan Maskeli Balo Valsi’ni kime ithaf etti?"
+      de: "Wem widmete Chatschaturjan den Maskerade-Walzer?"
+    options:
+      - { en: "The actress who played Nina", tr: "Nina’yı oynayan oyuncuya", de: "Der Darstellerin der Nina" }
+      - { en: "His teacher Myaskovsky", tr: "Hocası Myaskovski’ye", de: "Seinem Lehrer Mjaskowski" }
+      - { en: "Lermontov’s memory", tr: "Lermontov’un anısına", de: "Dem Andenken Lermontows" }
+      - { en: "The director of the play", tr: "Oyunun yönetmenine", de: "Dem Regisseur des Stücks" }
+    answer: 0
+    fact:
+      en: "She was Alla Kazanskaya. Khachaturian said a second theme finally unlocked the waltz, “like a magic link”."
+      tr: "Bu oyuncu Alla Kazanskaya’ydı. Haçaturyan, valsin kilidini sonunda “sihirli bir halka gibi” ikinci bir temanın açtığını söyledi."
+      de: "Es war Alla Kasanskaja. Chatschaturjan sagte, den Durchbruch beim Walzer habe ein zweites Thema gebracht, wie ein Zauberglied."
+    links: [khachaturian-masquerade-suite]
+    source: "app: content/en/pieces/khachaturian-masquerade-suite.md; content/research/khachaturian-masquerade-suite.md"

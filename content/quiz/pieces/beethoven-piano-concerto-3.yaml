@@ -1,0 +1,100 @@
+piece: beethoven-piano-concerto-3
+questions:
+  - id: beethoven-piano-concerto-3-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "One of the first ideas Beethoven noted for his Third Piano Concerto, in 1796, was an instrument “at the cadenza”. Which?"
+      tr: "Beethoven’ın 1796’da 3. Piyano Konçertosu için not ettiği ilk fikirlerden biri “kadansta” çalacak bir çalgıydı. Hangisi?"
+      de: "Zu den ersten Einfällen, die Beethoven 1796 für sein 3. Klavierkonzert notierte, gehörte ein Instrument „bei der Kadenz“. Welches?"
+    options:
+      - { en: "Timpani", tr: "Timpani", de: "Pauke" }
+      - { en: "Trumpet", tr: "Trompet", de: "Trompete" }
+      - { en: "Horn", tr: "Korno", de: "Horn" }
+      - { en: "Cymbals", tr: "Zil", de: "Becken" }
+    answer: 0
+    fact:
+      en: "It became the quiet, mysterious end of the first movement, where timpani and piano talk softly together."
+      tr: "Bu fikir, timpani ile piyanonun usulca konuştuğu ilk bölümün sessiz, gizemli sonu oldu."
+      de: "Daraus wurde der leise, geheimnisvolle Schluss des ersten Satzes, in dem Pauke und Klavier leise miteinander sprechen."
+    links: [beethoven-piano-concerto-3]
+    source: "app: content/en/pieces/beethoven-piano-concerto-3.md (The big picture; Threads)"
+
+  - id: beethoven-piano-concerto-3-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "What sets the Third Piano Concerto apart from Beethoven’s other four piano concertos?"
+      tr: "3. Piyano Konçertosu’nu Beethoven’ın diğer dört piyano konçertosundan ayıran ne?"
+      de: "Was unterscheidet das 3. Klavierkonzert von Beethovens vier anderen Klavierkonzerten?"
+    options:
+      - { en: "It is in a minor key", tr: "Minör tonda olması", de: "Es steht in Moll" }
+      - { en: "It has no slow movement", tr: "Ağır bölümü olmaması", de: "Es hat keinen langsamen Satz" }
+      - { en: "It has four movements", tr: "Dört bölümlü olması", de: "Es hat vier Sätze" }
+      - { en: "It ends with a choir", tr: "Koroyla bitmesi", de: "Es endet mit einem Chor" }
+    answer: 0
+    fact:
+      en: "Its C minor drama owes something to Mozart’s Piano Concerto K. 491, in the same key."
+      tr: "Do minör dramı, Mozart’ın aynı tondaki K. 491 Piyano Konçertosu’na bir şeyler borçlu."
+      de: "Sein dramatisches c-Moll verdankt einiges Mozarts Klavierkonzert KV 491 in derselben Tonart."
+    links: [beethoven-piano-concerto-3]
+    source: "app: content/en/pieces/beethoven-piano-concerto-3.md (The big picture)"
+
+  - id: beethoven-piano-concerto-3-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? When Beethoven played the premiere of his Third Piano Concerto in 1803, the solo part was not yet fully written down."
+      tr: "Efsane mi, gerçek mi? Beethoven 3. Piyano Konçertosu’nun ilk seslendirmesini 1803’te çaldığında solo parti henüz tam yazılmamıştı."
+      de: "Mythos oder Wahrheit? Als Beethoven 1803 die Uraufführung seines 3. Klavierkonzerts spielte, war der Solopart noch nicht ganz aufgeschrieben."
+    answer: fact
+    verdict:
+      en: "Fact. His page-turner, Ignaz von Seyfried, recalled pages that were almost empty: Beethoven played most of it from memory."
+      tr: "Gerçek. Sayfa çeviricisi Ignaz von Seyfried neredeyse boş sayfaları anlattı: Beethoven partinin çoğunu ezbere çaldı."
+      de: "Wahrheit. Sein Umblätterer Ignaz von Seyfried erinnerte sich an fast leere Seiten: Beethoven spielte das meiste aus dem Gedächtnis."
+    fact:
+      en: "The same concert, at the Theater an der Wien, also introduced his Second Symphony and the oratorio Christ on the Mount of Olives."
+      tr: "Theater an der Wien’deki aynı konserde 2. Senfoni ve Zeytin Dağı’nda İsa oratoryosu da ilk kez seslendirildi."
+      de: "Im selben Konzert im Theater an der Wien erklangen auch erstmals die 2. Sinfonie und das Oratorium Christus am Ölberge."
+    links: [beethoven-piano-concerto-3]
+    source: "app: content/en/pieces/beethoven-piano-concerto-3.md (The big picture)"
+
+  - id: beethoven-piano-concerto-3-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Beethoven noted the first idea for this concerto in 1796, on a concert tour. Which city did that tour take him to?"
+      tr: "Beethoven bu konçertonun ilk fikrini 1796’da bir konser turnesinde not etti. Bu turne onu hangi şehre götürdü?"
+      de: "Beethoven notierte den ersten Einfall zu diesem Konzert 1796 auf einer Konzertreise. In welche Stadt führte sie ihn?"
+    options:
+      - { en: "Berlin", tr: "Berlin", de: "Berlin" }
+      - { en: "London", tr: "Londra", de: "London" }
+      - { en: "Paris", tr: "Paris", de: "Paris" }
+      - { en: "St Petersburg", tr: "St. Petersburg", de: "Sankt Petersburg" }
+    answer: 0
+    fact:
+      en: "He probably hoped to play the concerto in Vienna in April 1800, but it was not ready until 1803."
+      tr: "Konçertoyu büyük olasılıkla Nisan 1800’de Viyana’da çalmayı umuyordu, ama eser ancak 1803’te hazır oldu."
+      de: "Wahrscheinlich wollte er das Konzert im April 1800 in Wien spielen, doch fertig war es erst 1803."
+    links: [beethoven-piano-concerto-3]
+    source: "app: content/en/pieces/beethoven-piano-concerto-3.md (The big picture)"
+
+  - id: beethoven-piano-concerto-3-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The slow movement of the C minor concerto sits in a key a world apart from C minor. Which key?"
+      tr: "Do minör konçertonun ağır bölümü, Do minörden çok uzak bir tonda. Hangi ton?"
+      de: "Der langsame Satz des c-Moll-Konzerts steht in einer Tonart, die von c-Moll weit entfernt ist. In welcher?"
+    options:
+      - { en: "E major", tr: "Mi majör", de: "E-Dur" }
+      - { en: "C major", tr: "Do majör", de: "C-Dur" }
+      - { en: "E-flat major", tr: "Mi bemol majör", de: "Es-Dur" }
+      - { en: "G minor", tr: "Sol minör", de: "g-Moll" }
+    answer: 0
+    fact:
+      en: "After the first movement ends firmly in C minor, the finale finally breaks out into a C major dash."
+      tr: "İlk bölüm kararlı bir Do minörle bittikten sonra final, sonunda Do majörde bir koşuya dönüşüyor."
+      de: "Nachdem der erste Satz entschieden in c-Moll schließt, bricht das Finale am Ende in einen C-Dur-Schlussspurt aus."
+    links: [beethoven-piano-concerto-3]
+    source: "app: content/en/pieces/beethoven-piano-concerto-3.md (Threads)"

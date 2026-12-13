@@ -1,0 +1,101 @@
+piece: brahms-symphony-2
+questions:
+  - id: brahms-symphony-2-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Brahms wrote his Second Symphony in a single summer, 1877. Where?"
+      tr: "Brahms 2. Senfonisi’ni tek bir yazda, 1877’de yazdı. Nerede?"
+      de: "Brahms schrieb seine 2. Sinfonie in einem einzigen Sommer, 1877. Wo?"
+    options:
+      - { en: "Pörtschach, on the Wörthersee", tr: "Wörthersee kıyısında, Pörtschach", de: "Pörtschach am Wörthersee" }
+      - { en: "Wiesbaden, on the Rhine", tr: "Ren kıyısında, Wiesbaden", de: "Wiesbaden am Rhein" }
+      - { en: "Thun, in Switzerland", tr: "İsviçre’de, Thun", de: "Thun in der Schweiz" }
+      - { en: "His home town, Hamburg", tr: "Doğduğu şehir Hamburg", de: "In seiner Heimatstadt Hamburg" }
+    answer: 0
+    fact:
+      en: "His First Symphony had taken him some 21 years; the Second took only a few months."
+      tr: "1. Senfonisi yaklaşık 21 yılını almıştı; İkincisi yalnızca birkaç ayda bitti."
+      de: "An seiner 1. Sinfonie hatte er rund 21 Jahre gearbeitet; die Zweite entstand in wenigen Monaten."
+    links: [brahms-symphony-2]
+    source: "app: content/en/pieces/brahms-symphony-2.md (The big picture); content/research/brahms-symphony-2.md"
+
+  - id: brahms-symphony-2-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Brahms’s warm, open Second Symphony is often compared with Beethoven’s Sixth. What is it often called?"
+      tr: "Brahms’ın sıcak ve ferah 2. Senfonisi sık sık Beethoven’ın Altıncısına benzetilir. Ona sık sık ne denir?"
+      de: "Brahms’ warme, offene 2. Sinfonie wird oft mit Beethovens Sechster verglichen. Wie nennt man sie oft?"
+    options:
+      - { en: "His “Pastoral”", tr: "“Pastoral” senfonisi", de: "Seine „Pastorale“" }
+      - { en: "His “Tragic”", tr: "“Trajik” senfonisi", de: "Seine „Tragische“" }
+      - { en: "His “Heroic”", tr: "“Kahramanca” senfonisi", de: "Seine „Heroische“" }
+      - { en: "His “Fate”", tr: "“Kader” senfonisi", de: "Seine „Schicksalssinfonie“" }
+    answer: 0
+    fact:
+      en: "Brahms joked to his publisher that it was so melancholy the score should “come out in mourning”."
+      tr: "Brahms yayıncısına şaka yollu, eserin öyle hüzünlü olduğunu, partisyonun “yas içinde” basılması gerektiğini yazdı."
+      de: "Brahms schrieb seinem Verleger im Scherz, die Sinfonie sei so melancholisch, dass die Partitur „mit Trauerrand erscheinen“ müsse."
+    links: [brahms-symphony-2]
+    source: "app: content/en/pieces/brahms-symphony-2.md (The big picture); content/research/brahms-symphony-2.md"
+
+  - id: brahms-symphony-2-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Instead of a fast scherzo, the third movement is a gentle dance. Which instrument leads it?"
+      tr: "Üçüncü bölüm hızlı bir scherzo yerine yumuşak bir danstır. Onu hangi çalgı önden götürür?"
+      de: "Statt eines schnellen Scherzos ist der dritte Satz ein sanfter Tanz. Welches Instrument führt ihn an?"
+    options:
+      - { en: Oboe, tr: Obua, de: Oboe }
+      - { en: Flute, tr: Flüt, de: Flöte }
+      - { en: Clarinet, tr: Klarnet, de: Klarinette }
+      - { en: Horn, tr: Korno, de: Horn }
+    answer: 0
+    fact:
+      en: "It is the shortest movement in all four of Brahms’s symphonies."
+      tr: "Brahms’ın dört senfonisindeki en kısa bölümdür."
+      de: "Er ist der kürzeste Satz in allen vier Sinfonien von Brahms."
+    links: [brahms-symphony-2]
+    source: "app: content/en/pieces/brahms-symphony-2.md (III); content/research/brahms-symphony-2.md"
+
+  - id: brahms-symphony-2-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Which instrument plays in Brahms’s Second Symphony but in none of his other three?"
+      tr: "Hangi çalgı Brahms’ın 2. Senfonisi’nde çalar, ama diğer üç senfonisinin hiçbirinde çalmaz?"
+      de: "Welches Instrument spielt in Brahms’ 2. Sinfonie, aber in keiner seiner drei anderen?"
+    options:
+      - { en: Tuba, tr: Tuba, de: Tuba }
+      - { en: Trombone, tr: Trombon, de: Posaune }
+      - { en: Triangle, tr: Üçgen, de: Triangel }
+      - { en: Piccolo, tr: Pikolo, de: Piccoloflöte }
+    answer: 0
+    fact:
+      en: "Brahms called himself “a severely melancholic person” in a letter and linked that to “those timpani and trombones”."
+      tr: "Brahms bir mektupta kendisini “ağır melankolik bir insan” diye tanımladı ve bunu “o timpanilere ve trombonlara” bağladı."
+      de: "In einem Brief nannte sich Brahms einen schwer melancholischen Menschen und brachte das mit eben jenen Pauken und Posaunen in Verbindung."
+    links: [brahms-symphony-2]
+    source: "app: content/en/pieces/brahms-symphony-2.md (The big picture); content/research/brahms-symphony-2.md (letter to Vinzenz Lachner)"
+
+  - id: brahms-symphony-2-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "The premiere, planned for 9 December 1877, was put off. What was the Vienna Philharmonic busy learning?"
+      tr: "9 Aralık 1877’ye planlanan ilk seslendirme ertelendi. Viyana Filarmoni o sırada neyi çalışmakla meşguldü?"
+      de: "Die für den 9. Dezember 1877 geplante Uraufführung wurde verschoben. Was studierten die Wiener Philharmoniker gerade ein?"
+    options:
+      - { en: "Wagner’s Das Rheingold", tr: "Wagner’in Das Rheingold’u", de: "Wagners Das Rheingold" }
+      - { en: "Beethoven’s Ninth Symphony", tr: "Beethoven’ın 9. Senfonisi", de: "Beethovens 9. Sinfonie" }
+      - { en: "Verdi’s Requiem", tr: "Verdi’nin Requiem’i", de: "Verdis Requiem" }
+      - { en: "Mozart’s Don Giovanni", tr: "Mozart’ın Don Giovanni’si", de: "Mozarts Don Giovanni" }
+    answer: 0
+    fact:
+      en: "Hans Richter conducted the first performance in Vienna on 30 December 1877."
+      tr: "İlk seslendirmeyi 30 Aralık 1877’de Viyana’da Hans Richter yönetti."
+      de: "Hans Richter dirigierte die Uraufführung am 30. Dezember 1877 in Wien."
+    links: [brahms-symphony-2]
+    source: "app: content/en/pieces/brahms-symphony-2.md (The big picture); content/research/brahms-symphony-2.md (Frisch 1996, p. 68)"

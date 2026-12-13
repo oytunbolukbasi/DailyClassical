@@ -1,0 +1,400 @@
+# Generated from content/drafts/seruven/liszt.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: liszt
+moments:
+- id: liszt-a
+  letter: A
+  free: true
+  year: 1832
+  title:
+    en: Paganini, and then Lisztomania
+    tr: Paganini, sonra Lisztomani
+    de: Paganini, und dann die Lisztomanie
+  place:
+    en: Paris · 20 April 1832
+    tr: Paris · 20 Nisan 1832
+    de: Paris · 20. April 1832
+  hook_image: liszt-A
+  cards:
+  - kind: hook
+    text:
+      en: At a concert for cholera victims, Franz Liszt, twenty, hears Paganini. He leaves determined to do the same for the piano.
+      tr: Yirmi yaşındaki Franz Liszt, kolera kurbanları yararına verilen bir konserde Paganini’yi dinliyor. Aynısını piyano için yapmaya kararlı olarak çıkıyor.
+      de: Bei einem Konzert für die Opfer der Cholera hört Franz Liszt, zwanzig, Paganini. Er verlässt den Saal mit dem Entschluss, für das Klavier dasselbe zu leisten.
+    status: D
+  - kind: text
+    text:
+      en: Liszt had come to Paris as a child prodigy in 1823 and, since his father’s death, lived mainly by teaching. That April he heard Niccolò Paganini, the gaunt Italian whose violin tricks made some people whisper of a pact with the devil.
+      tr: Liszt 1823’te harika çocuk olarak Paris’e gelmişti; babasının ölümünden beri geçimini daha çok ders vererek sağlıyordu. O nisan, keman hünerleri yüzünden bazılarının şeytanla anlaşma yaptığını fısıldadığı sıska İtalyan Niccolò Paganini’yi dinledi.
+      de: Liszt war 1823 als Wunderkind nach Paris gekommen und lebte seit dem Tod seines Vaters vor allem vom Unterrichten. In jenem April hörte er Niccolò Paganini, den hageren Italiener, dessen Geigenkunststücke manche von einem Pakt mit dem Teufel tuscheln ließen.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Nicolo_Paganini_(1784%E2%80%931840)_MET_DP806754.jpg
+      credit: Ingres’s drawing of Paganini
+      license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  - kind: text
+    text:
+      en: 'On 2 May he wrote to a friend in Geneva. For a fortnight, he said, his mind and fingers had been working “like two lost spirits”: he was reading Homer, the Bible and Plato, and practising four to five hours of exercises a day.'
+      tr: '2 Mayıs’ta Cenevre’deki bir arkadaşına yazdı. İki haftadır, diyordu, aklı ve parmakları “iki kayıp ruh gibi” çalışıyordu: Homeros’u, Kutsal Kitap’ı ve Platon’u okuyor, günde dört beş saat egzersiz yapıyordu.'
+      de: 'Am 2. Mai schrieb er einem Freund nach Genf. Seit vierzehn Tagen, so schrieb er, arbeiteten sein Kopf und seine Finger „wie zwei verlorene Geister“: Er lese Homer, die Bibel und Platon und übe täglich vier bis fünf Stunden Technik.'
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Liszt_-_A._Dev%C3%A9ria_1832_-_btv1b8426521c.jpg
+      credit: Achille Devéria, Liszt, 1832
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: "“What a man, what a violin, what an artist!” he wrote of Paganini. He went on to turn Paganini’s violin caprices into piano studies of enormous difficulty. From 1839 he toured Europe for eight years, appearing in public well over a thousand times."
+      tr: Paganini için “Ne adam, ne keman, ne sanatçı!” diye yazdı. Ardından Paganini’nin keman kaprislerini son derece zor piyano etütlerine dönüştürdü. 1839’dan itibaren sekiz yıl boyunca Avrupa’yı dolaştı ve binden fazla kez dinleyici karşısına çıktı.
+      de: 'Über Paganini schrieb er: „Welch ein Mensch, welch eine Geige, welch ein Künstler!“ Später verwandelte er Paganinis Violin-Capricen in Klavieretüden von enormer Schwierigkeit. Ab 1839 reiste er acht Jahre lang durch Europa und trat weit über tausendmal öffentlich auf.'
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Matinee_bei_Liszt_Litho.jpg
+      credit: Josef Kriehuber, A Matinée at Liszt’s, lithograph, 1846 (Liszt at the piano with Berlioz, Czerny and the violinist Ernst)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: In Berlin, in the winter of 1841–42, the excitement turned wild. Admirers fought over his gloves and handkerchiefs; some kept his coffee dregs in glass phials, others made bracelets from broken piano strings. So, at least, his biographers report.
+      tr: 1841–42 kışında Berlin’de heyecan çılgınlığa dönüştü. Hayranlar eldivenleri ve mendilleri için kapıştı; bazıları kahve telvesini cam şişeciklerde sakladı, bazıları kopan piyano tellerinden bilezik yaptı. En azından biyografi yazarları böyle anlatıyor.
+      de: In Berlin, im Winter 1841/42, schlug die Begeisterung in Raserei um. Verehrerinnen und Verehrer stritten um seine Handschuhe und Taschentücher; manche bewahrten seinen Kaffeesatz in Glasfläschchen auf, andere machten Armbänder aus gerissenen Klaviersaiten. So jedenfalls berichten es seine Biographen.
+    status: P
+  - kind: text
+    text:
+      en: 'In 1844 the poet Heinrich Heine gave it a name: Lisztomania. At first he took it for a sign of political frustration in Germany. Then he saw the same frenzy in Paris, and asked a doctor, who spoke of magnetism and electricity.'
+      tr: '1844’te şair Heinrich Heine bu duruma bir ad verdi: Lisztomani. Önce bunu Almanya’daki siyasal bunalımın bir belirtisi sandı. Sonra aynı çılgınlığı Paris’te gördü ve bir doktora danıştı; doktor manyetizmadan, elektrikten söz etti.'
+      de: '1844 gab der Dichter Heinrich Heine dem Phänomen einen Namen: Lisztomanie. Zuerst hielt er sie für ein Zeichen der politischen Unfreiheit in Deutschland. Dann erlebte er dieselbe Raserei in Paris und befragte einen Arzt, der von Magnetismus und Elektrizität sprach.'
+    status: D
+  - kind: quote
+    text:
+      en: "“The answer to the question belongs perhaps more to pathology than to aesthetics.”"
+      tr: "“Sorunun yanıtı belki de estetikten çok patolojinin alanına giriyor.”"
+      de: "„Die Lösung der Frage gehört vielleicht eher in die Pathologie als in die Ästhetik.“"
+    original: "„Die Lösung der Frage gehört vielleicht eher in die Pathologie als in die Ästhetik.“"
+    attribution:
+      en: Heinrich Heine on Lisztomania, Paris, April 1844
+      tr: Heinrich Heine, Lisztomani üzerine, Paris, Nisan 1844
+      de: Heinrich Heine über die Lisztomanie, Paris, April 1844
+    status: D
+  - kind: listen
+    piece: liszt-piano-concerto-1
+    text:
+      en: He sketched the themes of his First Piano Concerto around 1830, for his own hands. In the app it is paired with Danhauser’s 1840 painting of Liszt at the piano, at the height of his fame.
+      tr: 1. Piyano Konçertosu’nun temalarını 1830 civarında, kendi elleri için tasarladı. Uygulamada eser, Danhauser’in Liszt’i şöhretinin doruğunda, piyano başında gösteren 1840 tarihli tablosuyla eşleşiyor.
+      de: 'Die Themen seines 1. Klavierkonzerts skizzierte er um 1830, für die eigenen Hände. In der App gehört dazu Danhausers Gemälde von 1840: Liszt am Flügel, auf dem Höhepunkt seines Ruhms.'
+    status: D
+  - kind: sources
+    items:
+    - "*Letters of Franz Liszt*, vol. 1, ed. La Mara, tr. Constance Bache (1894)"
+    - Heinrich Heine, *Lutezia* (report of 25 April 1844)
+    - 'Alan Walker, *Franz Liszt: The Virtuoso Years* (1987)'
+- id: liszt-e
+  letter: E
+  free: false
+  year: 1839
+  title:
+    en: A statue for Beethoven
+    tr: Beethoven’a bir heykel
+    de: Ein Denkmal für Beethoven
+  place:
+    en: Münsterplatz, Bonn · 12 August 1845
+    tr: Münsterplatz, Bonn · 12 Ağustos 1845
+    de: Münsterplatz, Bonn · 12. August 1845
+  hook_image: liszt-E
+  cards:
+  - kind: hook
+    text:
+      en: A bronze Beethoven is unveiled in the town where he was born. The man who did most to pay for it is Franz Liszt, 33.
+      tr: Beethoven’ın doğduğu kentte bronz bir Beethoven heykelinin örtüsü açılıyor. Heykelin parasını en çok ödeyen kişi 33 yaşındaki Franz Liszt.
+      de: In seiner Geburtsstadt wird ein bronzener Beethoven enthüllt. Wer am meisten dafür bezahlt hat, ist Franz Liszt, 33 Jahre alt.
+    status: P
+  - kind: text
+    text:
+      en: Bonn, where Beethoven was born, had appealed for a monument in 1835. Money came in slowly. In October 1839, in Pisa, Liszt read in a newspaper that all of Paris had given only 425 francs. He wrote to the committee in Bonn.
+      tr: Beethoven’ın doğduğu Bonn, 1835’te bir anıt için bağış çağrısı yapmıştı. Para yavaş geliyordu. Ekim 1839’da Pisa’daki Liszt, bir gazetede bütün Paris’in yalnızca 425 frank verdiğini okudu. Bonn’daki komiteye bir mektup yazdı.
+      de: Bonn, Beethovens Geburtsstadt, hatte 1835 zu Spenden für ein Denkmal aufgerufen. Das Geld floss spärlich. Im Oktober 1839 las Liszt in Pisa in einer Zeitung, ganz Paris habe nur 425 Francs gegeben. Er schrieb an das Komitee in Bonn.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Henri_Lehmann_-_Portrait_de_Franz_Liszt_(1811-1886),_compositeur_et_pianiste_-_P1683_-_Mus%C3%A9e_Carnavalet_-_2.jpg
+      credit: Henri Lehmann, Portrait of Franz Liszt, 1839, Musée Carnavalet, Paris
+      license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  - kind: quote
+    text:
+      en: "“I offer myself to make up, from my own means, the sum still wanting for the erection of the monument…”"
+      tr: "“Anıtın dikilmesi için hâlâ eksik olan parayı kendi cebimden tamamlamayı öneriyorum…”"
+      de: "„Ich biete an, die zur Errichtung des Denkmals noch fehlende Summe aus eigenen Mitteln aufzubringen …“"
+    original: not shown. The letter was most likely written in French; only Bache’s English was read. TR and DE translate Bache’s English and are presented as translations (DE marked „Übersetzung“, not as Liszt’s wording).
+    attribution:
+      en: Liszt to the Beethoven committee in Bonn, Pisa, 3 October 1839 (translated by Constance Bache, 1894)
+      tr: Liszt’ten Bonn’daki Beethoven komitesine, Pisa, 3 Ekim 1839
+      de: Liszt an das Beethoven-Komitee in Bonn, Pisa, 3. Oktober 1839 (Übersetzung)
+    status: D
+  - kind: text
+    text:
+      en: 'He asked for one thing only: to choose the sculptor, Lorenzo Bartolini of Florence. Bonn chose a German, Ernst Julius Hähnel, instead. Liszt paid all the same: more than 10,000 francs, much of it raised at his own concerts.'
+      tr: 'Tek bir şey istedi: heykeltıraşı kendisi seçmek, Floransalı Lorenzo Bartolini’yi. Bonn ise işi bir Alman’a, Ernst Julius Hähnel’e verdi. Liszt yine de ödedi: 10.000 frankı aşan bir para; büyük kısmı kendi konserlerinden toplanmıştı.'
+      de: 'Er stellte nur eine Bedingung: den Bildhauer zu bestimmen, Lorenzo Bartolini aus Florenz. Bonn vergab den Auftrag stattdessen an einen Deutschen, Ernst Julius Hähnel. Liszt zahlte trotzdem: mehr als 10.000 Francs, vieles davon aus eigenen Konzerten.'
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Le_monument_de_Beethoven_%C3%A0_Bonn_-_Hermann_Emden,_Francfort,_d%27apr%C3%A8s_la_statue_de_E._H%C3%A4hnel_-_btv1b8415647c.jpg
+      credit: Hermann Emden after Hähnel, engraving of the monument, 1845 (BnF)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Other composers gave music. Schumann offered a piano sonata for the fund; it grew into his Fantasie in C, which he dedicated to Liszt. Mendelssohn wrote his Variations sérieuses for an album of piano pieces sold to raise money for the statue.
+      tr: Başka besteciler müzikleriyle katkıda bulundu. Schumann fona bir piyano sonatı önerdi; bu eser, Liszt’e ithaf ettiği Do majör Fantezi’ye dönüştü. Mendelssohn da *Variations sérieuses*’i heykel için para toplamak üzere satılan bir piyano albümüne yazdı.
+      de: Andere Komponisten gaben Musik. Schumann bot dem Fonds eine Klaviersonate an; daraus wurde seine Fantasie C-Dur, die er Liszt widmete. Mendelssohn schrieb seine *Variations sérieuses* für ein Album mit Klavierstücken, dessen Erlös dem Denkmal zugutekam.
+    status: D
+  - kind: text
+    text:
+      en: The festival came in August 1845. A month before, there was still no hall for the three thousand visitors expected. Liszt offered to pay for one, and builders worked day and night to finish it in under two weeks. The first concert brought Beethoven’s Ninth.
+      tr: Festival Ağustos 1845’te geldi çattı. Bir ay öncesine kadar beklenen üç bin ziyaretçi için hâlâ bir salon yoktu. Liszt salonun parasını ödemeyi önerdi; işçiler gece gündüz çalışıp iki haftadan kısa sürede bitirdi. İlk konserde Beethoven’ın 9. Senfoni’si çalındı.
+      de: Im August 1845 war das Fest da. Einen Monat zuvor gab es noch keinen Saal für die erwarteten dreitausend Gäste. Liszt bot an, ihn zu bezahlen, und die Handwerker arbeiteten Tag und Nacht und wurden in weniger als zwei Wochen fertig. Im ersten Konzert erklang Beethovens Neunte.
+    status: D
+  - kind: text
+    text:
+      en: On 12 August the cover fell from the statue. The King of Prussia, Queen Victoria and Prince Albert watched from a balcony. Unfortunately, the queen noted in her journal, from where they stood they saw only Beethoven’s back.
+      tr: 12 Ağustos’ta heykelin örtüsü kaldırıldı. Prusya Kralı, Kraliçe Victoria ve Prens Albert bir balkondan izliyordu. Kraliçe günlüğüne, ne yazık ki durdukları yerden Beethoven’ın yalnızca sırtını gördüklerini yazdı.
+      de: Am 12. August fiel die Hülle. Der König von Preußen, Königin Victoria und Prinz Albert sahen von einem Balkon aus zu. Leider, notierte die Königin in ihrem Tagebuch, hätten sie von dort nur Beethovens Rücken gesehen.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Bonn,_Beethoven-Denkmal_--_2020_--_6513.jpg
+      credit: Emden engraving (E4), or the monument today, photo by Dietmar Rabich, 2020 (CC BY-SA 4.0)
+      license_url: https://creativecommons.org/licenses/by-sa/4.0/
+  - kind: listen
+    piece: beethoven-piano-concerto-5
+    text:
+      en: That afternoon Liszt was the soloist in Beethoven’s last piano concerto, the “Emperor”, which Beethoven had been too deaf to play in public himself.
+      tr: O öğleden sonra Liszt, Beethoven’ın son piyano konçertosunun, “İmparator”un solistiydi; Beethoven’ın kendisi bu eseri, sağırlığı yüzünden, dinleyici önünde hiç çalamamıştı.
+      de: Am Nachmittag spielte Liszt den Solopart in Beethovens letztem Klavierkonzert, das Beethoven selbst wegen seiner Taubheit nie öffentlich hatte spielen können.
+    status: D
+  - kind: sources
+    items:
+    - "*Letters of Franz Liszt*, vol. 1, ed. La Mara, tr. Constance Bache (1894)"
+    - Queen Victoria’s journal, 12 August 1845
+    - 'Alan Walker, *Franz Liszt: The Virtuoso Years* (1987)'
+- id: liszt-b
+  letter: B
+  free: false
+  year: 1849
+  title:
+    en: Wagner on the run
+    tr: Kaçak Wagner
+    de: Wagner auf der Flucht
+  place:
+    en: Weimar · May 1849
+    tr: Weimar · Mayıs 1849
+    de: Weimar · Mai 1849
+  hook_image: liszt-B
+  cards:
+  - kind: hook
+    text:
+      en: Liszt rehearses *Tannhäuser*. Its composer, Richard Wagner, on the run from Dresden, is listening in the theatre.
+      tr: Liszt *Tannhäuser*’in provasını yönetiyor. Dresden’den kaçan bestecisi Richard Wagner da tiyatroda, dinliyor.
+      de: Liszt probt den *Tannhäuser*. Sein Komponist, Richard Wagner, auf der Flucht aus Dresden, sitzt im Theater und hört zu.
+    status: P
+  - kind: text
+    text:
+      en: Liszt had settled in Weimar in 1848 as court music director, and early in 1849 he staged *Tannhäuser* at the court theatre. Its composer, Richard Wagner, was a royal conductor in Dresden, and increasingly drawn to revolutionary ideas.
+      tr: Liszt 1848’de saray müzik direktörü olarak Weimar’a yerleşmiş, 1849’un başında saray tiyatrosunda *Tannhäuser*’i sahnelemişti. Eserin bestecisi Richard Wagner, Dresden’de kraliyet şefiydi ve devrimci fikirlere giderek daha çok ilgi duyuyordu.
+      de: Liszt hatte sich 1848 als Hofkapellmeister in Weimar niedergelassen und Anfang 1849 den *Tannhäuser* am Hoftheater herausgebracht. Dessen Komponist Richard Wagner war Königlicher Kapellmeister in Dresden und fühlte sich mehr und mehr zu revolutionären Ideen hingezogen.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Liszt-kaulbach.jpg
+      credit: Kaulbach’s portrait of Liszt, 1856
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: In May 1849 an uprising broke out in Dresden, and Wagner took part. When troops crushed it, he fled to Weimar. There he heard Liszt rehearse *Tannhäuser* and felt, he later wrote, understood by another mind for the first time.
+      tr: Mayıs 1849’da Dresden’de bir ayaklanma çıktı ve Wagner da katıldı. Askerler ayaklanmayı bastırınca Weimar’a kaçtı. Orada Liszt’in *Tannhäuser* provasını dinledi ve sonradan yazdığına göre ilk kez başka bir zihin tarafından anlaşıldığını hissetti.
+      de: Im Mai 1849 brach in Dresden ein Aufstand los, und Wagner machte mit. Als Truppen ihn niederschlugen, floh er nach Weimar. Dort hörte er Liszt den *Tannhäuser* proben und fühlte sich, wie er später schrieb, zum ersten Mal von einem anderen Geist verstanden.
+    status: D
+  - kind: text
+    text:
+      en: 'Then a letter came from his wife, Minna: the police had searched their home, and a warrant was out. Liszt and his friends hid Wagner on a country estate under a false name. On 19 May a Dresden paper printed his description.'
+      tr: 'Derken karısı Minna’dan bir mektup geldi: Polis evlerini aramıştı ve Wagner hakkında yakalama kararı vardı. Liszt ve dostları Wagner’i sahte bir adla bir çiftlikte sakladı. 19 Mayıs’ta bir Dresden gazetesi eşkâlini yayımladı.'
+      de: 'Dann kam ein Brief seiner Frau Minna: Die Polizei habe die Wohnung durchsucht, ein Haftbefehl sei erlassen. Liszt und seine Freunde versteckten Wagner unter falschem Namen auf einem Gut. Am 19. Mai druckte eine Dresdner Zeitung seinen Steckbrief.'
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Richard_Wagners_Steckbrief_1849.jpg
+      credit: The wanted notice of 16 May 1849
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Liszt gave him money, and a professor in Jena lent him his own out-of-date passport. With it Wagner travelled through Bavaria to Lindau and, on 28 May, crossed Lake Constance into Switzerland. He settled in Zurich, an exile.
+      tr: Liszt ona para verdi; Jena’daki bir profesör de kendi süresi geçmiş pasaportunu ödünç verdi. Wagner bu pasaportla Bavyera üzerinden Lindau’ya gitti ve 28 Mayıs’ta Konstanz Gölü’nü geçip İsviçre’ye girdi. Sürgün olarak Zürih’e yerleşti.
+      de: Liszt gab ihm Geld, und ein Professor in Jena lieh ihm seinen eigenen, nicht mehr gültigen Pass. Damit reiste Wagner durch Bayern nach Lindau und setzte am 28. Mai über den Bodensee in die Schweiz über. Er ließ sich als Verbannter in Zürich nieder.
+    status: P
+  - kind: quote
+    text:
+      en: "“Perform my *Lohengrin*!”"
+      tr: "“*Lohengrin*’imi sahneye koy!”"
+      de: "„Führe meinen *Lohengrin* auf!“"
+    original: "„Führe meinen Lohengrin auf!“"
+    attribution:
+      en: Wagner to Liszt, Paris, 21 April 1850
+      tr: Wagner’den Liszt’e, Paris, 21 Nisan 1850
+      de: Wagner an Liszt, Paris, 21. April 1850
+    status: D
+  - kind: text
+    text:
+      en: Liszt did. He conducted the first performance of *Lohengrin* in Weimar on 28 August 1850, Goethe’s birthday. Wagner, an exile in Switzerland, could not be there. He first heard the whole opera in Vienna, eleven years later.
+      tr: Liszt bunu yaptı. *Lohengrin*’in ilk temsilini 28 Ağustos 1850’de, Goethe’nin doğum gününde, Weimar’da yönetti. İsviçre’de sürgünde olan Wagner orada bulunamadı. Operanın tamamını ilk kez on bir yıl sonra Viyana’da dinledi.
+      de: Liszt tat es. Am 28. August 1850, Goethes Geburtstag, dirigierte er in Weimar die Uraufführung des *Lohengrin*. Wagner, im Schweizer Exil, konnte nicht dabei sein. Die ganze Oper hörte er zum ersten Mal elf Jahre später in Wien.
+    status: D
+  - kind: listen
+    piece: liszt-les-preludes
+    text:
+      en: 'In the same Weimar years Liszt tried something new himself: one movement for orchestra, following a poetic idea. *Les préludes* was the first work ever called a symphonic poem; he conducted its premiere in Weimar in 1854.'
+      tr: 'Aynı Weimar yıllarında Liszt kendisi de yeni bir şey denedi: Şiirsel bir fikri izleyen, tek bölümlük bir orkestra eseri. *Les préludes*, senfonik şiir adını taşıyan ilk eserdi; ilk seslendirmesini 1854’te Weimar’da kendisi yönetti.'
+      de: 'In denselben Weimarer Jahren versuchte Liszt selbst etwas Neues: einen einzigen Satz für Orchester, der einer poetischen Idee folgt. *Les Préludes* war das erste Werk, das den Titel Sinfonische Dichtung trug; die Uraufführung dirigierte er 1854 in Weimar.'
+    status: D
+  - kind: sources
+    items:
+    - Richard Wagner, *My Life* (*Mein Leben*)
+    - "*Correspondence of Wagner and Liszt*, tr. Francis Hueffer (1888)"
+    - "*Briefwechsel zwischen Wagner und Liszt* (1887)"
+- id: liszt-c
+  letter: C
+  free: false
+  year: 1853
+  title:
+    en: The guest who fell asleep
+    tr: Uyuyakalan misafir
+    de: Der Gast, der einschlief
+  place:
+    en: Weimar · June 1853
+    tr: Weimar · Haziran 1853
+    de: Weimar · Juni 1853
+  hook_image: liszt-C
+  cards:
+  - kind: hook
+    text:
+      en: Liszt plays his new piano sonata to a young visitor from Hamburg. The visitor, so the story goes, falls asleep.
+      tr: Liszt yeni piyano sonatını Hamburglu genç bir konuğa çalıyor. Anlatılana göre konuk uyuyakalıyor.
+      de: Liszt spielt einem jungen Gast aus Hamburg seine neue Klaviersonate vor. Der Gast, so wird erzählt, schläft ein.
+    status: P
+  - kind: text
+    text:
+      en: Johannes Brahms, twenty and unknown, was on tour with the violinist Ede Reményi. In June 1853 they called on Liszt at the Altenburg, the large house in Weimar where he lived with Princess Carolyne and gathered young musicians around him.
+      tr: Yirmi yaşındaki, henüz tanınmayan Johannes Brahms, kemancı Ede Reményi’yle turnedeydi. Haziran 1853’te Weimar’da Liszt’i, Prenses Carolyne’le birlikte yaşadığı ve genç müzisyenleri çevresinde topladığı büyük ev Altenburg’da ziyaret ettiler.
+      de: Johannes Brahms, zwanzig und unbekannt, war mit dem Geiger Ede Reményi auf Konzertreise. Im Juni 1853 besuchten sie Liszt auf der Altenburg, dem großen Haus in Weimar, in dem er mit Fürstin Carolyne lebte und junge Musiker um sich versammelte.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Weimar,_Th%C3%BCringen_-_Altenburg_(Liszts_Wohnung)_(Zeno_Ansichtskarten).jpg
+      credit: The Altenburg, postcard c. 1900
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Brahms was too nervous to play. So Liszt picked up one of his manuscripts, a scherzo in a barely legible hand, and played it at sight, commenting as he went. Brahms, wrote the American pianist William Mason, who was there, was “amazed and delighted”.
+      tr: Brahms çalamayacak kadar heyecanlıydı. Bunun üzerine Liszt onun el yazmalarından birini, zar zor okunan bir scherzo’yu aldı ve ilk görüşte çaldı, bir yandan da yorumlar yaptı. Orada bulunan Amerikalı piyanist William Mason’a göre Brahms “hem şaşırmış hem de sevinmişti”.
+      de: Brahms war zu nervös, um zu spielen. Also nahm Liszt eines seiner Manuskripte, ein kaum lesbar geschriebenes Scherzo, spielte es vom Blatt und kommentierte dabei. Brahms sei verblüfft und entzückt gewesen, schrieb der amerikanische Pianist William Mason, der dabei war.
+    status: D
+  - kind: text
+    text:
+      en: Then someone asked Liszt to play his own new sonata. At a tender passage he glanced at Brahms and found him dozing in his chair. Liszt played on to the end, rose and left the room. That is the story Mason told.
+      tr: Sonra biri Liszt’ten kendi yeni sonatını çalmasını istedi. Liszt duygulu bir pasajda Brahms’a göz attı ve onu koltuğunda uyuklarken buldu. Sonata sonuna kadar çaldı, kalktı ve odadan çıktı. Mason’ın anlattığı hikâye bu.
+      de: Dann bat jemand Liszt, seine eigene neue Sonate zu spielen. An einer innigen Stelle blickte er zu Brahms hinüber und sah ihn in seinem Sessel dösen. Liszt spielte bis zum Schluss, stand auf und verließ den Raum. So jedenfalls erzählte es Mason.
+    status: P
+  - kind: text
+    text:
+      en: 'Mason wrote it down nearly fifty years later, and he had not seen it himself: Brahms was hidden from his view, and Reményi told him afterwards. The only other witness Mason could ask remembered the visit, but said nothing of the doze.'
+      tr: 'Mason bunu yaklaşık elli yıl sonra yazdı ve olayı kendi gözüyle görmemişti: Brahms onun göremeyeceği bir yerde oturuyordu, olanları ona sonradan Reményi anlattı. Mason’ın sorabildiği tek öteki tanık ziyareti hatırlıyordu, ama uyuklamadan hiç söz etmedi.'
+      de: 'Mason schrieb das fast fünfzig Jahre später auf, und er hatte es nicht selbst gesehen: Brahms saß außerhalb seines Blickfelds, Reményi erzählte es ihm hinterher. Der einzige andere Zeuge, den Mason fragen konnte, erinnerte sich an den Besuch, aber nicht an das Dösen.'
+    status: D
+  - kind: text
+    text:
+      en: Whatever happened, the two went separate ways. In 1860 Brahms, Joachim and two other musicians signed a statement against the “New German” school around Liszt. It reached the press too early and was mocked. Brahms never joined a public quarrel again.
+      tr: Ne olduysa oldu, ikisinin yolları ayrıldı. 1860’ta Brahms, Joachim ve iki müzisyen daha, Liszt’in çevresindeki “Yeni Alman” okuluna karşı bir bildiri imzaladı. Bildiri basına vaktinden önce sızdı ve alaya alındı. Brahms bir daha hiçbir açık tartışmaya katılmadı.
+      de: Was auch geschehen war, die beiden gingen getrennte Wege. 1860 unterzeichneten Brahms, Joachim und zwei weitere Musiker eine Erklärung gegen die „Neudeutsche Schule“ um Liszt. Sie gelangte zu früh an die Presse und wurde verspottet. An öffentlichen Fehden beteiligte sich Brahms nie wieder.
+    status: D
+  - kind: listen
+    piece: liszt-piano-sonata
+    text:
+      en: Liszt had finished the sonata that February. Critics were hostile at first; today it is one of the summits of the piano repertoire. See whether you stay awake.
+      tr: Liszt sonatı o şubat bitirmişti. Eleştirmenler önce düşmanca karşıladı; bugün piyano repertuvarının doruklarından biri. Bakalım siz uyanık kalabilecek misiniz.
+      de: Liszt hatte die Sonate im Februar vollendet. Die Kritik war zunächst feindselig; heute gehört sie zu den Gipfeln der Klavierliteratur. Mal sehen, ob Sie wach bleiben.
+    status: D
+  - kind: sources
+    items:
+    - William Mason, *Memories of a Musical Life* (1901)
+    - Florence May, *The Life of Johannes Brahms* (1905)
+- id: liszt-d
+  letter: D
+  free: false
+  year: 1865
+  title:
+    en: The wedding that did not happen
+    tr: Gerçekleşmeyen düğün
+    de: Die Hochzeit, die nicht stattfand
+  place:
+    en: Rome · April 1865
+    tr: Roma · Nisan 1865
+    de: Rom · April 1865
+  hook_image: liszt-D
+  cards:
+  - kind: hook
+    text:
+      en: Liszt, 53, gives a farewell concert. A few days later he puts on the black cassock of an abbé.
+      tr: 53 yaşındaki Liszt bir veda konseri veriyor. Birkaç gün sonra bir abbé’nin, yani alt dereceden bir din adamının siyah cüppesini giyiyor.
+      de: Liszt, 53, gibt ein Abschiedskonzert. Wenige Tage später legt er die schwarze Soutane eines Abbé an.
+    status: D
+  - kind: text
+    text:
+      en: In 1847, in Kiev, Liszt had met Princess Carolyne zu Sayn-Wittgenstein. She left her husband and lived with Liszt in Weimar. As Catholics, they could marry only if the Church annulled her marriage. In 1860, after years of effort, she seemed to have won.
+      tr: Liszt 1847’de Kiev’de Prenses Carolyne zu Sayn-Wittgenstein’la tanışmıştı. Carolyne kocasını bırakıp Liszt’le Weimar’da yaşadı. Katolik oldukları için evlenebilmeleri, Kilise’nin Carolyne’in evliliğini geçersiz saymasına bağlıydı. 1860’ta, yıllar süren uğraştan sonra, bunu başarmış görünüyordu.
+      de: 1847 hatte Liszt in Kiew die Fürstin Carolyne zu Sayn-Wittgenstein kennengelernt. Sie verließ ihren Mann und lebte mit Liszt in Weimar. Als Katholiken konnten sie nur heiraten, wenn die Kirche ihre Ehe für nichtig erklärte. 1860, nach jahrelangem Ringen, schien sie am Ziel.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Carolyne_von_Sayn-Wittgenstein_1847.png
+      credit: Daguerreotype of Carolyne zu Sayn-Wittgenstein, 1847 (detail)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: The wedding was set for Rome on 22 October 1861, Liszt’s fiftieth birthday. When he arrived the day before, the permission had been withdrawn. Her husband’s family, and perhaps the tsar, may have intervened. They never married.
+      tr: Düğün Roma’da, 22 Ekim 1861’de, Liszt’in ellinci doğum gününde yapılacaktı. Liszt bir gün önce geldiğinde izin geri alınmıştı. Belki Carolyne’in kocasının ailesi, belki de çar araya girmişti. Hiç evlenmediler.
+      de: Die Hochzeit war für den 22. Oktober 1861 in Rom angesetzt, Liszts 50. Geburtstag. Als er am Tag zuvor eintraf, war die Erlaubnis zurückgezogen. Vielleicht hatten die Familie ihres Mannes und sogar der Zar eingegriffen. Sie heirateten nie.
+    status: P
+  - kind: text
+    text:
+      en: More losses followed. His son Daniel had died in 1859, aged twenty; in 1862 his daughter Blandine died, aged twenty-six. In 1863 Liszt moved into rooms at the small monastery of the Madonna del Rosario, just outside Rome.
+      tr: Ardından başka kayıplar geldi. Oğlu Daniel 1859’da yirmi yaşında ölmüştü; 1862’de kızı Blandine yirmi altı yaşında öldü. Liszt 1863’te Roma’nın hemen dışındaki küçük Madonna del Rosario manastırında birkaç odaya taşındı.
+      de: Weitere Verluste folgten. Sein Sohn Daniel war 1859 mit zwanzig gestorben; 1862 starb seine Tochter Blandine mit sechsundzwanzig. 1863 bezog Liszt Räume im kleinen Kloster Madonna del Rosario vor den Toren Roms.
+    status: D
+  - kind: text
+    text:
+      en: On 21 April 1865 he played at a farewell concert in the Palazzo Barberini. Days later he received the tonsure, and in July the four minor orders. He was not a priest, but from then on he was “Abbé Liszt”.
+      tr: 21 Nisan 1865’te Palazzo Barberini’deki bir veda konserinde çaldı. Birkaç gün sonra saçının tepesi tıraş edilerek din adamlığına ilk adımı attı, temmuzda da dört alt dereceyi aldı. Rahip değildi, ama artık “Abbé Liszt”ti.
+      de: Am 21. April 1865 spielte er bei einem Abschiedskonzert im Palazzo Barberini. Wenige Tage später empfing er die Tonsur, im Juli die vier niederen Weihen. Priester war er nicht, aber von nun an hieß er „Abbé Liszt“.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Franz_Liszt_%C3%A0_Paris_-_(photogr._de)_Pierre_Petit_-_btv1b10524921q_(2_of_2).jpg
+      credit: Pierre Petit’s photograph of Liszt, Paris, 1866
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: quote
+    text:
+      en: "“Mephistopheles disguised as an abbé.”"
+      tr: "“Abbé kılığına girmiş Mefistofeles.”"
+      de: "„Mephistopheles als Abbé verkleidet.“"
+    original: "„Mephistopheles als Abbé verkleidet.“"
+    attribution:
+      en: Ferdinand Gregorovius, historian, on seeing Liszt step out of a cab in Rome, diary, 7 May 1865
+      tr: Tarihçi Ferdinand Gregorovius, Liszt’in Roma’da bir kiralık arabadan inişini görünce, günlük, 7 Mayıs 1865
+      de: der Historiker Ferdinand Gregorovius, als er Liszt in Rom aus einem Mietwagen steigen sah, Tagebuch, 7. Mai 1865
+    status: D
+  - kind: text
+    text:
+      en: Carolyne stayed in Rome and wrote a vast work on the Church in twenty-four volumes. From 1872 Liszt divided his year between Rome, Weimar and Budapest, teaching without fees. He died in 1886; she outlived him by seven months.
+      tr: Carolyne Roma’da kaldı ve Kilise üzerine yirmi dört ciltlik dev bir eser yazdı. Liszt 1872’den itibaren yılını Roma, Weimar ve Budapeşte arasında bölüştürdü, ücret almadan ders verdi. 1886’da öldü; Carolyne ondan yedi ay sonra öldü.
+      de: Carolyne blieb in Rom und schrieb ein riesiges Werk über die Kirche in vierundzwanzig Bänden. Ab 1872 teilte Liszt sein Jahr zwischen Rom, Weimar und Budapest und unterrichtete ohne Honorar. Er starb 1886; sie überlebte ihn um sieben Monate.
+    status: D
+  - kind: listen
+    piece: liszt-les-preludes
+    text:
+      en: 'Years before, in Weimar, he had printed a preface above an orchestral piece. It asks: what is our life but a series of preludes to an unknown song, whose first solemn note is sounded by death?'
+      tr: 'Yıllar önce Weimar’da bir orkestra eserinin başına bir önsöz koymuştu. Önsöz şunu sorar: Hayatımız, ilk ağırbaşlı notasını ölümün çaldığı bilinmeyen bir şarkıya yapılan bir dizi prelüdden başka nedir?'
+      de: Jahre zuvor, in Weimar, hatte er einem Orchesterwerk ein Vorwort vorangestellt. Es fragt, was unser Leben anderes sei als eine Folge von Präludien zu einem unbekannten Gesang, dessen ersten feierlichen Ton der Tod anstimmt.
+    status: D
+  - kind: sources
+    items:
+    - Ferdinand Gregorovius, *Römische Tagebücher* (1892)
+    - "*Letters of Franz Liszt*, vol. 2, ed. La Mara, tr. Constance Bache (1894)"

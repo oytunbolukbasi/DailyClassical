@@ -1,0 +1,101 @@
+piece: beethoven-egmont-overture
+questions:
+  - id: beethoven-egmont-overture-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Beethoven wrote the Egmont Overture for a revival of a tragedy at Vienna’s court theatre in 1810. Who wrote the play?"
+      tr: "Beethoven, Egmont Uvertürü’nü 1810’da Viyana saray tiyatrosunda yeniden sahnelenen bir tragedya için yazdı. Oyunun yazarı kim?"
+      de: "Beethoven schrieb die Ouvertüre zu Egmont 1810 für eine Neuinszenierung am Wiener Hoftheater. Wer schrieb das Stück?"
+    options:
+      - { en: "Johann Wolfgang von Goethe", tr: "Johann Wolfgang von Goethe", de: "Johann Wolfgang von Goethe" }
+      - { en: "Friedrich Schiller", tr: "Friedrich Schiller", de: "Friedrich Schiller" }
+      - { en: "William Shakespeare", tr: "William Shakespeare", de: "William Shakespeare" }
+      - { en: "Gotthold Ephraim Lessing", tr: "Gotthold Ephraim Lessing", de: "Gotthold Ephraim Lessing" }
+    answer: 0
+    fact:
+      en: "Beethoven, who revered the poet, wrote that he composed the music “purely out of love for the poet” and took no fee from the theatre."
+      tr: "Şaire hayran olan Beethoven, müziği “yalnızca şaire duyduğu sevgiden” yazdığını belirtti ve tiyatrodan ücret almadı."
+      de: "Beethoven verehrte Goethe; er schrieb, er habe die Musik „bloß aus Liebe zum Dichter geschrieben“, und nahm vom Theater kein Honorar."
+    links: [beethoven-egmont-overture]
+    source: "app: content/en/pieces/beethoven-egmont-overture.md (The big picture)"
+
+  - id: beethoven-egmont-overture-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The hero of Egmont dies. How does Beethoven’s overture end?"
+      tr: "Egmont’un kahramanı ölüyor. Beethoven’ın uvertürü nasıl bitiyor?"
+      de: "Der Held in Egmont stirbt. Wie endet Beethovens Ouvertüre?"
+    options:
+      - { en: "In a victory march, in the major", tr: "Majörde bir zafer marşıyla", de: "Mit einem Siegesmarsch in Dur" }
+      - { en: "In a quiet funeral march", tr: "Sessiz bir cenaze marşıyla", de: "Mit einem leisen Trauermarsch" }
+      - { en: "Fading into silence", tr: "Sessizliğe karışarak", de: "Im Verklingen" }
+      - { en: "On a single drum stroke", tr: "Tek bir davul vuruşuyla", de: "Mit einem einzelnen Paukenschlag" }
+    answer: 0
+    fact:
+      en: "Goethe’s play itself ends with what he calls a “victory symphony”: the hero is dead, but his cause wins."
+      tr: "Goethe’nin oyunu da onun “zafer senfonisi” dediği bir müzikle bitiyor: Kahraman ölüyor ama davası kazanıyor."
+      de: "Auch Goethes Drama endet mit dem, was er eine „Siegessymphonie“ nennt: Der Held ist tot, doch seine Sache siegt."
+    links: [beethoven-egmont-overture]
+    source: "app: content/en/pieces/beethoven-egmont-overture.md (The big picture; Threads)"
+
+  - id: beethoven-egmont-overture-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Beethoven wrote the Egmont music in 1809–10, when a foreign army occupied Vienna. Whose?"
+      tr: "Beethoven Egmont müziğini 1809–10’da, Viyana yabancı bir ordunun işgali altındayken yazdı. Kimin ordusu?"
+      de: "Beethoven schrieb die Egmont-Musik 1809–1810, als eine fremde Armee Wien besetzt hielt. Wessen Armee?"
+    options:
+      - { en: "Napoleon’s", tr: "Napolyon’un", de: "Napoleons" }
+      - { en: "The Russian tsar’s", tr: "Rus çarının", de: "Die des russischen Zaren" }
+      - { en: "The King of Prussia’s", tr: "Prusya kralının", de: "Die des Königs von Preußen" }
+      - { en: "The Ottoman sultan’s", tr: "Osmanlı padişahının", de: "Die des osmanischen Sultans" }
+    answer: 0
+    fact:
+      en: "A play about a man who dies resisting a foreign power had a clear meaning for its Viennese audience."
+      tr: "Yabancı bir güce direnirken ölen bir adamı anlatan oyun, Viyanalı seyirci için açık bir anlam taşıyordu."
+      de: "Ein Stück über einen Mann, der im Widerstand gegen eine fremde Macht stirbt, hatte für das Wiener Publikum eine klare Bedeutung."
+    links: [beethoven-egmont-overture]
+    source: "app: content/en/pieces/beethoven-egmont-overture.md (Threads)"
+
+  - id: beethoven-egmont-overture-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The real Count Egmont stood up against Spanish rule and was beheaded in 1568. In which city’s main square?"
+      tr: "Gerçek Kont Egmont, İspanyol yönetimine karşı çıktı ve 1568’de başı kesildi. Hangi şehrin ana meydanında?"
+      de: "Der historische Graf Egmont widersetzte sich der spanischen Herrschaft und wurde 1568 enthauptet. Auf dem Hauptplatz welcher Stadt?"
+    options:
+      - { en: "Brussels", tr: "Brüksel", de: "Brüssel" }
+      - { en: "Amsterdam", tr: "Amsterdam", de: "Amsterdam" }
+      - { en: "Madrid", tr: "Madrid", de: "Madrid" }
+      - { en: "Antwerp", tr: "Anvers", de: "Antwerpen" }
+    answer: 0
+    fact:
+      en: "His death helped start the revolt that led to the independence of the Netherlands."
+      tr: "Ölümü, Hollanda’nın bağımsızlığına giden ayaklanmanın başlamasına katkıda bulundu."
+      de: "Sein Tod trug dazu bei, den Aufstand auszulösen, der zur Unabhängigkeit der Niederlande führte."
+    links: [beethoven-egmont-overture]
+    source: "app: content/en/pieces/beethoven-egmont-overture.md (The big picture)"
+
+  - id: beethoven-egmont-overture-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Beethoven sent Goethe the Egmont score and wrote to him in 1811. Where did the two men finally meet, in the summer of 1812?"
+      tr: "Beethoven Egmont’un partisyonunu Goethe’ye gönderdi ve 1811’de ona mektup yazdı. İkisi sonunda 1812 yazında nerede tanıştı?"
+      de: "Beethoven ließ Goethe die Egmont-Partitur schicken und schrieb ihm 1811. Wo trafen sich die beiden schließlich im Sommer 1812?"
+    options:
+      - { en: "Teplitz", tr: "Teplitz", de: "Teplitz" }
+      - { en: "Weimar", tr: "Weimar", de: "Weimar" }
+      - { en: "Vienna", tr: "Viyana", de: "Wien" }
+      - { en: "Bonn", tr: "Bonn", de: "Bonn" }
+    answer: 0
+    fact:
+      en: "The overture had already been printed on its own in December 1810, well before the rest of the Egmont music, and has been a concert favourite ever since."
+      tr: "Uvertür, Egmont müziğinin geri kalanından çok önce, Aralık 1810’da ayrı olarak basılmıştı; o günden beri konserlerin gözdesi."
+      de: "Die Ouvertüre war schon im Dezember 1810 einzeln gedruckt worden, lange vor der übrigen Egmont-Musik, und ist seither ein Konzertliebling."
+    links: [beethoven-egmont-overture]
+    source: "app: content/en/pieces/beethoven-egmont-overture.md (The big picture; Threads)"

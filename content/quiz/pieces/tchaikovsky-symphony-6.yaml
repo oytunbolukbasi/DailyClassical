@@ -1,0 +1,100 @@
+piece: tchaikovsky-symphony-6
+questions:
+  - id: tchaikovsky-symphony-6-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The second movement of the Pathétique sounds like a waltz but limps slightly. How many beats are in each bar?"
+      tr: "Patetik’in ikinci bölümü vals gibi duyulur ama hafifçe aksar. Her ölçüde kaç vuruş vardır?"
+      de: "Der zweite Satz der Pathétique klingt wie ein Walzer, hinkt aber leicht. Wie viele Schläge hat jeder Takt?"
+    options:
+      - { en: "Five", tr: "Beş", de: "Fünf" }
+      - { en: "Three", tr: "Üç", de: "Drei" }
+      - { en: "Four", tr: "Dört", de: "Vier" }
+      - { en: "Seven", tr: "Yedi", de: "Sieben" }
+    answer: 0
+    fact:
+      en: "To feel the lilt, count “one-two, one-two-three”: every bar is two beats plus three."
+      tr: "Salınımı hissetmek için “bir-iki, bir-iki-üç” diye say: Her ölçü iki artı üç vuruştur."
+      de: "Wer den Schwung spüren will, zählt „eins-zwei, eins-zwei-drei“: Jeder Takt besteht aus zwei plus drei Schlägen."
+    links: [tchaikovsky-symphony-6]
+    source: "app: content/en/pieces/tchaikovsky-symphony-6.md (II. Allegro con grazia)"
+
+  - id: tchaikovsky-symphony-6-q2
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? The Russian title of Tchaikovsky’s Sixth Symphony, “Pathétique”, means “pathetic”."
+      tr: "Efsane mi, gerçek mi? Çaykovski’nin 6. Senfonisi’nin Rusça başlığı “Patetik”, “acınası” anlamına gelir."
+      de: "Mythos oder Wahrheit? Der russische Titel von Tschaikowskys 6. Sinfonie, „Pathétique“, bedeutet „erbärmlich“."
+    answer: myth
+    verdict:
+      en: "Myth. It means “passionate” or “full of feeling”."
+      tr: "Efsane. “Tutkulu” ya da “duygu dolu” anlamına gelir."
+      de: "Mythos. Er bedeutet „leidenschaftlich“ oder „voller Gefühl“."
+    fact:
+      en: "Tchaikovsky dedicated the symphony to his nephew, Vladimir Davydov."
+      tr: "Çaykovski senfoniyi yeğeni Vladimir Davıdov’a ithaf etti."
+      de: "Tschaikowsky widmete die Sinfonie seinem Neffen Wladimir Dawydow."
+    links: [tchaikovsky-symphony-6]
+    source: "app: content/en/pieces/tchaikovsky-symphony-6.md (The big picture)"
+
+  - id: tchaikovsky-symphony-6-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Tchaikovsky reverses the usual order in the Pathétique. What kind of movement comes last?"
+      tr: "Çaykovski Patetik’te alışılmış sırayı tersine çevirir. En sonda nasıl bir bölüm gelir?"
+      de: "In der Pathétique kehrt Tschaikowsky die übliche Reihenfolge um. Welche Art Satz steht am Schluss?"
+    options:
+      - { en: "A slow lament that fades away", tr: "Sönüp giden yavaş bir ağıt", de: "Eine langsame, verlöschende Klage" }
+      - { en: "A thrilling march", tr: "Coşkulu bir marş", de: "Ein mitreißender Marsch" }
+      - { en: "A quick waltz", tr: "Hızlı bir vals", de: "Ein schneller Walzer" }
+      - { en: "A choral hymn", tr: "Korolu bir ilahi", de: "Ein Chorhymnus" }
+    answer: 0
+    fact:
+      en: "The march comes third and sounds so much like a finale that audiences often applaud there."
+      tr: "Marş üçüncü sırada gelir ve öylesine final gibi duyulur ki dinleyiciler sık sık orada alkışlar."
+      de: "Der Marsch steht an dritter Stelle und klingt so sehr nach Finale, dass das Publikum dort oft applaudiert."
+    links: [tchaikovsky-symphony-6]
+    source: "app: content/en/pieces/tchaikovsky-symphony-6.md (The big picture; III; IV)"
+
+  - id: tchaikovsky-symphony-6-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Tchaikovsky conducted the premiere of the Pathétique in St Petersburg in October 1893. How long afterwards did he die?"
+      tr: "Çaykovski Patetik’in ilk seslendirilişini Ekim 1893’te St. Petersburg’da yönetti. Bundan ne kadar sonra öldü?"
+      de: "Tschaikowsky dirigierte die Uraufführung der Pathétique im Oktober 1893 in Sankt Petersburg. Wie lange danach starb er?"
+    options:
+      - { en: "Nine days", tr: "Dokuz gün", de: "Neun Tage" }
+      - { en: "Nine weeks", tr: "Dokuz hafta", de: "Neun Wochen" }
+      - { en: "Nine months", tr: "Dokuz ay", de: "Neun Monate" }
+      - { en: "Two years", tr: "İki yıl", de: "Zwei Jahre" }
+    answer: 0
+    fact:
+      en: "He said the symphony had a secret story, and never revealed it."
+      tr: "Senfoninin gizli bir öyküsü olduğunu söyledi ve bunu hiç açıklamadı."
+      de: "Er sagte, die Sinfonie habe ein geheimes Programm, verriet es aber nie."
+    links: [tchaikovsky-symphony-6]
+    source: "app: content/en/pieces/tchaikovsky-symphony-6.md (The big picture)"
+
+  - id: tchaikovsky-symphony-6-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "No single instrument plays the opening melody of the Pathétique’s finale. How does Tchaikovsky write it?"
+      tr: "Patetik’in finalindeki açılış melodisini tek bir çalgı çalmaz. Çaykovski onu nasıl yazmıştır?"
+      de: "Kein einzelnes Instrument spielt die Anfangsmelodie im Finale der Pathétique. Wie hat Tschaikowsky sie gesetzt?"
+    options:
+      - { en: "Split between 1st and 2nd violins", tr: "1. ve 2. kemanlar arasında bölünmüş", de: "Auf 1. und 2. Violinen verteilt" }
+      - { en: "Passed from flute to oboe", tr: "Flütten obuaya aktarılmış", de: "Von Flöte zu Oboe weitergereicht" }
+      - { en: "Shared by horns and trombones", tr: "Kornolarla trombonlar arasında", de: "Auf Hörner und Posaunen verteilt" }
+      - { en: "Split between cellos and basses", tr: "Çellolarla kontrbaslar arasında", de: "Auf Celli und Bässe verteilt" }
+    answer: 0
+    fact:
+      en: "The score runs from fff down to pppppp, its softest marking, where a solo clarinet fades a melody almost to nothing."
+      tr: "Partisyon fff’den pppppp’ye kadar iner; bu en sessiz işarette solo bir klarnet ezgiyi neredeyse hiçliğe kadar söndürür."
+      de: "Die Partitur reicht von fff bis pppppp, ihrer leisesten Angabe, bei der eine Soloklarinette eine Melodie fast bis ins Nichts verklingen lässt."
+    links: [tchaikovsky-symphony-6]
+    source: "app: content/en/pieces/tchaikovsky-symphony-6.md (IV, A hidden trick; I, Listening stops; Threads)"

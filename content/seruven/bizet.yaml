@@ -1,0 +1,142 @@
+# Generated from content/drafts/seruven/bizet.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: bizet
+moments:
+- id: bizet-b
+  letter: B
+  free: false
+  year: 1856
+  title:
+    en: An omelette and a prize
+    tr: Bir omlet ve bir ödül
+    de: Ein Omelett und ein Preis
+  place:
+    en: Paris · 9 April 1857
+    tr: Paris · 9 Nisan 1857
+    de: Paris · 9. April 1857
+  hook_image: bizet-B
+  cards:
+  - kind: hook
+    text:
+      en: A one-act operetta by an eighteen-year-old student opens at Offenbach’s little theatre. Its best-known number is about an omelette.
+      tr: On sekiz yaşında bir öğrencinin tek perdelik opereti Offenbach’ın küçük tiyatrosunda sahneye çıkıyor. En bilinen bölümü bir omlet hakkında.
+      de: Im kleinen Theater Offenbachs kommt die einaktige Operette eines achtzehnjährigen Studenten heraus. Ihre bekannteste Nummer handelt von einem Omelett.
+    status: D
+  - kind: text
+    text:
+      en: 'In 1856 Jacques Offenbach, whose Bouffes-Parisiens had opened the year before, held a competition for young composers: write a one-act operetta for his stage. Seventy-eight entries came in. Georges Bizet, a Conservatoire student of seventeen, was one of them.'
+      tr: '1856’da, Bouffes-Parisiens tiyatrosunu bir yıl önce açmış olan Jacques Offenbach genç besteciler için bir yarışma düzenledi: Sahnesi için tek perdelik bir operet yazmak. Yetmiş sekiz başvuru geldi. On yedi yaşındaki Konservatuvar öğrencisi Georges Bizet de aralarındaydı.'
+      de: '1856 veranstaltete Jacques Offenbach, dessen Bouffes-Parisiens ein Jahr zuvor eröffnet worden waren, einen Wettbewerb für junge Komponisten: eine einaktige Operette für seine Bühne. Achtundsiebzig Einsendungen gingen ein. Eine stammte von Georges Bizet, einem siebzehnjährigen Studenten des Conservatoire.'
+    status: D
+  - kind: text
+    text:
+      en: Five finalists set the same libretto, *Le docteur Miracle*, by Léon Battu and Ludovic Halévy. A jury led by Daniel Auber could not choose and split the first prize between Bizet and Charles Lecocq, both pupils of Fromental Halévy.
+      tr: 'Beş finalist aynı librettoyu besteledi: Léon Battu ile Ludovic Halévy’nin *Le docteur Miracle*’ı. Daniel Auber’in başkanlığındaki jüri seçim yapamadı ve birincilik ödülünü, ikisi de Fromental Halévy’nin öğrencisi olan Bizet ile Charles Lecocq arasında paylaştırdı.'
+      de: Fünf Finalisten vertonten dasselbe Libretto, *Le docteur Miracle* von Léon Battu und Ludovic Halévy. Eine Jury unter Daniel Auber konnte sich nicht entscheiden und teilte den ersten Preis zwischen Bizet und Charles Lecocq, beide Schüler von Fromental Halévy.
+    status: D
+  - kind: text
+    text:
+      en: Lecocq never quite accepted the tie. He later claimed that Halévy, Bizet’s teacher and a judge, had swayed the jury. The two winners would spend their careers in the same theatres, Lecocq as a master of operetta.
+      tr: Lecocq bu beraberliği hiçbir zaman tam kabullenmedi. Sonradan, Bizet’nin hocası ve jüri üyesi olan Halévy’nin jüriyi etkilediğini ileri sürdü. İki kazanan kariyerlerini aynı tiyatrolarda geçirecekti; Lecocq operetin ustalarından biri olarak.
+      de: Lecocq fand sich mit dem Unentschieden nie ganz ab. Später behauptete er, Halévy, Bizets Lehrer und Mitglied der Jury, habe die Jury beeinflusst. Beide Sieger sollten ihre Laufbahn an denselben Bühnen verbringen, Lecocq als Meister der Operette.
+    status: P
+  - kind: text
+    text:
+      en: The plot is pure farce. In Padua a mayor refuses his daughter Laurette to the officer Silvio. Disguised as a servant, Silvio serves a dreadful omelette, then lets it be known it was poisoned, and returns as the only man who can cure them.
+      tr: Konu katıksız bir güldürü. Padova’da bir belediye başkanı kızı Laurette’i subay Silvio’ya vermek istemez. Silvio uşak kılığında gelip berbat bir omlet pişirir, sonra omletin zehirli olduğunu duyurur ve onları iyileştirebilecek tek kişi olarak geri döner.
+      de: Die Handlung ist reine Posse. In Padua verweigert ein Bürgermeister dem Offizier Silvio seine Tochter Laurette. Silvio kommt als Diener verkleidet, serviert ein grässliches Omelett, lässt dann verbreiten, es sei vergiftet gewesen, und kehrt als der Einzige zurück, der sie heilen kann.
+    status: D
+  - kind: text
+    text:
+      en: 'Both settings were staged at the Bouffes-Parisiens, on alternate nights: Lecocq’s on 8 April 1857, Bizet’s the next evening. Each had eleven performances. Bizet’s score then disappeared from the stage until 1951.'
+      tr: 'İki besteleme de Bouffes-Parisiens’te dönüşümlü olarak sahnelendi: Lecocq’unki 8 Nisan 1857’de, Bizet’ninki ertesi akşam. Her biri on bir kez oynandı. Bizet’nin partisyonu sonra 1951’e kadar sahneden kayboldu.'
+      de: 'Beide Vertonungen wurden an den Bouffes-Parisiens im Wechsel gespielt: die von Lecocq am 8. April 1857, die von Bizet am Abend darauf. Jede erlebte elf Vorstellungen. Bizets Partitur verschwand danach bis 1951 von der Bühne.'
+    status: D
+  - kind: text
+    text:
+      en: The prize opened doors. Bizet became a regular at Offenbach’s Friday evenings, where he met Rossini, who gave him a signed photograph. That year he also won the Prix de Rome, and in January 1858 reached the Villa Medici, which he called paradise.
+      tr: Ödül ona kapılar açtı. Bizet, Offenbach’ın cuma akşamı toplantılarının müdavimi oldu; orada tanıştığı Rossini ona imzalı bir fotoğrafını verdi. Aynı yıl Roma Ödülü’nü de kazandı ve Ocak 1858’de “cennet” dediği Villa Medici’ye ulaştı.
+      de: Der Preis öffnete Türen. Bizet wurde Stammgast bei Offenbachs Freitagabenden, wo er Rossini kennenlernte, der ihm eine signierte Fotografie schenkte. Im selben Jahr gewann er auch den Prix de Rome und erreichte im Januar 1858 die Villa Medici, die er ein Paradies nannte.
+    status: D
+  - kind: listen
+    piece: bizet-carmen-suite-1
+    text:
+      en: One of his librettists that spring, Ludovic Halévy, would co-write the words of *Carmen* for him eighteen years later.
+      tr: O ilkbaharki librettistlerinden Ludovic Halévy, on sekiz yıl sonra onun için *Carmen*’in librettosunu ortaklaşa yazacaktı.
+      de: Einer seiner Librettisten jenes Frühjahrs, Ludovic Halévy, sollte achtzehn Jahre später für ihn das Libretto von *Carmen* mitverfassen.
+    status: D
+  - kind: sources
+    items:
+    - Palazzetto Bru Zane, “Le Docteur Miracle (Battu & L. Halévy / Bizet)”
+    - Wikipedia, “Georges Bizet” and “Le docteur Miracle”
+- id: bizet-a
+  letter: A
+  free: true
+  year: 1875
+  title:
+    en: Carmen’s three months
+    tr: Carmen’in üç ayı
+    de: Carmens drei Monate
+  place:
+    en: Paris · 3 March 1875
+    tr: Paris · 3 Mart 1875
+    de: Paris · 3. März 1875
+  hook_image: bizet-A
+  cards:
+  - kind: hook
+    text:
+      en: That morning the papers announce Georges Bizet’s Legion of Honour. That evening his new opera opens at the Opéra-Comique.
+      tr: O sabah gazeteler Georges Bizet’ye Legion d’Honneur nişanı verildiğini duyuruyor. O akşam yeni operası Opéra-Comique’te sahneye çıkıyor.
+      de: Am Morgen melden die Zeitungen, dass Georges Bizet in die Ehrenlegion aufgenommen wird. Am Abend wird seine neue Oper an der Opéra-Comique uraufgeführt.
+    status: D
+  - kind: text
+    text:
+      en: "*Carmen* had frightened the theatre from the start. One of its two directors, Adolphe de Leuven, thought the story far too risqué for a family theatre and left early in 1874. In rehearsal the orchestra called parts of the score unplayable."
+      tr: "*Carmen* tiyatroyu en başından ürkütmüştü. İki müdürden biri olan Adolphe de Leuven, hikâyeyi bir aile tiyatrosu için fazla açık saçık bulmuş ve 1874’ün başında görevinden ayrılmıştı. Provalarda orkestra, partisyonun bazı bölümlerini çalınamaz buldu."
+      de: "*Carmen* hatte dem Theater von Anfang an Angst gemacht. Einer der beiden Direktoren, Adolphe de Leuven, hielt den Stoff für ein Familientheater für viel zu anstößig und ging Anfang 1874. Bei den Proben nannte das Orchester Teile der Partitur unspielbar."
+    status: D
+  - kind: text
+    text:
+      en: The chorus was dismayed too. They were used to standing in line and singing; now they had to act as individuals, smoking and fighting on stage. Only the Carmen, Célestine Galli-Marié, was delighted with her part from the start.
+      tr: Koro da şaşkındı. Sıra hâlinde durup şarkı söylemeye alışkındılar; şimdi sahnede tek tek oynamaları, sigara içip kavga etmeleri gerekiyordu. Rolünden en başından memnun olan tek kişi Carmen’i oynayan Célestine Galli-Marié’ydi.
+      de: Auch der Chor war bestürzt. Er war gewohnt, in einer Reihe zu stehen und zu singen; jetzt sollten die Sängerinnen und Sänger einzeln spielen, auf der Bühne rauchen und raufen. Nur die Carmen, Célestine Galli-Marié, war von Anfang an begeistert von ihrer Rolle.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Atelier_Nadar_-_Galli-Mari%C3%A9_in_Bizet%27s_Carmen.jpg
+      credit: Atelier Nadar, Célestine Galli-Marié as Carmen
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: On the night, the first act was applauded, with many curtain calls. After the Toreador’s song the house cooled; in the third act only Micaëla’s aria was clapped, and the last act was received in icy silence. Most critics were hostile.
+      tr: O gece birinci perde alkışlandı, oyuncular defalarca selamlamaya çıktı. Toreador’un şarkısından sonra salon soğudu; üçüncü perdede yalnızca Micaëla’nın aryası alkış aldı, son perde ise buz gibi bir sessizlikle karşılandı. Eleştirmenlerin çoğu düşmancaydı.
+      de: Am Premierenabend wurde der erste Akt beklatscht, mit vielen Vorhängen. Nach dem Torero-Lied kühlte der Saal ab; im dritten Akt erhielt nur Micaëlas Arie Beifall, der letzte Akt wurde in eisigem Schweigen aufgenommen. Die meisten Kritiker waren feindselig.
+    status: D
+  - kind: text
+    text:
+      en: Bizet believed the opera had failed. Yet it stayed on, and on 2 June it reached its 33rd performance. Bizet was at Bougival, on the Seine near Paris, exhausted and unwell. He had gone swimming in the river.
+      tr: Bizet operanın başarısız olduğuna inanıyordu. Yine de opera sahnede kaldı ve 2 Haziran’da 33. temsiline ulaştı. Bizet ise Paris yakınlarında, Seine kıyısındaki Bougival’deydi; bitkin ve hastaydı. Nehirde yüzmeye gitmişti.
+      de: Bizet hielt die Oper für gescheitert. Trotzdem blieb sie auf dem Spielplan, und am 2. Juni erlebte sie ihre 33. Vorstellung. Bizet war in Bougival an der Seine bei Paris, erschöpft und krank. Er war im Fluss schwimmen gegangen.
+    status: D
+  - kind: text
+    text:
+      en: On 1 June he was struck by high fever and pain, then what seemed a heart attack. A second attack killed him in the early hours of 3 June, his sixth wedding anniversary. He was 36. More than four thousand people came to his funeral.
+      tr: 1 Haziran’da yüksek ateş ve ağrıyla yatağa düştü, ardından kalp krizine benzer bir nöbet geçirdi. 3 Haziran’ın ilk saatlerinde, altıncı evlilik yıldönümünde, ikinci bir kriz onu öldürdü. 36 yaşındaydı. Cenazesine dört binden fazla kişi geldi.
+      de: Am 1. Juni bekam er hohes Fieber und Schmerzen, dann etwas, das wie ein Herzanfall aussah. Ein zweiter Anfall tötete ihn in den frühen Morgenstunden des 3. Juni, seines sechsten Hochzeitstags. Er war 36. Mehr als viertausend Menschen kamen zu seiner Beerdigung.
+    status: D
+  - kind: text
+    text:
+      en: In October 1875 *Carmen* opened in Vienna and succeeded. Brahms is said to have seen it twenty times; Tchaikovsky called it a masterpiece in every sense. Within a decade it was sung all over the world.
+      tr: Ekim 1875’te *Carmen* Viyana’da sahnelendi ve başarı kazandı. Brahms’ın operayı yirmi kez izlediği söylenir; Çaykovski onu her anlamda bir başyapıt olarak nitelendirdi. On yıl içinde dünyanın her yerinde söyleniyordu.
+      de: Im Oktober 1875 kam *Carmen* in Wien heraus und hatte Erfolg. Brahms soll sie zwanzigmal gesehen haben; Tschaikowsky nannte sie in jeder Hinsicht ein Meisterwerk. Binnen zehn Jahren wurde sie in aller Welt gesungen.
+    status: P
+  - kind: listen
+    piece: bizet-carmen-suite-1
+    text:
+      en: After his death, his friend Ernest Guiraud made concert suites from the opera’s preludes and entr’actes.
+      tr: Ölümünden sonra dostu Ernest Guiraud, operanın prelüdlerinden ve perde aralarından konser süitleri hazırladı.
+      de: Nach seinem Tod stellte sein Freund Ernest Guiraud aus den Vorspielen und Zwischenaktmusiken der Oper Konzertsuiten zusammen.
+    status: D
+  - kind: sources
+    items:
+    - Wikipedia, “Carmen” and “Georges Bizet” (after Winton Dean, *Bizet*, and Hugh Macdonald)
+    - Bizet’s entry in the app

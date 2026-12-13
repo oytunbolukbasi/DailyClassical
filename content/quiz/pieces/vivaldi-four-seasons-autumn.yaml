@@ -1,0 +1,100 @@
+piece: vivaldi-four-seasons-autumn
+questions:
+  - id: vivaldi-four-seasons-autumn-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The finale of Vivaldi’s Autumn is headed “La caccia”. What does it depict?"
+      tr: "Vivaldi’nin Sonbahar’ının finalinin başlığı “La caccia”dır. Neyi anlatır?"
+      de: "Das Finale von Vivaldis Herbst ist mit „La caccia“ überschrieben. Was stellt es dar?"
+    options:
+      - { en: "A hunt at dawn", tr: "Şafakta bir av", de: "Eine Jagd im Morgengrauen" }
+      - { en: "A grape harvest", tr: "Bir bağ bozumu", de: "Eine Weinlese" }
+      - { en: "A storm at sea", tr: "Denizde bir fırtına", de: "Einen Sturm auf See" }
+      - { en: "A village wedding", tr: "Bir köy düğünü", de: "Eine Dorfhochzeit" }
+    answer: 0
+    fact:
+      en: "The solo violin is first the hunt and then the hunted animal, whose running notes grow shorter, weaker and lower as it dies."
+      tr: "Solo keman önce avcı, sonra avlanan hayvandır; hayvan ölürken koşan notaları kısalır, zayıflar ve pesleşir."
+      de: "Die Solovioline ist erst die Jagd, dann das gejagte Tier, dessen Laufnoten kürzer, schwächer und tiefer werden, als es stirbt."
+    links: [vivaldi-four-seasons-autumn]
+    source: "app: content/en/pieces/vivaldi-four-seasons-autumn.md (III. La caccia)"
+
+  - id: vivaldi-four-seasons-autumn-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the first movement of Autumn, the solo violin’s passages grow wilder as the wine flows. Who is it playing?"
+      tr: "Sonbahar’ın ilk bölümünde şarap aktıkça solo kemanın pasajları çılgınlaşır. Solo keman kimi canlandırır?"
+      de: "Im ersten Satz des Herbstes werden die Passagen der Solovioline mit jedem Glas wilder. Wen spielt sie?"
+    options:
+      - { en: "A drunken peasant", tr: "Sarhoş bir köylü", de: "Einen betrunkenen Bauern" }
+      - { en: "A hunting dog", tr: "Bir av köpeği", de: "Einen Jagdhund" }
+      - { en: "A singing bird", tr: "Öten bir kuş", de: "Einen singenden Vogel" }
+      - { en: "A travelling fiddler", tr: "Gezgin bir kemancı", de: "Einen fahrenden Spielmann" }
+    answer: 0
+    fact:
+      en: "Near the end of the movement the drunk falls asleep, and the music slows almost to a stop before the dance returns."
+      tr: "Bölümün sonuna doğru sarhoş uyuyakalır; müzik, dans geri gelmeden önce neredeyse durma noktasına kadar yavaşlar."
+      de: "Gegen Ende des Satzes schläft der Betrunkene ein, und die Musik kommt fast zum Stillstand, bevor der Tanz zurückkehrt."
+    links: [vivaldi-four-seasons-autumn]
+    source: "app: content/en/pieces/vivaldi-four-seasons-autumn.md (I. Allegro)"
+
+  - id: vivaldi-four-seasons-autumn-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? In the slow movement of Autumn, the solo violin sings a long, famous melody."
+      tr: "Efsane mi, gerçek mi? Sonbahar’ın yavaş bölümünde solo keman uzun, ünlü bir ezgi söyler."
+      de: "Mythos oder Wahrheit? Im langsamen Satz des Herbstes singt die Solovioline eine lange, berühmte Melodie."
+    answer: myth
+    verdict:
+      en: "Myth. The soloist hardly plays a solo at all; the movement is made of soft, slowly shifting chords."
+      tr: "Efsane. Solist neredeyse hiç solo çalmaz; bölüm yumuşak, yavaşça kayan akorlardan oluşur."
+      de: "Mythos. Die Solovioline hat hier kaum ein Solo; der Satz besteht aus leisen, langsam gleitenden Akkorden."
+    fact:
+      en: "Vivaldi wrote “sleeping drunkards” over this movement: the whole village is asleep."
+      tr: "Vivaldi bu bölümün üstüne “uyuyan sarhoşlar” yazdı: Bütün köy uykudadır."
+      de: "Über diesen Satz schrieb Vivaldi „Ubriachi dormienti“, schlafende Betrunkene: Das ganze Dorf schläft."
+    links: [vivaldi-four-seasons-autumn]
+    source: "app: content/en/pieces/vivaldi-four-seasons-autumn.md (The big picture; II. Adagio molto)"
+
+  - id: vivaldi-four-seasons-autumn-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In the sleepy slow movement of Autumn, which instrument gently spreads its chords beneath the strings?"
+      tr: "Sonbahar’ın uykulu yavaş bölümünde hangi çalgı yaylıların altında akorlarını yumuşakça yayar?"
+      de: "Welches Instrument breitet im schläfrigen langsamen Satz des Herbstes seine Akkorde sanft unter den Streichern aus?"
+    options:
+      - { en: "The harpsichord", tr: "Klavsen", de: "Das Cembalo" }
+      - { en: "The harp", tr: "Arp", de: "Die Harfe" }
+      - { en: "The organ", tr: "Org", de: "Die Orgel" }
+      - { en: "The guitar", tr: "Gitar", de: "Die Gitarre" }
+    answer: 0
+    fact:
+      en: "In DailyClassical’s recording Trevor Pinnock directs The English Concert from the harpsichord, which matters most in this movement."
+      tr: "DailyClassical’daki kayıtta Trevor Pinnock, The English Concert’i klavsenin başından yönetir; klavsen en çok bu bölümde önem kazanır."
+      de: "In der Aufnahme in DailyClassical leitet Trevor Pinnock The English Concert vom Cembalo aus, das in diesem Satz am meisten zählt."
+    links: [vivaldi-four-seasons-autumn]
+    source: "app: content/en/pieces/vivaldi-four-seasons-autumn.md (II, Main ideas; In this recording)"
+
+  - id: vivaldi-four-seasons-autumn-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Autumn’s sonnet says many peasants end their fun in sleep, “fired by the liquor” of which god?"
+      tr: "Sonbahar’ın sonesine göre köylülerin pek çoğu, hangi tanrının “içkisiyle kızışıp” eğlencesini uykuyla bitirir?"
+      de: "Laut dem Herbstsonett beschließen viele Bauern ihr Vergnügen im Schlaf, erhitzt vom Trank welches Gottes?"
+    options:
+      - { en: "Bacchus", tr: "Bakkhus", de: "Bacchus" }
+      - { en: "Apollo", tr: "Apollon", de: "Apollon" }
+      - { en: "Pan", tr: "Pan", de: "Pan" }
+      - { en: "Mercury", tr: "Merkür", de: "Merkur" }
+    answer: 0
+    fact:
+      en: "The concerto moves from an afternoon party to a night of sleep to the next morning’s hunt."
+      tr: "Konçerto bir öğleden sonra eğlencesinden bir uyku gecesine, oradan da ertesi sabahın avına geçer."
+      de: "Das Konzert führt vom Fest am Nachmittag über eine Nacht im Schlaf bis zur Jagd am nächsten Morgen."
+    links: [vivaldi-four-seasons-autumn]
+    source: "app: content/en/pieces/vivaldi-four-seasons-autumn.md (The big picture; Threads)"

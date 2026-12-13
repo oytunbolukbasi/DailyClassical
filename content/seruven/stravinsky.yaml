@@ -1,0 +1,160 @@
+# Generated from content/drafts/seruven/stravinsky.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: stravinsky
+moments:
+- id: stravinsky-a
+  letter: A
+  free: true
+  year: 1910
+  title:
+    en: The night of the Firebird
+    tr: Ateş Kuşu gecesi
+    de: Die Nacht des Feuervogels
+  place:
+    en: Paris · 25 June 1910
+    tr: Paris · 25 Haziran 1910
+    de: Paris · 25. Juni 1910
+  hook_image: stravinsky-A
+  cards:
+  - kind: hook
+    text:
+      en: At the Opéra, a new Russian ballet ends to cheers. Its composer is twenty-eight. Until tonight, few people in Paris knew his name.
+      tr: Paris Operası’nda yeni bir Rus balesi alkışlar arasında bitiyor. Bestecisi yirmi sekiz yaşında. Bu geceye kadar Paris’te adını bilen pek azdı.
+      de: In der Pariser Oper endet ein neues russisches Ballett unter Jubel. Sein Komponist ist achtundzwanzig. Bis zu diesem Abend kannten in Paris nur wenige seinen Namen.
+    status: D
+  - kind: text
+    text:
+      en: In February 1909, in St Petersburg, the impresario Sergei Diaghilev heard two new orchestral pieces by a pupil of Rimsky-Korsakov. He liked their colour and hired the young Igor Stravinsky to orchestrate Chopin for his ballet company in Paris.
+      tr: Şubat 1909’da St. Petersburg’da impresaryo Sergey Diaghilev, Rimski-Korsakov’un bir öğrencisinin iki yeni orkestra eserini dinledi. Renkleri hoşuna gitti ve genç İgor Stravinski’yi, Paris’teki bale topluluğu için Chopin orkestrasyonları yapmakla görevlendirdi.
+      de: Im Februar 1909 hörte der Impresario Sergei Djagilew in Sankt Petersburg zwei neue Orchesterstücke eines Schülers von Rimski-Korsakow. Ihm gefielen ihre Farben, und er beauftragte den jungen Igor Strawinsky, für seine Ballettkompanie in Paris Chopin zu instrumentieren.
+    status: D
+  - kind: text
+    text:
+      en: 'For 1910 Diaghilev wanted a ballet on a Russian fairy tale: the Firebird. He first turned to older composers, Anatoly Lyadov among them. The story goes that Lyadov, asked how the work was going, said he had just bought the music paper.'
+      tr: 'Diaghilev 1910 için bir Rus masalından bale istiyordu: Ateş Kuşu. Önce daha deneyimli bestecilere, aralarında Anatoli Lyadov’un da olduğu isimlere başvurdu. Anlatılana göre Lyadov’a işin ne durumda olduğu sorulunca, nota kâğıdını daha yeni aldığını söylemiş.'
+      de: 'Für 1910 wünschte sich Djagilew ein Ballett nach einem russischen Märchen: den Feuervogel. Zuerst wandte er sich an ältere Komponisten, darunter Anatoli Ljadow. Der Überlieferung nach soll Ljadow auf die Frage, wie die Arbeit vorankomme, geantwortet haben, er habe gerade das Notenpapier gekauft.'
+    status: L
+    image:
+      url: https://commons.wikimedia.org/wiki/File:L%27Oiseau_de_feu_by_A._Golovin_01.jpg
+      credit: Aleksandr Golovin, stage design for Kashchei’s kingdom, The Firebird, 1910 (State Tretyakov Gallery)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: The commission went to Stravinsky, who had started sketching late in 1909, before it was even official. He worked step by step with the choreographer Michel Fokine and had the whole ballet orchestrated by the middle of May 1910.
+      tr: Sipariş Stravinski’ye gitti. Stravinski daha sipariş resmîleşmeden, 1909’un sonlarında eskizlere başlamıştı. Koreograf Michel Fokine ile adım adım birlikte çalıştı ve Mayıs 1910’un ortasında balenin bütün orkestrasyonunu bitirmişti.
+      de: Der Auftrag ging an Strawinsky, der schon Ende 1909 mit Skizzen begonnen hatte, bevor er überhaupt offiziell war. Er arbeitete Schritt für Schritt mit dem Choreografen Michel Fokine zusammen und hatte bis Mitte Mai 1910 das ganze Ballett instrumentiert.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:The_Firebird_premiere_rehearsal.jpg
+      credit: 'N. Aleksandrov, rehearsal before the premiere, 1910: Stravinsky at the piano, Fokine leaning on it, Karsavina in the centre'
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'He came to every rehearsal, explaining the tricky rhythms to the dancers. Tamara Karsavina, the Firebird, later recalled Diaghilev pointing him out to her and telling her to take note: this young man was about to be famous.'
+      tr: 'Her provaya geldi, zorlu ritimleri dansçılara tek tek anlattı. Ateş Kuşu’nu dans eden Tamara Karsavina, Diaghilev’in genç besteciyi gösterip ona iyi bakmasını söylediğini sonradan anlattı: Bu genç adam ünlü olmak üzereydi.'
+      de: 'Er kam zu jeder Probe und erklärte den Tänzern die schwierigen Rhythmen. Tamara Karsawina, der Feuervogel, erinnerte sich später, wie Djagilew auf ihn zeigte und ihr sagte, sie solle ihn sich gut ansehen: Dieser junge Mann stehe kurz davor, berühmt zu werden.'
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Tamara_Karsavina_Michel_Fokine_The_Firebird_1910.jpg
+      credit: Unidentified photographer, Karsavina and Fokine as the Firebird and Prince Ivan, 1910 (Library of Congress)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: On the night, Gabriel Pierné conducted, Karsavina danced the Firebird and Fokine danced Prince Ivan. The success was immediate. Afterwards Claude Debussy came on stage, congratulated the composer and asked him to dinner. A lifelong friendship began.
+      tr: O gece orkestrayı Gabriel Pierné yönetti; Ateş Kuşu’nu Karsavina, Prens İvan’ı Fokine dans etti. Başarı anında geldi. Gösteriden sonra Claude Debussy sahneye çıktı, besteciyi kutladı ve onu yemeğe davet etti. Ömür boyu sürecek bir dostluk başladı.
+      de: Am Abend dirigierte Gabriel Pierné, Karsawina tanzte den Feuervogel, Fokine den Prinzen Iwan. Der Erfolg kam sofort. Danach kam Claude Debussy auf die Bühne, gratulierte dem Komponisten und lud ihn zum Essen ein. Daraus wurde eine lebenslange Freundschaft.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Debussy_Stravinsky_1910.PNG
+      credit: Erik Satie, photograph of Debussy and Stravinsky, 1910
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'Diaghilev wanted more, and Stravinsky gave it: *Petrushka* in 1911, *The Rite of Spring* in 1913. The Rite’s first night broke down in whistles, shouting and quarrels across the hall. How wild it really got is still argued about.'
+      tr: 'Diaghilev daha fazlasını istedi, Stravinski de verdi: 1911’de *Petruşka*, 1913’te *Bahar Ayini*. *Bahar Ayini*’nin ilk gecesi ıslıklar, bağırışlar ve salonun dört bir yanındaki tartışmalarla bozuldu. Ortalığın gerçekte ne kadar karıştığı hâlâ tartışılıyor.'
+      de: 'Djagilew wollte mehr, und Strawinsky lieferte: 1911 *Petruschka*, 1913 *Le Sacre du printemps*. Die Premiere des *Sacre* ging in Pfiffen, Geschrei und Streit im ganzen Saal unter. Wie wild es wirklich zuging, ist bis heute umstritten.'
+    status: P
+  - kind: listen
+    piece: stravinsky-firebird-suite
+    text:
+      en: In 1919, living in Switzerland, Stravinsky made a shorter concert suite from the ballet for a smaller orchestra. It is the version heard most often today.
+      tr: 1919’da İsviçre’de yaşarken Stravinski, baleden daha küçük bir orkestra için daha kısa bir konser süiti çıkardı. Bugün en sık duyulan versiyon budur.
+      de: 1919 stellte Strawinsky, damals in der Schweiz, aus dem Ballett eine kürzere Konzertsuite für kleineres Orchester zusammen. Sie ist bis heute die meistgespielte Fassung.
+    status: D
+  - kind: sources
+    items:
+    - Tamara Karsavina, *Theatre Street* (1930)
+    - 'Eric Walter White, *Stravinsky: The Composer and His Works* (1979)'
+    - 'Stephen Walsh, *Stravinsky: A Creative Spring* (1999)'
+    - Wikipedia, *The Firebird*
+- id: stravinsky-b
+  letter: B
+  free: false
+  year: 1962
+  title:
+    en: Home after forty-eight years
+    tr: Kırk sekiz yıl sonra evde
+    de: Nach achtundvierzig Jahren zu Hause
+  place:
+    en: Moscow · 21 September 1962
+    tr: Moskova · 21 Eylül 1962
+    de: Moskau · 21. September 1962
+  hook_image: stravinsky-B
+  cards:
+  - kind: hook
+    text:
+      en: An eighty-year-old composer steps off a plane. He last set foot in Russia in 1914. Now he is back, for three weeks, to conduct his own music.
+      tr: Seksen yaşında bir besteci uçaktan iniyor. Rusya’ya en son 1914’te ayak basmıştı. Şimdi üç haftalığına, kendi müziğini yönetmek için geri döndü.
+      de: Ein achtzigjähriger Komponist steigt aus dem Flugzeug. Zuletzt war er 1914 in Russland. Nun ist er zurück, für drei Wochen, um seine eigene Musik zu dirigieren.
+    status: D
+  - kind: text
+    text:
+      en: He had lived abroad since before the Revolution. For decades Soviet officials attacked his music as bourgeois; Tikhon Khrennikov, head of the Composers’ Union, called him an apostle of reactionary forces. Then, under Khrushchev, the climate began to thaw.
+      tr: Devrim’den önce yurt dışına gitmişti. Sovyet yetkilileri onlarca yıl onun müziğine “burjuva” diye saldırdı; Besteciler Birliği’nin başındaki Tihon Hrennikov ona gerici güçlerin havarisi dedi. Sonra, Hruşçov döneminde, hava yumuşamaya başladı.
+      de: Seit der Zeit vor der Revolution lebte er im Ausland. Jahrzehntelang griffen sowjetische Funktionäre seine Musik als bürgerlich an; Tichon Chrennikow, Chef des Komponistenverbands, nannte ihn einen Apostel der reaktionären Kräfte. Unter Chruschtschow begann das Klima dann zu tauen.
+    status: D
+  - kind: text
+    text:
+      en: 'Now Khrennikov’s own union invited him. He came with his wife Vera and his assistant Robert Craft, and the two conductors shared six concerts: four in the Great Hall of the Moscow Conservatory, two in Leningrad. The applause was thunderous.'
+      tr: 'Bu kez onu Hrennikov’un kendi birliği davet etti. Eşi Vera ve asistanı Robert Craft’la geldi; iki şef altı konseri paylaştı: dördü Moskova Konservatuvarı’nın Büyük Salonu’nda, ikisi Leningrad’da. Alkışlar gök gürültüsü gibiydi.'
+      de: 'Nun lud ihn ausgerechnet Chrennikows Verband ein. Er kam mit seiner Frau Vera und seinem Assistenten Robert Craft, und die beiden Dirigenten teilten sich sechs Konzerte: vier im Großen Saal des Moskauer Konservatoriums, zwei in Leningrad. Der Beifall war gewaltig.'
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Stravinski-1961-Helsinki.jpg
+      credit: Olavi Kaskisuo / Lehtikuva, Stravinsky and Robert Craft in Helsinki, 11 September 1961
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: In Leningrad he stood again on the Kryukov Canal, before the house where he grew up. Robert Craft, who kept a diary of the trip, saw no emotion as he looked at its door. Round the corner, the Mariinsky Theatre lit up his whole face.
+      tr: Leningrad’da, Kryukov Kanalı kıyısında, büyüdüğü evin önünde yeniden durdu. Yolculuğun günlüğünü tutan Robert Craft, evin kapısına bakarken yüzünde hiçbir duygu görmedi. Köşeyi dönünce ise Mariinski Tiyatrosu’nu gördü ve bütün yüzü aydınlandı.
+      de: In Leningrad stand er wieder am Krjukow-Kanal, vor dem Haus, in dem er aufgewachsen war. Robert Craft, der ein Tagebuch der Reise führte, sah keine Regung, als er die Haustür betrachtete. Um die Ecke aber ließ das Mariinski-Theater sein ganzes Gesicht aufleuchten.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Maryinsky_Theater_in_1900s.jpg
+      credit: Unknown photographer, the Mariinsky Theatre, before 1905
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: At the Leningrad concert he spoke to the audience. Sixty-nine years earlier, he said, he had sat in this very hall with his mother, at a concert in memory of Tchaikovsky. Now he was conducting there himself.
+      tr: Leningrad konserinde dinleyicilere seslendi. Altmış dokuz yıl önce, dedi, tam bu salonda annesiyle birlikte Çaykovski’yi anma konserinde oturmuştu. Şimdi aynı salonda kendisi orkestra yönetiyordu.
+      de: Beim Leningrader Konzert sprach er zum Publikum. Vor neunundsechzig Jahren, sagte er, habe er mit seiner Mutter in genau diesem Saal gesessen, bei einem Konzert zum Gedenken an Tschaikowsky. Nun dirigiere er hier selbst.
+    status: P
+  - kind: text
+    text:
+      en: Shortly before he left, on 11 October, Nikita Khrushchev received him in the Kremlin. The Soviet leader talked for most of the forty minutes, mainly about his own travels, and on parting asked him to come again. Stravinsky never did.
+      tr: Ayrılmadan kısa süre önce, 11 Ekim’de, Nikita Hruşçov onu Kremlin’de kabul etti. Sovyet lider kırk dakikanın çoğunda konuştu, daha çok da kendi gezisini anlattı; vedalaşırken yine gelmesini istedi. Stravinski bir daha hiç gelmedi.
+      de: Kurz vor der Abreise, am 11. Oktober, empfing ihn Nikita Chruschtschow im Kreml. Der Sowjetführer redete fast die ganzen vierzig Minuten, vor allem über seine eigene Reise, und bat ihn zum Abschied wiederzukommen. Strawinsky kam nie wieder.
+    status: P
+  - kind: listen
+    piece: stravinsky-firebird-suite
+    text:
+      en: In Leningrad the programme included the suite from *The Firebird*, the ballet he had written in that same city half a century before, the work that first made his name.
+      tr: Leningrad programında, yarım yüzyıl önce aynı şehirde yazdığı ve adını ilk kez duyuran *Ateş Kuşu* balesinden süit de vardı.
+      de: Auf dem Leningrader Programm stand auch die Suite aus dem *Feuervogel*, dem Ballett, das er ein halbes Jahrhundert zuvor in derselben Stadt geschrieben hatte, dem Werk, das ihn zuerst berühmt machte.
+    status: D
+  - kind: sources
+    items:
+    - Igor Stravinsky and Robert Craft, *Dialogues and a Diary* (1963)
+    - 'Anastasia Kozachenko-Stravinsky, “Two Diaries of 1962: Robert Craft – Xenia Stravinsky” (2022)'
+    - Composers Datebook, YourClassical
+    - Wikipedia, *Igor Stravinsky*

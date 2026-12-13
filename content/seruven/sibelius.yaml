@@ -1,0 +1,296 @@
+# Generated from content/drafts/seruven/sibelius.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: sibelius
+moments:
+- id: sibelius-a
+  letter: A
+  free: true
+  year: 1892
+  title:
+    en: Kullervo
+    tr: Kullervo
+    de: Kullervo
+  place:
+    en: Helsinki · 28 April 1892
+    tr: Helsinki · 28 Nisan 1892
+    de: Helsinki · 28. April 1892
+  hook_image: sibelius-A
+  cards:
+  - kind: hook
+    text:
+      en: A composer of twenty-six raises his baton in front of a sold-out hall. His new work lasts more than an hour, and the choir sings in Finnish.
+      tr: Yirmi altı yaşında bir besteci, tıklım tıklım dolu bir salonun önünde bagetini kaldırıyor. Yeni eseri bir saatten uzun sürüyor ve koro Fince söylüyor.
+      de: Ein sechsundzwanzigjähriger Komponist hebt vor ausverkauftem Saal den Taktstock. Sein neues Werk dauert über eine Stunde, und der Chor singt Finnisch.
+    status: D
+  - kind: text
+    text:
+      en: Jean Sibelius had grown up speaking Swedish, like most educated Finns of his day. For his first large work he turned to the Kalevala, the Finnish national epic, and set its words in Finnish. He chose its darkest hero, Kullervo.
+      tr: 'Jean Sibelius, döneminin eğitimli Finlerinin çoğu gibi İsveççe konuşarak büyümüştü. İlk büyük eseri için Fin ulusal destanı *Kalevala*’ya döndü ve sözlerini Fince besteledi. Destanın en karanlık kahramanını seçti: Kullervo’yu.'
+      de: 'Jean Sibelius war, wie die meisten gebildeten Finnen seiner Zeit, mit Schwedisch aufgewachsen. Für sein erstes großes Werk griff er zum *Kalevala*, dem finnischen Nationalepos, und vertonte dessen Verse auf Finnisch. Er wählte dessen düstersten Helden: Kullervo.'
+    status: D
+  - kind: text
+    text:
+      en: Sold into slavery as a boy, Kullervo unknowingly seduces his own sister. She drowns herself; he takes revenge on his enemies, and then his own life. Sibelius made of it five movements for two soloists, male choir and orchestra.
+      tr: Kullervo çocukken köle olarak satılır; farkında olmadan kendi kız kardeşini baştan çıkarır. Kız kendini suya atar; Kullervo düşmanlarından öcünü alır, sonra da kendi canına kıyar. Sibelius bu hikâyeden iki solist, erkek korosu ve orkestra için beş bölümlük bir eser çıkardı.
+      de: Als Junge in die Sklaverei verkauft, verführt Kullervo, ohne es zu wissen, die eigene Schwester. Sie geht ins Wasser; er rächt sich an seinen Feinden und nimmt sich dann selbst das Leben. Sibelius machte daraus fünf Sätze für zwei Solostimmen, Männerchor und Orchester.
+    status: D
+  - kind: text
+    text:
+      en: In November 1891 he travelled to Porvoo to hear Larin Paraske, a fifty-seven-year-old singer of the old Finnish runes from Ingria; thousands of her verses had been written down. Sibelius never said she had influenced Kullervo, but the visit is documented.
+      tr: Kasım 1891’de, İngermanlandlı elli yedi yaşındaki halk şarkıcısı Larin Paraske’yi dinlemek için Porvoo’ya gitti; eski Fin runolarından binlerce dizesi yazıya geçirilmişti. Sibelius onun *Kullervo*’yu etkilediğini hiç söylemedi, ama bu ziyaret belgelenmiş.
+      de: Im November 1891 fuhr er nach Porvoo, um Larin Paraske zu hören, eine siebenundfünfzigjährige Sängerin alter finnischer Runengesänge aus Ingermanland; Tausende ihrer Verse waren aufgezeichnet worden. Dass sie *Kullervo* beeinflusst habe, sagte Sibelius nie, doch der Besuch ist belegt.
+    status: D
+  - kind: text
+    text:
+      en: 'He organised the concert himself: hall, advertisements, programmes. The hall was sold out. Robert Kajanus, Helsinki’s leading conductor, handed him a wreath, and the critic Oskar Merikanto called Kullervo the most impressive Finnish composition so far. Swedish-language critics were more reserved.'
+      tr: 'Konseri kendisi düzenledi: Salon, ilanlar, programlar. Salon tıklım tıklımdı. Helsinki’nin önde gelen şefi Robert Kajanus ona bir çelenk verdi; eleştirmen Oskar Merikanto *Kullervo*’yu o güne dek yazılmış en etkileyici Fin bestesi saydı. İsveççe yazan eleştirmenler daha çekingendi.'
+      de: 'Das Konzert organisierte er selbst: Saal, Anzeigen, Programmhefte. Der Saal war ausverkauft. Robert Kajanus, Helsinkis führender Dirigent, überreichte ihm einen Kranz, und der Kritiker Oskar Merikanto nannte *Kullervo* die eindrucksvollste finnische Komposition bis dahin. Die schwedischsprachige Kritik war zurückhaltender.'
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Sibelius_1892Kullervo_P%C3%A4iv%C3%A4lehti_April28.jpg
+      credit: The Päivälehti advertisement for the premiere, 28 April 1892
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: According to Aino Järnefelt, the success persuaded her parents to let her marry the penniless composer. The wedding was on 10 June 1892. On the honeymoon in Karelia he worked on En Saga; later that summer he listened to rune singers there.
+      tr: Aino Järnefelt’in anlattığına göre bu başarı, ailesini kızlarının parasız besteciyle evlenmesine razı etti. Düğün 10 Haziran 1892’de yapıldı. Karelya’daki balayında Sibelius *En Saga* üzerinde çalıştı; o yaz daha sonra bölgede runo şarkıcılarını dinledi.
+      de: Nach Aino Järnefelts Erinnerung überzeugte der Erfolg ihre Eltern, sie den mittellosen Komponisten heiraten zu lassen. Die Hochzeit war am 10. Juni 1892. In den Flitterwochen in Karelien arbeitete er an *En Saga*; später in jenem Sommer hörte er dort Runensängern zu.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Aino_J%C3%A4rnefelt_(1890).tiff
+      credit: Daniel Nyblin, Aino Järnefelt, 1890
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: After five performances, Sibelius withdrew Kullervo in March 1893 to revise it. He never did, and for the rest of his life he turned down requests to perform it. The whole work was heard again only in June 1958, nine months after his death.
+      tr: Beş seslendirmeden sonra Sibelius, Mart 1893’te *Kullervo*’yu gözden geçirmek üzere geri çekti. Bunu hiç yapmadı ve ömrünün sonuna dek eserin çalınması için gelen istekleri geri çevirdi. Eserin tamamı ancak Haziran 1958’de, ölümünden dokuz ay sonra yeniden duyuldu.
+      de: Nach fünf Aufführungen zog Sibelius *Kullervo* im März 1893 zurück, um das Werk zu überarbeiten. Dazu kam es nie, und bis an sein Lebensende lehnte er Anfragen nach Aufführungen ab. Vollständig erklang es erst im Juni 1958 wieder, neun Monate nach seinem Tod.
+    status: D
+  - kind: listen
+    piece: sibelius-finlandia
+    text:
+      en: Seven years later he wrote the music for a patriotic evening that protested against Russian censorship. Its last number became Finlandia.
+      tr: Yedi yıl sonra Rus sansürünü protesto eden yurtsever bir gecenin müziğini yazdı. Son parçası *Finlandia* oldu.
+      de: Sieben Jahre später schrieb er die Musik zu einem patriotischen Abend, der gegen die russische Zensur protestierte. Ihre letzte Nummer wurde zu *Finlandia*.
+    status: D
+  - kind: sources
+    items:
+    - Erik Tawaststjerna, *Sibelius*, vol. 1 (English edition 1976)
+    - the Sibelius pages of the Finnish Club of Helsinki (sibelius.klubi.fi)
+    - 'Glenda Dawn Goss, *Sibelius: A Composer’s Life and the Awakening of Finland* (2009)'
+- id: sibelius-d
+  letter: D
+  free: false
+  year: 1914
+  title:
+    en: The Oceanides in Connecticut
+    tr: Connecticut’ta *Okeanidler*
+    de: Die *Okeaniden* in Connecticut
+  place:
+    en: Norfolk, Connecticut · 4 June 1914
+    tr: Norfolk, Connecticut · 4 Haziran 1914
+    de: Norfolk, Connecticut · 4. Juni 1914
+  hook_image: sibelius-D
+  cards:
+  - kind: hook
+    text:
+      en: Jean Sibelius, 48, steps onto a podium hung with Finnish and American colours. Tonight his new tone poem of the sea is played for the first time.
+      tr: 48 yaşındaki Jean Sibelius, Fin ve Amerikan renkleriyle süslenmiş bir kürsüye çıkıyor. Denizi anlatan yeni senfonik şiiri bu akşam ilk kez çalınacak.
+      de: Jean Sibelius, 48, tritt an ein Dirigentenpult, das in den Farben Finnlands und Amerikas geschmückt ist. Heute Abend erklingt zum ersten Mal seine neue Tondichtung über das Meer.
+    status: D
+  - kind: text
+    text:
+      en: In August 1913 a letter came from Horatio Parker, a professor at Yale. Two wealthy patrons, Carl and Ellen Stoeckel, offered $1,000 for a symphonic poem of no more than fifteen minutes, for their summer festival at Norfolk, Connecticut.
+      tr: Ağustos 1913’te Yale Üniversitesi’nde profesör olan Horatio Parker’dan bir mektup geldi. Varlıklı iki sanat hamisi, Carl ve Ellen Stoeckel, Connecticut’taki Norfolk’ta düzenledikleri yaz festivali için on beş dakikayı geçmeyecek bir senfonik şiire 1.000 dolar öneriyordu.
+      de: Im August 1913 kam ein Brief von Horatio Parker, Professor in Yale. Zwei wohlhabende Mäzene, Carl und Ellen Stoeckel, boten 1.000 Dollar für eine Sinfonische Dichtung von höchstens fünfzehn Minuten, bestimmt für ihr Sommerfestival in Norfolk, Connecticut.
+    status: D
+  - kind: text
+    text:
+      en: 'Sibelius accepted, then struggled. In April 1914 he sent a score across the Atlantic, but he was not satisfied and set to work again: a new key, a great breaking wave at the climax. He called it Aallottaret, The Oceanides: the nymphs of the sea.'
+      tr: 'Sibelius kabul etti, sonra zorlandı. Nisan 1914’te partisyonu okyanusun öbür yakasına gönderdi; ama içine sinmedi ve yeniden işe koyuldu: yeni bir ton, doruk noktasında kırılan büyük bir dalga. Esere *Aallottaret* adını verdi; *Okyanus Perileri*, yani denizin perileri.'
+      de: 'Sibelius sagte zu und tat sich dann schwer. Im April 1914 schickte er eine Partitur über den Atlantik, doch er war nicht zufrieden und begann von Neuem: eine neue Tonart, am Höhepunkt eine gewaltige brechende Woge. Er nannte das Werk *Aallottaret*, *Die Okeaniden*: die Nymphen des Meeres.'
+    status: D
+  - kind: text
+    text:
+      en: The Stoeckels also asked him to come and conduct the concert himself, for a fee and an honorary doctorate from Yale. In May he sailed from Bremerhaven on the liner Kaiser Wilhelm II, still making changes to the score on the way.
+      tr: Stoeckel’ler ondan konseri bizzat gelip yönetmesini de istedi; karşılığında bir ücret ve Yale’den fahri doktora vardı. Mayısta Bremerhaven’dan *Kaiser Wilhelm II* transatlantiğiyle yola çıktı; partisyonda yolda da değişiklik yapmayı sürdürdü.
+      de: Die Stoeckels baten ihn außerdem, das Konzert selbst zu dirigieren, gegen Honorar und eine Ehrendoktorwürde der Universität Yale. Im Mai schiffte er sich in Bremerhaven auf dem Dampfer *Kaiser Wilhelm II* ein und änderte noch unterwegs an der Partitur.
+    status: D
+  - kind: text
+    text:
+      en: The orchestra was drawn from the New York Philharmonic, the Metropolitan Opera and the Boston Symphony. Sibelius thought it finer than anything in Europe. At first, Stoeckel recalled, the players were puzzled by the new piece; after three run-throughs they loved it.
+      tr: Orkestra, New York Filarmoni’nin, Metropolitan Operası’nın ve Boston Senfoni’nin müzisyenlerinden kurulmuştu. Sibelius onu Avrupa’daki her orkestradan üstün buldu. Stoeckel’in anlattığına göre müzisyenler yeni eseri önce pek kavrayamadı; üç kez çaldıktan sonra ise ona hayran kaldılar.
+      de: Das Orchester bestand aus Musikerinnen und Musikern der New Yorker Philharmoniker, der Metropolitan Opera und des Boston Symphony Orchestra. Sibelius fand es besser als alles, was es in Europa gab. Anfangs, so erinnerte sich Stoeckel, verstanden die Musiker das neue Stück nicht recht; nach drei Durchläufen waren sie begeistert.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Music_Shed_exterior_postcard.jpg
+      credit: Postcard of the Music Shed, Norfolk, before 1923
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: He conducted a programme of his own music, from The Swan of Tuonela to Finlandia, with The Oceanides at the end. Stoeckel had never seen such an ovation. On stage Sibelius stayed calm; afterwards he sat alone in a dark dressing room, overcome.
+      tr: 'Kendi eserlerinden oluşan bir program yönetti: *Tuonela’nın Kuğusu*’ndan *Finlandia*’ya uzanan bu bölümü *Okyanus Perileri* kapattı. Stoeckel böyle bir alkışı hiçbir yerde görmemişti. Sibelius sahnede sakin kaldı; sonra karanlık bir soyunma odasında tek başına oturdu, derinden sarsılmıştı.'
+      de: Er dirigierte ein Programm mit eigener Musik, vom *Schwan von Tuonela* bis *Finlandia*, und am Schluss *Die Okeaniden*. Einen solchen Beifall hatte Stoeckel noch nirgends erlebt. Auf der Bühne blieb Sibelius gefasst; danach saß er allein in einer dunklen Garderobe, tief bewegt.
+    status: P
+  - kind: text
+    text:
+      en: Then came Niagara Falls, of which he spoke with reverence, and on 17 June an honorary doctorate at Yale. Within weeks of his return home, Europe was at war.
+      tr: Ardından Niagara Şelaleleri geldi; Sibelius onlardan derin bir saygıyla söz etti. 17 Haziran’da Yale’de fahri doktora unvanını aldı. Eve dönüşünden birkaç hafta sonra Avrupa savaştaydı.
+      de: Dann kamen die Niagarafälle, von denen er voller Ehrfurcht sprach, und am 17. Juni die Ehrendoktorwürde in Yale. Wenige Wochen nach seiner Heimkehr war Europa im Krieg.
+    status: D
+  - kind: text
+    text:
+      en: America did not forget him. In 1920 the new Eastman School of Music in Rochester offered him a professorship, and George Eastman approved the $20,000 a year he asked for. Sibelius nearly accepted, then declined. He never crossed the Atlantic again.
+      tr: Amerika onu unutmadı. 1920’de Rochester’daki yeni Eastman Müzik Okulu ona profesörlük önerdi; George Eastman, Sibelius’un istediği yıllık 20.000 doları da onayladı. Sibelius kabul etmeye çok yaklaştı, sonra vazgeçti. Atlantik’i bir daha hiç geçmedi.
+      de: Amerika vergaß ihn nicht. 1920 bot ihm die neue Eastman School of Music in Rochester eine Professur an, und George Eastman bewilligte die 20.000 Dollar im Jahr, die Sibelius verlangt hatte. Er war nahe daran zuzusagen, lehnte dann aber ab. Den Atlantik überquerte er nie wieder.
+    status: P
+  - kind: listen
+    piece: sibelius-finlandia
+    text:
+      en: That night in Norfolk he also conducted the piece that had carried his name around the world.
+      tr: O gece Norfolk’ta, adını dünyaya duyuran eseri de yönetti.
+      de: An jenem Abend in Norfolk dirigierte er auch das Stück, das seinen Namen in die Welt getragen hatte.
+    status: D
+  - kind: sources
+    items:
+    - Carl Stoeckel, “Some Recollections of the Visit of Sibelius to America in 1914”, *Scandinavian Studies* (1971)
+    - Erik Tawaststjerna, *Sibelius*, vol. 2 (English edition 1986)
+    - the Sibelius pages of the Finnish Club of Helsinki (sibelius.klubi.fi)
+    - Vincent Lenti, *For the Enrichment of Community Life* (2004)
+- id: sibelius-b
+  letter: B
+  free: false
+  year: 1918
+  title:
+    en: The winter of 1918
+    tr: 1918 kışı
+    de: Der Winter 1918
+  place:
+    en: Järvenpää · February 1918
+    tr: Järvenpää · Şubat 1918
+    de: Järvenpää · Februar 1918
+  hook_image: sibelius-B
+  cards:
+  - kind: hook
+    text:
+      en: Finland is at war with itself. Armed men search a composer’s house for weapons. They come twice.
+      tr: Finlandiya kendi içinde savaşıyor. Silahlı adamlar, bir bestecinin evinde silah arıyor. İki kez geliyorlar.
+      de: Finnland führt Krieg gegen sich selbst. Bewaffnete Männer durchsuchen das Haus eines Komponisten nach Waffen. Sie kommen zweimal.
+    status: D
+  - kind: text
+    text:
+      en: Finland had declared its independence from Russia in December 1917. At the end of January 1918 civil war broke out between the socialist Reds and the government’s Whites. Järvenpää, with the Sibelius home, Ainola, was held by the Red Guard.
+      tr: Finlandiya, Aralık 1917’de Rusya’dan bağımsızlığını ilan etmişti. Ocak 1918’in sonunda sosyalist Kızıllar ile hükümetin Beyazları arasında iç savaş çıktı. Sibelius ailesinin evi Ainola’nın bulunduğu Järvenpää, Kızıl Muhafızların elindeydi.
+      de: Finnland hatte im Dezember 1917 seine Unabhängigkeit von Russland erklärt. Ende Januar 1918 brach ein Bürgerkrieg zwischen den sozialistischen Roten und den Weißen der Regierung aus. Järvenpää mit dem Haus der Familie Sibelius, Ainola, war in der Hand der Roten Garde.
+    status: D
+  - kind: text
+    text:
+      en: Sibelius, who sided with the Whites, was kept under house arrest. Some people he knew had been killed. His old friend Robert Kajanus negotiated safe passage with a Red commander, and on 20 February a Red Guard escort took the family to Helsinki.
+      tr: Beyazlardan yana olan Sibelius ev hapsinde tutuldu. Tanıdığı bazı insanlar öldürülmüştü. Eski dostu Robert Kajanus bir Kızıl komutanla pazarlık edip güvenli geçiş sağladı; 20 Şubat’ta Kızıl Muhafızlardan bir eskort aileyi Helsinki’ye götürdü.
+      de: Sibelius, der auf der Seite der Weißen stand, wurde unter Hausarrest gestellt. Einige Menschen aus seinem Bekanntenkreis waren getötet worden. Sein alter Freund Robert Kajanus handelte mit einem Kommandeur der Roten freies Geleit aus, und am 20. Februar brachte eine Eskorte der Roten Garde die Familie nach Helsinki.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Robert_Kajanus_1912_(SmF1155).jpg
+      credit: Salon Strindberg, Robert Kajanus, 1912–1920 (CC BY 4.0)
+      license_url: https://creativecommons.org/licenses/by/4.0/
+  - kind: text
+    text:
+      en: They moved in with his brother Christian, a psychiatrist who worked at Lapinlahti, Helsinki’s mental hospital. Christian himself was arrested for refusing to reserve beds for Red soldiers suffering from shell shock.
+      tr: Aile, Helsinki’nin akıl hastanesi Lapinlahti’de çalışan psikiyatrist kardeşi Christian’ın yanına yerleşti. Christian da savaş travması geçiren Kızıl askerlere yatak ayırmayı reddettiği için tutuklandı.
+      de: Sie zogen zu seinem Bruder Christian, einem Psychiater, der an Lapinlahti arbeitete, der psychiatrischen Klinik Helsinkis. Christian selbst wurde verhaftet, weil er sich weigerte, Betten für kriegstraumatisierte Rote freizuhalten.
+    status: D
+  - kind: text
+    text:
+      en: Food was rationed, and by spring Sibelius had lost about twenty kilos. In April German troops took Helsinki for the Whites, and in May the war ended. The family went home to Ainola, where they had to sell their horse.
+      tr: Yiyecekler karneyle dağıtılıyordu; bahara gelindiğinde Sibelius yirmi kilo kadar vermişti. Nisanda Alman birlikleri Helsinki’yi Beyazlar adına aldı, mayısta savaş bitti. Aile Ainola’ya döndü; orada atlarını satmak zorunda kaldılar.
+      de: Lebensmittel waren rationiert, und bis zum Frühjahr hatte Sibelius etwa zwanzig Kilo abgenommen. Im April nahmen deutsche Truppen Helsinki für die Weißen ein, im Mai endete der Krieg. Die Familie kehrte nach Ainola zurück, wo sie ihr Pferd verkaufen musste.
+    status: D
+  - kind: text
+    text:
+      en: Back at Ainola he returned to his Fifth Symphony, first played on his fiftieth birthday in 1915 and revised once since. Through 1918 and 1919 he reworked it again; in April 1919 his diary recorded it finished, and then he rewrote the finale once more.
+      tr: Ainola’ya dönünce, ilk kez 1915’te ellinci doğum gününde çalınan ve bir kez gözden geçirilmiş olan 5. Senfonisi’nin başına oturdu. 1918 ve 1919 boyunca eseri yeniden işledi; Nisan 1919’da günlüğüne eserin bittiğini yazdı, sonra finali bir kez daha değiştirdi.
+      de: Zurück in Ainola nahm er sich wieder seine 5. Sinfonie vor, die an seinem fünfzigsten Geburtstag 1915 erstmals erklungen und schon einmal überarbeitet worden war. 1918 und 1919 arbeitete er sie erneut um; im April 1919 vermerkte das Tagebuch sie als fertig, dann schrieb er das Finale noch einmal neu.
+    status: D
+  - kind: listen
+    piece: sibelius-symphony-5
+    text:
+      en: The final version, first heard in Helsinki on 24 November 1919, was a triumph. Its finale grew from the sixteen swans he had watched in 1915.
+      tr: Son biçimi, 24 Kasım 1919’da Helsinki’de ilk kez çalındığında büyük bir başarı kazandı. Finali, 1915’te izlediği on altı kuğudan doğmuştu.
+      de: Die endgültige Fassung, am 24. November 1919 in Helsinki erstmals gespielt, wurde ein Triumph. Ihr Finale war aus den sechzehn Schwänen erwachsen, die er 1915 beobachtet hatte.
+    status: D
+  - kind: sources
+    items:
+    - Erik Tawaststjerna, *Sibelius*, vol. 3 (English edition 2008)
+    - the Sibelius pages of the Finnish Club of Helsinki (sibelius.klubi.fi)
+    - Andrew Barnett, *Sibelius* (2007)
+- id: sibelius-c
+  letter: C
+  free: false
+  year: 1945
+  title:
+    en: The fire at Ainola
+    tr: Ainola’daki ateş
+    de: Das Feuer in Ainola
+  place:
+    en: Ainola · 1945
+    tr: Ainola · 1945
+    de: Ainola · 1945
+  hook_image: sibelius-C
+  cards:
+  - kind: hook
+    text:
+      en: An old composer fills a laundry basket with his manuscripts and carries them to the open fire in the dining room.
+      tr: Yaşlı bir besteci, elyazmalarını bir çamaşır sepetine dolduruyor ve yemek odasındaki açık ateşe götürüyor.
+      de: Ein alter Komponist füllt einen Wäschekorb mit seinen Manuskripten und trägt sie zum offenen Feuer im Esszimmer.
+    status: P
+  - kind: text
+    text:
+      en: After Tapiola in 1926 and his music for The Tempest, Jean Sibelius published almost nothing more. Yet for years he worked on an Eighth Symphony. He promised its first performance to Serge Koussevitzky in Boston, then postponed it again and again.
+      tr: 1926’daki *Tapiola*’dan ve *Fırtına* için yazdığı müzikten sonra Jean Sibelius neredeyse hiçbir şey yayımlamadı. Yine de yıllarca bir 8. Senfoni üzerinde çalıştı. İlk seslendirmesini Boston’da Serge Koussevitzky’ye söz verdi, sonra tekrar tekrar erteledi.
+      de: Nach *Tapiola* (1926) und seiner Musik zu *Der Sturm* veröffentlichte Jean Sibelius fast nichts mehr. Dennoch arbeitete er jahrelang an einer 8. Sinfonie. Die Uraufführung versprach er Serge Koussevitzky in Boston, dann verschob er sie wieder und wieder.
+    status: D
+  - kind: text
+    text:
+      en: 'In September 1933 a copyist in Berlin billed him for a fair copy of the first movement: twenty-three pages. The whole symphony, Sibelius said, would be about eight times as long. Then the Eighth disappeared from his letters.'
+      tr: 'Eylül 1933’te bir kopyacı, ilk bölümün temiz kopyası için ona fatura kesti: Yirmi üç sayfa. Sibelius’a göre senfoninin tamamı bunun sekiz katı kadar olacaktı. Sonra 8. Senfoni mektuplarından kayboldu.'
+      de: 'Im September 1933 stellte ihm ein Kopist eine Reinschrift des ersten Satzes in Rechnung: dreiundzwanzig Seiten. Die ganze Sinfonie, sagte Sibelius, werde etwa achtmal so lang. Dann verschwand die Achte aus seinen Briefen.'
+    status: P
+  - kind: text
+    text:
+      en: Probably in the summer of 1945, he and Aino burned a great many manuscripts at Ainola. Aino later remembered the laundry basket and the open fire in the dining room. It was painful to watch, she said; afterwards he seemed calmer and more hopeful.
+      tr: Büyük olasılıkla 1945 yazında, Aino’yla birlikte Ainola’da çok sayıda elyazmasını yaktılar. Aino sonradan çamaşır sepetini ve yemek odasındaki açık ateşi anlattı. İzlemesi acı vericiydi, dedi; ama ardından kocası daha sakin ve daha umutlu görünüyordu.
+      de: Wahrscheinlich im Sommer 1945 verbrannten er und Aino in Ainola eine große Zahl von Manuskripten. Aino erinnerte sich später an den Wäschekorb und das offene Feuer im Esszimmer. Es sei schmerzlich gewesen, sagte sie; danach habe ihr Mann ruhiger und zuversichtlicher gewirkt.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Aino_Sibelius_ruokasalissa,_1940-1945,_(d2005_167_6_93)_Suomen_valokuvataiteen_museo.jpg
+      credit: Santeri Levas, Aino Sibelius in the dining room at Ainola, 1940–1945
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'In September 1957, as Aino later told it, he came back from his morning walk excited: cranes were flying south over Ainola, and one left the flock to circle the house. “There they come, the birds of my youth,” he said.'
+      tr: 'Aino’nun sonradan anlattığına göre, Eylül 1957’de sabah yürüyüşünden heyecanla döndü: Turnalar Ainola’nın üzerinden güneye uçuyordu ve biri sürüden ayrılıp evin üstünde bir tur attı. “İşte geliyorlar, gençliğimin kuşları,” dedi.'
+      de: 'Im September 1957, so erzählte es Aino später, kam er aufgeregt von seinem Morgenspaziergang zurück: Kraniche zogen über Ainola nach Süden, und einer löste sich aus dem Zug und kreiste über dem Haus. „Da kommen sie, die Vögel meiner Jugend“, sagte er.'
+    status: L
+    original: "”Där kommer de, min ungdoms fåglar!”"
+  - kind: text
+    text:
+      en: Two days later, on the evening of 20 September 1957, Sibelius died at Ainola of a brain haemorrhage, aged ninety-one. At that hour the radio was broadcasting his Fifth Symphony from Helsinki. He is buried in the garden of Ainola.
+      tr: İki gün sonra, 20 Eylül 1957 akşamı, Sibelius Ainola’da beyin kanamasından öldü; doksan bir yaşındaydı. O saatte radyo Helsinki’den onun 5. Senfonisi’ni yayınlıyordu. Ainola’nın bahçesinde gömülü.
+      de: Zwei Tage später, am Abend des 20. September 1957, starb Sibelius in Ainola an einer Hirnblutung, einundneunzig Jahre alt. Zur selben Stunde übertrug das Radio aus Helsinki seine 5. Sinfonie. Er ist im Garten von Ainola begraben.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Jean_Sibelius_Ainolan_kuistilla,_1940-1945,_(D2005_167_6_88)_Suomen_valokuvataiteen_museo.jpg
+      credit: Santeri Levas, Jean Sibelius on the veranda at Ainola, 1940–1945 (Finnish Museum of Photography)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: listen
+    piece: sibelius-symphony-7
+    text:
+      en: 'Of the Eighth, a few sketches survive: less than three minutes of music, recorded in 2011. His last finished symphony is the Seventh of 1924, one unbroken span of about twenty minutes.'
+      tr: '8. Senfoni’den yalnızca birkaç taslak kaldı: 2011’de kaydedilen, üç dakikadan kısa bir müzik. Tamamladığı son senfoni, 1924 tarihli 7. Senfoni’dir; yirmi dakika kadar süren, hiç kesilmeyen tek bir yay.'
+      de: 'Von der Achten sind nur einige Skizzen erhalten: weniger als drei Minuten Musik, 2011 aufgenommen. Seine letzte vollendete Sinfonie ist die Siebte von 1924, ein einziger, ununterbrochener Bogen von etwa zwanzig Minuten.'
+    status: D
+  - kind: sources
+    items:
+    - Erik Tawaststjerna, *Sibelius*, vol. 3 (English edition 2008)
+    - the Sibelius pages of the Finnish Club of Helsinki (sibelius.klubi.fi)
+    - Yle, “Veckans Sibbe” (2015)

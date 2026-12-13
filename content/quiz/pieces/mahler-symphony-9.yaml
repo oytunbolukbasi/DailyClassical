@@ -1,0 +1,101 @@
+piece: mahler-symphony-9
+questions:
+  - id: mahler-symphony-9-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Mahler never heard his Ninth. Who conducted its first performance, in Vienna in 1912?"
+      tr: "Mahler 9. Senfonisi’ni hiç duymadı. 1912’de Viyana’daki ilk seslendirmeyi kim yönetti?"
+      de: "Mahler hat seine Neunte nie gehört. Wer dirigierte 1912 in Wien die Uraufführung?"
+    options:
+      - { en: Bruno Walter, tr: Bruno Walter, de: Bruno Walter }
+      - { en: Willem Mengelberg, tr: Willem Mengelberg, de: Willem Mengelberg }
+      - { en: Arturo Toscanini, tr: Arturo Toscanini, de: Arturo Toscanini }
+      - { en: Leonard Bernstein, tr: Leonard Bernstein, de: Leonard Bernstein }
+    answer: 0
+    fact:
+      en: "Mahler wrote the Ninth in the summer of 1909 at Toblach, in the Tyrolean mountains, where he had his last composing hut."
+      tr: "Mahler Dokuzuncu’yu 1909 yazında, son beste kulübesinin bulunduğu Tirol dağlarındaki Toblach’ta yazdı."
+      de: "Mahler schrieb die Neunte im Sommer 1909 in Toblach in den Tiroler Bergen, wo er sein letztes Komponierhäuschen hatte."
+    links: [mahler-symphony-9]
+    source: "app: content/en/pieces/mahler-symphony-9.md (The big picture); content/research/mahler-symphony-9.md §4"
+
+  - id: mahler-symphony-9-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The very last note of Mahler’s Ninth is marked “ersterbend”. What does it ask for?"
+      tr: "Mahler’in 9. Senfonisi’nin son notasının üzerinde “ersterbend” yazıyor. Ne istiyor?"
+      de: "Der letzte Ton von Mahlers Neunter ist mit „ersterbend“ bezeichnet. Was verlangt das?"
+    options:
+      - { en: Dying away, tr: Sönerek yok olmasını, de: Verlöschen }
+      - { en: Growing louder, tr: Giderek güçlenmesini, de: Lauter werden }
+      - { en: Speeding up, tr: Hızlanmasını, de: Schneller werden }
+      - { en: Plucking the strings, tr: Tellerin parmakla çekilmesini, de: Zupfen }
+    answer: 0
+    fact:
+      en: "Just before the end the violins quote a phrase from Mahler’s Kindertotenlieder (Songs on the Death of Children)."
+      tr: "Sona doğru kemanlar, Mahler’in Kindertotenlieder’inden (Ölü Çocuklar İçin Şarkılar) bir cümle alıntılar."
+      de: "Kurz vor dem Ende zitieren die Violinen eine Phrase aus Mahlers Kindertotenliedern."
+    links: [mahler-symphony-9]
+    source: "app: content/en/pieces/mahler-symphony-9.md (IV. Adagio, stops)"
+
+  - id: mahler-symphony-9-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The Ninth has an unusual shape. Which of its four movements are the slow ones?"
+      tr: "9. Senfoni’nin alışılmadık bir yapısı var. Dört bölümden hangileri yavaş?"
+      de: "Die Neunte hat eine ungewöhnliche Form. Welche ihrer vier Sätze sind langsam?"
+    options:
+      - { en: The first and the last, tr: Birinci ve sonuncu, de: Der erste und der letzte }
+      - { en: The two middle ones, tr: Ortadaki ikisi, de: Die beiden mittleren }
+      - { en: Only the last, tr: Yalnızca sonuncu, de: Nur der letzte }
+      - { en: Only the second, tr: Yalnızca ikincisi, de: Nur der zweite }
+    answer: 0
+    fact:
+      en: "The second movement strings together three country dances; Mahler marks the first “somewhat clumsy and very coarse”."
+      tr: "İkinci bölüm üç köy dansını art arda dizer; Mahler ilkini “biraz hantal ve çok kaba” diye işaretler."
+      de: "Der zweite Satz reiht drei Bauerntänze aneinander; über den ersten schreibt Mahler „Etwas täppisch und sehr derb“."
+    links: [mahler-symphony-9]
+    source: "app: content/en/pieces/mahler-symphony-9.md (The big picture; II); content/research/mahler-symphony-9.md §4 (German marking)"
+
+  - id: mahler-symphony-9-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Mahler’s Ninth begins in D major. In which key does it end?"
+      tr: "Mahler’in 9. Senfonisi Re majörde başlar. Hangi tonda biter?"
+      de: "Mahlers Neunte beginnt in D-Dur. In welcher Tonart endet sie?"
+    options:
+      - { en: D-flat major, tr: Re bemol majör, de: Des-Dur }
+      - { en: D minor, tr: Re minör, de: d-Moll }
+      - { en: E-flat major, tr: Mi bemol majör, de: Es-Dur }
+      - { en: A minor, tr: La minör, de: a-Moll }
+    answer: 0
+    fact:
+      en: "The Adagio’s hymn grows from a small turn first sung by a trumpet in the snarling Rondo-Burleske."
+      tr: "Adagio’nun ilahisi, hırçın Rondo-Burleske’de önce bir trompetin söylediği küçük bir dönüş süslemesinden doğar."
+      de: "Der Gesang des Adagios wächst aus einem kleinen Doppelschlag, den zuerst eine Trompete in der fauchenden Rondo-Burleske singt."
+    links: [mahler-symphony-9]
+    source: "app: content/en/pieces/mahler-symphony-9.md (The big picture; III and IV; Threads)"
+
+  - id: mahler-symphony-9-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Which composer called the Ninth’s first movement the most glorious Mahler ever wrote, full of love for the earth?"
+      tr: "Hangi besteci 9. Senfoni’nin birinci bölümünü Mahler’in yazdığı en görkemli müzik, dünyaya duyulan sevgiyle dolu diye nitelendirdi?"
+      de: "Welcher Komponist nannte den ersten Satz der Neunten das Herrlichste, was Mahler je geschrieben habe, voller Liebe zur Erde?"
+    options:
+      - { en: Alban Berg, tr: Alban Berg, de: Alban Berg }
+      - { en: Richard Strauss, tr: Richard Strauss, de: Richard Strauss }
+      - { en: Anton Bruckner, tr: Anton Bruckner, de: Anton Bruckner }
+      - { en: Johannes Brahms, tr: Johannes Brahms, de: Johannes Brahms }
+    answer: 0
+    fact:
+      en: "Leonard Bernstein heard Mahler’s irregular heartbeat in the halting rhythm of the movement’s opening bars."
+      tr: "Leonard Bernstein, bölümün açılışındaki aksak ritimde Mahler’in düzensiz kalp atışını duyuyordu."
+      de: "Leonard Bernstein hörte im stockenden Rhythmus der ersten Takte Mahlers unregelmäßigen Herzschlag."
+    links: [mahler-symphony-9]
+    source: "app: content/en/pieces/mahler-symphony-9.md (I. Andante comodo); content/research/mahler-symphony-9.md §4"

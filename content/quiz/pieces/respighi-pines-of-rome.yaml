@@ -1,0 +1,100 @@
+piece: respighi-pines-of-rome
+questions:
+  - id: respighi-pines-of-rome-q1
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? The score of Respighi’s Pines of Rome asks for a gramophone record of a real nightingale."
+      tr: "Efsane mi, gerçek mi? Respighi’nin Roma’nın Çamları partisyonu gerçek bir bülbülün gramofon plağını istiyor."
+      de: "Mythos oder Wahrheit? Die Partitur von Respighis Pinien von Rom verlangt eine Schallplatte mit einer echten Nachtigall."
+    answer: fact
+    verdict:
+      en: "Fact. In the third scene, a moonlit night on the Janiculum hill, the recorded bird sings alone at the end."
+      tr: "Gerçek. Gianicolo tepesindeki mehtaplı geceyi anlatan üçüncü sahnenin sonunda kayıttaki bülbül tek başına ötüyor."
+      de: "Wahrheit. In der dritten Szene, einer Mondnacht auf dem Gianicolo, singt am Ende die aufgezeichnete Nachtigall allein."
+    fact:
+      en: "It was one of the first uses of recorded sound in a concert work."
+      tr: "Bu, bir konser eserinde kayıtlı sesin ilk kullanımlarından biriydi."
+      de: "Es war einer der ersten Einsätze aufgezeichneten Klangs in einem Konzertwerk."
+    links: [respighi-pines-of-rome]
+    source: "app: content/en/pieces/respighi-pines-of-rome.md (The big picture; III. The Pines of the Janiculum); content/research/respighi-pines-of-rome.md §4"
+
+  - id: respighi-pines-of-rome-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Pines of Rome was the sequel to another Respighi piece about his adopted city, the one that made him famous in 1916. Which?"
+      tr: "Roma’nın Çamları, Respighi’nin yaşadığı şehir üzerine yazdığı ve onu 1916’da ünlü yapan başka bir eserin devamıydı. Hangisi?"
+      de: "Pinien von Rom war die Fortsetzung eines anderen Werks Respighis über seine Wahlheimat, das ihn 1916 berühmt machte. Welches?"
+    options:
+      - { en: Fountains of Rome, tr: Roma’nın Çeşmeleri, de: Brunnen von Rom }
+      - { en: Bells of Rome, tr: Roma’nın Çanları, de: Glocken von Rom }
+      - { en: Gardens of Rome, tr: Roma’nın Bahçeleri, de: Gärten von Rom }
+      - { en: Hills of Rome, tr: Roma’nın Tepeleri, de: Hügel von Rom }
+    answer: 0
+    fact:
+      en: "Respighi said two things in Rome spoke to his imagination above all: its fountains, and the umbrella pines on every horizon."
+      tr: "Respighi, Roma’da hayal gücüne en çok iki şeyin seslendiğini söyledi: çeşmeleri ve ufkun her yanındaki şemsiye çamları."
+      de: "Respighi sagte, zwei Dinge in Rom hätten seine Fantasie vor allem angeregt: die Brunnen und die Schirmpinien an jedem Horizont."
+    links: [respighi-pines-of-rome]
+    source: "app: content/en/pieces/respighi-pines-of-rome.md (The big picture)"
+
+  - id: respighi-pines-of-rome-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The first scene of Pines of Rome shows children playing under the pines. In which Roman park?"
+      tr: "Roma’nın Çamları’nın ilk sahnesi çamların altında oynayan çocukları anlatıyor. Roma’nın hangi parkında?"
+      de: "Die erste Szene von Pinien von Rom zeigt Kinder, die unter den Pinien spielen. In welchem römischen Park?"
+    options:
+      - { en: Villa Borghese, tr: Villa Borghese, de: Villa Borghese }
+      - { en: Villa d’Este, tr: Villa d’Este, de: Villa d’Este }
+      - { en: Villa Medici, tr: Villa Medici, de: Villa Medici }
+      - { en: Villa Adriana, tr: Villa Adriana, de: Villa Adriana }
+    answer: 0
+    fact:
+      en: "The music is bright, high and noisy, with no low instruments at all, and it stops dead."
+      tr: "Müzik parlak, tiz ve gürültülü; hiç pes çalgı yok ve birden kesiliveriyor."
+      de: "Die Musik ist hell, hoch und laut, ganz ohne tiefe Instrumente, und sie bricht jäh ab."
+    links: [respighi-pines-of-rome]
+    source: "app: content/en/pieces/respighi-pines-of-rome.md (I. The Pines of the Villa Borghese)"
+
+  - id: respighi-pines-of-rome-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In the last scene of Pines of Rome, an army of ancient Rome marches towards the Capitol at dawn. Along which road?"
+      tr: "Roma’nın Çamları’nın son sahnesinde Antik Roma’nın bir ordusu şafakta Capitolium’a doğru yürüyor. Hangi yol boyunca?"
+      de: "In der letzten Szene von Pinien von Rom marschiert ein Heer des alten Rom im Morgengrauen zum Kapitol. Über welche Straße?"
+    options:
+      - { en: The Appian Way, tr: Via Appia, de: Via Appia }
+      - { en: Via Flaminia, tr: Via Flaminia, de: Via Flaminia }
+      - { en: Via Aurelia, tr: Via Aurelia, de: Via Aurelia }
+      - { en: Via Salaria, tr: Via Salaria, de: Via Salaria }
+    answer: 0
+    fact:
+      en: "Extra brass, usually flugelhorns and sometimes placed away from the orchestra, play the buccine, the trumpets of ancient Rome."
+      tr: "Ek bakırlar, çoğunlukla flügelhornlar ve kimi zaman orkestradan uzağa yerleştirilerek, Antik Roma’nın trompetleri buccinaları çalıyor."
+      de: "Zusätzliches Blech, meist Flügelhörner und manchmal abseits des Orchesters aufgestellt, spielt die Buccinen, die Trompeten des alten Rom."
+    links: [respighi-pines-of-rome]
+    source: "app: content/en/pieces/respighi-pines-of-rome.md (IV. The Pines of the Appian Way); content/research/respighi-pines-of-rome.md §4"
+
+  - id: respighi-pines-of-rome-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Respighi’s brilliant orchestration owes much to his studies in Russia. With which composer did he study there?"
+      tr: "Respighi’nin parlak orkestrasyonu Rusya’daki eğitimine çok şey borçlu. Orada hangi besteciyle çalıştı?"
+      de: "Respighis glänzende Instrumentierung verdankt viel seinen Studien in Russland. Bei welchem Komponisten lernte er dort?"
+    options:
+      - { en: Nikolai Rimsky-Korsakov, tr: Nikolay Rimski-Korsakov, de: Nikolai Rimski-Korsakow }
+      - { en: Alexander Glazunov, tr: Aleksandr Glazunov, de: Alexander Glasunow }
+      - { en: Anatoly Lyadov, tr: Anatoli Lyadov, de: Anatoli Ljadow }
+      - { en: Mily Balakirev, tr: Mili Balakirev, de: Mili Balakirew }
+    answer: 0
+    fact:
+      en: "Toscanini conducted the American premiere of Pines of Rome in New York in 1926; it is still the most recorded of Respighi’s works."
+      tr: "Roma’nın Çamları’nın Amerika’daki ilk seslendirilişini 1926’da New York’ta Toscanini yönetti; eser bugün de Respighi’nin en çok kaydedilen eseri."
+      de: "Toscanini dirigierte 1926 in New York die amerikanische Erstaufführung; bis heute ist es Respighis meistaufgenommenes Werk."
+    links: [respighi-pines-of-rome]
+    source: "app: content/en/pieces/respighi-pines-of-rome.md (Threads; The big picture); content/research/respighi-pines-of-rome.md §4"

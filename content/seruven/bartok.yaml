@@ -1,0 +1,146 @@
+# Generated from content/drafts/seruven/bartok.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: bartok
+moments:
+- id: bartok-a
+  letter: A
+  free: true
+  year: 1904
+  title:
+    en: The song from Kibéd
+    tr: Kibéd’den gelen şarkı
+    de: Das Lied aus Kibéd
+  place:
+    en: Gerlice puszta · summer 1904
+    tr: Gerlice puszta · 1904 yazı
+    de: Gerlice puszta · Sommer 1904
+  hook_image: bartok-A
+  cards:
+  - kind: hook
+    text:
+      en: A young pianist from Budapest is spending the summer on a country estate. Nearby, a young woman is singing songs he has never heard before.
+      tr: Budapeşteli genç bir piyanist yazı bir kır çiftliğinde geçiriyor. Yakınlarda genç bir kadın, onun daha önce hiç duymadığı şarkılar söylüyor.
+      de: Ein junger Pianist aus Budapest verbringt den Sommer auf einem Landgut. Ganz in der Nähe singt eine junge Frau Lieder, die er noch nie gehört hat.
+    status: P
+  - kind: text
+    text:
+      en: Béla Bartók was twenty-three and wanted to write truly Hungarian music. In 1903 he had written a symphonic poem on Lajos Kossuth, hero of the 1848 revolution. But the “Hungarian” tunes he knew were popular songs heard in cafés and towns.
+      tr: Béla Bartók yirmi üç yaşındaydı ve gerçekten Macar olan bir müzik yazmak istiyordu. 1903’te 1848 devriminin kahramanı Lajos Kossuth üzerine bir senfonik şiir yazmıştı. Ama bildiği “Macar” ezgileri kafelerde ve kasabalarda duyulan popüler şarkılardı.
+      de: Béla Bartók war dreiundzwanzig und wollte Musik schreiben, die wirklich ungarisch war. 1903 hatte er eine sinfonische Dichtung über Lajos Kossuth geschrieben, den Helden der Revolution von 1848. Doch die „ungarischen“ Melodien, die er kannte, waren populäre Lieder aus Cafés und Städten.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Bart%C3%B3k_B%C3%A9la_1903.jpg
+      credit: Bartók in 1903
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: At Gerlice he was a guest of the Fischer family. In the household was Lidi Dósa, eighteen, from the village of Kibéd in Transylvania. Her singing caught his ear. According to one account, she was singing to the children in her care.
+      tr: Bartók Gerlice’de Fischer ailesinin konuğuydu. Evde, Transilvanya’daki Kibéd köyünden on sekiz yaşındaki Lidi Dósa da vardı. Onun söylediği şarkılar Bartók’un dikkatini çekti. Bir anlatıma göre Lidi, bakımını üstlendiği çocuklara şarkı söylüyordu.
+      de: In Gerlice war er Gast der Familie Fischer. Im Haushalt lebte Lidi Dósa, achtzehn Jahre alt, aus dem Dorf Kibéd in Siebenbürgen. Ihr Gesang fiel ihm auf. Einer Darstellung nach sang sie den Kindern vor, die sie betreute.
+    status: P
+  - kind: text
+    text:
+      en: 'He wrote her songs down: five melodies in July, three more in November. One of them, “Piros alma” (“Red apple”), he arranged for voice and piano. It is his first folk-song arrangement.'
+      tr: 'Bartók şarkıları notaya aldı: Temmuzda beş ezgi, kasımda üç ezgi daha. Bunlardan birini, “Piros alma”yı (“Kırmızı elma”), ses ve piyano için düzenledi. Bu, onun ilk halk şarkısı düzenlemesidir.'
+      de: 'Er schrieb ihre Lieder auf: fünf Melodien im Juli, drei weitere im November. Eine davon, „Piros alma“ („Roter Apfel“), setzte er für Singstimme und Klavier. Es ist seine erste Volksliedbearbeitung.'
+    status: P
+  - kind: text
+    text:
+      en: 'Later research found that “Piros alma” was a fragment sung all over Hungary, not a rare find. But the summer changed his plans. Soon he was writing to his sister of a new idea: to collect the finest Hungarian folk songs.'
+      tr: 'Sonraki araştırmalar “Piros alma”nın nadir bir buluş değil, bütün Macaristan’da söylenen bir parça olduğunu gösterdi. Ama o yaz Bartók’un planlarını değiştirdi. Çok geçmeden kız kardeşine yeni bir fikrinden söz ediyordu: En güzel Macar halk şarkılarını derlemek.'
+      de: 'Spätere Forschung zeigte, dass „Piros alma“ ein Bruchstück war, das man in ganz Ungarn sang, also kein seltener Fund. Doch der Sommer änderte seine Pläne. Bald schrieb er seiner Schwester von einer neuen Idee: die schönsten ungarischen Volkslieder zu sammeln.'
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Bart%C3%B3k_Elza_1903.jpg
+      credit: Ödön Uher, photograph of Bartók’s sister Elza, 1903
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: He met Zoltán Kodály, who had the same idea, and in 1906 he began collecting with a phonograph. Over the next decades he gathered thousands of melodies from Hungarian, Slovak and Romanian villages, and in 1936 even from Turkey.
+      tr: Aynı fikri taşıyan Zoltán Kodály ile tanıştı ve 1906’da fonografla derlemeye başladı. Sonraki on yıllarda Macar, Slovak ve Romen köylerinden binlerce ezgi topladı; 1936’da Türkiye’den bile.
+      de: Er lernte Zoltán Kodály kennen, der dieselbe Idee hatte, und begann 1906, mit dem Phonographen zu sammeln. In den folgenden Jahrzehnten trug er Tausende Melodien aus ungarischen, slowakischen und rumänischen Dörfern zusammen, 1936 sogar aus der Türkei.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Bartok_recording_folk_music.jpg
+      credit: Unknown photographer, Bartók recording folk songs with a phonograph among Slovak peasants
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: listen
+    piece: bartok-concerto-for-orchestra
+    text:
+      en: Forty years later, ill and far from home in New York, he wrote his Concerto for Orchestra. Folk-like tunes and village dance rhythms still run through it.
+      tr: Kırk yıl sonra, hasta ve yurdundan uzakta, New York’ta Orkestra için Konçerto’yu yazdı. Halk ezgisini andıran melodiler ve köy danslarının ritimleri hâlâ eserin içinden akıyor.
+      de: Vierzig Jahre später, krank und fern der Heimat in New York, schrieb er sein Konzert für Orchester. Volksliedhafte Melodien und dörfliche Tanzrhythmen ziehen sich noch immer hindurch.
+    status: D
+  - kind: sources
+    items:
+    - Béla Bartók, autobiographical note (1921)
+    - Béla Bartók Jr., *Chronicles of Béla Bartók’s Life* (2021)
+    - Institute for Musicology, Budapest (ZTI), database of Bartók’s folk-music sources
+    - Wikipedia, *Béla Bartók*
+- id: bartok-b
+  letter: B
+  free: false
+  year: 1936
+  title:
+    en: A phonograph in the Yörük camps
+    tr: Yörük kışlağında bir fonograf
+    de: Ein Phonograph bei den Yörük
+  place:
+    en: Near Osmaniye, southern Turkey · November 1936
+    tr: Osmaniye yakınları · Kasım 1936
+    de: Bei Osmaniye, Südtürkei · November 1936
+  hook_image: bartok-B
+  cards:
+  - kind: hook
+    text:
+      en: In the winter quarters of nomad herders below the Taurus Mountains, a fifty-five-year-old Hungarian composer sets up his phonograph.
+      tr: Toros Dağları’nın eteğinde, göçebe Yörüklerin kışlağında, elli beş yaşındaki Macar bir besteci fonografını kuruyor.
+      de: Im Winterlager nomadischer Hirten am Fuß des Taurusgebirges baut ein fünfundfünfzigjähriger ungarischer Komponist seinen Phonographen auf.
+    status: D
+  - kind: text
+    text:
+      en: 'The invitation came from the People’s House in Ankara: three lectures on folk music, a concert and a collecting trip. Bartók accepted gladly. He knew almost nothing of real Turkish folk song, and wanted to know whether it was related to the oldest Hungarian tunes.'
+      tr: 'Davet Ankara Halkevi’nden geldi: Halk müziği üzerine üç konferans, bir konser ve bir derleme gezisi. Bartók seve seve kabul etti. Gerçek Türk halk müziğini neredeyse hiç tanımıyordu ve onun en eski Macar ezgileriyle akraba olup olmadığını merak ediyordu.'
+      de: 'Die Einladung kam vom Volkshaus in Ankara: drei Vorträge über Volksmusik, ein Konzert und eine Sammelreise. Bartók sagte gern zu. Echte türkische Volkslieder kannte er kaum, und er wollte wissen, ob sie mit den ältesten ungarischen Melodien verwandt waren.'
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Bart%C3%B3k_B%C3%A9la_1927.jpg
+      credit: Bartók in 1927
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Earlier that year he had even asked the composer Ahmed Adnan Saygun whether he might find work in Turkey as a folk-music researcher. Nothing came of it. On 2 November he arrived in Istanbul, then lectured in Ankara.
+      tr: O yılın başında besteci Ahmed Adnan Saygun’a Türkiye’de halk müziği araştırmacısı olarak iş bulup bulamayacağını bile sormuştu. Bundan bir sonuç çıkmadı. 2 Kasım’da İstanbul’a geldi, ardından Ankara’da konferanslarını verdi.
+      de: Anfang des Jahres hatte er den Komponisten Ahmed Adnan Saygun sogar gefragt, ob er in der Türkei als Volksmusikforscher Arbeit finden könnte. Daraus wurde nichts. Am 2. November kam er in Istanbul an, dann hielt er seine Vorträge in Ankara.
+    status: D
+  - kind: text
+    text:
+      en: Saygun came along to question the singers and take down the words, and two young Ankara teachers, Ulvi Cemal Erkin and Necil Kazım Akses, came to learn the method. They went south, near Adana, where Yörük nomads spent the winter.
+      tr: Saygun, şarkıcılara sorular sormak ve sözleri yazmak için geziye katıldı; Ankara’dan iki genç öğretmen, Ulvi Cemal Erkin ile Necil Kâzım Akses de yöntemi öğrenmek için yanlarındaydı. Güneye, Yörüklerin kışı geçirdiği Adana yöresine gittiler.
+      de: Saygun kam mit, um die Sänger zu befragen und die Texte aufzuschreiben, und zwei junge Lehrer aus Ankara, Ulvi Cemal Erkin und Necil Kazım Akses, reisten mit, um die Methode zu lernen. Es ging in den Süden, in die Gegend von Adana, wo die Yörük-Nomaden überwinterten.
+    status: D
+  - kind: text
+    text:
+      en: 'They travelled by cart along rutted tracks. All the singers were men: attempts to record women came to nothing. Still, the team brought back some ninety melodies on sixty-four phonograph cylinders, songs as well as dance tunes for drum and shawm.'
+      tr: 'Tekerlek izleriyle dolu yollarda arabayla yol aldılar. Şarkı söyleyenlerin hepsi erkekti; kadınların sesini kaydetme çabaları sonuçsuz kaldı. Yine de ekip altmış dört fonograf silindirinde doksan kadar ezgiyle döndü: Türkülerin yanı sıra davul-zurna oyun havaları da vardı.'
+      de: Sie reisten im Wagen über ausgefahrene Wege. Alle Sänger waren Männer; Versuche, Frauen aufzunehmen, blieben erfolglos. Trotzdem brachte das Team rund neunzig Melodien auf vierundsechzig Phonographenwalzen mit, Lieder ebenso wie Tanzweisen für Trommel und Schalmei.
+    status: D
+  - kind: text
+    text:
+      en: 'About a fifth of the tunes formed one type, strikingly close to old Hungarian melodies: four lines, falling step by step. No mere coincidence, Bartók wrote. Back in Budapest he began transcribing at once; his book on them appeared only in 1976.'
+      tr: 'Ezgilerin beşte biri kadarı tek bir tip oluşturuyordu ve eski Macar ezgilerine çarpıcı biçimde benziyordu: dört dizeli, basamak basamak inen ezgiler. Bartók bunun bir rastlantı olmadığını yazdı. Budapeşte’de hemen notaya almaya başladı; bu ezgiler üzerine kitabı ancak 1976’da yayımlandı.'
+      de: 'Etwa ein Fünftel der Melodien bildete einen eigenen Typ, verblüffend nah an alten ungarischen Weisen: vier Zeilen, Schritt für Schritt fallend. Kein bloßer Zufall, schrieb Bartók. In Budapest begann er sofort mit der Transkription; sein Buch darüber erschien erst 1976.'
+    status: D
+  - kind: listen
+    piece: bartok-concerto-for-orchestra
+    text:
+      en: In America, where he emigrated in 1940, he went on working on the Turkish book. In 1943, ill and short of money, he also wrote his Concerto for Orchestra.
+      tr: 1940’ta göç ettiği Amerika’da Türk ezgileri kitabı üzerinde çalışmayı sürdürdü. 1943’te, hasta ve sıkıntı içindeyken, Orkestra için Konçerto’yu da yazdı.
+      de: In Amerika, wohin er 1940 emigrierte, arbeitete er weiter an dem Buch über die türkischen Melodien. 1943, krank und knapp bei Kasse, schrieb er dort auch sein Konzert für Orchester.
+    status: D
+  - kind: sources
+    items:
+    - Béla Bartók, report on his Anatolian journey (1937), in *Béla Bartók Essays*, ed. Benjamin Suchoff (1976)
+    - Bartók, *Turkish Folk Music from Asia Minor* (1976)
+    - János Sipos, Institute for Musicology, Budapest
+    - H. S. Sarıkaya and S. Tunalı, *Trakya Üniversitesi Sosyal Bilimler Dergisi* (2014)

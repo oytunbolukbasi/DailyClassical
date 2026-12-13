@@ -1,0 +1,96 @@
+piece: schumann-cello-concerto
+questions:
+  - id: schumann-cello-concerto-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Soon after moving to Düsseldorf in 1850, Schumann wrote his Cello Concerto. How long did it take him?"
+      tr: "Schumann 1850’de Düsseldorf’a taşındıktan kısa süre sonra Viyolonsel Konçertosu’nu yazdı. Ne kadar sürdü?"
+      de: "Kurz nach seinem Umzug nach Düsseldorf 1850 schrieb Schumann sein Cellokonzert. Wie lange brauchte er dafür?"
+    options:
+      - { en: About two weeks, tr: Yaklaşık iki hafta, de: Etwa zwei Wochen }
+      - { en: About three months, tr: Yaklaşık üç ay, de: Etwa drei Monate }
+      - { en: About a year, tr: Yaklaşık bir yıl, de: Etwa ein Jahr }
+      - { en: About five years, tr: Yaklaşık beş yıl, de: Etwa fünf Jahre }
+    answer: 0
+    fact:
+      en: "On the manuscript he called it a “Konzertstück”, a concert piece, rather than a concerto."
+      tr: "Elyazmasına “konçerto” değil, “Konzertstück”, yani konser parçası adını verdi."
+      de: "Auf dem Manuskript nannte er es nicht Konzert, sondern „Konzertstück“."
+    links: [schumann-cello-concerto]
+    source: "app: content/en/pieces/schumann-cello-concerto.md (The big picture); content/research/schumann-cello-concerto.md (10–24 October 1850)"
+  - id: schumann-cello-concerto-q2
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Schumann heard his Cello Concerto performed in public before he died."
+      tr: "Efsane mi, gerçek mi? Schumann, Viyolonsel Konçertosu’nun halka açık bir konserde çalındığını ölmeden önce duydu."
+      de: "Mythos oder Wahrheit? Schumann hörte sein Cellokonzert noch zu Lebzeiten in einem öffentlichen Konzert."
+    answer: myth
+    verdict:
+      en: "Myth. It was never performed in his lifetime; the first public performances came in 1860, four years after his death."
+      tr: "Efsane. Hayattayken hiç çalınmadı; ilk halka açık seslendirmeler 1860’ta, ölümünden dört yıl sonra yapıldı."
+      de: "Mythos. Zu seinen Lebzeiten wurde es nie aufgeführt; die ersten öffentlichen Aufführungen folgten 1860, vier Jahre nach seinem Tod."
+    fact:
+      en: "Schumann cancelled a planned performance in 1852, and the score was published in 1854."
+      tr: "Schumann 1852’de planlanan bir seslendirmeyi iptal etti; partisyon 1854’te yayımlandı."
+      de: "Schumann sagte 1852 eine geplante Aufführung ab; die Partitur erschien 1854."
+    links: [schumann-cello-concerto]
+    source: "app: content/en/pieces/schumann-cello-concerto.md (The big picture); content/research/schumann-cello-concerto.md"
+  - id: schumann-cello-concerto-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "What is unusual about the way the three movements of Schumann’s Cello Concerto are joined?"
+      tr: "Schumann’ın Viyolonsel Konçertosu’nun üç bölümünün birbirine bağlanışında alışılmadık olan ne?"
+      de: "Was ist ungewöhnlich daran, wie die drei Sätze von Schumanns Cellokonzert verbunden sind?"
+    options:
+      - { en: They run on without a break, tr: Ara vermeden birbirine geçiyorlar, de: Sie gehen ohne Pause ineinander über }
+      - { en: Each ends with a long cadenza, tr: Her biri uzun bir kadansla bitiyor, de: Jeder endet mit einer langen Kadenz }
+      - { en: All three are in the same key, tr: Üçü de aynı tonda, de: Alle drei stehen in derselben Tonart }
+      - { en: The cello is silent in the middle one, tr: Ortadakinde viyolonsel susuyor, de: Im mittleren schweigt das Cello }
+    answer: 0
+    fact:
+      en: "Years earlier Schumann had written that he could not write a concerto for the virtuoso and must think of something else."
+      tr: "Schumann yıllar önce virtüöz için konçerto yazamayacağını, başka bir şey düşünmesi gerektiğini yazmıştı."
+      de: "Jahre zuvor hatte Schumann geschrieben, er könne kein Konzert für den Virtuosen schreiben und müsse auf etwas anderes sinnen."
+    links: [schumann-cello-concerto]
+    source: "app: content/en/pieces/schumann-cello-concerto.md (The big picture, Threads); content/research/schumann-cello-concerto.md"
+  - id: schumann-cello-concerto-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In the short slow movement, another player joins the soloist for a duet. Who?"
+      tr: "Kısa yavaş bölümde bir başka çalıcı solistle düet yapmak için ona katılıyor. Kim?"
+      de: "Im kurzen langsamen Satz gesellt sich ein weiterer Spieler zum Solisten, für ein Duett. Wer?"
+    options:
+      - { en: The orchestra’s principal cellist, tr: Orkestranın başviyolonselcisi, de: Der Solocellist des Orchesters }
+      - { en: The leader of the violins, tr: Orkestranın başkemancısı, de: Der Konzertmeister }
+      - { en: The principal oboist, tr: Başobuacı, de: Der Solo-Oboist }
+      - { en: The principal horn, tr: Başkornocu, de: Der Solohornist }
+    answer: 0
+    fact:
+      en: "At the end of the slow movement, the cello answers the first movement’s returning theme in a speaking, recitative-like line."
+      tr: "Yavaş bölümün sonunda birinci bölümün teması geri dönüyor; viyolonsel ona konuşur gibi, resitatif benzeri bir çizgiyle cevap veriyor."
+      de: "Am Ende des langsamen Satzes antwortet das Cello dem wiederkehrenden Thema des ersten Satzes mit einer sprechenden, rezitativartigen Linie."
+    links: [schumann-cello-concerto]
+    source: "app: content/en/pieces/schumann-cello-concerto.md (II. Summary); content/research/schumann-cello-concerto.md"
+  - id: schumann-cello-concerto-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Near the end of the finale comes a cadenza, but an unusual one for its time. What makes it different?"
+      tr: "Finalin sonuna doğru bir kadans geliyor, ama döneminde alışılmadık bir kadans. Onu farklı kılan ne?"
+      de: "Gegen Ende des Finales kommt eine Kadenz, aber eine für ihre Zeit ungewöhnliche. Was ist anders?"
+    options:
+      - { en: The orchestra keeps accompanying, tr: Orkestra eşlik etmeyi sürdürüyor, de: Das Orchester begleitet weiter }
+      - { en: It opens the whole concerto, tr: Bütün konçertoyu açıyor, de: Sie eröffnet das ganze Konzert }
+      - { en: It is plucked throughout, tr: Baştan sona parmakla çekiliyor, de: Sie ist durchweg gezupft }
+      - { en: The orchestra repeats it note for note, tr: Orkestra onu nota nota tekrarlıyor, de: Das Orchester wiederholt sie notengetreu }
+    answer: 0
+    fact:
+      en: "The finale is also where the timpani join in for the first time in the work."
+      tr: "Timpaniler de eserde ilk kez bu finalde devreye giriyor."
+      de: "Im Finale setzen auch die Pauken zum ersten Mal im ganzen Werk ein."
+    links: [schumann-cello-concerto]
+    source: "app: content/en/pieces/schumann-cello-concerto.md (III. Summary); content/research/schumann-cello-concerto.md"

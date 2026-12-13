@@ -1,0 +1,293 @@
+# Generated from content/drafts/seruven/prokofiev.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: prokofiev
+moments:
+- id: prokofiev-a
+  letter: A
+  free: true
+  year: 1914
+  title:
+    en: A prize and a chess game
+    tr: Bir ödül ve bir satranç oyunu
+    de: Ein Preis und eine Schachpartie
+  place:
+    en: St Petersburg · spring 1914
+    tr: St. Petersburg · 1914 baharı
+    de: Sankt Petersburg · Frühjahr 1914
+  hook_image: prokofiev-A
+  cards:
+  - kind: hook
+    text:
+      en: Sergei Prokofiev, 23, plays his own concerto to win the Conservatory’s piano prize. In the same weeks he faces Capablanca across a chessboard.
+      tr: 23 yaşındaki Sergey Prokofyev, Konservatuvar’ın piyano ödülünü kazanmak için kendi konçertosunu çalıyor. Aynı haftalarda satranç tahtasının başında Capablanca’nın karşısına oturuyor.
+      de: Sergei Prokofjew, 23, spielt sein eigenes Konzert, um den Klavierpreis des Konservatoriums zu gewinnen. In denselben Wochen sitzt er Capablanca am Schachbrett gegenüber.
+    status: D
+  - kind: text
+    text:
+      en: He had come to the St Petersburg Conservatory in 1904, aged thirteen, with several childhood operas already behind him. He was younger than most of his classmates, and soon known as a rebel.
+      tr: St. Petersburg Konservatuvarı’na 1904’te, on üç yaşında gelmişti; çocukken yazdığı birkaç opera şimdiden geride kalmıştı. Sınıf arkadaşlarının çoğundan küçüktü ve kısa sürede asi biri olarak tanındı.
+      de: Ans Sankt Petersburger Konservatorium war er 1904 mit dreizehn Jahren gekommen, mit mehreren Kinderopern im Gepäck. Er war jünger als die meisten Mitstudierenden und galt bald als Rebell.
+    status: D
+  - kind: text
+    text:
+      en: 'His hammering, spiky piano music split audiences. When he played his Second Piano Concerto at Pavlovsk in 1913, some listeners were thrilled. Others were not: one remark that reached print was that the cats on the roof made better music.'
+      tr: 'Vurgulu, sivri piyano müziği dinleyicileri ikiye bölüyordu. 1913’te Pavlovsk’ta 2. Piyano Konçertosu’nu çaldığında bazı dinleyiciler coştu. Bazıları ise hiç hoşlanmadı: Basına geçen bir söze göre damdaki kediler bile daha iyi müzik yapıyordu.'
+      de: 'Seine hämmernde, kantige Klaviermusik spaltete das Publikum. Als er 1913 in Pawlowsk sein 2. Klavierkonzert spielte, waren manche begeistert. Andere nicht: Eine Bemerkung, die in die Zeitung kam, lautete, die Katzen auf dem Dach machten bessere Musik.'
+    status: P
+  - kind: text
+    text:
+      en: 'At graduation, the best young pianists competed for the Anton Rubinstein Prize. Prokofiev chose to play his own First Concerto: the jury, he reasoned, could not compare him with anyone. The rules demanded printed music, so a publisher rushed out twenty copies.'
+      tr: 'Mezuniyette en iyi genç piyanistler Anton Rubinstein Ödülü için yarışıyordu. Prokofyev kendi 1. Konçertosu’nu çalmayı seçti: Jüri onu kimseyle karşılaştıramazdı. Kurallar basılı nota istiyordu; bir yayıncı aceleyle yirmi kopya bastı.'
+      de: 'Zum Abschluss wetteiferten die besten jungen Pianistinnen und Pianisten um den Anton-Rubinstein-Preis. Prokofjew wählte sein eigenes 1. Klavierkonzert: Die Jury, so seine Überlegung, könne ihn mit niemandem vergleichen. Die Regeln verlangten gedruckte Noten, also ließ ein Verlag in aller Eile zwanzig Exemplare drucken.'
+    status: D
+  - kind: text
+    text:
+      en: He won. The jury, led by the Conservatory’s director, Alexander Glazunov, gave him the prize with some reluctance. It came with a grand piano made by the St Petersburg firm of Schröder.
+      tr: Kazandı. Konservatuvar müdürü Aleksandr Glazunov’un başkanlık ettiği jüri ödülü biraz isteksizce verdi. Ödül, St. Petersburglu Schröder firmasının yaptığı bir kuyruklu piyanoydu.
+      de: Er gewann. Die Jury unter dem Direktor des Konservatoriums, Alexander Glasunow, sprach ihm den Preis eher widerstrebend zu. Dazu gehörte ein Flügel der Sankt Petersburger Firma Schröder.
+    status: D
+  - kind: text
+    text:
+      en: Chess was his other passion. That spring the young Cuban José Raúl Capablanca, already one of the strongest players alive and later world champion, gave simultaneous exhibitions in St Petersburg. Prokofiev took a board, and lost.
+      tr: Satranç onun öbür tutkusuydu. O bahar genç Kübalı José Raúl Capablanca, daha o zamandan dünyanın en güçlü oyuncularından biri ve ileride dünya şampiyonu, St. Petersburg’da simultane gösterileri yaptı. Prokofyev de bir masaya oturdu ve kaybetti.
+      de: Schach war seine andere Leidenschaft. In jenem Frühjahr gab der junge Kubaner José Raúl Capablanca, schon damals einer der stärksten Spieler der Welt und später Weltmeister, in Sankt Petersburg Simultanvorstellungen. Prokofjew setzte sich an ein Brett und verlor.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Tournoi_international_de_jeu_d%27%C3%A9checs,_Mr_Kajablanka_(i.e._Capablanca)_joue_30_parties_%C3%A0_la_fois_-_btv1b6928147n.jpg
+      credit: The Agence Rol photograph of Capablanca’s 30-board simultaneous display, Paris, 1913
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: A few days later he sat down again, and this time he won. In his diary he described the master stopping at his board, frowning and tugging at his hair, and his own delight at setting him a real problem.
+      tr: Birkaç gün sonra yeniden oturdu ve bu kez kazandı. Günlüğünde, büyük oyuncunun masasının başında durup kaşlarını çattığını, saçını çekiştirdiğini ve şampiyona gerçek bir sorun çıkarmanın kendisine verdiği sevinci anlattı.
+      de: Ein paar Tage später setzte er sich wieder ans Brett, und diesmal gewann er. Im Tagebuch beschrieb er, wie der Meister an seinem Brett stehen blieb, die Stirn runzelte und sich die Haare raufte, und seine eigene Freude darüber, ihm eine echte Aufgabe gestellt zu haben.
+    status: P
+  - kind: listen
+    piece: prokofiev-piano-concerto-3
+    text:
+      en: In 1913, his last student year, he wrote the theme that became the second movement of his Third Piano Concerto, made for his own hands.
+      tr: 1913’te, öğrenciliğinin son yılında, 3. Piyano Konçertosu’nun ikinci bölümüne dönüşecek temayı yazdı. Konçertoyu kendi elleri için yazmıştı.
+      de: 1913, in seinem letzten Studienjahr, schrieb er das Thema, aus dem der zweite Satz seines 3. Klavierkonzerts wurde, eines Werks für seine eigenen Hände.
+    status: D
+  - kind: sources
+    items:
+    - Sergei Prokofiev, *Diaries 1907–1914*, trans. Anthony Phillips (2006)
+    - Edward Winter, *Chess Notes* 4927
+    - Wikipedia, “Piano Concerto No. 1 (Prokofiev)”
+- id: prokofiev-b
+  letter: B
+  free: false
+  year: 1918
+  title:
+    en: The long way round to America
+    tr: Amerika’ya uzun yoldan
+    de: Auf Umwegen nach Amerika
+  place:
+    en: Trans-Siberian Railway · May 1918
+    tr: Trans-Sibirya Demiryolu · Mayıs 1918
+    de: Transsibirische Eisenbahn · Mai 1918
+  hook_image: prokofiev-B
+  cards:
+  - kind: hook
+    text:
+      en: 'Sergei Prokofiev, 27, crosses a Russia sliding into civil war, heading east. In his pocket: permission to go to America.'
+      tr: 27 yaşındaki Sergey Prokofyev, iç savaşa sürüklenen Rusya’yı doğuya doğru geçiyor. Cebinde Amerika’ya gitme izni var.
+      de: 'Sergei Prokofjew, 27, durchquert ein Russland, das in den Bürgerkrieg abgleitet, Richtung Osten. In der Tasche: die Erlaubnis, nach Amerika zu reisen.'
+    status: D
+  - kind: text
+    text:
+      en: 1917 had brought two revolutions. Prokofiev spent that year writing, among other things, a sunny “Classical” Symphony. But in hungry, turbulent Petrograd, he later wrote, there seemed to be no room for new music, and he resolved to try America.
+      tr: 1917 iki devrim getirmişti. Prokofyev o yıl, başka eserlerin yanı sıra, güneşli bir “Klasik” Senfoni yazdı. Ama sonradan yazdığına göre aç ve çalkantılı Petrograd’da yeni müziğe yer yok gibiydi; Amerika’yı denemeye karar verdi.
+      de: 1917 hatte zwei Revolutionen gebracht. Prokofjew schrieb in diesem Jahr unter anderem eine heitere *Symphonie classique*. Doch im hungernden, aufgewühlten Petrograd, so schrieb er später, schien für neue Musik kein Platz zu sein, und er beschloss, es in Amerika zu versuchen.
+    status: P
+  - kind: text
+    text:
+      en: 'He needed permission to leave. Anatoly Lunacharsky, the new People’s Commissar for Education, gave it. As Prokofiev remembered it, Lunacharsky told him: “You are a revolutionary in music, we are revolutionaries in life.”'
+      tr: 'Ülkeden çıkmak için izin gerekiyordu. İzni yeni Halk Eğitim Komiseri Anatoli Lunaçarski verdi. Prokofyev’in hatırladığına göre Lunaçarski ona şöyle dedi: “Siz müzikte devrimcisiniz, biz hayatta devrimciyiz.”'
+      de: 'Für die Ausreise brauchte er eine Erlaubnis. Anatoli Lunatscharski, der neue Volkskommissar für Bildungswesen, erteilte sie. So wie Prokofjew sich erinnerte, sagte Lunatscharski zu ihm: „Sie sind ein Revolutionär in der Musik, wir sind Revolutionäre im Leben.“'
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Anatoly-Lunacharsky-1923.jpg
+      credit: Albert Engström, drawing of Anatoly Lunacharsky, 1923
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: On 21 April 1918 he conducted the first performance of his “Classical” Symphony in Petrograd. In early May he boarded the Trans-Siberian Railway. Fighting was spreading along the line, but he got through to Vladivostok and sailed for Japan.
+      tr: 21 Nisan 1918’de “Klasik” Senfoni’nin ilk seslendirmesini Petrograd’da kendisi yönetti. Mayıs başında Trans-Sibirya trenine bindi. Hat boyunca çatışmalar yayılıyordu ama Vladivostok’a ulaşmayı başardı ve oradan gemiyle Japonya’ya geçti.
+      de: Am 21. April 1918 dirigierte er in Petrograd die Uraufführung seiner *Symphonie classique*. Anfang Mai stieg er in die Transsibirische Eisenbahn. Entlang der Strecke breiteten sich Kämpfe aus, doch er kam bis Wladiwostok durch und setzte nach Japan über.
+    status: P
+  - kind: text
+    text:
+      en: He stayed about two months in Japan, waiting for a passage on to America. He gave piano recitals in Tokyo and Yokohama, and later told an American music magazine that the audiences had been large and appreciative.
+      tr: Amerika’ya geçecek bir gemi beklerken yaklaşık iki ay Japonya’da kaldı. Tokyo’da ve Yokohama’da piyano resitalleri verdi; sonradan bir Amerikan müzik dergisine dinleyicilerin kalabalık ve ilgili olduğunu anlattı.
+      de: Etwa zwei Monate blieb er in Japan und wartete auf eine Überfahrt nach Amerika. Er gab Klavierabende in Tokio und Yokohama und erzählte später einer amerikanischen Musikzeitschrift, das Publikum sei zahlreich und dankbar gewesen.
+    status: P
+  - kind: text
+    text:
+      en: On 11 August 1918 he reached San Francisco. Immigration officials, suspicious of a Russian arriving from the revolution, questioned him on Angel Island before they let him in. He went on to New York.
+      tr: 11 Ağustos 1918’de San Francisco’ya vardı. Devrimden gelen bir Rus’tan kuşkulanan göçmenlik görevlileri, onu ülkeye almadan önce Angel Adası’nda sorguya çekti. Oradan New York’a geçti.
+      de: Am 11. August 1918 erreichte er San Francisco. Die Einwanderungsbehörde, misstrauisch gegenüber einem Russen aus dem Land der Revolution, verhörte ihn auf Angel Island, bevor sie ihn einreisen ließ. Dann reiste er weiter nach New York.
+    status: P
+  - kind: text
+    text:
+      en: In December he played and conducted his own music with the Chicago Symphony Orchestra. In 1921 Chicago gave the premieres of his opera *The Love for Three Oranges* and his Third Piano Concerto. He would not live in Russia again until 1936.
+      tr: Aralıkta Chicago Senfoni Orkestrası’yla kendi eserlerini çaldı ve yönetti. 1921’de *Üç Portakala Aşk* operasının ve 3. Piyano Konçertosu’nun ilk seslendirmeleri Chicago’da yapıldı. Rusya’ya ancak 1936’da yeniden yerleşecekti.
+      de: Im Dezember spielte und dirigierte er mit dem Chicago Symphony Orchestra eigene Werke. 1921 kamen in Chicago seine Oper *Die Liebe zu den drei Orangen* und sein 3. Klavierkonzert zur Uraufführung. Erst 1936 sollte er sich wieder in Russland niederlassen.
+    status: D
+  - kind: listen
+    piece: prokofiev-symphony-1
+    text:
+      en: Hear the symphony he conducted in Petrograd a few weeks before he set off.
+      tr: Yola çıkmadan birkaç hafta önce Petrograd’da yönettiği senfoniyi dinleyin.
+      de: Hören Sie die Sinfonie, die er wenige Wochen vor seiner Abreise in Petrograd dirigierte.
+    status: D
+  - kind: sources
+    items:
+    - Sergei Prokofiev, *Autobiography* (1956)
+    - "*Musical America*, 28 September 1918"
+    - 'Chicago Symphony Orchestra Rosenthal Archives, “125 Moments: Sergei Prokofiev” (2016)'
+- id: prokofiev-d
+  letter: D
+  free: false
+  year: 1927
+  title:
+    en: The orchestra without a conductor
+    tr: Şefsiz orkestra
+    de: Das Orchester ohne Dirigenten
+  place:
+    en: Moscow · January 1927
+    tr: Moskova · Ocak 1927
+    de: Moskau · Januar 1927
+  hook_image: prokofiev-D
+  cards:
+  - kind: hook
+    text:
+      en: Sergei Prokofiev, 35, is back in his homeland for the first time in nearly nine years. His first concert is with an orchestra that has no conductor.
+      tr: 35 yaşındaki Sergey Prokofyev, neredeyse dokuz yıl sonra ilk kez memleketinde. İlk konserini şefi olmayan bir orkestrayla veriyor.
+      de: Sergei Prokofjew, 35, ist zum ersten Mal seit fast neun Jahren wieder in der Heimat. Sein erstes Konzert spielt er mit einem Orchester, das keinen Dirigenten hat.
+    status: D
+  - kind: text
+    text:
+      en: Since 1918 he had lived abroad, first in the United States, then in Paris, where he wrote ballets for Sergei Diaghilev’s company. The Soviet authorities wanted the famous composer back, and invited him on a concert tour. He accepted.
+      tr: '1918’den beri yurt dışında yaşıyordu: önce Amerika Birleşik Devletleri’nde, sonra Paris’te. Paris’te Sergey Diaghilev’in topluluğu için baleler yazdı. Sovyet yönetimi bu ünlü besteciyi geri istiyordu ve onu bir konser turnesine davet etti. Prokofyev kabul etti.'
+      de: Seit 1918 lebte er im Ausland, zuerst in den Vereinigten Staaten, dann in Paris, wo er Ballette für Sergei Djagilews Compagnie schrieb. Die sowjetischen Behörden wollten den berühmten Komponisten zurückgewinnen und luden ihn zu einer Konzertreise ein. Er nahm an.
+    status: D
+  - kind: text
+    text:
+      en: In Moscow he played with Persimfans, an orchestra founded in 1922 that had abolished the conductor. The players sat in an oval, many with their backs to the audience, and took their cues from one another. With them he played his Third Piano Concerto.
+      tr: Moskova’da, 1922’de kurulmuş ve şefi ortadan kaldırmış bir orkestra olan Persimfans’la çaldı. Müzisyenler oval biçiminde oturuyor, çoğu sırtını dinleyicilere dönüyor, birbirlerinden işaret alıyordu. Prokofyev onlarla 3. Piyano Konçertosu’nu çaldı.
+      de: In Moskau trat er mit Persimfans auf, einem 1922 gegründeten Orchester, das den Dirigenten abgeschafft hatte. Die Musiker saßen in einem Oval, viele mit dem Rücken zum Publikum, und gaben einander die Einsätze. Mit ihnen spielte er sein 3. Klavierkonzert.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Persimfans_1932_concert_programme.jpg
+      credit: Persimfans concert programme, Moscow, 1932
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'In his diary Prokofiev was impressed. The orchestra handled the difficult programme as well as if someone were conducting, and worked harder than it would with one. Only when the music slowed down was there trouble: each player slowed down in a different way.'
+      tr: 'Prokofyev günlüğünde etkilendiğini yazdı. Orkestra zorlu programın altından, sanki biri yönetiyormuş gibi kalkmış, bir şefle çalışacağından daha çok emek vermişti. Sorun yalnızca müzik yavaşladığında çıkıyordu: Her müzisyen kendi bildiği gibi yavaşlıyordu.'
+      de: 'Im Tagebuch zeigte sich Prokofjew beeindruckt. Das Orchester habe das schwierige Programm bewältigt, als stünde jemand am Pult, und härter gearbeitet, als es mit Dirigent getan hätte. Schwierig wurde es nur, wenn die Musik langsamer wurde: Jeder verlangsamte auf seine eigene Weise.'
+    status: D
+  - kind: text
+    text:
+      en: In Leningrad, the city he had left as Petrograd, its grandeur took his breath away, he wrote. At the Mariinsky Theatre he saw a lavish staging of his opera The Love for Three Oranges, and heard the twenty-year-old Shostakovich play his First Piano Sonata.
+      tr: Petrograd olarak bıraktığı Leningrad’ın görkemi, yazdığına göre nefesini kesti. Mariinski Tiyatrosu’nda *Üç Portakala Aşk* operasının gösterişli bir sahnelemesini izledi, yirmi yaşındaki Şostakoviç’i de 1. Piyano Sonatı’nı çalarken dinledi.
+      de: In Leningrad, der Stadt, die er als Petrograd verlassen hatte, raubte ihm deren Pracht den Atem, wie er schrieb. Im Mariinski-Theater sah er eine prachtvolle Inszenierung seiner Oper *Die Liebe zu den drei Orangen*, und er hörte den zwanzigjährigen Schostakowitsch dessen 1. Klaviersonate spielen.
+    status: P
+  - kind: text
+    text:
+      en: Then came recitals in Kharkov, Kiev and Odessa, and more concerts in Moscow. Old friends, among them the stage director Vsevolod Meyerhold and the poet Vladimir Mayakovsky, talked of new work together. The authorities hoped he would stay for good.
+      tr: Ardından Harkov’da, Kiev’de ve Odessa’da resitaller, Moskova’da yeni konserler geldi. Aralarında tiyatro yönetmeni Vsevolod Meyerhold ve şair Vladimir Mayakovski’nin de bulunduğu eski dostlar ortak işlerden söz etti. Yönetim onun temelli kalmasını umuyordu.
+      de: Dann folgten Klavierabende in Charkow, Kiew und Odessa und weitere Konzerte in Moskau. Alte Freunde, darunter der Regisseur Wsewolod Meyerhold und der Dichter Wladimir Majakowski, sprachen über gemeinsame Projekte. Die Behörden hofften, dass er für immer bliebe.
+    status: D
+  - kind: text
+    text:
+      en: He did not stay. In March he returned to Paris with the diaries he had left behind in Russia. From the early 1930s he moved back and forth between the two cities, and in 1936 he settled in Moscow with his family.
+      tr: Kalmadı. Martta, Rusya’da bıraktığı günlüklerini de yanına alarak Paris’e döndü. 1930’ların başından itibaren iki şehir arasında gidip geldi ve 1936’da ailesiyle birlikte Moskova’ya yerleşti.
+      de: Er blieb nicht. Im März kehrte er nach Paris zurück, mit den Tagebüchern, die er in Russland zurückgelassen hatte. Ab Anfang der 1930er-Jahre pendelte er zwischen beiden Städten, 1936 ließ er sich mit seiner Familie in Moskau nieder.
+    status: P
+  - kind: listen
+    piece: prokofiev-piano-concerto-3
+    text:
+      en: This is the concerto he played that January with the orchestra that had no conductor.
+      tr: Bu, o ocak ayında şefi olmayan orkestrayla çaldığı konçerto.
+      de: Das ist das Konzert, das er in jenem Januar mit dem Orchester ohne Dirigenten spielte.
+    status: D
+  - kind: sources
+    items:
+    - 'Sergei Prokofiev, *Diaries 1924–1933: Prodigal Son*, trans. Anthony Phillips (2012)'
+    - Sergei Prokofiev, *Soviet Diary 1927 and Other Writings* (1991)
+    - 'Simon Morrison, *The People’s Artist: Prokofiev’s Soviet Years* (2009)'
+    - Wikipedia, “Persimfans”
+- id: prokofiev-c
+  letter: C
+  free: false
+  year: 1953
+  title:
+    en: Two deaths on one evening
+    tr: Aynı akşam iki ölüm
+    de: Zwei Tode an einem Abend
+  place:
+    en: Moscow · 5 March 1953
+    tr: Moskova · 5 Mart 1953
+    de: Moskau · 5. März 1953
+  hook_image: prokofiev-C
+  cards:
+  - kind: hook
+    text:
+      en: Sergei Prokofiev dies at home, aged 61. Stalin dies the same evening, and for days the country hears of nothing else.
+      tr: Sergey Prokofyev 61 yaşında evinde ölüyor. Aynı akşam Stalin de ölüyor ve ülke günlerce başka hiçbir şey duymuyor.
+      de: Sergei Prokofjew stirbt mit 61 Jahren in seiner Wohnung. Am selben Abend stirbt Stalin, und tagelang hört das Land von nichts anderem.
+    status: P
+  - kind: text
+    text:
+      en: Five years earlier, in February 1948, a Party resolution had condemned him, Shostakovich and others for “formalism”. Many of his works were dropped from concert programmes. His health had been poor since a bad fall in 1945.
+      tr: Beş yıl önce, Şubat 1948’de bir Parti kararı onu, Şostakoviç’i ve başkalarını “biçimcilik”le suçlamıştı. Eserlerinin çoğu konser programlarından çıkarıldı. 1945’teki kötü bir düşüşten beri sağlığı bozuktu.
+      de: Fünf Jahre zuvor, im Februar 1948, hatte ein Parteibeschluss ihn, Schostakowitsch und andere des „Formalismus“ bezichtigt. Viele seiner Werke verschwanden aus den Konzertprogrammen. Seit einem schweren Sturz 1945 war seine Gesundheit angeschlagen.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Prokofiev_and_Mendelson_Zhdanov_campaign_1948.jpg
+      credit: Prokofiev with Mira Mendelson at the First All-Union Congress of Composers, Moscow, 1 April 1948
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: His private life was caught up too. In 1947 a court declared his marriage to Lina, the mother of his two sons, invalid in Soviet law, and he married Mira Mendelson. In February 1948 Lina was arrested and charged with espionage.
+      tr: Özel hayatı da bu girdabın içindeydi. 1947’de bir mahkeme, iki oğlunun annesi Lina ile evliliğini Sovyet hukukuna göre geçersiz saydı; Prokofyev Mira Mendelson’la evlendi. Şubat 1948’de Lina tutuklandı ve casuslukla suçlandı.
+      de: Auch sein Privatleben geriet in den Sog. 1947 erklärte ein Gericht seine Ehe mit Lina, der Mutter seiner beiden Söhne, nach sowjetischem Recht für ungültig, und er heiratete Mira Mendelson. Im Februar 1948 wurde Lina verhaftet und der Spionage beschuldigt.
+    status: D
+  - kind: text
+    text:
+      en: Lina was sentenced to twenty years in the camps and released only in 1956, three years after his death. Prokofiev kept working, more slowly. He wrote a cello sonata for the young Mstislav Rostropovich, and finished a Seventh Symphony.
+      tr: Lina yirmi yıl çalışma kampı cezasına çarptırıldı ve ancak 1956’da, Prokofyev’in ölümünden üç yıl sonra serbest bırakıldı. Prokofyev daha yavaş da olsa çalışmayı sürdürdü. Genç Mstislav Rostropoviç için bir viyolonsel sonatı yazdı, bir de 7. Senfoni’yi bitirdi.
+      de: Lina wurde zu zwanzig Jahren Lagerhaft verurteilt und erst 1956 freigelassen, drei Jahre nach seinem Tod. Prokofjew arbeitete weiter, langsamer als früher. Für den jungen Mstislaw Rostropowitsch schrieb er eine Cellosonate, und er vollendete eine 7. Sinfonie.
+    status: D
+  - kind: text
+    text:
+      en: On 5 March he died of a brain haemorrhage at his flat near Red Square, by most accounts less than an hour before Stalin. Crowds filled central Moscow. The hearse could not reach the house, so his coffin was carried out by hand.
+      tr: 5 Mart’ta Kızıl Meydan yakınlarındaki dairesinde beyin kanamasından öldü; anlatımların çoğuna göre Stalin’den bir saat kadar önce. Kalabalıklar Moskova’nın merkezini doldurmuştu. Cenaze arabası eve ulaşamadı; tabutu elde taşıyarak çıkardılar.
+      de: Am 5. März starb er in seiner Wohnung nahe dem Roten Platz an einer Hirnblutung, den meisten Berichten zufolge weniger als eine Stunde vor Stalin. Menschenmassen füllten das Zentrum Moskaus. Der Leichenwagen kam nicht bis zum Haus, also wurde der Sarg von Hand hinausgetragen.
+    status: P
+  - kind: text
+    text:
+      en: Accounts of the funeral differ. A few dozen mourners came, Shostakovich among them. Flowers were hard to find, since they had all gone to Stalin; in one telling, the pianist Sviatoslav Richter laid a pine branch on the coffin.
+      tr: Cenazeyle ilgili anlatımlar birbirini tutmuyor. Aralarında Şostakoviç’in de bulunduğu birkaç düzine kişi geldi. Çiçek bulmak zordu, çünkü hepsi Stalin’e gitmişti; bir anlatıma göre piyanist Svyatoslav Rihter tabutun üzerine bir çam dalı bıraktı.
+      de: Die Berichte über die Trauerfeier gehen auseinander. Einige Dutzend Trauernde kamen, darunter Schostakowitsch. Blumen waren kaum zu bekommen, denn sie waren alle für Stalin bestimmt; einer Darstellung zufolge legte der Pianist Swjatoslaw Richter einen Kiefernzweig auf den Sarg.
+    status: L
+  - kind: text
+    text:
+      en: The leading Soviet music journal, *Sovetskaya muzyka*, gave more than a hundred pages of its next issue to Stalin. Only after them did it report Prokofiev’s death.
+      tr: Sovyetler Birliği’nin önde gelen müzik dergisi *Sovetskaya muzıka*, bir sonraki sayısının yüz sayfadan fazlasını Stalin’e ayırdı. Prokofyev’in ölüm haberini ancak bu sayfalardan sonra verdi.
+      de: Die führende sowjetische Musikzeitschrift *Sowetskaja musyka* widmete die ersten gut hundert Seiten ihrer nächsten Ausgabe Stalin. Erst danach meldete sie Prokofjews Tod.
+    status: P
+  - kind: listen
+    piece: prokofiev-symphony-5
+    text:
+      en: In January 1945 he conducted this symphony’s premiere while guns fired a victory salute outside. It was his last time on the podium.
+      tr: Ocak 1945’te, dışarıda toplar bir zafer selamı atarken bu senfoninin ilk seslendirmesini yönetti. Bu, orkestra şefi olarak son çıkışıydı.
+      de: Im Januar 1945 dirigierte er die Uraufführung dieser Sinfonie, während draußen Geschütze Salut für einen Sieg schossen. Es war sein letzter Auftritt am Dirigentenpult.
+    status: D
+  - kind: sources
+    items:
+    - Marina Frolova-Walker, “The Year 1948 in Soviet Music”, Gresham College lecture (2022)
+    - 'Simon Morrison, *The People’s Artist: Prokofiev’s Soviet Years* (2009)'
+    - Simon Morrison, *The Love and Wars of Lina Prokofiev* (2013)

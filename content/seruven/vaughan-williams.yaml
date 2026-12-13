@@ -1,0 +1,149 @@
+# Generated from content/drafts/seruven/vaughan-williams.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: vaughan-williams
+moments:
+- id: vaughan-williams-a
+  letter: A
+  free: true
+  year: 1903
+  title:
+    en: Bushes and briars
+    tr: Çalılar ve dikenler
+    de: Bushes and Briars
+  place:
+    en: Ingrave, Essex · 4 December 1903
+    tr: Ingrave, Essex · 4 Aralık 1903
+    de: Ingrave, Essex · 4. Dezember 1903
+  hook_image: vaughan-williams-A
+  cards:
+  - kind: hook
+    text:
+      en: In a cottage down a narrow lane, an old farm labourer sings a love song. A composer of thirty-one writes it down, note by note.
+      tr: Dar bir sokağın sonundaki kulübede yaşlı bir tarım işçisi bir aşk şarkısı söylüyor. Otuz bir yaşında bir besteci şarkıyı nota nota yazıya geçiriyor.
+      de: In einem Häuschen am Ende einer schmalen Gasse singt ein alter Landarbeiter ein Liebeslied. Ein einunddreißigjähriger Komponist schreibt es Note für Note mit.
+    status: D
+  - kind: text
+    text:
+      en: Ralph Vaughan Williams had spent that autumn giving lectures in nearby Brentwood. In the audience was Georgiana Heatley, the rector of Ingrave’s daughter. She invited him to a parish tea for the village’s old people, where some might sing the songs they knew.
+      tr: Ralph Vaughan Williams o sonbaharı yakındaki Brentwood’da konferanslar vererek geçirmişti. Dinleyiciler arasında Ingrave papazının kızı Georgiana Heatley de vardı. Onu, köyün yaşlılarına verilen bir kilise çayına davet etti; belki bazıları bildikleri şarkıları söylerdi.
+      de: Ralph Vaughan Williams hatte in jenem Herbst im nahen Brentwood Vorträge gehalten. Unter den Zuhörern war Georgiana Heatley, die Tochter des Pfarrers von Ingrave. Sie lud ihn zu einem Gemeindetee für die Alten des Dorfes ein; vielleicht würden einige ihre Lieder singen.
+    status: D
+  - kind: text
+    text:
+      en: The singer they hoped for was Charles Potiphar, a labourer in his seventies. At the rectory, in his Sunday best, he would not sing. Come to my cottage tomorrow, he said. There, at ease, he sang for the young composer.
+      tr: Umdukları şarkıcı, yetmişlerindeki tarım işçisi Charles Potiphar’dı. Papaz evinde, bayramlık giysileri içinde, şarkı söylemeye yanaşmadı. “Yarın kulübeme gelin,” dedi. Orada, kendi evinde rahatlamış olarak genç besteciye şarkılarını söyledi.
+      de: Der Sänger, auf den sie hofften, war Charles Potiphar, ein Landarbeiter in den Siebzigern. Im Pfarrhaus, im Sonntagsstaat, wollte er nicht singen. Kommen Sie morgen in mein Häuschen, sagte er. Dort, ganz entspannt, sang er dem jungen Komponisten vor.
+    status: P
+  - kind: text
+    text:
+      en: 'The first song he noted was “Bushes and Briars”: “Through bushes and through briars I lately took my way …” Vaughan Williams later wrote that ordinary notation could not catch the free rhythm and gliding notes of Potiphar’s singing.'
+      tr: 'Yazıya geçirdiği ilk şarkı “Bushes and Briars” (Çalılar ve Dikenler) oldu: “Çalıların, dikenlerin arasından geçtim geçenlerde…” Vaughan Williams sonradan, olağan nota yazısının Potiphar’ın serbest ritmini ve kayan seslerini yakalayamadığını yazdı.'
+      de: 'Das erste Lied, das er notierte, war „Bushes and Briars“: „Durch Busch und Dornen nahm ich jüngst meinen Weg …“ Später schrieb Vaughan Williams, die gewöhnliche Notenschrift könne den freien Rhythmus und die gleitenden Töne von Potiphars Gesang nicht festhalten.'
+    status: D
+    original: "“Through bushes and through briars I lately took my way”"
+  - kind: text
+    text:
+      en: He came back with more songs from Ingrave that same day. Over the next decade he noted more than 800 songs in 21 counties, mostly with pencil and paper, sometimes with a phonograph. Their old modes entered his music for good.
+      tr: Aynı gün Ingrave’den başka şarkılarla da döndü. Sonraki on yılda 21 kontluktan 800’ü aşkın şarkıyı yazıya geçirdi; çoğunu kâğıt kalemle, bazılarını fonografla. Bu şarkıların eski makamsı dizileri müziğine kalıcı olarak girdi.
+      de: Noch am selben Tag nahm er weitere Lieder aus Ingrave mit. Im folgenden Jahrzehnt notierte er über 800 Lieder in 21 Grafschaften, meist mit Bleistift und Papier, manchmal mit dem Phonographen. Ihre alten Kirchentonarten prägten seine Musik fortan.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Ralph_Vaughan_Williams_ca._1900.png
+      credit: Ralph Vaughan Williams, about 1900
+      license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  - kind: text
+    text:
+      en: 'In The English Hymnal of 1906, which he edited, three tunes carry Essex village names: Ingrave, Herongate, East Horndon. Charles Potiphar died in 1909 and lies in an unmarked grave in Ingrave churchyard.'
+      tr: 'Editörlüğünü yaptığı 1906 tarihli *The English Hymnal*’da üç ilahi ezgisi Essex köylerinin adını taşır: Ingrave, Herongate, East Horndon. Charles Potiphar 1909’da öldü; Ingrave kilise mezarlığında, yeri belirsiz bir mezarda yatıyor.'
+      de: 'Im *English Hymnal* von 1906, das er herausgab, tragen drei Melodien Namen von Dörfern in Essex: Ingrave, Herongate, East Horndon. Charles Potiphar starb 1909 und liegt in einem namenlosen Grab auf dem Kirchhof von Ingrave.'
+    status: P
+  - kind: listen
+    piece: vaughan-williams-lark-ascending
+    text:
+      en: The Lark Ascending borrows no folk song. Yet its tunes sound as if they could have been sung at a cottage door in Essex.
+      tr: "*Yükselen Tarlakuşu* hiçbir halk şarkısından alıntı yapmaz. Yine de ezgileri, Essex’te bir kulübe kapısında söylenmiş olabilirmiş gibi gelir."
+      de: "*The Lark Ascending* entlehnt kein einziges Volkslied. Und doch klingen seine Melodien, als hätte man sie an einer Haustür in Essex singen können."
+    status: D
+  - kind: sources
+    items:
+    - Vaughan Williams’s manuscript collection, British Library (Vaughan Williams Memorial Library, RVW2/4/3)
+    - Ursula Vaughan Williams, *R.V.W.* (1964)
+    - 'Frank Dineen, *Ralph’s People: The Ingrave Secret* (2001)'
+- id: vaughan-williams-b
+  letter: B
+  free: false
+  year: 1914
+  title:
+    en: The lost symphony
+    tr: Kayıp senfoni
+    de: Die verlorene Sinfonie
+  place:
+    en: London · spring 1914
+    tr: Londra · 1914 baharı
+    de: London · Frühjahr 1914
+  hook_image: vaughan-williams-B
+  cards:
+  - kind: hook
+    text:
+      en: His London Symphony has just been warmly received. Ralph Vaughan Williams, forty-one, sends the manuscript score to a conductor in Germany. He will never see it again.
+      tr: "*Londra Senfonisi* az önce sıcak bir ilgiyle karşılandı. Kırk bir yaşındaki Ralph Vaughan Williams, el yazması partisyonu Almanya’daki bir şefe gönderiyor. Onu bir daha hiç görmeyecek."
+      de: Seine *London Symphony* ist gerade herzlich aufgenommen worden. Ralph Vaughan Williams, einundvierzig, schickt die handschriftliche Partitur an einen Dirigenten in Deutschland. Er wird sie nie wiedersehen.
+    status: D
+  - kind: text
+    text:
+      en: 'The idea had come from a friend. George Butterworth, a younger composer who had gone collecting folk songs with him, was getting up to leave one evening when he said: “You know, you ought to write a symphony.”'
+      tr: 'Fikir bir dosttan gelmişti. Onunla birlikte halk şarkısı derlemeye çıkmış genç besteci George Butterworth, bir akşam kalkıp giderken şöyle demişti: “Bilirsin, bir senfoni yazmalısın.”'
+      de: 'Die Idee stammte von einem Freund. George Butterworth, ein jüngerer Komponist, mit dem er Volkslieder gesammelt hatte, sagte eines Abends beim Aufbrechen: „Weißt du, du solltest eine Sinfonie schreiben.“'
+    status: P
+    original: "“You know, you ought to write a symphony.”"
+  - kind: text
+    text:
+      en: Vaughan Williams worked on it from about 1911. Geoffrey Toye conducted the first performance at the Queen’s Hall on 27 March 1914. Westminster chimes on the harp, a lavender seller’s cry and the river at night run through the music.
+      tr: Vaughan Williams eser üzerinde 1911 dolaylarından itibaren çalıştı. İlk seslendirmeyi 27 Mart 1914’te Queen’s Hall’da Geoffrey Toye yönetti. Müziğin içinden arpta Westminster çanları, bir lavanta satıcısının çağrısı ve gece akan nehir geçer.
+      de: Vaughan Williams arbeitete etwa ab 1911 daran. Geoffrey Toye dirigierte die Uraufführung am 27. März 1914 in der Queen’s Hall. Durch die Musik ziehen die Westminster-Glocken auf der Harfe, der Ruf einer Lavendelverkäuferin und der Fluss bei Nacht.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Queen%27s-Hall-Opening.jpg
+      credit: Raymond Potter, the first concert in the new Queen’s Hall, 1893
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Shortly after the premiere he sent the manuscript to Fritz Busch, a conductor in Germany. In August war broke out. In the upheaval the score was lost, and it has never been found.
+      tr: İlk seslendirmeden kısa süre sonra el yazmasını Almanya’daki şef Fritz Busch’a gönderdi. Ağustosta savaş çıktı. Kargaşanın içinde partisyon kayboldu ve bir daha hiç bulunamadı.
+      de: Kurz nach der Uraufführung schickte er die Handschrift an Fritz Busch, einen Dirigenten in Deutschland. Im August brach der Krieg aus. In den Wirren ging die Partitur verloren und ist bis heute nicht aufgetaucht.
+    status: P
+  - kind: text
+    text:
+      en: Butterworth set to work. With the conductor Geoffrey Toye and the critic Edward Dent he rebuilt the full score from the orchestral parts. The reconstruction was played in Bournemouth on 11 February 1915.
+      tr: Butterworth işe koyuldu. Şef Geoffrey Toye ve eleştirmen Edward Dent’le birlikte, tam partisyonu orkestra partilerinden yeniden kurdu. Yeniden kurulan eser 11 Şubat 1915’te Bournemouth’ta çalındı.
+      de: Butterworth machte sich an die Arbeit. Mit dem Dirigenten Geoffrey Toye und dem Kritiker Edward Dent stellte er die Partitur aus den Orchesterstimmen wieder her. Die Rekonstruktion erklang am 11. Februar 1915 in Bournemouth.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:George_Sainton_Kaye_Butterworth_(1885%E2%80%931916).png
+      credit: George Butterworth, portrait from The Railway News, 19 August 1916
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Both friends joined up. Vaughan Williams, nearly forty-two, became a stretcher-bearer. On 5 August 1916 Butterworth, aged thirty-one, was killed by a sniper near Pozières, on the Somme. Vaughan Williams dedicated the symphony to his memory.
+      tr: İki dost da orduya katıldı. Kırk iki yaşına yaklaşan Vaughan Williams sedyeci oldu. 5 Ağustos 1916’da otuz bir yaşındaki Butterworth, Somme cephesinde, Pozières yakınlarında bir keskin nişancının kurşunuyla öldü. Vaughan Williams senfoniyi onun anısına ithaf etti.
+      de: Beide Freunde meldeten sich zum Militär. Vaughan Williams, fast zweiundvierzig, wurde Krankenträger. Am 5. August 1916 fiel Butterworth, einunddreißig Jahre alt, bei Pozières an der Somme durch die Kugel eines Scharfschützen. Vaughan Williams widmete die Sinfonie seinem Andenken.
+    status: D
+  - kind: text
+    text:
+      en: He kept revising the symphony for twenty years, in 1918, around 1920 and again in the 1930s, cutting and rescoring. The version published in 1936 is the one usually heard today.
+      tr: Senfoniyi yirmi yıl boyunca, 1918’de, 1920 dolaylarında ve 1930’larda yeniden ele aldı; kısalttı, yeniden orkestraladı. Bugün genellikle 1936’da yayımlanan sürüm çalınıyor.
+      de: Zwanzig Jahre lang überarbeitete er die Sinfonie, 1918, um 1920 und noch einmal in den 1930er-Jahren; er kürzte und instrumentierte neu. Gespielt wird heute meist die 1936 veröffentlichte Fassung.
+    status: D
+  - kind: listen
+    piece: vaughan-williams-tallis-fantasia
+    text:
+      en: Four years before the London Symphony, a fantasia for strings in Gloucester Cathedral had first made his name.
+      tr: "*Londra Senfonisi*’nden dört yıl önce, Gloucester Katedrali’nde çalınan yaylılar için bir fantezi onun adını ilk kez duyurmuştu."
+      de: Vier Jahre vor der *London Symphony* hatte eine Fantasie für Streicher in der Kathedrale von Gloucester seinen Namen erstmals bekannt gemacht.
+    status: D
+  - kind: sources
+    items:
+    - Ralph Vaughan Williams, *A London Symphony* (1914
+    - revised 1918–36)
+    - Michael Kennedy, *The Works of Ralph Vaughan Williams* (1964)
+    - Ursula Vaughan Williams, *R.V.W.* (1964)

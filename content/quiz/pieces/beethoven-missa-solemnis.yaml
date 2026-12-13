@@ -1,0 +1,120 @@
+piece: beethoven-missa-solemnis
+questions:
+  - id: beethoven-missa-solemnis-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Beethoven set out to write the Missa solemnis for a friend’s enthronement as archbishop in 1820. Who was the friend?"
+      tr: "Beethoven Missa solemnis’i bir dostunun 1820’deki başpiskoposluk töreni için yazmaya koyuldu. Bu dost kimdi?"
+      de: "Beethoven wollte die Missa solemnis zur Inthronisation eines Freundes als Erzbischof 1820 schreiben. Wer war dieser Freund?"
+    options:
+      - { en: "Archduke Rudolph", tr: "Arşidük Rudolph", de: "Erzherzog Rudolph" }
+      - { en: "Count Waldstein", tr: "Kont Waldstein", de: "Graf Waldstein" }
+      - { en: "Prince Lichnowsky", tr: "Prens Lichnowsky", de: "Fürst Lichnowsky" }
+      - { en: "Prince Esterházy", tr: "Prens Esterházy", de: "Fürst Esterházy" }
+    answer: 0
+    fact:
+      en: "The Mass kept growing for four years: Beethoven handed Rudolph the dedication copy only on 19 March 1823, three years late."
+      tr: "Missa dört yıl boyunca büyümeye devam etti: Beethoven ithaf nüshasını Rudolph’a ancak 19 Mart 1823’te, üç yıl gecikmeyle verdi."
+      de: "Die Messe wuchs vier Jahre lang: Beethoven überreichte Rudolph das Widmungsexemplar erst am 19. März 1823, drei Jahre zu spät."
+    links: [beethoven-missa-solemnis]
+    source: "app: content/en/pieces/beethoven-missa-solemnis.md (The big picture)"
+
+  - id: beethoven-missa-solemnis-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the Benedictus of the Missa solemnis, one instrument enters very high and sings for almost the whole movement. Which?"
+      tr: "Missa solemnis’in Benedictus bölümünde bir çalgı çok tizden giriyor ve neredeyse bölüm boyunca şarkı söylüyor. Hangisi?"
+      de: "Im Benedictus der Missa solemnis setzt ein Instrument sehr hoch ein und singt fast den ganzen Satz hindurch. Welches?"
+    options:
+      - { en: "A solo violin", tr: "Solo keman", de: "Eine Solovioline" }
+      - { en: "A solo flute", tr: "Solo flüt", de: "Eine Soloflöte" }
+      - { en: "A solo cello", tr: "Solo viyolonsel", de: "Ein Solocello" }
+      - { en: "The organ", tr: "Org", de: "Die Orgel" }
+    answer: 0
+    fact:
+      en: "Just before it comes the Praeludium, the moment of consecration, written without words for low strings, flutes and bassoon."
+      tr: "Hemen öncesinde, kutsama anında, alçak yaylılar, flütler ve fagot için sözsüz bir Praeludium çalınıyor."
+      de: "Unmittelbar davor steht das Praeludium zur Wandlung, ohne Worte, für tiefe Streicher, Flöten und Fagott."
+    links: [beethoven-missa-solemnis]
+    source: "app: content/en/pieces/beethoven-missa-solemnis.md (XVI. Praeludium; XVII. Benedictus)"
+
+  - id: beethoven-missa-solemnis-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? In the last part of the Missa solemnis, drums and trumpets of war break into the prayer for peace."
+      tr: "Efsane mi, gerçek mi? Missa solemnis’in son bölümünde savaşın davulları ve trompetleri barış duasının arasına giriyor."
+      de: "Mythos oder Wahrheit? Im letzten Teil der Missa solemnis brechen Pauken und Trompeten des Krieges in das Gebet um Frieden ein."
+    answer: fact
+    verdict:
+      en: "Fact. Over the Dona nobis pacem Beethoven wrote “Prayer for inner and outer peace”."
+      tr: "Gerçek. Beethoven Dona nobis pacem’in başına “İç ve dış barış için dua” yazdı."
+      de: "Wahrheit. Über das Dona nobis pacem schrieb Beethoven „Bitte um innern und äußern Frieden“."
+    fact:
+      en: "Haydn had brought the sound of war into a Mass before, in his Missa in tempore belli (1796)."
+      tr: "Savaşın sesini bir missaya daha önce Haydn da getirmişti: Missa in tempore belli (1796)."
+      de: "Schon Haydn hatte den Klang des Krieges in eine Messe geholt, in seiner Missa in tempore belli (1796)."
+    links: [beethoven-missa-solemnis]
+    source: "app: content/en/pieces/beethoven-missa-solemnis.md (XIX–XXI; Threads)"
+
+  - id: beethoven-missa-solemnis-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In Vienna in May 1824, censors banned a Mass in a theatre, so three parts were sung as “hymns” in a famous concert. Which work did it premiere?"
+      tr: "Mayıs 1824’te Viyana’da sansür tiyatroda missa seslendirilmesine izin vermedi; üç bölüm ünlü bir konserde “ilahi” adıyla söylendi. O konserde hangi eser ilk kez çalındı?"
+      de: "Im Mai 1824 verbot die Wiener Zensur eine Messe im Theater; drei Teile erklangen als „Hymnen“ in einem berühmten Konzert. Welches Werk wurde dort uraufgeführt?"
+    options:
+      - { en: "The Ninth Symphony", tr: "9. Senfoni", de: "Die 9. Sinfonie" }
+      - { en: "The Fifth Piano Concerto", tr: "5. Piyano Konçertosu", de: "Das 5. Klavierkonzert" }
+      - { en: "The opera Fidelio", tr: "Fidelio operası", de: "Die Oper Fidelio" }
+      - { en: "The Violin Concerto", tr: "Keman Konçertosu", de: "Das Violinkonzert" }
+    answer: 0
+    fact:
+      en: "Before the score was printed, Beethoven sold handwritten copies to European courts; Louis XVIII of France sent him a gold medal."
+      tr: "Partisyon basılmadan önce Beethoven Avrupa saraylarına el yazması kopyalar sattı; Fransa Kralı XVIII. Louis ona altın bir madalya gönderdi."
+      de: "Vor dem Druck verkaufte Beethoven handschriftliche Kopien an europäische Höfe; Ludwig XVIII. von Frankreich schickte ihm eine Goldmedaille."
+    links: [beethoven-missa-solemnis]
+    source: "app: content/en/pieces/beethoven-missa-solemnis.md (The big picture)"
+
+  - id: beethoven-missa-solemnis-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "At the consecration in the Sanctus, an organist would usually improvise. What did Beethoven do instead?"
+      tr: "Sanctus’taki kutsama anında normalde bir orgcu doğaçlama yapardı. Beethoven bunun yerine ne yaptı?"
+      de: "Bei der Wandlung im Sanctus improvisierte üblicherweise ein Organist. Was tat Beethoven stattdessen?"
+    options:
+      - { en: "Wrote the prelude himself", tr: "Prelüdü kendisi yazdı", de: "Er schrieb das Vorspiel selbst" }
+      - { en: "Left a silence", tr: "Bir sessizlik bıraktı", de: "Er ließ eine Stille" }
+      - { en: "Quoted a Bach chorale", tr: "Bir Bach koralinden alıntı yaptı", de: "Er zitierte einen Bach-Choral" }
+      - { en: "Had a bell rung", tr: "Bir çan çaldırdı", de: "Er ließ eine Glocke läuten" }
+    answer: 0
+    fact:
+      en: "Beethoven knew the organ bench from inside: as a young man he had played the organ at the Bonn court."
+      tr: "Beethoven org başını iyi bilirdi: Gençliğinde Bonn sarayında org çalmıştı."
+      de: "Beethoven kannte die Orgelbank aus eigener Erfahrung: Als junger Mann hatte er am Bonner Hof Orgel gespielt."
+    links: [beethoven-missa-solemnis]
+    source: "app: content/en/pieces/beethoven-missa-solemnis.md (XVI. Praeludium)"
+
+  - id: beethoven-missa-solemnis-q6
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Beethoven never heard his Missa solemnis complete. Where was the first full performance, in April 1824?"
+      tr: "Beethoven, Missa solemnis’in tamamını hiç duymadı. Eserin ilk tam seslendirmesi Nisan 1824’te nerede yapıldı?"
+      de: "Beethoven hörte seine Missa solemnis nie vollständig. Wo fand im April 1824 die erste vollständige Aufführung statt?"
+    options:
+      - { en: "St Petersburg", tr: "St. Petersburg", de: "Sankt Petersburg" }
+      - { en: "Vienna", tr: "Viyana", de: "Wien" }
+      - { en: "London", tr: "Londra", de: "London" }
+      - { en: "Paris", tr: "Paris", de: "Paris" }
+    answer: 0
+    fact:
+      en: "It was arranged by Prince Nikolai Galitzin; the score was published in April 1827, a few weeks after Beethoven’s death."
+      tr: "Seslendirmeyi Prens Nikolay Golitsin düzenledi; partisyon Nisan 1827’de, Beethoven’ın ölümünden birkaç hafta sonra yayımlandı."
+      de: "Veranlasst hatte sie Fürst Nikolai Golizyn; die Partitur erschien im April 1827, wenige Wochen nach Beethovens Tod."
+    links: [beethoven-missa-solemnis]
+    source: "app: content/en/pieces/beethoven-missa-solemnis.md (The big picture)"

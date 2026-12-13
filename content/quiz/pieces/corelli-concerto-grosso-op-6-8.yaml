@@ -1,0 +1,101 @@
+piece: corelli-concerto-grosso-op-6-8
+questions:
+  - id: corelli-concerto-grosso-op-6-8-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Corelli’s Concerto grosso Op. 6 No. 8 is headed *Fatto per la notte di Natale*. Which night was it made for?"
+      tr: "Corelli’nin Op. 6 No. 8 Concerto Grosso’sunun başında *Fatto per la notte di Natale* yazar. Hangi gece için yapılmış?"
+      de: "Über Corellis Concerto grosso op. 6 Nr. 8 steht *Fatto per la notte di Natale*. Für welche Nacht ist es gemacht?"
+    options:
+      - { en: "New Year’s Eve", tr: "Yılbaşı gecesi", de: "Silvesternacht" }
+      - { en: "Easter night", tr: "Paskalya gecesi", de: "Osternacht" }
+      - { en: "Christmas night", tr: "Noel gecesi", de: "Weihnachtsnacht" }
+      - { en: "Midsummer night", tr: "Yaz ortası gecesi", de: "Mittsommernacht" }
+    answer: 2
+    fact:
+      en: "Corelli lived for years in the palace of his patron, Cardinal Pietro Ottoboni, and is recorded as playing a Christmas concerto for him in 1690."
+      tr: "Corelli yıllarca hamisi Kardinal Pietro Ottoboni’nin sarayında yaşadı; 1690’da kardinal için bir Noel konçertosu çaldığı kayıtlıdır."
+      de: "Corelli lebte viele Jahre im Palast seines Gönners, des Kardinals Pietro Ottoboni; belegt ist, dass er 1690 für ihn ein Weihnachtskonzert spielte."
+    links: [corelli-concerto-grosso-op-6-8]
+    source: "app: content/en/pieces/corelli-concerto-grosso-op-6-8.md (The big picture); content/research/corelli-concerto-grosso-op-6-8.md §4"
+
+  - id: corelli-concerto-grosso-op-6-8-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In a concerto grosso, a small group of soloists faces the full band. In Corelli’s, which instruments form that small group, the concertino?"
+      tr: "Concerto grosso’da küçük bir solist grubu bütün topluluğun karşısına çıkar. Corelli’de bu küçük grubu, yani concertino’yu hangi çalgılar oluşturur?"
+      de: "Im Concerto grosso steht eine kleine Sologruppe dem vollen Ensemble gegenüber. Welche Instrumente bilden bei Corelli diese Gruppe, das Concertino?"
+    options:
+      - { en: "Two oboes and a bassoon", tr: "İki obua ve bir fagot", de: "Zwei Oboen und ein Fagott" }
+      - { en: "Two violins and a cello", tr: "İki keman ve bir çello", de: "Zwei Violinen und ein Cello" }
+      - { en: "Violin, flute and harpsichord", tr: "Keman, flüt ve klavsen", de: "Violine, Flöte und Cembalo" }
+      - { en: "Two violins and a viola", tr: "İki keman ve bir viyola", de: "Zwei Violinen und eine Bratsche" }
+    answer: 1
+    fact:
+      en: "The full band, the ripieno, could be as large as the occasion allowed."
+      tr: "Bütün topluluk, yani ripieno, koşullar ne kadar izin verirse o kadar kalabalık olabilirdi."
+      de: "Das volle Ensemble, das Ripieno, durfte so groß sein, wie es der Anlass erlaubte."
+    links: [corelli-concerto-grosso-op-6-8]
+    source: "app: content/en/pieces/corelli-concerto-grosso-op-6-8.md (The big picture); content/research/corelli-concerto-grosso-op-6-8.md §4 (Op. 6 title page)"
+
+  - id: corelli-concerto-grosso-op-6-8-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The concerto ends with a pastorale over a long-held bass, imitating musicians who played at Christmas in Italy. Who were they?"
+      tr: "Konçerto, uzun tutulan bir bas üzerinde, İtalya’da Noel’de çalan müzisyenleri taklit eden bir pastoralle biter. Kimlerdi?"
+      de: "Das Konzert endet mit einem Pastorale über einem lang ausgehaltenen Bass, das Musiker nachahmt, die in Italien zu Weihnachten spielten. Wer waren sie?"
+    options:
+      - { en: "Church bell ringers", tr: "Kilise çan çalıcıları", de: "Kirchenglöckner" }
+      - { en: "Trumpeters of the papal guard", tr: "Papalık muhafızlarının trompetçileri", de: "Trompeter der päpstlichen Garde" }
+      - { en: "Lute players at court", tr: "Saray lavtacıları", de: "Lautenisten am Hof" }
+      - { en: "Bagpipe and reed-pipe players", tr: "Gayda ve kamışlı kaval çalıcıları", de: "Dudelsack- und Schalmeienspieler" }
+    answer: 3
+    fact:
+      en: "The Pastorale is marked *ad libitum*: it could be left out when the concerto was not played at Christmas."
+      tr: "Pastoral *ad libitum* diye işaretlidir: konçerto Noel’de çalınmadığında atlanabilirdi."
+      de: "Das Pastorale ist mit *ad libitum* bezeichnet: Es konnte entfallen, wenn das Konzert nicht zu Weihnachten erklang."
+    links: [corelli-concerto-grosso-op-6-8]
+    source: "app: content/en/pieces/corelli-concerto-grosso-op-6-8.md (The big picture; VI. Pastorale); content/research/corelli-concerto-grosso-op-6-8.md §4"
+
+  - id: corelli-concerto-grosso-op-6-8-q4
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Corelli lived to see his Op. 6 concerti grossi, the Christmas Concerto among them, appear in print."
+      tr: "Efsane mi, gerçek mi? Corelli, aralarında Noel Konçertosu’nun da bulunduğu Op. 6 concerti grossi’nin basıldığını gördü."
+      de: "Mythos oder Wahrheit? Corelli erlebte noch, wie seine Concerti grossi op. 6, darunter das Weihnachtskonzert, im Druck erschienen."
+    answer: myth
+    verdict:
+      en: "Myth. They appeared in Amsterdam in 1714, a year after his death."
+      tr: "Efsane. Eserler ölümünden bir yıl sonra, 1714’te Amsterdam’da yayımlandı."
+      de: "Mythos. Sie erschienen 1714 in Amsterdam, ein Jahr nach seinem Tod."
+    fact:
+      en: "They were probably written in the 1680s and are dedicated to Johann Wilhelm, the Elector Palatine."
+      tr: "Büyük olasılıkla 1680’lerde yazılmışlardı ve Pfalz Seçici Prensi Johann Wilhelm’e ithaf edildiler."
+      de: "Sie entstanden wahrscheinlich in den 1680er-Jahren und sind dem Kurfürsten von der Pfalz, Johann Wilhelm, gewidmet."
+    links: [corelli-concerto-grosso-op-6-8]
+    source: "app: content/en/pieces/corelli-concerto-grosso-op-6-8.md (The big picture); content/research/corelli-concerto-grosso-op-6-8.md §4"
+
+  - id: corelli-concerto-grosso-op-6-8-q5
+    format: painting
+    difficulty: medium
+    image: corelli-concerto-grosso-op-6-8
+    prompt:
+      en: "In this nativity scene, the only light comes from the newborn Child. Which piece does it go with in DailyClassical?"
+      tr: "Bu doğum sahnesinde tek ışık yeni doğmuş Çocuk’tan yayılıyor. DailyClassical’da hangi esere eşlik ediyor?"
+      de: "Auf diesem Bild der Geburt Christi geht das einzige Licht vom neugeborenen Kind aus. Zu welchem Werk gehört es in DailyClassical?"
+    options:
+      - { en: "Handel – Dixit Dominus", tr: "Händel – Dixit Dominus", de: "Händel – Dixit Dominus", piece: handel-dixit-dominus }
+      - { en: "Corelli – Concerto grosso Op. 6 No. 8", tr: "Corelli – Concerto Grosso Op. 6 No. 8", de: "Corelli – Concerto grosso op. 6 Nr. 8", piece: corelli-concerto-grosso-op-6-8 }
+      - { en: "Bach – Mass in B minor", tr: "Bach – Si minör Missa", de: "Bach – Messe h-Moll", piece: bach-mass-in-b-minor }
+      - { en: "Pergolesi – Stabat Mater", tr: "Pergolesi – Stabat Mater", de: "Pergolesi – Stabat Mater", piece: pergolesi-stabat-mater }
+    answer: 1
+    fact:
+      en: "Correggio’s *Holy Night*, painted around 1528–30, is traditionally called *La Notte*, “The Night”, like the night Corelli’s concerto was made for."
+      tr: "Correggio’nun 1528–30 dolayında yaptığı *Kutsal Gece* geleneksel olarak *La Notte*, yani “Gece” diye anılır; tıpkı Corelli’nin konçertosunun yapıldığı gece gibi."
+      de: "Correggios *Heilige Nacht* von etwa 1528–1530 heißt traditionell *La Notte*, „Die Nacht“, wie die Nacht, für die Corellis Konzert gemacht ist."
+    links: [corelli-concerto-grosso-op-6-8]
+    source: "app: content/en/pieces/corelli-concerto-grosso-op-6-8.md (painting, pairing_note); content/research/corelli-concerto-grosso-op-6-8.md §3 (Wikidata Q1527541; Commons)"

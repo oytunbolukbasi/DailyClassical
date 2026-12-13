@@ -1,0 +1,148 @@
+# Generated from content/drafts/seruven/pachelbel.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: pachelbel
+moments:
+- id: pachelbel-a
+  letter: A
+  free: true
+  year: 1683
+  title:
+    en: Plague in Erfurt
+    tr: Erfurt’ta veba
+    de: Pest in Erfurt
+  place:
+    en: Erfurt · 1683
+    tr: Erfurt · 1683
+    de: Erfurt · 1683
+  hook_image: pachelbel-A
+  cards:
+  - kind: hook
+    text:
+      en: Plague has come to the city. The organist of the Predigerkirche, thirty years old, is about to lose his young wife and their only son.
+      tr: Şehre veba gelmiş. Predigerkirche’nin otuz yaşındaki orgcusu, genç karısını ve tek oğullarını kaybetmek üzere.
+      de: Die Pest ist in der Stadt. Der dreißigjährige Organist der Predigerkirche wird bald seine junge Frau und den einzigen Sohn verlieren.
+    status: D
+  - kind: text
+    text:
+      en: Johann Pachelbel, from Nuremberg, had been organist of Erfurt’s Predigerkirche since 1678. His contract asked for preludes for the services, care of the organ, and every year a large new work, better than the one before.
+      tr: Nürnbergli Johann Pachelbel, 1678’den beri Erfurt’taki Predigerkirche’nin orgcusuydu. Sözleşmesi ondan ayinler için prelüdler, orgun bakımını ve her yıl bir öncekinden daha iyi, büyük bir yeni eser istiyordu.
+      de: Johann Pachelbel aus Nürnberg war seit 1678 Organist der Erfurter Predigerkirche. Sein Vertrag verlangte Präludien für die Gottesdienste, die Pflege der Orgel und jedes Jahr ein großes neues Werk, besser als das vorige.
+    status: D
+  - kind: text
+    text:
+      en: In October 1681 he married Barbara Gabler, the daughter of an Erfurt town officer, in her father’s house. They lived in a house that belonged to the Bach family, old friends of his, and they had a son.
+      tr: Ekim 1681’de, Erfurt’ta şehir subaylığı yapan birinin kızı olan Barbara Gabler’le, gelinin babasının evinde evlendi. Eski dostları Bach ailesine ait bir evde oturdular ve bir oğulları oldu.
+      de: Im Oktober 1681 heiratete er im Haus ihres Vaters Barbara Gabler, die Tochter eines Erfurter Stadtoffiziers. Das Paar wohnte in einem Haus, das der Familie Bach gehörte, seinen alten Freunden, und bekam einen Sohn.
+    status: P
+  - kind: text
+    text:
+      en: In 1682 the plague reached Erfurt, and it raged on into the next year. By one count more than nine thousand people died, over half the town. In the autumn of 1683 Barbara died, and so did their son.
+      tr: 1682’de veba Erfurt’a ulaştı ve ertesi yıla kadar sürdü. Bir hesaba göre dokuz binden fazla insan, yani kasabanın yarısından çoğu öldü. 1683 sonbaharında Barbara da öldü, oğulları da.
+      de: 1682 erreichte die Pest Erfurt und wütete bis ins folgende Jahr. Nach einer Zählung starben mehr als neuntausend Menschen, über die Hälfte der Stadt. Im Herbst 1683 starb Barbara, und auch der gemeinsame Sohn.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Erfurt-1650-Merian.jpg
+      credit: Merian’s view of Erfurt, 1650
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'That year he published his first collection, *Musicalische Sterbens-Gedancken*, “Musical thoughts on dying”: variations on four chorales, written, says a lexicon of 1732, during the plague. No copy survives; scholars have rebuilt it from chorale variations of his that do.'
+      tr: 'Aynı yıl ilk eser derlemesini yayımladı: *Musicalische Sterbens-Gedancken*, yani “Ölüm üzerine müzikal düşünceler”. 1732 tarihli bir müzik sözlüğüne göre veba günlerinde yazılmış, dört koral üzerine çeşitlemeler. Baskının hiçbir nüshası kalmadı; araştırmacılar onu Pachelbel’in günümüze ulaşan koral çeşitlemelerinden yeniden kurdular.'
+      de: 'In diesem Jahr veröffentlichte er seine erste Sammlung, die *Musicalischen Sterbens-Gedancken*: Variationen über vier Choräle, nach einem Lexikon von 1732 während der Pest entstanden. Kein Exemplar ist erhalten; die Forschung hat die Sammlung aus überlieferten Choralvariationen Pachelbels rekonstruiert.'
+    status: D
+  - kind: text
+    text:
+      en: In August 1684, ten months after the deaths, he married Judith Drommer, a coppersmith’s daughter. They had seven children. Two sons became organists and composers, and a daughter, Amalia, a painter and engraver.
+      tr: Ağustos 1684’te, ölümlerden on ay sonra, bir bakırcının kızı olan Judith Drommer’le evlendi. Yedi çocukları oldu. İki oğlu orgcu ve besteci, kızı Amalia ise ressam ve gravür sanatçısı oldu.
+      de: Im August 1684, zehn Monate nach den Todesfällen, heiratete er Judith Drommer, die Tochter eines Kupferschmieds. Das Paar hatte sieben Kinder. Zwei Söhne wurden Organisten und Komponisten, die Tochter Amalia Malerin und Kupferstecherin.
+    status: D
+  - kind: text
+    text:
+      en: He stayed in Erfurt until 1690. Among his pupils was Johann Christoph Bach, who a few years later took in his orphaned younger brother, Johann Sebastian, and taught him the keyboard.
+      tr: 1690’a kadar Erfurt’ta kaldı. Öğrencilerinden biri Johann Christoph Bach’tı; birkaç yıl sonra öksüz kalan küçük kardeşi Johann Sebastian’ı yanına alıp ona klavye dersi verecekti.
+      de: Er blieb bis 1690 in Erfurt. Zu seinen Schülern gehörte Johann Christoph Bach, der wenige Jahre später seinen verwaisten jüngeren Bruder Johann Sebastian bei sich aufnahm und ihn auf dem Tasteninstrument unterrichtete.
+    status: D
+  - kind: listen
+    piece: pachelbel-canon
+    text:
+      en: 'The piece the world knows him by has no known date or occasion: a canon for three violins over a bass line that never changes.'
+      tr: 'Dünyanın onu tanıdığı eserin ne tarihi ne de vesilesi biliniyor: Hiç değişmeyen bir bas çizgisinin üzerinde üç keman için bir kanon.'
+      de: 'Das Werk, durch das ihn die Welt kennt, lässt sich weder datieren noch einem Anlass zuordnen: ein Kanon für drei Violinen über einer Basslinie, die sich nie ändert.'
+    status: D
+  - kind: sources
+    items:
+    - Ewald V. Nolte and John Butt, “Johann Pachelbel”, *Grove Music Online*
+    - Johann Gottfried Walther, *Musicalisches Lexicon* (1732)
+    - 'Katharina Welter, *Johann Pachelbel: Organist, Lehrer, Komponist* (1998)'
+- id: pachelbel-b
+  letter: B
+  free: false
+  year: 1690
+  title:
+    en: Called home
+    tr: Memlekete çağrı
+    de: Heimgerufen
+  place:
+    en: Gotha · 1695
+    tr: Gotha · 1695
+    de: Gotha · 1695
+  hook_image: pachelbel-B
+  cards:
+  - kind: hook
+    text:
+      en: Word comes from Nuremberg for the town organist, forty-one. His home city wants him back, and will not even ask him to audition.
+      tr: Nürnberg’den, kırk bir yaşındaki şehir orgcusuna haber geliyor. Memleketi onu geri istiyor; sınava bile çağırmayacak.
+      de: Aus Nürnberg kommt Nachricht für den einundvierzigjährigen Stadtorganisten. Seine Heimatstadt will ihn zurück und verlangt nicht einmal ein Probespiel.
+    status: P
+  - kind: text
+    text:
+      en: Johann Pachelbel had left Erfurt in 1690, after twelve years and one great loss. He went south to Stuttgart, as organist and court musician to the devout Duchess of Württemberg, Magdalena Sibylla.
+      tr: Johann Pachelbel 1690’da, on iki yılın ve büyük bir kaybın ardından Erfurt’tan ayrılmıştı. Güneye, Stuttgart’a gitti; dindar Württemberg Düşesi Magdalena Sibylla’nın sarayında orgcu ve saray müzisyeni oldu.
+      de: Johann Pachelbel hatte Erfurt 1690 verlassen, nach zwölf Jahren und einem schweren Verlust. Er ging nach Süden, nach Stuttgart, als Organist und Hofmusiker der frommen württembergischen Herzogin Magdalena Sibylla.
+    status: D
+  - kind: text
+    text:
+      en: He stayed barely two years. In 1692, with France at war against much of Europe, a French invasion threatened Württemberg, and Pachelbel fled, first home to Nuremberg. By November he had a new post, as town organist of Gotha.
+      tr: 'Orada iki yıl bile kalmadı. 1692’de, Fransa Avrupa’nın büyük bölümüyle savaşırken, bir Fransız istilası Württemberg’i tehdit etti ve Pachelbel kaçtı; önce memleketi Nürnberg’e gitti. Kasım ayında yeni bir görevi vardı: Gotha’nın şehir orgculuğu.'
+      de: Er blieb kaum zwei Jahre. 1692, als Frankreich gegen weite Teile Europas Krieg führte, drohte ein französischer Einfall in Württemberg, und Pachelbel floh, zunächst in seine Heimatstadt Nürnberg. Im November hatte er eine neue Stelle als Stadtorganist in Gotha.
+    status: D
+  - kind: text
+    text:
+      en: In Gotha, offers reached him from Stuttgart, which wanted him back, and from the University of Oxford. He turned both down. Then, on 20 April 1695, Georg Caspar Wecker, organist of St Sebaldus in Nuremberg, died.
+      tr: Gotha’dayken ona, kendisini geri isteyen Stuttgart’tan ve Oxford Üniversitesi’nden teklifler geldi. İkisini de geri çevirdi. Sonra, 20 Nisan 1695’te, Nürnberg’deki St. Sebaldus Kilisesi’nin orgcusu Georg Caspar Wecker öldü.
+      de: In Gotha erreichten ihn Angebote aus Stuttgart, das ihn zurückhaben wollte, und von der Universität Oxford. Er lehnte beide ab. Dann, am 20. April 1695, starb Georg Caspar Wecker, Organist an St. Sebald in Nürnberg.
+    status: P
+  - kind: text
+    text:
+      en: The city did not advertise the post or hold the usual trial. Its authorities, eager to have him, invited Pachelbel straight away. That summer he came home to the city of his birth, and he stayed there for the rest of his life.
+      tr: Şehir ne ilana çıktı ne de alışılmış sınavı yaptı. Onu almaya can atan yöneticiler doğrudan Pachelbel’i davet etti. O yaz Pachelbel doğduğu şehre döndü ve ömrünün sonuna kadar orada kaldı.
+      de: Die Stadt schrieb die Stelle nicht aus und verzichtete auf das übliche Probespiel. Die Obrigkeit wollte ihn unbedingt haben und lud Pachelbel direkt ein. Im Sommer kehrte er in seine Geburtsstadt zurück und blieb dort bis an sein Lebensende.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Nuernberg_merian.JPG
+      credit: Matthäus Merian, view of Nuremberg, Topographia Franconiae, 1642
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: There, in 1699, he published *Hexachordum Apollinis*, six arias with variations for keyboard, dedicated to Dieterich Buxtehude and Ferdinand Tobias Richter. In the preface he hoped his eldest son might study with one of them; whether he did is unknown.
+      tr: 1699’da orada, klavye için altı arya ve çeşitlemelerinden oluşan *Hexachordum Apollinis*’i yayımladı ve Dieterich Buxtehude ile Ferdinand Tobias Richter’e ithaf etti. Önsözde en büyük oğlunun bu ikisinden biriyle çalışabilmesini umduğunu yazdı; bunun gerçekleşip gerçekleşmediği bilinmiyor.
+      de: Dort veröffentlichte er 1699 das *Hexachordum Apollinis*, sechs Arien mit Variationen für Tasteninstrumente, gewidmet Dieterich Buxtehude und Ferdinand Tobias Richter. Im Vorwort hoffte er, sein ältester Sohn könne bei einem der beiden lernen; ob es dazu kam, weiß man nicht.
+    status: D
+  - kind: text
+    text:
+      en: The book hides a little game. Using an alphabet of numbers from his lifelong friend Johann Beer, the letters of Pachelbel’s Latin name and title add up to 1699, the year it was printed. He died in Nuremberg in March 1706, aged fifty-two.
+      tr: 'Kitapta küçük bir oyun da saklı. Ömür boyu dostu Johann Beer’in hazırladığı bir harf-sayı alfabesiyle hesaplandığında, Latince adının ve unvanının harfleri toplamda 1699 ediyor: kitabın basıldığı yıl. Pachelbel Mart 1706’da, elli iki yaşında Nürnberg’de öldü.'
+      de: Das Buch verbirgt ein kleines Spiel. Mit einem Zahlenalphabet seines lebenslangen Freundes Johann Beer ergeben die Buchstaben von Pachelbels lateinischem Namen und Titel zusammen 1699, das Jahr des Drucks. Er starb im März 1706 in Nürnberg, mit zweiundfünfzig Jahren.
+    status: D
+  - kind: listen
+    piece: pachelbel-canon
+    text:
+      en: In October 1694 the Bach family asked him for music for the wedding of his old pupil Johann Christoph Bach. One scholar has guessed the Canon was written for it. Nobody knows.
+      tr: Ekim 1694’te Bach ailesi, eski öğrencisi Johann Christoph Bach’ın düğünü için ondan müzik istedi. Bir araştırmacı Kanon’un bu düğün için yazıldığını tahmin ediyor. Kimse bilmiyor.
+      de: Im Oktober 1694 bat ihn die Familie Bach um Musik für die Hochzeit seines früheren Schülers Johann Christoph Bach. Ein Forscher vermutet, der Kanon sei dafür entstanden. Niemand weiß es.
+    status: L
+  - kind: sources
+    items:
+    - Ewald V. Nolte and John Butt, “Johann Pachelbel”, *Grove Music Online*
+    - 'Katharina Welter, *Johann Pachelbel: Organist, Lehrer, Komponist* (1998)'
+    - Pachelbel, *Hexachordum Apollinis* (Nuremberg, 1699)

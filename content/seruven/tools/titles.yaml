@@ -1,0 +1,222 @@
+# TR/DE moment titles for content/seruven/*.yaml (read by convert.rb).
+# The drafts give each moment's title in English only (in the "## X. Title · …"
+# heading). These TR/DE titles were translated from those headings on
+# 12 Dec 2026 to match the wording the cards use; the owner should review them.
+# Titles already shown in design/quiz-seruven (S1/S3 boards) are reused as is.
+albinoni-A: { tr: "Beyefendi amatör", de: "Der vornehme Liebhaber" }
+allegri-A: { tr: "Mumlar sönüyor", de: "Die Kerzen erlöschen" }
+bach-A: { tr: "Arnstadt’ta bir kavga", de: "Eine Rauferei in Arnstadt" }
+bach-B: { tr: "Lübeck’e yürüyüş", de: "Der Fußweg nach Lübeck" }
+bach-C: { tr: "Hiç yapılmayan yarışma", de: "Der Wettstreit, der nie stattfand" }
+bach-D: { tr: "Dört hafta tutukluluk", de: "Vier Wochen Arrest" }
+bach-E: { tr: "“Düzelmez”", de: "„Unverbesserlich“" }
+bach-F: { tr: "“Yaşlı Bach geldi”", de: "„Der alte Bach ist gekommen“" }
+bach-G: { tr: "Göz doktoru", de: "Der Okulist" }
+barber-A: { tr: "Annesine bir not", de: "Ein Zettel für die Mutter" }
+bartok-A: { tr: "Kibéd’den gelen şarkı", de: "Das Lied aus Kibéd" }
+beethoven-E: { tr: "Bonn’dan Haydn’a", de: "Von Bonn zu Haydn" }
+beethoven-A: { tr: "Heiligenstadt Vasiyeti", de: "Das Heiligenstädter Testament" }
+beethoven-B: { tr: "Eroica ve Napolyon", de: "Die Eroica und Napoleon" }
+beethoven-F: { tr: "Üç kez Fidelio", de: "Dreimal Fidelio" }
+beethoven-G: { tr: "“Ölümsüz Sevgili” mektubu", de: "Der Brief an die „Unsterbliche Geliebte“" }
+beethoven-H: { tr: "Konuşma defterleri", de: "Die Konversationshefte" }
+beethoven-C: { tr: "9. Senfoni’nin prömiyeri", de: "Die Uraufführung der Neunten" }
+berlioz-A: { tr: "Ophelia", de: "Ophelia" }
+bizet-A: { tr: "Carmen’in üç ayı", de: "Carmens drei Monate" }
+boccherini-A: { tr: "Dağlarda bir saray", de: "Ein Hof in den Bergen" }
+borodin-A: { tr: "Karnavalın son akşamı", de: "Der letzte Abend des Karnevals" }
+brahms-A: { tr: "Dans salonundaki piyanist çocuk", de: "Der Junge am Tanzbodenklavier" }
+brahms-B: { tr: "Schumannların kapısında", de: "Vor der Tür der Schumanns" }
+brahms-C: { tr: "Robert’in çöküşü ve Clara", de: "Roberts Zusammenbruch und Clara" }
+brahms-D: { tr: "Yaşayanlar için bir rekviyem", de: "Ein Requiem für die Lebenden" }
+brahms-E: { tr: "Sonunda Birinci Senfoni", de: "Endlich die Erste Sinfonie" }
+brahms-F: { tr: "Joachim, mektup ve barış jesti", de: "Joachim, der Brief und das Versöhnungsangebot" }
+brahms-G: { tr: "Uzun sürmeyen veda", de: "Der Abschied, der nicht von Dauer war" }
+bruch-A: { tr: "Amerika’ya giden el yazması", de: "Das Manuskript, das nach Amerika ging" }
+bruckner-A: { tr: "Sınav yapanları sınavdan geçiren", de: "Der Prüfer der Prüfer" }
+bruckner-B: { tr: "Wagner Senfonisi", de: "Die Wagner-Sinfonie" }
+bruckner-C: { tr: "“Hallelujah!” ve kapanan bir sayfa", de: "„Halleluja!“ und ein geschlossenes Buch" }
+chopin-A: { tr: "Varşova’dan ayrılış", de: "Abschied von Warschau" }
+chopin-B: { tr: "Mallorca’da bir kış", de: "Ein Winter auf Mallorca" }
+chopin-C: { tr: "İkiye kesilen portre", de: "Das zerschnittene Doppelporträt" }
+chopin-D: { tr: "Eve dönen kalp", de: "Das Herz, das heimkehrte" }
+corelli-A: { tr: "Saksonyalının uvertürü", de: "Die Ouvertüre des Sachsen" }
+debussy-A: { tr: "Çaykovski’nin hamisi ve küçük Fransız", de: "Tschaikowskys Gönnerin und der kleine Franzose" }
+debussy-B: { tr: "Eserin batmasını dileyen oyun yazarı", de: "Der Dichter, der auf einen Misserfolg hoffte" }
+debussy-C: { tr: "Ona dostlarını kaybettiren yaz", de: "Der Sommer, der ihn seine Freunde kostete" }
+debussy-D: { tr: "Top sesleri altında", de: "Unter den Kanonen" }
+dukas-A: { tr: "Ateşteki partisyonlar", de: "Die Partituren im Feuer" }
+dvorak-A: { tr: "“Üstelik yoksul!”", de: "„Nebenbei arm!“" }
+dvorak-B: { tr: "On iki bin dinleyici", de: "Zwölftausend Zuhörer" }
+dvorak-C: { tr: "Burleigh’nin şarkıları", de: "Burleighs Lieder" }
+elgar-A: { tr: "Piyanoda bir ezgi", de: "Eine Melodie am Klavier" }
+elgar-B: { tr: "“Land of Hope and Glory”", de: "„Land of Hope and Glory“" }
+elgar-C: { tr: "Yaşlı adam ve gramofon", de: "Der alte Mann und das Grammophon" }
+erkin-A: { tr: "Açılış gecesi için bir konçerto", de: "Ein Konzert für den Eröffnungsabend" }
+falla-A: { tr: "Cante jondo yarışması", de: "Der Wettbewerb des Cante jondo" }
+faure-A: { tr: "Kendi konserini duyamayan besteci", de: "Der Komponist, der sein eigenes Konzert nicht hören konnte" }
+franck-A: { tr: "Barikatın üzerinden bir düğün", de: "Eine Hochzeit über die Barrikade" }
+gershwin-A: { tr: "Aeolian Hall’a beş hafta", de: "Fünf Wochen bis zur Aeolian Hall" }
+grieg-A: { tr: "Nordraak", de: "Nordraak" }
+grieg-B: { tr: "Liszt konçertoyu çalıyor", de: "Liszt spielt das Konzert" }
+grieg-C: { tr: "Paris’te yuhalanan", de: "In Paris ausgepfiffen" }
+handel-A: { tr: "Bir düğme sayesinde kurtuldu", de: "Von einem Knopf gerettet" }
+handel-B: { tr: "Su üstünde müzik", de: "Musik auf dem Wasser" }
+handel-C: { tr: "Yirmi dört gün", de: "Vierundzwanzig Tage" }
+handel-D: { tr: "“Ne karanlık, ey Rab”", de: "„Wie dunkel, Herr“" }
+haydn-A: { tr: "Korodan atılan çocuk", de: "Aus dem Chor geworfen" }
+haydn-B: { tr: "Prensin hizmetinde", de: "Im Dienst des Fürsten" }
+haydn-C: { tr: "*Veda* Senfonisi", de: "Die *Abschiedssinfonie*" }
+haydn-D: { tr: "Haydn ve Mozart", de: "Haydn und Mozart" }
+haydn-E: { tr: "“Ben Londralı Salomon’um”", de: "„Ich bin Salomon aus London“" }
+haydn-F: { tr: "*Sürpriz*", de: "Der *Paukenschlag*" }
+haydn-G: { tr: "Haydn’ın kafatası", de: "Haydns Kopf" }
+holst-A: { tr: "Bir veda armağanı", de: "Ein Abschiedsgeschenk" }
+khachaturian-A: { tr: "Geç başlayan", de: "Der Spätberufene" }
+lalo-A: { tr: "Pamplonalı kemancı", de: "Der Geiger aus Pamplona" }
+liszt-A: { tr: "Paganini, sonra Lisztomani", de: "Paganini, und dann die Lisztomanie" }
+liszt-B: { tr: "Kaçak Wagner", de: "Wagner auf der Flucht" }
+liszt-C: { tr: "Uyuyakalan misafir", de: "Der Gast, der einschlief" }
+liszt-D: { tr: "Gerçekleşmeyen düğün", de: "Die Hochzeit, die nicht stattfand" }
+mahler-A: { tr: "Steinbach’taki besteleme kulübesi", de: "Das Komponierhäuschen in Steinbach" }
+mahler-B: { tr: "Viyana için vaftiz", de: "Die Taufe für Wien" }
+mahler-C: { tr: "Evde tek besteci", de: "Ein Komponist im Haus" }
+mahler-D: { tr: "Üç darbe", de: "Drei Schicksalsschläge" }
+mahler-E: { tr: "New York’ta bir davul", de: "Eine Trommel in New York" }
+mahler-F: { tr: "Freud’la bir yürüyüş", de: "Ein Spaziergang mit Freud" }
+mahler-G: { tr: "Son prömiyer ve “dokuzuncunun laneti”", de: "Die letzte Uraufführung und der „Fluch der Neunten“" }
+mendelssohn-A: { tr: "Goethe’nin piyanosunda bir çocuk", de: "Ein Junge an Goethes Klavier" }
+mendelssohn-B: { tr: "Geri dönen Passion", de: "Die Passion, die zurückkam" }
+mendelssohn-C: { tr: "Buckingham Sarayı’nda bir şarkı", de: "Ein Lied im Buckingham Palace" }
+mendelssohn-D: { tr: "Fanny’siz bir yaz", de: "Ein Sommer ohne Fanny" }
+mozart-A: { tr: "Sınanan çocuk", de: "Der Junge, der geprüft wurde" }
+mozart-B: { tr: "Miserere", de: "Das Miserere" }
+mozart-C: { tr: "“Bäsle”ye mektuplar", de: "Briefe an das „Bäsle“" }
+mozart-D: { tr: "Bir gecede iki mektup", de: "Zwei Briefe in einer Nacht" }
+mozart-E: { tr: "Kapı dışarı", de: "Vor die Tür gesetzt" }
+mozart-F: { tr: "“Figaro’dan başka hiçbir şey”", de: "„Nichts als Figaro“" }
+mozart-G: { tr: "Requiem ve mezar", de: "Das Requiem und das Grab" }
+mussorgsky-A: { tr: "Repin’le dört gün", de: "Vier Tage mit Repin" }
+myth-D: { tr: "“Kader kapıyı çalıyor”", de: "„So pocht das Schicksal an die Pforte“" }
+myth-E: { tr: "Allegri’nin tiz do’su", de: "Allegris hohes C" }
+myth-F: { tr: "Pachelbel’in Kanon’u, kendi zamanının hiti", de: "Pachelbels Kanon, ein Erfolg seiner Zeit" }
+myth-G: { tr: "Vivaldi’nin tek konçertosu", de: "Vivaldis eines Konzert" }
+myth-H: { tr: "Albinoni’nin Adagio’su", de: "Albinonis Adagio" }
+myth-I: { tr: "Mendelssohn’a kadar unutulan Bach", de: "Bach, vergessen bis Mendelssohn" }
+myth-J: { tr: "Mozart’ın “Twinkle, Twinkle”ı", de: "Mozarts „Twinkle, Twinkle“" }
+myth-K: { tr: "Mozart hiç düzeltme yapmazdı", de: "Mozart korrigierte nie eine Note" }
+myth-L: { tr: "Salieri Mozart’ı zehirledi", de: "Salieri vergiftete Mozart" }
+myth-M: { tr: "Mozart etkisi", de: "Der Mozart-Effekt" }
+myth-N: { tr: "“Für Elise” aslında Therese içindi", de: "„Für Elise“ war für Therese" }
+myth-O: { tr: "Beethoven’ın kulak borusu", de: "Beethovens Hörrohr" }
+myth-P: { tr: "Paganini ve şeytan", de: "Paganini und der Teufel" }
+myth-Q: { tr: "Dakika Valsi", de: "Der Minutenwalzer" }
+myth-R: { tr: "*1812*’nin topları", de: "Die Kanonen der *1812*" }
+myth-S: { tr: "*Bahar Ayini* arbedesi", de: "Der Skandal um *Le sacre du printemps*" }
+pachelbel-A: { tr: "Erfurt’ta veba", de: "Pest in Erfurt" }
+palestrina-A: { tr: "Bir yılda üç papa", de: "Drei Päpste in einem Jahr" }
+pergolesi-A: { tr: "Körfezdeki ev", de: "Das Haus an der Bucht" }
+prokofiev-A: { tr: "Bir ödül ve bir satranç oyunu", de: "Ein Preis und eine Schachpartie" }
+prokofiev-B: { tr: "Amerika’ya uzun yoldan", de: "Auf Umwegen nach Amerika" }
+prokofiev-C: { tr: "Aynı akşam iki ölüm", de: "Zwei Tode an einem Abend" }
+rachmaninoff-A: { tr: "Zverev’in evi", de: "Im Haus Swerew" }
+rachmaninoff-B: { tr: "Başarısız senfoni", de: "Die Sinfonie, die durchfiel" }
+rachmaninoff-C: { tr: "Finlandiya’ya kızakla", de: "Mit dem Schlitten nach Finnland" }
+rachmaninoff-D: { tr: "Son turne", de: "Die letzte Tournee" }
+ravel-A: { tr: "Kazanmasına izin verilmeyen ödül", de: "Der Preis, den er nicht gewinnen durfte" }
+ravel-B: { tr: "Adélaïde adlı bir kamyon", de: "Ein Lastwagen namens Adélaïde" }
+ravel-C: { tr: "Kafasındaki müzik", de: "Die Musik in seinem Kopf" }
+respighi-A: { tr: "Çeşmeler geri dönüyor", de: "Die Brunnen kehren zurück" }
+rimsky-korsakov-A: { tr: "Denizde bir senfoni", de: "Eine Sinfonie auf See" }
+rodrigo-A: { tr: "Almanca bir mektup", de: "Ein Brief auf Deutsch" }
+rossini-A: { tr: "*Sevil Berberi*’nin ilk gecesi", de: "Die Premiere des *Barbiers*" }
+saint-saens-A: { tr: "Salle Pleyel’deki on yaşındaki çocuk", de: "Der Zehnjährige im Salle Pleyel" }
+saint-saens-B: { tr: "Liszt ve Paris’in istemediği opera", de: "Liszt und die Oper, die Paris nicht wollte" }
+saint-saens-C: { tr: "Kilit altına aldığı şaka", de: "Der Scherz, den er wegschloss" }
+salieri-A: { tr: "Viyana’da elli yıl", de: "Fünfzig Jahre in Wien" }
+schoenberg-A: { tr: "Tokat konseri", de: "Das Watschenkonzert" }
+schubert-A: { tr: "*Erlkönig* ve Goethe’nin sessizliği", de: "*Erlkönig* und Goethes Schweigen" }
+schubert-B: { tr: "*Bitmemiş* ve Anselm Hüttenbrenner", de: "Die *Unvollendete* und Anselm Hüttenbrenner" }
+schubert-C: { tr: "Hastalık", de: "Die Krankheit" }
+schubert-D: { tr: "Spaun’un evinde bir Schubertiade", de: "Eine Schubertiade bei Spaun" }
+schubert-E: { tr: "Beethoven’ın cenazesinde meşale taşıyan", de: "Fackelträger bei Beethovens Begräbnis" }
+schubert-F: { tr: "Tek konser", de: "Das einzige Konzert" }
+schubert-G: { tr: "Son haftalar", de: "Die letzten Wochen" }
+schumann-A: { tr: "Hukuk öğrencisi ve kemancı", de: "Der Jurastudent und der Geiger" }
+schumann-B: { tr: "“Şapkalar çıkarılsın beyler”", de: "„Hut ab, ihr Herren“" }
+schumann-C: { tr: "Babasına rağmen Clara", de: "Clara, gegen den Willen ihres Vaters" }
+schumann-D: { tr: "Beethoven’ın mezarında çelik bir kalem", de: "Eine Stahlfeder auf Beethovens Grab" }
+shostakovich-A: { tr: "Sinema piyanisti", de: "Der Kinopianist" }
+shostakovich-B: { tr: "“Müzik yerine karmaşa”", de: "„Chaos statt Musik“" }
+shostakovich-C: { tr: "İtfaiyeci Şostakoviç", de: "Feuerwehrmann Schostakowitsch" }
+shostakovich-D: { tr: "Bir telefon ve New York’ta bir salon", de: "Ein Anruf und ein Saal in New York" }
+sibelius-A: { tr: "Kullervo", de: "Kullervo" }
+sibelius-B: { tr: "1918 kışı", de: "Der Winter 1918" }
+sibelius-C: { tr: "Ainola’daki ateş", de: "Das Feuer in Ainola" }
+smetana-A: { tr: "Liszt’e bir mektup", de: "Ein Brief an Liszt" }
+stravinsky-A: { tr: "Ateş Kuşu gecesi", de: "Die Nacht des Feuervogels" }
+tallis-A: { tr: "Kraliçenin ayrıcalığı", de: "Das Privileg der Königin" }
+tchaikovsky-A: { tr: "Memurluktan besteciliğe", de: "Vom Beamten zum Komponisten" }
+tchaikovsky-B: { tr: "Rubinstein’ın yerden yere vurduğu konçerto", de: "Das Konzert, das Rubinstein verriss" }
+tchaikovsky-C: { tr: "Mektuplar, ama hiç buluşma yok", de: "Briefe, nie eine Begegnung" }
+tchaikovsky-D: { tr: "Birkaç haftalık evlilik", de: "Eine Ehe von wenigen Wochen" }
+tchaikovsky-E: { tr: "“Bu kaderdir”", de: "„Das ist das Fatum“" }
+tchaikovsky-F: { tr: "Carnegie Hall’da açılış gecesi", de: "Eröffnungsabend in der Carnegie Hall" }
+tchaikovsky-G: { tr: "Son senfoni", de: "Die letzte Sinfonie" }
+vaughan-williams-A: { tr: "Çalılar ve dikenler", de: "Bushes and Briars" }
+vivaldi-A: { tr: "Çok erken ölen imparator", de: "Der Kaiser, der zu früh starb" }
+wagner-A: { tr: "Aranıyor", de: "Steckbrieflich gesucht" }
+# Wave 4 (13 Dec 2026): translated from the EN headings to match the cards; owner to review.
+barber-B: { tr: "Yeni Met’te ilk gece", de: "Premiere an der neuen Met" }
+bartok-B: { tr: "Yörük kışlağında bir fonograf", de: "Ein Phonograph bei den Yörük" }
+berlioz-B: { tr: "Paganini diz çöküyor", de: "Paganini kniet nieder" }
+bizet-B: { tr: "Bir omlet ve bir ödül", de: "Ein Omelett und ein Preis" }
+boccherini-B: { tr: "Posta yoluyla saray bestecisi", de: "Hofkomponist per Post" }
+borodin-B: { tr: "Pansiyonda Schumann", de: "Schumann in der Pension" }
+bruch-B: { tr: "Joachim ve *İskoç Fantezisi*", de: "Joachim und die *Schottische Fantasie*" }
+bruckner-D: { tr: "Rektör eğiliyor", de: "Der Rektor verneigt sich" }
+chopin-E: { tr: "Piyanistlerin kralı ve yeni gelen", de: "Der König der Pianisten und der Neuankömmling" }
+corelli-B: { tr: "Kemancının vasiyeti", de: "Das Testament des Geigers" }
+debussy-E: { tr: "Katlanamadığı ödül", de: "Der Preis, den er nicht ertrug" }
+dukas-B: { tr: "Ariane kapıları açıyor", de: "Ariane öffnet die Türen" }
+dvorak-D: { tr: "Rusya’dan bir dost", de: "Ein Freund aus Russland" }
+elgar-D: { tr: "“Benim en iyi yanım bu”", de: "„Das ist das Beste von mir“" }
+erkin-B: { tr: "İki piyanist", de: "Zwei Pianisten" }
+falla-B: { tr: "Onsuz bir ilk gece", de: "Eine Premiere ohne ihn" }
+faure-B: { tr: "Dört aylık nişan", de: "Vier Monate verlobt" }
+franck-B: { tr: "Son yıl", de: "Das letzte Jahr" }
+gershwin-B: { tr: "Folly Adası’nda bir yaz", de: "Ein Sommer auf Folly Island" }
+grieg-D: { tr: "Bir masada üç besteci", de: "Drei Komponisten an einem Tisch" }
+handel-E: { tr: "Sahnede serçeler", de: "Spatzen auf der Bühne" }
+holst-B: { tr: "Egdon Fundalığı’nda bir yürüyüş", de: "Ein Gang über Egdon Heath" }
+khachaturian-B: { tr: "On bir saatte bir dans", de: "Ein Tanz in elf Stunden" }
+lalo-B: { tr: "*Namouna*", de: "*Namouna*" }
+liszt-E: { tr: "Beethoven’a bir heykel", de: "Ein Denkmal für Beethoven" }
+mendelssohn-E: { tr: "*İlyas*", de: "*Elias*" }
+mussorgsky-B: { tr: "Bir dost için tablolar", de: "Bilder für einen Freund" }
+myth-T: { tr: "Ahenkli Demirci", de: "Der harmonische Grobschmied" }
+myth-U: { tr: "“Yağmur Damlası” Prelüdü", de: "Das „Regentropfen“-Prélude" }
+myth-V: { tr: "Ravel ve *Boléro*", de: "Ravel und der *Boléro*" }
+myth-W: { tr: "Beethoven’ın öpücüğü", de: "Beethovens Kuss" }
+pachelbel-B: { tr: "Memlekete çağrı", de: "Heimgerufen" }
+palestrina-B: { tr: "Kürkçü duluyla evlenen rahip", de: "Der Priester, der eine Kürschnerswitwe heiratete" }
+pergolesi-B: { tr: "Paris’i ikiye bölen hizmetçi", de: "Die Magd, die Paris spaltete" }
+prokofiev-D: { tr: "Şefsiz orkestra", de: "Das Orchester ohne Dirigenten" }
+rachmaninoff-E: { tr: "Peşini bırakmayan prelüt", de: "Das Prélude, das ihm folgte" }
+ravel-D: { tr: "Ölçüde beş vuruş", de: "Fünf Schläge im Takt" }
+respighi-B: { tr: "Rossini’nin oyuncakçı dükkânı", de: "Rossinis Spielzeugladen" }
+rimsky-korsakov-B: { tr: "Hiçbir şey bilmeyen profesör", de: "Der Professor, der nichts wusste" }
+rodrigo-B: { tr: "İki kadeh Rioja", de: "Zwei Gläser Rioja" }
+rossini-B: { tr: "Beethoven’a bir ziyaret", de: "Ein Besuch bei Beethoven" }
+saint-saens-D: { tr: "Samson’u söyleyen ressam", de: "Der Maler, der den Samson sang" }
+salieri-B: { tr: "Gluck’ün adı, Salieri’nin müziği", de: "Glucks Name, Salieris Musik" }
+schoenberg-B: { tr: "İnanca dönüş", de: "Zurück zum Glauben" }
+schumann-E: { tr: "Rotterdam’da meşaleler", de: "Fackeln in Rotterdam" }
+shostakovich-E: { tr: "Parti kartı", de: "Das Parteibuch" }
+sibelius-D: { tr: "Connecticut’ta *Okeanidler*", de: "Die *Okeaniden* in Connecticut" }
+smetana-B: { tr: "İsveç’te beş yıl", de: "Fünf Jahre in Schweden" }
+stravinsky-B: { tr: "Kırk sekiz yıl sonra evde", de: "Nach achtundvierzig Jahren zu Hause" }
+tallis-B: { tr: "Waltham’da son gün", de: "Der letzte Tag in Waltham" }
+vaughan-williams-B: { tr: "Kayıp senfoni", de: "Die verlorene Sinfonie" }
+vivaldi-B: { tr: "“Kendi isteğimle”", de: "„Aus eigenem Entschluss“" }
+wagner-B: { tr: "Kralın sekreteri", de: "Der Sekretär des Königs" }

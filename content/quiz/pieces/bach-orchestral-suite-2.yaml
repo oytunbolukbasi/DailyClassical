@@ -1,0 +1,101 @@
+piece: bach-orchestral-suite-2
+questions:
+  - id: bach-orchestral-suite-2-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Bach’s Orchestral Suite No. 2 is the only one of his four with a solo instrument, playing almost all the time. Which?"
+      tr: "Bach’ın 2. Orkestra Süiti, dört süitinden solo çalgısı olan tek süit; bu çalgı neredeyse hiç susmuyor. Hangisi?"
+      de: "Bachs Orchestersuite Nr. 2 ist die einzige seiner vier Suiten mit einem Soloinstrument, das fast ununterbrochen spielt. Welches?"
+    options:
+      - { en: "Flute", tr: "Flüt", de: "Flöte" }
+      - { en: "Oboe", tr: "Obua", de: "Oboe" }
+      - { en: "Trumpet", tr: "Trompet", de: "Trompete" }
+      - { en: "Recorder", tr: "Blokflüt", de: "Blockflöte" }
+    answer: 0
+    fact:
+      en: "The suite is close to a flute concerto disguised as a set of French dances; the rest of the band is just strings and continuo."
+      tr: "Süit, bir dizi Fransız dansı kılığına girmiş bir flüt konçertosuna yakın; geri kalan topluluk yalnızca yaylılar ve continuo."
+      de: "Die Suite ist beinahe ein Flötenkonzert im Gewand französischer Tänze; der Rest des Ensembles besteht nur aus Streichern und Continuo."
+    links: [bach-orchestral-suite-2]
+    source: "app: content/en/pieces/bach-orchestral-suite-2.md (The big picture)"
+
+  - id: bach-orchestral-suite-2-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The suite ends with the Badinerie, one of the best-known flute showpieces. What does “badinerie” mean?"
+      tr: "Süit, flütün en bilinen gösteri parçalarından Badinerie ile bitiyor. “Badinerie” ne demek?"
+      de: "Die Suite endet mit der Badinerie, einem der bekanntesten Paradestücke der Flöte. Was bedeutet „Badinerie“?"
+    options:
+      - { en: "Jest", tr: "Şaka", de: "Scherz" }
+      - { en: "Farewell", tr: "Veda", de: "Abschied" }
+      - { en: "Little dance", tr: "Küçük dans", de: "Kleiner Tanz" }
+      - { en: "Chase", tr: "Kovalamaca", de: "Jagd" }
+    answer: 0
+    fact:
+      en: "Bach spelled it “Battinerie”; the flute hardly stops for breath."
+      tr: "Bach kelimeyi “Battinerie” diye yazmıştı; bölümde flüt neredeyse nefes almaya durmuyor."
+      de: "Bach schrieb „Battinerie“; die Flöte hält darin kaum einmal inne, um Atem zu holen."
+    links: [bach-orchestral-suite-2]
+    source: "app: content/en/pieces/bach-orchestral-suite-2.md (The big picture; VII. Badinerie)"
+
+  - id: bach-orchestral-suite-2-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "All the dances in this suite are French except one, which is based on a folk song from another country. Which dance?"
+      tr: "Bu süitteki dansların biri dışında hepsi Fransız; o biri başka bir ülkenin halk şarkısına dayanıyor. Hangi dans?"
+      de: "Alle Tänze dieser Suite sind französisch, bis auf einen, der auf einem Volkslied aus einem anderen Land beruht. Welcher?"
+    options:
+      - { en: "Polonaise", tr: "Polonez", de: "Polonaise" }
+      - { en: "Bourrée", tr: "Burre", de: "Bourrée" }
+      - { en: "Rondeau", tr: "Rondo", de: "Rondeau" }
+      - { en: "Menuet", tr: "Menuet", de: "Menuett" }
+    answer: 0
+    fact:
+      en: "Bach’s own sovereign, the Elector of Saxony, was also King of Poland, and in 1736 Bach became his court composer."
+      tr: "Bach’ın kendi hükümdarı Saksonya Prens Seçicisi aynı zamanda Polonya kralıydı; Bach 1736’da onun saray bestecisi oldu."
+      de: "Bachs eigener Landesherr, der Kurfürst von Sachsen, war zugleich König von Polen, und 1736 wurde Bach sein Hofkomponist."
+    links: [bach-orchestral-suite-2]
+    source: "app: content/en/pieces/bach-orchestral-suite-2.md (The big picture)"
+
+  - id: bach-orchestral-suite-2-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Joshua Rifkin argued that the suite was first written a tone lower for a different soloist. Which instrument, in his view?"
+      tr: "Joshua Rifkin, süitin önce bir ton aşağıda başka bir solist için yazıldığını savundu. Ona göre hangi çalgı?"
+      de: "Joshua Rifkin vertrat die These, die Suite sei zuerst einen Ganzton tiefer für ein anderes Soloinstrument entstanden. Für welches?"
+    options:
+      - { en: "Violin", tr: "Keman", de: "Violine" }
+      - { en: "Recorder", tr: "Blokflüt", de: "Blockflöte" }
+      - { en: "Trumpet", tr: "Trompet", de: "Trompete" }
+      - { en: "Viola da gamba", tr: "Viola da gamba", de: "Viola da gamba" }
+    answer: 0
+    fact:
+      en: "At the top of the solo part Bach seems to have turned a “V” into the “T” of “Traversiere”; others think the original soloist was an oboe."
+      tr: "Solo partinin başında Bach bir “V”yi “Traversiere” sözcüğünün “T”sine çevirmiş görünüyor; başkaları ise asıl solistin obua olduğunu düşünüyor."
+      de: "Über der Solostimme scheint Bach ein „V“ in das „T“ von „Traversiere“ verwandelt zu haben; andere halten eine Oboe für das ursprüngliche Soloinstrument."
+    links: [bach-orchestral-suite-2]
+    source: "app: content/en/pieces/bach-orchestral-suite-2.md (The big picture); content/research/bach-orchestral-suite-2.md"
+
+  - id: bach-orchestral-suite-2-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "In the Sarabande the bass plays the same melody as the flute and first violins, a little later and much lower. What is this device?"
+      tr: "Sarabande’da bas, flüt ve birinci kemanlarla aynı ezgiyi biraz geriden ve çok daha pesten çalıyor. Bu tekniğin adı ne?"
+      de: "In der Sarabande spielt der Bass dieselbe Melodie wie Flöte und erste Violinen, etwas später und viel tiefer. Wie heißt dieses Verfahren?"
+    options:
+      - { en: "Canon", tr: "Kanon", de: "Kanon" }
+      - { en: "Ground bass", tr: "Yinelenen bas", de: "Basso ostinato" }
+      - { en: "Pedal point", tr: "Pedal sesi", de: "Orgelpunkt" }
+      - { en: "Unison", tr: "Unison", de: "Unisono" }
+    answer: 0
+    fact:
+      en: "Every movement of the suite is in B minor: the variety comes from the dance rhythms and from what the flute is doing."
+      tr: "Süitin bütün bölümleri Si minörde: Çeşitlilik ton değişiminden değil, dans ritimlerinden ve flütün yaptıklarından geliyor."
+      de: "Alle Sätze der Suite stehen in h-Moll: Die Abwechslung kommt aus den Tanzrhythmen und aus dem, was die Flöte tut."
+    links: [bach-orchestral-suite-2]
+    source: "app: content/en/pieces/bach-orchestral-suite-2.md (III. Sarabande; Threads)"

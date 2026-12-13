@@ -1,0 +1,100 @@
+piece: beethoven-symphony-3
+questions:
+  - id: beethoven-symphony-3-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Beethoven first meant to name his Third Symphony after a living man. Who?"
+      tr: "Beethoven 3. Senfonisi’ne önce yaşayan bir adamın adını vermek istiyordu. Kimin?"
+      de: "Beethoven wollte seine 3. Sinfonie zuerst nach einem lebenden Mann benennen. Nach wem?"
+    options:
+      - { en: Napoleon Bonaparte, tr: Napoléon Bonaparte, de: Napoleon Bonaparte }
+      - { en: Archduke Rudolph, tr: Arşidük Rudolph, de: Erzherzog Rudolph }
+      - { en: Prince Lobkowitz, tr: Prens Lobkowitz, de: Fürst Lobkowitz }
+      - { en: Admiral Nelson, tr: Amiral Nelson, de: Admiral Nelson }
+    answer: 0
+    fact:
+      en: "It was published in 1806 as Sinfonia eroica, “composed to celebrate the memory of a great man”, and dedicated to Prince Lobkowitz."
+      tr: "Eser 1806’da Sinfonia eroica, “büyük bir adamın anısını kutlamak için bestelenmiş” başlığıyla yayımlandı ve Prens Lobkowitz’e ithaf edildi."
+      de: "Gedruckt wurde sie 1806 als Sinfonia eroica, „komponiert, um das Andenken eines großen Mannes zu feiern“, mit Widmung an Fürst Lobkowitz."
+    links: [beethoven-symphony-3]
+    source: "app: content/en/pieces/beethoven-symphony-3.md (The big picture); content/research/beethoven-symphony-3.md"
+
+  - id: beethoven-symphony-3-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The second movement of the “Eroica” is slow and heavy, in C minor. What is it?"
+      tr: "“Eroica”nın ikinci bölümü Do minörde, yavaş ve ağırdır. Nedir bu bölüm?"
+      de: "Der zweite Satz der „Eroica“ ist langsam und schwer, in c-Moll. Was ist er?"
+    options:
+      - { en: A funeral march, tr: Bir cenaze marşı, de: Ein Trauermarsch }
+      - { en: A minuet, tr: Bir menuet, de: Ein Menuett }
+      - { en: A lullaby, tr: Bir ninni, de: Ein Wiegenlied }
+      - { en: A pastoral dance, tr: Bir pastoral dans, de: Ein ländlicher Tanz }
+    answer: 0
+    fact:
+      en: "At the end the march tune falls apart into fragments separated by silence."
+      tr: "Sonda marş ezgisi, sessizliklerle ayrılan parçalara bölünür."
+      de: "Am Ende zerbricht die Marschmelodie in Bruchstücke, die von Stille getrennt sind."
+    links: [beethoven-symphony-3]
+    source: "app: content/en/pieces/beethoven-symphony-3.md (II. Marcia funebre)"
+
+  - id: beethoven-symphony-3-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The trio of the “Eroica” scherzo belongs to a group of horns, one more than symphonies then normally used. How many?"
+      tr: "“Eroica”daki scherzonun triosu, o dönemin senfonilerinde olağan sayıdan bir fazla kornoya aittir. Kaç korno?"
+      de: "Das Trio im Scherzo der „Eroica“ gehört Hörnern, einem mehr als damals in Sinfonien üblich. Wie vielen?"
+    options:
+      - { en: Three, tr: Üç, de: Drei }
+      - { en: Two, tr: İki, de: Zwei }
+      - { en: Four, tr: Dört, de: Vier }
+      - { en: Six, tr: Altı, de: Sechs }
+    answer: 0
+    fact:
+      en: "In Beethoven’s day these were natural horns without valves, the instrument of the hunt."
+      tr: "Beethoven’ın zamanında bunlar valfsiz doğal kornolardı, yani avın çalgısı."
+      de: "Zu Beethovens Zeit waren das Naturhörner ohne Ventile, das Instrument der Jagd."
+    links: [beethoven-symphony-3]
+    source: "app: content/en/pieces/beethoven-symphony-3.md (III. Scherzo); content/research/beethoven-symphony-3.md"
+
+  - id: beethoven-symphony-3-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The “Eroica” finale is built on a tune Beethoven had already used in an earlier stage work. Which one?"
+      tr: "“Eroica”nın finali, Beethoven’ın daha önce bir sahne eserinde kullandığı bir ezgi üzerine kuruludur. Hangisi?"
+      de: "Das Finale der „Eroica“ beruht auf einer Melodie, die Beethoven schon in einem früheren Bühnenwerk verwendet hatte. In welchem?"
+    options:
+      - { en: The Creatures of Prometheus, tr: Prometheus’un Yaratıkları, de: Die Geschöpfe des Prometheus }
+      - { en: Fidelio, tr: Fidelio, de: Fidelio }
+      - { en: Egmont, tr: Egmont, de: Egmont }
+      - { en: The Ruins of Athens, tr: Atina Harabeleri, de: Die Ruinen von Athen }
+    answer: 0
+    fact:
+      en: "The ballet, from 1801, is about the hero who brought fire to humankind."
+      tr: "1801 tarihli bale, insanlara ateşi getiren kahramanı anlatır."
+      de: "Das Ballett von 1801 handelt von dem Helden, der den Menschen das Feuer brachte."
+    links: [beethoven-symphony-3]
+    source: "app: content/en/pieces/beethoven-symphony-3.md (The big picture; IV); content/research/beethoven-symphony-3.md"
+
+  - id: beethoven-symphony-3-q5
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? At the first rehearsal, Beethoven’s pupil Ferdinand Ries praised the quiet horn entry just before the recapitulation."
+      tr: "Efsane mi, gerçek mi? İlk provada Beethoven’ın öğrencisi Ferdinand Ries, yeniden serimden hemen önceki sessiz korno girişini övdü."
+      de: "Mythos oder Wahrheit? Bei der ersten Probe lobte Beethovens Schüler Ferdinand Ries den leisen Horneinsatz kurz vor der Reprise."
+    answer: myth
+    verdict:
+      en: "Myth. Ries thought the horn came in too early, said so, and later wrote he nearly had his ears boxed."
+      tr: "Efsane. Ries kornonun erken girdiğini düşünüp bunu söyledi; sonradan kulağının çekilmesine ramak kaldığını yazdı."
+      de: "Mythos. Ries hielt den Einsatz für verfrüht, sagte das laut und schrieb später, er habe beinahe eine Ohrfeige bekommen."
+    fact:
+      en: "The symphony was first heard in public on 7 April 1805 at the Theater an der Wien."
+      tr: "Senfoni halk önünde ilk kez 7 Nisan 1805’te Theater an der Wien’de seslendirildi."
+      de: "Öffentlich war die Sinfonie erstmals am 7. April 1805 im Theater an der Wien zu hören."
+    links: [beethoven-symphony-3]
+    source: "app: content/en/pieces/beethoven-symphony-3.md (I, Things to notice; The big picture); content/research/beethoven-symphony-3.md"

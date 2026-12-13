@@ -1,0 +1,517 @@
+# Generated from content/drafts/seruven/brahms.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: brahms
+moments:
+- id: brahms-a
+  letter: A
+  free: true
+  year: 1846
+  title:
+    en: The boy at the dance-hall piano
+    tr: Dans salonundaki piyanist çocuk
+    de: Der Junge am Tanzbodenklavier
+  place:
+    en: Hamburg · 1840s
+    tr: Hamburg · 1840’lar
+    de: Hamburg · 1840er-Jahre
+  hook_image: brahms-A
+  cards:
+  - kind: hook
+    text:
+      en: A boy of about thirteen plays dance music at the piano late into the night. Or so the story goes.
+      tr: On üç yaşlarında bir çocuk, gece geç saatlere kadar piyanoda dans müziği çalıyor. Ya da hikâye böyle anlatılıyor.
+      de: Ein etwa dreizehnjähriger Junge spielt bis tief in die Nacht am Klavier Tanzmusik. So jedenfalls wird es erzählt.
+    status: P
+  - kind: text
+    text:
+      en: 'Johannes Brahms was born in 1833 in the Gängeviertel, a cramped, poor quarter of Hamburg. His father, Johann Jakob, played the double bass wherever there was work: in dance halls and theatres, and later in the city’s Philharmonic orchestra.'
+      tr: 'Johannes Brahms 1833’te Hamburg’un dar sokaklı, yoksul mahallesi Gängeviertel’de doğdu. Babası Johann Jakob, iş bulduğu her yerde kontrbas çalıyordu: Dans salonlarında, tiyatrolarda, daha sonra da şehrin filarmoni orkestrasında.'
+      de: 'Johannes Brahms kam 1833 im Gängeviertel zur Welt, einem engen, armen Viertel Hamburgs. Sein Vater Johann Jakob spielte Kontrabass, wo immer es Arbeit gab: in Tanzsälen und Theatern, später im Philharmonischen Orchester der Stadt.'
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Brahms_geburtshaus_in_Hamburg.jpg
+      credit: Dührkoop’s 1891 photograph of the birth house
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: At seven he began piano lessons with Otto Cossel, who soon complained that the boy would not stop composing. From 1845 he studied with Eduard Marxsen, who revered Bach and Beethoven. At fifteen he gave his first full recital in Hamburg.
+      tr: Yedi yaşında Otto Cossel’den piyano dersi almaya başladı. Cossel çok geçmeden, çocuğun beste yapmayı bir türlü bırakmadığından yakınıyordu. 1845’ten itibaren Bach’a ve Beethoven’a hayran bir hoca olan Eduard Marxsen’le çalıştı. On beş yaşında Hamburg’da ilk tam resitalini verdi.
+      de: Mit sieben Jahren bekam er Klavierunterricht bei Otto Cossel, der bald klagte, der Junge höre nicht auf zu komponieren. Ab 1845 lernte er bei Eduard Marxsen, der Bach und Beethoven verehrte. Mit fünfzehn gab er in Hamburg seinen ersten eigenen Klavierabend.
+    status: D
+  - kind: text
+    text:
+      en: Here the story begins. From about the age of thirteen, his early biographers write, he played at night in Hamburg’s dancing saloons and taverns and gave the money to his family. Florence May, writing in 1905, added that the late hours damaged his health.
+      tr: Hikâye burada başlıyor. İlk biyografi yazarlarına göre on üç yaşlarından itibaren geceleri Hamburg’un dans salonlarında ve meyhanelerinde çalıyor, kazandığını ailesine veriyordu. Florence May 1905’te, uykusuz gecelerin sağlığını bozduğunu da ekledi.
+      de: Hier beginnt die Geschichte. Seine frühen Biographen schreiben, er habe etwa ab dreizehn nachts in Hamburger Tanzlokalen und Kneipen gespielt und das Geld der Familie gegeben. Florence May fügte 1905 hinzu, die langen Nächte hätten seiner Gesundheit geschadet.
+    status: P
+  - kind: text
+    text:
+      en: 'Later tellings made the places darker: sailors’ dives where women took the boy on their laps. These versions come from friends’ memories, some printed decades after his death. Brahms left nothing about it in writing, only remarks that others remembered.'
+      tr: 'Sonraki anlatımlar mekânları kararttı: Denizcilerin takıldığı, kadınların çocuğu kucaklarına aldığı batakhaneler. Bu anlatımlar dostlarının anılarına dayanıyor; bazıları ölümünden onlarca yıl sonra basıldı. Brahms bu konuda yazılı hiçbir şey bırakmadı, yalnızca başkalarının hatırladığı birkaç söz.'
+      de: 'Spätere Fassungen machten die Orte düsterer: Matrosenspelunken, in denen Frauen den Jungen auf den Schoß nahmen. Sie stammen aus Erinnerungen von Freunden, manche erst Jahrzehnte nach seinem Tod gedruckt. Schriftlich hinterließ Brahms dazu nichts, nur Bemerkungen, an die sich andere erinnerten.'
+    status: L
+  - kind: text
+    text:
+      en: Historians disagree. Kurt Hofmann found the family less poor than the legend needs, and Hamburg law kept minors out of such places. Styra Avins thinks he may have played in ordinary bars, not brothels. Nobody knows for certain.
+      tr: Tarihçiler aynı fikirde değil. Kurt Hofmann, ailenin efsanenin anlattığı kadar yoksul olmadığını gösterdi; üstelik Hamburg yasaları çocukları bu tür yerlere sokmuyordu. Styra Avins’e göre genelevlerde değil, sıradan meyhanelerde çalmış olabilir. Kesin olarak bilen yok.
+      de: Die Forschung ist uneins. Kurt Hofmann fand die Familie weniger arm, als die Legende es braucht, und das Hamburger Recht hielt Minderjährige von solchen Orten fern. Styra Avins hält es für möglich, dass er in gewöhnlichen Kneipen spielte, nicht in Bordellen. Sicher weiß es niemand.
+    status: D
+  - kind: text
+    text:
+      en: What is documented is a summer in 1847 at Winsen on the Luhe, a small town near Hamburg, with friends of the family. He arrived “very pale and thin”, May wrote, and “soon gained flesh and colour”.
+      tr: 'Belgelenmiş olan ise 1847 yazı: Hamburg yakınlarındaki küçük Winsen an der Luhe kasabasında, aile dostlarının yanında geçen bir yaz. May’in yazdığına göre oraya “çok solgun ve zayıf” gelmiş, “kısa sürede kilo alıp rengi yerine gelmişti”.'
+      de: Belegt ist dagegen ein Sommer 1847 in Winsen an der Luhe, einem Städtchen bei Hamburg, bei Freunden der Familie. Er kam sehr blass und mager an, schrieb May, und bekam bald wieder Farbe.
+    status: P
+  - kind: listen
+    piece: brahms-academic-festival-overture
+    text:
+      en: More than thirty years later, the Hamburg boy thanked a university for an honorary doctorate with an overture built on student drinking songs.
+      tr: Otuz yılı aşkın bir süre sonra Hamburglu çocuk, bir üniversitenin verdiği fahri doktoraya öğrenci içki şarkılarından kurulmuş bir uvertürle teşekkür etti.
+      de: Mehr als dreißig Jahre später dankte der Junge aus Hamburg einer Universität für die Ehrendoktorwürde mit einer Ouvertüre über studentische Trinklieder.
+    status: D
+  - kind: sources
+    items:
+    - Florence May, *The Life of Johannes Brahms* (1905)
+    - Max Kalbeck, *Johannes Brahms*, vol. 1 (1904)
+    - Kurt Hofmann, *Johannes Brahms und Hamburg* (1986)
+    - Styra Avins, *19th-Century Music* (2001)
+- id: brahms-b
+  letter: B
+  free: false
+  year: 1853
+  title:
+    en: At the Schumanns’ door
+    tr: Schumannların kapısında
+    de: Vor der Tür der Schumanns
+  place:
+    en: Düsseldorf · 30 September 1853
+    tr: Düsseldorf · 30 Eylül 1853
+    de: Düsseldorf · 30. September 1853
+  hook_image: brahms-B
+  cards:
+  - kind: hook
+    text:
+      en: A fair-haired young man from Hamburg calls on Robert and Clara Schumann. He is twenty.
+      tr: Hamburglu, sarı saçlı bir genç, Robert ve Clara Schumann’ın kapısını çalıyor. Yirmi yaşında.
+      de: Ein blonder junger Mann aus Hamburg sucht Robert und Clara Schumann auf. Er ist zwanzig.
+    status: D
+  - kind: text
+    text:
+      en: That spring Brahms had left Hamburg on a concert tour as pianist to the Hungarian violinist Ede Reményi. In Hanover they called on Joseph Joachim, two years older and already a famous violinist. Joachim was overwhelmed by Brahms’s playing, and the two became friends.
+      tr: O bahar Brahms, Macar kemancı Ede Reményi’ye piyanist olarak eşlik etmek üzere Hamburg’dan bir konser turnesine çıkmıştı. Hannover’de, kendisinden iki yaş büyük ve şimdiden ünlü bir kemancı olan Joseph Joachim’i ziyaret ettiler. Joachim, Brahms’ın çalışına hayran kaldı; ikisi dost oldu.
+      de: In diesem Frühjahr war Brahms als Pianist des ungarischen Geigers Ede Reményi von Hamburg aus auf Konzertreise gegangen. In Hannover besuchten sie Joseph Joachim, zwei Jahre älter und schon ein berühmter Geiger. Brahms’ Spiel überwältigte Joachim, und die beiden wurden Freunde.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Menzel_1853_Joseph_Joachim.jpg
+      credit: Adolph Menzel, Joseph Joachim, coloured chalk, signed “A.M. 54” (Joachim aged 22–23)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: The tour with Reményi soon fell apart. Joachim gave Brahms a letter to the Schumanns. In Düsseldorf he played them his C major Sonata. After the first movement, as friends later told it, Schumann fetched Clara and asked to hear it again.
+      tr: Reményi’yle turne kısa süre sonra dağıldı. Joachim, Brahms’a Schumann ailesi için bir tanıtım mektubu verdi. Brahms Düsseldorf’ta Do majör Sonatı’nı çaldı. Dostlarının sonradan anlattığına göre ilk bölümden sonra Schumann gidip Clara’yı çağırdı ve sonatı yeniden dinlemek istedi.
+      de: Die Reise mit Reményi zerschlug sich bald. Joachim gab Brahms ein Empfehlungsschreiben an die Schumanns mit. In Düsseldorf spielte Brahms seine C-Dur-Sonate. Nach dem ersten Satz, so erzählten es später Freunde, holte Schumann Clara herbei und wollte das Stück noch einmal hören.
+    status: P
+  - kind: quote
+    text:
+      en: "“Here again is one who comes as if sent straight from God!”"
+      tr: "“İşte yine biri, sanki doğrudan Tanrı tarafından gönderilmiş gibi geliyor!”"
+      de: "„Das ist wieder einmal einer, der kommt wie eigens von Gott gesandt!“"
+    original: "„Das ist wieder einmal einer, der kommt wie eigens von Gott gesandt!“"
+    attribution:
+      en: Clara Schumann, diary, autumn 1853
+      tr: Clara Schumann, günlük, 1853 sonbaharı
+      de: Clara Schumann, Tagebuch, Herbst 1853
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:03_Bonaventure_Laurens_Clara_Schumann_1853.jpg
+      credit: Bonaventure Laurens, Clara Schumann, pastel on pencil, 18 October 1853
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Brahms stayed about a month and became part of the household. On 28 October 1853 Schumann published his last article in the music journal he had founded. Its title was “New Paths”, and it was about Brahms.
+      tr: Brahms bir aya yakın kaldı ve evin bir parçası oldu. 28 Ekim 1853’te Schumann, kurucusu olduğu müzik dergisindeki son yazısını yayımladı. Başlığı “Yeni Yollar”dı ve konusu Brahms’tı.
+      de: Brahms blieb rund einen Monat und gehörte bald zum Haus. Am 28. Oktober 1853 veröffentlichte Schumann seinen letzten Artikel in der Musikzeitschrift, die er gegründet hatte. Er hieß „Neue Bahnen“ und handelte von Brahms.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Schumann_Neue_Bahnen_1853_(Zeitschrift).pdf
+      credit: The printed article
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: "“He has come,” Schumann wrote, “a young blood, at whose cradle Graces and Heroes kept watch.” Brahms had not yet published a single note. Now the musical world waited to see what he would do."
+      tr: 'Schumann şöyle yazdı: “Geldi o; beşiğinin başında Zarafet Tanrıçaları’nın ve Kahramanların nöbet tuttuğu genç bir kan.” Brahms o güne dek tek bir nota bile yayımlamamıştı. Artık bütün müzik dünyası onun ne yapacağını bekliyordu.'
+      de: "„Er ist gekommen, ein junges Blut, an dessen Wiege Grazien und Helden Wache hielten“, schrieb Schumann. Brahms hatte noch keine einzige Note veröffentlicht. Nun wartete die Musikwelt darauf, was er vorlegen würde."
+    status: D
+  - kind: text
+    text:
+      en: Brahms was grateful, and anxious. In November he wrote to Schumann that such public praise would raise expectations so high he hardly knew how to meet them. He would wait more than twenty years before letting a symphony be heard.
+      tr: Brahms minnettardı ama tedirgindi de. Kasımda Schumann’a, böyle açık bir övgünün beklentileri o kadar yükselteceğini yazdı ki bunları nasıl karşılayacağını bilemiyordu. Bir senfonisini dinletmek için yirmi yıldan fazla bekleyecekti.
+      de: Brahms war dankbar und zugleich besorgt. Im November schrieb er Schumann, ein so öffentliches Lob werde die Erwartungen so hoch treiben, dass er kaum wisse, wie er ihnen gerecht werden solle. Mehr als zwanzig Jahre vergingen, bis er eine Sinfonie aufführen ließ.
+    status: D
+  - kind: listen
+    piece: brahms-symphony-3
+    text:
+      en: That October Brahms helped write a sonata for Joachim on his motto F–A–E, “free but lonely”. Thirty years later his Third Symphony opened with F–A♭–F, often read as “free but happy”.
+      tr: O ekimde Brahms, Joachim için onun “özgür ama yalnız” anlamına gelen F–A–E (Fa–La–Mi) parolası üzerine bir sonatın yazılmasına katıldı. Otuz yıl sonra 3. Senfonisi Fa–La bemol–Fa ile açıldı; bu notalar çoğu zaman “özgür ama mutlu” diye okunuyor.
+      de: In jenem Oktober schrieb Brahms an einer Sonate für Joachim über dessen Motto F–A–E mit, „frei aber einsam“. Dreißig Jahre später begann seine 3. Sinfonie mit F–As–F, oft gedeutet als „frei aber froh“.
+    status: P
+  - kind: sources
+    items:
+    - Robert Schumann, “Neue Bahnen”, *Neue Zeitschrift für Musik*, 28 October 1853
+    - Clara Schumann’s diary, in B. Litzmann, *Clara Schumann. Ein Künstlerleben*, vol. 2
+    - Florence May, *The Life of Johannes Brahms* (1905)
+- id: brahms-c
+  letter: C
+  free: false
+  year: 1854
+  title:
+    en: Robert’s breakdown and Clara
+    tr: Robert’in çöküşü ve Clara
+    de: Roberts Zusammenbruch und Clara
+  place:
+    en: Düsseldorf · March 1854
+    tr: Düsseldorf · Mart 1854
+    de: Düsseldorf · März 1854
+  hook_image: brahms-C
+  cards:
+  - kind: hook
+    text:
+      en: Robert Schumann has been taken to an asylum. Brahms, twenty, comes to stand by Clara.
+      tr: Robert Schumann bir akıl hastanesine yatırıldı. Yirmi yaşındaki Brahms, Clara’nın yanında olmak için geliyor.
+      de: Robert Schumann ist in eine Heilanstalt gebracht worden. Brahms, zwanzig, kommt, um Clara beizustehen.
+    status: D
+  - kind: text
+    text:
+      en: On 27 February, a carnival Monday, Schumann had left the house and thrown himself into the Rhine. Fishermen pulled him out. A few days later, at his own request, he was taken to a private asylum at Endenich, near Bonn.
+      tr: 27 Şubat’ta, bir karnaval pazartesisinde, Schumann evden çıkıp kendini Ren Nehri’ne atmıştı. Balıkçılar onu sudan çıkardı. Birkaç gün sonra, kendi isteğiyle, Bonn yakınlarındaki Endenich’te özel bir akıl hastanesine yatırıldı.
+      de: Am 27. Februar, einem Rosenmontag, hatte Schumann das Haus verlassen und sich in den Rhein gestürzt. Fischer zogen ihn heraus. Wenige Tage später kam er auf eigenen Wunsch in eine private Heilanstalt in Endenich bei Bonn.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Schumann-photo1850.jpg
+      credit: Völlner’s daguerreotype of Robert Schumann, March 1850
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Clara was thirty-four, with six children at home and another on the way. Brahms came from Hanover and stayed. Joachim and other friends came too. Brahms dealt with letters and business, and for a time lived in the same house.
+      tr: Clara otuz dört yaşındaydı; evde altı çocuğu vardı ve bir yenisini bekliyordu. Brahms Hannover’den gelip kaldı. Joachim ve başka dostlar da geldi. Brahms mektuplarla ve işlerle ilgilendi, bir süre aynı evde oturdu.
+      de: Clara war vierunddreißig, hatte sechs Kinder im Haus und erwartete ein weiteres. Brahms kam aus Hannover und blieb. Auch Joachim und andere Freunde kamen. Brahms erledigte Briefe und Geschäfte und wohnte eine Zeit lang im selben Haus.
+    status: D
+  - kind: text
+    text:
+      en: The doctors kept Clara away from her husband, fearing a visit would upset him. Brahms was allowed in. He visited Robert at Endenich and carried news between husband and wife. For more than two years he was the link between them.
+      tr: Doktorlar, ziyaretin onu sarsacağından korkarak Clara’yı kocasından uzak tuttu. Brahms’a ise izin verildi. Endenich’te Robert’i ziyaret etti, karı koca arasında haber taşıdı. İki yılı aşkın bir süre aralarındaki bağ o oldu.
+      de: Die Ärzte hielten Clara von ihrem Mann fern, weil sie fürchteten, ein Besuch werde ihn aufwühlen. Brahms dagegen durfte zu ihm. Er besuchte Robert in Endenich und überbrachte Nachrichten zwischen den Eheleuten. Mehr als zwei Jahre lang war er das Bindeglied.
+    status: D
+  - kind: text
+    text:
+      en: In June 1854 he dedicated to Clara a set of variations on a theme by Robert. His letters to her grew ardent. What they felt for each other is still debated. Years later the two agreed to destroy most of their letters from this time.
+      tr: Haziran 1854’te, Robert’in bir teması üzerine yazdığı varyasyonları Clara’ya ithaf etti. Ona yazdığı mektuplar giderek tutkulu bir hal aldı. Birbirlerine ne hissettikleri hâlâ tartışılıyor. Yıllar sonra ikisi, bu dönemden kalan mektuplarının çoğunu yok etmekte anlaştı.
+      de: Im Juni 1854 widmete er Clara Variationen über ein Thema von Robert. Seine Briefe an sie wurden leidenschaftlich. Was die beiden füreinander empfanden, ist bis heute umstritten. Jahre später kamen sie überein, die meisten Briefe aus dieser Zeit zu vernichten.
+    status: D
+  - kind: text
+    text:
+      en: Clara was let in only at the end. On 27 July 1856 she saw Robert again; he seemed to know her but could barely speak. Two days later he died, aged 46, while she and Brahms were at the station meeting Joachim.
+      tr: Clara ancak en sonda içeri alındı. 27 Temmuz 1856’da Robert’i yeniden gördü; onu tanır gibiydi ama güçlükle konuşabiliyordu. İki gün sonra, Clara ile Brahms istasyonda Joachim’i karşılarken, 46 yaşında öldü.
+      de: Clara wurde erst ganz am Ende vorgelassen. Am 27. Juli 1856 sah sie Robert wieder; er schien sie zu erkennen, konnte aber kaum sprechen. Zwei Tage später starb er, 46 Jahre alt, während sie und Brahms Joachim am Bahnhof abholten.
+    status: P
+  - kind: listen
+    piece: brahms-piano-concerto-1
+    text:
+      en: The music Brahms began in 1854, as a sonata for two pianos, became his First Piano Concerto. Under the slow movement’s opening he wrote the words of the Benedictus.
+      tr: Brahms’ın 1854’te iki piyano için bir sonat olarak başladığı müzik, 1. Piyano Konçertosu’na dönüştü. Ağır bölümün ilk notalarının altına Benedictus’un sözlerini yazdı.
+      de: Die Musik, die Brahms 1854 als Sonate für zwei Klaviere begann, wurde sein 1. Klavierkonzert. Unter den Beginn des langsamen Satzes schrieb er die Worte des Benedictus.
+    status: D
+  - kind: sources
+    items:
+    - Clara Schumann’s diaries, in B. Litzmann, *Clara Schumann. Ein Künstlerleben*, vol. 2
+    - Florence May, *The Life of Johannes Brahms* (1905)
+    - Schumann-Portal (Schumann-Netzwerk), “Robert Schumann in Düsseldorf”
+- id: brahms-d
+  letter: D
+  free: false
+  year: 1868
+  title:
+    en: A requiem for the living
+    tr: Yaşayanlar için bir rekviyem
+    de: Ein Requiem für die Lebenden
+  place:
+    en: Bremen Cathedral · Good Friday, 10 April 1868
+    tr: Bremen Katedrali · Kutsal Cuma, 10 Nisan 1868
+    de: Bremer Dom · Karfreitag, 10. April 1868
+  hook_image: brahms-D
+  cards:
+  - kind: hook
+    text:
+      en: Brahms, 34, conducts a requiem with no Latin and no prayers for the dead. It speaks to those who mourn.
+      tr: 34 yaşındaki Brahms, ne Latincesi ne de ölüler için duası olan bir requiem yönetiyor. Bu requiem yas tutanlara sesleniyor.
+      de: Brahms, 34, dirigiert ein Requiem ohne Latein und ohne Gebete für die Toten. Es wendet sich an die Trauernden.
+    status: D
+  - kind: text
+    text:
+      en: Three years earlier, in February 1865, word reached him in Vienna that his mother had suffered a stroke. He left for Hamburg at once. By the time he arrived, Christiane Brahms had died.
+      tr: Üç yıl önce, Şubat 1865’te, Viyana’daki Brahms’a annesinin felç geçirdiği haberi ulaştı. Hemen Hamburg’a doğru yola çıktı. Vardığında Christiane Brahms ölmüştü.
+      de: Drei Jahre zuvor, im Februar 1865, hatte ihn in Wien die Nachricht erreicht, seine Mutter habe einen Schlaganfall erlitten. Er reiste sofort nach Hamburg. Als er ankam, war Christiane Brahms schon tot.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:PPN663960983_Johannes_Brahms_(1865).jpg
+      credit: Engelbach’s 1865 photograph
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: The loss went deep. By August 1866 he had finished six movements of a large work for chorus and orchestra. Some of its music went back to 1854, the year of Schumann’s breakdown.
+      tr: Bu kayıp onu derinden sarstı. Ağustos 1866’ya gelindiğinde koro ve orkestra için büyük bir eserin altı bölümünü bitirmişti. Eserin bir kısmı, Schumann’ın çöktüğü 1854 yılına uzanıyordu.
+      de: Der Verlust traf ihn tief. Bis August 1866 hatte er sechs Sätze eines großen Werks für Chor und Orchester vollendet. Manches darin reichte bis 1854 zurück, ins Jahr von Schumanns Zusammenbruch.
+    status: D
+  - kind: text
+    text:
+      en: 'It was not the Latin Mass for the dead. Brahms chose his own words from Luther’s Bible. The first are for the living: “Blessed are they that mourn: for they shall be comforted.” He would gladly have called it, he said, a human Requiem.'
+      tr: 'Bu, Latince ölüler ayini değildi. Brahms sözleri Luther’in Almanca Kutsal Kitap çevirisinden kendisi seçti. İlk sözler yaşayanlar içindi: “Ne mutlu yas tutanlara, çünkü onlar teselli edilecek.” Esere seve seve “bir insan Requiem’i” diyebileceğini söylemişti.'
+      de: 'Eine lateinische Totenmesse war es nicht. Brahms wählte die Worte selbst aus Luthers Bibel. Die ersten gelten den Lebenden: „Selig sind, die da Leid tragen, denn sie sollen getröstet werden.“ Am liebsten, schrieb er, hätte er das „Deutsch“ im Titel durch den „Menschen“ ersetzt.'
+    status: D
+  - kind: text
+    text:
+      en: The road was not smooth. In Vienna in December 1867, the first three movements were performed, and a timpanist drowned the fugue. In Bremen, the cathedral’s music director asked for words about Christ’s redeeming death. Brahms declined.
+      tr: Yol pürüzsüz değildi. Aralık 1867’de Viyana’da ilk üç bölüm seslendirildi ve bir timpanist füg bölümünü gürültüsüyle bastırdı. Bremen’de katedralin müzik direktörü, İsa’nın kurtarıcı ölümünden söz eden sözler eklenmesini istedi. Brahms reddetti.
+      de: Der Weg war nicht glatt. Im Dezember 1867 erklangen in Wien die ersten drei Sätze, und ein Pauker übertönte die Fuge. In Bremen bat der Musikdirektor des Doms um Worte über den Erlösertod Christi. Brahms lehnte ab.
+    status: D
+  - kind: text
+    text:
+      en: The Good Friday performance was a triumph and the turning point of his career. Still, he was not finished. In May 1868 he added a new movement, a soprano singing above a softly answering choir. Brahms never said whom it was for.
+      tr: 'Kutsal Cuma konseri bir zaferdi ve kariyerinin dönüm noktası oldu. Yine de Brahms işini bitmiş saymadı. Mayıs 1868’de yeni bir bölüm ekledi: Bir soprano, yumuşakça karşılık veren koronun üzerinde şarkı söylüyor. Brahms bu bölümü kimin için yazdığını hiç söylemedi.'
+      de: 'Die Aufführung am Karfreitag war ein Triumph und die Wende seiner Laufbahn. Fertig war Brahms trotzdem nicht. Im Mai 1868 fügte er einen neuen Satz hinzu: Über einem leise antwortenden Chor singt eine Sopranstimme. Für wen der Satz bestimmt war, sagte Brahms nie.'
+    status: D
+  - kind: quote
+    text:
+      en: "“I will comfort you, as one whom his mother comforteth.”"
+      tr: "“Sizi teselli edeceğim, annesinin teselli ettiği biri gibi.”"
+      de: "„Ich will euch trösten, wie einen seine Mutter tröstet.“"
+    original: "„Ich will euch trösten, wie einen seine Mutter tröstet.“"
+    attribution:
+      en: Isaiah 66:13, in the fifth movement
+      tr: Yeşaya 66:13, beşinci bölümde
+      de: Jesaja 66,13, im fünften Satz
+    status: D
+  - kind: listen
+    piece: brahms-ein-deutsches-requiem
+    text:
+      en: The complete Requiem, in seven movements, was first heard in Leipzig on 18 February 1869.
+      tr: Yedi bölümlük Requiem ilk kez eksiksiz olarak 18 Şubat 1869’da Leipzig’de seslendirildi.
+      de: Das vollständige Requiem in sieben Sätzen erklang erstmals am 18. Februar 1869 in Leipzig.
+    status: D
+  - kind: sources
+    items:
+    - Brahms, *Ein deutsches Requiem*, Op. 45 (texts from Luther’s Bible)
+    - Brahms to Carl Reinthaler, 1867
+    - Max Kalbeck, *Johannes Brahms*, vol. 2 (1908)
+- id: brahms-e
+  letter: E
+  free: false
+  year: 1876
+  title:
+    en: The First Symphony at last
+    tr: Sonunda Birinci Senfoni
+    de: Endlich die Erste Sinfonie
+  place:
+    en: Karlsruhe · 4 November 1876
+    tr: Karlsruhe · 4 Kasım 1876
+    de: Karlsruhe · 4. November 1876
+  hook_image: brahms-E
+  cards:
+  - kind: hook
+    text:
+      en: Brahms is 43. Tonight, at last, an orchestra plays his First Symphony in public.
+      tr: Brahms 43 yaşında. Bu akşam, sonunda, bir orkestra 1. Senfonisi’ni ilk kez dinleyici önünde çalıyor.
+      de: Brahms ist 43. Heute Abend spielt endlich ein Orchester seine 1. Sinfonie zum ersten Mal öffentlich.
+    status: D
+  - kind: text
+    text:
+      en: He sketched symphonic music as early as 1854, and by 1862 had a first movement in C minor, which he showed to Clara Schumann. Then he set it aside and returned to it again and again. The symphony, he later said, took 21 years.
+      tr: Senfonik müzik için ilk taslakları 1854’e uzanıyordu; 1862’de Do minör bir ilk bölümü vardı ve onu Clara Schumann’a göstermişti. Sonra bir kenara koydu, dönüp dönüp yeniden ele aldı. Sonradan senfoninin 21 yıl sürdüğünü söyleyecekti.
+      de: Erste sinfonische Skizzen gab es schon 1854, und 1862 lag ein erster Satz in c-Moll vor, den er Clara Schumann zeigte. Dann legte er ihn beiseite und kam immer wieder darauf zurück. Die Sinfonie, sagte er später, habe ihn 21 Jahre gekostet.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Johannes_Brahms_(1833%E2%80%931897)_ca_1865.jpg
+      credit: Photograph of Brahms, c. 1865
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'Why so long? His biographer Max Kalbeck reported a remark to the conductor Hermann Levi: “You have no idea how it feels for the likes of us, always hearing such a giant marching behind.” The giant was Beethoven.'
+      tr: 'Neden bu kadar uzun sürdü? Biyografi yazarı Max Kalbeck, Brahms’ın şef Hermann Levi’ye şöyle dediğini aktarır: “Bizim gibiler için, hep böyle bir devin arkamızdan yürüdüğünü duymak nasıl bir şey, hiç bilemezsin.” Dev, Beethoven’dı.'
+      de: 'Warum so lange? Sein Biograph Max Kalbeck überliefert eine Bemerkung gegenüber dem Dirigenten Hermann Levi: „Du hast keinen Begriff davon, wie unsereinem zu Mute ist, wenn er immer so einen Riesen hinter sich marschieren hört.“ Der Riese war Beethoven.'
+    status: P
+  - kind: text
+    text:
+      en: 'The line is famous, but it rests on Kalbeck alone, and he did not always stick to the facts. In 2021 the scholar Styra Avins argued that Brahms was waiting for something practical: full command of the orchestra, which he gained only in the 1870s.'
+      tr: 'Söz ünlü, ama yalnızca Kalbeck’e dayanıyor ve Kalbeck her zaman olgulara sadık kalmadı. 2021’de araştırmacı Styra Avins, Brahms’ın daha somut bir şey beklediğini savundu: Orkestraya tam hâkimiyet. Bunu ancak 1870’lerde kazandı.'
+      de: 'Der Satz ist berühmt, beruht aber allein auf Kalbeck, und der nahm es mit den Fakten nicht immer genau. 2021 vertrat die Musikwissenschaftlerin Styra Avins die Ansicht, Brahms habe auf etwas Praktisches gewartet: die volle Beherrschung des Orchesters, die er erst in den 1870er-Jahren erlangte.'
+    status: D
+  - kind: text
+    text:
+      en: 'One tune of the finale arrived by post. In September 1868 he sent Clara Schumann an alphorn melody with the words: “Thus blew the shepherd’s horn today!” Eight years later it rang out on the horn in the symphony’s last movement.'
+      tr: 'Finalin ezgilerinden biri postayla geldi. Eylül 1868’de Clara Schumann’a bir alphorn ezgisi gönderdi, yanına da şunu yazdı: “Bugün çoban borusu işte böyle çaldı!” Sekiz yıl sonra bu ezgi, senfoninin son bölümünde kornoda yankılandı.'
+      de: Eine Melodie des Finales kam mit der Post. Im September 1868 schickte er Clara Schumann eine Alphornweise und schrieb dazu, so habe heute das Alphorn geblasen. Acht Jahre später erklang sie im letzten Satz der Sinfonie im Horn.
+    status: D
+  - kind: text
+    text:
+      en: 'The premiere went to Karlsruhe and the court orchestra of his friend Otto Dessoff. Hans von Bülow soon called the work “Beethoven’s Tenth”. Told that the finale’s big tune sounds like the “Ode to Joy”, Brahms reportedly snapped: “Any ass can see that.”'
+      tr: 'İlk seslendirme Karlsruhe’de, dostu Otto Dessoff’un yönettiği saray orkestrasıyla yapıldı. Hans von Bülow çok geçmeden esere “Beethoven’ın Onuncusu” dedi. Finalin büyük ezgisinin “Neşeye Övgü”yü andırdığı söylenince Brahms’ın şöyle terslediği anlatılır: “Bunu her eşek görür.”'
+      de: Die Uraufführung fand in Karlsruhe statt, mit der Hofkapelle seines Freundes Otto Dessoff. Hans von Bülow nannte das Werk bald „Beethovens Zehnte“. Als man ihn auf die Nähe der großen Finalmelodie zur „Ode an die Freude“ hinwies, soll Brahms geknurrt haben, das sehe ja jeder Esel.
+    status: P
+  - kind: listen
+    piece: brahms-symphony-1
+    text:
+      en: Listen for Clara’s alphorn tune near the start of the finale, and for the melody any ass could see.
+      tr: Finalin başlarında Clara’ya gönderilen alphorn ezgisini ve “her eşeğin gördüğü” melodiyi dinleyin.
+      de: Achten Sie im Finale auf Claras Alphornweise und auf die Melodie, die jeder Esel erkennt.
+    status: D
+  - kind: sources
+    items:
+    - Max Kalbeck, *Johannes Brahms*, vol. 3 (1910)
+    - Styra Avins, “Brahms, Beethoven, and a Reassessment of the Famous Footsteps”, *Nineteenth-Century Music Review* (2021)
+    - Brahms to Clara Schumann, September 1868
+- id: brahms-f
+  letter: F
+  free: false
+  year: 1887
+  title:
+    en: Joachim, the letter and the peace offering
+    tr: Joachim, mektup ve barış jesti
+    de: Joachim, der Brief und das Versöhnungsangebot
+  place:
+    en: Baden-Baden · September 1887
+    tr: Baden-Baden · Eylül 1887
+    de: Baden-Baden · September 1887
+  hook_image: brahms-F
+  cards:
+  - kind: hook
+    text:
+      en: Brahms and Joseph Joachim rehearse a new concerto together. For years they have barely spoken.
+      tr: Brahms ve Joseph Joachim yeni bir konçertonun provasını birlikte yapıyor. Yıllardır neredeyse hiç konuşmamışlardı.
+      de: Brahms und Joseph Joachim proben gemeinsam ein neues Konzert. Seit Jahren haben sie kaum ein Wort gewechselt.
+    status: D
+  - kind: text
+    text:
+      en: They had been friends since 1853, when Brahms was an unknown twenty-year-old. Joachim, one of the great violinists of the age, championed his music, helped him with the orchestra, and in 1879 gave the first performance of his Violin Concerto.
+      tr: 1853’ten, Brahms’ın yirmi yaşında, tanınmayan bir genç olduğu günlerden beri dosttular. Çağın büyük kemancılarından Joachim onun müziğini savundu, orkestra yazımında ona yardım etti ve 1879’da Keman Konçertosu’nun ilk seslendirmesini yaptı.
+      de: Befreundet waren sie seit 1853, als Brahms ein unbekannter Zwanzigjähriger war. Joachim, einer der großen Geiger der Zeit, setzte sich für seine Musik ein, half ihm beim Orchestersatz und spielte 1879 die Uraufführung seines Violinkonzerts.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Herr_Joachim_(IA_mma_herr_joachim_268710).jpg
+      credit: Julia Margaret Cameron, Herr Joachim, 1868 (Joachim aged 37), Metropolitan Museum of Art
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: In 1863 Joachim married the singer Amalie Schneeweiss. Over the years he grew jealous, and by 1880 he was sure she was having an affair with Fritz Simrock, who was Brahms’s own publisher. Brahms did not believe it.
+      tr: Joachim 1863’te şarkıcı Amalie Schneeweiss’la evlendi. Yıllar içinde kıskançlığı arttı; 1880’e gelindiğinde karısının, Brahms’ın da yayıncısı olan Fritz Simrock’la ilişkisi olduğundan emindi. Brahms buna inanmadı.
+      de: 1863 heiratete Joachim die Sängerin Amalie Schneeweiss. Mit den Jahren wurde er eifersüchtig, und 1880 war er überzeugt, sie habe ein Verhältnis mit Fritz Simrock, ausgerechnet Brahms’ Verleger. Brahms glaubte das nicht.
+    status: D
+  - kind: text
+    text:
+      en: That year Brahms wrote Amalie a warm letter. He had never thought her husband was right, he said; Joachim’s jealous imagination was doing her wrong. When Joachim sued for divorce in 1883, Amalie gave the letter to the court.
+      tr: Brahms o yıl Amalie’ye sıcak bir mektup yazdı. Kocasının haklı olduğunu hiç düşünmediğini, Joachim’in kıskanç hayal gücünün ona haksızlık ettiğini söylüyordu. Joachim 1883’te boşanma davası açınca Amalie mektubu mahkemeye sundu.
+      de: Im selben Jahr schrieb Brahms Amalie einen herzlichen Brief. Er habe ihrem Mann nie recht gegeben, schrieb er; Joachims eifersüchtige Phantasie tue ihr Unrecht. Als Joachim 1883 die Scheidung einreichte, legte Amalie den Brief dem Gericht vor.
+    status: P
+  - kind: text
+    text:
+      en: Joachim felt betrayed by his old friend. The marriage was dissolved in 1884, and the friendship broke with it. Joachim kept playing Brahms’s music, but for years the two men kept their distance.
+      tr: Joachim eski dostu tarafından ihanete uğramış hissetti. Evlilik 1884’te sona erdi, dostluk da onunla birlikte koptu. Joachim, Brahms’ın müziğini çalmayı sürdürdü ama iki adam yıllarca birbirinden uzak durdu.
+      de: Joachim fühlte sich von seinem alten Freund verraten. 1884 wurde die Ehe geschieden, und mit ihr zerbrach die Freundschaft. Joachim spielte weiter Brahms’ Musik, doch jahrelang gingen die beiden Männer auf Abstand.
+    status: D
+  - kind: text
+    text:
+      en: 'In summer 1887, at Lake Thun, Brahms wrote a concerto for violin and cello: for Joachim, and for the cellist of Joachim’s quartet, Robert Hausmann. Many have heard it as a peace offering. Its themes even play with Joachim’s old motto, F–A–E.'
+      tr: '1887 yazında Thun Gölü kıyısında Brahms keman ve viyolonsel için bir konçerto yazdı: Joachim ve Joachim Dörtlüsü’nün viyolonselcisi Robert Hausmann için. Pek çok kişi onu bir barış teklifi olarak duydu. Temaları Joachim’in eski parolası F–A–E ile bile oynuyor.'
+      de: 'Im Sommer 1887 schrieb Brahms am Thunersee ein Konzert für Violine und Violoncello: für Joachim und für den Cellisten von Joachims Quartett, Robert Hausmann. Viele haben es als Friedensangebot gehört. Seine Themen spielen sogar mit Joachims altem Motto F–A–E.'
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Robert_Hausmann.jpg
+      credit: Robert Hausmann
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'Clara Schumann heard them rehearse it in Baden-Baden that September. In her diary she called the concerto a work of reconciliation: Joachim and Brahms had spoken to each other again for the first time in years.'
+      tr: 'Clara Schumann o eylül Baden-Baden’de provalarını dinledi. Günlüğünde konçerto için bir barışma eseri dedi: Joachim ile Brahms yıllar sonra ilk kez yeniden konuşmuşlardı.'
+      de: 'Clara Schumann hörte im September in Baden-Baden eine Probe. In ihrem Tagebuch nannte sie das Konzert ein Werk der Versöhnung: Joachim und Brahms hätten zum ersten Mal seit Jahren wieder miteinander gesprochen.'
+    status: D
+  - kind: listen
+    piece: brahms-double-concerto
+    text:
+      en: 'The premiere was in Cologne on 18 October 1887. In 1888 Brahms inscribed Joachim’s copy of the score: “To him for whom it was written.”'
+      tr: 'İlk seslendirme 18 Ekim 1887’de Köln’de yapıldı. Brahms 1888’de Joachim’in partisyonuna şunu yazdı: “Kimin için yazıldıysa ona.”'
+      de: Die Uraufführung war am 18. Oktober 1887 in Köln. 1888 schrieb Brahms in Joachims Exemplar der Partitur eine Widmung an den, für den das Werk geschrieben war.
+    status: D
+  - kind: sources
+    items:
+    - Brahms to Amalie Joachim, 1880
+    - Clara Schumann’s diary, September 1887, in B. Litzmann, *Clara Schumann. Ein Künstlerleben*, vol. 3
+    - Andreas Moser, *Joseph Joachim* (1898)
+- id: brahms-g
+  letter: G
+  free: false
+  year: 1890
+  title:
+    en: The farewell that did not last
+    tr: Uzun sürmeyen veda
+    de: Der Abschied, der nicht von Dauer war
+  place:
+    en: Bad Ischl · autumn 1890
+    tr: Bad Ischl · 1890 sonbaharı
+    de: Bad Ischl · Herbst 1890
+  hook_image: brahms-G
+  cards:
+  - kind: hook
+    text:
+      en: Brahms, 57, decides he has written enough. Leaving town, he throws torn music paper into the river.
+      tr: 57 yaşındaki Brahms yeterince yazdığına karar veriyor. Kasabadan ayrılırken yırtılmış nota kâğıtlarını nehre atıyor.
+      de: Brahms, 57, beschließt, genug geschrieben zu haben. Beim Abschied wirft er zerrissenes Notenpapier in den Fluss.
+    status: P
+  - kind: text
+    text:
+      en: That year he finished a string quintet and meant it to be his last work. He told a friend he had done enough and could now enjoy a carefree old age. To his publisher he wrote of the torn paper thrown into the Traun.
+      tr: O yıl bir yaylı çalgılar beşlisini bitirdi ve onu son eseri olarak düşündü. Bir dostuna yeterince iş çıkardığını, artık kaygısız bir yaşlılığın tadını çıkarabileceğini söyledi. Yayıncısına da Traun Nehri’ne attığı yırtık kâğıtları yazdı.
+      de: In diesem Jahr vollendete er ein Streichquintett und wollte es als sein letztes Werk verstanden wissen. Einem Freund sagte er, er habe genug geleistet und dürfe nun ein sorgenfreies Alter genießen. Seinem Verleger schrieb er von dem zerrissenen Papier in der Traun.
+    status: P
+  - kind: text
+    text:
+      en: He had always destroyed what did not satisfy him. He claimed to have written some twenty string quartets before he let one be published. To his biographer Max Kalbeck he said he had burned a great deal of his own stuff.
+      tr: Kendini tatmin etmeyeni her zaman yok etmişti. Bir yaylı çalgılar dörtlüsünü yayımlatmadan önce yirmi kadar dörtlü yazdığını söylerdi. Biyografi yazarı Max Kalbeck’e de kendi yazdıklarından pek çoğunu yaktığını anlatmıştı.
+      de: Was ihm nicht genügte, hatte er immer vernichtet. Er behauptete, rund zwanzig Streichquartette geschrieben zu haben, bevor er eines drucken ließ. Seinem Biographen Max Kalbeck erzählte er, er habe sehr viel Eigenes verbrannt.
+    status: P
+  - kind: text
+    text:
+      en: The retirement lasted only months. In March 1891, at Meiningen, he heard Richard Mühlfeld, clarinettist of the court orchestra. That summer at Ischl he wrote him a trio and a quintet, and later two sonatas. Mühlfeld played the quintet with the Joachim Quartet.
+      tr: Emeklilik yalnızca birkaç ay sürdü. Mart 1891’de Meiningen’de saray orkestrasının klarnetçisi Richard Mühlfeld’i dinledi. O yaz Ischl’de onun için bir üçlü ve bir beşli, daha sonra da iki sonat yazdı. Mühlfeld beşliyi Joachim Dörtlüsü’yle çaldı.
+      de: Der Ruhestand dauerte nur Monate. Im März 1891 hörte er in Meiningen Richard Mühlfeld, den Klarinettisten der Hofkapelle. Im Sommer schrieb er ihm in Ischl ein Trio und ein Quintett, später zwei Sonaten. Mühlfeld spielte das Quintett mit dem Joachim-Quartett.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Richard_Mühlfeld.jpg
+      credit: Richard Mühlfeld, photograph, before 1907
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: In May 1896 Clara Schumann died in Frankfurt, aged 76. The news reached Brahms late, and a delayed train made the long journey worse. He reached Bonn in time to see her buried beside Robert, forty years after his death.
+      tr: Mayıs 1896’da Clara Schumann 76 yaşında Frankfurt’ta öldü. Haber Brahms’a geç ulaştı; uzun yolculuk, geciken bir tren yüzünden daha da zorlaştı. Bonn’a tam zamanında yetişti ve Clara’nın, Robert’in yanına gömülüşünü gördü. Robert’in ölümünün üzerinden kırk yıl geçmişti.
+      de: Im Mai 1896 starb Clara Schumann in Frankfurt, 76 Jahre alt. Die Nachricht erreichte Brahms spät, und ein verspäteter Zug machte die lange Reise noch schwerer. Er kam rechtzeitig nach Bonn, um zu sehen, wie sie neben Robert beigesetzt wurde, vierzig Jahre nach dessen Tod.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Clara_Schumann_-_Hanfstaengl_-_btv1b8424846m.jpg
+      credit: Franz Hanfstaengl, Clara Schumann, lithograph, 1860, Bibliothèque nationale de France
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: He was already ill. On 7 March 1897 he heard the Vienna Philharmonic under Hans Richter play his Fourth Symphony. After each movement the hall applauded him in his box. It was his last concert. He died on 3 April, aged 63.
+      tr: Kendisi de çoktan hastalanmıştı. 7 Mart 1897’de Viyana Filarmoni’nin Hans Richter yönetiminde 4. Senfonisi’ni çalışını dinledi. Her bölümün ardından salon, locasındaki Brahms’ı alkışladı. Bu, son konseri oldu. 3 Nisan’da, 63 yaşında öldü.
+      de: Er war schon krank. Am 7. März 1897 hörte er die Wiener Philharmoniker unter Hans Richter seine 4. Sinfonie spielen. Nach jedem Satz applaudierte ihm der Saal in seiner Loge. Es war sein letztes Konzert. Er starb am 3. April, 63 Jahre alt.
+    status: D
+  - kind: listen
+    piece: brahms-clarinet-quintet
+    text:
+      en: Hear the music that ended his retirement.
+      tr: Emekliliğine son veren müziği dinleyin.
+      de: Hören Sie die Musik, die seinen Ruhestand beendete.
+    status: D
+  - kind: sources
+    items:
+    - Brahms to Fritz Simrock, October 1890
+    - Max Kalbeck, *Johannes Brahms*, vol. 4 (1914)
+    - Florence May, *The Life of Johannes Brahms*, vol. 2 (1905)

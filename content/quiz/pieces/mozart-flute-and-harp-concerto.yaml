@@ -1,0 +1,99 @@
+piece: mozart-flute-and-harp-concerto
+questions:
+  - id: mozart-flute-and-harp-concerto-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Mozart’s Concerto for Flute and Harp was commissioned by an aristocrat who played the flute, for himself and his harpist daughter. Who?"
+      tr: "Mozart’ın Flüt ve Arp Konçertosu’nu flüt çalan bir aristokrat, kendisi ve arpçı kızı için ısmarladı. Kimdi?"
+      de: "Mozarts Konzert für Flöte und Harfe bestellte ein flötespielender Aristokrat für sich und seine harfespielende Tochter. Wer?"
+    options:
+      - { en: The Duc de Guînes, tr: Duc de Guînes, de: Der Duc de Guînes }
+      - { en: Archbishop Colloredo, tr: Başpiskopos Colloredo, de: Erzbischof Colloredo }
+      - { en: Emperor Joseph II, tr: İmparator II. Joseph, de: Kaiser Joseph II. }
+      - { en: Frederick the Great, tr: Büyük Friedrich, de: Friedrich der Große }
+    answer: 0
+    fact:
+      en: "His daughter Marie-Louise-Philippine was also taking composition lessons from Mozart, who found her a disappointing pupil."
+      tr: "Kızı Marie-Louise-Philippine, Mozart’tan kompozisyon dersi de alıyordu; Mozart onu hayal kırıklığı yaratan bir öğrenci buldu."
+      de: "Seine Tochter Marie-Louise-Philippine nahm bei Mozart auch Kompositionsunterricht und enttäuschte ihn als Schülerin."
+    links: [mozart-flute-and-harp-concerto]
+    source: "app: content/en/pieces/mozart-flute-and-harp-concerto.md (The big picture)"
+
+  - id: mozart-flute-and-harp-concerto-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Mozart wrote the Concerto for Flute and Harp in April 1778, during a seven-month stay in which city?"
+      tr: "Mozart Flüt ve Arp Konçertosu’nu Nisan 1778’de, yedi ay kaldığı hangi şehirde yazdı?"
+      de: "Mozart schrieb das Konzert für Flöte und Harfe im April 1778, während eines siebenmonatigen Aufenthalts in welcher Stadt?"
+    options:
+      - { en: Paris, tr: Paris, de: Paris }
+      - { en: London, tr: Londra, de: London }
+      - { en: Mannheim, tr: Mannheim, de: Mannheim }
+      - { en: Prague, tr: Prag, de: Prag }
+    answer: 0
+    fact:
+      en: "In shape it is close to the sinfonia concertante, a piece for several soloists that was then the fashion there."
+      tr: "Biçim olarak, o sıralar orada moda olan ve birkaç solist için yazılan sinfonia concertante’ye yakındır."
+      de: "In seiner Anlage steht es der Sinfonia concertante nahe, einem Werk für mehrere Soloinstrumente, das dort damals in Mode war."
+    links: [mozart-flute-and-harp-concerto]
+    source: "app: content/en/pieces/mozart-flute-and-harp-concerto.md (The big picture)"
+
+  - id: mozart-flute-and-harp-concerto-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? The duke paid Mozart well for the Concerto for Flute and Harp."
+      tr: "Efsane mi, gerçek mi? Dük, Flüt ve Arp Konçertosu için Mozart’a iyi bir ücret ödedi."
+      de: "Mythos oder Wahrheit? Der Herzog bezahlte Mozart das Konzert für Flöte und Harfe großzügig."
+    answer: myth
+    verdict:
+      en: "Myth. The duke never paid for the concerto."
+      tr: "Efsane. Dük konçertonun parasını hiç ödemedi."
+      de: "Mythos. Der Herzog bezahlte das Konzert nie."
+    fact:
+      en: "When half the fee for the daughter’s lessons was offered through the governess, Mozart refused it."
+      tr: "Kızın dersleri için ücretin yarısı mürebbiye aracılığıyla önerildiğinde Mozart bunu reddetti."
+      de: "Als ihm die Gouvernante die Hälfte des Honorars für den Unterricht der Tochter anbot, lehnte Mozart ab."
+    links: [mozart-flute-and-harp-concerto]
+    source: "app: content/en/pieces/mozart-flute-and-harp-concerto.md (The big picture)"
+
+  - id: mozart-flute-and-harp-concerto-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Mozart left no cadenzas for this concerto. Whose are most often played today?"
+      tr: "Mozart bu konçerto için kadans bırakmadı. Bugün en sık kiminkiler çalınıyor?"
+      de: "Mozart hinterließ für dieses Konzert keine Kadenzen. Wessen Kadenzen erklingen heute am häufigsten?"
+    options:
+      - { en: Carl Reinecke’s, tr: Carl Reinecke’ninkiler, de: Die von Carl Reinecke }
+      - { en: Beethoven’s, tr: Beethoven’ınkiler, de: Die von Beethoven }
+      - { en: Leopold Mozart’s, tr: Leopold Mozart’ınkiler, de: Die von Leopold Mozart }
+      - { en: Johann Nepomuk Hummel’s, tr: Johann Nepomuk Hummel’inkiler, de: Die von Johann Nepomuk Hummel }
+    answer: 0
+    fact:
+      en: "In the cadenzas flute and harp imitate each other, one starting a phrase and the other finishing it."
+      tr: "Kadanslarda flüt ve arp birbirini taklit eder; biri bir cümleyi başlatır, öteki bitirir."
+      de: "In den Kadenzen ahmen Flöte und Harfe einander nach: Die eine beginnt eine Phrase, die andere führt sie zu Ende."
+    links: [mozart-flute-and-harp-concerto]
+    source: "app: content/en/pieces/mozart-flute-and-harp-concerto.md (The big picture; I, Things to notice; Threads)"
+
+  - id: mozart-flute-and-harp-concerto-q5
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? The Paris salon painting paired with this concerto in DailyClassical shows the child Mozart at the keyboard."
+      tr: "Efsane mi, gerçek mi? DailyClassical’da bu konçertoya eşlik eden Paris salonu tablosunda klavyenin başında çocuk Mozart var."
+      de: "Mythos oder Wahrheit? Das Pariser Salonbild, das in DailyClassical zu diesem Konzert gehört, zeigt das Kind Mozart am Tasteninstrument."
+    answer: fact
+    verdict:
+      en: "Fact. Ollivier painted the salon over tea in 1766, twelve years before the concerto."
+      tr: "Gerçek. Ollivier çay eşliğindeki salonu 1766’da, konçertodan on iki yıl önce resmetti."
+      de: "Wahrheit. Ollivier malte den Salon beim Tee 1766, zwölf Jahre vor dem Konzert."
+    fact:
+      en: "This is Mozart’s only concerto with a harp; in his day the harp was not yet a regular member of the orchestra."
+      tr: "Bu, Mozart’ın arplı tek konçertosu; onun zamanında arp henüz orkestranın düzenli bir üyesi değildi."
+      de: "Es ist Mozarts einziges Konzert mit Harfe; zu seiner Zeit gehörte die Harfe noch nicht fest zum Orchester."
+    links: [mozart-flute-and-harp-concerto]
+    source: "app: content/en/pieces/mozart-flute-and-harp-concerto.md (painting, pairing_note; The big picture)"

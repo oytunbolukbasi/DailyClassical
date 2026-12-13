@@ -1,0 +1,96 @@
+piece: liszt-piano-concerto-1
+questions:
+  - id: liszt-piano-concerto-1-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "One percussion instrument has a solo in the third movement of Liszt’s Piano Concerto No. 1, and a critic mocked it. Which?"
+      tr: "Liszt’in 1. Piyano Konçertosu’nun üçüncü bölümünde bir vurmalı çalgının solosu var ve bir eleştirmen bununla alay etti. Hangisi?"
+      de: "Im dritten Satz von Liszts Klavierkonzert Nr. 1 hat ein Schlaginstrument ein Solo, und ein Kritiker spottete darüber. Welches?"
+    options:
+      - { en: "Triangle", tr: "Üçgen zil", de: "Die Triangel" }
+      - { en: "Cymbals", tr: "Ziller", de: "Die Becken" }
+      - { en: "Castanets", tr: "Kastanyet", de: "Die Kastagnetten" }
+      - { en: "Glockenspiel", tr: "Glokenşpil", de: "Das Glockenspiel" }
+    answer: 0
+    fact:
+      en: "The critic Eduard Hanslick called the work a “Triangle Concerto”."
+      tr: "Eleştirmen Eduard Hanslick esere alay ederek “Üçgen Konçertosu” dedi."
+      de: "Der Kritiker Eduard Hanslick verspottete das Werk als Konzert für Triangel."
+    links: [liszt-piano-concerto-1]
+    source: "app: content/en/pieces/liszt-piano-concerto-1.md"
+  - id: liszt-piano-concerto-1-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "At the premiere in Weimar in 1855, Liszt played the piano. Which composer conducted?"
+      tr: "1855’te Weimar’daki prömiyerde piyanoyu Liszt çaldı. Orkestrayı hangi besteci yönetti?"
+      de: "Bei der Uraufführung 1855 in Weimar spielte Liszt den Klavierpart. Welcher Komponist dirigierte?"
+    options:
+      - { en: "Hector Berlioz", tr: "Hector Berlioz", de: "Hector Berlioz" }
+      - { en: "Richard Wagner", tr: "Richard Wagner", de: "Richard Wagner" }
+      - { en: "Robert Schumann", tr: "Robert Schumann", de: "Robert Schumann" }
+      - { en: "Johannes Brahms", tr: "Johannes Brahms", de: "Johannes Brahms" }
+    answer: 0
+    fact:
+      en: "Liszt dedicated the concerto to the pianist and composer Henry Litolff."
+      tr: "Liszt konçertoyu piyanist ve besteci Henry Litolff’a ithaf etti."
+      de: "Liszt widmete das Konzert dem Pianisten und Komponisten Henry Litolff."
+    links: [liszt-piano-concerto-1]
+    source: "app: content/en/pieces/liszt-piano-concerto-1.md"
+  - id: liszt-piano-concerto-1-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the finale, Liszt transforms the slow movement’s dreamy song. What does it become?"
+      tr: "Finalde Liszt ağır bölümün rüya gibi ezgisini dönüştürür. Neye dönüşür?"
+      de: "Im Finale verwandelt Liszt den träumerischen Gesang des langsamen Satzes. Was wird daraus?"
+    options:
+      - { en: "A brisk march", tr: "Çevik bir marş", de: "Ein flotter Marsch" }
+      - { en: "A waltz", tr: "Bir vals", de: "Ein Walzer" }
+      - { en: "A lullaby", tr: "Bir ninni", de: "Ein Wiegenlied" }
+      - { en: "A church chorale", tr: "Bir kilise korali", de: "Ein Choral" }
+    answer: 0
+    fact:
+      en: "Themes return across all four movements, played without a break; Bartók called it “the first perfect realisation of cyclic sonata form”."
+      tr: "Temalar ara vermeden çalınan dört bölümün hepsinde geri döner; Bartók esere “döngüsel sonat formunun ilk kusursuz gerçekleşmesi” dedi."
+      de: "Die Themen kehren in allen vier pausenlos gespielten Sätzen wieder; Bartók nannte das Werk die erste vollkommene Verwirklichung der zyklischen Sonatenform."
+    links: [liszt-piano-concerto-1]
+    source: "app: content/en/pieces/liszt-piano-concerto-1.md"
+  - id: liszt-piano-concerto-1-q4
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Liszt dashed off his Piano Concerto No. 1 in a few weeks, just before its premiere in 1855."
+      tr: "Efsane mi, gerçek mi? Liszt 1. Piyano Konçertosu’nu 1855’teki prömiyerinden hemen önce birkaç haftada yazıverdi."
+      de: "Mythos oder Wahrheit? Liszt schrieb sein Klavierkonzert Nr. 1 kurz vor der Uraufführung 1855 in wenigen Wochen nieder."
+    answer: myth
+    verdict:
+      en: "Myth. He worked on it for more than twenty years; its main themes are in a sketchbook from around 1830."
+      tr: "Efsane. Üzerinde yirmi yıldan uzun çalıştı; ana temaları 1830 civarından kalma bir eskiz defterinde."
+      de: "Mythos. Er arbeitete über zwanzig Jahre daran; die Hauptthemen stehen in einem Skizzenbuch von etwa 1830."
+    fact:
+      en: "Liszt finished a version in 1849, kept revising it and published it only in 1856."
+      tr: "Liszt 1849’da bir versiyonunu bitirdi, düzeltmeyi sürdürdü ve ancak 1856’da yayımladı."
+      de: "Liszt vollendete 1849 eine Fassung, überarbeitete sie weiter und veröffentlichte das Konzert erst 1856."
+    links: [liszt-piano-concerto-1]
+    source: "app: content/en/pieces/liszt-piano-concerto-1.md; content/research/liszt-piano-concerto-1.md"
+  - id: liszt-piano-concerto-1-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "A story, told as a joke, says Liszt and Hans von Bülow fitted words to the concerto’s opening notes. Which words?"
+      tr: "Şaka olarak anlatılan bir hikâyeye göre Liszt ile Hans von Bülow konçertonun açılış notalarına söz uydurdu. Hangi sözler?"
+      de: "Einer scherzhaften Geschichte nach unterlegten Liszt und Hans von Bülow den Anfangstönen des Konzerts Worte. Welche?"
+    options:
+      - { en: "None of you understand this, ha-ha!", tr: "Bunu hiçbiriniz anlamazsınız, ha-ha!", de: "Das versteht ihr alle nicht, haha!" }
+      - { en: "Here comes the great Liszt!", tr: "İşte geliyor büyük Liszt!", de: "Hier kommt der große Liszt!" }
+      - { en: "Clap now, and clap loudly!", tr: "Şimdi alkışlayın, hem de yüksek sesle!", de: "Jetzt klatscht, und zwar laut!" }
+      - { en: "Wake up, wake up, the show begins!", tr: "Uyanın, uyanın, gösteri başlıyor!", de: "Wacht auf, die Vorstellung beginnt!" }
+    answer: 0
+    fact:
+      en: "The concerto ends without the piano: the orchestra plays the last two notes on its own."
+      tr: "Konçerto piyanosuz biter: son iki notayı orkestra tek başına çalar."
+      de: "Das Konzert endet ohne das Klavier: Die letzten beiden Töne spielt das Orchester allein."
+    links: [liszt-piano-concerto-1]
+    source: "app: content/en/pieces/liszt-piano-concerto-1.md; content/research/liszt-piano-concerto-1.md"

@@ -1,0 +1,101 @@
+piece: brahms-piano-concerto-1
+questions:
+  - id: brahms-piano-concerto-1-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Brahms’s First Piano Concerto took a long road. What did the music start out as in 1854?"
+      tr: "Brahms’ın 1. Piyano Konçertosu uzun bir yoldan geçti. Bu müzik 1854’te ne olarak başladı?"
+      de: "Brahms’ 1. Klavierkonzert hat einen langen Weg hinter sich. Als was begann die Musik 1854?"
+    options:
+      - { en: "A sonata for two pianos", tr: "İki piyano için bir sonat", de: "Sonate für zwei Klaviere" }
+      - { en: "A string quartet", tr: "Bir yaylı çalgılar dörtlüsü", de: "Ein Streichquartett" }
+      - { en: "An opera overture", tr: "Bir opera uvertürü", de: "Eine Opernouvertüre" }
+      - { en: "A violin sonata", tr: "Bir keman sonatı", de: "Eine Violinsonate" }
+    answer: 0
+    fact:
+      en: "It then grew into a symphony, and only in 1855–56 became a piano concerto; Brahms finished it in 1858."
+      tr: "Eser sonra bir senfoniye dönüştü, ancak 1855–56’da bir piyano konçertosu oldu; Brahms onu 1858’de bitirdi."
+      de: "Daraus wurde zunächst eine Sinfonie und erst 1855–1856 ein Klavierkonzert; Brahms vollendete es 1858."
+    links: [brahms-piano-concerto-1]
+    source: "app: content/en/pieces/brahms-piano-concerto-1.md (The big picture); content/research/brahms-piano-concerto-1.md"
+
+  - id: brahms-piano-concerto-1-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In Leipzig in January 1859, five days after the premiere, how did the audience greet the concerto?"
+      tr: "Ocak 1859’da, ilk seslendirmeden beş gün sonra Leipzig’de, dinleyiciler konçertoyu nasıl karşıladı?"
+      de: "Wie nahm das Publikum in Leipzig das Konzert im Januar 1859 auf, fünf Tage nach der Uraufführung?"
+    options:
+      - { en: "They hissed it", tr: "Islıkladılar", de: "Es zischte das Werk aus" }
+      - { en: "They demanded it again at once", tr: "Hemen yeniden çalınmasını istediler", de: "Es verlangte sofort eine Wiederholung" }
+      - { en: "They gave a standing ovation", tr: "Ayakta alkışladılar", de: "Es spendete stehend Beifall" }
+      - { en: "They left before the piano came in", tr: "Piyano girmeden salonu terk ettiler", de: "Es ging, bevor das Klavier einsetzte" }
+    answer: 0
+    fact:
+      en: "At the premiere in Hanover on 22 January 1859, with Brahms as soloist, the audience had already been cool."
+      tr: "22 Ocak 1859’da Hannover’deki ilk seslendirmede, solo partiyi Brahms çalarken, dinleyiciler zaten soğuk davranmıştı."
+      de: "Schon bei der Uraufführung am 22. Januar 1859 in Hannover, mit Brahms am Klavier, war das Publikum kühl geblieben."
+    links: [brahms-piano-concerto-1]
+    source: "app: content/en/pieces/brahms-piano-concerto-1.md (The big picture); content/research/brahms-piano-concerto-1.md"
+
+  - id: brahms-piano-concerto-1-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The first movement opens with a drum roll and a stormy orchestra. When does the piano finally come in?"
+      tr: "İlk bölüm bir timpani tremolosu ve fırtınalı bir orkestrayla açılır. Piyano sonunda ne zaman girer?"
+      de: "Der erste Satz beginnt mit einem Paukenwirbel und einem stürmischen Orchester. Wann setzt das Klavier endlich ein?"
+    options:
+      - { en: "After more than three minutes", tr: "Üç dakikadan uzun süre sonra", de: "Nach mehr als drei Minuten" }
+      - { en: "With the very first note", tr: "Daha ilk notada", de: "Gleich mit dem ersten Ton" }
+      - { en: "After about ten seconds", tr: "Yaklaşık on saniye sonra", de: "Nach etwa zehn Sekunden" }
+      - { en: "Only in the last minute", tr: "Ancak son dakikada", de: "Erst in der letzten Minute" }
+    answer: 0
+    fact:
+      en: "When it enters, the piano does not take up the storm theme; it begins softly with a new idea of its own."
+      tr: "Piyano girdiğinde fırtına temasını çalmaz; yumuşakça, kendine ait yeni bir fikirle başlar."
+      de: "Das Klavier greift beim Einsatz nicht das Sturmthema auf, sondern beginnt leise mit einem eigenen, neuen Gedanken."
+    links: [brahms-piano-concerto-1]
+    source: "app: content/en/pieces/brahms-piano-concerto-1.md (I. Maestoso); content/research/brahms-piano-concerto-1.md"
+
+  - id: brahms-piano-concerto-1-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Under the opening notes of the slow movement, Brahms wrote words from the Latin Mass into his manuscript. Which words?"
+      tr: "Brahms, el yazmasında yavaş bölümün açılış notalarının altına Latince ayinden sözler yazdı. Hangi sözler?"
+      de: "Unter die Anfangstöne des langsamen Satzes schrieb Brahms in seiner Handschrift Worte aus der lateinischen Messe. Welche?"
+    options:
+      - { en: "Benedictus qui venit", tr: "Benedictus qui venit", de: "Benedictus qui venit" }
+      - { en: "Requiem aeternam", tr: "Requiem aeternam", de: "Requiem aeternam" }
+      - { en: "Kyrie eleison", tr: "Kyrie eleison", de: "Kyrie eleison" }
+      - { en: "Gloria in excelsis Deo", tr: "Gloria in excelsis Deo", de: "Gloria in excelsis Deo" }
+    answer: 0
+    fact:
+      en: "Brahms often called Schumann “Mynheer Domini”, and he also described this movement as a portrait of Clara."
+      tr: "Brahms, Schumann’a sık sık “Mynheer Domini” derdi; bu bölümü ayrıca bir Clara portresi olarak da tanımladı."
+      de: "Brahms nannte Schumann oft „Mynheer Domini“ und beschrieb den Satz außerdem als Porträt Claras."
+    links: [brahms-piano-concerto-1]
+    source: "app: content/en/pieces/brahms-piano-concerto-1.md (II. Adagio); content/research/brahms-piano-concerto-1.md (Hansen, secondary)"
+
+  - id: brahms-piano-concerto-1-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Which violinist friend gave Brahms years of advice on the orchestra while he finished this concerto?"
+      tr: "Brahms bu konçertoyu bitirirken orkestra yazımı konusunda ona yıllarca öneride bulunan kemancı dostu kimdi?"
+      de: "Welcher befreundete Geiger beriet Brahms jahrelang beim Orchestersatz, bis das Konzert fertig war?"
+    options:
+      - { en: Joseph Joachim, tr: Joseph Joachim, de: Joseph Joachim }
+      - { en: Ferdinand David, tr: Ferdinand David, de: Ferdinand David }
+      - { en: Pablo de Sarasate, tr: Pablo de Sarasate, de: Pablo de Sarasate }
+      - { en: Henri Vieuxtemps, tr: Henri Vieuxtemps, de: Henri Vieuxtemps }
+    answer: 0
+    fact:
+      en: "The result is a concerto on a symphonic scale: the first movement alone lasts over 20 minutes and has no showy cadenza."
+      tr: "Ortaya senfoni ölçeğinde bir konçerto çıktı: Yalnızca ilk bölüm 20 dakikayı aşar ve gösterişli bir kadansı yoktur."
+      de: "Das Ergebnis ist ein Konzert sinfonischen Ausmaßes: Allein der erste Satz dauert über 20 Minuten und hat keine virtuose Kadenz."
+    links: [brahms-piano-concerto-1]
+    source: "app: content/en/pieces/brahms-piano-concerto-1.md (The big picture); content/research/brahms-piano-concerto-1.md"

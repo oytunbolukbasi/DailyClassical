@@ -1,0 +1,96 @@
+piece: schumann-piano-concerto
+questions:
+  - id: schumann-piano-concerto-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Schumann wrote his Piano Concerto for one particular soloist. Who?"
+      tr: "Schumann Piyano Konçertosu’nu belirli bir solist için yazdı. Kim?"
+      de: "Schumann schrieb sein Klavierkonzert für eine ganz bestimmte Solistin. Für wen?"
+    options:
+      - { en: Clara Schumann, tr: Clara Schumann, de: Clara Schumann }
+      - { en: Fanny Mendelssohn, tr: Fanny Mendelssohn, de: Fanny Hensel }
+      - { en: Marie Pleyel, tr: Marie Pleyel, de: Marie Pleyel }
+      - { en: Jenny Lind, tr: Jenny Lind, de: Jenny Lind }
+    answer: 0
+    fact:
+      en: "Clara gave the first performance of the complete concerto in Dresden on 4 December 1845."
+      tr: "Konçertonun tamamının ilk seslendirmesini 4 Aralık 1845’te Dresden’de Clara yaptı."
+      de: "Clara spielte die Uraufführung des vollständigen Konzerts am 4. Dezember 1845 in Dresden."
+    links: [schumann-piano-concerto]
+    source: "app: content/en/pieces/schumann-piano-concerto.md (hook, The big picture); content/research/schumann-piano-concerto.md"
+  - id: schumann-piano-concerto-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "After the piano’s opening cascade of chords, which instrument sings the gentle tune the whole concerto is built on?"
+      tr: "Piyanonun açılıştaki akor çağlayanından sonra, bütün konçertonun üzerine kurulduğu yumuşak ezgiyi hangi çalgı söylüyor?"
+      de: "Welches Instrument singt nach der Akkordkaskade des Klaviers die sanfte Melodie, auf der das ganze Konzert beruht?"
+    options:
+      - { en: Flute, tr: Flüt, de: Flöte }
+      - { en: Oboe, tr: Obua, de: Oboe }
+      - { en: Horn, tr: Korno, de: Horn }
+      - { en: Cello, tr: Viyolonsel, de: Cello }
+    answer: 1
+    fact:
+      en: "The finale’s main tune is the same melody turned upside down into joy."
+      tr: "Finalin ana ezgisi, aynı melodinin baş aşağı çevrilip neşeye dönüşmüş hâli."
+      de: "Die Hauptmelodie des Finales ist dieselbe Melodie, umgekehrt und in Freude verwandelt."
+    links: [schumann-piano-concerto]
+    source: "app: content/en/pieces/schumann-piano-concerto.md (I, III, Threads)"
+  - id: schumann-piano-concerto-q3
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Schumann liked to think of himself as two invented characters. Florestan was the wild, passionate one. Who was the dreamy one?"
+      tr: "Schumann kendini, uydurduğu iki karakter olarak düşünmeyi severdi. Florestan vahşi ve tutkulu olandı. Hayalperest olan kimdi?"
+      de: "Schumann sah sich gern als zwei erfundene Figuren. Florestan war die wilde, leidenschaftliche. Wer war die verträumte?"
+    options:
+      - { en: Eusebius, tr: Eusebius, de: Eusebius }
+      - { en: Tamino, tr: Tamino, de: Tamino }
+      - { en: Leporello, tr: Leporello, de: Leporello }
+      - { en: Papageno, tr: Papageno, de: Papageno }
+    answer: 0
+    fact:
+      en: "Both sides are in the concerto: the fierce opening chords, and the soft oboe tune that answers them."
+      tr: "İki taraf da konçertoda var: sert açılış akorları ve onlara cevap veren yumuşak obua ezgisi."
+      de: "Beide Seiten stecken im Konzert: die heftigen Anfangsakkorde und die sanfte Oboenmelodie, die ihnen antwortet."
+    links: [schumann-piano-concerto]
+    source: "app: content/en/pieces/schumann-piano-concerto.md (The big picture, Threads); content/research/schumann-piano-concerto.md"
+  - id: schumann-piano-concerto-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The first movement began life in 1841 as a single piece for piano and orchestra. What did Schumann call it?"
+      tr: "Birinci bölüm 1841’de piyano ve orkestra için tek bölümlük bir eser olarak doğdu. Schumann ona ne ad vermişti?"
+      de: "Der erste Satz entstand 1841 als einzelnes Stück für Klavier und Orchester. Wie nannte Schumann es?"
+    options:
+      - { en: Romanze, tr: Romanze, de: Romanze }
+      - { en: Ballade, tr: Ballade, de: Ballade }
+      - { en: Phantasie, tr: Phantasie, de: Phantasie }
+      - { en: Konzertstück, tr: Konzertstück, de: Konzertstück }
+    answer: 2
+    fact:
+      en: "Clara played it at the Leipzig Gewandhaus in August 1841, but no publisher wanted a one-movement piece."
+      tr: "Clara eseri Ağustos 1841’de Leipzig Gewandhaus’ta çaldı, ama hiçbir yayıncı tek bölümlük bir parça istemedi."
+      de: "Clara spielte es im August 1841 im Leipziger Gewandhaus, doch kein Verleger wollte ein einsätziges Stück."
+    links: [schumann-piano-concerto]
+    source: "app: content/en/pieces/schumann-piano-concerto.md (The big picture); content/research/schumann-piano-concerto.md"
+  - id: schumann-piano-concerto-q5
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? On New Year’s Day 1846, Clara played the concerto in Leipzig with Mendelssohn conducting."
+      tr: "Efsane mi, gerçek mi? 1846’nın yılbaşı gününde Clara konçertoyu Leipzig’de, Mendelssohn’un yönetiminde çaldı."
+      de: "Mythos oder Wahrheit? Am Neujahrstag 1846 spielte Clara das Konzert in Leipzig unter der Leitung von Mendelssohn."
+    answer: fact
+    verdict:
+      en: "Fact. It came a month after the Dresden premiere, with Mendelssohn on the podium."
+      tr: "Gerçek. Dresden’deki ilk seslendirmeden bir ay sonraydı ve orkestrayı Mendelssohn yönetti."
+      de: "Wahrheit. Das war einen Monat nach der Dresdner Uraufführung, und Mendelssohn dirigierte."
+    fact:
+      en: "In the finale, the orchestra stretches notes across the bar-lines, so the steady waltz beat seems to disappear."
+      tr: "Finalde orkestra notaları ölçü çizgilerinin ötesine uzatıyor; düzenli vals vuruşu sanki kayboluyor."
+      de: "Im Finale dehnt das Orchester Noten über die Taktstriche, sodass der gleichmäßige Walzerschlag zu verschwinden scheint."
+    links: [schumann-piano-concerto]
+    source: "app: content/en/pieces/schumann-piano-concerto.md (The big picture, III); content/research/schumann-piano-concerto.md"

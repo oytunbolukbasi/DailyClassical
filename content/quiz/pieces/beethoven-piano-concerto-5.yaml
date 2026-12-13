@@ -1,0 +1,101 @@
+piece: beethoven-piano-concerto-5
+questions:
+  - id: beethoven-piano-concerto-5-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Beethoven had been the soloist in his earlier piano concertos. Why did someone else give the first performance of the “Emperor”?"
+      tr: "Beethoven önceki piyano konçertolarında solisti kendisi çalmıştı. “İmparator”un ilk seslendirmesini neden başkası yaptı?"
+      de: "In seinen früheren Klavierkonzerten hatte Beethoven selbst den Solopart gespielt. Warum spielte bei der Uraufführung des 5. Klavierkonzerts ein anderer?"
+    options:
+      - { en: "His hearing had become too poor", tr: "İşitmesi artık yetmiyordu", de: "Sein Gehör reichte nicht mehr aus" }
+      - { en: "He was on tour in London", tr: "Londra’da turnedeydi", de: "Er war auf Konzertreise in London" }
+      - { en: "The French had banned him", tr: "Fransızlar onu yasaklamıştı", de: "Die Franzosen verboten es ihm" }
+      - { en: "He wanted to conduct instead", tr: "Onun yerine şeflik yapmak istedi", de: "Er wollte lieber dirigieren" }
+    answer: 0
+    fact:
+      en: "Friedrich Schneider gave the premiere in Leipzig on 28 November 1811; Beethoven’s pupil Carl Czerny first played it in Vienna in February 1812."
+      tr: "İlk seslendirmeyi Friedrich Schneider 28 Kasım 1811’de Leipzig’de yaptı; Viyana’da ilk kez Beethoven’ın öğrencisi Carl Czerny Şubat 1812’de çaldı."
+      de: "Die Uraufführung spielte Friedrich Schneider am 28. November 1811 in Leipzig; in Wien spielte es Beethovens Schüler Carl Czerny erstmals im Februar 1812."
+    links: [beethoven-piano-concerto-5]
+    source: "app: content/en/pieces/beethoven-piano-concerto-5.md (The big picture); content/research/beethoven-piano-concerto-5.md (pilot question, content/drafts/quiz-seruven-pilot/quiz-2026-12-17.md)"
+
+  - id: beethoven-piano-concerto-5-q2
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Beethoven himself named his Fifth Piano Concerto the “Emperor”."
+      tr: "Efsane mi, gerçek mi? Beethoven 5. Piyano Konçertosu’na “İmparator” adını kendisi verdi."
+      de: "Mythos oder Wahrheit? Beethoven selbst gab seinem 5. Klavierkonzert den Beinamen „Emperor“."
+    answer: myth
+    verdict:
+      en: "Myth. The nickname is not his, and its origin is uncertain; it may come from his English publisher, Johann Baptist Cramer."
+      tr: "Efsane. Ad Beethoven’ın değil ve nereden geldiği belirsiz; İngiliz yayıncısı Johann Baptist Cramer’den gelmiş olabilir."
+      de: "Mythos. Der Beiname stammt nicht von ihm, seine Herkunft ist unsicher; vielleicht geht er auf seinen englischen Verleger Johann Baptist Cramer zurück."
+    fact:
+      en: "Writers such as Donald Tovey think Beethoven, no friend of Napoleon’s conquests, would have disliked it."
+      tr: "Donald Tovey gibi yazarlar, Napolyon’un fetihlerini hiç sevmeyen Beethoven’ın bu adı beğenmeyeceğini düşünüyor."
+      de: "Autoren wie Donald Tovey meinen, Beethoven, kein Freund von Napoleons Eroberungen, hätte ihn nicht gemocht."
+    links: [beethoven-piano-concerto-5]
+    source: "app: content/en/pieces/beethoven-piano-concerto-5.md (The big picture)"
+
+  - id: beethoven-piano-concerto-5-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Beethoven wrote the concerto in 1809, while Napoleon’s army shelled Vienna. Where, the story goes, did he shelter during the bombardment?"
+      tr: "Beethoven konçertoyu 1809’da, Napolyon’un ordusu Viyana’yı bombalarken yazdı. Anlatılana göre bombardıman sırasında nereye sığındı?"
+      de: "Beethoven schrieb das Konzert 1809, als Napoleons Armee Wien beschoss. Wo suchte er der Überlieferung nach während der Beschießung Schutz?"
+    options:
+      - { en: "In his brother’s cellar", tr: "Kardeşinin bodrumuna", de: "Im Keller seines Bruders" }
+      - { en: "In St Stephen’s Cathedral", tr: "Aziz Stefan Katedrali’ne", de: "Im Stephansdom" }
+      - { en: "At Archduke Rudolf’s palace", tr: "Arşidük Rudolf’un sarayına", de: "Im Palais Erzherzog Rudolfs" }
+      - { en: "In a village outside Vienna", tr: "Viyana dışında bir köye", de: "In einem Dorf vor Wien" }
+    answer: 0
+    fact:
+      en: "He held pillows over his ears; in July he wrote to his publisher of “nothing but drums, cannons, men, misery of all sorts”."
+      tr: "Kulaklarını yastıklarla kapatmıştı; temmuzda yayıncısına çevresinde “davullardan, toplardan, insanlardan, her türlü sefaletten başka bir şey” olmadığını yazdı."
+      de: "Er hielt sich Kissen über die Ohren; im Juli schrieb er seinem Verleger, um ihn herum gebe es nichts als Trommeln, Kanonen, Menschen und Elend aller Art."
+    links: [beethoven-piano-concerto-5]
+    source: "app: content/en/pieces/beethoven-piano-concerto-5.md (The big picture)"
+
+  - id: beethoven-piano-concerto-5-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "How does the hushed slow movement of the “Emperor” lead into the finale?"
+      tr: "“İmparator”un fısıltılı ağır bölümü finale nasıl bağlanıyor?"
+      de: "Wie geht der verhaltene langsame Satz des 5. Klavierkonzerts ins Finale über?"
+    options:
+      - { en: "Without a break", tr: "Ara vermeden", de: "Ohne Unterbrechung" }
+      - { en: "After a long silence", tr: "Uzun bir sessizlikten sonra", de: "Nach einer langen Stille" }
+      - { en: "Through a drum roll", tr: "Bir davul tremolosuyla", de: "Über einen Paukenwirbel" }
+      - { en: "Through a horn cadenza", tr: "Bir korno kadansıyla", de: "Über eine Hornkadenz" }
+    answer: 0
+    fact:
+      en: "The slow movement does not end: it turns into the finale, with the piano trying out the new theme first."
+      tr: "Ağır bölüm bitmiyor, finale dönüşüyor; yeni temayı önce piyano deniyor."
+      de: "Der langsame Satz endet nicht, er geht ins Finale über, und das Klavier probiert das neue Thema zuerst aus."
+    links: [beethoven-piano-concerto-5]
+    source: "app: content/en/pieces/beethoven-piano-concerto-5.md (Threads)"
+
+  - id: beethoven-piano-concerto-5-q5
+    format: painting
+    difficulty: hard
+    image: beethoven-piano-concerto-5
+    prompt:
+      en: "Napoleon in his study, painted in 1812, the year this Beethoven work was first heard in Vienna. Which piece does it go with in DailyClassical?"
+      tr: "Çalışma odasında Napolyon; tablo 1812’de, Beethoven’ın bu eserinin Viyana’da ilk kez duyulduğu yıl yapıldı. DailyClassical’da hangi esere eşlik ediyor?"
+      de: "Napoleon in seinem Arbeitszimmer, gemalt 1812, im Jahr, als dieses Werk Beethovens in Wien erstmals erklang. Zu welchem Werk gehört das Bild?"
+    options:
+      - { piece: beethoven-piano-concerto-5, en: "Piano Concerto No. 5", tr: "5. Piyano Konçertosu", de: "Klavierkonzert Nr. 5" }
+      - { piece: beethoven-symphony-3, en: "Symphony No. 3, “Eroica”", tr: "3. Senfoni, “Eroica”", de: "Sinfonie Nr. 3 „Eroica“" }
+      - { piece: beethoven-egmont-overture, en: "Egmont Overture", tr: "Egmont Uvertürü", de: "Ouvertüre zu Egmont" }
+      - { piece: beethoven-missa-solemnis, en: "Missa solemnis", tr: "Missa solemnis", de: "Missa solemnis" }
+    answer: 0
+    fact:
+      en: "Jacques-Louis David painted the emperor whose army had shelled Vienna in 1809, while Beethoven was writing the concerto."
+      tr: "Jacques-Louis David, ordusu 1809’da, Beethoven konçertoyu yazarken Viyana’yı bombalayan imparatoru resmetti."
+      de: "Jacques-Louis David malte den Kaiser, dessen Armee 1809 Wien beschoss, während Beethoven an dem Konzert schrieb."
+    links: [beethoven-piano-concerto-5]
+    source: "app: content/en/pieces/beethoven-piano-concerto-5.md (painting, pairing_note)"

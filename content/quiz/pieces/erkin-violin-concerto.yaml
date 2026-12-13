@@ -1,0 +1,100 @@
+piece: erkin-violin-concerto
+questions:
+  - id: erkin-violin-concerto-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Ulvi Cemal Erkin belonged to the first generation of composers of the Turkish Republic. What is his group called?"
+      tr: "Ulvi Cemal Erkin, Türkiye Cumhuriyeti’nin ilk kuşak bestecilerindendi. Ait olduğu gruba ne ad verilir?"
+      de: "Ulvi Cemal Erkin gehörte zur ersten Komponistengeneration der Republik Türkei. Wie heißt seine Gruppe?"
+    options:
+      - { en: The Mighty Handful, tr: Rus Beşleri, de: Das Mächtige Häuflein }
+      - { en: The Turkish Five, tr: Türk Beşleri, de: Die Türkische Fünf }
+      - { en: Les Six, tr: Altılar, de: Groupe des Six }
+      - { en: The Second Viennese School, tr: İkinci Viyana Okulu, de: Zweite Wiener Schule }
+    answer: 1
+    fact:
+      en: "All five trained in Europe and set out to join its forms with the melodies and rhythms of Turkish music."
+      tr: "Beşi de Avrupa’da yetişti ve Avrupa’nın biçimlerini Türk müziğinin ezgileri ve ritimleriyle buluşturmayı amaçladı."
+      de: "Alle fünf wurden in Europa ausgebildet und wollten Europas Formen mit den Melodien und Rhythmen der türkischen Musik verbinden."
+    links: [erkin-violin-concerto]
+    source: "app: content/en/pieces/erkin-violin-concerto.md (The big picture); content/research/erkin-violin-concerto.md §4"
+
+  - id: erkin-violin-concerto-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The finale of Erkin’s Violin Concerto is a horon, a fast, driving dance. Where does the horon come from?"
+      tr: "Erkin’in Keman Konçertosu’nun finali bir horon, yani hızlı, coşkulu bir dans. Horon hangi yöreye özgüdür?"
+      de: "Das Finale von Erkins Violinkonzert ist ein Horon, ein schneller, treibender Tanz. Woher stammt der Horon?"
+    options:
+      - { en: The Aegean coast, tr: Ege kıyıları, de: Von der Ägäisküste }
+      - { en: Thrace, tr: Trakya, de: Aus Thrakien }
+      - { en: The Black Sea coast, tr: Karadeniz kıyısı, de: Von der Schwarzmeerküste }
+      - { en: Eastern Anatolia, tr: Doğu Anadolu, de: Aus Ostanatolien }
+    answer: 2
+    fact:
+      en: "Before the end the beat stops and the violin plays a free passage in the spirit of a taksim, written out but meant to sound improvised."
+      tr: "Sona doğru ritim durur ve keman taksim havasında serbest bir pasaj çalar; notaya yazılmıştır ama doğaçlama gibi duyulmalıdır."
+      de: "Vor dem Schluss setzt der Puls aus, und die Violine spielt eine freie Passage im Geist eines Taksims: ausnotiert, aber wie improvisiert."
+    links: [erkin-violin-concerto]
+    source: "app: content/en/pieces/erkin-violin-concerto.md (The big picture; III. Summary, Things to notice); content/research/erkin-violin-concerto.md §4"
+
+  - id: erkin-violin-concerto-q3
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Erkin’s Violin Concerto had its first performance at a festival in Vienna in 1947."
+      tr: "Efsane mi, gerçek mi? Erkin’in Keman Konçertosu ilk kez 1947’de Viyana’da bir festivalde seslendirildi."
+      de: "Mythos oder Wahrheit? Erkins Violinkonzert wurde 1947 bei einem Festival in Wien uraufgeführt."
+    answer: myth
+    verdict:
+      en: "Myth. A Vienna premiere was planned but did not take place; the concerto was first heard in Ankara on 2 April 1948."
+      tr: "Efsane. Viyana’da bir ilk seslendirme düşünülmüştü ama gerçekleşmedi; konçerto ilk kez 2 Nisan 1948’de Ankara’da çalındı."
+      de: "Mythos. Eine Uraufführung in Wien war geplant, kam aber nicht zustande; zum ersten Mal erklang das Konzert am 2. April 1948 in Ankara."
+    fact:
+      en: "It was the opening night of Ankara’s new opera house; the soloist, Licco Amar, had once led Paul Hindemith’s string quartet in Germany."
+      tr: "O gece Ankara’daki yeni opera binasının açılış gecesiydi; solist Licco Amar, Almanya’da Paul Hindemith’in yaylı çalgılar dörtlüsünü yönetmişti."
+      de: "Es war der Eröffnungsabend des neuen Opernhauses in Ankara; der Solist Licco Amar hatte in Deutschland als Primarius Paul Hindemiths Streichquartett geleitet."
+    links: [erkin-violin-concerto]
+    source: "app: content/en/pieces/erkin-violin-concerto.md (The big picture); content/research/erkin-violin-concerto.md §4 (premiere date: 1948, not the booklet’s 1949)"
+
+  - id: erkin-violin-concerto-q4
+    format: four
+    difficulty: hard
+    prompt:
+      en: "The first theme of the first movement of Erkin’s Violin Concerto leans on a Turkish makam. Which one?"
+      tr: "Erkin’in Keman Konçertosu’nda birinci bölümün birinci teması bir Türk makamına yaslanır. Hangisine?"
+      de: "Das erste Thema im ersten Satz von Erkins Violinkonzert stützt sich auf einen türkischen Makam. Auf welchen?"
+    options:
+      - { en: Kürdi, tr: Kürdi, de: Kürdi }
+      - { en: Hicaz, tr: Hicaz, de: Hicaz }
+      - { en: Rast, tr: Rast, de: Rast }
+      - { en: Uşşak, tr: Uşşak, de: Uşşak }
+    answer: 0
+    fact:
+      en: "The second theme sounds closer still to Anatolian folk music, and the violin shares it with the woodwind."
+      tr: "İkinci tema Anadolu halk müziğine daha da yakın duyulur; keman onu tahta üflemelilerle paylaşır."
+      de: "Das zweite Thema klingt noch näher an anatolischer Volksmusik; die Violine teilt es mit den Holzbläsern."
+    links: [erkin-violin-concerto]
+    source: "app: content/en/pieces/erkin-violin-concerto.md (I. Main ideas); content/research/erkin-violin-concerto.md §4 (Munzur 2013)"
+
+  - id: erkin-violin-concerto-q5
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the slow movement of Erkin’s Violin Concerto, what do the basses do almost from the first bar to the last?"
+      tr: "Erkin’in Keman Konçertosu’nun ağır bölümünde kontrbaslar neredeyse ilk ölçüden sonuncusuna kadar ne yapıyor?"
+      de: "Was tun die Bässe im langsamen Satz von Erkins Violinkonzert fast vom ersten bis zum letzten Takt?"
+    options:
+      - { en: "They hold one long, low note", tr: "Tek bir uzun, pes ses tutuyorlar", de: "Sie halten einen langen, tiefen Ton" }
+      - { en: They play fast running scales, tr: Hızlı gamlar çalıyorlar, de: Sie spielen schnelle Läufe }
+      - { en: They rest until the final bars, tr: Son ölçülere kadar susuyorlar, de: Sie pausieren bis kurz vor Schluss }
+      - { en: "They pluck a slow, even tread", tr: "Parmakla ağır, düzenli adımlar atıyorlar", de: "Sie zupfen ein langsames Schreiten" }
+    answer: 3
+    fact:
+      en: "Metin Munzur of the Ankara State Conservatory hears something of the Baroque in the way the movement’s lines interweave."
+      tr: "Ankara Devlet Konservatuvarı’ndan Metin Munzur, bölümün birbirine örülen çizgilerinde Barok’tan bir şeyler duyar."
+      de: "Metin Munzur vom Staatlichen Konservatorium Ankara hört in den verwobenen Linien des Satzes etwas vom Barock."
+    links: [erkin-violin-concerto]
+    source: "app: content/en/pieces/erkin-violin-concerto.md (II. Summary, Main ideas, Things to notice); content/research/erkin-violin-concerto.md §4"

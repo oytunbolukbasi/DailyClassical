@@ -1,0 +1,141 @@
+# Generated from content/drafts/seruven/khachaturian.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: khachaturian
+moments:
+- id: khachaturian-a
+  letter: A
+  free: true
+  year: 1922
+  title:
+    en: The late beginner
+    tr: Geç başlayan
+    de: Der Spätberufene
+  place:
+    en: Moscow · 1922
+    tr: Moskova · 1922
+    de: Moskau · 1922
+  hook_image: khachaturian-A
+  cards:
+  - kind: hook
+    text:
+      en: A young man from Tiflis stands before the admissions board of a small music school. He knows almost no music theory. To show his ear, he sings a romance.
+      tr: Tiflisli genç bir adam, küçük bir müzik okulunun giriş kurulunun karşısında duruyor. Müzik teorisinden neredeyse hiçbir şey bilmiyor. Kulağını göstermek için bir romans söylüyor.
+      de: Ein junger Mann aus Tiflis steht vor der Aufnahmekommission einer kleinen Musikschule. Von Musiktheorie weiß er fast nichts. Um sein Gehör zu zeigen, singt er eine Romanze.
+    status: P
+  - kind: text
+    text:
+      en: Aram Khachaturian grew up in Tiflis, the son of an Armenian bookbinder. Armenian, Georgian and Azerbaijani songs were all around him, and he improvised folk tunes at the piano. But he never had proper music lessons.
+      tr: Aram Haçaturyan, Ermeni bir ciltçinin oğlu olarak Tiflis’te büyüdü. Ermeni, Gürcü ve Azerbaycan ezgileri her yanındaydı; piyanoda halk ezgileri üzerine doğaçlama yapıyordu. Ama hiç düzenli müzik dersi almadı.
+      de: Aram Chatschaturjan wuchs in Tiflis auf, als Sohn eines armenischen Buchbinders. Armenische, georgische und aserbaidschanische Lieder waren überall um ihn herum, und am Klavier improvisierte er über Volksweisen. Richtigen Musikunterricht hatte er aber nie.
+    status: D
+  - kind: text
+    text:
+      en: In 1921, at eighteen, he followed his elder brother Suren, a stage director, to Moscow and enrolled to study biology at the university. Then he heard a symphony orchestra for the first time. It shook him, he said later.
+      tr: 1921’de, on sekiz yaşında, sahne yönetmeni olan ağabeyi Suren’in peşinden Moskova’ya gitti ve üniversitede biyoloji okumak üzere kaydoldu. Sonra hayatında ilk kez bir senfoni orkestrası dinledi. Sonradan anlattığına göre bu onu derinden sarstı.
+      de: 1921 folgte er mit achtzehn seinem älteren Bruder Suren, einem Regisseur, nach Moskau und schrieb sich an der Universität für Biologie ein. Dann hörte er zum ersten Mal ein Sinfonieorchester. Es habe ihn zutiefst erschüttert, sagte er später.
+    status: P
+  - kind: text
+    text:
+      en: He tried the music school run by the Gnessin family. As he told it, the committee smiled at his heartfelt romance, but he passed the tests of ear, rhythm and memory. They took him into the cello class.
+      tr: Gnesin ailesinin yönettiği müzik okulunu denedi. Kendi anlattığına göre kurul, onun içli romansını gülümseyerek dinledi; ama o kulak, ritim ve bellek sınavlarını geçti. Onu viyolonsel sınıfına aldılar.
+      de: Er versuchte es an der Musikschule der Familie Gnessin. Wie er erzählte, lächelte die Kommission über seine gefühlvolle Romanze, doch die Prüfungen in Gehör, Rhythmus und Gedächtnis bestand er. Man nahm ihn in die Celloklasse auf.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Gnesiny.jpg
+      credit: Unknown photographer, Elena, Evgenia and Maria Gnessina, 1905
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: For a time he studied biology and the cello side by side. In 1925 Mikhail Gnessin took him into his new composition class. In 1929 he entered the Moscow Conservatory to study composition with Nikolai Myaskovsky.
+      tr: Bir süre biyolojiyle viyolonseli yan yana yürüttü. 1925’te Mihail Gnesin onu yeni açtığı kompozisyon sınıfına aldı. 1929’da Moskova Konservatuvarı’na girdi ve Nikolay Myaskovski ile kompozisyon çalıştı.
+      de: Eine Zeit lang studierte er Biologie und Cello nebeneinander. 1925 nahm ihn Michail Gnessin in seine neue Kompositionsklasse auf. 1929 trat er ins Moskauer Konservatorium ein, um bei Nikolai Mjaskowski Komposition zu studieren.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Aram_Khachaturian_and_Nikolai_Myaskovsky_1930s.png
+      credit: Unknown photographer, Khachaturian and Myaskovsky, 1930s
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: He finished in 1934, about to turn thirty-one, and stayed on for graduate work. His First Symphony was his graduation piece. His Piano Concerto, written two years later, made his name. The boy without lessons had become a composer.
+      tr: 1934’te, otuz bir yaşına basmak üzereyken mezun oldu ve yüksek lisans için okulda kaldı. Birinci Senfonisi mezuniyet eseriydi. İki yıl sonra yazdığı Piyano Konçertosu onu tanınmış bir besteci yaptı. Hiç ders almamış çocuk, besteci olmuştu.
+      de: 1934, kurz vor seinem einunddreißigsten Geburtstag, schloss er ab und blieb für ein Aufbaustudium. Seine Erste Sinfonie war seine Abschlussarbeit. Sein Klavierkonzert, zwei Jahre später geschrieben, machte ihn bekannt. Aus dem Jungen ohne Unterricht war ein Komponist geworden.
+    status: D
+  - kind: listen
+    piece: khachaturian-masquerade-suite
+    text:
+      en: In 1941, stuck on a waltz for Lermontov’s play *Masquerade*, he turned again to Myaskovsky, who lent him albums of waltzes and songs from Lermontov’s time.
+      tr: 1941’de Lermontov’un *Maskeli Balo* oyunu için yazdığı bir valste tıkandığında yine Myaskovski’ye başvurdu; hocası ona Lermontov’un döneminden vals ve şarkı albümleri verdi.
+      de: 1941 kam er mit einem Walzer für Lermontows Drama *Maskerade* nicht weiter und wandte sich wieder an Mjaskowski, der ihm Alben mit Walzern und Liedern aus Lermontows Zeit lieh.
+    status: D
+  - kind: sources
+    items:
+    - Grigory Shneerson, *Aram Khachaturyan* (1959)
+    - Kiril Tomoff, *Creative Union* (2006)
+    - Norman Gilliland, “Khachaturian”, Wisconsin Public Radio
+    - Wikipedia, *Aram Khachaturian*
+- id: khachaturian-b
+  letter: B
+  free: false
+  year: 1942
+  title:
+    en: A dance in eleven hours
+    tr: On bir saatte bir dans
+    de: Ein Tanz in elf Stunden
+  place:
+    en: Molotov, in the Urals · late 1942
+    tr: Molotov, Urallar · 1942 sonu
+    de: Molotow im Ural · Ende 1942
+  hook_image: khachaturian-B
+  cards:
+  - kind: hook
+    text:
+      en: Far from the front, Leningrad’s Kirov Ballet is rehearsing a new ballet. The theatre asks its composer for one more dance.
+      tr: Cepheden uzakta, Leningrad’ın Kirov Balesi yeni bir bale çalışıyor. Tiyatro, bestecisinden bir dans daha istiyor.
+      de: Fern der Front probt das Leningrader Kirow-Ballett ein neues Ballett. Das Theater bittet den Komponisten um einen weiteren Tanz.
+    status: D
+  - kind: text
+    text:
+      en: 'Aram Khachaturian, now thirty-nine, had already written a ballet on Armenian life, *Happiness*, staged in Yerevan in 1939. In autumn 1941 he began reworking it for the Kirov, with a new libretto and a new name: *Gayane*.'
+      tr: 'Artık otuz dokuz yaşında olan Aram Haçaturyan, Ermeni yaşamını anlatan bir bale yazmıştı: 1939’da Erivan’da sahnelenen *Mutluluk*. 1941 sonbaharında onu Kirov için yeni bir librettoyla ve yeni bir adla yeniden yazmaya başladı: *Gayane*.'
+      de: 'Aram Chatschaturjan, inzwischen neununddreißig, hatte schon ein Ballett über armenisches Leben geschrieben, *Glück*, 1939 in Jerewan aufgeführt. Im Herbst 1941 begann er, es für das Kirow-Theater umzuarbeiten, mit neuem Libretto und neuem Namen: *Gajaneh*.'
+    status: D
+  - kind: text
+    text:
+      en: The Kirov company had been evacuated from Leningrad in 1941, as German armies closed in, and was working on the small stage of the theatre in Molotov, as Perm was then called. There Khachaturian completed the score.
+      tr: Kirov topluluğu 1941’de, Alman orduları yaklaşırken Leningrad’dan tahliye edilmişti; o zamanlar Molotov adını taşıyan Perm’deki tiyatronun küçük sahnesinde çalışıyordu. Haçaturyan partisyonu orada tamamladı.
+      de: Die Kirow-Truppe war 1941, als die deutschen Armeen näher rückten, aus Leningrad evakuiert worden und arbeitete auf der kleinen Bühne des Theaters in Molotow, wie Perm damals hieß. Dort vollendete Chatschaturjan die Partitur.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Perm_Opera_and_Ballet_Theatre_(1910-s).jpg
+      credit: Unknown photographer, the city theatre in Perm, 1890–1902
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Then the theatre asked for one more dance. Khachaturian later said it came about almost by accident; by his account he wrote it in about eleven hours. Within two days it was orchestrated, staged and rehearsed. Its first title was *Dance of the Kurds*.
+      tr: Derken tiyatro bir dans daha istedi. Haçaturyan sonradan bunun neredeyse rastlantıyla ortaya çıktığını söyledi; kendi anlattığına göre dansı on bir saat kadar içinde yazdı. İki gün içinde orkestralandı, sahnelendi ve prova edildi. İlk adı *Kürt Dansı*’ydı.
+      de: Dann bat das Theater um einen weiteren Tanz. Chatschaturjan sagte später, er sei fast zufällig entstanden; nach seinen Worten schrieb er ihn in etwa elf Stunden. Binnen zwei Tagen war er instrumentiert, inszeniert und geprobt. Sein erster Titel war *Tanz der Kurden*.
+    status: P
+  - kind: text
+    text:
+      en: "*Gayane* opened on 9 December 1942, choreographed by Nina Anisimova, with Natalia Dudinskaya in the title role, and was broadcast on the radio. The new dance, Khachaturian wrote at the time, had won over orchestra, dancers and audience at the dress rehearsal."
+      tr: "*Gayane* 9 Aralık 1942’de, Nina Anisimova’nın koreografisiyle ve başrolde Natalya Dudinskaya ile sahnelendi ve radyodan yayımlandı. Haçaturyan’ın o günlerde yazdığına göre yeni dans genel provada orkestrayı, dansçıları ve seyirciyi hemen etkilemişti."
+      de: "*Gajaneh* hatte am 9. Dezember 1942 Premiere, choreografiert von Nina Anissimowa, mit Natalja Dudinskaja in der Titelrolle, und wurde im Radio übertragen. Der neue Tanz, schrieb Chatschaturjan damals, habe bei der Generalprobe Orchester, Tänzer und Publikum sofort gepackt."
+    status: D
+  - kind: text
+    text:
+      en: After the war the *Sabre Dance* conquered America. In 1948 it was a jukebox hit, and as there was no copyright treaty between the two countries, anyone could record it. Khachaturian later called it the unruly child of his musical family.
+      tr: Savaştan sonra *Kılıç Dansı* Amerika’yı fethetti. 1948’de müzik kutularının gözdesiydi; iki ülke arasında telif anlaşması olmadığı için de herkes onu kaydedebiliyordu. Haçaturyan yıllar sonra onu müzik ailesinin yaramaz, gürültücü çocuğu diye andı.
+      de: Nach dem Krieg eroberte der *Säbeltanz* Amerika. 1948 war er ein Jukebox-Hit, und weil es zwischen beiden Ländern kein Urheberrechtsabkommen gab, konnte ihn jeder aufnehmen. Chatschaturjan nannte ihn später das ungebärdige Kind seiner musikalischen Familie.
+    status: D
+  - kind: listen
+    piece: khachaturian-masquerade-suite
+    text:
+      en: 'A year before *Gayane*, another of his dances had outlived the stage it was written for: the waltz from *Masquerade*. Today only the *Sabre Dance* is more famous.'
+      tr: "*Gayane*’den bir yıl önce bir başka dansı da yazıldığı sahneden uzun yaşamıştı: *Maskeli Balo*’nun valsi. Bugün ondan daha ünlü olan tek eseri *Kılıç Dansı*."
+      de: 'Ein Jahr vor *Gajaneh* hatte schon ein anderer seiner Tänze die Bühne überlebt, für die er geschrieben war: der Walzer aus *Maskerade*. Berühmter ist heute nur der *Säbeltanz*.'
+    status: D
+  - kind: sources
+    items:
+    - Aram Khachaturian, article in *Nedelya* (1963), reprinted 1980
+    - "*Cash Box* and *Billboard* charts, 1948"
+    - Wikipedia, *Gayane* and *Sabre Dance*

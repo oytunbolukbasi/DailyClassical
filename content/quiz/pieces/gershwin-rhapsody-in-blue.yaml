@@ -1,0 +1,96 @@
+piece: gershwin-rhapsody-in-blue
+questions:
+  - id: gershwin-rhapsody-in-blue-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Rhapsody in Blue opens with a famous rising wail, a slide rather than a scale. Which instrument plays it?"
+      tr: "Rhapsody in Blue ünlü, yükselen bir feryatla açılır; gam değil, bir kayış. Hangi çalgı çalar?"
+      de: "Rhapsody in Blue beginnt mit einem berühmten aufsteigenden Klagelaut, eher Glissando als Tonleiter. Welches Instrument spielt ihn?"
+    options:
+      - { en: "Clarinet", tr: "Klarnet", de: "Klarinette" }
+      - { en: "Trumpet", tr: "Trompet", de: "Trompete" }
+      - { en: "Saxophone", tr: "Saksofon", de: "Saxofon" }
+      - { en: "Trombone", tr: "Trombon", de: "Posaune" }
+    answer: 0
+    fact:
+      en: "Gershwin wrote a trill and a scale; the clarinettist Ross Gorman turned it into a slide in rehearsal as a joke, and Gershwin kept it."
+      tr: "Gershwin bir tril ve bir gam yazmıştı; klarnetçi Ross Gorman provada şaka olsun diye onu kaydırarak çaldı, Gershwin de bunu korudu."
+      de: "Gershwin schrieb einen Triller und eine Tonleiter; der Klarinettist Ross Gorman machte daraus in der Probe zum Spaß ein Glissando, und Gershwin behielt es."
+    links: [gershwin-rhapsody-in-blue]
+    source: "app: content/en/pieces/gershwin-rhapsody-in-blue.md; content/research/gershwin-rhapsody-in-blue.md (Wikipedia, Rhapsody in Blue)"
+  - id: gershwin-rhapsody-in-blue-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Who suggested the title Rhapsody in Blue, after visiting an exhibition of Whistler’s paintings?"
+      tr: "Rhapsody in Blue adını, Whistler’ın tablolarından oluşan bir sergiyi gezdikten sonra kim önerdi?"
+      de: "Wer schlug nach dem Besuch einer Ausstellung mit Bildern von Whistler den Titel Rhapsody in Blue vor?"
+    options:
+      - { en: "His brother Ira", tr: "Kardeşi Ira", de: "Sein Bruder Ira" }
+      - { en: "Paul Whiteman", tr: "Paul Whiteman", de: "Paul Whiteman" }
+      - { en: "Ferde Grofé", tr: "Ferde Grofé", de: "Ferde Grofé" }
+      - { en: "A New York critic", tr: "New Yorklu bir eleştirmen", de: "Ein New Yorker Kritiker" }
+    answer: 0
+    fact:
+      en: "Whistler gave his paintings musical titles, like DailyClassical’s Nocturne in Black and Gold: The Falling Rocket."
+      tr: "Whistler tablolarına müzikal adlar verirdi; DailyClassical’daki “Siyah ve Altın Rengi Noktürn: Düşen Havai Fişek” gibi."
+      de: "Whistler gab seinen Bildern musikalische Titel, etwa „Nocturne in Schwarz und Gold: Die fallende Rakete“, das Bild zu diesem Werk in DailyClassical."
+    links: [gershwin-rhapsody-in-blue]
+    source: "app: content/en/pieces/gershwin-rhapsody-in-blue.md"
+  - id: gershwin-rhapsody-in-blue-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Gershwin said the shape of the Rhapsody came to him in the rattle and rhythm of what?"
+      tr: "Gershwin, Rhapsody’nin biçiminin aklına neyin takırtısı ve ritmi içinde geldiğini söyledi?"
+      de: "Gershwin sagte, die Gestalt der Rhapsody sei ihm im Rattern und Rhythmus von etwas eingefallen. Wovon?"
+    options:
+      - { en: "A train to Boston", tr: "Boston’a giden bir tren", de: "Einem Zug nach Boston" }
+      - { en: "A New York subway", tr: "New York metrosu", de: "Der New Yorker U-Bahn" }
+      - { en: "A ship to Europe", tr: "Avrupa’ya giden bir gemi", de: "Einem Schiff nach Europa" }
+      - { en: "A typewriter", tr: "Bir daktilo", de: "Einer Schreibmaschine" }
+    answer: 0
+    fact:
+      en: "He later called the piece “a sort of musical kaleidoscope of America”, a portrait of its “metropolitan madness”."
+      tr: "Gershwin eseri sonradan “Amerika’nın bir tür müzikal kaleydoskopu”, onun “büyükşehir çılgınlığının” portresi diye tanımladı."
+      de: "Später nannte er das Stück eine Art musikalisches Kaleidoskop Amerikas, ein Porträt seines großstädtischen Wahnsinns."
+    links: [gershwin-rhapsody-in-blue]
+    source: "app: content/en/pieces/gershwin-rhapsody-in-blue.md"
+  - id: gershwin-rhapsody-in-blue-q4
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? At the 1924 premiere, Gershwin played his piano part exactly as it was written in the score."
+      tr: "Efsane mi, gerçek mi? 1924’teki prömiyerde Gershwin piyano partisini tam olarak notada yazıldığı gibi çaldı."
+      de: "Mythos oder Wahrheit? Bei der Uraufführung 1924 spielte Gershwin seinen Klavierpart genau so, wie er in den Noten stand."
+    answer: myth
+    verdict:
+      en: "Myth. He improvised part of his solo and wrote it down only after the concert."
+      tr: "Efsane. Solosunun bir kısmını doğaçladı ve ancak konserden sonra yazıya geçirdi."
+      de: "Mythos. Er improvisierte einen Teil seines Solos und schrieb ihn erst nach dem Konzert auf."
+    fact:
+      en: "Gershwin first learnt he was writing a “jazz concerto” from a newspaper; the concert was then five weeks away."
+      tr: "Gershwin bir “caz konçertosu” yazdığını ilk kez bir gazeteden öğrendi; konsere o sırada beş hafta vardı."
+      de: "Dass er ein „Jazzkonzert“ schreibe, erfuhr Gershwin zuerst aus der Zeitung; bis zum Konzert blieben fünf Wochen."
+    links: [gershwin-rhapsody-in-blue]
+    source: "app: content/en/pieces/gershwin-rhapsody-in-blue.md; content/research/gershwin-rhapsody-in-blue.md"
+  - id: gershwin-rhapsody-in-blue-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Paul Whiteman’s 1924 concert “An Experiment in Modern Music” had a long programme. Where in it did the Rhapsody come?"
+      tr: "Paul Whiteman’ın 1924’teki “An Experiment in Modern Music” konserinin programı uzundu. Rhapsody programın neresindeydi?"
+      de: "Paul Whitemans Konzert „An Experiment in Modern Music“ von 1924 hatte ein langes Programm. An welcher Stelle stand die Rhapsody?"
+    options:
+      - { en: "Second-to-last", tr: "Sondan bir önce", de: "An vorletzter Stelle" }
+      - { en: "First", tr: "En başta", de: "Ganz am Anfang" }
+      - { en: "Right after the interval", tr: "Aradan hemen sonra", de: "Direkt nach der Pause" }
+      - { en: "Last, as the finale", tr: "En sonda, final olarak", de: "Ganz am Schluss" }
+    answer: 0
+    fact:
+      en: "The audience cheered but the critics were divided; of the whole long programme, the Rhapsody was the piece people remembered."
+      tr: "Seyirci coşkuyla alkışladı ama eleştirmenler ikiye bölündü; o uzun programdan akılda kalan Rhapsody oldu."
+      de: "Das Publikum jubelte, die Kritik war gespalten; von dem langen Programm blieb vor allem die Rhapsody im Gedächtnis."
+    links: [gershwin-rhapsody-in-blue]
+    source: "app: content/en/pieces/gershwin-rhapsody-in-blue.md; content/research/gershwin-rhapsody-in-blue.md"

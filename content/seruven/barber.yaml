@@ -1,0 +1,147 @@
+# Generated from content/drafts/seruven/barber.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: barber
+moments:
+- id: barber-a
+  letter: A
+  free: true
+  year: 1919
+  title:
+    en: A note for his mother
+    tr: Annesine bir not
+    de: Ein Zettel für die Mutter
+  place:
+    en: West Chester, Pennsylvania · 1919
+    tr: West Chester, Pensilvanya · 1919
+    de: West Chester, Pennsylvania · 1919
+  hook_image: barber-A
+  cards:
+  - kind: hook
+    text:
+      en: A nine-year-old boy leaves a letter on his mother’s desk. He has a secret to confess, and it has been worrying him.
+      tr: Dokuz yaşında bir çocuk, annesinin masasına bir mektup bırakıyor. İtiraf edeceği bir sırrı var ve bu sır onu epeydir kaygılandırıyor.
+      de: Ein neunjähriger Junge legt seiner Mutter einen Brief auf den Schreibtisch. Er hat ein Geheimnis zu gestehen, und es macht ihm schon länger Sorgen.
+    status: D
+  - kind: text
+    text:
+      en: 'Samuel Barber was a doctor’s son in a small Pennsylvania town. Music ran in the family: his aunt, Louise Homer, sang leading roles at the Metropolitan Opera in New York. He began the piano at six and wrote his first piece at seven.'
+      tr: 'Samuel Barber, Pensilvanya’nın küçük bir kasabasında bir doktorun oğluydu. Müzik ailede vardı: Teyzesi Louise Homer, New York’taki Metropolitan Operası’nda başrolleri söylüyordu. Altı yaşında piyanoya başladı, yedi yaşında ilk eserini yazdı.'
+      de: 'Samuel Barber war Arztsohn in einer Kleinstadt in Pennsylvania. Die Musik lag in der Familie: Seine Tante Louise Homer sang an der Metropolitan Opera in New York große Rollen. Mit sechs begann er Klavier zu spielen, mit sieben schrieb er sein erstes Stück.'
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Louise_Homer_(1871%E2%80%931947)_as_Laura_in_La_Gioconda.png
+      credit: Aimé Dupont, Louise Homer as Laura in La Gioconda, about 1919
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: In the letter he confessed he was not meant to be an athlete. He begged his mother not to cry, or to tell him to forget it all and go and play football. Then he told her what he was meant to be.
+      tr: Mektubunda sporcu olmak için yaratılmadığını itiraf ediyordu. Annesine ağlamaması için yalvardı; her şeyi unutup futbol oynamaya gitmesini söylememesini de istedi. Sonra ona ne olmak için yaratıldığını yazdı.
+      de: In dem Brief gestand er, dass er nicht zum Sportler geboren sei. Er bat seine Mutter, nicht zu weinen und ihm nicht zu sagen, er solle das alles vergessen und Football spielen gehen. Dann schrieb er ihr, wozu er bestimmt war.
+    status: D
+  - kind: quote
+    text:
+      en: "“I was meant to be a composer, and will be I’m sure.”"
+      tr: "“Ben besteci olmak için yaratıldım ve olacağım da, eminim.”"
+      de: "„Ich bin dazu bestimmt, Komponist zu werden, und ich werde es auch, da bin ich sicher.“"
+    original: "“I was meant to be a composer, and will be I’m sure.”"
+    attribution:
+      en: Samuel Barber, aged nine, to his mother, 1919
+      tr: Samuel Barber, dokuz yaşında, annesine, 1919
+      de: Samuel Barber, neunjährig, an seine Mutter, 1919
+    status: D
+  - kind: text
+    text:
+      en: He kept his word. At ten he started an opera, *The Rose Tree*, to a libretto by the family’s cook. At twelve he was playing the organ at a local church. At fourteen he entered the new Curtis Institute of Music in Philadelphia.
+      tr: Sözünü tuttu. On yaşında, ailenin aşçısının yazdığı bir libretto üzerine *The Rose Tree* (Gül Ağacı) adlı bir opera yazmaya başladı. On iki yaşında bir kilisede org çalıyordu. On dört yaşında Philadelphia’daki yeni Curtis Müzik Enstitüsü’ne girdi.
+      de: Er hielt Wort. Mit zehn begann er eine Oper, *The Rose Tree*, nach einem Libretto der Köchin der Familie. Mit zwölf spielte er in einer Kirche am Ort die Orgel. Mit vierzehn trat er in das neue Curtis Institute of Music in Philadelphia ein.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Curtis_Institute_of_Music_-_IMG_7520.JPG
+      credit: Daderot, Curtis Institute of Music, Rittenhouse Square, 2010
+      license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  - kind: text
+    text:
+      en: At Curtis he studied composition, piano and singing, and in 1928 he met a young Italian student, Gian Carlo Menotti, who became his partner for life. His uncle, the songwriter Sidney Homer, guided him by letter for more than twenty-five years.
+      tr: Curtis’te kompozisyon, piyano ve şan okudu; 1928’de genç bir İtalyan öğrenci olan Gian Carlo Menotti ile tanıştı. Menotti onun hayat arkadaşı oldu. Eniştesi, şarkı bestecisi Sidney Homer da yirmi beş yılı aşkın bir süre mektuplarla ona yol gösterdi.
+      de: Am Curtis studierte er Komposition, Klavier und Gesang, und 1928 lernte er den jungen italienischen Studenten Gian Carlo Menotti kennen, der sein Lebenspartner wurde. Sein Onkel, der Liederkomponist Sidney Homer, begleitete ihn mehr als fünfundzwanzig Jahre lang mit Briefen.
+    status: P
+  - kind: listen
+    piece: barber-adagio-for-strings
+    text:
+      en: 'In 1936, living in Austria with Menotti, the boy who would not play football finished a string quartet. He arranged its slow movement for string orchestra: the Adagio for Strings.'
+      tr: '1936’da Menotti ile Avusturya’da yaşarken, futbol oynamak istemeyen çocuk bir yaylı dörtlüsünü bitirdi. Dörtlünün ağır bölümünü yaylı çalgılar orkestrası için düzenledi: Yaylılar için Adagio.'
+      de: '1936, als er mit Menotti in Österreich lebte, vollendete der Junge, der nicht Football spielen wollte, ein Streichquartett. Den langsamen Satz bearbeitete er für Streichorchester: das Adagio for Strings.'
+    status: D
+  - kind: sources
+    items:
+    - 'Barbara B. Heyman, *Samuel Barber: The Composer and His Music* (1992)'
+    - Donal Henahan, “Samuel Barber, Composer, Dead”, *The New York Times*, 1981
+    - Letters of Note
+    - Wikipedia, *Samuel Barber*
+- id: barber-b
+  letter: B
+  free: false
+  year: 1966
+  title:
+    en: Opening night at the new Met
+    tr: Yeni Met’te ilk gece
+    de: Premiere an der neuen Met
+  place:
+    en: New York · 16 September 1966
+    tr: New York · 16 Eylül 1966
+    de: New York · 16. September 1966
+  hook_image: barber-B
+  cards:
+  - kind: hook
+    text:
+      en: The new Metropolitan Opera House at Lincoln Center opens with a new American opera. Nearly four thousand people fill the hall. Its composer is fifty-six.
+      tr: Lincoln Center’daki yeni Metropolitan Opera binası yeni bir Amerikan operasıyla açılıyor. Salonu dört bine yakın kişi dolduruyor. Operanın bestecisi elli altı yaşında.
+      de: Das neue Metropolitan Opera House im Lincoln Center wird mit einer neuen amerikanischen Oper eröffnet. Fast viertausend Menschen füllen den Saal. Ihr Komponist ist sechsundfünfzig.
+    status: D
+  - kind: text
+    text:
+      en: The Metropolitan Opera had commissioned the opening work from Samuel Barber, whose *Vanessa* it had premiered in 1958. He chose Shakespeare’s *Antony and Cleopatra*, writing Cleopatra for the soprano Leontyne Price. Franco Zeffirelli shaped the libretto from Shakespeare’s own words.
+      tr: Metropolitan Operası açılış eserini, *Vanessa*’sının ilk temsilini 1958’de sahnelediği Samuel Barber’a ısmarlamıştı. Barber, Shakespeare’in *Antonius ve Kleopatra*’sını seçti ve Kleopatra’yı soprano Leontyne Price için yazdı. Franco Zeffirelli librettoyu yalnızca Shakespeare’in sözcükleriyle kurdu.
+      de: Die Met hatte das Eröffnungswerk bei Samuel Barber bestellt, dessen *Vanessa* sie 1958 uraufgeführt hatte. Er wählte Shakespeares *Antonius und Cleopatra* und schrieb die Cleopatra für die Sopranistin Leontyne Price. Franco Zeffirelli formte das Libretto allein aus Shakespeares Worten.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Leontyne_Price_by_Van_Vechten.jpg
+      credit: Carl Van Vechten, Leontyne Price as Bess, 1953
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'Zeffirelli, who also directed and designed, wanted spectacle: huge sets, a vast cast, horses, goats. Barber joked that at least there were no elephants. Early in rehearsals a technical error broke the new revolving stage, and scenes had to be restaged.'
+      tr: 'Sahneleme ve dekorlar da Zeffirelli’nindi ve o gösteriş istiyordu: dev dekorlar, kalabalık bir kadro, atlar, keçiler. Barber hiç değilse fil olmadığını söyleyerek şakalaştı. Provaların başında bir teknik hata yeni döner sahneyi bozdu ve sahnelerin yeniden düzenlenmesi gerekti.'
+      de: 'Zeffirelli, der auch Regie führte und die Ausstattung entwarf, wollte Spektakel: riesige Bauten, ein Heer von Mitwirkenden, Pferde, Ziegen. Barber witzelte, wenigstens habe es keine Elefanten gegeben. Schon früh in den Proben zerstörte ein technischer Fehler die neue Drehbühne, und Szenen mussten neu arrangiert werden.'
+    status: P
+  - kind: text
+    text:
+      en: At the dress rehearsal a hydraulic pyramid jammed with Leontyne Price inside it, and she went on singing from within. Afterwards Barber told a cousin that he was finished with writing music.
+      tr: Genel provada hidrolik bir piramit, içinde Leontyne Price varken sıkıştı; Price içeriden şarkı söylemeyi sürdürdü. Provadan sonra Barber bir kuzenine artık müzik yazmayı bıraktığını söyledi.
+      de: Bei der Generalprobe klemmte eine hydraulische Pyramide, mit Leontyne Price darin, und sie sang von drinnen weiter. Danach sagte Barber einer Cousine, mit dem Komponieren sei er fertig.
+    status: P
+  - kind: text
+    text:
+      en: 'On the night the gala audience cheered. The critics did not: they found the production crass and the score short of drama and of Barber’s usual lyricism, and much of the press seemed more taken with the social glitter than with the music.'
+      tr: 'O gece gala seyircisi alkışladı. Eleştirmenler alkışlamadı: Sahnelemeyi kaba, müziği ise dramdan ve Barber’ın alışıldık lirizminden yoksun buldular. Basının büyük bölümü de müzikten çok sosyetenin parıltısıyla ilgilendi.'
+      de: 'Am Abend jubelte das Galapublikum. Die Kritik nicht: Sie fand die Inszenierung plump, der Musik fehle es an Dramatik und an Barbers gewohnter Lyrik, und ein großer Teil der Presse interessierte sich ohnehin mehr für den Glanz der Gesellschaft als für die Musik.'
+    status: D
+  - kind: text
+    text:
+      en: The next morning Barber sailed for Europe, on a trip planned long before. The failure hurt him deeply, and he wrote less in later years. With Gian Carlo Menotti he revised the opera; the new version was first staged at the Juilliard School in 1975.
+      tr: Ertesi sabah Barber, çok önceden planladığı bir yolculukla gemiyle Avrupa’ya gitti. Başarısızlık onu derinden yaraladı ve sonraki yıllarda daha az yazdı. Operayı Gian Carlo Menotti ile birlikte yeniden elden geçirdi; yeni versiyon ilk kez 1975’te Juilliard Okulu’nda sahnelendi.
+      de: Am nächsten Morgen fuhr Barber mit dem Schiff nach Europa, eine lange geplante Reise. Der Misserfolg traf ihn tief, und in den folgenden Jahren schrieb er weniger. Mit Gian Carlo Menotti überarbeitete er die Oper; die neue Fassung kam 1975 an der Juilliard School heraus.
+    status: D
+  - kind: listen
+    piece: barber-violin-concerto
+    text:
+      en: 'For the lyrical Barber the critics missed that night, hear the Violin Concerto he began in the summer of 1939: two movements of long, singing melody, then a four-minute dash.'
+      tr: 'Eleştirmenlerin o gece aradığı lirik Barber’ı, 1939 yazında başladığı Keman Konçertosu’nda dinleyin: iki bölüm boyunca uzun, şarkı gibi ezgiler, ardından dört dakikalık bir koşu.'
+      de: 'Den lyrischen Barber, den die Kritik an jenem Abend vermisste, hören Sie im Violinkonzert, das er im Sommer 1939 begann: zwei Sätze voll langer, singender Melodien, dann ein vierminütiger Sprint.'
+    status: D
+  - kind: sources
+    items:
+    - 'Barbara B. Heyman, *Samuel Barber: The Composer and His Music* (1992)'
+    - Sudip Bose, “It Beggared All Description”, *The American Scholar* (2016)
+    - Metropolitan Opera Archives
+    - Wikipedia, *Antony and Cleopatra* (Barber)

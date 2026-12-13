@@ -1,0 +1,96 @@
+piece: haydn-string-quartet-op-33-2
+questions:
+  - id: haydn-string-quartet-op-33-2-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Haydn’s String Quartet Op. 33 No. 2 is nicknamed “The Joke”. What is the joke?"
+      tr: "Haydn’ın Op. 33 No. 2 Yaylı Dörtlüsü’nün lakabı “Şaka”. Şaka nedir?"
+      de: "Haydns Streichquartett op. 33 Nr. 2 trägt den Beinamen „Der Scherz“. Worin besteht der Scherz?"
+    options:
+      - { en: "The ending keeps stopping", tr: "Son kısım durup durup başlar", de: "Der Schluss bricht immer wieder ab" }
+      - { en: "A sudden loud chord", tr: "Ansızın gelen gürültülü bir akor", de: "Ein plötzlicher lauter Akkord" }
+      - { en: "The cello plays wrong notes", tr: "Viyolonsel yanlış notalar çalar", de: "Das Cello spielt falsche Töne" }
+      - { en: "It quotes a children’s song", tr: "Bir çocuk şarkısından alıntı yapar", de: "Es zitiert ein Kinderlied" }
+    answer: 0
+    fact:
+      en: "In each Op. 33 quartet the minuet is replaced by a scherzo, which is Italian for “joke”."
+      tr: "Op. 33 dörtlülerinin her birinde menuetin yerini bir scherzo alır; scherzo İtalyancada “şaka” demektir."
+      de: "In jedem Quartett aus op. 33 tritt an die Stelle des Menuetts ein Scherzo, italienisch für „Scherz“."
+    links: [haydn-string-quartet-op-33-2]
+    source: "app: content/en/pieces/haydn-string-quartet-op-33-2.md"
+  - id: haydn-string-quartet-op-33-2-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The six Op. 33 quartets are called the “Russian” quartets. To whom did Haydn dedicate them?"
+      tr: "Op. 33’ün altı dörtlüsüne “Rus” dörtlüleri denir. Haydn onları kime ithaf etti?"
+      de: "Die sechs Quartette op. 33 heißen die „Russischen“. Wem widmete Haydn sie?"
+    options:
+      - { en: "Grand Duke Paul of Russia", tr: "Rusya Grandükü Paul", de: "Großfürst Paul von Russland" }
+      - { en: "Catherine the Great", tr: "Büyük Katerina", de: "Katharina der Großen" }
+      - { en: "Emperor Joseph II", tr: "İmparator II. Joseph", de: "Kaiser Joseph II." }
+      - { en: "Prince Nikolaus Esterházy", tr: "Prens Nikolaus Esterházy", de: "Fürst Nikolaus Esterházy" }
+    answer: 0
+    fact:
+      en: "At least one of them was played on Christmas Day 1781 in his Vienna apartment; he later became Tsar Paul I."
+      tr: "En az biri 1781’in Noel gününde onun Viyana’daki dairesinde çalındı; Paul ileride Çar I. Pavel oldu."
+      de: "Mindestens eines erklang am ersten Weihnachtstag 1781 in seiner Wiener Wohnung; später wurde er Zar Paul I."
+    links: [haydn-string-quartet-op-33-2]
+    source: "app: content/en/pieces/haydn-string-quartet-op-33-2.md; content/research/haydn-string-quartet-op-33-2.md"
+  - id: haydn-string-quartet-op-33-2-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the scherzo’s trio, the first violin plays like a village fiddler. What did 19th-century editors remove from their editions?"
+      tr: "Scherzo’nun triosunda birinci keman bir köy kemancısı gibi çalar. 19. yüzyıl editörleri baskılarından neyi çıkardı?"
+      de: "Im Trio des Scherzos spielt die erste Violine wie ein Dorfgeiger. Was strichen Herausgeber im 19. Jahrhundert aus ihren Ausgaben?"
+    options:
+      - { en: "Slides from note to note", tr: "Notadan notaya kaymaları", de: "Das Gleiten von Ton zu Ton" }
+      - { en: "Plucked notes", tr: "Parmakla çekilen notaları", de: "Gezupfte Töne" }
+      - { en: "Double stops", tr: "Çift sesleri", de: "Doppelgriffe" }
+      - { en: "A muted passage", tr: "Sürdinli bir pasajı", de: "Eine Stelle mit Dämpfer" }
+    answer: 0
+    fact:
+      en: "Haydn wanted the slides and asked for the same finger on neighbouring notes; the editors found them vulgar."
+      tr: "Haydn bu kaymaları istemişti ve komşu notalarda aynı parmağın kullanılmasını yazmıştı; editörler onları kaba buldu."
+      de: "Haydn wollte das Gleiten und schrieb für benachbarte Töne denselben Finger vor; die Herausgeber fanden es vulgär."
+    links: [haydn-string-quartet-op-33-2]
+    source: "app: content/en/pieces/haydn-string-quartet-op-33-2.md; content/research/haydn-string-quartet-op-33-2.md"
+  - id: haydn-string-quartet-op-33-2-q4
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Haydn is known to have written the stop-start ending to win a bet that the ladies would talk before it was over."
+      tr: "Efsane mi, gerçek mi? Haydn’ın durup başlayan finali, hanımların müzik bitmeden konuşmaya başlayacağına dair bir bahsi kazanmak için yazdığı biliniyor."
+      de: "Mythos oder Wahrheit? Bekanntlich schrieb Haydn den stockenden Schluss, um eine Wette zu gewinnen, dass die Damen vor dem Ende reden würden."
+    answer: myth
+    verdict:
+      en: "Myth, or at least unproven: the bet is a story told about the quartet, without evidence."
+      tr: "Efsane, en azından kanıtlanmamış: bahis, dörtlü hakkında anlatılan ama kanıtı olmayan bir hikâye."
+      de: "Mythos oder zumindest unbewiesen: Die Wette ist eine Geschichte, die man sich über das Quartett erzählt, ohne Beleg."
+    fact:
+      en: "The English nickname “The Joke” came later; Haydn himself offered the set as written “in a completely new and special way”."
+      tr: "İngilizce “The Joke” lakabı sonradan çıktı; Haydn ise seriyi “tamamen yeni ve özel bir tarzda” yazıldığını söyleyerek sunmuştu."
+      de: "Der Beiname kam erst später auf; Haydn selbst bot die Serie als auf eine ganz neue, besondere Art geschrieben an."
+    links: [haydn-string-quartet-op-33-2]
+    source: "app: content/en/pieces/haydn-string-quartet-op-33-2.md; content/research/haydn-string-quartet-op-33-2.md"
+  - id: haydn-string-quartet-op-33-2-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "The slow movement begins, for the first time in Haydn’s quartets, with only two instruments. Which two?"
+      tr: "Ağır bölüm, Haydn’ın dörtlülerinde ilk kez, yalnızca iki çalgıyla başlar. Hangi ikisi?"
+      de: "Der langsame Satz beginnt, zum ersten Mal in Haydns Quartetten, mit nur zwei Instrumenten. Mit welchen?"
+    options:
+      - { en: "Viola and cello", tr: "Viyola ve viyolonsel", de: "Bratsche und Cello" }
+      - { en: "The two violins", tr: "İki keman", de: "Den beiden Violinen" }
+      - { en: "First violin and cello", tr: "Birinci keman ve viyolonsel", de: "Erster Violine und Cello" }
+      - { en: "Second violin and viola", tr: "İkinci keman ve viyola", de: "Zweiter Violine und Bratsche" }
+    answer: 0
+    fact:
+      en: "Each time the hymn-like melody returns, its setting grows: two players, then three, then all four."
+      tr: "İlahi gibi ezgi her geri dönüşünde daha zengin bir dokuyla gelir: önce iki çalgı, sonra üç, sonra dördü birden."
+      de: "Bei jeder Wiederkehr der choralartigen Melodie wächst der Satz: erst zwei Spieler, dann drei, dann alle vier."
+    links: [haydn-string-quartet-op-33-2]
+    source: "app: content/en/pieces/haydn-string-quartet-op-33-2.md; content/research/haydn-string-quartet-op-33-2.md"

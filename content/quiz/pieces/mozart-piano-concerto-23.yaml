@@ -1,0 +1,101 @@
+piece: mozart-piano-concerto-23
+questions:
+  - id: mozart-piano-concerto-23-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "When Mozart came back to his half-finished Piano Concerto No. 23, he crossed out one pair of wind instruments and wrote in clarinets. Which?"
+      tr: "Mozart yarım kalmış 23. Piyano Konçertosu’na geri döndüğünde bir çift nefesli çalgıyı çizip yerine klarnet yazdı. Hangisini?"
+      de: "Als Mozart zu seinem halbfertigen Klavierkonzert Nr. 23 zurückkehrte, strich er ein Paar Blasinstrumente und setzte Klarinetten ein. Welches?"
+    options:
+      - { en: Oboes, tr: Obuaları, de: Oboen }
+      - { en: Flutes, tr: Flütleri, de: Flöten }
+      - { en: Bassoons, tr: Fagotları, de: Fagotte }
+      - { en: Trumpets, tr: Trompetleri, de: Trompeten }
+    answer: 0
+    fact:
+      en: "The orchestra is small: one flute, two clarinets, two bassoons, two horns and strings, with no trumpets or drums."
+      tr: "Orkestra küçük: bir flüt, iki klarnet, iki fagot, iki korno ve yaylılar; trompet de davul da yok."
+      de: "Das Orchester ist klein: eine Flöte, zwei Klarinetten, zwei Fagotte, zwei Hörner und Streicher, ohne Trompeten und Pauken."
+    links: [mozart-piano-concerto-23]
+    source: "app: content/en/pieces/mozart-piano-concerto-23.md (The big picture)"
+
+  - id: mozart-piano-concerto-23-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Between two sunny movements in A major, the slow movement is in a key Mozart used for no other movement. Which?"
+      tr: "La majördeki iki güneşli bölümün arasındaki yavaş bölüm, Mozart’ın başka hiçbir bölümde kullanmadığı bir tonda. Hangisi?"
+      de: "Zwischen zwei sonnigen Sätzen in A-Dur steht der langsame Satz in einer Tonart, die Mozart für keinen anderen Satz wählte. In welcher?"
+    options:
+      - { en: F-sharp minor, tr: Fa diyez minör, de: fis-Moll }
+      - { en: C minor, tr: Do minör, de: c-Moll }
+      - { en: G minor, tr: Sol minör, de: g-Moll }
+      - { en: D minor, tr: Re minör, de: d-Moll }
+    answer: 0
+    fact:
+      en: "The pianist András Schiff calls it one of the most sorrowful pieces Mozart ever wrote."
+      tr: "Piyanist András Schiff onu Mozart’ın yazdığı en kederli parçalardan biri sayar."
+      de: "Der Pianist András Schiff zählt ihn zu den traurigsten Stücken, die Mozart je komponiert hat."
+    links: [mozart-piano-concerto-23]
+    source: "app: content/en/pieces/mozart-piano-concerto-23.md (The big picture); content/research/mozart-piano-concerto-23.md (Hopkins; Schiff)"
+
+  - id: mozart-piano-concerto-23-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Mozart wrote the cadenza of the A major concerto’s first movement straight into the score."
+      tr: "Efsane mi, gerçek mi? Mozart, La majör konçertonun birinci bölümünün kadansını doğrudan partisyona yazdı."
+      de: "Mythos oder Wahrheit? Mozart schrieb die Kadenz des ersten Satzes im A-Dur-Konzert direkt in die Partitur."
+    answer: fact
+    verdict:
+      en: "Fact. Usually he wrote cadenzas down on a separate sheet."
+      tr: "Gerçek. Kadansları genellikle ayrı bir kâğıda yazardı."
+      de: "Wahrheit. Sonst schrieb er Kadenzen meist auf ein eigenes Blatt."
+    fact:
+      en: "In that movement the piano waits more than two minutes before it plays, then enters quietly with the strings’ opening tune."
+      tr: "Bu bölümde piyano çalmaya başlamadan önce iki dakikadan fazla bekler, sonra yaylıların açılış ezgisiyle sessizce girer."
+      de: "In diesem Satz wartet das Klavier mehr als zwei Minuten, bevor es einsetzt, leise und mit der Anfangsmelodie der Streicher."
+    links: [mozart-piano-concerto-23]
+    source: "app: content/en/pieces/mozart-piano-concerto-23.md (The big picture; I, Things to notice)"
+
+  - id: mozart-piano-concerto-23-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The slow movement is a lament in a gentle, swaying rhythm borrowed from a dance. Which dance?"
+      tr: "Yavaş bölüm, bir danstan alınmış yumuşak, salınan bir ritimde yazılmış bir ağıt. Hangi dans?"
+      de: "Der langsame Satz ist eine Klage in einem sanft wiegenden Rhythmus, der von einem Tanz stammt. Von welchem?"
+    options:
+      - { en: Siciliano, tr: Sicilyana, de: Siciliano }
+      - { en: Minuet, tr: Menuet, de: Menuett }
+      - { en: Gavotte, tr: Gavot, de: Gavotte }
+      - { en: Polonaise, tr: Polonez, de: Polonaise }
+    answer: 0
+    fact:
+      en: "In the coda only the lower strings pluck; Mozart’s manuscript is clear, though older editions had all the strings plucking."
+      tr: "Kodada telleri yalnızca pes yaylılar parmakla çeker; Mozart’ın el yazması bunu açıkça gösterir, eski basımlarda ise bütün yaylılar parmakla çekiyordu."
+      de: "In der Coda zupfen nur die tiefen Streicher; Mozarts Handschrift ist eindeutig, ältere Ausgaben ließen alle Streicher zupfen."
+    links: [mozart-piano-concerto-23]
+    source: "app: content/en/pieces/mozart-piano-concerto-23.md (II. Adagio)"
+
+  - id: mozart-piano-concerto-23-q5
+    format: painting
+    difficulty: medium
+    image: mozart-piano-concerto-23
+    prompt:
+      en: "Gainsborough’s “Morning Walk” was paid for on 4 March 1786, two days after Mozart finished a piano concerto. Which one does it go with in DailyClassical?"
+      tr: "Gainsborough’nun “Sabah Yürüyüşü” 4 Mart 1786’da, Mozart’ın piyano konçertolarından birini bitirmesinden iki gün sonra ödendi. DailyClassical’da hangisine eşlik ediyor?"
+      de: "Gainsboroughs „Morgenspaziergang“ wurde am 4. März 1786 bezahlt, zwei Tage nachdem Mozart eines seiner Klavierkonzerte vollendet hatte. Zu welchem gehört es in DailyClassical?"
+    options:
+      - { piece: mozart-piano-concerto-23, en: No. 23 in A major, tr: La majör 23. Konçerto, de: Nr. 23 A-Dur }
+      - { piece: mozart-piano-concerto-24, en: No. 24 in C minor, tr: Do minör 24. Konçerto, de: Nr. 24 c-Moll }
+      - { piece: mozart-piano-concerto-21, en: No. 21 in C major, tr: Do majör 21. Konçerto, de: Nr. 21 C-Dur }
+      - { piece: mozart-piano-concerto-20, en: No. 20 in D minor, tr: Re minör 20. Konçerto, de: Nr. 20 d-Moll }
+    answer: 0
+    fact:
+      en: "Mozart entered the A major concerto in his catalogue on 2 March 1786, while he was busy with The Marriage of Figaro."
+      tr: "Mozart La majör konçertoyu 2 Mart 1786’da, Figaro’nun Düğünü ile meşgulken kataloğuna kaydetti."
+      de: "Mozart trug das A-Dur-Konzert am 2. März 1786 in sein Werkverzeichnis ein, mitten in der Arbeit an der Hochzeit des Figaro."
+    links: [mozart-piano-concerto-23]
+    source: "app: content/en/pieces/mozart-piano-concerto-23.md (painting, pairing_note; The big picture); content/research/mozart-piano-concerto-23.md (National Gallery provenance)"

@@ -1,0 +1,100 @@
+piece: rachmaninoff-symphony-2
+questions:
+  - id: rachmaninoff-symphony-2-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the Adagio of Rachmaninoff’s Second Symphony, which solo instrument sings the long, winding melody that seems never to end?"
+      tr: "Rahmaninov’un 2. Senfoni’sinin Adagio’sunda, hiç bitmeyecekmiş gibi uzanan kıvrımlı melodiyi hangi solo çalgı söylüyor?"
+      de: "Welches Soloinstrument singt im Adagio von Rachmaninows 2. Sinfonie die lange, verschlungene Melodie, die kein Ende zu nehmen scheint?"
+    options:
+      - { en: Clarinet, tr: Klarnet, de: Klarinette }
+      - { en: Oboe, tr: Obua, de: Oboe }
+      - { en: Flute, tr: Flüt, de: Flöte }
+      - { en: Bassoon, tr: Fagot, de: Fagott }
+    answer: 0
+    fact:
+      en: "Later the violins take over the melody, while the movement’s short, yearning opening phrase is woven around it."
+      tr: "Sonra melodiyi kemanlar devralıyor; bölümün kısa, özlem dolu açılış cümlesi de çevresine örülüyor."
+      de: "Später übernehmen die Violinen die Melodie, und die kurze, sehnsüchtige Anfangsphrase des Satzes rankt sich um sie."
+    links: [rachmaninoff-symphony-2]
+    source: "app: content/en/pieces/rachmaninoff-symphony-2.md (III. Adagio)"
+
+  - id: rachmaninoff-symphony-2-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "To find time to compose his Second Symphony, Rachmaninoff moved with his family away from Moscow in 1906. To which city?"
+      tr: "Rahmaninov 2. Senfoni’yi yazmaya zaman bulmak için 1906’da ailesiyle Moskova’dan uzaklaştı. Hangi şehre taşındı?"
+      de: "Um Zeit für seine 2. Sinfonie zu haben, zog Rachmaninow 1906 mit seiner Familie aus Moskau fort. In welche Stadt?"
+    options:
+      - { en: Dresden, tr: Dresden, de: Dresden }
+      - { en: Paris, tr: Paris, de: Paris }
+      - { en: Vienna, tr: Viyana, de: Wien }
+      - { en: Rome, tr: Roma, de: Rom }
+    answer: 0
+    fact:
+      en: "He wrote the symphony there between October 1906 and April 1907, away from Moscow’s busy musical life and political unrest."
+      tr: "Senfoniyi orada, Ekim 1906 ile Nisan 1907 arasında, Moskova’nın yoğun müzik hayatından ve siyasi çalkantısından uzakta yazdı."
+      de: "Dort schrieb er die Sinfonie zwischen Oktober 1906 und April 1907, fern vom regen Musikleben und den politischen Unruhen Moskaus."
+    links: [rachmaninoff-symphony-2]
+    source: "app: content/en/pieces/rachmaninoff-symphony-2.md (The big picture); content/research/rachmaninoff-symphony-2.md §4"
+
+  - id: rachmaninoff-symphony-2-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Rachmaninoff dedicated his Second Symphony to his old teacher. Who was he?"
+      tr: "Rahmaninov 2. Senfoni’sini eski hocasına ithaf etti. Kimdi bu hoca?"
+      de: "Rachmaninow widmete seine 2. Sinfonie seinem alten Lehrer. Wem?"
+    options:
+      - { en: Sergei Taneyev, tr: Sergey Taneyev, de: Sergei Tanejew }
+      - { en: Nikolai Rimsky-Korsakov, tr: Nikolay Rimski-Korsakov, de: Nikolai Rimski-Korsakow }
+      - { en: Mily Balakirev, tr: Mili Balakirev, de: Mili Balakirew }
+      - { en: Anton Rubinstein, tr: Anton Rubinştayn, de: Anton Rubinstein }
+    answer: 0
+    fact:
+      en: "Rachmaninoff conducted the premiere himself, in St Petersburg in February 1908; later that year the symphony won him a Glinka Award."
+      tr: "İlk seslendirilişi Şubat 1908’de St. Petersburg’da kendisi yönetti; aynı yıl senfoni ona bir Glinka Ödülü kazandırdı."
+      de: "Die Uraufführung im Februar 1908 in Sankt Petersburg dirigierte er selbst; noch im selben Jahr brachte ihm die Sinfonie einen Glinka-Preis ein."
+    links: [rachmaninoff-symphony-2]
+    source: "app: content/en/pieces/rachmaninoff-symphony-2.md (The big picture); content/research/rachmaninoff-symphony-2.md §4"
+
+  - id: rachmaninoff-symphony-2-q4
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? For decades Rachmaninoff’s Second Symphony was usually played with large cuts."
+      tr: "Efsane mi, gerçek mi? Rahmaninov’un 2. Senfoni’si onlarca yıl boyunca genellikle büyük kesintilerle çalındı."
+      de: "Mythos oder Wahrheit? Rachmaninows 2. Sinfonie wurde jahrzehntelang meist mit großen Strichen gespielt."
+    answer: fact
+    verdict:
+      en: "Fact. It was sometimes cut to about 35 minutes; since around 1970 the complete text has become the norm."
+      tr: "Gerçek. Kimi zaman 35 dakika kadara indirildi; 1970 dolaylarından bu yana tam metin kural hâline geldi."
+      de: "Wahrheit. Manchmal wurde sie auf etwa 35 Minuten gekürzt; seit rund 1970 ist der vollständige Notentext die Regel."
+    fact:
+      en: "A short, dark motto heard in the low strings at the very start returns in every movement and ties the symphony together."
+      tr: "En başta pes yaylılarda duyulan kısa, karanlık bir motto her bölümde geri dönüyor ve senfoniyi birbirine bağlıyor."
+      de: "Ein kurzes, dunkles Motto, ganz am Anfang in den tiefen Streichern, kehrt in jedem Satz wieder und hält die Sinfonie zusammen."
+    links: [rachmaninoff-symphony-2]
+    source: "app: content/en/pieces/rachmaninoff-symphony-2.md (The big picture; I. Largo – Allegro moderato); content/research/rachmaninoff-symphony-2.md §4"
+
+  - id: rachmaninoff-symphony-2-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Most scherzos have three beats in a bar. How many does the galloping horn tune of this symphony’s scherzo have?"
+      tr: "Scherzoların çoğunda bir ölçüde üç vuruş olur. Bu senfoninin scherzosundaki dörtnala korno ezgisinde kaç vuruş var?"
+      de: "Die meisten Scherzi haben drei Schläge im Takt. Wie viele hat die galoppierende Hornmelodie im Scherzo dieser Sinfonie?"
+    options:
+      - { en: Two, tr: İki, de: Zwei }
+      - { en: Three, tr: Üç, de: Drei }
+      - { en: Five, tr: Beş, de: Fünf }
+      - { en: Seven, tr: Yedi, de: Sieben }
+    answer: 0
+    fact:
+      en: "The horn tune is related to the medieval chant Dies irae, and a quiet brass phrase at the scherzo’s end returns loud in the symphony’s last minute."
+      tr: "Korno ezgisi ortaçağ ilahisi Dies irae ile akraba; scherzonun sonundaki sessiz bakır cümlesi de senfoninin son dakikasında gür bir sesle dönüyor."
+      de: "Die Hornmelodie ist mit dem mittelalterlichen Dies irae verwandt; eine leise Blechphrase am Ende des Scherzos kehrt in der letzten Minute laut wieder."
+    links: [rachmaninoff-symphony-2]
+    source: "app: content/en/pieces/rachmaninoff-symphony-2.md (II. Allegro molto; IV. Allegro vivace); content/research/rachmaninoff-symphony-2.md §4"

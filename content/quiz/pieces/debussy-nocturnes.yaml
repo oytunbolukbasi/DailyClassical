@@ -1,0 +1,100 @@
+piece: debussy-nocturnes
+questions:
+  - id: debussy-nocturnes-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Debussy did not take the title *Nocturnes* from Chopin’s piano pieces. Whose misty night paintings gave him the name?"
+      tr: "Debussy *Noktürnler* adını Chopin’in piyano parçalarından almadı. Adı ona kimin sisli gece tabloları verdi?"
+      de: "Den Titel *Nocturnes* nahm Debussy nicht von Chopins Klavierstücken. Wessen dunstige Nachtbilder gaben ihm den Namen?"
+    options:
+      - { en: "Claude Monet", tr: "Claude Monet", de: "Claude Monet" }
+      - { en: "J. M. W. Turner", tr: "J. M. W. Turner", de: "J. M. W. Turner" }
+      - { en: "James McNeill Whistler", tr: "James McNeill Whistler", de: "James McNeill Whistler" }
+      - { en: "Édouard Manet", tr: "Édouard Manet", de: "Édouard Manet" }
+    answer: 2
+    fact:
+      en: "The American painter called his misty night views of the Thames “nocturnes”, a word he had borrowed from music."
+      tr: "Amerikalı ressam, Thames’in sisli gece manzaralarına müzikten ödünç aldığı bir sözcükle “noktürn” diyordu."
+      de: "Der amerikanische Maler nannte seine dunstigen Nachtansichten der Themse „Nocturnes“, ein Wort, das er der Musik entlehnt hatte."
+    links: [debussy-nocturnes]
+    source: "app: content/en/pieces/debussy-nocturnes.md (The big picture; Threads); content/research/debussy-nocturnes.md (Facts in the guide)"
+
+  - id: debussy-nocturnes-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In *Sirènes*, the third of the *Nocturnes*, a choir of women joins the orchestra. What do they sing?"
+      tr: "*Noktürnler*’in üçüncüsü *Sirènes*’de orkestraya bir kadın korosu katılır. Ne söylerler?"
+      de: "In *Sirènes*, dem dritten der *Nocturnes*, singt ein Frauenchor mit dem Orchester. Was singt er?"
+    options:
+      - { en: "A poem by Verlaine", tr: "Verlaine’den bir şiir", de: "Ein Gedicht von Verlaine" }
+      - { en: "No words, only a vowel", tr: "Söz yok, yalnızca bir sesli harf", de: "Keine Worte, nur einen Vokal" }
+      - { en: "A Latin hymn", tr: "Latince bir ilahi", de: "Einen lateinischen Hymnus" }
+      - { en: "A French sea shanty", tr: "Fransızca bir denizci şarkısı", de: "Ein französisches Seemannslied" }
+    answer: 1
+    fact:
+      en: "Because the women’s choir was not available, *Sirènes* was first played only in October 1901, more than ten months after the other two."
+      tr: "Kadın korosu bulunamadığı için *Sirènes* ilk kez ancak Ekim 1901’de, öteki ikisinden on aydan uzun süre sonra çalındı."
+      de: "Weil der Frauenchor fehlte, erklang *Sirènes* erst im Oktober 1901, mehr als zehn Monate nach den beiden anderen Stücken."
+    links: [debussy-nocturnes]
+    source: "app: content/en/pieces/debussy-nocturnes.md (The big picture; III. Sirènes); content/research/debussy-nocturnes.md (Facts in the guide)"
+
+  - id: debussy-nocturnes-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "*Fêtes* remembers a festival in the Bois de Boulogne. What marches through the crowd, first heard from far away?"
+      tr: "*Fêtes*, Bois de Boulogne’daki bir şenliği hatırlatır. Kalabalığın içinden, önce uzaktan duyularak ne geçer?"
+      de: "*Fêtes* erinnert an ein Fest im Bois de Boulogne. Was zieht durch die Menge, zuerst nur von fern zu hören?"
+    options:
+      - { en: "A royal carriage", tr: "Bir kraliyet arabası", de: "Eine königliche Kutsche" }
+      - { en: "A wedding party", tr: "Bir düğün alayı", de: "Ein Hochzeitszug" }
+      - { en: "A troupe of acrobats", tr: "Bir akrobat topluluğu", de: "Eine Akrobatentruppe" }
+      - { en: "A military band", tr: "Bir askerî bando", de: "Eine Militärkapelle" }
+    answer: 3
+    fact:
+      en: "Debussy builds the procession from a quiet march beat on harps, timpani and plucked basses; three muted trumpets play the fanfare."
+      tr: "Debussy geçit alayını arplar, timpani ve parmakla çekilen kontrbaslardaki sessiz bir marş vuruşundan kurar; fanfarı üç sordinli trompet çalar."
+      de: "Debussy baut den Zug aus einem leisen Marschschritt in Harfen, Pauken und gezupften Bässen; die Fanfare spielen drei gedämpfte Trompeten."
+    links: [debussy-nocturnes]
+    source: "app: content/en/pieces/debussy-nocturnes.md (The big picture; II. Fêtes); content/research/debussy-nocturnes.md (Facts in the guide)"
+
+  - id: debussy-nocturnes-q4
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Debussy wrote the *Nocturnes* quickly, finishing them within a year."
+      tr: "Efsane mi, gerçek mi? Debussy *Noktürnler*’i hızla yazdı ve bir yıl içinde bitirdi."
+      de: "Mythos oder Wahrheit? Debussy schrieb die *Nocturnes* rasch und vollendete sie innerhalb eines Jahres."
+    answer: myth
+    verdict:
+      en: "Myth. They took him seven years; he said it was harder than writing a five-act opera."
+      tr: "Efsane. Eser yedi yılını aldı; Debussy bunun beş perdelik bir opera yazmaktan daha zor olduğunu söyledi."
+      de: "Mythos. Sie kosteten ihn sieben Jahre; er sagte, das sei schwieriger gewesen als eine Oper in fünf Akten."
+    fact:
+      en: "In 1894 he planned the work for the violinist Eugène Ysaÿe with orchestra, as “a study in grey” in sound."
+      tr: "1894’te eseri kemancı Eugène Ysaÿe için keman ve orkestra eseri olarak tasarlamış, seslerle “gri üzerine bir etüt” diye anlatmıştı."
+      de: "1894 plante er das Werk für den Geiger Eugène Ysaÿe und Orchester, als „Studie in Grau“ in Tönen."
+    links: [debussy-nocturnes]
+    source: "app: content/en/pieces/debussy-nocturnes.md (The big picture; Threads); content/research/debussy-nocturnes.md (Facts in the guide)"
+
+  - id: debussy-nocturnes-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "*Nuages* came to Debussy on a stormy day, crossing a bridge in Paris. Besides the clouds, which sound did he remember, now given to the cor anglais?"
+      tr: "*Nuages* Debussy’nin aklına fırtınalı bir günde Paris’te bir köprüden geçerken geldi. Bulutların yanında hangi sesi hatırladı ve İngiliz kornosuna verdi?"
+      de: "*Nuages* kam Debussy an einem stürmischen Tag auf einer Pariser Brücke in den Sinn. Welchen Klang lässt er außer den Wolken das Englischhorn spielen?"
+    options:
+      - { en: "A church bell", tr: "Bir kilise çanı", de: "Eine Kirchenglocke" }
+      - { en: "A boat’s horn", tr: "Bir teknenin düdüğü", de: "Ein Schiffshorn" }
+      - { en: "A barrel organ", tr: "Bir laterna", de: "Eine Drehorgel" }
+      - { en: "A train whistle", tr: "Bir tren düdüğü", de: "Eine Zugpfeife" }
+    answer: 1
+    fact:
+      en: "In the middle of *Nuages*, flute and harp play a simple tune together, built on the five notes of the pentatonic scale."
+      tr: "*Nuages*’ın ortasında flüt ve arp, pentatonik dizinin beş notası üzerine kurulu yalın bir ezgiyi birlikte çalar."
+      de: "In der Mitte von *Nuages* spielen Flöte und Harfe gemeinsam eine schlichte Melodie aus den fünf Tönen der Pentatonik."
+    links: [debussy-nocturnes]
+    source: "app: content/en/pieces/debussy-nocturnes.md (The big picture; I. Nuages); content/research/debussy-nocturnes.md (Facts in the guide)"

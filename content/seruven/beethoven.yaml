@@ -1,0 +1,565 @@
+# Generated from content/drafts/seruven/beethoven.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: beethoven
+moments:
+- id: beethoven-e
+  letter: E
+  free: true
+  year: 1792
+  title:
+    en: From Bonn to Haydn
+    tr: Bonn’dan Haydn’a
+    de: Von Bonn zu Haydn
+  place:
+    en: Bonn · 29 October 1792
+    tr: Bonn · 29 Ekim 1792
+    de: Bonn · 29. Oktober 1792
+  hook_image: beethoven-E
+  cards:
+  - kind: hook
+    text:
+      en: Beethoven, aged 21, is about to leave for Vienna to study with Haydn. A friend writes a farewell in his album.
+      tr: 21 yaşındaki Beethoven, Haydn’la çalışmak için Viyana’ya gitmek üzere. Bir dostu, anı defterine bir veda yazısı yazıyor.
+      de: Beethoven, 21 Jahre alt, bricht bald nach Wien auf, um bei Haydn zu lernen. Ein Freund schreibt ihm einen Abschied ins Stammbuch.
+    status: D
+  - kind: text
+    text:
+      en: That summer Haydn had passed through Bonn on his way home from London. According to a Bonn friend, Beethoven showed him a cantata, and Haydn encouraged him. Now the Elector was sending the young court musician to Vienna, to Haydn.
+      tr: O yaz Haydn, Londra’dan dönerken Bonn’a uğramıştı. Bonn’dan bir arkadaşının anlattığına göre Beethoven ona bir kantat gösterdi, Haydn da onu yüreklendirdi. Şimdi Köln Seçici Prensi genç saray müzisyenini Viyana’ya, Haydn’ın yanına gönderiyordu.
+      de: In jenem Sommer war Haydn auf der Heimreise von London durch Bonn gekommen. Nach dem Bericht eines Bonner Freundes zeigte Beethoven ihm eine Kantate, und Haydn ermutigte ihn. Nun schickte der Kurfürst den jungen Hofmusiker nach Wien, zu Haydn.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Thomas_Hardy_(1757-1804)_-_Joseph_Haydn_(1732%E2%80%931809)_-_PPHC000001_-_Royal_College_of_Music.jpg
+      credit: Thomas Hardy, Portrait of Joseph Haydn, 1791
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Mozart had died in Vienna eleven months before, aged 35. Count Ferdinand Waldstein, Beethoven’s patron, wrote in the album that Mozart’s genius was still in mourning, and that through hard work Beethoven would receive it from Haydn.
+      tr: Mozart on bir ay önce, 35 yaşında Viyana’da ölmüştü. Beethoven’ın hamisi Kont Ferdinand Waldstein anı defterine, Mozart’ın dehasının hâlâ yasta olduğunu, Beethoven’ın çok çalışarak onu Haydn’dan devralacağını yazdı.
+      de: Mozart war elf Monate zuvor in Wien gestorben, mit 35 Jahren. Graf Ferdinand Waldstein, Beethovens Gönner, schrieb ins Stammbuch, Mozarts Genius trauere noch, und Beethoven werde ihn durch unermüdlichen Fleiß aus Haydns Händen empfangen.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Count_von_Waldstein.jpg
+      credit: Antonín Machek, Count Ferdinand von Waldstein, c. 1800
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: quote
+    text:
+      en: "“… Mozart’s spirit from Haydn’s hands.”"
+      tr: "“… Mozart’ın ruhunu Haydn’ın ellerinden.”"
+      de: "„… Mozart’s Geist aus Haydens Händen.“"
+    original: "„Mozart’s Geist aus Haydens Händen“"
+    attribution:
+      en: Count Ferdinand Waldstein, in Beethoven’s album, Bonn, 29 October 1792
+      tr: Kont Ferdinand Waldstein, Beethoven’ın anı defterine, Bonn, 29 Ekim 1792
+      de: Graf Ferdinand Waldstein, in Beethovens Stammbuch, Bonn, 29. Oktober 1792
+    status: D
+  - kind: text
+    text:
+      en: He left early in November. In a notebook he kept his travel costs, among them a tip for a coachman who had driven “like the devil right through the Hessian army”. By 10 November he was in Vienna. He never saw Bonn again.
+      tr: Kasım’ın ilk günlerinde yola çıktı. Yol masraflarını bir deftere yazıyordu; aralarında, arabayı “Hessen ordusunun tam ortasından şeytan gibi” süren bir arabacıya verilen bahşiş de vardı. 10 Kasım’da Viyana’daydı. Bonn’u bir daha hiç görmedi.
+      de: Anfang November reiste er ab. In einem Notizbuch hielt er die Reisekosten fest, darunter ein Trinkgeld für einen Kutscher, der wie der Teufel mitten durch die hessische Armee gefahren war. Am 10. November war er in Wien. Bonn sah er nie wieder.
+    status: D
+  - kind: text
+    text:
+      en: Lessons in counterpoint began soon after. Beethoven’s notebook records small sums such as “chocolate for Haidn and me”, 22 kreuzer. In December came the news that his father had died in Bonn. The lessons lasted until January 1794, when Haydn left for London again.
+      tr: Kontrpuan dersleri kısa süre sonra başladı. Beethoven’ın defterinde “Haidn ve benim için çikolata, 22 kreuzer” gibi küçük harcamalar var. Aralık’ta babasının Bonn’da öldüğü haberi geldi. Dersler, Haydn Ocak 1794’te yeniden Londra’ya gidene dek sürdü.
+      de: Bald begann der Unterricht im Kontrapunkt. Beethovens Notizbuch verzeichnet kleine Ausgaben, etwa 22 Kreuzer für Schokolade für „Haidn“ und ihn selbst. Im Dezember kam die Nachricht, dass sein Vater in Bonn gestorben war. Der Unterricht dauerte bis Januar 1794, als Haydn wieder nach London reiste.
+    status: D
+  - kind: text
+    text:
+      en: 'Haydn, for his part, told the Elector in November 1793 that Beethoven would one day rank among Europe’s greatest composers. The reply was cool: most of the pieces Haydn had sent, the Elector noted, had been written in Bonn before Beethoven left.'
+      tr: 'Haydn ise Kasım 1793’te Seçici Prens’e, Beethoven’ın bir gün Avrupa’nın en büyük bestecileri arasında yer alacağını yazdı. Yanıt soğuktu: Prens, Haydn’ın gönderdiği parçaların çoğunun Beethoven daha Bonn’dan ayrılmadan yazıldığını belirtti.'
+      de: 'Haydn seinerseits schrieb dem Kurfürsten im November 1793, Beethoven werde einmal zu den größten Tonkünstlern Europas zählen. Die Antwort fiel kühl aus: Die meisten der übersandten Stücke, bemerkte der Kurfürst, seien schon in Bonn entstanden, vor Beethovens Abreise.'
+    status: D
+  - kind: listen
+    piece: beethoven-piano-sonata-8
+    text:
+      en: Six years later Vienna knew him above all as a fierce pianist. Hear the sonata he wrote then, in 1798.
+      tr: Altı yıl sonra Viyana onu her şeyden önce ateşli bir piyanist olarak tanıyordu. O sırada, 1798’de yazdığı sonatı dinleyin.
+      de: Sechs Jahre später kannte Wien ihn vor allem als ungestümen Pianisten. Hören Sie die Sonate, die er damals schrieb, 1798.
+    status: D
+  - kind: sources
+    items:
+    - Count Waldstein’s entry in Beethoven’s album, 29 October 1792
+    - Beethoven’s memorandum book, 1792–93, in A. W. Thayer, *The Life of Ludwig van Beethoven*, ed. H. E. Krehbiel (1921)
+    - Haydn to Elector Maximilian Franz, 23 November 1793
+    - F. G. Wegeler and F. Ries, *Biographische Notizen* (1838)
+- id: beethoven-a
+  letter: A
+  free: false
+  year: 1802
+  title:
+    en: The Heiligenstadt Testament
+    tr: Heiligenstadt Vasiyeti
+    de: Das Heiligenstädter Testament
+  place:
+    en: Heiligenstadt, near Vienna · 6 October 1802
+    tr: Heiligenstadt, Viyana yakınları · 6 Ekim 1802
+    de: Heiligenstadt bei Wien · 6. Oktober 1802
+  hook_image: beethoven-A
+  cards:
+  - kind: hook
+    text:
+      en: Beethoven, aged 31, writes his brothers a letter he will never send.
+      tr: 31 yaşındaki Beethoven, kardeşlerine hiç göndermeyeceği bir mektup yazıyor.
+      de: Beethoven, 31 Jahre alt, schreibt seinen Brüdern einen Brief, den er nie abschicken wird.
+    status: D
+  - kind: text
+    text:
+      en: For about four years his hearing had been failing, and he had confided it to only a few friends. In spring 1802 his doctor, Johann Adam Schmidt, sent him out of the city to rest, to Heiligenstadt, a village of vineyards.
+      tr: İşitmesi yaklaşık dört yıldır zayıflıyordu ve bunu yalnızca birkaç arkadaşına açmıştı. 1802 baharında doktoru Johann Adam Schmidt, dinlenmesi için onu şehirden uzaklaştırıp bağlarla çevrili bir köy olan Heiligenstadt’a gönderdi.
+      de: Seit etwa vier Jahren ließ sein Gehör nach, und nur wenigen Freunden hatte er sich anvertraut. Im Frühjahr 1802 schickte ihn sein Arzt Johann Adam Schmidt zur Erholung aus der Stadt, nach Heiligenstadt, in ein Weindorf vor Wien.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Beethoven_Hornemann.jpg
+      credit: Christian Horneman, miniature portrait of Beethoven, 1803 (watercolour on ivory)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'He addressed the letter to his brothers: Carl by name, and a blank space where Johann’s name belonged. He wanted them to understand why he seemed cold and withdrawn. He could not bring himself to say: “Speak louder; shout! for I am deaf!”'
+      tr: 'Mektubu kardeşlerine yazdı: Carl’ın adı yerindeydi, Johann’ınkinin yerinde ise bir boşluk vardı. Neden soğuk ve içine kapanık göründüğünü anlamalarını istiyordu. İnsanlara “Daha yüksek sesle konuşun, bağırın, ben sağırım!” demeye bir türlü dili varmıyordu.'
+      de: 'Er richtete den Brief an seine Brüder: Carl nannte er beim Namen, wo Johanns Name stehen sollte, ließ er eine Lücke. Sie sollten verstehen, warum er so kalt und verschlossen wirkte. Er brachte es nicht über sich, zu sagen: „sprecht lauter, schreyt, denn ich bin Taub“.'
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Beethoven_Heiligenstaedter_Testament.jpg
+      credit: First page of the Testament
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Worst were the walks in the country. Someone beside him would hear a flute in the distance, or a shepherd singing, and he heard nothing. Such moments, he wrote, brought him close to ending his own life.
+      tr: En zoru kır yürüyüşleriydi. Yanındaki biri uzaktan bir flüt ya da şarkı söyleyen bir çoban duyuyor, kendisi hiçbir şey duymuyordu. Yazdığına göre böyle anlar onu neredeyse kendi canına kıymaya götürmüştü.
+      de: Am schlimmsten waren die Spaziergänge auf dem Land. Jemand neben ihm hörte von weitem eine Flöte oder einen Hirten singen, und er hörte nichts. Solche Augenblicke, schrieb er, hätten ihn fast dazu gebracht, sein Leben selbst zu beenden.
+    status: D
+  - kind: quote
+    text:
+      en: "“Art! art alone, deterred me.”"
+      tr: "“Beni yalnızca o, sanat alıkoydu.”"
+      de: "„nur sie die Kunst, sie hielt mich zurück“"
+    original: "„nur sie die Kunst, sie hielt mich zurück“"
+    attribution:
+      en: Beethoven, Heiligenstadt, 6 October 1802 (translated by Lady Wallace, 1866)
+      tr: Beethoven, Heiligenstadt, 6 Ekim 1802
+      de: Beethoven, Heiligenstadt, 6. Oktober 1802
+    status: D
+  - kind: text
+    text:
+      en: He could not leave the world, he went on, before he had brought out all the music he felt was in him. So he would take patience as his guide. Four days later he added a short farewell.
+      tr: İçinde olduğunu hissettiği bütün müziği ortaya koymadan dünyadan ayrılamazdı, diye devam etti. Bundan sonra sabrı kendine rehber edinecekti. Dört gün sonra mektuba kısa bir veda notu ekledi.
+      de: Er könne die Welt nicht verlassen, fuhr er fort, bevor er alles hervorgebracht habe, wozu er sich berufen fühle. Die Geduld wolle er nun zur Führerin wählen. Vier Tage später fügte er einen kurzen Abschied hinzu.
+    status: D
+  - kind: text
+    text:
+      en: Then he put the pages away. No one read them until March 1827, when friends sorting his papers after his death found them. They were printed that October, a quarter of a century after he wrote them.
+      tr: Sonra sayfaları kaldırdı. Mart 1827’ye, ölümünden sonra kâğıtlarını düzenleyen dostları onları bulana dek kimse okumadı. Mektup o yılın ekiminde, yazılışından çeyrek yüzyıl sonra basıldı.
+      de: Dann legte er die Blätter beiseite. Niemand las sie, bis Freunde im März 1827, nach seinem Tod, seine Papiere ordneten und sie fanden. Im Oktober desselben Jahres wurden sie gedruckt, ein Vierteljahrhundert nach ihrer Niederschrift.
+    status: D
+  - kind: listen
+    piece: beethoven-piano-concerto-3
+    text:
+      en: Six months later, on 5 April 1803, he walked on stage in Vienna as the soloist in his Third Piano Concerto.
+      tr: Altı ay sonra, 5 Nisan 1803’te Viyana’da 3. Piyano Konçertosu’nun solisti olarak sahneye çıktı.
+      de: Ein halbes Jahr später, am 5. April 1803, trat er in Wien als Solist seines 3. Klavierkonzerts auf.
+    status: D
+  - kind: sources
+    items:
+    - Beethoven’s letter to his brothers, 6 and 10 October 1802 (Staats- und Universitätsbibliothek Hamburg)
+    - Beethoven, *Briefwechsel*, ed. S. Brandenburg (1996), No. 106
+    - "*Beethoven’s Letters*, trans. Lady Wallace (1866)"
+- id: beethoven-b
+  letter: B
+  free: false
+  year: 1804
+  title:
+    en: The Eroica and Napoleon
+    tr: Eroica ve Napolyon
+    de: Die Eroica und Napoleon
+  place:
+    en: Vienna · May 1804
+    tr: Viyana · Mayıs 1804
+    de: Wien · Mai 1804
+  hook_image: beethoven-B
+  cards:
+  - kind: hook
+    text:
+      en: 'A new symphony is finished. On its title page: “Bonaparte”.'
+      tr: 'Yeni bir senfoni bitti. Başlık sayfasında bir ad var: “Bonaparte”.'
+      de: 'Eine neue Sinfonie ist fertig. Auf dem Titelblatt steht: „Bonaparte“.'
+    status: D
+  - kind: text
+    text:
+      en: 'Beethoven had written his Third Symphony with Napoleon Bonaparte in mind: not an emperor, but the young general and First Consul of France, who to many people in Europe stood for the hopes of the Revolution.'
+      tr: 'Beethoven 3. Senfoni’yi Napolyon Bonaparte’ı düşünerek yazmıştı: Bir imparatoru değil, Avrupa’da pek çok kişinin gözünde Devrim’in umutlarını temsil eden genç generali, Fransa’nın Birinci Konsülü’nü.'
+      de: 'Beethoven hatte seine 3. Sinfonie im Gedanken an Napoleon Bonaparte geschrieben: nicht an einen Kaiser, sondern an den jungen General und Ersten Konsul Frankreichs, der für viele in Europa die Hoffnungen der Revolution verkörperte.'
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Antoine-Jean_Gros_-_Bonaparte_au_pont_d%27Arcole(1796).jpg
+      credit: Antoine-Jean Gros, Bonaparte at the Pont d’Arcole (study), c. 1796, Louvre
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: In May 1804 Napoleon had himself proclaimed emperor. Beethoven’s pupil Ferdinand Ries later wrote that he was the first to bring Beethoven the news, and that Beethoven flew into a rage.
+      tr: Mayıs 1804’te Napolyon kendini imparator ilan ettirdi. Beethoven’ın öğrencisi Ferdinand Ries yıllar sonra, haberi Beethoven’a ilk kendisinin verdiğini ve Beethoven’ın öfkeden kudurduğunu yazdı.
+      de: Im Mai 1804 ließ sich Napoleon zum Kaiser ausrufen. Beethovens Schüler Ferdinand Ries schrieb später, er habe Beethoven als Erster die Nachricht überbracht, und Beethoven sei in Wut geraten.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Ferdinand_Ries_(1821).jpg
+      credit: Charles Picart, engraved portrait of Ferdinand Ries, 1821, Bibliothèque nationale de France (Gallica btv1b8424153b)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: quote
+    text:
+      en: "“So he too is nothing more than an ordinary man!”"
+      tr: "“Demek o da sıradan bir insandan başka bir şey değil!”"
+      de: "„Ist der auch nichts anders, wie ein gewöhnlicher Mensch!“"
+    original: "„Ist der auch nichts anders, wie ein gewöhnlicher Mensch!“"
+    attribution:
+      en: Beethoven, as reported by Ferdinand Ries (1838)
+      tr: Ferdinand Ries’in aktarımıyla Beethoven (1838)
+      de: Beethoven, nach Ferdinand Ries (1838)
+    status: P
+  - kind: text
+    text:
+      en: 'Then, Ries says, Beethoven seized the title page, tore it in two and threw it on the floor. That torn page, if it existed, is lost, and some scholars handle the story with care: Ries wrote it down decades later.'
+      tr: Ries’e göre Beethoven sonra başlık sayfasını kavrayıp ikiye yırttı ve yere fırlattı. Böyle bir yırtık sayfa varsa da bugün kayıp. Bazı araştırmacılar hikâyeye temkinle yaklaşıyor, çünkü Ries onu onlarca yıl sonra yazdı.
+      de: 'Dann, so Ries, packte Beethoven das Titelblatt, riss es entzwei und warf es auf den Boden. Falls es dieses zerrissene Blatt gab, ist es verloren. Manche Fachleute begegnen der Geschichte mit Vorsicht: Ries schrieb sie Jahrzehnte später auf.'
+    status: L
+  - kind: text
+    text:
+      en: What does survive is a copyist’s score in the archive of the Gesellschaft der Musikfreunde in Vienna. On its title page the words “intitolata Bonaparte” have been scraped away so hard that the paper has a hole.
+      tr: Bugüne kalan ise Viyana’daki Gesellschaft der Musikfreunde arşivinde duran, bir kopyacının elinden çıkmış partisyon. Başlık sayfasındaki “intitolata Bonaparte” sözcükleri öyle sert kazınmış ki kâğıt delinmiş.
+      de: Erhalten ist dagegen eine Abschrift der Partitur im Archiv der Gesellschaft der Musikfreunde in Wien. Auf ihrem Titelblatt sind die Worte „intitolata Bonaparte“ so heftig ausradiert, dass ein Loch im Papier entstanden ist.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Eroica_Beethoven_title.jpg
+      credit: Title page of the copy
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Even so, the break was not clean. In August 1804 Beethoven told his publisher the symphony was “really titled Bonaparte”. It appeared in 1806 as *Sinfonia eroica*, “to celebrate the memory of a great man”, dedicated to Prince Lobkowitz.
+      tr: Yine de kopuş kesin değildi. Ağustos 1804’te Beethoven yayıncısına senfoninin “aslında Bonaparte adını taşıdığını” yazdı. Eser 1806’da *Sinfonia eroica* adıyla, “büyük bir insanın anısını kutlamak için” notuyla ve Prens Lobkowitz’e ithafla basıldı.
+      de: Ganz sauber war der Bruch trotzdem nicht. Im August 1804 schrieb Beethoven seinem Verlag, die Sinfonie sei „eigentlich betitelt Ponaparte“. 1806 erschien sie als *Sinfonia eroica*, komponiert, „um das Andenken eines großen Mannes zu feiern“, gewidmet dem Fürsten Lobkowitz.
+    status: D
+  - kind: listen
+    piece: beethoven-symphony-3
+    text:
+      en: Hear the symphony that kept its hero and lost his name.
+      tr: Kahramanını koruyup adını yitiren senfoniyi dinleyin.
+      de: Hören Sie die Sinfonie, die ihren Helden behielt und seinen Namen verlor.
+  - kind: sources
+    items:
+    - Wegeler and Ries, *Biographische Notizen über Ludwig van Beethoven* (1838)
+    - copy of the score, Gesellschaft der Musikfreunde, Vienna
+    - Beethoven to Breitkopf & Härtel, 26 August 1804 (Beethoven-Haus Bonn)
+    - first edition, 1806
+- id: beethoven-f
+  letter: F
+  free: false
+  year: 1805
+  title:
+    en: Fidelio, three times
+    tr: Üç kez Fidelio
+    de: Dreimal Fidelio
+  place:
+    en: Theater an der Wien, Vienna · 20 November 1805
+    tr: Theater an der Wien, Viyana · 20 Kasım 1805
+    de: Theater an der Wien, Wien · 20. November 1805
+  hook_image: beethoven-F
+  cards:
+  - kind: hook
+    text:
+      en: A week after Napoleon’s troops marched into the city, Beethoven’s only opera opens. Many in the hall are French officers.
+      tr: Napolyon’un askerleri şehre gireli bir hafta oldu. Beethoven’ın tek operası sahneleniyor; salondakilerin çoğu Fransız subayı.
+      de: Eine Woche nach dem Einmarsch der Truppen Napoleons hat Beethovens einzige Oper Premiere. Viele im Saal sind französische Offiziere.
+    status: D
+  - kind: text
+    text:
+      en: The opera tells of Leonore, who disguises herself as a young man called Fidelio to rescue her husband from a political prison. Beethoven wanted it called *Leonore*; the theatre billed it as *Fidelio*.
+      tr: Opera, siyasi bir zindandaki kocasını kurtarmak için Fidelio adında genç bir erkek kılığına giren Leonore’u anlatıyor. Beethoven esere *Leonore* adını vermek istemişti; tiyatro afişe *Fidelio* yazdı.
+      de: Die Oper erzählt von Leonore, die sich als junger Mann namens Fidelio verkleidet, um ihren Mann aus einem politischen Gefängnis zu befreien. Beethoven wollte sie *Leonore* nennen; das Theater kündigte sie als *Fidelio* an.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:M%C3%A4hler_-_Ludwig_van_Beethoven,_um_1804-1805.png
+      credit: Joseph Willibrord Mähler, Ludwig van Beethoven, c. 1804–05, Wien Museum
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: The timing could hardly have been worse. Much of Vienna’s nobility had left the city, and the officers had little interest in a German opera. After three nights it was taken off.
+      tr: Zamanlama bundan kötü olamazdı. Viyana soylularının çoğu şehri terk etmişti; subayların ise bir Alman operasına pek ilgisi yoktu. Üç geceden sonra eser kaldırıldı.
+      de: Ungünstiger hätte der Zeitpunkt kaum sein können. Ein großer Teil des Wiener Adels hatte die Stadt verlassen, und die Offiziere interessierten sich wenig für eine deutsche Oper. Nach drei Abenden wurde das Werk abgesetzt.
+    status: P
+  - kind: text
+    text:
+      en: Friends urged him to cut it. His old Bonn friend Stephan von Breuning reworked the text, and a shorter, two-act version ran on 29 March and 10 April 1806, with more success. Then Beethoven fell out with the theatre, and the run ended.
+      tr: Dostları onu kısaltması için sıkıştırdı. Bonn’dan eski arkadaşı Stephan von Breuning metni yeniden düzenledi; daha kısa, iki perdelik sürüm 29 Mart ve 10 Nisan 1806’da daha büyük başarıyla sahnelendi. Ardından Beethoven tiyatroyla bozuştu ve temsiller sona erdi.
+      de: Freunde drängten ihn zu kürzen. Sein alter Bonner Freund Stephan von Breuning überarbeitete den Text, und eine kürzere, zweiaktige Fassung lief am 29. März und 10. April 1806 mit mehr Erfolg. Dann überwarf sich Beethoven mit der Theaterleitung, und die Aufführungen endeten.
+    status: D
+  - kind: text
+    text:
+      en: Eight years later the court opera wanted it again. The poet Georg Friedrich Treitschke reworked the libretto, and Beethoven rewrote much of the music. The opera, he grumbled to Treitschke, would earn him a martyr’s crown.
+      tr: Sekiz yıl sonra saray operası eseri yeniden sahnelemek istedi. Şair Georg Friedrich Treitschke librettoyu elden geçirdi, Beethoven de müziğin büyük kısmını yeniden yazdı. Treitschke’ye yakınırken bu operanın ona bir şehitlik tacı kazandıracağını söyledi.
+      de: Acht Jahre später wollte die Hofoper das Werk wieder spielen. Der Dichter Georg Friedrich Treitschke überarbeitete das Libretto, und Beethoven schrieb einen großen Teil der Musik neu. Die Oper, klagte er Treitschke, werde ihm die Märtyrerkrone einbringen.
+    status: P
+  - kind: text
+    text:
+      en: On 23 May 1814, at the Kärntnertortheater, the final *Fidelio* was a success, and it has held the stage ever since. In the audience, it is said, sat the 17-year-old Franz Schubert, who had sold his schoolbooks to buy a ticket.
+      tr: 23 Mayıs 1814’te Kärntnertor Tiyatrosu’nda son *Fidelio* başarı kazandı ve o günden beri sahneden inmedi. Anlatılana göre salonda, bilet alabilmek için okul kitaplarını satmış 17 yaşındaki Franz Schubert de vardı.
+      de: Am 23. Mai 1814 hatte der endgültige *Fidelio* im Kärntnertortheater Erfolg und hat sich seitdem auf der Bühne gehalten. Im Publikum saß, so wird erzählt, der 17-jährige Franz Schubert, der seine Schulbücher verkauft hatte, um eine Karte zu kaufen.
+    status: L
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Fidelio18140523.jpg
+      credit: Playbill of the first performance of the final version, 23 May 1814, printed by the Vienna court theatre press
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: For this one opera Beethoven wrote four overtures, known today as *Leonore* Nos. 1, 2 and 3 and the *Fidelio* overture. No other work cost him so much trouble, and he never completed another opera.
+      tr: 'Beethoven bu tek opera için dört uvertür yazdı: Bugün *Leonore* 1, 2 ve 3 ile *Fidelio* uvertürü olarak bilinenler. Hiçbir eseri ona bu kadar zahmet çektirmedi ve başka bir operayı hiç tamamlamadı.'
+      de: Für diese eine Oper schrieb Beethoven vier Ouvertüren, heute bekannt als *Leonoren-Ouvertüre* Nr. 1, 2 und 3 und als *Fidelio*-Ouvertüre. Kein anderes Werk kostete ihn so viel Mühe, und eine weitere Oper vollendete er nie.
+    status: D
+  - kind: listen
+    piece: beethoven-egmont-overture
+    text:
+      en: 'Between the versions, in 1810, he wrote music for another drama of freedom against tyranny: Goethe’s *Egmont*.'
+      tr: 'İki sürüm arasında, 1810’da, zorbalığa karşı özgürlüğü anlatan bir başka dram için müzik yazdı: Goethe’nin *Egmont*’u.'
+      de: 'Zwischen den Fassungen, 1810, schrieb er Musik zu einem anderen Drama von Freiheit und Tyrannei: Goethes *Egmont*.'
+    status: D
+  - kind: sources
+    items:
+    - playbill of the Kärntnertortheater, 23 May 1814
+    - Beethoven’s letters to G. F. Treitschke, 1814
+    - A. W. Thayer, *The Life of Ludwig van Beethoven*
+- id: beethoven-g
+  letter: G
+  free: false
+  year: 1812
+  title:
+    en: The letter to the “Immortal Beloved”
+    tr: "“Ölümsüz Sevgili” mektubu"
+    de: Der Brief an die „Unsterbliche Geliebte“
+  place:
+    en: Teplitz, Bohemia · 6 July 1812
+    tr: Teplitz, Bohemya · 6 Temmuz 1812
+    de: Teplitz, Böhmen · 6. Juli 1812
+  hook_image: beethoven-G
+  cards:
+  - kind: hook
+    text:
+      en: Beethoven, aged 41, writes a love letter in pencil. He never names the woman, and the letter is never sent.
+      tr: 41 yaşındaki Beethoven kurşunkalemle bir aşk mektubu yazıyor. Kadının adını hiç yazmıyor; mektup da hiç gönderilmiyor.
+      de: Beethoven, 41 Jahre alt, schreibt mit Bleistift einen Liebesbrief. Den Namen der Frau nennt er nie, und abgeschickt wird der Brief nie.
+    status: D
+  - kind: text
+    text:
+      en: 'He had arrived at four in the morning the day before. The journey had been terrible, he wrote: there were not enough horses, and on a bottomless country road the coach broke down. He was writing in pencil, he told her, with hers.'
+      tr: 'Bir gün önce sabahın dördünde varmıştı. Yolculuk korkunçtu, diye yazdı: At yetmemiş, dipsiz bir köy yolunda araba kırılmıştı. Mektubu kurşunkalemle yazıyordu; kadına söylediğine göre onun kalemiyle.'
+      de: 'Er war am Tag zuvor um vier Uhr morgens angekommen. Die Reise sei schrecklich gewesen, schrieb er: Es fehlte an Pferden, und auf dem grundlosen Landweg brach der Wagen. Er schreibe mit Bleistift, fügte er hinzu, mit ihrem.'
+    status: D
+  - kind: text
+    text:
+      en: 'The letter grew over two days, in three parts: Monday morning, Monday evening, Tuesday morning. He wrote of a love that could last only through sacrifice, and of being apart. Only once, near the end, does he call her his “immortal beloved”.'
+      tr: 'Mektup iki gün içinde, üç bölüm hâlinde büyüdü: pazartesi sabahı, pazartesi akşamı, salı sabahı. Ancak fedakârlıkla yaşayabilecek bir aşktan, ayrılıktan söz etti. Ona “ölümsüz sevgilim” demesi yalnızca bir kez, sona doğru.'
+      de: 'Der Brief entstand in drei Teilen über zwei Tage: Montagmorgen, Montagabend, Dienstagmorgen. Er schrieb von einer Liebe, die nur durch Opfer bestehen könne, und von der Trennung. Nur einmal, gegen Ende, nennt er sie seine „unsterbliche Geliebte“.'
+    status: D
+  - kind: text
+    text:
+      en: 'There is no envelope and no address. After his death the letter was found among his papers; it is now in the Staatsbibliothek zu Berlin. It has no year either: “Monday, 6 July” fits 1795, 1801, 1807, 1812 and 1818.'
+      tr: 'Ne zarfı var ne adresi. Ölümünden sonra kâğıtları arasında bulundu; bugün Berlin Devlet Kütüphanesi’nde. Yılı da yazmıyor: “6 Temmuz pazartesi” 1795, 1801, 1807, 1812 ve 1818’e uyuyor.'
+      de: 'Es gibt weder Umschlag noch Adresse. Nach seinem Tod fand man den Brief in seinem Nachlass; heute liegt er in der Staatsbibliothek zu Berlin. Auch eine Jahreszahl fehlt: „Montags am 6ten Juli“ passt auf 1795, 1801, 1807, 1812 und 1818.'
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:An_die_Unsterbliche_Geliebte_01.png
+      credit: First page of the letter (facsimile reproduced in Harry Goldschmidt, Um die Unsterbliche Geliebte, 1977)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'In 1840 Beethoven’s secretary, Anton Schindler, named Countess Giulietta Guicciardi, and Lady Wallace’s English edition of 1866 dated the letter 1800. Only in the 1950s did a study of the paper’s watermark settle the year: 1812.'
+      tr: '1840’ta Beethoven’ın sekreteri Anton Schindler, Kontes Giulietta Guicciardi’nin adını verdi; Lady Wallace’ın 1866 tarihli İngilizce baskısı ise mektubu 1800 yılına tarihledi. Yıl ancak 1950’lerde, kâğıdın filigranı incelenince kesinleşti: 1812.'
+      de: '1840 nannte Beethovens Sekretär Anton Schindler die Gräfin Giulietta Guicciardi, und Lady Wallaces englische Ausgabe von 1866 datierte den Brief auf 1800. Erst in den 1950er Jahren klärte eine Untersuchung des Wasserzeichens das Jahr: 1812.'
+    status: D
+  - kind: text
+    text:
+      en: And the woman? Two names lead. Antonie Brentano, a Frankfurt merchant’s wife and a friend from Vienna, was in Prague on 3 July 1812, as was Beethoven. Others argue for Josephine Brunsvik, whom he had loved years before. Scholars still disagree.
+      tr: Peki kadın kim? İki ad öne çıkıyor. Frankfurtlu bir tüccarın eşi ve Viyana’dan dostu Antonie Brentano, 3 Temmuz 1812’de Prag’daydı; Beethoven de öyle. Başkaları, yıllar önce sevdiği Josephine Brunsvik’i savunuyor. Araştırmacılar hâlâ uzlaşamadı.
+      de: Und die Frau? Zwei Namen stehen vorn. Antonie Brentano, Frau eines Frankfurter Kaufmanns und Beethovens Freundin aus Wien, war am 3. Juli 1812 in Prag, ebenso wie Beethoven. Andere sprechen sich für Josephine Brunsvik aus, die er Jahre zuvor geliebt hatte. Die Forschung ist bis heute uneins.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Antonie_Brentano3.jpg
+      credit: Joseph Karl Stieler, Antonie Brentano, 1808
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: quote
+    text:
+      en: "“Ever thine. Ever mine. Ever each other’s.”"
+      tr: "“Sonsuza dek senin. Sonsuza dek benim. Sonsuza dek bizim.”"
+      de: "„ewig dein / ewig mein / ewig uns“"
+    original: "„ewig dein / ewig mein / ewig uns“"
+    attribution:
+      en: Beethoven, Teplitz, 7 July 1812 (translated by Lady Wallace, 1866)
+      tr: Beethoven, Teplitz, 7 Temmuz 1812
+      de: Beethoven, Teplitz, 7. Juli 1812
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:An_die_Unsterbliche_Geliebte_10.png
+      credit: Last page of the letter to the Immortal Beloved, Beethoven’s autograph
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: listen
+    piece: beethoven-symphony-7
+    text:
+      en: Part of his Seventh Symphony was written at the same spa, a summer earlier.
+      tr: 7. Senfoni’nin bir bölümü de aynı kaplıca kasabasında, bir yaz önce yazılmıştı.
+      de: Ein Teil seiner 7. Sinfonie entstand im selben Kurort, einen Sommer zuvor.
+    status: D
+  - kind: sources
+    items:
+    - Beethoven’s letter of 6–7 July 1812 (Staatsbibliothek zu Berlin)
+    - Beethoven, *Briefwechsel*, ed. S. Brandenburg, No. 582
+    - "*Beethoven’s Letters*, trans. Lady Wallace (1866)"
+    - M. Solomon, *Beethoven* (1977)
+- id: beethoven-h
+  letter: H
+  free: false
+  year: 1820
+  title:
+    en: The conversation books
+    tr: Konuşma defterleri
+    de: Die Konversationshefte
+  place:
+    en: Vienna · 1818
+    tr: Viyana · 1818
+    de: Wien · 1818
+  hook_image: beethoven-H
+  cards:
+  - kind: hook
+    text:
+      en: Beethoven, 47, can no longer follow a conversation. From now on, the people he talks to write.
+      tr: 47 yaşındaki Beethoven artık bir sohbeti izleyemiyor. Bundan sonra konuştuğu insanlar yazacak.
+      de: Beethoven, 47 Jahre alt, kann einem Gespräch nicht mehr folgen. Von nun an schreiben seine Gesprächspartner.
+    status: D
+  - kind: text
+    text:
+      en: 'His hearing had been failing for twenty years. Now friends, family and visitors wrote their side of the talk in small notebooks he carried with him, and he usually answered aloud. So most pages hold only half a conversation: questions without answers.'
+      tr: 'İşitmesi yirmi yıldır zayıflıyordu. Artık dostları, ailesi ve ziyaretçileri konuşmanın kendilerine düşen kısmını yanında taşıdığı küçük defterlere yazıyor, o da çoğunlukla sesli yanıt veriyordu. Bu yüzden sayfaların çoğunda sohbetin yarısı var: yanıtsız sorular.'
+      de: 'Seit zwanzig Jahren ließ sein Gehör nach. Nun schrieben Freunde, Familie und Besucher ihren Teil des Gesprächs in kleine Hefte, die er bei sich trug, und er antwortete meist mündlich. Die meisten Seiten enthalten darum nur ein halbes Gespräch: Fragen ohne Antworten.'
+    status: D
+  - kind: text
+    text:
+      en: 'Everything went in: shopping lists and errands, newspaper advertisements he copied out, musical ideas, the fight over his nephew Karl. Karl himself, aged thirteen, announces in a restaurant that he is very hungry today.'
+      tr: 'Her şey bu defterlere girdi: alışveriş listeleri ve yapılacak işler, gazeteden kopyaladığı ilanlar, müzik fikirleri, yeğeni Karl için verilen kavga. On üç yaşındaki Karl da bir lokantada o gün çok aç olduğunu yazıyor.'
+      de: 'Alles landete darin: Einkaufszettel und Besorgungen, abgeschriebene Zeitungsanzeigen, musikalische Einfälle, der Streit um seinen Neffen Karl. Karl selbst, dreizehn Jahre alt, verkündet in einem Gasthaus, er sei heute sehr hungrig.'
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Ludwig_van_Beethoven_%C3%BCber_Julie_Guicciardi_sp%C3%A4tere_Gallenberg.jpg
+      credit: Conversation-book entry of February 1823 in Beethoven’s own hand (about Giulietta Guicciardi and her husband), reproduced in R. Bory, Ludwig van Beethoven (1960)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'In April 1825 he fell seriously ill. His doctor, Anton Braunhofer, wrote the orders into a book: no wine, no coffee, no spices of any kind. By May Beethoven was asking him whether he might have white wine, mixed with water.'
+      tr: 'Nisan 1825’te ağır hastalandı. Doktoru Anton Braunhofer talimatlarını bir deftere yazdı: Şarap yok, kahve yok, hiçbir baharat yok. Mayıs’ta Beethoven ona, suyla karıştırılmış biraz beyaz şarap içip içemeyeceğini soruyordu.'
+      de: 'Im April 1825 erkrankte er schwer. Sein Arzt Anton Braunhofer schrieb ihm die Anordnungen in ein Heft: kein Wein, kein Kaffee, keinerlei Gewürze. Im Mai fragte Beethoven bei ihm an, ob er nicht Weißwein trinken dürfe, mit Wasser verdünnt.'
+    status: D
+  - kind: text
+    text:
+      en: After his death most of the books passed to his secretary, Anton Schindler, who sold 136 of them to the Royal Library in Berlin in 1845. Others are lost, perhaps destroyed by Schindler. In 1977 it emerged that he had also forged entries.
+      tr: Ölümünden sonra defterlerin çoğu sekreteri Anton Schindler’in eline geçti; Schindler 1845’te bunların 136’sını Berlin’deki Kraliyet Kütüphanesi’ne sattı. Bir kısmı kayıp; belki de Schindler yok etti. 1977’de, defterlere sahte notlar da eklediği ortaya çıktı.
+      de: Nach seinem Tod gelangten die meisten Hefte an seinen Sekretär Anton Schindler, der 1845 136 davon an die Königliche Bibliothek in Berlin verkaufte. Andere sind verloren, vielleicht von Schindler vernichtet. 1977 kam ans Licht, dass er auch Einträge gefälscht hatte.
+    status: P
+  - kind: text
+    text:
+      en: 'About 140 books survive, most in the Staatsbibliothek zu Berlin. A complete edition began to appear in 1968. Through them we overhear the last ten years of Beethoven’s life, or rather half of them: the half spoken to him.'
+      tr: 'Bugüne yaklaşık 140 defter kaldı; çoğu Berlin Devlet Kütüphanesi’nde. Tam basımları 1968’de yayımlanmaya başladı. Onlar sayesinde Beethoven’ın son on yılına kulak misafiri oluyoruz; daha doğrusu yarısına: ona söylenen yarısına.'
+      de: 'Rund 140 Hefte sind erhalten, die meisten in der Staatsbibliothek zu Berlin. Eine Gesamtausgabe erscheint seit 1968. Durch sie belauschen wir die letzten zehn Jahre seines Lebens, genauer: die Hälfte davon, die Hälfte, die man zu ihm sprach.'
+    status: D
+  - kind: listen
+    piece: beethoven-string-quartet-15
+    text:
+      en: Out of that illness came the slow hymn of thanks at the heart of his String Quartet in A minor.
+      tr: O hastalıktan, La minör 15. Yaylı Dörtlü’nün kalbindeki ağır şükran ilahisi doğdu.
+      de: Aus dieser Krankheit ging der langsame Dankgesang im Zentrum seines Streichquartetts a-Moll hervor.
+    status: D
+  - kind: sources
+    items:
+    - Beethoven’s conversation books (Staatsbibliothek zu Berlin), English edition by T. Albrecht (2018–)
+    - A. W. Thayer, *Life of Beethoven*, ed. E. Forbes (1964)
+    - P. Stadlen, “Schindler’s Beethoven Forgeries”, *The Musical Times*, 1977
+- id: beethoven-c
+  letter: C
+  free: false
+  year: 1824
+  title:
+    en: The Ninth Symphony premiere
+    tr: 9. Senfoni’nin prömiyeri
+    de: Die Uraufführung der Neunten
+  place:
+    en: Kärntnertortheater, Vienna · 7 May 1824
+    tr: Kärntnertor Tiyatrosu, Viyana · 7 Mayıs 1824
+    de: Kärntnertortheater, Wien · 7. Mai 1824
+  hook_image: beethoven-C
+  cards:
+  - kind: hook
+    text:
+      en: Beethoven stands on stage for his new symphony. He can hardly hear a note of it.
+      tr: Beethoven yeni senfonisi için sahnede. Ama ondan neredeyse tek bir nota bile duyamıyor.
+      de: Beethoven steht bei seiner neuen Sinfonie auf der Bühne. Er hört kaum einen Ton davon.
+    status: D
+  - kind: text
+    text:
+      en: It was his first time on a concert stage in ten years. The theatre’s music director, Michael Umlauf, conducted. Beethoven stood beside him, setting the tempo for each movement and beating time from his score.
+      tr: On yıldır ilk kez bir konser sahnesine çıkıyordu. Tiyatronun müzik direktörü Michael Umlauf orkestrayı yönetti. Beethoven onun yanında durup her bölümün temposunu verdi, partisyonuna bakarak tempo tuttu.
+      de: Zum ersten Mal seit zehn Jahren stand er auf einer Konzertbühne. Es dirigierte Michael Umlauf, der Kapellmeister des Theaters. Beethoven stand neben ihm, gab für jeden Satz das Tempo an und schlug aus seiner Partitur den Takt.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Joseph_Karl_Stieler%27s_Beethoven_mit_dem_Manuskript_der_Missa_solemnis.jpg
+      credit: Joseph Karl Stieler, Beethoven with the Manuscript of the Missa solemnis, 1820
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: The orchestra was nearly twice its usual size, and there had been only two full rehearsals. Beethoven had chosen the young soloists himself, among them the soprano Henriette Sontag, 18, and the contralto Caroline Unger, 20.
+      tr: Orkestra her zamankinin neredeyse iki katıydı ve yalnızca iki tam prova yapılabilmişti. Genç solistleri Beethoven kendisi seçmişti; aralarında 18 yaşındaki soprano Henriette Sontag ve 20 yaşındaki kontralto Caroline Unger vardı.
+      de: Das Orchester war fast doppelt so groß wie üblich, und es hatte nur zwei vollständige Proben gegeben. Die jungen Solostimmen hatte Beethoven selbst ausgewählt, darunter die Sopranistin Henriette Sontag, 18 Jahre alt, und die Altistin Caroline Unger, 20.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Karoline_Unger.-Sabathier_Litho.JPG
+      credit: Josef Kriehuber, lithograph portrait of Caroline Unger, 1839, Albertina, Vienna (Wurzbach No. 2301)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: quote
+    text:
+      en: "“O friends, not these sounds!”"
+      tr: "“Ey dostlar, bu sesler değil!”"
+      de: "„O Freunde, nicht diese Töne!“"
+    original: "„O Freunde, nicht diese Töne!“"
+    attribution:
+      en: Beethoven’s own words, which open the singing in the finale
+      tr: Finalde şarkıyı başlatan sözler; Beethoven’ın kendi kaleminden
+      de: Beethovens eigene Worte, mit denen im Finale der Gesang beginnt
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Ninth_Symphony_original.png
+      credit: Page 12 of the autograph score, Staatsbibliothek zu Berlin
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: When the music stopped, the hall broke into applause. Beethoven, still facing the orchestra, did not know. Someone turned him round, and he saw hats and handkerchiefs waving in the air.
+      tr: Müzik susunca salon alkışlarla inledi. Hâlâ orkestraya dönük duran Beethoven’ın bundan haberi yoktu. Biri onu salona doğru çevirdi; havada sallanan şapkaları ve mendilleri gördü.
+      de: Als die Musik verklungen war, brach im Saal Jubel aus. Beethoven, noch dem Orchester zugewandt, merkte nichts. Jemand drehte ihn um, und er sah Hüte und Taschentücher, die in der Luft geschwenkt wurden.
+    status: P
+  - kind: text
+    text:
+      en: Who turned him, and when? Witnesses differ. Some put the moment after the scherzo, in the middle of the symphony; others at the very end. Caroline Unger told the writer George Grove in 1869 that it was at the close, and that she turned him.
+      tr: Onu kim, ne zaman çevirdi? Tanıklar farklı anlatıyor. Kimine göre bu an senfoninin ortasında, scherzodan sonraydı; kimine göre en sonda. Caroline Unger, 1869’da yazar George Grove’a bunun finalde olduğunu ve onu kendisinin çevirdiğini anlattı.
+      de: Wer drehte ihn um, und wann? Die Zeugen widersprechen sich. Manche verlegen den Augenblick in die Mitte der Sinfonie, nach dem Scherzo, andere ans Ende. Caroline Unger erzählte 1869 dem Musikschriftsteller George Grove, es sei am Schluss gewesen, und sie selbst habe ihn umgedreht.
+    status: P
+  - kind: text
+    text:
+      en: On the rest the reports agree. The audience cheered again and again, and waved so that the man who could not hear the applause could at least see it.
+      tr: Geri kalanında anlatılar birleşiyor. Dinleyiciler defalarca coşkuyla alkışladı ve alkışı duyamayan adam hiç değilse görebilsin diye ellerini, şapkalarını salladı.
+      de: Im Übrigen stimmen die Berichte überein. Das Publikum jubelte wieder und wieder und winkte, damit der Mann, der den Beifall nicht hören konnte, ihn wenigstens sah.
+    status: D
+  - kind: listen
+    piece: beethoven-symphony-9
+    text:
+      en: Hear what the audience heard that night, and Beethoven did not.
+      tr: O gece dinleyicilerin duyduğunu, Beethoven’ın ise duyamadığını dinleyin.
+      de: Hören Sie, was das Publikum an jenem Abend hörte und Beethoven nicht.
+  - kind: sources
+    items:
+    - report in the Vienna *Theater-Zeitung*, 1824
+    - George Grove, *Beethoven’s Ninth Symphony* (1882), after Caroline Unger
+    - A. W. Thayer, *Life of Beethoven*
+    - Beethoven’s score (Staatsbibliothek zu Berlin)

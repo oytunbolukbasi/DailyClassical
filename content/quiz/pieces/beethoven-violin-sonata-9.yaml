@@ -1,0 +1,100 @@
+piece: beethoven-violin-sonata-9
+questions:
+  - id: beethoven-violin-sonata-9-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Beethoven wrote the “Kreutzer” Sonata in 1803 for a young virtuoso visiting Vienna. Who?"
+      tr: "Beethoven “Kreutzer” Sonatı’nı 1803’te Viyana’yı ziyaret eden genç bir virtüöz için yazdı. Kim?"
+      de: "Beethoven schrieb die „Kreutzer-Sonate“ 1803 für einen jungen Virtuosen, der Wien besuchte. Wen?"
+    options:
+      - { en: George Bridgetower, tr: George Bridgetower, de: George Bridgetower }
+      - { en: Rodolphe Kreutzer, tr: Rodolphe Kreutzer, de: Rodolphe Kreutzer }
+      - { en: Franz Clement, tr: Franz Clement, de: Franz Clement }
+      - { en: Louis Spohr, tr: Louis Spohr, de: Louis Spohr }
+    answer: 0
+    fact:
+      en: "At the premiere the ink was barely dry: Bridgetower read the slow movement from Beethoven’s own copy, over his shoulder."
+      tr: "İlk seslendirmede mürekkep daha kurumamıştı: Bridgetower yavaş bölümü Beethoven’ın kendi nüshasından, omzunun üzerinden okudu."
+      de: "Bei der Uraufführung war die Tinte kaum trocken: Bridgetower las den langsamen Satz aus Beethovens Niederschrift über dessen Schulter mit."
+    links: [beethoven-violin-sonata-9]
+    source: "app: content/en/pieces/beethoven-violin-sonata-9.md (The big picture); content/research/beethoven-violin-sonata-9.md"
+
+  - id: beethoven-violin-sonata-9-q2
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Rodolphe Kreutzer, who gave the sonata its name, made it famous by playing it often."
+      tr: "Efsane mi, gerçek mi? Sonata adını veren Rodolphe Kreutzer onu sık sık çalarak ünlü yaptı."
+      de: "Mythos oder Wahrheit? Rodolphe Kreutzer, nach dem die Sonate heißt, machte sie bekannt, indem er sie oft spielte."
+    answer: myth
+    verdict:
+      en: "Myth. According to Berlioz, Kreutzer never played it and found it unintelligible."
+      tr: "Efsane. Berlioz’un aktardığına göre Kreutzer eseri hiç çalmadı ve anlaşılmaz buldu."
+      de: "Mythos. Nach Berlioz hat Kreutzer sie nie gespielt und fand sie unverständlich."
+    fact:
+      en: "The dedication went to Kreutzer after Beethoven fell out with Bridgetower, by Bridgetower’s account over a girl."
+      tr: "Beethoven Bridgetower’la arası bozulunca ithafı Kreutzer’e yaptı; Bridgetower’ın anlatımına göre kavga bir kız yüzündendi."
+      de: "Die Widmung ging an Kreutzer, nachdem Beethoven sich mit Bridgetower zerstritten hatte – laut Bridgetower wegen eines Mädchens."
+    links: [beethoven-violin-sonata-9]
+    source: "app: content/en/pieces/beethoven-violin-sonata-9.md (The big picture); content/research/beethoven-violin-sonata-9.md"
+
+  - id: beethoven-violin-sonata-9-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Which writer named a novella after the sonata in 1889, a dark story of jealousy?"
+      tr: "1889’da karanlık bir kıskançlık hikâyesi olan uzun öyküsüne bu sonatın adını veren yazar kim?"
+      de: "Welcher Schriftsteller benannte 1889 eine düstere Novelle über Eifersucht nach der Sonate?"
+    options:
+      - { en: Leo Tolstoy, tr: Lev Tolstoy, de: Lew Tolstoi }
+      - { en: Fyodor Dostoevsky, tr: Fyodor Dostoyevski, de: Fjodor Dostojewski }
+      - { en: Anton Chekhov, tr: Anton Çehov, de: Anton Tschechow }
+      - { en: Ivan Turgenev, tr: İvan Turgenyev, de: Iwan Turgenjew }
+    answer: 0
+    fact:
+      en: "Janáček’s String Quartet No. 1 (1923) takes its title from Tolstoy’s story."
+      tr: "Janáček’in 1. Yaylı Dörtlüsü (1923) de adını Tolstoy’un öyküsünden alır."
+      de: "Janáčeks 1. Streichquartett (1923) hat seinen Titel von Tolstois Erzählung."
+    links: [beethoven-violin-sonata-9]
+    source: "app: content/en/pieces/beethoven-violin-sonata-9.md (The big picture); content/research/beethoven-violin-sonata-9.md"
+
+  - id: beethoven-violin-sonata-9-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "How did Beethoven himself describe the style of the “Kreutzer” Sonata?"
+      tr: "Beethoven “Kreutzer” Sonatı’nın üslubunu kendisi nasıl tanımladı?"
+      de: "Wie beschrieb Beethoven selbst den Stil der „Kreutzer-Sonate“?"
+    options:
+      - { en: Almost like a concerto, tr: Neredeyse bir konçerto gibi, de: Fast wie ein Konzert }
+      - { en: Like a song without words, tr: Sözsüz bir şarkı gibi, de: Wie ein Lied ohne Worte }
+      - { en: In the old church style, tr: Eski kilise üslubunda, de: Im alten Kirchenstil }
+      - { en: Like a set of country dances, tr: Bir dizi köy dansı gibi, de: Wie eine Folge von Ländlern }
+    answer: 0
+    fact:
+      en: "Its finale was first written for an earlier A major sonata, Op. 30 No. 1, and moved here."
+      tr: "Finali aslında daha önceki bir La majör sonat (Op. 30 No. 1) için yazılmış, sonra buraya taşınmıştı."
+      de: "Das Finale war ursprünglich für eine frühere A-Dur-Sonate, op. 30 Nr. 1, bestimmt und wurde hierher übernommen."
+    links: [beethoven-violin-sonata-9]
+    source: "app: content/en/pieces/beethoven-violin-sonata-9.md (The big picture, “in a very concertante style, almost like a concerto”); content/research/beethoven-violin-sonata-9.md"
+
+  - id: beethoven-violin-sonata-9-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "The sonata is “in A major”, yet the fierce main body of the first movement is in another key. Which?"
+      tr: "Sonat “La majör”dür, ama birinci bölümün öfkeli ana gövdesi başka bir tondadır. Hangisi?"
+      de: "Die Sonate steht „in A-Dur“, doch der wilde Hauptteil des ersten Satzes steht in einer anderen Tonart. In welcher?"
+    options:
+      - { en: A minor, tr: La minör, de: a-Moll }
+      - { en: D major, tr: Re majör, de: D-Dur }
+      - { en: F major, tr: Fa majör, de: F-Dur }
+      - { en: C major, tr: Do majör, de: C-Dur }
+    answer: 0
+    fact:
+      en: "Only the opening bars and the finale belong to A major; the calm middle movement is a set of variations in F major."
+      tr: "La majöre yalnızca açılış ölçüleri ve final aittir; aradaki sakin bölüm Fa majörde bir varyasyonlar dizisidir."
+      de: "Nur die ersten Takte und das Finale stehen in A-Dur; der ruhige Mittelsatz ist eine Variationenfolge in F-Dur."
+    links: [beethoven-violin-sonata-9]
+    source: "app: content/en/pieces/beethoven-violin-sonata-9.md (Movements; Threads, “A minor and A major”); content/research/beethoven-violin-sonata-9.md"

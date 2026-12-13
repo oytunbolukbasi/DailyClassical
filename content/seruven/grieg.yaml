@@ -1,0 +1,318 @@
+# Generated from content/drafts/seruven/grieg.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: grieg
+moments:
+- id: grieg-a
+  letter: A
+  free: true
+  year: 1864
+  title:
+    en: Nordraak
+    tr: Nordraak
+    de: Nordraak
+  place:
+    en: Copenhagen · 1864
+    tr: Kopenhag · 1864
+    de: Kopenhagen · 1864
+  hook_image: grieg-A
+  cards:
+  - kind: hook
+    text:
+      en: Two young Norwegians become friends. One of them has just written the tune of a future national anthem.
+      tr: İki genç Norveçli dost oluyor. Biri, ileride ulusal marş olacak bir ezgiyi henüz bestelemiş.
+      de: Zwei junge Norweger werden Freunde. Einer von ihnen hat gerade die Melodie einer künftigen Nationalhymne geschrieben.
+    status: D
+  - kind: text
+    text:
+      en: Edvard Grieg had studied at the Leipzig Conservatory from the age of fifteen and came home steeped in German music. In 1863 he moved to Copenhagen, where the leading composer was Niels Gade, once Mendelssohn’s friend and colleague in Leipzig.
+      tr: Edvard Grieg on beş yaşından itibaren Leipzig Konservatuvarı’nda okumuş, Alman müziğiyle yoğrulmuş olarak dönmüştü. 1863’te Kopenhag’a yerleşti. Şehrin önde gelen bestecisi, bir zamanlar Leipzig’de Mendelssohn’un dostu ve meslektaşı olan Niels Gade’ydi.
+      de: Edvard Grieg hatte ab fünfzehn am Leipziger Konservatorium studiert und kam ganz von deutscher Musik geprägt zurück. 1863 zog er nach Kopenhagen. Dort gab Niels Gade den Ton an, einst in Leipzig Freund und Kollege Mendelssohns.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Edvard_Grieg_by_Selmer_1858.jpg
+      credit: Selmer’s photograph of Grieg at about 15
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: There he grew close to Rikard Nordraak, a year older, a cousin of the writer Bjørnstjerne Bjørnson and a fierce patriot. Nordraak had set Bjørnson’s poem “Ja, vi elsker”, first sung on Norway’s national day in 1864. It became the national anthem.
+      tr: Orada kendisinden bir yaş büyük Rikard Nordraak’la yakın dost oldu. Yazar Bjørnstjerne Bjørnson’un kuzeni olan Nordraak ateşli bir yurtseverdi. Bjørnson’un “Ja, vi elsker” şiirini bestelemişti; ezgi ilk kez 1864’te Norveç’in ulusal gününde söylendi ve ulusal marş oldu.
+      de: Dort freundete er sich eng mit Rikard Nordraak an, ein Jahr älter, Vetter des Dichters Bjørnstjerne Bjørnson und glühender Patriot. Nordraak hatte Bjørnsons Gedicht „Ja, vi elsker“ vertont; das Lied erklang zum ersten Mal am Nationalfeiertag 1864 und wurde zur Nationalhymne.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Portrett_av_Rikard_Nordraak_(1842-1866).jpg
+      credit: Goepel’s carte de visite of Nordraak. Nasjonalbiblioteket, CC BY 2.0
+      license_url: https://creativecommons.org/licenses/by/2.0/
+  - kind: text
+    text:
+      en: 'Many accounts quote Grieg: “It was as though scales fell from my eyes; through him, for the first time, I became acquainted with the Northern folk-music and with my own bent.” He later regretted the jibe at Gade that came with it.'
+      tr: 'Pek çok kaynak Grieg’in şu sözünü aktarır: “Sanki gözlerimden perde kalktı; onun sayesinde Kuzey halk müziğini ve kendi yatkınlığımı ilk kez tanıdım.” Grieg, bu sözün devamındaki Gade’ye yönelik iğneden sonradan pişmanlık duydu.'
+      de: 'Oft wird Grieg mit dem Satz zitiert, es sei ihm wie Schuppen von den Augen gefallen: Durch Nordraak habe er zum ersten Mal die nordische Volksmusik und seine eigene Natur kennengelernt. Die Spitze gegen Gade, die dazugehört, bedauerte er später.'
+    status: P
+  - kind: text
+    text:
+      en: In the winter of 1864–65 the two friends and three Danish colleagues founded Euterpe, a society for new Nordic music; its first concert was on 18 March 1865. Grieg dedicated his Humoresques for piano, Op. 6, to Nordraak.
+      tr: 1864–65 kışında iki dost, üç Danimarkalı meslektaşlarıyla birlikte yeni İskandinav müziğini tanıtmak için Euterpe derneğini kurdu; ilk konser 18 Mart 1865’te verildi. Grieg piyano için yazdığı Humoreskler’i (Op. 6) Nordraak’a ithaf etti.
+      de: Im Winter 1864/65 gründeten die beiden Freunde mit drei dänischen Kollegen den Verein Euterpe für neue nordische Musik; das erste Konzert fand am 18. März 1865 statt. Grieg widmete Nordraak seine Humoresken für Klavier op. 6.
+    status: P
+  - kind: text
+    text:
+      en: That autumn Nordraak fell ill in Berlin with tuberculosis, while Grieg spent the winter in Rome. Nordraak died on 20 March 1866, aged 23. Only his host and one old acquaintance followed his coffin.
+      tr: O sonbahar Nordraak Berlin’de vereme yakalandı; Grieg ise kışı Roma’da geçiriyordu. Nordraak 20 Mart 1866’da, 23 yaşında öldü. Tabutunun ardından yalnızca evinde kaldığı kişi ve eski bir tanıdığı yürüdü.
+      de: In jenem Herbst erkrankte Nordraak in Berlin an Tuberkulose, während Grieg den Winter in Rom verbrachte. Nordraak starb am 20. März 1866, mit 23 Jahren. Seinem Sarg folgten nur sein Gastgeber und ein alter Bekannter.
+    status: D
+  - kind: text
+    text:
+      en: 'When the news reached him, Grieg wrote a funeral march for piano, dated 6 April 1866. In 1904 he asked for it at his own burial: his Nordraak march, “which I always carry with me when I travel”, played “as beautifully as possible”.'
+      tr: Haber kendisine ulaşınca Grieg piyano için bir cenaze marşı yazdı; el yazması 6 Nisan 1866 tarihini taşıyor. 1904’te bu Nordraak marşının, “yolculuklarımda hep yanımda taşıdığım” marşın, kendi cenazesinde “olabildiğince güzel” çalınmasını istedi.
+      de: Als ihn die Nachricht erreichte, schrieb Grieg einen Trauermarsch für Klavier; das Manuskript ist auf den 6. April 1866 datiert. 1904 wünschte er, dieser Nordraak-Marsch, den er auf Reisen stets bei sich trage, solle bei seiner eigenen Beisetzung so schön wie möglich gespielt werden.
+    status: D
+  - kind: listen
+    piece: grieg-piano-concerto
+    text:
+      en: Two years later Grieg wrote a piano concerto that sounds Norwegian from its very first bars.
+      tr: İki yıl sonra Grieg, ilk ölçülerinden itibaren Norveçli tınlayan bir piyano konçertosu yazdı.
+      de: Zwei Jahre später schrieb Grieg ein Klavierkonzert, das von den ersten Takten an norwegisch klingt.
+    status: D
+  - kind: sources
+    items:
+    - Henry T. Finck, *Grieg and His Music* (1909)
+    - Grieg to the music dealer Rabe, 29 December 1904
+    - Store norske leksikon, “Rikard Nordraak”
+- id: grieg-b
+  letter: B
+  free: false
+  year: 1870
+  title:
+    en: Liszt plays the concerto
+    tr: Liszt konçertoyu çalıyor
+    de: Liszt spielt das Konzert
+  place:
+    en: Rome · spring 1870
+    tr: Roma · 1870 baharı
+    de: Rom · Frühjahr 1870
+  hook_image: grieg-B
+  cards:
+  - kind: hook
+    text:
+      en: Franz Liszt opens the manuscript of a piano concerto he has never seen. Its composer, Edvard Grieg, is 26.
+      tr: Franz Liszt, daha önce hiç görmediği bir piyano konçertosunun el yazmasını açıyor. Bestecisi Edvard Grieg 26 yaşında.
+      de: Franz Liszt schlägt das Manuskript eines Klavierkonzerts auf, das er nie zuvor gesehen hat. Der Komponist, Edvard Grieg, ist 26.
+    status: D
+  - kind: text
+    text:
+      en: It had begun with a letter. In December 1868 Liszt wrote to Grieg out of the blue, praising his first violin sonata. Grieg had sent him nothing. The letter helped him win a state travel grant, and in autumn 1869 he set off for Rome.
+      tr: Her şey bir mektupla başlamıştı. Aralık 1868’de Liszt hiç beklenmedik bir anda Grieg’e yazıp 1. Keman Sonatı’nı övdü. Grieg ona hiçbir şey göndermemişti. Bu mektup devlet seyahat bursu almasına yardım etti ve Grieg 1869 sonbaharında Roma’ya doğru yola çıktı.
+      de: Begonnen hatte es mit einem Brief. Im Dezember 1868 schrieb Liszt Grieg unaufgefordert und lobte seine erste Violinsonate. Grieg hatte ihm nichts geschickt. Der Brief verhalf ihm zu einem staatlichen Reisestipendium, und im Herbst 1869 brach er nach Rom auf.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Franz_Liszt_c1869_by_Franz_Seraph_Hanfstaengl.jpg
+      credit: Hanfstaengl’s Liszt, c. 1869
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: At their first meeting Liszt asked to hear the sonata. Then he played it himself at sight, violin and piano parts at once, “root and branch”, Grieg told his parents. Grieg also played him his funeral march for Nordraak.
+      tr: İlk buluşmalarında Liszt sonatı dinlemek istedi. Sonra eseri ilk görüşte kendisi çaldı, keman ve piyano partisini bir arada; Grieg anne babasına onun eseri baştan sona eksiksiz çaldığını yazdı. Grieg de ona Nordraak için yazdığı cenaze marşını çaldı.
+      de: Beim ersten Treffen wollte Liszt die Sonate hören. Dann spielte er sie selbst vom Blatt, Violin- und Klavierstimme zugleich, vollständig, wie Grieg den Eltern schrieb. Grieg spielte ihm auch seinen Trauermarsch für Nordraak vor.
+    status: D
+  - kind: text
+    text:
+      en: Weeks later Grieg brought the manuscript of his concerto, just back from Leipzig. Would he play it? Grieg said he could not. “Very well, then,” said Liszt, “I will show you that I also cannot.” And he played it at sight.
+      tr: Birkaç hafta sonra Grieg, Leipzig’den yeni gelen konçertosunun el yazmasını getirdi. Kendisi çalar mıydı? Grieg çalamayacağını söyledi. Liszt, “Pekâlâ, o halde ben de çalamadığımı göstereyim size” dedi ve eseri ilk görüşte çaldı.
+      de: Einige Wochen später brachte Grieg das Manuskript seines Konzerts mit, gerade aus Leipzig zurück. Ob er es spielen wolle? Grieg verneinte. Dann, sagte Liszt, werde er eben zeigen, dass er es auch nicht könne – und spielte es vom Blatt.
+    status: D
+  - kind: text
+    text:
+      en: 'He took the first movement too fast, Grieg admitted, but played the cadenza best of all. Near the end of the finale he got up, strode across the hall singing the theme aloud, and cried: “G, G, not G sharp! Splendid!”'
+      tr: 'Grieg’in kabul ettiğine göre Liszt ilk bölümü fazla hızlı aldı, ama en güzel çaldığı yer kadans oldu. Finalin sonuna doğru ayağa kalktı, temayı yüksek sesle söyleyerek salonda büyük adımlarla yürüdü ve haykırdı: “Sol, Sol, Sol diyez değil! Harika!”'
+      de: Den ersten Satz nahm er zu schnell, gab Grieg zu, die Kadenz aber spielte er am allerbesten. Gegen Ende des Finales stand er auf, schritt durch den Saal, sang das Thema laut mit und rief, G und nicht Gis, großartig!
+    status: D
+  - kind: quote
+    text:
+      en: "“Keep steadily on; I tell you, you have the capability, and – do not let them intimidate you!”"
+      tr: "“Böyle devam edin; size söylüyorum, sizde bu cevher var. Ve sakın gözünüzü korkutmalarına izin vermeyin!”"
+      de: "„Fahren Sie fort, ich sage Ihnen, Sie haben das Zeug dazu, und – lassen Sie sich nicht abschrecken!“"
+    original: "„Fahren Sie fort, ich sage Ihnen, Sie haben das Zeug dazu, und – lassen Sie sich nicht abschrecken!“"
+    attribution:
+      en: Franz Liszt to Grieg, Rome, 1870, as Grieg told his parents
+      tr: Franz Liszt’ten Grieg’e, Roma, 1870; Grieg’in anne babasına aktardığı biçimiyle
+      de: Franz Liszt zu Grieg, Rom, 1870, nach Griegs Brief an seine Eltern
+    status: P
+  - kind: text
+    text:
+      en: Grieg wrote that he would recall these words whenever disappointment came. Liszt also suggested giving one tune to the trumpet; Grieg tried it, then changed it back. He went on revising the concerto until weeks before his death.
+      tr: Grieg, hayal kırıklığına uğradığı her an bu sözleri hatırlayacağını yazdı. Liszt bir ezginin trompete verilmesini de önerdi; Grieg bunu denedi, sonra eski haline döndürdü. Konçertoyu ölümünden birkaç hafta öncesine dek düzeltmeyi sürdürdü.
+      de: Grieg schrieb, an diese Worte werde er in jeder Enttäuschung denken. Liszt regte außerdem an, eine Melodie der Trompete zu geben; Grieg versuchte es und nahm es später zurück. An dem Konzert feilte er bis wenige Wochen vor seinem Tod.
+    status: D
+  - kind: listen
+    piece: grieg-piano-concerto
+    text:
+      en: Listen for the end of the finale, where Liszt leapt up and sang along.
+      tr: Liszt’in ayağa fırlayıp eşlik ettiği final sonunu dinleyin.
+      de: Achten Sie auf den Schluss des Finales, bei dem Liszt aufsprang und mitsang.
+    status: D
+  - kind: sources
+    items:
+    - Grieg’s letters to his parents, 17 February and 9 April 1870
+    - Liszt to Grieg, 29 December 1868
+    - Henry T. Finck, *Grieg and His Music* (1909)
+- id: grieg-d
+  letter: D
+  free: false
+  year: 1888
+  title:
+    en: Three composers at one table
+    tr: Bir masada üç besteci
+    de: Drei Komponisten an einem Tisch
+  place:
+    en: Leipzig · 1 January 1888
+    tr: Leipzig · 1 Ocak 1888
+    de: Leipzig · 1. Januar 1888
+  hook_image: grieg-D
+  cards:
+  - kind: hook
+    text:
+      en: At a New Year dinner, Edvard Grieg sits down between Brahms and Tchaikovsky. His wife has just refused to.
+      tr: Bir yılbaşı yemeğinde Edvard Grieg, Brahms’la Çaykovski’nin arasına oturuyor. Karısı az önce oturmak istememiş.
+      de: Bei einem Neujahrsessen setzt sich Edvard Grieg zwischen Brahms und Tschaikowsky. Seine Frau hat sich eben geweigert.
+    status: P
+  - kind: text
+    text:
+      en: Grieg knew Leipzig well. He had studied at its conservatory, and his publisher, C. F. Peters, was based in the city. On 10 December 1887 he and the violinist Adolph Brodsky gave the first performance there of his new violin sonata.
+      tr: Grieg Leipzig’i iyi tanıyordu. Şehrin konservatuvarında okumuştu; yayıncısı C. F. Peters de oradaydı. 10 Aralık 1887’de kemancı Adolph Brodsky’yle birlikte yeni keman sonatını orada ilk kez seslendirdi.
+      de: Grieg kannte Leipzig gut. Er hatte am dortigen Konservatorium studiert, und sein Verlag, C. F. Peters, saß in der Stadt. Am 10. Dezember 1887 spielte er dort mit dem Geiger Adolph Brodsky die Uraufführung seiner neuen Violinsonate.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Portrett_av_Edvard_Grieg,_ca_1886_(7201577248).jpg
+      credit: Grieg, c. 1886
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'Brodsky, born in Russia, taught in Leipzig. On New Year’s Day Brahms was at his flat, rehearsing his new piano trio with Brodsky and the cellist Julius Klengel. In the middle of it a guest arrived: Tchaikovsky, in town to conduct his own music.'
+      tr: 'Rusya doğumlu Brodsky Leipzig’de ders veriyordu. Yılbaşı günü Brahms onun evindeydi; yeni piyanolu üçlüsünü Brodsky ve viyolonselci Julius Klengel’le prova ediyordu. Provanın ortasında bir konuk geldi: Kendi eserlerini yönetmek için şehirde bulunan Çaykovski.'
+      de: 'Brodsky, in Russland geboren, unterrichtete in Leipzig. Am Neujahrstag war Brahms in seiner Wohnung und probte mit Brodsky und dem Cellisten Julius Klengel sein neues Klaviertrio. Mitten in die Probe kam ein Gast: Tschaikowsky, der in der Stadt eigene Werke dirigierte.'
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:AdolphBrodsky.jpg
+      credit: Falk’s photograph of Brodsky, 1891–94
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Then the Griegs walked in. Tchaikovsky later described a very short, fragile-looking man with fair hair brushed back, a thin, almost boyish beard, and blue eyes, “irresistibly fascinating”. He felt drawn to him at once, and to Nina too.
+      tr: 'Sonra Grieg çifti içeri girdi. Çaykovski sonradan çok kısa boylu, kırılgan görünümlü bir adamı anlattı: Geriye taranmış sarı saçlar, ince, neredeyse çocuksu bir sakal ve karşı konulmaz biçimde büyüleyici mavi gözler. Ona da Nina’ya da hemen ısındı.'
+      de: Dann traten die Griegs ein. Tschaikowsky beschrieb später einen sehr kleinen, zerbrechlich wirkenden Mann mit zurückgekämmtem blondem Haar, einem dünnen, fast knabenhaften Bart und blauen Augen von unwiderstehlichem Zauber. Er fühlte sich sofort zu ihm hingezogen, und auch zu Nina.
+    status: D
+  - kind: quote
+    text:
+      en: "“I cannot sit between these two. It makes me feel so nervous.”"
+      tr: "“Bu ikisinin arasında oturamam. Beni çok geriyor.”"
+      de: "„Ich kann nicht zwischen diesen beiden sitzen. Das macht mich so nervös.“"
+    original: "“I cannot sit between these two. It makes me feel so nervous.”"
+    attribution:
+      en: Nina Grieg at dinner, as Anna Brodsky remembered it (1904)
+      tr: Nina Grieg, yemekte; Anna Brodsky’nin hatırladığı biçimiyle (1904)
+      de: Nina Grieg beim Essen, nach der Erinnerung von Anna Brodsky (1904)
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Nina_Grieg_portrait_(5804390578).jpg
+      credit: Elliott & Fry’s portrait of Nina Grieg
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Grieg jumped up – “But I have the courage” – and changed places with her, so the three composers sat side by side. Brahms helped himself to the strawberry jam and joked that no one else would get any. To Anna it felt like a children’s party.
+      tr: Grieg, “Ama bende o cesaret var” diyerek yerinden fırladı ve karısıyla yer değiştirdi; böylece üç besteci yan yana oturdu. Brahms çilek reçeline uzandı ve başkasına kalmayacağını söyleyerek şakalaştı. Anna’ya göre sofra bir çocuk eğlencesine benziyordu.
+      de: Grieg sprang auf – er habe den Mut – und tauschte mit ihr den Platz, sodass die drei Komponisten nebeneinander saßen. Brahms nahm sich von der Erdbeermarmelade und scherzte, für die anderen bleibe nichts übrig. Anna kam die Runde vor wie ein Kinderfest.
+    status: P
+  - kind: text
+    text:
+      en: The liking was mutual. After a rehearsal of Tchaikovsky’s First Suite, Grieg left him a card full of praise. Tchaikovsky wrote that Grieg’s melodies had warmth and passion and caught the beauty of Norway’s scenery. Later that year he dedicated his overture Hamlet to Grieg.
+      tr: Hayranlık karşılıklıydı. Çaykovski’nin 1. Süit’inin provasından sonra Grieg ona övgü dolu bir kart bıraktı. Çaykovski de Grieg’in ezgilerinde sıcaklık ve tutku bulunduğunu, Norveç manzarasının güzelliğini yansıttıklarını yazdı. O yıl *Hamlet* uvertürünü Grieg’e ithaf etti.
+      de: Die Zuneigung beruhte auf Gegenseitigkeit. Nach einer Probe von Tschaikowskys 1. Suite hinterließ Grieg ihm eine Karte voller Lob. Tschaikowsky schrieb, Griegs Melodien hätten Wärme und Leidenschaft und fingen die Schönheit der norwegischen Landschaft ein. Noch im selben Jahr widmete er Grieg seine Fantasie-Ouvertüre *Hamlet*.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Tchaikovsky_by_Reutlinger.jpg
+      credit: Reutlinger’s Tchaikovsky, 1888
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: listen
+    piece: grieg-holberg-suite
+    text:
+      en: Tchaikovsky heard warmth and passion in Grieg’s melodies. Hear them in the suite for strings first played in Bergen three years before that dinner.
+      tr: Çaykovski, Grieg’in ezgilerinde sıcaklık ve tutku duymuştu. O yemekten üç yıl önce Bergen’de ilk kez çalınan yaylılar süitinde siz de duyun.
+      de: Tschaikowsky hörte Wärme und Leidenschaft in Griegs Melodien. Hören Sie sie in der Suite für Streicher, die drei Jahre vor jenem Essen in Bergen zum ersten Mal erklang.
+    status: D
+  - kind: sources
+    items:
+    - Tchaikovsky, *Autobiographical Account of a Tour Abroad in 1888*, trans. Rosa Newmarch (1900)
+    - Anna Brodsky, *Recollections of a Russian Home* (1904)
+    - Henle preface to Grieg’s Violin Sonata No. 3
+- id: grieg-c
+  letter: C
+  free: false
+  year: 1903
+  title:
+    en: Hissed in Paris
+    tr: Paris’te yuhalanan
+    de: In Paris ausgepfiffen
+  place:
+    en: Théâtre du Châtelet, Paris · 19 April 1903
+    tr: Théâtre du Châtelet, Paris · 19 Nisan 1903
+    de: Théâtre du Châtelet, Paris · 19. April 1903
+  hook_image: grieg-C
+  cards:
+  - kind: hook
+    text:
+      en: Grieg, 59, steps up to conduct. Applause, then whistles and shouts.
+      tr: 59 yaşındaki Grieg orkestrayı yönetmek için kürsüye çıkıyor. Önce alkış, sonra ıslıklar ve bağırışlar.
+      de: Grieg, 59, tritt ans Pult. Erst Beifall, dann Pfiffe und Zwischenrufe.
+    status: D
+  - kind: text
+    text:
+      en: Four years earlier, a French military court at Rennes had again found Captain Alfred Dreyfus guilty of treason. He was innocent, and much of Europe saw the verdict as an injustice driven by hatred of Jews. Grieg was among the outraged.
+      tr: Dört yıl önce Rennes’deki bir Fransız askeri mahkemesi, Yüzbaşı Alfred Dreyfus’ü yeniden vatana ihanetten suçlu bulmuştu. Dreyfus masumdu; Avrupa’nın büyük bölümü kararı Yahudi düşmanlığının yön verdiği bir haksızlık olarak gördü. Grieg de öfkelenenler arasındaydı.
+      de: Vier Jahre zuvor hatte ein französisches Kriegsgericht in Rennes Hauptmann Alfred Dreyfus erneut des Landesverrats schuldig gesprochen. Dreyfus war unschuldig, und viele in Europa sahen in dem Urteil ein Unrecht aus Judenhass. Auch Grieg war empört.
+    status: D
+  - kind: text
+    text:
+      en: 'That September the conductor Édouard Colonne invited him to Paris. On 12 September 1899 Grieg declined: after the verdict he could not bring himself to come to France. The letter was printed in the press, and French nationalists were furious.'
+      tr: 'O eylül şef Édouard Colonne onu Paris’e davet etti. Grieg 12 Eylül 1899’da daveti geri çevirdi: Bu karardan sonra Fransa’ya gelmeye gönlü razı olmuyordu. Mektup gazetelerde yayımlandı ve Fransız milliyetçileri öfkeden kudurdu.'
+      de: 'Im selben September lud ihn der Dirigent Édouard Colonne nach Paris ein. Am 12. September 1899 sagte Grieg ab: Nach diesem Urteil könne er sich nicht entschließen, nach Frankreich zu kommen. Der Brief erschien in der Presse, und die französischen Nationalisten tobten.'
+    status: D
+  - kind: text
+    text:
+      en: 'Hate mail arrived daily. One Paris paper, meaning it as an insult, addressed him as a “Jewish musical composer”. He was not, and he did not mind: “There! I am proud of it!” he wrote to Colonne.'
+      tr: Her gün nefret mektupları geliyordu. Bir Paris gazetesi, aşağılamak niyetiyle, ona “Yahudi besteci” diye hitap etti. Grieg Yahudi değildi ve buna aldırmadı. Colonne’a “İşte! Bununla gurur duyuyorum!” diye yazdı.
+      de: 'Täglich kamen Hassbriefe. Eine Pariser Zeitung, die es als Beleidigung meinte, nannte ihn einen jüdischen Komponisten. Er war es nicht, und es störte ihn nicht: Er sei stolz darauf, schrieb er an Colonne.'
+    status: D
+  - kind: text
+    text:
+      en: 'In 1903 Colonne invited him again, and Grieg accepted. His opponents demanded that “the insulter of France” be shown the door. On the day the hall was packed and hundreds were turned away. Applause, then whistles and cries: “Apologise!”'
+      tr: '1903’te Colonne onu yeniden davet etti, Grieg de kabul etti. Karşıtları, “Fransa’ya hakaret eden” adamın kapı dışarı edilmesini istedi. Konser günü salon tıklım tıklımdı, yüzlerce kişi kapıda kaldı. Önce alkış, sonra ıslıklar ve bağırışlar: “Özür dile!”'
+      de: 1903 lud Colonne ihn erneut ein, und Grieg sagte zu. Seine Gegner verlangten, man solle dem Beleidiger Frankreichs die Tür weisen. Am Konzerttag war der Saal überfüllt, Hunderte fanden keinen Einlass. Erst Beifall, dann Pfiffe und Rufe, er solle sich entschuldigen.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Place_du_Chatelet,_Paris,_France,_ca._1890-1900.jpg
+      credit: Place du Châtelet, c. 1890–1900
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Grieg waited calmly, then began. Raoul Pugno played the Piano Concerto, and Grieg conducted his Peer Gynt music. “I have in my old days succeeded at last in getting hissed,” he wrote afterwards. Without the hissing, he added, the success might have been smaller.
+      tr: 'Grieg sakince bekledi, sonra başladı. Raoul Pugno Piyano Konçertosu’nu çaldı, Grieg de Peer Gynt müziğini yönetti. Sonradan şöyle yazdı: “Yaşlılığımda sonunda ıslıklanmayı da başardım.” Islıklar olmasa başarının belki bu kadar büyük olmayacağını da ekledi.'
+      de: Grieg wartete gelassen und begann dann. Raoul Pugno spielte das Klavierkonzert, Grieg dirigierte seine *Peer-Gynt*-Musik. Danach schrieb er, er habe es auf seine alten Tage endlich geschafft, ausgepfiffen zu werden; ohne die Pfiffe wäre der Erfolg vielleicht kleiner ausgefallen.
+    status: D
+  - kind: text
+    text:
+      en: Not everyone was won over. Claude Debussy, reviewing the concert, wrote that Grieg’s music left the charming, strange taste of a pink bonbon filled with snow. Dreyfus was fully cleared in 1906. Grieg died the following year.
+      tr: Herkes ikna olmadı. Konser üzerine yazan Claude Debussy, Grieg’in müziğinin içi karla doldurulmuş pembe bir şekerlemenin hoş ve tuhaf tadını bıraktığını söyledi. Dreyfus 1906’da tümüyle aklandı. Grieg ertesi yıl öldü.
+      de: Nicht alle ließen sich gewinnen. Claude Debussy schrieb in seiner Kritik, Griegs Musik schmecke reizvoll und seltsam wie ein rosa Bonbon, gefüllt mit Schnee. Dreyfus wurde 1906 vollständig rehabilitiert. Grieg starb im Jahr darauf.
+    status: P
+  - kind: listen
+    piece: grieg-peer-gynt-suite-1
+    text:
+      en: That afternoon Grieg himself conducted the four pieces of his first Peer Gynt Suite.
+      tr: O öğleden sonra Grieg, Peer Gynt 1. Süit’in dört parçasını bizzat yönetti.
+      de: An jenem Nachmittag dirigierte Grieg selbst die vier Stücke seiner Suite Nr. 1 aus *Peer Gynt*.
+    status: D
+  - kind: sources
+    items:
+    - Grieg to Édouard Colonne, 12 September and 4 October 1899
+    - programme of the Concerts Colonne, 19 April 1903
+    - Henry T. Finck, *Grieg and His Music* (1909)

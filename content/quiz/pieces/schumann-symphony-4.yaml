@@ -1,0 +1,96 @@
+piece: schumann-symphony-4
+questions:
+  - id: schumann-symphony-4-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "How are the four movements of Schumann’s Symphony No. 4 played?"
+      tr: "Schumann’ın 4. Senfonisi’nin dört bölümü nasıl çalınıyor?"
+      de: "Wie werden die vier Sätze von Schumanns Sinfonie Nr. 4 gespielt?"
+    options:
+      - { en: Without a break, tr: Ara vermeden, de: Ohne Pause }
+      - { en: In reverse order, tr: Tersten sırayla, de: In umgekehrter Reihenfolge }
+      - { en: With a long interval after the second, tr: İkinciden sonra uzun bir arayla, de: Mit langer Pause nach dem zweiten }
+      - { en: Each by a different group, tr: Her biri ayrı bir toplulukla, de: Jeder von einer anderen Gruppe }
+    answer: 0
+    fact:
+      en: "The movements also share their themes: the finale grows out of the first movement’s main theme."
+      tr: "Bölümler temalarını da paylaşıyor: final, birinci bölümün ana temasından doğuyor."
+      de: "Die Sätze teilen auch ihre Themen: Das Finale wächst aus dem Hauptthema des ersten Satzes."
+    links: [schumann-symphony-4]
+    source: "app: content/en/pieces/schumann-symphony-4.md (The big picture, Threads); content/research/schumann-symphony-4.md"
+  - id: schumann-symphony-4-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the slow movement, the Romanze, an oboe sings the sad song together with an unusual partner. Which instrument?"
+      tr: "Yavaş bölüm Romanze’de hüzünlü şarkıyı bir obua, alışılmadık bir eşle birlikte söylüyor. Hangi çalgıyla?"
+      de: "Im langsamen Satz, der Romanze, singt eine Oboe das traurige Lied mit einem ungewöhnlichen Partner. Mit welchem Instrument?"
+    options:
+      - { en: A solo cello, tr: Solo viyolonsel, de: Einem Solocello }
+      - { en: A clarinet, tr: Klarnet, de: Einer Klarinette }
+      - { en: A horn, tr: Korno, de: Einem Horn }
+      - { en: A bassoon, tr: Fagot, de: Einem Fagott }
+    answer: 0
+    fact:
+      en: "In the middle, a solo violin spins a garland of fast notes, which later becomes the trio of the scherzo."
+      tr: "Ortada solo keman hızlı notalardan bir çelenk örüyor; bu figür daha sonra scherzonun triosu oluyor."
+      de: "In der Mitte spinnt eine Solovioline eine Girlande schneller Noten, aus der später das Trio des Scherzos wird."
+    links: [schumann-symphony-4]
+    source: "app: content/en/pieces/schumann-symphony-4.md (II, III); content/research/schumann-symphony-4.md"
+  - id: schumann-symphony-4-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Brahms preferred the lighter 1841 original of Schumann’s Fourth to the 1851 revision."
+      tr: "Efsane mi, gerçek mi? Brahms, Schumann’ın 4. Senfonisi’nin 1841 tarihli daha hafif ilk hâlini 1851 revizyonuna tercih ederdi."
+      de: "Mythos oder Wahrheit? Brahms zog die leichtere Urfassung von 1841 der Neufassung von 1851 vor."
+    answer: fact
+    verdict:
+      en: "Fact. He had the 1841 version published in 1891, against Clara Schumann’s objections."
+      tr: "Gerçek. 1841 versiyonunu Clara Schumann’ın itirazlarına rağmen 1891’de yayımlattı."
+      de: "Wahrheit. Er ließ die Fassung von 1841 im Jahr 1891 drucken, gegen Clara Schumanns Einwände."
+    fact:
+      en: "Clara preferred the revision, and most orchestras today play the fuller 1851 version."
+      tr: "Clara revizyonu tercih ediyordu; bugün orkestraların çoğu 1851’in daha dolgun versiyonunu çalıyor."
+      de: "Clara bevorzugte die Neufassung, und die meisten Orchester spielen heute die vollere Fassung von 1851."
+    links: [schumann-symphony-4]
+    source: "app: content/en/pieces/schumann-symphony-4.md (The big picture, Threads); content/research/schumann-symphony-4.md"
+  - id: schumann-symphony-4-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Schumann had thought of giving this tightly knit work a different label. What?"
+      tr: "Schumann bu sıkı örülmüş esere başka bir ad vermeyi düşünmüştü. Ne?"
+      de: "Schumann hatte erwogen, diesem eng verflochtenen Werk eine andere Bezeichnung zu geben. Welche?"
+    options:
+      - { en: Symphonic fantasy, tr: Senfonik fantezi, de: Sinfonische Fantasie }
+      - { en: Concerto for orchestra, tr: Orkestra için konçerto, de: Konzert für Orchester }
+      - { en: Symphonic poem, tr: Senfonik şiir, de: Sinfonische Dichtung }
+      - { en: Serenade, tr: Serenat, de: Serenade }
+    answer: 0
+    fact:
+      en: "Building a whole symphony from a few shared ideas is called cyclic form; for its time this one was unusually tightly knit."
+      tr: "Bütün bir senfoniyi birkaç ortak fikirden kurmaya döngüsel form denir; bu senfoni, dönemine göre alışılmadık ölçüde sıkı örülmüş."
+      de: "Eine ganze Sinfonie aus wenigen gemeinsamen Ideen zu bauen, nennt man zyklische Form; für ihre Zeit war diese ungewöhnlich eng verflochten."
+    links: [schumann-symphony-4]
+    source: "app: content/en/pieces/schumann-symphony-4.md (The big picture, Threads); content/research/schumann-symphony-4.md"
+  - id: schumann-symphony-4-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The first version was premiered at the Leipzig Gewandhaus in December 1841. Who conducted?"
+      tr: "İlk versiyon Aralık 1841’de Leipzig Gewandhaus’ta seslendirildi. Kim yönetti?"
+      de: "Die erste Fassung wurde im Dezember 1841 im Leipziger Gewandhaus uraufgeführt. Wer dirigierte?"
+    options:
+      - { en: Robert Schumann, tr: Robert Schumann, de: Robert Schumann }
+      - { en: Felix Mendelssohn, tr: Felix Mendelssohn, de: Felix Mendelssohn Bartholdy }
+      - { en: Ferdinand David, tr: Ferdinand David, de: Ferdinand David }
+      - { en: Franz Liszt, tr: Franz Liszt, de: Franz Liszt }
+    answer: 2
+    fact:
+      en: "David was the orchestra’s leader; the symphony made little impression, and Schumann put it aside for ten years."
+      tr: "David orkestranın başkemancısıydı; senfoni pek ilgi görmedi ve Schumann onu on yıl kenara koydu."
+      de: "David war Konzertmeister des Orchesters; die Sinfonie fand wenig Anklang, und Schumann legte sie zehn Jahre beiseite."
+    links: [schumann-symphony-4]
+    source: "app: content/en/pieces/schumann-symphony-4.md (The big picture); content/research/schumann-symphony-4.md"

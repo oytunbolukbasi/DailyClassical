@@ -1,0 +1,96 @@
+piece: schubert-piano-trio-2
+questions:
+  - id: schubert-piano-trio-2-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The slow movement of Schubert’s Piano Trio No. 2 grew from a song about the setting sun. Where did the song come from?"
+      tr: "Schubert’in 2. Piyano Üçlüsü’nün yavaş bölümü, batan güneşi anlatan bir şarkıdan doğdu. Şarkı nereden geliyordu?"
+      de: "Der langsame Satz von Schuberts Klaviertrio Nr. 2 entstand aus einem Lied über die untergehende Sonne. Woher stammte es?"
+    options:
+      - { en: Hungary, tr: Macaristan, de: Ungarn }
+      - { en: Scotland, tr: İskoçya, de: Schottland }
+      - { en: Sweden, tr: İsveç, de: Schweden }
+      - { en: Bohemia, tr: Bohemya, de: Böhmen }
+    answer: 2
+    fact:
+      en: "Schubert heard “Se solen sjunker” (“See, the sun is sinking”) sung by the Swedish tenor Isak Albert Berg at the home of the Fröhlich sisters."
+      tr: "Schubert “Se solen sjunker”i (“Bak, güneş batıyor”) Fröhlich kardeşlerin evinde İsveçli tenor Isak Albert Berg’den dinlemişti."
+      de: "Schubert hörte „Se solen sjunker“ („Sieh, die Sonne sinkt“) im Haus der Schwestern Fröhlich, gesungen vom schwedischen Tenor Isak Albert Berg."
+    links: [schubert-piano-trio-2]
+    source: "app: content/en/pieces/schubert-piano-trio-2.md (The big picture); content/research/schubert-piano-trio-2.md"
+  - id: schubert-piano-trio-2-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The trio was the centrepiece of the only public concert Schubert gave of his own music, held on the anniversary of whose death?"
+      tr: "Üçlü, Schubert’in kendi müziğinden verdiği tek halka açık konserin merkezindeydi. Konser kimin ölüm yıldönümünde yapıldı?"
+      de: "Das Trio stand im Mittelpunkt des einzigen öffentlichen Konzerts mit Schuberts eigener Musik. An wessen Todestag fand es statt?"
+    options:
+      - { en: Wolfgang Amadeus Mozart, tr: Wolfgang Amadeus Mozart, de: Wolfgang Amadeus Mozart }
+      - { en: Ludwig van Beethoven, tr: Ludwig van Beethoven, de: Ludwig van Beethoven }
+      - { en: Joseph Haydn, tr: Joseph Haydn, de: Joseph Haydn }
+      - { en: Antonio Salieri, tr: Antonio Salieri, de: Antonio Salieri }
+    answer: 1
+    fact:
+      en: "The concert on 26 March 1828 was a success, but Paganini’s first Vienna concert, three days later, swept it out of the press."
+      tr: "26 Mart 1828’deki konser başarılı oldu, ama üç gün sonra Paganini’nin Viyana’daki ilk konseri onu basında gölgede bıraktı."
+      de: "Das Konzert am 26. März 1828 war ein Erfolg, doch Paganinis erstes Wiener Konzert drei Tage später verdrängte es aus der Presse."
+    links: [schubert-piano-trio-2]
+    source: "app: content/en/pieces/schubert-piano-trio-2.md (The big picture, Threads); content/research/schubert-piano-trio-2.md (Henle HN 3225)"
+  - id: schubert-piano-trio-2-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Asked whom the trio should be dedicated to, Schubert said: to no one, except those who find pleasure in it."
+      tr: "Efsane mi, gerçek mi? Üçlünün kime ithaf edileceği sorulduğunda Schubert “kimseye, ondan hoşlananlar dışında” dedi."
+      de: "Mythos oder Wahrheit? Auf die Frage nach einer Widmung des Trios antwortete Schubert: niemandem, außer jenen, die Gefallen daran finden."
+    answer: fact
+    verdict:
+      en: "Fact. He wrote it to his publisher in the summer of 1828."
+      tr: "Gerçek. Bunu 1828 yazında yayıncısına yazdı."
+      de: "Wahrheit. Er schrieb es im Sommer 1828 an seinen Verleger."
+    fact:
+      en: "The trio appeared in late 1828, just after Schubert’s death; he probably never saw a printed copy."
+      tr: "Üçlü 1828’in sonunda, Schubert’in ölümünden hemen sonra çıktı; büyük olasılıkla basılmış bir kopyasını hiç görmedi."
+      de: "Das Trio erschien Ende 1828, kurz nach Schuberts Tod; ein gedrucktes Exemplar hat er wahrscheinlich nie gesehen."
+    links: [schubert-piano-trio-2]
+    source: "app: content/en/pieces/schubert-piano-trio-2.md (The big picture); content/research/schubert-piano-trio-2.md (Henle HN 3225: letter of 1 August 1828)"
+  - id: schubert-piano-trio-2-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Before sending the trio to his Leipzig publisher, what did Schubert do to the finale?"
+      tr: "Schubert üçlüyü Leipzig’deki yayıncısına göndermeden önce finale ne yaptı?"
+      de: "Was tat Schubert mit dem Finale, bevor er das Trio an seinen Leipziger Verleger schickte?"
+    options:
+      - { en: He cut about a hundred bars, tr: Yüz kadar ölçüyü çıkardı, de: Er strich etwa hundert Takte }
+      - { en: He added a long fugue, tr: Uzun bir füg ekledi, de: Er fügte eine lange Fuge an }
+      - { en: He replaced it with a new one, tr: Yerine yepyeni bir final yazdı, de: Er ersetzte es durch ein neues }
+      - { en: He moved it into a minor key, tr: Onu minör bir tona aktardı, de: Er setzte es nach Moll }
+    answer: 0
+    fact:
+      en: "He also dropped the repeat, and wrote that the marked cuts were “to be most strictly observed”."
+      tr: "Tekrarı da kaldırdı ve işaretlenen kesintilere “en sıkı biçimde uyulsun” diye yazdı."
+      de: "Auch die Wiederholung fiel weg, und er schrieb, die angezeigten Abkürzungen seien „aufs genaueste zu beobachten“."
+    links: [schubert-piano-trio-2]
+    source: "app: content/en/pieces/schubert-piano-trio-2.md (The big picture); content/research/schubert-piano-trio-2.md (Bärenreiter preface)"
+  - id: schubert-piano-trio-2-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The slow movement’s Swedish song comes back twice in the finale. What is it called when an earlier theme returns in a later movement?"
+      tr: "Yavaş bölümün İsveç şarkısı finalde iki kez geri dönüyor. Önceki bir temanın sonraki bir bölümde geri dönmesine ne denir?"
+      de: "Das schwedische Lied des langsamen Satzes kehrt im Finale zweimal zurück. Wie nennt man es, wenn ein früheres Thema später wiederkehrt?"
+    options:
+      - { en: Cyclic form, tr: Döngüsel form, de: Zyklische Form }
+      - { en: Ground bass, tr: Yinelenen bas, de: Basso ostinato }
+      - { en: Fugue, tr: Füg, de: Fuge }
+      - { en: Cadenza, tr: Kadans, de: Kadenz }
+    answer: 0
+    fact:
+      en: "In 1827 this was still unusual; Schubert’s trio, at over forty minutes, is as long as many symphonies of its time."
+      tr: "1827’de bu hâlâ alışılmadık bir şeydi; kırk dakikayı aşan üçlü, döneminin pek çok senfonisi kadar uzun."
+      de: "1827 war das noch ungewöhnlich; mit über vierzig Minuten ist das Trio so lang wie viele Sinfonien seiner Zeit."
+    links: [schubert-piano-trio-2]
+    source: "app: content/en/pieces/schubert-piano-trio-2.md (Threads); content/en/glossary.md (Cyclic form)"

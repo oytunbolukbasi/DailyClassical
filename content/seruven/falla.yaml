@@ -1,0 +1,133 @@
+# Generated from content/drafts/seruven/falla.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: falla
+moments:
+- id: falla-b
+  letter: B
+  free: false
+  year: 1919
+  title:
+    en: A first night without him
+    tr: Onsuz bir ilk gece
+    de: Eine Premiere ohne ihn
+  place:
+    en: Alhambra Theatre, London · 22 July 1919
+    tr: Alhambra Tiyatrosu, Londra · 22 Temmuz 1919
+    de: Alhambra Theatre, London · 22. Juli 1919
+  hook_image: falla-B
+  cards:
+  - kind: hook
+    text:
+      en: The Ballets Russes open Falla’s new ballet, in sets by Picasso. The composer is not in the theatre. He has been called home to Madrid, to his mother’s bedside.
+      tr: 'Rus Baleleri, Falla’nın yeni balesini Picasso’nun dekorlarıyla sahneliyor. Besteci salonda değil: Annesinin başucuna, Madrid’e çağrıldı.'
+      de: Die Ballets Russes bringen Fallas neues Ballett heraus, in Bühnenbildern von Picasso. Der Komponist ist nicht im Theater. Man hat ihn nach Madrid gerufen, ans Bett seiner Mutter.
+    status: P
+  - kind: text
+    text:
+      en: 'The ballet had begun as a pantomime, staged in Madrid in 1917: The Magistrate and the Miller’s Wife, after Pedro de Alarcón’s comic novel of 1874. A miller’s wife makes a fool of the pompous magistrate who pursues her.'
+      tr: 'Bale önce bir pandomim olarak doğmuş, 1917’de Madrid’de sahnelenmişti: Pedro de Alarcón’un 1874 tarihli güldürü romanından *El corregidor y la molinera* (Yargıç ile Değirmencinin Karısı). Değirmencinin karısı, peşine düşen kendini beğenmiş yargıcı gülünç duruma düşürür.'
+      de: 'Das Ballett hatte als Pantomime begonnen, 1917 in Madrid aufgeführt: *El corregidor y la molinera* (Der Corregidor und die Müllerin), nach Pedro de Alarcóns heiterem Roman von 1874. Eine Müllerin führt den eitlen Corregidor vor, der ihr nachstellt.'
+    status: D
+  - kind: text
+    text:
+      en: Sergei Diaghilev saw a ballet in it. In the summer of 1917 he and his choreographer Léonide Massine toured Spain with Falla, watching dancers. With them came a young Andalusian dancer, Félix Fernández, who taught Massine the steps.
+      tr: Sergey Diyagilev bunda bir bale gördü. 1917 yazında koreografı Léonide Massine’le birlikte Falla’yla İspanya’yı dolaşıp dansçıları izledi. Yanlarında genç bir Endülüslü dansçı, Félix Fernández vardı; Massine’e adımları o öğretti.
+      de: Sergei Diaghilew sah darin ein Ballett. Im Sommer 1917 reiste er mit seinem Choreografen Léonide Massine und mit Falla durch Spanien, um Tänzern zuzusehen. Mit ihnen kam ein junger andalusischer Tänzer, Félix Fernández, der Massine die Schritte beibrachte.
+    status: P
+  - kind: text
+    text:
+      en: 'Falla reworked and enlarged the score. Picasso designed the sets and costumes; Massine danced the Miller and Tamara Karsavina the Miller’s Wife. Félix never danced in London: before the premiere he suffered a breakdown, and spent the rest of his life in an asylum.'
+      tr: 'Falla müziği yeniden ele alıp genişletti. Dekorları ve kostümleri Picasso tasarladı; Değirmenci’yi Massine, Değirmencinin Karısı’nı Tamara Karsavina dans etti. Félix ise Londra’da hiç sahneye çıkamadı: Prömiyerden önce ruhsal bir çöküş yaşadı ve hayatının geri kalanını bir akıl hastanesinde geçirdi.'
+      de: 'Falla überarbeitete und erweiterte die Partitur. Picasso entwarf Bühnenbilder und Kostüme; Massine tanzte den Müller, Tamara Karsawina die Müllerin. Félix tanzte in London nie: Vor der Premiere erlitt er einen Zusammenbruch und verbrachte den Rest seines Lebens in einer psychiatrischen Anstalt.'
+    status: P
+  - kind: text
+    text:
+      en: Falla was in London for the rehearsals when word came that his mother was gravely ill. He left at once, and the Swiss conductor Ernest Ansermet took his place. She died in Madrid on 22 July, the day of the premiere.
+      tr: Falla provalar için Londra’dayken annesinin ağır hasta olduğu haberi geldi. Hemen yola çıktı; yerini İsviçreli şef Ernest Ansermet aldı. Annesi, prömiyer günü olan 22 Temmuz’da Madrid’de öldü.
+      de: Falla war zu den Proben in London, als die Nachricht kam, seine Mutter sei schwer erkrankt. Er reiste sofort ab, und der Schweizer Dirigent Ernest Ansermet übernahm. Sie starb am 22. Juli in Madrid, am Tag der Premiere.
+    status: P
+  - kind: text
+    text:
+      en: The Three-Cornered Hat was a resounding success, and it carried Falla’s name far beyond Spain. He was not there to see it. Two years later he left Madrid and settled in Granada, below the Alhambra.
+      tr: "*Üç Köşeli Şapka* büyük bir başarı kazandı ve Falla’nın adını İspanya’nın çok ötesine taşıdı. Falla bunu görmek için orada değildi. İki yıl sonra Madrid’den ayrılıp Granada’ya, Elhamra’nın eteklerine yerleşti."
+      de: "*Der Dreispitz* wurde ein durchschlagender Erfolg und machte Fallas Namen weit über Spanien hinaus bekannt. Er selbst war nicht dabei. Zwei Jahre später verließ er Madrid und ließ sich in Granada nieder, unterhalb der Alhambra."
+    status: D
+  - kind: listen
+    piece: falla-nights-in-the-gardens-of-spain
+    text:
+      en: 'Granada was in his music before he lived there: Nights in the Gardens of Spain opens in the Generalife, beside the Alhambra.'
+      tr: 'Granada, orada yaşamaya başlamadan önce de müziğindeydi: *İspanya Bahçelerinde Geceler*, Elhamra’nın yanı başındaki Generalife’te açılır.'
+      de: 'Granada war schon in seiner Musik, bevor er dort lebte: *Nächte in spanischen Gärten* beginnen im Generalife, neben der Alhambra.'
+    status: D
+  - kind: sources
+    items:
+    - Pedro Antonio de Alarcón, *El sombrero de tres picos* (1874)
+    - Archivo Manuel de Falla, Granada
+    - Michael Christoforidis, studies of the ballet’s London reception
+- id: falla-a
+  letter: A
+  free: true
+  year: 1922
+  title:
+    en: The contest of deep song
+    tr: Cante jondo yarışması
+    de: Der Wettbewerb des Cante jondo
+  place:
+    en: Granada, the Alhambra · 13 June 1922
+    tr: Granada, Elhamra · 13 Haziran 1922
+    de: Granada, Alhambra · 13. Juni 1922
+  hook_image: falla-A
+  cards:
+  - kind: hook
+    text:
+      en: Four thousand people gather on a terrace of the old Moorish palace at night. Manuel de Falla has organised a contest for a way of singing he fears is dying.
+      tr: Dört bin kişi gece vakti eski Mağribi sarayının bir terasında toplanıyor. Manuel de Falla, yok olmakta olduğundan korktuğu bir şarkı söyleme biçimi için bir yarışma düzenledi.
+      de: Viertausend Menschen versammeln sich nachts auf einem Platz des alten maurischen Palastes. Manuel de Falla hat einen Wettbewerb für eine Gesangskunst veranstaltet, die er im Sterben glaubt.
+    status: D
+  - kind: text
+    text:
+      en: Falla, born in Cádiz, had settled in Granada in 1921, below the Alhambra. He loved cante jondo, the “deep song” of Andalusia, and feared that commercial entertainment was swamping it. With the young poet Federico García Lorca, he set out to save it.
+      tr: Cádizli Falla, 1921’de Granada’ya, Elhamra’nın eteklerine yerleşmişti. Endülüs’ün “derin şarkısı” *cante jondo*’yu çok seviyordu ve ticari eğlencenin onu boğduğundan korkuyordu. Genç şair Federico García Lorca’yla birlikte onu kurtarmaya girişti.
+      de: Falla aus Cádiz hatte sich 1921 in Granada niedergelassen, unterhalb der Alhambra. Er liebte den *cante jondo*, den „tiefen Gesang“ Andalusiens, und fürchtete, die kommerzielle Unterhaltung werde ihn verdrängen. Mit dem jungen Dichter Federico García Lorca wollte er ihn retten.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Federico_Garc%C3%ADa_Lorca_en_un_patio_de_la_Alhambra_de_Granada,_circa_1922.jpg
+      credit: Lorca in the Alhambra, about 1922
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'To find hidden voices, the prizes were for amateurs only: no professional over twenty-one could compete. The great professionals judged instead. The singer Antonio Chacón presided, with La Niña de los Peines and Manuel Torre on the jury, and the guitarist Andrés Segovia.'
+      tr: 'Gizli kalmış sesleri bulmak için ödüller yalnızca amatörlere ayrıldı: Yirmi bir yaşını aşmış hiçbir profesyonel yarışamazdı. Büyük profesyoneller bunun yerine jüride oturdu. Başkan şarkıcı Antonio Chacón’du; jüride La Niña de los Peines, Manuel Torre ve gitarist Andrés Segovia da vardı.'
+      de: 'Um verborgene Stimmen zu finden, waren die Preise Laien vorbehalten: Kein Berufssänger über einundzwanzig durfte antreten. Die großen Profis saßen stattdessen in der Jury. Den Vorsitz hatte der Sänger Antonio Chacón, dabei waren La Niña de los Peines, Manuel Torre und der Gitarrist Andrés Segovia.'
+    status: D
+  - kind: text
+    text:
+      en: The contest filled two evenings in the Plaza de los Aljibes, decorated by the painter Ignacio Zuloaga with embroidered shawls. On the first night a storm threatened. On the second it rained, and the audience stayed.
+      tr: Yarışma, ressam Ignacio Zuloaga’nın işlemeli şallarla süslediği Plaza de los Aljibes’te iki akşam sürdü. İlk gece bir fırtına kapıdaydı. İkinci gece yağmur yağdı; dinleyiciler yerlerinden kalkmadı.
+      de: Der Wettbewerb füllte zwei Abende auf der Plaza de los Aljibes, die der Maler Ignacio Zuloaga mit bestickten Tüchern geschmückt hatte. Am ersten Abend drohte ein Gewitter. Am zweiten regnete es, und das Publikum blieb.
+    status: D
+  - kind: text
+    text:
+      en: 'The night belonged to Diego Bermúdez, “El Tenazas”, a retired singer of about seventy-two. Hearing him, Chacón is said to have cried: “Good God, what am I hearing!” He shared the top honours with a boy of twelve, Manolo Caracol.'
+      tr: Gece, emekli şarkıcı Diego Bermúdez’indi, “El Tenazas”ın. Yetmiş iki yaşlarındaydı. Onu dinleyen Chacón’un, “Aman Tanrım, neler duyuyorum!” diye haykırdığı anlatılır. Birinciliği on iki yaşında bir çocukla, Manolo Caracol’la paylaştı.
+      de: 'Der Abend gehörte Diego Bermúdez, „El Tenazas“, einem Sänger im Ruhestand von etwa zweiundsiebzig. Als Chacón ihn hörte, soll er gerufen haben: „Gott steh mir bei, was höre ich!“ Den ersten Preis teilte er mit einem zwölfjährigen Jungen, Manolo Caracol.'
+    status: P
+    original: "“¡Válgame Dios, lo que oigo!”"
+  - kind: text
+    text:
+      en: El Tenazas died the following year. Falla kept recordings of his singing and took them with him when he left Spain for good in 1939, three years after Lorca had been killed at the start of the Civil War.
+      tr: El Tenazas ertesi yıl öldü. Falla onun kayıtlarını sakladı ve 1939’da İspanya’dan temelli ayrılırken yanında götürdü; Lorca İç Savaş’ın başında öldürüleli üç yıl olmuştu.
+      de: El Tenazas starb im folgenden Jahr. Falla bewahrte Aufnahmen seines Gesangs auf und nahm sie mit, als er Spanien 1939 für immer verließ, drei Jahre nachdem Lorca zu Beginn des Bürgerkriegs ermordet worden war.
+    status: P
+  - kind: listen
+    piece: falla-nights-in-the-gardens-of-spain
+    text:
+      en: Falla’s Nights in the Gardens of Spain begins in the Generalife, the summer gardens beside the Alhambra, a few minutes’ walk from where the old singers sang.
+      tr: Falla’nın *İspanya Bahçelerinde Geceler*’i, Elhamra’nın yanı başındaki yazlık bahçelerde, Generalife’te başlar; yaşlı şarkıcıların söylediği yerden birkaç dakikalık yürüme mesafesinde.
+      de: Fallas *Nächte in spanischen Gärten* beginnen im Generalife, den Sommergärten neben der Alhambra, wenige Gehminuten von dem Platz entfernt, auf dem die alten Sänger sangen.
+    status: D
+  - kind: sources
+    items:
+    - Manuel de Falla, *El “cante jondo” (canto primitivo andaluz)* (1922)
+    - Federico García Lorca, lecture on cante jondo (Granada, 1922)
+    - 'Carol A. Hess, *Sacred Passions: The Life and Music of Manuel de Falla* (2005)'

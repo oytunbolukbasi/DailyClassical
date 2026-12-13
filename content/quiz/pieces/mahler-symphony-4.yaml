@@ -1,0 +1,96 @@
+piece: mahler-symphony-4
+questions:
+  - id: mahler-symphony-4-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Mahler’s Fourth grew backwards from an earlier song, sung by a soprano in the finale. What does the child in the song describe?"
+      tr: "Mahler’in 4. Senfonisi, finalde bir sopranonun söylediği eski bir şarkıdan geriye doğru büyüdü. Şarkıdaki çocuk neyi anlatır?"
+      de: "Mahlers Vierte wuchs rückwärts aus einem älteren Lied, das im Finale eine Sopranistin singt. Was beschreibt das Kind im Lied?"
+    options:
+      - { en: "Heaven, as a feast", tr: "Bir ziyafet olarak cenneti", de: "Den Himmel als Festmahl" }
+      - { en: "A winter sleigh ride", tr: "Bir kış kızak gezintisini", de: "Eine Schlittenfahrt im Winter" }
+      - { en: "A village fair", tr: "Bir köy panayırını", de: "Einen Jahrmarkt im Dorf" }
+      - { en: "A dream of flying", tr: "Uçma rüyasını", de: "Einen Traum vom Fliegen" }
+    answer: 0
+    fact:
+      en: "The song, “Das himmlische Leben”, dates from 1892; Mahler called it the “tapering spire” of the symphony."
+      tr: "“Das himmlische Leben” şarkısı 1892’den kalma; Mahler ona senfoninin “sivrilen kulesi” dedi."
+      de: "Das Lied „Das himmlische Leben“ stammt von 1892; Mahler nannte es die sich verjüngende Turmspitze der Sinfonie."
+    links: [mahler-symphony-4]
+    source: "app: content/en/pieces/mahler-symphony-4.md"
+  - id: mahler-symphony-4-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Which instrument jingles with the flutes in the first bars of Mahler’s Fourth, and rushes back in the finale?"
+      tr: "Mahler’in 4. Senfonisi’nin ilk ölçülerinde flütlerle birlikte hangi çalgı şıngırdar ve finalde yeniden koşarak gelir?"
+      de: "Welches Instrument klingelt in den ersten Takten von Mahlers Vierter mit den Flöten und stürmt im Finale wieder herein?"
+    options:
+      - { en: "Sleigh bells", tr: "Kızak çıngırakları", de: "Schellen" }
+      - { en: "Triangle", tr: "Üçgen zil", de: "Triangel" }
+      - { en: "Celesta", tr: "Çelesta", de: "Celesta" }
+      - { en: "Tambourine", tr: "Tef", de: "Tamburin" }
+    answer: 0
+    fact:
+      en: "After the bells, the violins slide into a graceful, old-fashioned tune that has often been compared to Schubert."
+      tr: "Çıngırakların ardından kemanlar, sık sık Schubert’e benzetilen zarif, eski usul bir ezgiye süzülür."
+      de: "Nach den Schellen gleiten die Violinen in eine anmutige, altmodische Melodie, die oft mit Schubert verglichen wurde."
+    links: [mahler-symphony-4]
+    source: "app: content/en/pieces/mahler-symphony-4.md"
+  - id: mahler-symphony-4-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the scherzo, the leader plays a violin tuned a whole tone higher, harsh and rasping. Who is fiddling?"
+      tr: "Scherzo’da baş kemancı, akordu bir tam ses yükseltilmiş, sert ve hırıltılı bir keman çalar. Keman çalan kim?"
+      de: "Im Scherzo spielt der Konzertmeister eine um einen Ganzton höher gestimmte Geige, rau und kratzig. Wer fiedelt da?"
+    options:
+      - { en: "Death", tr: "Ölüm", de: "Der Tod" }
+      - { en: "The devil", tr: "Şeytan", de: "Der Teufel" }
+      - { en: "Saint Peter", tr: "Aziz Petrus", de: "Der heilige Petrus" }
+      - { en: "A drunk innkeeper", tr: "Sarhoş bir hancı", de: "Ein betrunkener Wirt" }
+    answer: 0
+    fact:
+      en: "Mahler called it “Freund Hein spielt auf”. Alma Mahler said Böcklin’s Self-Portrait with Death Playing the Fiddle inspired it."
+      tr: "Mahler bölüme “Freund Hein spielt auf” (Dost Hein çalmaya başlıyor) dedi. Alma Mahler’e göre ilham Böcklin’in “Keman Çalan Ölümle Otoportre”siydi."
+      de: "Mahler nannte den Satz „Freund Hein spielt auf“. Alma Mahler zufolge regte ihn Böcklins „Selbstbildnis mit fiedelndem Tod“ an."
+    links: [mahler-symphony-4]
+    source: "app: content/en/pieces/mahler-symphony-4.md"
+  - id: mahler-symphony-4-q4
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Mahler’s Fourth was a hit with the audience at its first performance, in Munich in 1901."
+      tr: "Efsane mi, gerçek mi? Mahler’in 4. Senfonisi 1901’de Münih’teki ilk seslendirmesinde dinleyicilerden büyük ilgi gördü."
+      de: "Mythos oder Wahrheit? Mahlers Vierte war bei der Uraufführung 1901 in München ein Publikumserfolg."
+    answer: myth
+    verdict:
+      en: "Myth. The premiere puzzled and angered much of the audience, and critics in Berlin and Vienna were harsh."
+      tr: "Efsane. Prömiyer dinleyicilerin çoğunu şaşırttı ve kızdırdı; Berlin ve Viyana’daki eleştirmenler de sert davrandı."
+      de: "Mythos. Die Uraufführung verwirrte und verärgerte große Teile des Publikums, und die Kritik in Berlin und Wien war hart."
+    fact:
+      en: "After the Second World War it became one of his most popular works. It uses his smallest orchestra, with no trombones or tuba."
+      tr: "İkinci Dünya Savaşı’ndan sonra en sevilen eserlerinden biri oldu. Mahler’in en küçük orkestrasını kullanır; trombon ve tuba yoktur."
+      de: "Nach dem Zweiten Weltkrieg wurde sie eines seiner beliebtesten Werke. Sie verlangt sein kleinstes Orchester, ohne Posaunen und Tuba."
+    links: [mahler-symphony-4]
+    source: "app: content/en/pieces/mahler-symphony-4.md; content/research/mahler-symphony-4.md"
+  - id: mahler-symphony-4-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "After the climax of the first movement, a trumpet calls everyone to order. Mahler later used that call to open which work?"
+      tr: "Birinci bölümün doruğundan sonra bir trompet herkesi düzene çağırır. Mahler bu çağrıyı sonradan hangi eserin açılışında kullandı?"
+      de: "Nach dem Höhepunkt des ersten Satzes ruft eine Trompete alle zur Ordnung. Welches Werk eröffnete Mahler später mit diesem Ruf?"
+    options:
+      - { en: "His Fifth Symphony", tr: "5. Senfonisi", de: "Seine 5. Sinfonie" }
+      - { en: "His Ninth Symphony", tr: "9. Senfonisi", de: "Seine 9. Sinfonie" }
+      - { en: "Das Lied von der Erde", tr: "Das Lied von der Erde", de: "Das Lied von der Erde" }
+      - { en: "His Sixth Symphony", tr: "6. Senfonisi", de: "Seine 6. Sinfonie" }
+    answer: 0
+    fact:
+      en: "Mahler gave the Fourth’s movements no titles and published no programme for it."
+      tr: "Mahler 4. Senfoni’nin bölümlerine başlık vermedi ve eser için bir program yayımlamadı."
+      de: "Mahler gab den Sätzen der Vierten keine Titel und veröffentlichte kein Programm dazu."
+    links: [mahler-symphony-4]
+    source: "app: content/en/pieces/mahler-symphony-4.md; content/research/mahler-symphony-4.md"

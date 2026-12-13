@@ -1,0 +1,96 @@
+piece: faure-requiem
+questions:
+  - id: faure-requiem-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Most Requiems are built around a long poem about the day of judgement. Fauré left it out. Which text is it?"
+      tr: "Çoğu Requiem, kıyamet günü üzerine uzun bir şiirin etrafında kurulur. Fauré onu dışarıda bıraktı. Hangi metin?"
+      de: "Die meisten Requiems kreisen um ein langes Gedicht über das Jüngste Gericht. Fauré ließ es weg. Welcher Text ist es?"
+    options:
+      - { en: "Dies irae", tr: "Dies irae", de: "Dies irae" }
+      - { en: "Sanctus", tr: "Sanctus", de: "Sanctus" }
+      - { en: "Agnus Dei", tr: "Agnus Dei", de: "Agnus Dei" }
+      - { en: "Kyrie", tr: "Kyrie", de: "Kyrie" }
+    answer: 0
+    fact:
+      en: "He kept only the poem’s last, gentle verse, the Pie Jesu, sung by a single high voice over soft organ and strings."
+      tr: "Şiirden yalnızca son ve yumuşak dizeyi, Pie Jesu’yu tuttu; onu da yumuşak org ve yaylılar üzerinde tek bir yüksek ses söyler."
+      de: "Er behielt nur die letzte, sanfte Strophe des Gedichts, das Pie Jesu, gesungen von einer einzelnen hohen Stimme über leiser Orgel und Streichern."
+    links: [faure-requiem]
+    source: "app: content/en/pieces/faure-requiem.md; content/research/faure-requiem.md"
+  - id: faure-requiem-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "At the Requiem’s first performances in the Madeleine in Paris, who sang the high choir parts?"
+      tr: "Requiem’in Paris’teki Madeleine Kilisesi’nde yapılan ilk seslendirmelerinde korodaki yüksek partileri kimler söyledi?"
+      de: "Wer sang bei den ersten Aufführungen des Requiems in der Pariser Madeleine die hohen Chorstimmen?"
+    options:
+      - { en: "Boys", tr: "Erkek çocuklar", de: "Knaben" }
+      - { en: "Women", tr: "Kadınlar", de: "Frauen" }
+      - { en: "Nuns", tr: "Rahibeler", de: "Nonnen" }
+      - { en: "Countertenors", tr: "Kontrtenorlar", de: "Countertenöre" }
+    answer: 0
+    fact:
+      en: "Women could not sing in the Madeleine’s choir. The ten-year-old who sang the Pie Jesu, Louis Aubert, later studied composition with Fauré."
+      tr: "Madeleine’in korosunda kadınlar şarkı söyleyemiyordu. Pie Jesu’yu söyleyen on yaşındaki Louis Aubert ileride Fauré’den kompozisyon dersi aldı."
+      de: "Frauen durften im Chor der Madeleine nicht singen. Der zehnjährige Louis Aubert, der das Pie Jesu sang, studierte später Komposition bei Fauré."
+    links: [faure-requiem]
+    source: "app: content/en/pieces/faure-requiem.md; content/research/faure-requiem.md"
+  - id: faure-requiem-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Fauré’s Requiem opens with hushed chords in D minor. In which key does it end, among the angels?"
+      tr: "Fauré’nin Requiem’i Re minör, fısıltı gibi akorlarla açılır. Melekler arasında hangi tonda biter?"
+      de: "Faurés Requiem beginnt mit leisen Akkorden in d-Moll. In welcher Tonart endet es, bei den Engeln?"
+    options:
+      - { en: "D major", tr: "Re majör", de: "D-Dur" }
+      - { en: "D minor", tr: "Re minör", de: "d-Moll" }
+      - { en: "B minor", tr: "Si minör", de: "h-Moll" }
+      - { en: "F major", tr: "Fa majör", de: "F-Dur" }
+    answer: 0
+    fact:
+      en: "The last movement, In paradisum, sets the words sung as the body is carried out of the church: “May the angels lead you into paradise.”"
+      tr: "Son bölüm In paradisum, cenaze kiliseden çıkarılırken söylenen sözleri besteler: “Melekler seni cennete götürsün.”"
+      de: "Der letzte Satz, In paradisum, vertont die Worte, die gesungen werden, wenn der Leichnam aus der Kirche getragen wird: „Die Engel mögen dich ins Paradies geleiten.“"
+    links: [faure-requiem]
+    source: "app: content/en/pieces/faure-requiem.md"
+  - id: faure-requiem-q4
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Fauré wrote his Requiem in memory of his parents, who had both just died."
+      tr: "Efsane mi, gerçek mi? Fauré Requiem’ini kısa süre önce ölen anne ve babasının anısına yazdı."
+      de: "Mythos oder Wahrheit? Fauré schrieb sein Requiem im Gedenken an seine Eltern, die kurz zuvor gestorben waren."
+    answer: myth
+    verdict:
+      en: "Myth. His parents died in 1885 and 1887, but he never linked the work to them: he wrote it “for pleasure, if I may call it that”."
+      tr: "Efsane. Babası 1885’te, annesi 1887’de öldü ama Fauré eseri onlarla hiç ilişkilendirmedi; “zevk için, buna zevk denebilirse” yazdığını söyledi."
+      de: "Mythos. Seine Eltern starben 1885 und 1887, doch Fauré brachte das Werk nie mit ihnen in Verbindung; er schrieb es nach eigenen Worten zum Vergnügen."
+    fact:
+      en: "Fauré said he saw death “as a happy deliverance”. The Requiem was sung at his own funeral, in the Madeleine, in 1924."
+      tr: "Fauré ölümü “mutlu bir kurtuluş” olarak gördüğünü söylüyordu. Requiem 1924’te onun kendi cenazesinde, Madeleine’de söylendi."
+      de: "Fauré sagte, er sehe den Tod als glückliche Befreiung. Das Requiem erklang 1924 bei seiner eigenen Trauerfeier in der Madeleine."
+    links: [faure-requiem]
+    source: "app: content/en/pieces/faure-requiem.md; content/research/faure-requiem.md"
+  - id: faure-requiem-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "In 1900 the Requiem was first heard with full orchestra, during the World’s Fair in Paris. In which hall?"
+      tr: "Requiem 1900’de, Paris Dünya Fuarı sırasında ilk kez büyük orkestrayla seslendirildi. Hangi salonda?"
+      de: "1900 erklang das Requiem während der Pariser Weltausstellung erstmals mit großem Orchester. In welchem Saal?"
+    options:
+      - { en: "The Trocadéro", tr: "Trocadéro", de: "Im Trocadéro" }
+      - { en: "The Paris Opéra", tr: "Paris Operası", de: "In der Pariser Oper" }
+      - { en: "Notre-Dame", tr: "Notre-Dame", de: "In Notre-Dame" }
+      - { en: "Salle Pleyel", tr: "Salle Pleyel", de: "In der Salle Pleyel" }
+    answer: 0
+    fact:
+      en: "Nobody knows how much of this 1900 orchestration is by Fauré himself; his autograph is lost."
+      tr: "1900 orkestrasyonunun ne kadarının Fauré’nin kendi elinden çıktığını kimse bilmiyor; el yazması kayıp."
+      de: "Wie viel dieser Orchesterfassung von 1900 von Fauré selbst stammt, weiß niemand; seine Handschrift ist verschollen."
+    links: [faure-requiem]
+    source: "app: content/en/pieces/faure-requiem.md; content/research/faure-requiem.md"

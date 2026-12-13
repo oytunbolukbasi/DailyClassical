@@ -1,0 +1,96 @@
+piece: haydn-symphony-94
+questions:
+  - id: haydn-symphony-94-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "What is the famous “surprise” in Haydn’s Symphony No. 94?"
+      tr: "Haydn’ın 94. Senfonisi’ndeki ünlü “sürpriz” nedir?"
+      de: "Was ist die berühmte Überraschung in Haydns Sinfonie Nr. 94?"
+    options:
+      - { en: "A loud chord after a soft tune", tr: "Yumuşak bir ezgiden sonra gür bir akor", de: "Ein lauter Akkord nach leiser Melodie" }
+      - { en: "A minute of total silence", tr: "Bir dakikalık tam sessizlik", de: "Eine Minute völliger Stille" }
+      - { en: "A wrong note in the horns", tr: "Kornolarda yanlış bir nota", de: "Ein falscher Ton in den Hörnern" }
+      - { en: "The finale played first", tr: "Finalin en başta çalınması", de: "Das Finale wird zuerst gespielt" }
+    answer: 0
+    fact:
+      en: "The chord comes with a stroke on the timpani, which is why the German name is the symphony “mit dem Paukenschlag”."
+      tr: "Akorla birlikte timpaniye de vurulur; Almancada senfoninin adı bu yüzden “mit dem Paukenschlag”, yani “timpani vuruşlu”."
+      de: "Zum Akkord gehört ein Schlag auf die Pauke, daher der deutsche Name „Mit dem Paukenschlag“."
+    links: [haydn-symphony-94]
+    source: "app: content/en/pieces/haydn-symphony-94.md"
+  - id: haydn-symphony-94-q2
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Haydn said he wrote the surprise to wake up listeners who dozed through slow movements."
+      tr: "Efsane mi, gerçek mi? Haydn sürprizi, yavaş bölümlerde uyuklayan dinleyicileri uyandırmak için yazdığını söyledi."
+      de: "Mythos oder Wahrheit? Haydn sagte, er habe den Paukenschlag geschrieben, um Leute zu wecken, die bei langsamen Sätzen einnickten."
+    answer: myth
+    verdict:
+      en: "Myth. That is a popular story; Haydn said he wanted to surprise the public with something new."
+      tr: "Efsane. Bu yaygın bir hikâye; Haydn ise dinleyiciyi yeni bir şeyle şaşırtmak istediğini söyledi."
+      de: "Mythos. Das ist eine verbreitete Geschichte; Haydn selbst sagte, er habe das Publikum durch etwas Neues überraschen wollen."
+    fact:
+      en: "He wanted to stay ahead of his former pupil Ignaz Pleyel, whose rival concerts had begun a week earlier."
+      tr: "Rakip konserleri bir hafta önce başlamış olan eski öğrencisi Ignaz Pleyel’in onu gölgede bırakmasını istemiyordu."
+      de: "Er wollte nicht von seinem früheren Schüler Ignaz Pleyel überflügelt werden, dessen Konkurrenzkonzerte eine Woche zuvor begonnen hatten."
+    links: [haydn-symphony-94]
+    source: "app: content/en/pieces/haydn-symphony-94.md; content/research/haydn-symphony-94.md (Griesinger, via Wikipedia)"
+  - id: haydn-symphony-94-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Haydn reused the slow movement’s tune in his oratorio The Seasons. Who whistles it there?"
+      tr: "Haydn ağır bölümün ezgisini Mevsimler oratoryosunda yeniden kullandı. Orada onu kim ıslıkla çalar?"
+      de: "Haydn verwendete die Melodie des langsamen Satzes in seinem Oratorium Die Jahreszeiten wieder. Wer pfeift sie dort?"
+    options:
+      - { en: "A ploughman", tr: "Bir çiftçi", de: "Ein Bauer beim Pflügen" }
+      - { en: "A shepherd", tr: "Bir çoban", de: "Ein Hirte" }
+      - { en: "A hunter", tr: "Bir avcı", de: "Ein Jäger" }
+      - { en: "A night watchman", tr: "Bir gece bekçisi", de: "Ein Nachtwächter" }
+    answer: 0
+    fact:
+      en: "The premiere audience in 1792 greeted the slow movement with great enthusiasm."
+      tr: "1792’deki ilk konserin dinleyicileri yavaş bölümü büyük bir coşkuyla karşıladı."
+      de: "Das Publikum der Uraufführung 1792 nahm den langsamen Satz mit großer Begeisterung auf."
+    links: [haydn-symphony-94]
+    source: "app: content/en/pieces/haydn-symphony-94.md"
+  - id: haydn-symphony-94-q4
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The third movement is a minuet marked “very fast”, too quick to dance. Which later form does it point towards?"
+      tr: "Üçüncü bölüm “çok hızlı” diye işaretlenmiş, dans edilemeyecek kadar çabuk bir menuet. Sonraki hangi formu müjdeler?"
+      de: "Der dritte Satz ist ein Menuett mit der Angabe „sehr schnell“, zu schnell zum Tanzen. Auf welche spätere Form weist er voraus?"
+    options:
+      - { en: "The scherzo", tr: "Scherzo", de: "Das Scherzo" }
+      - { en: "The waltz", tr: "Vals", de: "Den Walzer" }
+      - { en: "The polonaise", tr: "Polonez", de: "Die Polonaise" }
+      - { en: "The nocturne", tr: "Noktürn", de: "Das Nocturne" }
+    answer: 0
+    fact:
+      en: "At this speed you feel one strong beat to a bar rather than three."
+      tr: "Bu hızda her ölçüde üç değil, tek bir güçlü vuruş hissedersin."
+      de: "Bei diesem Tempo spürt man pro Takt einen starken Schlag statt drei."
+    links: [haydn-symphony-94]
+    source: "app: content/en/pieces/haydn-symphony-94.md"
+  - id: haydn-symphony-94-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Haydn wrote twelve symphonies for London. In the standard numbering, which one is No. 94?"
+      tr: "Haydn Londra için on iki senfoni yazdı. Standart numaralamada 94. Senfoni bunların kaçıncısı?"
+      de: "Haydn schrieb zwölf Sinfonien für London. Die wievielte davon ist Nr. 94 in der üblichen Zählung?"
+    options:
+      - { en: "The second", tr: "İkincisi", de: "Die zweite" }
+      - { en: "The first", tr: "Birincisi", de: "Die erste" }
+      - { en: "The sixth", tr: "Altıncısı", de: "Die sechste" }
+      - { en: "The last", tr: "Sonuncusu", de: "Die letzte" }
+    answer: 0
+    fact:
+      en: "It was first played on 23 March 1792 at the Hanover Square Rooms, with Haydn directing from the keyboard."
+      tr: "İlk kez 23 Mart 1792’de Hanover Square Rooms’ta, Haydn klavyenin başından yönetirken çalındı."
+      de: "Uraufgeführt wurde sie am 23. März 1792 in den Hanover Square Rooms; Haydn leitete vom Tasteninstrument aus."
+    links: [haydn-symphony-94]
+    source: "app: content/en/pieces/haydn-symphony-94.md; content/research/haydn-symphony-94.md"

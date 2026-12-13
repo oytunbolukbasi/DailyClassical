@@ -1,0 +1,145 @@
+# Generated from content/drafts/seruven/gershwin.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: gershwin
+moments:
+- id: gershwin-a
+  letter: A
+  free: true
+  year: 1924
+  title:
+    en: Five weeks to Aeolian Hall
+    tr: Aeolian Hall’a beş hafta
+    de: Fünf Wochen bis zur Aeolian Hall
+  place:
+    en: New York · 12 February 1924
+    tr: New York · 12 Şubat 1924
+    de: New York · 12. Februar 1924
+  hook_image: gershwin-A
+  cards:
+  - kind: hook
+    text:
+      en: A snowy afternoon at Aeolian Hall. The audience has sat through a long, stuffy concert. Near the end, a clarinet slides slowly up from the bottom of its range.
+      tr: Aeolian Hall’de karlı bir öğleden sonra. Dinleyiciler havasız salonda uzun bir konseri sabırla dinledi. Sona doğru bir klarnet, en pes sesinden yukarıya doğru ağır ağır kayıyor.
+      de: Ein verschneiter Nachmittag in der Aeolian Hall. Das Publikum hat ein langes Konzert in stickiger Luft hinter sich. Gegen Ende gleitet eine Klarinette langsam aus ihrer tiefsten Lage nach oben.
+    status: D
+  - kind: text
+    text:
+      en: 'It had started on 4 January. During a game of billiards, Ira Gershwin read his brother a newspaper item: George was writing a jazz concerto for Paul Whiteman’s concert. It was news to George. He had politely turned the bandleader down.'
+      tr: 'Her şey 4 Ocak’ta başlamıştı. Bir bilardo oyunu sırasında Ira Gershwin, kardeşine bir gazete haberi okudu: George, Paul Whiteman’ın konseri için bir caz konçertosu yazıyormuş. Bu, George için bir haberdi. Orkestra şefine kibarca hayır demişti.'
+      de: 'Angefangen hatte es am 4. Januar. Beim Billard las Ira Gershwin seinem Bruder eine Zeitungsnotiz vor: George schreibe ein Jazzkonzert für Paul Whitemans Konzert. Für George war das neu. Er hatte dem Bandleader höflich abgesagt.'
+    status: P
+  - kind: text
+    text:
+      en: 'Whiteman warned him that a rival bandleader, Vincent Lopez, might steal the idea, and Gershwin gave in. On a train to Boston, he later said, he heard the whole piece in the rattle of the wheels: “a sort of musical kaleidoscope of America”.'
+      tr: 'Whiteman, rakip orkestra şefi Vincent Lopez’in fikri çalabileceği konusunda onu uyardı; Gershwin de razı oldu. Sonradan anlattığına göre Boston’a giden bir trende, tekerleklerin takırtısında bütün eseri duydu: “Amerika’nın bir tür müzikal kaleydoskopu”.'
+      de: 'Whiteman warnte ihn, ein Konkurrent, der Bandleader Vincent Lopez, könnte ihm die Idee stehlen, und Gershwin gab nach. In einem Zug nach Boston, so erzählte er später, hörte er im Rattern der Räder das ganze Stück: „eine Art musikalisches Kaleidoskop Amerikas“.'
+    status: P
+  - kind: text
+    text:
+      en: He began on 7 January, writing for two pianos. Whiteman’s arranger Ferde Grofé scored it for the band and finished on 4 February, eight days before the concert. Ira found the title after an exhibition of paintings by Whistler.
+      tr: 7 Ocak’ta iki piyano için yazmaya başladı. Whiteman’ın aranjörü Ferde Grofé eseri topluluk için orkestraladı ve konserden sekiz gün önce, 4 Şubat’ta bitirdi. Adı Ira buldu, Whistler’ın resimlerinden oluşan bir sergiyi gezdikten sonra.
+      de: Am 7. Januar begann er, für zwei Klaviere. Whitemans Arrangeur Ferde Grofé instrumentierte das Stück für die Band und wurde am 4. Februar fertig, acht Tage vor dem Konzert. Den Titel fand Ira nach einer Ausstellung mit Bildern von Whistler.
+    status: D
+  - kind: text
+    text:
+      en: At a rehearsal the clarinettist Ross Gorman played the opening run as one long, swooping slide, as a joke. Gershwin liked it. He asked Gorman to keep it, and to make it wail as much as he could.
+      tr: Bir provada klarnetçi Ross Gorman, açılıştaki diziyi şaka olsun diye tek, uzun, kayan bir glissando olarak çaldı. Gershwin’in hoşuna gitti. Gorman’dan bunu böyle bırakmasını ve olabildiğince “inletmesini” istedi.
+      de: Bei einer Probe spielte der Klarinettist Ross Gorman den Anfangslauf aus Spaß als einen langen, gezogenen Glissando-Schleifer. Gershwin gefiel das. Er bat Gorman, es so zu lassen und so viel „Jaulen“ hineinzulegen, wie er nur konnte.
+    status: P
+  - kind: text
+    text:
+      en: The concert, “An Experiment in Modern Music”, listed 26 numbers. The ventilation failed and some people left. The Rhapsody came second to last. Gershwin improvised passages of his solo that were not yet on paper; the band waited for his nod.
+      tr: "“Modern Müzikte Bir Deney” adlı konserin programında 26 parça vardı. Havalandırma bozuldu, bazı dinleyiciler salonu terk etti. Rapsodi sondan ikinci sıradaydı. Gershwin solosunun henüz kâğıda dökülmemiş bölümlerini doğaçladı; orkestra onun başıyla vereceği işareti bekledi."
+      de: Das Konzert, „An Experiment in Modern Music“, umfasste 26 Nummern. Die Lüftung fiel aus, und manche gingen. Die Rhapsodie kam als vorletzte. Gershwin improvisierte Teile seines Solos, die noch nicht aufgeschrieben waren; die Band wartete auf sein Nicken.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Aeolian_Hall_(1923).jpg
+      credit: Aeolian Hall, 1923, with the new radio masts on the roof
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: The audience cheered. The critics were divided. Olin Downes in *The New York Times* heard a new talent finding its voice. The *Tribune*, the paper that had started it all, found the piece derivative and stale.
+      tr: Dinleyiciler alkışlarla coştu. Eleştirmenler ise ikiye bölündü. *The New York Times*’tan Olin Downes, sesini bulan yeni bir yetenek duydu. Her şeyi başlatan gazete *Tribune* ise eseri taklitçi ve bayat buldu.
+      de: Das Publikum jubelte. Die Kritik war gespalten. Olin Downes hörte in der *New York Times* ein neues Talent, das seine Stimme findet. Die *Tribune*, die Zeitung, mit der alles begonnen hatte, fand das Stück epigonal und abgestanden.
+    status: D
+  - kind: listen
+    piece: gershwin-rhapsody-in-blue
+    text:
+      en: That June, Gershwin and Whiteman’s band recorded a shortened version for Victor. A century on, that clarinet slide is one of the best-known openings in American music.
+      tr: O haziran Gershwin ile Whiteman’ın topluluğu, eserin kısaltılmış bir versiyonunu Victor için kaydetti. Aradan bir asır geçti; o klarnet glissandosu Amerikan müziğinin en tanınmış açılışlarından biri.
+      de: Im Juni nahmen Gershwin und Whitemans Band eine gekürzte Fassung für Victor auf. Ein Jahrhundert später gehört dieser Klarinettenschleifer zu den bekanntesten Anfängen der amerikanischen Musik.
+    status: D
+  - kind: sources
+    items:
+    - Isaac Goldberg, *George Gershwin* (1931)
+    - 'David Schiff, *Gershwin: Rhapsody in Blue* (1997)'
+    - Olin Downes, *The New York Times*, and Lawrence Gilman, *New-York Tribune*, February 1924
+    - Wikipedia, *Rhapsody in Blue*
+- id: gershwin-b
+  letter: B
+  free: false
+  year: 1934
+  title:
+    en: A summer on Folly Island
+    tr: Folly Adası’nda bir yaz
+    de: Ein Sommer auf Folly Island
+  place:
+    en: Folly Island, South Carolina · June 1934
+    tr: Folly Adası, Güney Carolina · Haziran 1934
+    de: Folly Island, South Carolina · Juni 1934
+  hook_image: gershwin-B
+  cards:
+  - kind: hook
+    text:
+      en: A famous New York composer moves into a small beach cottage, ten miles from the nearest telephone. He has come to listen.
+      tr: Ünlü bir New Yorklu besteci, en yakın telefona on altı kilometre uzaklıktaki küçük bir sahil evine yerleşiyor. Buraya dinlemeye geldi.
+      de: Ein berühmter New Yorker Komponist zieht in ein kleines Strandhaus, sechzehn Kilometer vom nächsten Telefon entfernt. Er ist zum Zuhören gekommen.
+    status: D
+  - kind: text
+    text:
+      en: In 1926 George Gershwin had read *Porgy*, DuBose Heyward’s novel about the Black community on Charleston’s waterfront, and proposed an opera. The contracts were signed only in October 1933. Heyward began sending the libretto, scene by scene.
+      tr: George Gershwin 1926’da DuBose Heyward’ın, Charleston limanındaki siyah topluluğu anlatan romanı *Porgy*’yi okumuş ve bir opera önermişti. Sözleşmeler ancak Ekim 1933’te imzalandı. Heyward librettoyu sahne sahne göndermeye başladı.
+      de: 1926 hatte George Gershwin *Porgy* gelesen, DuBose Heywards Roman über die schwarze Gemeinschaft am Hafen von Charleston, und eine Oper vorgeschlagen. Die Verträge wurden erst im Oktober 1933 unterzeichnet. Heyward schickte das Libretto Szene für Szene.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Porgy-DuBose-Dorothy-Heyward.jpg
+      credit: Florence Vandamm, DuBose and Dorothy Heyward, published 10 March 1929 (Billings Gazette)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: He spent the summer in a small frame cottage on Folly Island, near Charleston, with his cousin, the painter Henry Botkin. An old upright piano was brought over from town. The island, he wrote to his mother, looked like a battered South Sea island.
+      tr: Yazı, Charleston yakınlarındaki Folly Adası’nda küçük bir ahşap evde, ressam kuzeni Henry Botkin’le geçirdi. Şehirden eski bir duvar piyanosu getirildi. Annesine yazdığına göre ada, hırpalanmış bir Güney Denizi adasını andırıyordu.
+      de: Den Sommer verbrachte er in einem kleinen Holzhaus auf Folly Island bei Charleston, mit seinem Cousin, dem Maler Henry Botkin. Aus der Stadt wurde ein altes Klavier herübergebracht. Die Insel, schrieb er seiner Mutter, sehe aus wie eine ramponierte Südseeinsel.
+    status: D
+  - kind: text
+    text:
+      en: Heyward took him to the Gullah communities of the nearby sea islands, descendants of enslaved West Africans with a language and songs of their own. Gershwin listened in churches and at prayer meetings. To Heyward it seemed less an exploration than a homecoming.
+      tr: 'Heyward onu yakındaki deniz adalarının Gullah topluluklarına götürdü: Kendilerine özgü bir dili ve şarkıları olan, köleleştirilmiş Batı Afrikalıların torunlarına. Gershwin kiliselerde ve dua toplantılarında dinledi. Heyward’a göre bu, bir keşif gezisinden çok eve dönüş gibiydi.'
+      de: Heyward nahm ihn mit zu den Gullah-Gemeinden der nahen Seeinseln, Nachfahren versklavter Westafrikaner mit eigener Sprache und eigenen Liedern. Gershwin hörte in Kirchen und bei Gebetsversammlungen zu. Heyward kam es weniger wie eine Erkundung vor als wie eine Heimkehr.
+    status: P
+  - kind: text
+    text:
+      en: At one meeting the congregation began “shouting”, a complex rhythm beaten out with feet and hands beneath the spirituals. Gershwin joined in. Heyward later wrote that he outdid the community’s champion shouter, to the congregation’s amusement.
+      tr: 'Bir toplantıda cemaat “shouting”e başladı: İlahilere ayaklar ve ellerle vurulan karmaşık bir ritimle eşlik ediliyordu. Gershwin de katıldı. Heyward’ın sonradan yazdığına göre topluluğun şampiyonunu bile geride bıraktı ve cemaati epey eğlendirdi.'
+      de: Bei einer Versammlung begann die Gemeinde mit dem „Shouting“, einem verwickelten Rhythmus, den Füße und Hände zu den Spirituals schlagen. Gershwin machte mit. Heyward schrieb später, er habe den besten Shouter der Gemeinde übertroffen, zur Belustigung aller.
+    status: P
+  - kind: text
+    text:
+      en: He wrote little on the island, but back in New York the opera took shape. *Porgy and Bess* opened on Broadway in October 1935 and closed after 124 performances. Its songs, “Summertime” first among them, outlived the failure.
+      tr: Adada pek az şey yazdı ama New York’a dönünce opera biçimlendi. *Porgy and Bess* Ekim 1935’te Broadway’de perde açtı ve 124 temsilden sonra kapandı. Başta “Summertime” olmak üzere şarkıları bu başarısızlıktan uzun yaşadı.
+      de: Auf der Insel schrieb er wenig, doch zurück in New York nahm die Oper Gestalt an. *Porgy and Bess* kam im Oktober 1935 an den Broadway und wurde nach 124 Vorstellungen abgesetzt. Ihre Lieder, allen voran „Summertime“, überlebten den Misserfolg.
+    status: D
+  - kind: listen
+    piece: gershwin-rhapsody-in-blue
+    text:
+      en: That winter, before the island, he had toured some two dozen cities for the tenth birthday of *Rhapsody in Blue*, playing it night after night.
+      tr: O kış, adaya gitmeden önce, *Rhapsody in Blue*’nun onuncu yaşı için yirmiyi aşkın şehri dolaşmış ve eseri her akşam yeniden çalmıştı.
+      de: In jenem Winter, vor der Insel, war er zum zehnten Geburtstag der *Rhapsody in Blue* durch rund zwei Dutzend Städte getourt und hatte sie Abend für Abend gespielt.
+    status: P
+  - kind: sources
+    items:
+    - DuBose Heyward, “Porgy and Bess Return on Wings of Song”, *Stage* (1935)
+    - Library of Congress, Music Division blog (2025)
+    - Norman Gilliland, “Outsider”, Wisconsin Public Radio (2019)
+    - "*Smithsonian* magazine"
+    - Wikipedia, *Porgy and Bess*

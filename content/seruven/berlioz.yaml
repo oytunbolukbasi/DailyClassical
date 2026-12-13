@@ -1,0 +1,163 @@
+# Generated from content/drafts/seruven/berlioz.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: berlioz
+moments:
+- id: berlioz-a
+  letter: A
+  free: true
+  year: 1827
+  title:
+    en: Ophelia
+    tr: Ophelia
+    de: Ophelia
+  place:
+    en: Paris · 11 September 1827
+    tr: Paris · 11 Eylül 1827
+    de: Paris · 11. September 1827
+  hook_image: berlioz-A
+  cards:
+  - kind: hook
+    text:
+      en: An English company plays *Hamlet* at the Odéon. In the audience sits a music student of 23 who hardly speaks English.
+      tr: Bir İngiliz topluluğu Odéon’da *Hamlet* oynuyor. Seyirciler arasında, İngilizceyi neredeyse hiç bilmeyen 23 yaşında bir müzik öğrencisi oturuyor.
+      de: Eine englische Truppe spielt im Odéon *Hamlet*. Im Publikum sitzt ein 23-jähriger Musikstudent, der kaum Englisch spricht.
+    status: D
+  - kind: text
+    text:
+      en: Hector Berlioz had come to Paris to study medicine and turned to music against his family’s wishes. That night Harriet Smithson, a young Irish actress, played Ophelia opposite Charles Kemble. Berlioz saw Shakespeare and Smithson for the first time.
+      tr: Hector Berlioz, Paris’e tıp okumaya gelmiş, ailesinin isteğine karşın müziğe yönelmişti. O gece genç İrlandalı oyuncu Harriet Smithson, Charles Kemble’ın karşısında Ophelia’yı oynuyordu. Berlioz, Shakespeare’i de Smithson’ı da ilk kez görüyordu.
+      de: Hector Berlioz war zum Medizinstudium nach Paris gekommen und hatte sich gegen den Willen seiner Familie der Musik zugewandt. An jenem Abend spielte die junge irische Schauspielerin Harriet Smithson die Ophelia neben Charles Kemble. Berlioz sah Shakespeare und Smithson zum ersten Mal.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Harriet_Smithson_as_Ophelia_1827_(cropped).jpg
+      credit: Harriet Smithson as Ophelia, 1827
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: quote
+    text:
+      en: "“Shakespeare, falling on me like this without warning, struck me like lightning.”"
+      tr: "“Shakespeare böyle habersizce üzerime düşerek beni yıldırım gibi çarptı.”"
+      de: "„Shakespeare, der so unvermutet über mich hereinbrach, traf mich wie ein Blitz.“"
+    original: "„Shakespeare, en tombant ainsi sur moi à l’improviste, me foudroya.“"
+    attribution:
+      en: Hector Berlioz, *Memoirs*
+      tr: Hector Berlioz, *Anılar*
+      de: Hector Berlioz, *Memoiren*
+    status: D
+  - kind: text
+    text:
+      en: He saw her again as Juliet. Afterwards, he wrote, he lost his sleep and wandered aimlessly through the streets of Paris and the plains around it. He sent her letter after letter. She did not answer, and refused even to meet him.
+      tr: Onu bir de Juliet rolünde izledi. Sonrasında, yazdığına göre, uykusunu yitirdi ve Paris sokaklarında, şehrin çevresindeki ovalarda amaçsızca dolaştı. Ona mektup üstüne mektup gönderdi. Smithson yanıt vermedi, onunla görüşmeyi bile reddetti.
+      de: Er sah sie noch einmal als Julia. Danach, so schrieb er, verlor er den Schlaf und irrte ziellos durch die Straßen von Paris und über die Ebenen der Umgebung. Er schickte ihr Brief um Brief. Sie antwortete nicht und lehnte sogar ein Treffen ab.
+    status: D
+  - kind: text
+    text:
+      en: 'The obsession went into a symphony: a young artist who loves without hope takes opium and dreams of his beloved, who appears in every movement as one melody. The *Symphonie fantastique* was first played at the Conservatoire on 5 December 1830. Harriet was not there.'
+      tr: 'Bu saplantı bir senfoniye dönüştü: Umutsuzca seven genç bir sanatçı afyon alır ve sevdiğini düşler; sevgili her bölümde tek bir ezgi olarak belirir. *Fantastik Senfoni* ilk kez 5 Aralık 1830’da Konservatuvar’da çalındı. Harriet orada değildi.'
+      de: 'Die Besessenheit floss in eine Sinfonie: Ein junger Künstler, der hoffnungslos liebt, nimmt Opium und träumt von der Geliebten, die in jedem Satz als eine Melodie erscheint. Die *Symphonie fantastique* erklang zum ersten Mal am 5. Dezember 1830 im Conservatoire. Harriet war nicht dabei.'
+    status: D
+  - kind: text
+    text:
+      en: Two years later, back from Italy, Berlioz gave the symphony again on 9 December 1832, with a sequel later called *Lélio*. This time Harriet came, invited through a friend. She understood that the music was about her, and at last they met.
+      tr: İki yıl sonra İtalya’dan dönen Berlioz, 9 Aralık 1832’de senfoniyi, sonradan *Lélio* adını alacak bir devamıyla birlikte yeniden seslendirdi. Bu kez Harriet, bir dost aracılığıyla davet edilmiş olarak geldi. Müziğin kendisini anlattığını anladı ve sonunda tanıştılar.
+      de: Zwei Jahre später, zurück aus Italien, führte Berlioz die Sinfonie am 9. Dezember 1832 erneut auf, zusammen mit einer Fortsetzung, die später *Lélio* hieß. Diesmal kam Harriet, über einen Bekannten eingeladen. Sie begriff, dass die Musik von ihr handelte, und endlich lernten sie sich kennen.
+    status: D
+  - kind: text
+    text:
+      en: They married on 3 October 1833 at the British Embassy in Paris, against the wishes of both families. The marriage was unhappy; they separated after about ten years. But the melody of the beloved had already outlived them both.
+      tr: 3 Ekim 1833’te, iki ailenin de karşı çıkmasına rağmen Paris’teki İngiliz Büyükelçiliği’nde evlendiler. Evlilik mutsuz geçti; on yıl kadar sonra ayrıldılar. Ama sevgilinin ezgisi ikisinden de uzun yaşamaya çoktan başlamıştı.
+      de: Am 3. Oktober 1833 heirateten sie in der britischen Botschaft in Paris, gegen den Willen beider Familien. Die Ehe war unglücklich; nach etwa zehn Jahren trennten sie sich. Die Melodie der Geliebten aber hatte da schon begonnen, sie beide zu überdauern.
+    status: D
+  - kind: listen
+    piece: berlioz-symphonie-fantastique
+    text:
+      en: The woman who never answered his letters, as one melody that returns in every movement.
+      tr: Mektuplarına hiç yanıt vermeyen kadın, her bölümde geri dönen tek bir ezgi olarak.
+      de: Die Frau, die seine Briefe nie beantwortete, als eine Melodie, die in jedem Satz wiederkehrt.
+    status: D
+  - kind: sources
+    items:
+    - Hector Berlioz, *Mémoires* (1870), chapter XVIII
+    - Wikipedia, “Hector Berlioz”, “Harriet Smithson” and “Symphonie fantastique”
+- id: berlioz-b
+  letter: B
+  free: false
+  year: 1838
+  title:
+    en: Paganini kneels
+    tr: Paganini diz çöküyor
+    de: Paganini kniet nieder
+  place:
+    en: Paris · 16 December 1838
+    tr: Paris · 16 Aralık 1838
+    de: Paris · 16. Dezember 1838
+  hook_image: berlioz-B
+  cards:
+  - kind: hook
+    text:
+      en: After a concert of his music, Berlioz is led back onto the stage by Paganini, too ill to speak. There the violinist kneels and kisses his hand.
+      tr: Müziğinden oluşan bir konserin ardından Paganini, konuşamayacak kadar hasta, Berlioz’u sahneye geri çekiyor. Orada kemancı diz çöküp onun elini öpüyor.
+      de: Nach einem Konzert mit seiner Musik zieht Paganini, zu krank zum Sprechen, Berlioz zurück auf die Bühne. Dort kniet der Geiger nieder und küsst ihm die Hand.
+    status: P
+  - kind: text
+    text:
+      en: Four years earlier Paganini had asked Berlioz for a solo piece for his fine viola. Seeing the first movement, he complained that he was silent too long, and left. The music became the symphony *Harold in Italy*. He had never heard it.
+      tr: Dört yıl önce Paganini, Berlioz’dan güzel violası için solo bir eser istemişti. İlk bölümü görünce kendisinin çok uzun süre sustuğundan yakındı ve gitti. Müzik *İtalya’da Harold* senfonisi oldu. Paganini onu hiç dinlememişti.
+      de: Vier Jahre zuvor hatte Paganini Berlioz um ein Solostück für seine schöne Bratsche gebeten. Als er den ersten Satz sah, klagte er, er schweige zu lange, und reiste ab. Aus der Musik wurde die Sinfonie *Harold en Italie*. Er hatte sie nie gehört.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Ferdinand-Victor-Eug%C3%A8ne_Delacroix_-_Paganini_-_Google_Art_Project.jpg
+      credit: Delacroix’s Paganini
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 1838 had gone badly. His opera *Benvenuto Cellini* had failed at the Opéra, he was in bed with bronchitis, and he had a wife and a small son to keep. To fill the hall, he programmed both his symphonies.
+      tr: 1838 kötü geçmişti. Operası *Benvenuto Cellini* Opera’da başarısız olmuştu, bronşitle yatağa düşmüştü ve geçindirmesi gereken bir karısı, küçük bir oğlu vardı. Salonu doldurmak için iki senfonisini birden programa koydu.
+      de: 1838 war schlecht verlaufen. Seine Oper *Benvenuto Cellini* war an der Oper durchgefallen, er lag mit Bronchitis im Bett und hatte eine Frau und einen kleinen Sohn zu ernähren. Um den Saal zu füllen, setzte er beide Sinfonien aufs Programm.
+    status: D
+  - kind: text
+    text:
+      en: 'Paganini had lost his voice to a disease of the larynx. After the concert he had his son Achille climb onto a chair and listen at his lips. The boy reported: never in his life had his father been so moved at a concert.'
+      tr: 'Paganini gırtlak hastalığı yüzünden sesini yitirmişti. Konserden sonra oğlu Achille’i bir sandalyeye çıkarıp kulağını dudaklarına dayattı. Çocuk aktardı: Babası hayatında hiçbir konserde bu kadar etkilenmemişti.'
+      de: 'Paganini hatte durch eine Kehlkopfkrankheit seine Stimme verloren. Nach dem Konzert ließ er seinen Sohn Achille auf einen Stuhl steigen und an seinen Lippen lauschen. Der Junge berichtete: Nie im Leben habe sein Vater in einem Konzert so etwas empfunden.'
+    status: P
+  - kind: text
+    text:
+      en: Berlioz went home through the cold and fell ill again. The next day Achille came to his room with a letter, to be read when he was alone. It was in Italian, dated 18 December 1838.
+      tr: Berlioz soğukta eve döndü ve yeniden hastalandı. Ertesi gün Achille, yalnızken okunması gereken bir mektupla odasına geldi. Mektup İtalyancaydı ve 18 Aralık 1838 tarihini taşıyordu.
+      de: Berlioz ging durch die Kälte nach Hause und wurde wieder krank. Am nächsten Tag kam Achille mit einem Brief in sein Zimmer, den er lesen solle, wenn er allein sei. Er war italienisch geschrieben und auf den 18. Dezember 1838 datiert.
+    status: D
+  - kind: quote
+    text:
+      en: "“Beethoven being dead, only Berlioz could bring him back to life …”"
+      tr: "“Beethoven öldüğüne göre, onu ancak Berlioz yeniden yaşatabilirdi …”"
+      de: "„Da Beethoven tot ist, konnte nur Berlioz ihn wieder lebendig machen …“"
+    original: "«Beethoven spento non c’era che Berlioz che potesse farlo rivivere»"
+    attribution:
+      en: Paganini to Berlioz, 18 December 1838
+      tr: Paganini’den Berlioz’a, 18 Aralık 1838
+      de: Paganini an Berlioz, 18. Dezember 1838
+    status: D
+  - kind: text
+    text:
+      en: With it came twenty thousand francs, to be collected from Baron de Rothschild. Harriet fetched their son, and the two knelt by the bed to give thanks. Berlioz paid his debts and set to work on a new symphony.
+      tr: Mektupla birlikte, Baron de Rothschild’den alınacak yirmi bin frank geldi. Harriet oğullarını çağırdı; ikisi yatağın yanında diz çöküp şükretti. Berlioz borçlarını ödedi ve yeni bir senfoniye koyuldu.
+      de: Dazu kamen zwanzigtausend Francs, abzuholen bei Baron de Rothschild. Harriet holte den Sohn, und beide knieten zum Dank am Bett nieder. Berlioz bezahlte seine Schulden und machte sich an eine neue Sinfonie.
+    status: P
+  - kind: text
+    text:
+      en: It became *Roméo et Juliette*, a symphony with voices, first heard on 24 November 1839 and dedicated to Paganini. He never heard it. Too ill to stay in Paris, he had left for Nice, and died there in May 1840.
+      tr: 'Bu eser *Roméo et Juliette* oldu: Şarkıcılı bir senfoni. İlk kez 24 Kasım 1839’da seslendirildi ve Paganini’ye ithaf edildi. Paganini onu hiç dinlemedi. Paris’te kalamayacak kadar hastaydı, Nice’e gitmişti; orada Mayıs 1840’ta öldü.'
+      de: Daraus wurde *Roméo et Juliette*, eine Sinfonie mit Gesang, uraufgeführt am 24. November 1839 und Paganini gewidmet. Er hat sie nie gehört. Zu krank, um in Paris zu bleiben, war er nach Nizza gereist und starb dort im Mai 1840.
+    status: D
+  - kind: listen
+    piece: berlioz-symphonie-fantastique
+    text:
+      en: The other symphony on that December programme, the one that had made his name eight years before.
+      tr: 'O aralık konserindeki diğer senfoni: Sekiz yıl önce onu tanıtan eser.'
+      de: Die andere Sinfonie jenes Dezemberkonzerts, die ihn acht Jahre zuvor bekannt gemacht hatte.
+    status: D
+  - kind: sources
+    items:
+    - Hector Berlioz, *Mémoires* (1870), chapters XLV and XLIX, with Paganini’s letter of 18 December 1838
+    - Wikipedia, “Hector Berlioz” and “Roméo et Juliette (Berlioz)”
+    - Grove’s *Dictionary of Music and Musicians* (1900)

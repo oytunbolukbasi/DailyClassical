@@ -1,0 +1,100 @@
+piece: wagner-siegfried-idyll
+questions:
+  - id: wagner-siegfried-idyll-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Wagner wrote the Siegfried Idyll in secret, as a birthday present. For whom?"
+      tr: "Wagner, Siegfried İdili’ni bir doğum günü armağanı olarak gizlice yazdı. Kimin için?"
+      de: "Wagner schrieb das Siegfried-Idyll heimlich als Geburtstagsgeschenk. Für wen?"
+    options:
+      - { en: "His wife Cosima", tr: "Eşi Cosima", de: "Seine Frau Cosima" }
+      - { en: "King Ludwig II", tr: "Kral II. Ludwig", de: "König Ludwig II." }
+      - { en: "Franz Liszt", tr: "Franz Liszt", de: "Franz Liszt" }
+      - { en: "Mathilde Wesendonck", tr: "Mathilde Wesendonck", de: "Mathilde Wesendonck" }
+    answer: 0
+    fact:
+      en: "It was written a year and a half after the birth of their son Siegfried, whom the family called “Fidi”."
+      tr: "Eser, ailenin “Fidi” dediği oğulları Siegfried’in doğumundan bir buçuk yıl sonra yazıldı."
+      de: "Das Werk entstand anderthalb Jahre nach der Geburt ihres Sohnes Siegfried, den die Familie „Fidi“ nannte."
+    links: [wagner-siegfried-idyll]
+    source: "app: content/en/pieces/wagner-siegfried-idyll.md (The big picture)"
+
+  - id: wagner-siegfried-idyll-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "On Christmas morning 1870, where did the musicians stand to play the Siegfried Idyll for the first time?"
+      tr: "1870 Noel sabahı çalgıcılar Siegfried İdili’ni ilk kez çalmak için nerede durdu?"
+      de: "Wo stand das kleine Ensemble am Weihnachtsmorgen 1870, als es das Siegfried-Idyll zum ersten Mal spielte?"
+    options:
+      - { en: "On the staircase of the house", tr: "Evin merdiveninde", de: "Auf der Treppe des Hauses" }
+      - { en: "In the garden by the lake", tr: "Göl kıyısındaki bahçede", de: "Im Garten am See" }
+      - { en: "On a boat on the lake", tr: "Göldeki bir teknede", de: "Auf einem Boot auf dem See" }
+      - { en: "In the village church", tr: "Köy kilisesinde", de: "In der Dorfkirche" }
+    answer: 0
+    fact:
+      en: "Cosima, born on 24 December, celebrated her birthday on the 25th, and woke to the opening bars at Tribschen on Lake Lucerne."
+      tr: "24 Aralık’ta doğan Cosima doğum gününü 25’inde kutlardı; Luzern Gölü kıyısındaki Tribschen’de açılış ölçüleriyle uyandı."
+      de: "Cosima, am 24. Dezember geboren, feierte ihren Geburtstag am 25. und erwachte in Tribschen am Vierwaldstättersee zu den ersten Takten."
+    links: [wagner-siegfried-idyll]
+    source: "app: content/en/pieces/wagner-siegfried-idyll.md (The big picture)"
+
+  - id: wagner-siegfried-idyll-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? The Siegfried Idyll shares its melodies with Wagner’s opera Siegfried."
+      tr: "Efsane mi, gerçek mi? Siegfried İdili, melodilerini Wagner’in Siegfried operasıyla paylaşır."
+      de: "Mythos oder Wahrheit? Das Siegfried-Idyll teilt seine Melodien mit Wagners Oper Siegfried."
+    answer: fact
+    verdict:
+      en: "Fact. The opening melody is the one Brünnhilde sings in the love duet that ends Siegfried."
+      tr: "Gerçek. Açılış melodisi, Siegfried’i bitiren aşk düetinde Brünnhilde’nin söylediği melodidir."
+      de: "Wahrheit. Die Anfangsmelodie singt Brünnhilde im Liebesduett am Schluss des Siegfried."
+    fact:
+      en: "Wagner’s own title mentioned “Fidi’s birdsong and the orange sunrise”, thought to refer to private moments of the couple."
+      tr: "Wagner’in kendi koyduğu ad “Fidi’nin kuş şarkısı ve turuncu gün doğumu”nu anar; bunların çiftin özel anılarına işaret ettiği düşünülür."
+      de: "Wagners eigener Titel nannte „Fidi-Vogelgesang und Orange-Sonnenaufgang“, vermutlich Anspielungen auf private Erlebnisse des Paares."
+    links: [wagner-siegfried-idyll]
+    source: "app: content/en/pieces/wagner-siegfried-idyll.md (The big picture; Main ideas)"
+
+  - id: wagner-siegfried-idyll-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In the Siegfried Idyll an oboe sings a real German cradle song. Which one?"
+      tr: "Siegfried İdili’nde bir obua gerçek bir Alman beşik şarkısı söyler. Hangisi?"
+      de: "Im Siegfried-Idyll singt eine Oboe ein echtes deutsches Wiegenlied. Welches?"
+    options:
+      - { en: "“Schlaf, Kindlein, schlaf”", tr: "“Schlaf, Kindlein, schlaf”", de: "„Schlaf, Kindlein, schlaf“" }
+      - { en: "“Guten Abend, gut’ Nacht”", tr: "“Guten Abend, gut’ Nacht”", de: "„Guten Abend, gut’ Nacht“" }
+      - { en: "“Stille Nacht”", tr: "“Stille Nacht”", de: "„Stille Nacht“" }
+      - { en: "“O Tannenbaum”", tr: "“O Tannenbaum”", de: "„O Tannenbaum“" }
+    answer: 0
+    fact:
+      en: "Wagner jotted the lullaby down on New Year’s Eve 1868, a few months before Siegfried was born."
+      tr: "Wagner ninniyi 1868 yılbaşı gecesi, Siegfried doğmadan birkaç ay önce not etmişti."
+      de: "Wagner notierte das Wiegenlied am Silvesterabend 1868, wenige Monate vor Siegfrieds Geburt."
+    links: [wagner-siegfried-idyll]
+    source: "app: content/en/pieces/wagner-siegfried-idyll.md (Main ideas; Things to notice); content/research/wagner-siegfried-idyll.md (Siegfried born 6 June 1869)"
+
+  - id: wagner-siegfried-idyll-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "The trumpet plays only a few bars, at the climax. Which conductor played them on Christmas morning 1870?"
+      tr: "Trompet yalnızca doruk noktasında birkaç ölçü çalar. 1870 Noel sabahı bu ölçüleri hangi şef çaldı?"
+      de: "Die Trompete spielt nur wenige Takte am Höhepunkt. Welcher Dirigent blies sie am Weihnachtsmorgen 1870?"
+    options:
+      - { en: "Hans Richter", tr: "Hans Richter", de: "Hans Richter" }
+      - { en: "Hans von Bülow", tr: "Hans von Bülow", de: "Hans von Bülow" }
+      - { en: "Hermann Levi", tr: "Hermann Levi", de: "Hermann Levi" }
+      - { en: "Felix Mottl", tr: "Felix Mottl", de: "Felix Mottl" }
+    answer: 0
+    fact:
+      en: "Richter learned the trumpet specially for its 13 bars; the story goes that he practised in a boat in the middle of the lake."
+      tr: "Richter 13 ölçülük parti için trompet çalmayı öğrendi; anlatılana göre sırrı ele vermemek için gölün ortasında bir kayıkta çalıştı."
+      de: "Richter lernte eigens für die 13 Takte Trompete; der Überlieferung nach übte er in einem Boot mitten auf dem See."
+    links: [wagner-siegfried-idyll]
+    source: "app: content/en/pieces/wagner-siegfried-idyll.md (The big picture; Things to notice); content/research/wagner-siegfried-idyll.md (told as a story)"

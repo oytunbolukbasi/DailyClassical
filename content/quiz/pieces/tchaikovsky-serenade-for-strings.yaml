@@ -1,0 +1,100 @@
+piece: tchaikovsky-serenade-for-strings
+questions:
+  - id: tchaikovsky-serenade-for-strings-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Tchaikovsky meant the first movement of his Serenade for Strings as an imitation of which composer’s style?"
+      tr: "Çaykovski, Yaylı Çalgılar Serenadı’nın ilk bölümünü hangi bestecinin üslubuna bir öykünme olarak tasarladı?"
+      de: "Den ersten Satz seiner Serenade für Streichorchester verstand Tschaikowsky als Nachahmung welches Komponisten?"
+    options:
+      - { en: "Mozart", tr: "Mozart", de: "Mozart" }
+      - { en: "Bach", tr: "Bach", de: "Bach" }
+      - { en: "Beethoven", tr: "Beethoven", de: "Beethoven" }
+      - { en: "Schubert", tr: "Schubert", de: "Schubert" }
+    answer: 0
+    fact:
+      en: "Tchaikovsky told his publisher that he loved this serenade “terribly”."
+      tr: "Çaykovski yayıncısına bu serenadı “çılgınca” sevdiğini söyledi."
+      de: "Tschaikowsky schrieb seinem Verleger, er liebe diese Serenade „furchtbar“."
+    links: [tchaikovsky-serenade-for-strings]
+    source: "app: content/en/pieces/tchaikovsky-serenade-for-strings.md (The big picture); content/research/tchaikovsky-serenade-for-strings.md (letters)"
+
+  - id: tchaikovsky-serenade-for-strings-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Which instruments play Tchaikovsky’s Serenade in C major?"
+      tr: "Çaykovski’nin Do majör Serenadı’nı hangi çalgılar çalar?"
+      de: "Welche Instrumente spielen Tschaikowskys Serenade C-Dur?"
+    options:
+      - { en: "Strings only", tr: "Yalnızca yaylılar", de: "Nur Streicher" }
+      - { en: "Strings and woodwinds", tr: "Yaylılar ve tahta üflemeliler", de: "Streicher und Holzbläser" }
+      - { en: "Strings and harp", tr: "Yaylılar ve arp", de: "Streicher und Harfe" }
+      - { en: "Full orchestra", tr: "Bütün orkestra", de: "Volles Orchester" }
+    answer: 0
+    fact:
+      en: "In the score Tchaikovsky asked for as many string players as possible."
+      tr: "Çaykovski partisyonda olabildiğince çok yaylı çalgıcı istedi."
+      de: "In der Partitur wünschte sich Tschaikowsky so viele Streicher wie möglich."
+    links: [tchaikovsky-serenade-for-strings]
+    source: "app: content/en/pieces/tchaikovsky-serenade-for-strings.md (The big picture)"
+
+  - id: tchaikovsky-serenade-for-strings-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The second movement of the Serenade for Strings became popular on its own. What kind of dance is it?"
+      tr: "Yaylı Çalgılar Serenadı’nın ikinci bölümü tek başına da sevildi. Hangi dans türündedir?"
+      de: "Der zweite Satz der Serenade für Streichorchester wurde auch für sich allein beliebt. Welcher Tanz ist es?"
+    options:
+      - { en: "Waltz", tr: "Vals", de: "Walzer" }
+      - { en: "Mazurka", tr: "Mazurka", de: "Mazurka" }
+      - { en: "Polonaise", tr: "Polonez", de: "Polonaise" }
+      - { en: "Minuet", tr: "Menüet", de: "Menuett" }
+    answer: 0
+    fact:
+      en: "Tchaikovsky often conducted the waltz as a separate piece."
+      tr: "Çaykovski valsi sık sık ayrı bir parça olarak yönetti."
+      de: "Tschaikowsky dirigierte den Walzer oft als eigenes Stück."
+    links: [tchaikovsky-serenade-for-strings]
+    source: "app: content/en/pieces/tchaikovsky-serenade-for-strings.md (II. Waltz); content/research/tchaikovsky-serenade-for-strings.md (Performances)"
+
+  - id: tchaikovsky-serenade-for-strings-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The finale of the Serenade for Strings is marked “Tema russo”. What is it built on?"
+      tr: "Yaylı Çalgılar Serenadı’nın finalinde “Tema russo” yazar. Bu bölüm neyin üzerine kuruludur?"
+      de: "Das Finale der Serenade für Streichorchester trägt den Titel „Tema russo“. Worauf ist es aufgebaut?"
+    options:
+      - { en: "Two Russian folk songs", tr: "İki Rus halk şarkısı", de: "Zwei russische Volkslieder" }
+      - { en: "An Orthodox church hymn", tr: "Bir Ortodoks kilise ilahisi", de: "Ein orthodoxer Kirchengesang" }
+      - { en: "The Russian imperial anthem", tr: "Rus çarlık marşı", de: "Die russische Zarenhymne" }
+      - { en: "A melody by Glinka", tr: "Glinka’nın bir ezgisi", de: "Eine Melodie von Glinka" }
+    answer: 0
+    fact:
+      en: "Tchaikovsky had arranged both songs, “On the Green Meadow” and “Under the Green Apple Tree”, in a collection years before."
+      tr: "Çaykovski bu iki şarkıyı, “Yeşil Çayırda” ve “Yeşil Elma Ağacının Altında”yı, yıllar önce bir derlemede düzenlemişti."
+      de: "Beide Lieder, „Auf der grünen Wiese“ und „Unter dem grünen Apfelbaum“, hatte Tschaikowsky Jahre zuvor in einer Sammlung bearbeitet."
+    links: [tchaikovsky-serenade-for-strings]
+    source: "app: content/en/pieces/tchaikovsky-serenade-for-strings.md (IV. Finale); content/research/tchaikovsky-serenade-for-strings.md (Fifty Russian Folksongs)"
+
+  - id: tchaikovsky-serenade-for-strings-q5
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Before its public premiere, teachers and students of the Moscow Conservatory played the Serenade to Tchaikovsky as a surprise."
+      tr: "Efsane mi, gerçek mi? Serenat halka açık ilk seslendirilişinden önce, Moskova Konservatuvarı’nın hocaları ve öğrencileri tarafından Çaykovski’ye sürpriz olarak çalındı."
+      de: "Mythos oder Wahrheit? Noch vor der öffentlichen Uraufführung spielten Lehrende und Studierende des Moskauer Konservatoriums Tschaikowsky die Serenade zur Überraschung vor."
+    answer: fact
+    verdict:
+      en: "Fact. They surprised him in December 1880; the public premiere followed in St Petersburg in October 1881."
+      tr: "Gerçek. Onu Aralık 1880’de şaşırttılar; halka açık ilk seslendiriliş Ekim 1881’de St. Petersburg’da yapıldı."
+      de: "Wahrheit. Die Überraschung gelang im Dezember 1880; die öffentliche Uraufführung folgte im Oktober 1881 in Sankt Petersburg."
+    fact:
+      en: "Tchaikovsky wrote the Serenade in the autumn of 1880, in the same weeks as the 1812 Overture."
+      tr: "Çaykovski Serenadı 1880 sonbaharında, 1812 Uvertürü ile aynı haftalarda yazdı."
+      de: "Tschaikowsky schrieb die Serenade im Herbst 1880, in denselben Wochen wie die Ouvertüre 1812."
+    links: [tchaikovsky-serenade-for-strings, tchaikovsky-1812-overture]
+    source: "app: content/en/pieces/tchaikovsky-serenade-for-strings.md (The big picture); content/research/tchaikovsky-serenade-for-strings.md (Performances)"

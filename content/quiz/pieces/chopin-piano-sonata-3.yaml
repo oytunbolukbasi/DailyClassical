@@ -1,0 +1,101 @@
+piece: chopin-piano-sonata-3
+questions:
+  - id: chopin-piano-sonata-3-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Unlike his Second Sonata with its funeral march, what kind of slow movement does Chopin’s Third Sonata have?"
+      tr: "Cenaze marşlı 2. Sonat’ın tersine, Chopin’in 3. Sonat’ının yavaş bölümü nasıl bir müzik?"
+      de: "Anders als die 2. Sonate mit ihrem Trauermarsch: Was für einen langsamen Satz hat Chopins 3. Sonate?"
+    options:
+      - { en: "A funeral march", tr: "Bir cenaze marşı", de: "Einen Trauermarsch" }
+      - { en: "A slow fugue", tr: "Ağır bir füg", de: "Eine langsame Fuge" }
+      - { en: "A lyrical night song", tr: "Lirik bir gece şarkısı", de: "Einen lyrischen Nachtgesang" }
+      - { en: "A theme with variations", tr: "Bir tema ve çeşitlemeler", de: "Ein Thema mit Variationen" }
+    answer: 2
+    fact:
+      en: "The Largo’s rippling middle section, in E major, lasts about three times as long as the song that opens it."
+      tr: "Largo’nun Mi majördeki dalgalı orta bölümü, onu açan şarkının yaklaşık üç katı sürer."
+      de: "Der wogende Mittelteil des Largo in E-Dur dauert etwa dreimal so lange wie der Gesang, mit dem es beginnt."
+    links: [chopin-piano-sonata-3]
+    source: "app: content/en/pieces/chopin-piano-sonata-3.md (The big picture; III. Largo); content/research/chopin-piano-sonata-3.md §4"
+
+  - id: chopin-piano-sonata-3-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Chopin’s Third Sonata begins in B minor. How does its galloping finale end?"
+      tr: "Chopin’in 3. Sonat’ı Si minörde başlar. Dörtnala koşan finali nasıl biter?"
+      de: "Chopins 3. Sonate beginnt in h-Moll. Wie endet ihr galoppierendes Finale?"
+    options:
+      - { en: "In B minor, in a whisper", tr: "Si minörde, fısıltıyla", de: "In h-Moll, im Flüsterton" }
+      - { en: "In B major, in triumph", tr: "Si majörde, zaferle", de: "In H-Dur, im Triumph" }
+      - { en: "In D major, very softly", tr: "Re majörde, çok yumuşak", de: "In D-Dur, ganz leise" }
+      - { en: "In E-flat major, in a whirl", tr: "Mi bemol majörde, bir girdapla", de: "In Es-Dur, in einem Wirbel" }
+    answer: 1
+    fact:
+      en: "Each time the finale’s main theme returns, the left hand moves faster, so the tune seems to gallop harder."
+      tr: "Finalin ana teması her döndüğünde sol el daha hızlı hareket eder; ezgi sanki daha da hızlı dörtnala koşar."
+      de: "Jedes Mal, wenn das Hauptthema des Finales wiederkehrt, bewegt sich die linke Hand schneller, und die Melodie scheint noch wilder zu galoppieren."
+    links: [chopin-piano-sonata-3]
+    source: "app: content/en/pieces/chopin-piano-sonata-3.md (Movements; IV. Finale; Threads)"
+
+  - id: chopin-piano-sonata-3-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Chopin wrote his Third Sonata in a busy year, alongside many other new works."
+      tr: "Efsane mi, gerçek mi? Chopin 3. Sonat’ını, başka birçok yeni eserle birlikte, verimli bir yılda yazdı."
+      de: "Mythos oder Wahrheit? Chopin schrieb seine 3. Sonate in einem produktiven Jahr, neben vielen anderen neuen Werken."
+    answer: myth
+    verdict:
+      en: "Myth. It was almost the only work he finished in 1844; his health was getting worse."
+      tr: "Efsane. Sonat, 1844’te bitirdiği neredeyse tek eserdi; sağlığı kötüleşiyordu."
+      de: "Mythos. Sie war fast das einzige Werk, das er 1844 vollendete; seine Gesundheit verschlechterte sich."
+    fact:
+      en: "In the first movement, the proud opening theme never comes back: when the themes return, the long song comes back on its own, now in B major."
+      tr: "Birinci bölümde gururlu açılış teması bir daha dönmez: temalar geri geldiğinde uzun şarkı tek başına, bu kez Si majörde duyulur."
+      de: "Im ersten Satz kehrt das stolze Anfangsthema nie zurück: Wenn die Themen wiederkommen, erklingt der lange Gesang allein, jetzt in H-Dur."
+    links: [chopin-piano-sonata-3]
+    source: "app: content/en/pieces/chopin-piano-sonata-3.md (The big picture; I. Allegro maestoso); content/research/chopin-piano-sonata-3.md §4"
+
+  - id: chopin-piano-sonata-3-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Chopin’s Third Sonata was published in Paris in 1845 with a dedication to a countess. Who was she?"
+      tr: "Chopin’in 3. Sonat’ı 1845’te Paris’te bir kontese ithafla yayımlandı. Kimdi?"
+      de: "Chopins 3. Sonate erschien 1845 in Paris mit einer Widmung an eine Gräfin. Wer war es?"
+    options:
+      - { en: "Delfina Potocka", tr: "Delfina Potocka", de: "Delfina Potocka" }
+      - { en: "Marie d’Agoult", tr: "Marie d’Agoult", de: "Marie d’Agoult" }
+      - { en: "Jane Stirling", tr: "Jane Stirling", de: "Jane Stirling" }
+      - { en: "Élise de Perthuis", tr: "Élise de Perthuis", de: "Élise de Perthuis" }
+    answer: 3
+    fact:
+      en: "Her husband, Count Amable de Perthuis, was an aide-de-camp to King Louis-Philippe."
+      tr: "Kocası Kont Amable de Perthuis, Kral Louis-Philippe’in yaverlerindendi."
+      de: "Ihr Mann, Graf Amable de Perthuis, war Adjutant von König Louis-Philippe."
+    links: [chopin-piano-sonata-3]
+    source: "app: content/en/pieces/chopin-piano-sonata-3.md (The big picture); content/research/chopin-piano-sonata-3.md §4 (de.wikipedia; en.wikipedia)"
+
+  - id: chopin-piano-sonata-3-q5
+    format: painting
+    difficulty: medium
+    image: chopin-piano-sonata-3
+    prompt:
+      en: "This shady garden of a country house in central France goes with a piano sonata in DailyClassical. Which one?"
+      tr: "Orta Fransa’daki bir kır evinin bu gölgeli bahçesi, DailyClassical’da bir piyano sonatına eşlik ediyor. Hangisine?"
+      de: "Dieser schattige Garten eines Landhauses in Mittelfrankreich gehört in DailyClassical zu einer Klaviersonate. Zu welcher?"
+    options:
+      - { en: "Liszt – Piano Sonata in B minor", tr: "Liszt – Si minör Piyano Sonatı", de: "Liszt – Klaviersonate h-Moll", piece: liszt-piano-sonata }
+      - { en: "Mozart – Piano Sonata No. 11 in A major", tr: "Mozart – La majör 11. Piyano Sonatı", de: "Mozart – Klaviersonate Nr. 11 A-Dur", piece: mozart-piano-sonata-11 }
+      - { en: "Chopin – Piano Sonata No. 3 in B minor", tr: "Chopin – Si minör 3. Piyano Sonatı", de: "Chopin – Klaviersonate Nr. 3 h-Moll", piece: chopin-piano-sonata-3 }
+      - { en: "Schubert – Piano Sonata No. 21", tr: "Schubert – 21. Piyano Sonatı", de: "Schubert – Klaviersonate Nr. 21", piece: schubert-piano-sonata-21 }
+    answer: 2
+    fact:
+      en: "Delacroix painted George Sand’s garden at Nohant around 1842–43, during his stays there with Sand and Chopin; Chopin wrote the sonata in the same house."
+      tr: "Delacroix, George Sand’ın Nohant’taki bahçesini 1842–43 dolayında, Sand ve Chopin’in yanında kaldığı günlerde boyadı; Chopin sonatı aynı evde yazdı."
+      de: "Delacroix malte George Sands Garten in Nohant um 1842–1843, als er dort bei Sand und Chopin zu Gast war; Chopin schrieb die Sonate im selben Haus."
+    links: [chopin-piano-sonata-3]
+    source: "app: content/en/pieces/chopin-piano-sonata-3.md (painting, pairing_note; The big picture); content/research/chopin-piano-sonata-3.md §3"

@@ -1,0 +1,96 @@
+piece: grieg-piano-concerto
+questions:
+  - id: grieg-piano-concerto-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Grieg’s Piano Concerto opens with one of music’s most famous crashes down the keyboard. Which instrument sounds just before it?"
+      tr: "Grieg’in Piyano Konçertosu, müzik tarihinin en ünlü klavye boyunca inişlerinden biriyle açılır. Ondan hemen önce hangi çalgı duyulur?"
+      de: "Griegs Klavierkonzert beginnt mit einem der berühmtesten Absturzläufe über die Tastatur. Welches Instrument ist unmittelbar davor zu hören?"
+    options:
+      - { en: "Timpani", tr: "Timpani", de: "Pauken" }
+      - { en: "Horns", tr: "Kornolar", de: "Hörner" }
+      - { en: "Cellos", tr: "Viyolonseller", de: "Celli" }
+      - { en: "Solo flute", tr: "Solo flüt", de: "Soloflöte" }
+    answer: 0
+    fact:
+      en: "The falling opening figure is typical of Norwegian folk song, and the same crash returns in the last seconds of the movement."
+      tr: "Aşağı inen açılış figürü Norveç halk şarkılarına özgüdür; aynı iniş bölümün son saniyelerinde geri gelir."
+      de: "Die fallende Anfangsfigur ist typisch für das norwegische Volkslied, und derselbe Absturz kehrt in den letzten Sekunden des Satzes wieder."
+    links: [grieg-piano-concerto]
+    source: "app: content/en/pieces/grieg-piano-concerto.md; content/research/grieg-piano-concerto.md"
+  - id: grieg-piano-concerto-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Grieg chose the same key, A minor, and a similar opening flourish as another composer’s piano concerto. Whose?"
+      tr: "Grieg, başka bir bestecinin piyano konçertosuyla aynı tonu, La minörü, ve benzer bir açılış figürünü seçti. Kimin konçertosu?"
+      de: "Grieg wählte dieselbe Tonart, a-Moll, und eine ähnliche Anfangsgeste wie das Klavierkonzert eines anderen Komponisten. Wessen?"
+    options:
+      - { en: "Robert Schumann", tr: "Robert Schumann", de: "Robert Schumann" }
+      - { en: "Frédéric Chopin", tr: "Frédéric Chopin", de: "Frédéric Chopin" }
+      - { en: "Franz Liszt", tr: "Franz Liszt", de: "Franz Liszt" }
+      - { en: "Felix Mendelssohn", tr: "Felix Mendelssohn", de: "Felix Mendelssohn Bartholdy" }
+    answer: 0
+    fact:
+      en: "As a student in Leipzig, Grieg had heard Clara Schumann play her husband’s concerto."
+      tr: "Grieg, Leipzig’deki öğrencilik yıllarında bu konçertoyu Clara Schumann’dan, yani bestecinin eşinden dinlemişti."
+      de: "Als Student in Leipzig hatte Grieg das Konzert von Clara Schumann gehört, der Frau des Komponisten."
+    links: [grieg-piano-concerto]
+    source: "app: content/en/pieces/grieg-piano-concerto.md"
+  - id: grieg-piano-concerto-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The finale is modelled on a halling. What is a halling?"
+      tr: "Final bir halling örneğine göre kurulmuştur. Halling nedir?"
+      de: "Das Finale ist einem Halling nachgebildet. Was ist ein Halling?"
+    options:
+      - { en: "A leaping Norwegian folk dance", tr: "Sıçramalı bir Norveç halk dansı", de: "Ein norwegischer Springtanz" }
+      - { en: "A Norwegian wedding march", tr: "Bir Norveç düğün marşı", de: "Ein norwegischer Hochzeitsmarsch" }
+      - { en: "A fishermen’s work song", tr: "Bir balıkçı iş şarkısı", de: "Ein Arbeitslied der Fischer" }
+      - { en: "A Lutheran hymn", tr: "Bir Luther kilisesi ilahisi", de: "Ein lutherischer Choral" }
+    answer: 0
+    fact:
+      en: "The finale also echoes the Hardanger fiddle, Norway’s folk violin, and ends with a broad hymn-like tune in A major."
+      tr: "Final, Norveç’in halk kemanı Hardanger fiddle’ı da yankılar ve La majörde geniş, ilahi gibi bir ezgiyle biter."
+      de: "Das Finale erinnert auch an die Hardangerfiedel, die norwegische Volksgeige, und endet mit einer breiten, choralartigen Melodie in A-Dur."
+    links: [grieg-piano-concerto]
+    source: "app: content/en/pieces/grieg-piano-concerto.md; content/research/grieg-piano-concerto.md"
+  - id: grieg-piano-concerto-q4
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Grieg’s Piano Concerto was the first piano concerto ever recorded."
+      tr: "Efsane mi, gerçek mi? Grieg’in Piyano Konçertosu, plağa kaydedilen ilk piyano konçertosudur."
+      de: "Mythos oder Wahrheit? Griegs Klavierkonzert war das erste Klavierkonzert, das je aufgenommen wurde."
+    answer: fact
+    verdict:
+      en: "Fact. It was recorded in 1909, in a version cut to about six minutes."
+      tr: "Gerçek. 1909’da, yaklaşık altı dakikaya kısaltılmış bir versiyonla kaydedildi."
+      de: "Wahrheit. Es wurde 1909 aufgenommen, in einer auf etwa sechs Minuten gekürzten Fassung."
+    fact:
+      en: "The pianist on that 1909 recording was Wilhelm Backhaus."
+      tr: "1909 kaydındaki piyanist Wilhelm Backhaus’tu."
+      de: "Der Pianist dieser Aufnahme von 1909 war Wilhelm Backhaus."
+    links: [grieg-piano-concerto]
+    source: "app: content/en/pieces/grieg-piano-concerto.md; content/research/grieg-piano-concerto.md (Wikipedia, Piano Concerto (Grieg))"
+  - id: grieg-piano-concerto-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Liszt, who sight-read the concerto in Rome in 1870, suggested giving the second theme to another instrument instead of the cellos. Which?"
+      tr: "Konçertoyu 1870’te Roma’da ilk görüşte çalan Liszt, ikinci temayı viyolonseller yerine başka bir çalgıya vermeyi önerdi. Hangisine?"
+      de: "Liszt, der das Konzert 1870 in Rom vom Blatt spielte, schlug vor, das zweite Thema statt den Celli einem anderen Instrument zu geben. Welchem?"
+    options:
+      - { en: "Trumpet", tr: "Trompet", de: "Trompete" }
+      - { en: "Horn", tr: "Korno", de: "Horn" }
+      - { en: "Clarinet", tr: "Klarnet", de: "Klarinette" }
+      - { en: "Oboe", tr: "Obua", de: "Oboe" }
+    answer: 0
+    fact:
+      en: "Grieg tried it, then changed it back. He kept revising the concerto until a few weeks before his death."
+      tr: "Grieg bunu denedi, sonra eski hâline döndürdü. Konçertoyu ölümünden birkaç hafta öncesine kadar düzeltmeyi sürdürdü."
+      de: "Grieg probierte es aus und nahm es wieder zurück. Er überarbeitete das Konzert bis wenige Wochen vor seinem Tod."
+    links: [grieg-piano-concerto]
+    source: "app: content/en/pieces/grieg-piano-concerto.md; content/research/grieg-piano-concerto.md"

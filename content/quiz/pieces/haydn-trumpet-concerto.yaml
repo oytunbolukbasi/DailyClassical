@@ -1,0 +1,96 @@
+piece: haydn-trumpet-concerto
+questions:
+  - id: haydn-trumpet-concerto-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Haydn wrote his Trumpet Concerto for a new kind of trumpet that could play every note. Which kind?"
+      tr: "Haydn Trompet Konçertosu’nu her notayı çalabilen yeni bir trompet türü için yazdı. Hangi tür?"
+      de: "Haydn schrieb sein Trompetenkonzert für eine neue Art Trompete, die jeden Ton spielen konnte. Welche?"
+    options:
+      - { en: "A keyed trumpet", tr: "Klapeli trompet", de: "Eine Klappentrompete" }
+      - { en: "A valve trumpet", tr: "Pistonlu trompet", de: "Eine Ventiltrompete" }
+      - { en: "A slide trumpet", tr: "Sürgülü trompet", de: "Eine Zugtrompete" }
+      - { en: "A natural trumpet", tr: "Doğal trompet", de: "Eine Naturtrompete" }
+    answer: 0
+    fact:
+      en: "Its tube had holes covered by keys, so it could play every note of the scale in every register."
+      tr: "Borusunda klapelerle kapatılan delikler vardı; böylece her registerde gamın bütün notalarını çalabiliyordu."
+      de: "Ihr Rohr hatte Löcher, die mit Klappen verschlossen wurden, so konnte sie in jeder Lage jeden Ton der Tonleiter spielen."
+    links: [haydn-trumpet-concerto]
+    source: "app: content/en/pieces/haydn-trumpet-concerto.md"
+  - id: haydn-trumpet-concerto-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Before Haydn’s time, trumpet melodies had to be written very high. Why?"
+      tr: "Haydn’dan önce trompet ezgilerinin çok tiz yazılması gerekiyordu. Neden?"
+      de: "Vor Haydns Konzert mussten Trompetenmelodien sehr hoch geschrieben werden. Warum?"
+    options:
+      - { en: "Only high notes lay close together", tr: "Yalnız tiz notalar birbirine yakındı", de: "Nur oben lagen die Töne dicht" }
+      - { en: "Low notes were too loud", tr: "Pes notalar fazla gürdü", de: "Tiefe Töne waren zu laut" }
+      - { en: "Church rules required it", tr: "Kilise kuralları bunu istiyordu", de: "Kirchliche Regeln verlangten es" }
+      - { en: "Players had shorter trumpets", tr: "Çalgıcıların trompetleri kısaydı", de: "Die Trompeten waren kürzer" }
+    answer: 0
+    fact:
+      en: "That is why Bach’s trumpet parts sit so high; Haydn wrote tunes in the middle and low range that no trumpeter had played before."
+      tr: "Bach’ın trompet partilerinin bu kadar tiz olmasının nedeni bu; Haydn ise hiçbir trompetçinin daha önce çalmadığı orta ve pes registerde ezgiler yazdı."
+      de: "Deshalb liegen Bachs Trompetenpartien so hoch; Haydn schrieb Melodien in mittlerer und tiefer Lage, die noch kein Trompeter gespielt hatte."
+    links: [haydn-trumpet-concerto]
+    source: "app: content/en/pieces/haydn-trumpet-concerto.md"
+  - id: haydn-trumpet-concerto-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Which Viennese trumpeter, who had been developing the new instrument, was the concerto written for?"
+      tr: "Konçerto, yeni çalgıyı geliştirmekte olan hangi Viyanalı trompetçi için yazıldı?"
+      de: "Für welchen Wiener Trompeter, der an dem neuen Instrument arbeitete, entstand das Konzert?"
+    options:
+      - { en: "Anton Weidinger", tr: "Anton Weidinger", de: "Anton Weidinger" }
+      - { en: "Johann Nepomuk Hummel", tr: "Johann Nepomuk Hummel", de: "Johann Nepomuk Hummel" }
+      - { en: "Johann Peter Salomon", tr: "Johann Peter Salomon", de: "Johann Peter Salomon" }
+      - { en: "Luigi Tomasini", tr: "Luigi Tomasini", de: "Luigi Tomasini" }
+    answer: 0
+    fact:
+      en: "Johann Nepomuk Hummel also wrote a trumpet concerto for Weidinger."
+      tr: "Johann Nepomuk Hummel da Weidinger için bir trompet konçertosu yazdı."
+      de: "Auch Johann Nepomuk Hummel schrieb ein Trompetenkonzert für Weidinger."
+    links: [haydn-trumpet-concerto]
+    source: "app: content/en/pieces/haydn-trumpet-concerto.md"
+  - id: haydn-trumpet-concerto-q4
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Weidinger’s keyed trumpet went on to become the standard orchestral trumpet of the 19th century."
+      tr: "Efsane mi, gerçek mi? Weidinger’in klapeli trompeti 19. yüzyılın standart orkestra trompeti oldu."
+      de: "Mythos oder Wahrheit? Weidingers Klappentrompete wurde zur üblichen Orchestertrompete des 19. Jahrhunderts."
+    answer: myth
+    verdict:
+      en: "Myth. Its tone was criticised, and within a few decades trumpets with valves replaced it."
+      tr: "Efsane. Tınısı eleştirildi ve birkaç on yıl içinde yerini pistonlu trompetler aldı."
+      de: "Mythos. Ihr Klang wurde kritisiert, und binnen weniger Jahrzehnte verdrängten Ventiltrompeten sie."
+    fact:
+      en: "Today the concerto is played on the modern trumpet, and it has been called possibly Haydn’s most popular concerto."
+      tr: "Konçerto bugün modern trompetle çalınıyor ve Haydn’ın belki de en sevilen konçertosu olarak anılıyor."
+      de: "Heute spielt man das Konzert auf der modernen Trompete; es gilt womöglich als Haydns beliebtestes Konzert."
+    links: [haydn-trumpet-concerto]
+    source: "app: content/en/pieces/haydn-trumpet-concerto.md; content/research/haydn-trumpet-concerto.md (Wikipedia, Anton Weidinger)"
+  - id: haydn-trumpet-concerto-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Haydn wrote the concerto in 1796. When did Weidinger give its first performance at the Burgtheater in Vienna?"
+      tr: "Haydn konçertoyu 1796’da yazdı. Weidinger ilk seslendirmesini Viyana’daki Burgtheater’da ne zaman yaptı?"
+      de: "Haydn schrieb das Konzert 1796. Wann spielte Weidinger die Uraufführung im Wiener Burgtheater?"
+    options:
+      - { en: "1800", tr: "1800’de", de: "1800" }
+      - { en: "1796", tr: "1796’da", de: "1796" }
+      - { en: "1803", tr: "1803’te", de: "1803" }
+      - { en: "1809", tr: "1809’da", de: "1809" }
+    answer: 0
+    fact:
+      en: "Weidinger had been experimenting with keys on the trumpet since 1792; he later joined the imperial court trumpeters."
+      tr: "Weidinger 1792’den beri trompete klape eklemeyi deniyordu; sonradan imparatorluk sarayının trompetçileri arasına katıldı."
+      de: "Weidinger experimentierte seit 1792 mit Klappen an der Trompete; später wurde er Mitglied des kaiserlichen Hoftrompeterkorps."
+    links: [haydn-trumpet-concerto]
+    source: "app: content/en/pieces/haydn-trumpet-concerto.md; content/research/haydn-trumpet-concerto.md (Wikipedia, Anton Weidinger)"

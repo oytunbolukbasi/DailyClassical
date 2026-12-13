@@ -1,0 +1,100 @@
+piece: prokofiev-symphony-1
+questions:
+  - id: prokofiev-symphony-1-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In his “Classical” Symphony, Prokofiev wrote as an older composer might have done had he lived in 1917. Which composer?"
+      tr: "Prokofyev “Klasik” Senfoni’de, eski bir besteci 1917’de yaşasaydı nasıl yazardıysa öyle yazdı. Hangi besteci?"
+      de: "In seiner „Symphonie classique“ schrieb Prokofjew so, wie ein älterer Komponist 1917 geschrieben hätte. Welcher?"
+    options:
+      - { en: Joseph Haydn, tr: Joseph Haydn, de: Joseph Haydn }
+      - { en: Johann Sebastian Bach, tr: Johann Sebastian Bach, de: Johann Sebastian Bach }
+      - { en: Ludwig van Beethoven, tr: Ludwig van Beethoven, de: Ludwig van Beethoven }
+      - { en: Pyotr Tchaikovsky, tr: Pyotr Çaykovski, de: Peter Tschaikowsky }
+    answer: 0
+    fact:
+      en: "Prokofiev had studied Haydn’s music in his conducting classes, and the nickname “Classical” is his own."
+      tr: "Prokofyev Haydn’ın müziğini şeflik derslerinde incelemişti; “Klasik” lakabını da kendisi koydu."
+      de: "Haydns Musik hatte Prokofjew im Dirigierunterricht studiert, und der Beiname „Symphonie classique“ stammt von ihm selbst."
+    links: [prokofiev-symphony-1]
+    source: "app: content/en/pieces/prokofiev-symphony-1.md (The big picture)"
+
+  - id: prokofiev-symphony-1-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The “Classical” Symphony was an experiment: for the first time, Prokofiev composed without something. What?"
+      tr: "“Klasik” Senfoni bir deneydi: Prokofyev ilk kez bir şey olmadan beste yaptı. Neyin?"
+      de: "Die „Symphonie classique“ war ein Experiment: Zum ersten Mal komponierte Prokofjew ohne etwas. Ohne was?"
+    options:
+      - { en: A piano, tr: Piyano, de: Klavier }
+      - { en: A string section, tr: Yaylı grubu, de: Streicher }
+      - { en: A slow movement, tr: Yavaş bölüm, de: Langsamen Satz }
+      - { en: Any change of key, tr: Ton değişikliği, de: Tonartwechsel }
+    answer: 0
+    fact:
+      en: "He worked the music out in his head and chose a simple, classical model to make the exercise easier."
+      tr: "Müziği kafasında kurdu ve alıştırmayı kolaylaştırmak için sade, klasik bir model seçti."
+      de: "Er arbeitete die Musik im Kopf aus und wählte ein einfaches, klassisches Vorbild, um sich die Übung zu erleichtern."
+    links: [prokofiev-symphony-1]
+    source: "app: content/en/pieces/prokofiev-symphony-1.md (The big picture)"
+
+  - id: prokofiev-symphony-1-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The third movement of the “Classical” Symphony, under a minute and a half, is an old French court dance. Which?"
+      tr: "“Klasik” Senfoni’nin bir buçuk dakikayı bulmayan üçüncü bölümü eski bir Fransız saray dansı. Hangisi?"
+      de: "Der dritte Satz der „Symphonie classique“, keine anderthalb Minuten lang, ist ein alter französischer Hoftanz. Welcher?"
+    options:
+      - { en: Gavotte, tr: Gavot, de: Gavotte }
+      - { en: Minuet, tr: Menuet, de: Menuett }
+      - { en: Waltz, tr: Vals, de: Walzer }
+      - { en: Polonaise, tr: Polonez, de: Polonaise }
+    answer: 0
+    fact:
+      en: "The dance keeps swerving into far-off keys before landing safely home, one of Prokofiev’s winks at Haydn."
+      tr: "Dans durmadan uzak tonlara savrulup güvenle eve dönüyor; Prokofyev’in Haydn’a göz kırptığı anlardan biri."
+      de: "Der Tanz biegt immer wieder in entlegene Tonarten ab und landet doch sicher zu Hause, eines von Prokofjews Augenzwinkern in Richtung Haydn."
+    links: [prokofiev-symphony-1]
+    source: "app: content/en/pieces/prokofiev-symphony-1.md (III. Gavotta)"
+
+  - id: prokofiev-symphony-1-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Prokofiev threw away his first finale as too heavy. What does the new finale, by his own design, contain none of?"
+      tr: "Prokofyev ilk finali fazla ağır bulup attı. Yeni finalde, bilerek, hiç bulunmayan şey ne?"
+      de: "Prokofjew verwarf sein erstes Finale als zu schwer. Was enthält das neue Finale, mit Absicht, überhaupt nicht?"
+    options:
+      - { en: Minor chords, tr: Minör akor, de: Mollakkorde }
+      - { en: Flute solos, tr: Flüt solosu, de: Flötensoli }
+      - { en: Woodwind tunes, tr: Tahta üflemeli ezgisi, de: Holzbläsermelodien }
+      - { en: A second theme, tr: İkinci tema, de: Ein zweites Thema }
+    answer: 0
+    fact:
+      en: "Only one idea survived from the discarded finale: its second theme."
+      tr: "Atılan finalden yalnızca bir fikir kaldı: ikinci teması."
+      de: "Vom verworfenen Finale blieb nur ein Gedanke übrig: das zweite Thema."
+    links: [prokofiev-symphony-1]
+    source: "app: content/en/pieces/prokofiev-symphony-1.md (IV. Finale); content/research/prokofiev-symphony-1.md §4"
+
+  - id: prokofiev-symphony-1-q5
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Prokofiev conducted the premiere of his “Classical” Symphony himself, shortly before he left Russia."
+      tr: "Efsane mi, gerçek mi? Prokofyev “Klasik” Senfoni’nin ilk seslendirilişini, Rusya’dan ayrılmadan kısa süre önce kendisi yönetti."
+      de: "Mythos oder Wahrheit? Prokofjew dirigierte die Uraufführung seiner „Symphonie classique“ selbst, kurz bevor er Russland verließ."
+    answer: fact
+    verdict:
+      en: "Fact. He conducted it in Petrograd in April 1918, and left Russia soon after."
+      tr: "Gerçek. Nisan 1918’de Petrograd’da kendisi yönetti ve kısa süre sonra Rusya’dan ayrıldı."
+      de: "Wahrheit. Er dirigierte sie im April 1918 in Petrograd und verließ Russland bald darauf."
+    fact:
+      en: "He finished the symphony on 10 September 1917, the year of the two Russian revolutions, writing much of it in the countryside."
+      tr: "Senfoniyi iki Rus devriminin yılı olan 1917’de, 10 Eylül’de bitirdi; büyük kısmını kırda yazmıştı."
+      de: "Er vollendete die Sinfonie am 10. September 1917, im Jahr der beiden russischen Revolutionen; vieles schrieb er auf dem Land."
+    links: [prokofiev-symphony-1]
+    source: "app: content/en/pieces/prokofiev-symphony-1.md (The big picture); content/research/prokofiev-symphony-1.md §4"

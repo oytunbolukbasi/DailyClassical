@@ -1,0 +1,100 @@
+piece: mozart-symphony-38
+questions:
+  - id: mozart-symphony-38-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Mozart’s Symphony No. 38 is named after the city that first heard it, a city in love with his Figaro. Which?"
+      tr: "Mozart’ın 38. Senfonisi, onu ilk dinleyen ve Figaro’suna gönül vermiş şehrin adını taşır. Hangi şehir?"
+      de: "Mozarts Sinfonie Nr. 38 trägt den Namen der Stadt, die sie als erste hörte und die seinen Figaro liebte. Welche?"
+    options:
+      - { en: Prague, tr: Prag, de: Prag }
+      - { en: Linz, tr: Linz, de: Linz }
+      - { en: Paris, tr: Paris, de: Paris }
+      - { en: Salzburg, tr: Salzburg, de: Salzburg }
+    answer: 0
+    fact:
+      en: "Mozart conducted the premiere there on 19 January 1787, at a concert the day after a performance of Figaro."
+      tr: "Mozart ilk seslendirilişi orada, 19 Ocak 1787’de, bir Figaro temsilinin ertesi günü verilen bir konserde yönetti."
+      de: "Mozart dirigierte die Uraufführung dort am 19. Januar 1787, in einem Konzert am Tag nach einer Figaro-Vorstellung."
+    links: [mozart-symphony-38]
+    source: "app: content/en/pieces/mozart-symphony-38.md (The big picture)"
+
+  - id: mozart-symphony-38-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The “Prague” Symphony has only three movements. Which movement, normal in a Viennese symphony then, is missing?"
+      tr: "“Prag” Senfonisi’nin yalnızca üç bölümü var. O dönem Viyana senfonisinde olağan olan hangi bölüm eksik?"
+      de: "Die „Prager“ Sinfonie hat nur drei Sätze. Welcher damals in Wien übliche Satz fehlt?"
+    options:
+      - { en: The minuet, tr: Menuet, de: Das Menuett }
+      - { en: The slow movement, tr: Yavaş bölüm, de: Der langsame Satz }
+      - { en: The finale, tr: Final, de: Das Finale }
+      - { en: The fugue, tr: Füg, de: Die Fuge }
+    answer: 0
+    fact:
+      en: "Nobody knows for certain why Mozart left it out."
+      tr: "Mozart’ın onu neden dışarıda bıraktığını kimse kesin olarak bilmiyor."
+      de: "Niemand weiß sicher, warum Mozart es wegließ."
+    links: [mozart-symphony-38]
+    source: "app: content/en/pieces/mozart-symphony-38.md (The big picture)"
+
+  - id: mozart-symphony-38-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Mozart wrote the “Prague” Symphony in Prague, after he arrived there."
+      tr: "Efsane mi, gerçek mi? Mozart “Prag” Senfonisi’ni Prag’a vardıktan sonra orada yazdı."
+      de: "Mythos oder Wahrheit? Mozart schrieb die „Prager“ Sinfonie in Prag, nachdem er dort angekommen war."
+    answer: myth
+    verdict:
+      en: "Myth. He finished it in Vienna on 6 December 1786 and took it with him."
+      tr: "Efsane. Senfoniyi 6 Aralık 1786’da Viyana’da bitirdi ve yanında götürdü."
+      de: "Mythos. Er vollendete sie am 6. Dezember 1786 in Wien und nahm sie mit."
+    fact:
+      en: "He had begun the finale earlier that year, while he was writing The Marriage of Figaro."
+      tr: "Finale o yılın başlarında, Figaro’nun Düğünü’nü yazarken başlamıştı."
+      de: "Das Finale hatte er schon früher im selben Jahr begonnen, während er an der Hochzeit des Figaro schrieb."
+    links: [mozart-symphony-38]
+    source: "app: content/en/pieces/mozart-symphony-38.md (The big picture)"
+
+  - id: mozart-symphony-38-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The finale’s opening recalls a hurried duet in Figaro. What are its two singers desperate to do?"
+      tr: "Finalin açılışı Figaro’daki telaşlı bir düeti hatırlatır. Bu düetin iki şarkıcısı neyi yapmaya çalışıyor?"
+      de: "Der Beginn des Finales erinnert an ein eiliges Duett im Figaro. Was wollen die beiden Singenden verzweifelt tun?"
+    options:
+      - { en: Escape a locked room, tr: Kilitli bir odadan kaçmayı, de: Aus einem verschlossenen Zimmer fliehen }
+      - { en: Catch a runaway horse, tr: Kaçan bir atı yakalamayı, de: Ein durchgegangenes Pferd fangen }
+      - { en: Hide a love letter, tr: Bir aşk mektubunu saklamayı, de: Einen Liebesbrief verstecken }
+      - { en: Reach the church in time, tr: Kiliseye zamanında yetişmeyi, de: Rechtzeitig zur Kirche kommen }
+    answer: 0
+    fact:
+      en: "In the finale the flute often stands out above the orchestra, and in the middle section it plays against the main tune."
+      tr: "Finalde flüt sık sık orkestranın üzerinde öne çıkar; orta kısımda ana ezgiye karşı çalar."
+      de: "Im Finale tritt die Flöte oft über das Orchester hervor, und im Mittelteil spielt sie gegen die Hauptmelodie."
+    links: [mozart-symphony-38]
+    source: "app: content/en/pieces/mozart-symphony-38.md (III. Finale: Presto)"
+
+  - id: mozart-symphony-38-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "The “Prague” opens with a grave Adagio. What is special about it among Mozart’s symphonies?"
+      tr: "“Prag” Senfonisi ağırbaşlı bir Adagio ile açılır. Mozart’ın senfonileri arasında bunu özel kılan ne?"
+      de: "Die „Prager“ beginnt mit einem ernsten Adagio. Was ist daran unter Mozarts Sinfonien besonders?"
+    options:
+      - { en: His longest slow introduction, tr: En uzun yavaş girişi, de: Seine längste langsame Einleitung }
+      - { en: His only one for strings alone, tr: Yalnız yaylılar için tek girişi, de: Seine einzige nur für Streicher }
+      - { en: It quotes a hymn, tr: Bir ilahiden alıntı yapar, de: Sie zitiert einen Choral }
+      - { en: It was added years later, tr: Yıllar sonra eklenmiştir, de: Sie wurde Jahre später ergänzt }
+    answer: 0
+    fact:
+      en: "It begins grandly on a held D with a drumroll, turns dark in the minor, and stops on a long, expectant chord."
+      tr: "Davul tremolosuyla tutulan bir Re üzerinde görkemle başlar, minörde kararır ve uzun, bekleyen bir akorda durur."
+      de: "Sie beginnt groß auf einem gehaltenen D mit Paukenwirbel, verdunkelt sich in Moll und hält auf einem langen, erwartungsvollen Akkord."
+    links: [mozart-symphony-38]
+    source: "app: content/en/pieces/mozart-symphony-38.md (I. Adagio – Allegro); content/research/mozart-symphony-38.md §3 (de.wikipedia)"

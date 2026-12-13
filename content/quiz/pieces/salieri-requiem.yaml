@@ -1,0 +1,100 @@
+piece: salieri-requiem
+questions:
+  - id: salieri-requiem-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Salieri wrote his Requiem in 1804, calling it “a little Requiem, composed by me, and for me”. What was it for?"
+      tr: "Salieri, 1804’te yazdığı Requiem’ine “benim tarafımdan ve benim için bestelenmiş küçük bir Requiem” dedi. Ne için yazmıştı?"
+      de: "Salieri schrieb sein Requiem 1804 und nannte es „ein kleines Requiem, von mir und für mich komponiert“. Wofür war es gedacht?"
+    options:
+      - { en: His own funeral, tr: Kendi cenazesi, de: Seine eigene Beerdigung }
+      - { en: The emperor’s funeral, tr: İmparatorun cenazesi, de: Die Beerdigung des Kaisers }
+      - { en: Mozart’s memorial, tr: Mozart’ın anma töreni, de: Mozarts Gedenkfeier }
+      - { en: His wife’s funeral, tr: Karısının cenazesi, de: Die Beerdigung seiner Frau }
+    answer: 0
+    fact:
+      en: "It waited 21 years: Salieri died in Vienna in May 1825, and the Requiem was first heard at his memorial Mass that June."
+      tr: "Eser 21 yıl bekledi: Salieri Mayıs 1825’te Viyana’da öldü, Requiem ilk kez o haziran onun anma ayininde duyuldu."
+      de: "Das Werk wartete 21 Jahre: Salieri starb im Mai 1825 in Wien, und das Requiem erklang im Juni erstmals bei seiner Gedenkmesse."
+    links: [salieri-requiem]
+    source: "app: content/en/pieces/salieri-requiem.md (The big picture)"
+
+  - id: salieri-requiem-q2
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? There is evidence that Salieri poisoned Mozart out of envy."
+      tr: "Efsane mi, gerçek mi? Salieri’nin Mozart’ı kıskançlıktan zehirlediğine dair kanıt var."
+      de: "Mythos oder Wahrheit? Es gibt Belege dafür, dass Salieri Mozart aus Neid vergiftet hat."
+    answer: myth
+    verdict:
+      en: "Myth. The rumour began decades after Mozart died in 1791; there is no evidence, and his symptoms do not point to poison."
+      tr: "Efsane. Söylenti Mozart’ın 1791’deki ölümünden onlarca yıl sonra çıktı; kanıtı yok, belirtiler de zehre işaret etmiyor."
+      de: "Mythos. Das Gerücht kam erst Jahrzehnte nach Mozarts Tod 1791 auf; es gibt keinen Beleg, und seine Symptome deuten nicht auf Gift."
+    fact:
+      en: "In October 1791 Mozart drove Salieri to The Magic Flute and wrote that every number drew a “Bravo!” from him."
+      tr: "Ekim 1791’de Mozart, Salieri’yi arabasıyla Sihirli Flüt’e götürdü ve her parçanın ondan bir “Bravo!” kopardığını yazdı."
+      de: "Im Oktober 1791 holte Mozart Salieri mit dem Wagen zur Zauberflöte ab und schrieb, jedes Stück habe ihm ein „Bravo“ entlockt."
+    links: [salieri-requiem]
+    source: "app: content/en/pieces/salieri-requiem.md (The big picture); content/research/salieri-requiem.md §4"
+
+  - id: salieri-requiem-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Which 1979 play, filmed in 1984, made the legend of Salieri’s envy of Mozart world-famous?"
+      tr: "Salieri’nin Mozart’ı kıskandığı efsanesini dünyaca ünlü yapan, 1979 tarihli ve 1984’te filme alınan oyun hangisi?"
+      de: "Welches Theaterstück von 1979, 1984 verfilmt, machte die Legende von Salieris Neid auf Mozart weltberühmt?"
+    options:
+      - { en: Amadeus, tr: Amadeus, de: Amadeus }
+      - { en: The Pianist, tr: Piyanist, de: Der Pianist }
+      - { en: The Magic Flute, tr: Sihirli Flüt, de: Die Zauberflöte }
+      - { en: Farinelli, tr: Farinelli, de: Farinelli }
+    answer: 0
+    fact:
+      en: "Peter Shaffer’s play followed Pushkin’s short play Mozart and Salieri (1831) and Rimsky-Korsakov’s opera on it (1898)."
+      tr: "Peter Shaffer’ın oyunu, Puşkin’in kısa oyunu Mozart ve Salieri’nin (1831) ve Rimski-Korsakov’un ona dayanan operasının (1898) izinden gitti."
+      de: "Peter Shaffers Stück folgte Puschkins kurzem Drama Mozart und Salieri (1831) und Rimski-Korsakows Oper danach (1898)."
+    links: [salieri-requiem]
+    source: "app: content/en/pieces/salieri-requiem.md (The big picture)"
+
+  - id: salieri-requiem-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Salieri’s Requiem is quiet and devout rather than theatrical. Who sings almost every word?"
+      tr: "Salieri’nin Requiem’i gösterişli değil, sessiz ve dindar. Sözlerin neredeyse tamamını kim söylüyor?"
+      de: "Salieris Requiem ist eher still und andächtig als theatralisch. Wer singt fast jedes Wort?"
+    options:
+      - { en: The choir, tr: Koro, de: Der Chor }
+      - { en: A solo soprano, tr: Solo bir soprano, de: Eine Solosopranistin }
+      - { en: A solo tenor, tr: Solo bir tenor, de: Ein Solotenor }
+      - { en: Four soloists in turn, tr: Sırayla dört solist, de: Vier Solisten im Wechsel }
+    answer: 0
+    fact:
+      en: "The soloists sing only as a group of four, and the plaintive cor anglais opens the work."
+      tr: "Solistler yalnızca dörtlü bir grup olarak söylüyor; eseri de İngiliz kornosunun hüzünlü sesi açıyor."
+      de: "Die Solostimmen singen nur als Quartett, und das klagende Englischhorn eröffnet das Werk."
+    links: [salieri-requiem]
+    source: "app: content/en/pieces/salieri-requiem.md (The big picture; Threads)"
+
+  - id: salieri-requiem-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Who conducted the first performance of Salieri’s Requiem in 1825, the musician who had once begun to complete Mozart’s Requiem?"
+      tr: "Salieri’nin Requiem’inin 1825’teki ilk seslendirilişini kim yönetti? Bir zamanlar Mozart’ın Requiem’ini tamamlamaya girişen müzisyen."
+      de: "Wer dirigierte 1825 die erste Aufführung von Salieris Requiem, der Musiker, der einst begonnen hatte, Mozarts Requiem zu vollenden?"
+    options:
+      - { en: Joseph Eybler, tr: Joseph Eybler, de: Joseph Eybler }
+      - { en: Johann Nepomuk Hummel, tr: Johann Nepomuk Hummel, de: Johann Nepomuk Hummel }
+      - { en: Florian Gassmann, tr: Florian Gassmann, de: Florian Gassmann }
+      - { en: Ludwig van Beethoven, tr: Ludwig van Beethoven, de: Ludwig van Beethoven }
+    answer: 0
+    fact:
+      en: "Eybler was Salieri’s successor as Hofkapellmeister, a post Salieri held from 1788 to 1824, longer than anyone before or since."
+      tr: "Eybler, Salieri’nin Hofkapellmeister olarak halefiydi; Salieri bu görevde 1788’den 1824’e, herkesten uzun kalmıştı."
+      de: "Eybler war Salieris Nachfolger als Hofkapellmeister, ein Amt, das Salieri von 1788 bis 1824 innehatte, länger als jeder andere."
+    links: [salieri-requiem]
+    source: "app: content/en/pieces/salieri-requiem.md (The big picture)"

@@ -1,0 +1,101 @@
+piece: bruch-violin-concerto-1
+questions:
+  - id: bruch-violin-concerto-1-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Bruch revised his First Violin Concerto with the help of a great violinist, who then gave the final version’s premiere in Bremen in 1868. Who?"
+      tr: "Bruch 1. Keman Konçertosu’nu büyük bir kemancının yardımıyla elden geçirdi; son versiyonu 1868’de Bremen’de ilk kez o çaldı. Kimdi?"
+      de: "Bruch überarbeitete sein 1. Violinkonzert mit der Hilfe eines großen Geigers, der 1868 in Bremen die endgültige Fassung uraufführte. Wer war es?"
+    options:
+      - { en: "Pablo de Sarasate", tr: "Pablo de Sarasate", de: "Pablo de Sarasate" }
+      - { en: "Henryk Wieniawski", tr: "Henryk Wieniawski", de: "Henryk Wieniawski" }
+      - { en: "Joseph Joachim", tr: "Joseph Joachim", de: "Joseph Joachim" }
+      - { en: "Ferdinand David", tr: "Ferdinand David", de: "Ferdinand David" }
+    answer: 2
+    fact:
+      en: "The first version had already been heard on 24 April 1866, played by Otto von Königslow, with Bruch himself conducting."
+      tr: "İlk versiyon 24 Nisan 1866’da çalınmıştı bile: solist Otto von Königslow’du, orkestrayı Bruch’un kendisi yönetti."
+      de: "Die erste Fassung war schon am 24. April 1866 erklungen, gespielt von Otto von Königslow, unter Bruchs eigener Leitung."
+    links: [bruch-violin-concerto-1]
+    source: "app: content/en/pieces/bruch-violin-concerto-1.md (The big picture); content/research/bruch-violin-concerto-1.md §4"
+
+  - id: bruch-violin-concerto-1-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The first movement of Bruch’s concerto is not a full sonata movement. What is it instead?"
+      tr: "Bruch’un konçertosunun birinci bölümü tam bir sonat bölümü değil. Peki nedir?"
+      de: "Der erste Satz von Bruchs Konzert ist kein vollständiger Sonatensatz. Was ist er stattdessen?"
+    options:
+      - { en: "A prelude (Vorspiel)", tr: "Bir prelüd (Vorspiel)", de: "Ein Vorspiel" }
+      - { en: "A theme and variations", tr: "Bir tema ve çeşitlemeler", de: "Ein Thema mit Variationen" }
+      - { en: "A rondo", tr: "Bir rondo", de: "Ein Rondo" }
+      - { en: "A slow march", tr: "Ağır bir marş", de: "Ein langsamer Marsch" }
+    answer: 0
+    fact:
+      en: "It never really ends: a single low note held in the violins carries the music straight into the Adagio."
+      tr: "Bölüm aslında hiç bitmez: kemanlarda tutulan tek bir pes nota, müziği doğrudan Adagio’ya taşır."
+      de: "Er endet nie wirklich: Ein einziger tiefer, gehaltener Ton der Violinen trägt die Musik ohne Pause ins Adagio."
+    links: [bruch-violin-concerto-1]
+    source: "app: content/en/pieces/bruch-violin-concerto-1.md (The big picture; I. Vorspiel); content/research/bruch-violin-concerto-1.md §4"
+
+  - id: bruch-violin-concerto-1-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? The enormous success of his First Violin Concerto made Bruch a rich man."
+      tr: "Efsane mi, gerçek mi? 1. Keman Konçertosu’nun büyük başarısı Bruch’u zengin etti."
+      de: "Mythos oder Wahrheit? Der gewaltige Erfolg seines 1. Violinkonzerts machte Bruch zu einem reichen Mann."
+    answer: myth
+    verdict:
+      en: "Myth. He had sold the score outright to his publisher, Simrock, for a small lump sum."
+      tr: "Efsane. Partisyonu yayıncısı Simrock’a küçük bir götürü bedelle tümden satmıştı."
+      de: "Mythos. Er hatte die Partitur seinem Verleger Simrock gegen eine geringe Pauschalsumme verkauft."
+    fact:
+      en: "Left poor by the First World War, he sent the manuscript to America to be sold, and died in October 1920 without receiving any money for it."
+      tr: "Birinci Dünya Savaşı’ndan sonra yoksul düşünce elyazmasını satılsın diye Amerika’ya gönderdi; Ekim 1920’de karşılığında tek kuruş almadan öldü."
+      de: "Nach dem Ersten Weltkrieg verarmt, schickte er das Autograph zum Verkauf nach Amerika; als er im Oktober 1920 starb, hatte er dafür kein Geld erhalten."
+    links: [bruch-violin-concerto-1]
+    source: "app: content/en/pieces/bruch-violin-concerto-1.md (The big picture); content/research/bruch-violin-concerto-1.md §4"
+
+  - id: bruch-violin-concerto-1-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In the finale, the solo violin bursts in with a leaping dance tune that sounds full and rough. How does it play it?"
+      tr: "Finalde solo keman sıçrayan, dolgun ve sert tınlayan bir dans ezgisiyle girer. Ezgiyi nasıl çalar?"
+      de: "Im Finale platzt die Solovioline mit einer springenden Tanzweise herein, die voll und rau klingt. Wie spielt sie sie?"
+    options:
+      - { en: "In harmonics, very high", tr: "Flajoleler halinde, çok tizde", de: "In Flageoletttönen, sehr hoch" }
+      - { en: "Plucked with the fingers", tr: "Parmakla çekerek", de: "Mit den Fingern gezupft" }
+      - { en: "With a mute on the bridge", tr: "Köprüye sordin takarak", de: "Mit Dämpfer auf dem Steg" }
+      - { en: "In double stops, two notes at once", tr: "Çift seslerle, aynı anda iki nota", de: "In Doppelgriffen, zwei Töne zugleich" }
+    answer: 3
+    fact:
+      en: "A broad, singing second melody keeps cutting into the dance, but the dance wins: the concerto ends in a Presto with two short, grand chords."
+      tr: "Geniş, şarkı gibi ikinci bir ezgi dansı sık sık böler, ama dans kazanır: konçerto bir Presto ve iki kısa, görkemli akorla biter."
+      de: "Eine breite, gesangliche zweite Melodie fährt immer wieder dazwischen, doch der Tanz siegt: Das Konzert endet in einem Presto mit zwei kurzen, großen Akkorden."
+    links: [bruch-violin-concerto-1]
+    source: "app: content/en/pieces/bruch-violin-concerto-1.md (III. Finale); content/research/bruch-violin-concerto-1.md §4"
+
+  - id: bruch-violin-concerto-1-q5
+    format: painting
+    difficulty: medium
+    image: bruch-violin-concerto-1
+    prompt:
+      en: "A woman gazes out to sea in silent longing, painted by a German Romantic in 1862. Which violin concerto does she go with in DailyClassical?"
+      tr: "Bir kadın sessiz bir özlemle denize bakıyor; tablo 1862’de bir Alman romantiğin elinden. DailyClassical’da hangi keman konçertosuna eşlik ediyor?"
+      de: "Eine Frau blickt in stiller Sehnsucht aufs Meer, 1862 von einem deutschen Romantiker gemalt. Zu welchem Violinkonzert gehört sie in DailyClassical?"
+    options:
+      - { en: "Beethoven – Violin Concerto in D major", tr: "Beethoven – Re majör Keman Konçertosu", de: "Beethoven – Violinkonzert D-Dur", piece: beethoven-violin-concerto }
+      - { en: "Bruch – Violin Concerto No. 1 in G minor", tr: "Bruch – Sol minör 1. Keman Konçertosu", de: "Bruch – Violinkonzert Nr. 1 g-Moll", piece: bruch-violin-concerto-1 }
+      - { en: "Elgar – Violin Concerto in B minor", tr: "Elgar – Si minör Keman Konçertosu", de: "Elgar – Violinkonzert h-Moll", piece: elgar-violin-concerto }
+      - { en: "Sibelius – Violin Concerto in D minor", tr: "Sibelius – Re minör Keman Konçertosu", de: "Sibelius – Violinkonzert d-Moll", piece: sibelius-violin-concerto }
+    answer: 1
+    fact:
+      en: "Anselm Feuerbach’s *Iphigenia* echoes the Adagio’s long line; in his day Bruch was best known for choral music, and he wrote the solo part like a song."
+      tr: "Anselm Feuerbach’ın *İfigenya*’sı Adagio’nun uzun çizgisini yansıtır; Bruch kendi döneminde en çok koro müziğiyle tanınırdı ve solo partiyi bir şarkı gibi yazdı."
+      de: "Anselm Feuerbachs *Iphigenie* spiegelt die lange Linie des Adagios; zu seiner Zeit war Bruch vor allem für Chormusik bekannt und schrieb die Solostimme wie einen Gesang."
+    links: [bruch-violin-concerto-1]
+    source: "app: content/en/pieces/bruch-violin-concerto-1.md (painting, pairing_note; Threads); content/research/bruch-violin-concerto-1.md §3, §4"

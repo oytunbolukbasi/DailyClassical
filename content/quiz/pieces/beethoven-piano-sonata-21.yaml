@@ -1,0 +1,100 @@
+piece: beethoven-piano-sonata-21
+questions:
+  - id: beethoven-piano-sonata-21-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The “Waldstein” Sonata is dedicated to Count Ferdinand von Waldstein, one of Beethoven’s first patrons. In which city?"
+      tr: "“Waldstein” Sonatı, Beethoven’ın ilk hamilerinden Kont Ferdinand von Waldstein’a ithaf edilmiş. Waldstein onu hangi şehirde desteklemişti?"
+      de: "Die „Waldstein“-Sonate ist Graf Ferdinand von Waldstein gewidmet, einem der ersten Gönner Beethovens. In welcher Stadt?"
+    options:
+      - { en: "Bonn", tr: "Bonn", de: "Bonn" }
+      - { en: "Vienna", tr: "Viyana", de: "Wien" }
+      - { en: "Prague", tr: "Prag", de: "Prag" }
+      - { en: "Berlin", tr: "Berlin", de: "Berlin" }
+    answer: 0
+    fact:
+      en: "When Beethoven left Bonn for Vienna in 1792, Waldstein wrote in his album: “receive Mozart’s spirit from Haydn’s hands”."
+      tr: "Beethoven 1792’de Bonn’dan Viyana’ya giderken Waldstein onun anı defterine şunu yazdı: “Mozart’ın ruhunu Haydn’ın ellerinden al.”"
+      de: "Als Beethoven 1792 Bonn verließ, schrieb Waldstein in sein Stammbuch, er möge „Mozart’s Geist aus Haydens Händen“ empfangen."
+    links: [beethoven-piano-sonata-21]
+    source: "app: content/en/pieces/beethoven-piano-sonata-21.md (The big picture)"
+
+  - id: beethoven-piano-sonata-21-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In Italy the “Waldstein” Sonata is known as “L’Aurora”. What does that mean?"
+      tr: "İtalya’da “Waldstein” Sonatı “L’Aurora” diye biliniyor. Bu ne demek?"
+      de: "In Italien kennt man die „Waldstein“-Sonate als „L’Aurora“. Was bedeutet das?"
+    options:
+      - { en: "The dawn", tr: "Şafak", de: "Die Morgenröte" }
+      - { en: "The storm", tr: "Fırtına", de: "Der Sturm" }
+      - { en: "The farewell", tr: "Veda", de: "Der Abschied" }
+      - { en: "The hunt", tr: "Av", de: "Die Jagd" }
+    answer: 0
+    fact:
+      en: "The name comes from the way the finale’s theme glows out of the haze of the pedal, like a sunrise."
+      tr: "Ad, finalin temasının pedalın sisinden bir gün doğumu gibi parlayarak çıkışından geliyor."
+      de: "Der Name rührt daher, dass das Thema des Finales wie ein Sonnenaufgang aus dem Dunst des Pedals hervorleuchtet."
+    links: [beethoven-piano-sonata-21]
+    source: "app: content/en/pieces/beethoven-piano-sonata-21.md (hook; painting pairing_note)"
+
+  - id: beethoven-piano-sonata-21-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? In the last minutes of the “Waldstein”, Beethoven marks scales in octaves to be played as glissandos."
+      tr: "Efsane mi, gerçek mi? Beethoven “Waldstein”ın son dakikalarında oktav hâlindeki dizilerin glissando olarak çalınmasını istiyor."
+      de: "Mythos oder Wahrheit? In den letzten Minuten der „Waldstein“-Sonate verlangt Beethoven Oktavläufe als Glissando."
+    answer: fact
+    verdict:
+      en: "Fact. Along with rumbling repeated chords and long trills, they make the sonata one of his most demanding."
+      tr: "Gerçek. Gürleyen yinelenen akorlar ve uzun trillerle birlikte bunlar sonatı en zorlu eserlerinden biri yapıyor."
+      de: "Wahrheit. Zusammen mit grollenden Akkordrepetitionen und langen Trillern machen sie die Sonate zu einer seiner anspruchsvollsten."
+    fact:
+      en: "Many writers have heard the sonata as orchestral, almost a concerto without orchestra."
+      tr: "Pek çok yazar sonatı orkestral buldu: neredeyse orkestrasız bir konçerto."
+      de: "Viele haben die Sonate als orchestral empfunden, beinahe ein Konzert ohne Orchester."
+    links: [beethoven-piano-sonata-21]
+    source: "app: content/en/pieces/beethoven-piano-sonata-21.md (The big picture)"
+
+  - id: beethoven-piano-sonata-21-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Told the “Waldstein” was too long, Beethoven replaced its long slow movement and published the original separately. Under what name?"
+      tr: "“Waldstein”ın fazla uzun olduğu söylenince Beethoven uzun ağır bölümü değiştirdi, ilkini ayrı yayımladı. Hangi adla?"
+      de: "Weil man ihm sagte, die „Waldstein“ sei zu lang, ersetzte Beethoven den langen langsamen Satz und veröffentlichte ihn separat. Unter welchem Namen?"
+    options:
+      - { en: "Andante favori", tr: "Andante favori", de: "Andante favori" }
+      - { en: "Für Elise", tr: "Für Elise", de: "Für Elise" }
+      - { en: "Rondo a capriccio", tr: "Rondo a capriccio", de: "Rondo a capriccio" }
+      - { en: "Fantasia in G minor", tr: "Sol minör Fantezi", de: "Fantasie g-Moll" }
+    answer: 0
+    fact:
+      en: "According to Ferdinand Ries, Beethoven was furious at the remark, then agreed, and wrote a short Introduzione instead."
+      tr: "Ferdinand Ries’e göre Beethoven bu söze önce çok kızdı, sonra hak verdi ve yerine kısa bir Introduzione yazdı."
+      de: "Laut Ferdinand Ries war Beethoven über die Bemerkung wütend, gab dann nach und schrieb stattdessen eine kurze Introduzione."
+    links: [beethoven-piano-sonata-21]
+    source: "app: content/en/pieces/beethoven-piano-sonata-21.md (The big picture)"
+
+  - id: beethoven-piano-sonata-21-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Beethoven sketched the “Waldstein” in late 1803, just before starting work on another large project. Which?"
+      tr: "Beethoven “Waldstein”ı 1803 sonunda, büyük bir başka projeye başlamadan hemen önce tasladı. Hangisi?"
+      de: "Beethoven skizzierte die „Waldstein“ Ende 1803, kurz bevor er mit einem anderen großen Vorhaben begann. Mit welchem?"
+    options:
+      - { en: "His opera Fidelio", tr: "Fidelio operası", de: "Seiner Oper Fidelio" }
+      - { en: "The Ninth Symphony", tr: "9. Senfoni", de: "Der 9. Sinfonie" }
+      - { en: "The Missa solemnis", tr: "Missa solemnis", de: "Der Missa solemnis" }
+      - { en: "The Egmont music", tr: "Egmont müziği", de: "Der Egmont-Musik" }
+    answer: 0
+    fact:
+      en: "The sonata belongs to the years of the Eroica Symphony, when Beethoven’s music grew bigger and bolder."
+      tr: "Sonat, Beethoven’ın müziğinin büyüyüp cesurlaştığı Eroica Senfonisi yıllarına ait."
+      de: "Die Sonate gehört in die Jahre der Eroica, als Beethovens Musik größer und kühner wurde."
+    links: [beethoven-piano-sonata-21]
+    source: "app: content/en/pieces/beethoven-piano-sonata-21.md (The big picture)"

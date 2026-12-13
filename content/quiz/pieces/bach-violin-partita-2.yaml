@@ -1,0 +1,102 @@
+piece: bach-violin-partita-2
+questions:
+  - id: bach-violin-partita-2-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Bach’s Partita No. 2 for solo violin ends with a Chaconne, a quarter of an hour long. What is a chaconne?"
+      tr: "Bach’ın solo keman için 2. Partita’sı çeyrek saat süren bir Şakon’la bitiyor. Şakon nedir?"
+      de: "Bachs Partita Nr. 2 für Violine solo endet mit einer Chaconne von einer Viertelstunde. Was ist eine Chaconne?"
+    options:
+      - { en: "Variations on a short phrase", tr: "Kısa bir kalıp üzerine varyasyonlar", de: "Variationen über eine kurze Phrase" }
+      - { en: "A fugue in four voices", tr: "Dört sesli bir füg", de: "Eine vierstimmige Fuge" }
+      - { en: "A slow song without chords", tr: "Akorsuz, ağır bir şarkı", de: "Ein langsamer Gesang ohne Akkorde" }
+      - { en: "A fast jig", tr: "Hızlı bir gigue", de: "Eine schnelle Gigue" }
+    answer: 0
+    fact:
+      en: "Bach’s four-bar phrase is repeated more than sixty times, and the Chaconne lasts about as long as the four dances before it together."
+      tr: "Bach’ın dört ölçülük kalıbı altmıştan fazla kez yineleniyor; Şakon, kendinden önceki dört dansın toplamı kadar sürüyor."
+      de: "Bachs viertaktige Phrase wird mehr als sechzigmal wiederholt, und die Chaconne dauert etwa so lange wie die vier Tänze davor zusammen."
+    links: [bach-violin-partita-2]
+    source: "app: content/en/pieces/bach-violin-partita-2.md (The big picture; V. Ciaccona)"
+
+  - id: bach-violin-partita-2-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Brahms arranged Bach’s Chaconne for piano, but in an unusual way. How?"
+      tr: "Brahms, Bach’ın Şakon’unu piyano için düzenledi, ama alışılmadık bir biçimde. Nasıl?"
+      de: "Brahms bearbeitete Bachs Chaconne für Klavier, aber auf ungewöhnliche Weise. Wie?"
+    options:
+      - { en: "For the left hand alone", tr: "Yalnız sol el için", de: "Für die linke Hand allein" }
+      - { en: "For two pianos", tr: "İki piyano için", de: "Für zwei Klaviere" }
+      - { en: "For piano four hands", tr: "Piyanoda dört el için", de: "Für Klavier zu vier Händen" }
+      - { en: "For piano and choir", tr: "Piyano ve koro için", de: "Für Klavier und Chor" }
+    answer: 0
+    fact:
+      en: "He wrote to Clara Schumann that on one stave Bach puts “a whole world of the deepest thoughts and most powerful feelings”."
+      tr: "Clara Schumann’a, Bach’ın tek bir dizeğe “en derin düşüncelerden ve en güçlü duygulardan koca bir dünya” sığdırdığını yazdı."
+      de: "An Clara Schumann schrieb er: „Auf ein System, für ein kleines Instrument schreibt der Mann eine ganze Welt von tiefsten Gedanken und gewaltigsten Empfindungen.“"
+    links: [bach-violin-partita-2]
+    source: "app: content/en/pieces/bach-violin-partita-2.md (The big picture); German wording from content/de/pieces/bach-violin-partita-2.md"
+
+  - id: bach-violin-partita-2-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Bach headed his six solo violin works “senza Basso accompagnato”. What does that mean?"
+      tr: "Bach, solo keman için altı eserinin başına “senza Basso accompagnato” yazdı. Bu ne demek?"
+      de: "Bach überschrieb seine sechs Werke für Violine solo mit „senza Basso accompagnato“. Was bedeutet das?"
+    options:
+      - { en: "Without bass accompaniment", tr: "Bas eşliği olmadan", de: "Ohne Bassbegleitung" }
+      - { en: "Without a bow", tr: "Yay kullanmadan", de: "Ohne Bogen" }
+      - { en: "Without repeats", tr: "Tekrarsız", de: "Ohne Wiederholungen" }
+      - { en: "Without vibrato", tr: "Vibratosuz", de: "Ohne Vibrato" }
+    answer: 0
+    fact:
+      en: "He wrote the fair copy at Köthen in 1720: three sonatas and three partitas, Bach’s word for a suite of dances."
+      tr: "Temiz kopyayı 1720’de Köthen’de yazdı: üç sonat ve üç partita; partita, Bach’ın dans süiti için kullandığı sözcük."
+      de: "Die Reinschrift entstand 1720 in Köthen: drei Sonaten und drei Partiten, Bachs Wort für eine Suite von Tänzen."
+    links: [bach-violin-partita-2]
+    source: "app: content/en/pieces/bach-violin-partita-2.md (The big picture)"
+
+  - id: bach-violin-partita-2-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In summer 1720, while Bach was away with his prince at Carlsbad, someone close to him died. One theory hears the Chaconne as a memorial. For whom?"
+      tr: "1720 yazında Bach prensiyle Karlsbad’dayken çok yakını biri öldü. Bir görüş Şakon’u onun anısına yazılmış sayıyor. Kim?"
+      de: "Im Sommer 1720, als Bach mit dem Fürsten in Karlsbad war, starb ein Mensch, der ihm nahestand. Eine These hört die Chaconne als Gedenken. An wen?"
+    options:
+      - { en: "His first wife, Maria Barbara", tr: "İlk eşi Maria Barbara", de: "Seine erste Frau, Maria Barbara" }
+      - { en: "His father", tr: "Babası", de: "Seinen Vater" }
+      - { en: "Prince Leopold’s mother", tr: "Prens Leopold’un annesi", de: "Die Mutter des Fürsten Leopold" }
+      - { en: "His son Carl Philipp Emanuel", tr: "Oğlu Carl Philipp Emanuel", de: "Seinen Sohn Carl Philipp Emanuel" }
+    answer: 0
+    fact:
+      en: "The idea comes from the musicologist Helga Thoene, and it is disputed: a theory, not a documented fact."
+      tr: "Fikir müzikolog Helga Thoene’ye ait ve tartışmalı: belgelenmiş bir gerçek değil, bir kuram."
+      de: "Die These stammt von der Musikwissenschaftlerin Helga Thoene und ist umstritten: eine Deutung, keine belegte Tatsache."
+    links: [bach-violin-partita-2]
+    source: "app: content/en/pieces/bach-violin-partita-2.md (The big picture); content/research/bach-violin-partita-2.md"
+
+  - id: bach-violin-partita-2-q5
+    format: painting
+    difficulty: hard
+    image: bach-violin-partita-2
+    prompt:
+      en: "A violin and its bow lie beside a skull and an open pocket watch: a meditation on time and loss. Which piece does it go with in DailyClassical?"
+      tr: "Bir keman ve yayı, bir kafatası ve açık bir cep saatinin yanında duruyor: zaman ve kayıp üzerine bir düşünce. Tablo DailyClassical’da hangi esere eşlik ediyor?"
+      de: "Violine und Bogen liegen neben einem Schädel und einer offenen Taschenuhr: ein Nachdenken über Zeit und Verlust. Zu welchem Werk gehört das Bild?"
+    options:
+      - { piece: bach-violin-partita-2, en: "Bach: Partita No. 2 for violin", tr: "Bach: Keman için 2. Partita", de: "Bach: Partita Nr. 2 für Violine" }
+      - { piece: bach-violin-concerto-1, en: "Bach: Violin Concerto No. 1", tr: "Bach: 1. Keman Konçertosu", de: "Bach: Violinkonzert a-Moll" }
+      - { piece: bach-double-violin-concerto, en: "Bach: Concerto for Two Violins", tr: "Bach: İki Keman için Konçerto", de: "Bach: Konzert für zwei Violinen" }
+      - { piece: barber-adagio-for-strings, en: "Barber: Adagio for Strings", tr: "Barber: Yaylılar için Adagio", de: "Barber: Adagio for Strings" }
+    answer: 0
+    fact:
+      en: "Pieter Claesz painted this vanitas still life, with a small self-portrait, in 1628."
+      tr: "Pieter Claesz bu vanitas natürmortunu, içinde küçük bir otoportreyle, 1628’de yaptı."
+      de: "Pieter Claesz malte dieses Vanitas-Stillleben mit kleinem Selbstbildnis im Jahr 1628."
+    links: [bach-violin-partita-2]
+    source: "app: content/en/pieces/bach-violin-partita-2.md (painting, pairing_note)"

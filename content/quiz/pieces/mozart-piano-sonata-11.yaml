@@ -1,0 +1,100 @@
+piece: mozart-piano-sonata-11
+questions:
+  - id: mozart-piano-sonata-11-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The “Turkish” finale of Mozart’s Piano Sonata No. 11 imitates the military bands of which soldiers?"
+      tr: "Mozart’ın 11. Piyano Sonatı’nın “Türk” finali hangi askerlerin mehter takımlarını taklit eder?"
+      de: "Das „türkische“ Finale von Mozarts Klaviersonate Nr. 11 ahmt die Militärkapellen welcher Soldaten nach?"
+    options:
+      - { en: The Janissaries, tr: Yeniçeriler, de: Der Janitscharen }
+      - { en: The Hussars, tr: Hafif süvariler, de: Der Husaren }
+      - { en: The Cossacks, tr: Kazaklar, de: Der Kosaken }
+      - { en: The Musketeers, tr: Silahşorlar, de: Der Musketiere }
+    answer: 0
+    fact:
+      en: "“Turkish” music was the height of fashion in Vienna; Mozart’s opera The Abduction from the Seraglio, a hit in 1782, has two Janissary choruses."
+      tr: "“Türk” müziği Viyana’da son modaydı; Mozart’ın 1782’de büyük başarı kazanan operası Saraydan Kız Kaçırma’da iki yeniçeri korosu var."
+      de: "„Türkische“ Musik war in Wien große Mode; Mozarts Oper Die Entführung aus dem Serail, 1782 ein Erfolg, hat zwei Janitscharenchöre."
+    links: [mozart-piano-sonata-11]
+    source: "app: content/en/pieces/mozart-piano-sonata-11.md (The big picture)"
+
+  - id: mozart-piano-sonata-11-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The sonata opens with a gentle, swaying theme. How many variations follow it?"
+      tr: "Sonat yumuşak, salınan bir temayla açılır. Ardından kaç varyasyon gelir?"
+      de: "Die Sonate beginnt mit einem sanft wiegenden Thema. Wie viele Variationen folgen?"
+    options:
+      - { en: Three, tr: Üç, de: Drei }
+      - { en: Six, tr: Altı, de: Sechs }
+      - { en: Nine, tr: Dokuz, de: Neun }
+      - { en: Twelve, tr: On iki, de: Zwölf }
+    answer: 1
+    fact:
+      en: "The last variation changes the metre: the rocking six becomes a brisk four, a sign that the end is near."
+      tr: "Son varyasyon ölçüyü değiştirir: salınan altılı ölçü canlı bir dörtlüye döner; sonun yaklaştığının işareti."
+      de: "Die letzte Variation wechselt die Taktart: Aus dem wiegenden Sechsertakt wird ein flotter Vierertakt, ein Zeichen, dass das Ende naht."
+    links: [mozart-piano-sonata-11]
+    source: "app: content/en/pieces/mozart-piano-sonata-11.md (I. Andante grazioso)"
+
+  - id: mozart-piano-sonata-11-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? None of the three movements of Mozart’s Piano Sonata No. 11 is in sonata form."
+      tr: "Efsane mi, gerçek mi? Mozart’ın 11. Piyano Sonatı’nın üç bölümünden hiçbiri sonat formunda değil."
+      de: "Mythos oder Wahrheit? Keiner der drei Sätze von Mozarts Klaviersonate Nr. 11 steht in Sonatensatzform."
+    answer: fact
+    verdict:
+      en: "Fact. It opens with variations, continues with a minuet and ends with a rondo."
+      tr: "Gerçek. Varyasyonlarla açılır, bir menuetle sürer ve bir rondoyla biter."
+      de: "Wahrheit. Sie beginnt mit Variationen, es folgen ein Menuett und ein Rondo."
+    fact:
+      en: "All three movements stay in A, major or minor; the variety comes from rhythm and colour, not from changing key."
+      tr: "Üç bölüm de La’da kalır, kâh majör kâh minör; çeşitlilik ton değişiminden değil, ritimden ve renkten gelir."
+      de: "Alle drei Sätze bleiben in A, Dur oder Moll; die Abwechslung kommt aus Rhythmus und Farbe, nicht aus Tonartwechseln."
+    links: [mozart-piano-sonata-11]
+    source: "app: content/en/pieces/mozart-piano-sonata-11.md (The big picture; Threads)"
+
+  - id: mozart-piano-sonata-11-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "For two centuries only the last page of Mozart’s manuscript was known. In 2014 a librarian found four more pages. In which city?"
+      tr: "İki yüz yıl boyunca Mozart’ın el yazmasının yalnızca son sayfası biliniyordu. 2014’te bir kütüphaneci dört sayfa daha buldu. Hangi şehirde?"
+      de: "Zwei Jahrhunderte lang kannte man nur die letzte Seite von Mozarts Handschrift. 2014 fand ein Bibliothekar vier weitere Seiten. In welcher Stadt?"
+    options:
+      - { en: Budapest, tr: Budapeşte, de: Budapest }
+      - { en: Salzburg, tr: Salzburg, de: Salzburg }
+      - { en: Kraków, tr: Krakov, de: Krakau }
+      - { en: Prague, tr: Prag, de: Prag }
+    answer: 0
+    fact:
+      en: "The librarian was Balázs Mikusi, and the pianist Zoltán Kocsis played the newly found text there that September."
+      tr: "Kütüphaneci Balázs Mikusi’ydi; piyanist Zoltán Kocsis yeni bulunan metni aynı yılın eylülünde orada seslendirdi."
+      de: "Der Bibliothekar hieß Balázs Mikusi, und der Pianist Zoltán Kocsis spielte den neu gefundenen Text im September dort."
+    links: [mozart-piano-sonata-11]
+    source: "app: content/en/pieces/mozart-piano-sonata-11.md (The big picture)"
+
+  - id: mozart-piano-sonata-11-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "“Alla turca” seems to have been added when the sonata was printed. Which unusual tempo word do the early sources give the finale?"
+      tr: "“Alla turca” başlığı sonat basılırken eklenmiş görünüyor. Erken kaynaklar finale hangi alışılmadık tempo sözcüğünü veriyor?"
+      de: "„Alla turca“ kam offenbar erst beim Druck hinzu. Welches ungewöhnliche Tempowort geben die frühen Quellen dem Finale?"
+    options:
+      - { en: Allegrino, tr: Allegrino, de: Allegrino }
+      - { en: Andantino, tr: Andantino, de: Andantino }
+      - { en: Prestissimo, tr: Prestissimo, de: Prestissimo }
+      - { en: Larghetto, tr: Larghetto, de: Larghetto }
+    answer: 0
+    fact:
+      en: "Pianos with a “Janissary stop”, a pedal working a drum, cymbals and a triangle, were built only later; Mozart’s drum is in the notes."
+      tr: "Davul, zil ve üçgen çaldıran bir pedalı, yani “yeniçeri tertibatı” olan piyanolar ancak sonradan yapıldı; Mozart’ın davulu notaların kendisinde."
+      de: "Klaviere mit „Janitscharenzug“, einem Pedal für Trommel, Becken und Triangel, wurden erst später gebaut; Mozarts Trommel steckt in den Noten."
+    links: [mozart-piano-sonata-11]
+    source: "app: content/en/pieces/mozart-piano-sonata-11.md (III, Mozart’s own word); content/research/mozart-piano-sonata-11.md §2 (Henle preface)"

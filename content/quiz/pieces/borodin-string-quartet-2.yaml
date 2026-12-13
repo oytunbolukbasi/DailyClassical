@@ -1,0 +1,100 @@
+piece: borodin-string-quartet-2
+questions:
+  - id: borodin-string-quartet-2-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Borodin wrote his String Quartet No. 2 quickly in the summer of 1881. To whom did he dedicate it?"
+      tr: "Borodin 2. Yaylı Dörtlü’yü 1881 yazında hızla yazdı. Eseri kime ithaf etti?"
+      de: "Borodin schrieb sein Streichquartett Nr. 2 im Sommer 1881 in kurzer Zeit. Wem widmete er es?"
+    options:
+      - { en: "His wife, Ekaterina", tr: "Karısı Yekaterina’ya", de: "Seiner Frau Jekaterina" }
+      - { en: "Franz Liszt", tr: "Franz Liszt’e", de: "Franz Liszt" }
+      - { en: "Nikolai Rimsky-Korsakov", tr: "Nikolay Rimski-Korsakov’a", de: "Nikolai Rimski-Korsakow" }
+      - { en: "His friend Nikolai Lodyzhensky", tr: "Dostu Nikolay Lodıjenski’ye", de: "Seinem Freund Nikolai Lodyschenski" }
+    answer: 0
+    fact:
+      en: "Ekaterina was a pianist; they had met in Heidelberg, where Borodin worked as a young chemist."
+      tr: "Yekaterina piyanistti; Borodin’in genç bir kimyacı olarak çalıştığı Heidelberg’de tanışmışlardı."
+      de: "Jekaterina war Pianistin; die beiden hatten sich in Heidelberg kennengelernt, wo Borodin als junger Chemiker arbeitete."
+    links: [borodin-string-quartet-2]
+    source: "app: content/en/pieces/borodin-string-quartet-2.md (The big picture); content/research/borodin-string-quartet-2.md (facts)"
+
+  - id: borodin-string-quartet-2-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Borodin was a keen amateur player of one instrument, and it opens two of the quartet’s movements with the main melody. Which?"
+      tr: "Borodin tutkulu bir amatör olarak bir çalgı çalıyordu; dörtlünün iki bölümünü de ana melodiyle bu çalgı açıyor. Hangisi?"
+      de: "Borodin spielte begeistert ein Instrument als Amateur, und es eröffnet zwei Sätze des Quartetts mit der Hauptmelodie. Welches?"
+    options:
+      - { en: "Cello", tr: "Viyolonsel", de: "Violoncello" }
+      - { en: "Viola", tr: "Viyola", de: "Bratsche" }
+      - { en: "First violin", tr: "Birinci keman", de: "Erste Violine" }
+      - { en: "Second violin", tr: "İkinci keman", de: "Zweite Violine" }
+    answer: 0
+    fact:
+      en: "In the first movement the cello plays high, almost in the violin’s range, which gives it a singing, tenor-like sound."
+      tr: "Birinci bölümde viyolonsel neredeyse kemanın sesi kadar tizde çalar; bu ona şarkı söyler gibi, tenor sesine benzer bir renk verir."
+      de: "Im ersten Satz spielt das Cello hoch, fast in der Lage der Violine; das gibt ihm einen singenden, tenorhaften Klang."
+    links: [borodin-string-quartet-2]
+    source: "app: content/en/pieces/borodin-string-quartet-2.md (The big picture; I. Allegro moderato); content/research/borodin-string-quartet-2.md (facts)"
+
+  - id: borodin-string-quartet-2-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Borodin left a written programme saying the quartet tells the story of how he met his wife."
+      tr: "Efsane mi, gerçek mi? Borodin, dörtlünün karısıyla tanışmasını anlattığını söyleyen yazılı bir program bıraktı."
+      de: "Mythos oder Wahrheit? Borodin hinterließ ein schriftliches Programm, nach dem das Quartett erzählt, wie er seine Frau kennenlernte."
+    answer: myth
+    verdict:
+      en: "Myth. Borodin left no programme; the love story is a reading by his biographer Serge Dianin."
+      tr: "Efsane. Borodin bir program bırakmadı; aşk öyküsü, biyografisini yazan Sergey Dianin’in yorumu."
+      de: "Mythos. Borodin hinterließ kein Programm; die Liebesgeschichte ist eine Deutung seines Biografen Sergei Dianin."
+    fact:
+      en: "Dianin suggested the quartet was a gift for the twentieth anniversary of their first meeting in Heidelberg."
+      tr: "Dianin, dörtlünün Heidelberg’deki ilk karşılaşmalarının yirminci yıl dönümü için bir armağan olduğunu ileri sürdü."
+      de: "Dianin vermutete, das Quartett sei ein Geschenk zum zwanzigsten Jahrestag ihrer ersten Begegnung in Heidelberg gewesen."
+    links: [borodin-string-quartet-2]
+    source: "app: content/en/pieces/borodin-string-quartet-2.md (The big picture, Threads); content/research/borodin-string-quartet-2.md (Dianin, presented as an interpretation)"
+
+  - id: borodin-string-quartet-2-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The second theme of this quartet’s scherzo became a song in the 1953 Broadway musical Kismet. Which one?"
+      tr: "Bu dörtlünün scherzosundaki ikinci tema, 1953 tarihli Broadway müzikali Kismet’te bir şarkı oldu. Hangisi?"
+      de: "Das zweite Thema im Scherzo dieses Quartetts wurde 1953 im Broadway-Musical Kismet zu einem Song. Zu welchem?"
+    options:
+      - { en: "Baubles, Bangles and Beads", tr: "Baubles, Bangles and Beads", de: "Baubles, Bangles and Beads" }
+      - { en: "Stranger in Paradise", tr: "Stranger in Paradise", de: "Stranger in Paradise" }
+      - { en: "Some Enchanted Evening", tr: "Some Enchanted Evening", de: "Some Enchanted Evening" }
+      - { en: "Shall We Dance?", tr: "Shall We Dance?", de: "Shall We Dance?" }
+    answer: 0
+    fact:
+      en: "Kismet won a Tony Award in 1954, and Borodin, dead since 1887, was among those honoured."
+      tr: "Kismet 1954’te Tony Ödülü kazandı; 1887’den beri hayatta olmayan Borodin de ödüllendirilenler arasındaydı."
+      de: "Kismet gewann 1954 einen Tony Award, und Borodin, seit 1887 tot, gehörte zu den Geehrten."
+    links: [borodin-string-quartet-2, borodin-polovtsian-dances]
+    source: "app: content/en/pieces/borodin-string-quartet-2.md (The big picture; II. Scherzo); content/en/pieces/borodin-polovtsian-dances.md (Stranger in Paradise); content/research/borodin-string-quartet-2.md (Kismet, Tony 1954)"
+
+  - id: borodin-string-quartet-2-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "When the Notturno’s melody returns, cello and first violin play it one after the other, the violin echoing the cello. What is this called?"
+      tr: "Notturno’nun melodisi geri döndüğünde viyolonsel ve birinci keman onu art arda çalıyor, keman viyolonseli yankılıyor. Buna ne denir?"
+      de: "Kehrt die Melodie des Notturnos wieder, spielen Cello und erste Violine sie nacheinander, die Violine als Echo des Cellos. Wie heißt das?"
+    options:
+      - { en: "Canon", tr: "Kanon", de: "Kanon" }
+      - { en: "Ostinato", tr: "Ostinato", de: "Ostinato" }
+      - { en: "Cadenza", tr: "Kadans", de: "Kadenz" }
+      - { en: "Tremolo", tr: "Tremolo", de: "Tremolo" }
+    answer: 0
+    fact:
+      en: "In DailyClassical the quartet is paired with Kramskoi’s Moonlit Night of 1880: a nocturne in paint, painted a year earlier."
+      tr: "DailyClassical’da dörtlüye Kramskoi’nin 1880 tarihli Mehtaplı Gece’si eşlik ediyor: bir yıl önce yapılmış, resimle bir noktürn."
+      de: "In DailyClassical gehört zum Quartett Kramskois Mondnacht von 1880, ein gemaltes Notturno aus dem Jahr zuvor."
+    links: [borodin-string-quartet-2]
+    source: "app: content/en/pieces/borodin-string-quartet-2.md (III. Notturno; painting, pairing_note); content/research/borodin-string-quartet-2.md (III, canon)"

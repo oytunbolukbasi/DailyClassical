@@ -1,0 +1,155 @@
+# Generated from content/drafts/seruven/lalo.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: lalo
+moments:
+- id: lalo-a
+  letter: A
+  free: true
+  year: 1874
+  title:
+    en: The violinist from Pamplona
+    tr: Pamplonalı kemancı
+    de: Der Geiger aus Pamplona
+  place:
+    en: Paris · 18 January 1874
+    tr: Paris · 18 Ocak 1874
+    de: Paris · 18. Januar 1874
+  hook_image: lalo-A
+  cards:
+  - kind: hook
+    text:
+      en: A Spanish violinist of 29 plays the premiere of a concerto by a composer almost nobody knows. Édouard Lalo is about to turn 51.
+      tr: 29 yaşında İspanyol bir kemancı, neredeyse hiç kimsenin tanımadığı bir bestecinin konçertosunu ilk kez seslendiriyor. Édouard Lalo 51 yaşına girmek üzere.
+      de: Ein 29-jähriger spanischer Geiger spielt die Uraufführung eines Konzerts, dessen Komponisten kaum jemand kennt. Édouard Lalo wird bald 51.
+    status: D
+  - kind: text
+    text:
+      en: Lalo’s father, an officer who had fought for Napoleon, did not want a musician for a son. At sixteen Édouard left Lille for Paris to study the violin. For years he earned his living there quietly, as a string player and teacher.
+      tr: Napolyon için savaşmış bir subay olan Lalo’nun babası, oğlunun müzisyen olmasını istemiyordu. Édouard on altı yaşında keman okumak için Lille’den Paris’e gitti. Yıllarca orada sessiz sedasız, yaylı çalgı icracısı ve öğretmen olarak geçindi.
+      de: Lalos Vater, ein Offizier, der für Napoleon gekämpft hatte, wollte keinen Musiker zum Sohn. Mit sechzehn ging Édouard von Lille nach Paris, um Violine zu studieren. Jahrelang verdiente er dort unauffällig sein Brot als Streicher und Lehrer.
+    status: D
+  - kind: text
+    text:
+      en: He helped found the Armingaud Quartet, playing viola and later second violin. His songs and chamber music found few listeners in France. In 1866 his opera *Fiesque* failed in a competition and was never staged, and he almost stopped composing.
+      tr: Armingaud Dörtlüsü’nün kurucuları arasındaydı; önce viyola, sonra ikinci keman çaldı. Şarkıları ve oda müziği Fransa’da pek dinleyici bulmadı. 1866’da *Fiesque* operası bir yarışmada başarısız oldu ve hiç sahnelenmedi; Lalo bestelemeyi neredeyse bıraktı.
+      de: Er gehörte zu den Gründern des Armingaud-Quartetts und spielte dort Bratsche, später zweite Violine. Seine Lieder und seine Kammermusik fanden in Frankreich kaum Publikum. 1866 fiel seine Oper *Fiesque* bei einem Wettbewerb durch und wurde nie aufgeführt; beinahe hätte er das Komponieren aufgegeben.
+    status: P
+  - kind: text
+    text:
+      en: His wife, the contralto Julie Besnier de Maligny, whom he married in 1865, urged him on. Then the young virtuoso Pablo de Sarasate, from Pamplona, took up Lalo’s Violin Concerto. The premiere under Édouard Colonne was Lalo’s first real success.
+      tr: 1865’te evlendiği kontralto Julie Besnier de Maligny onu yüreklendirdi. Sonra Pamplonalı genç virtüöz Pablo de Sarasate, Lalo’nun Keman Konçertosu’nu çalmaya karar verdi. Édouard Colonne yönetimindeki ilk seslendirme, Lalo’nun ilk gerçek başarısı oldu.
+      de: Seine Frau, die Altistin Julie Besnier de Maligny, die er 1865 geheiratet hatte, ermutigte ihn. Dann nahm sich der junge Virtuose Pablo de Sarasate aus Pamplona Lalos Violinkonzert an. Die Uraufführung unter Édouard Colonne war Lalos erster wirklicher Erfolg.
+    status: D
+  - kind: text
+    text:
+      en: That same year Lalo wrote Sarasate a second work, far more Spanish in colour, and called it a symphony. Sarasate played the *Symphonie espagnole* in Paris on 7 February 1875, then all over Europe. A month later Bizet’s *Carmen* opened.
+      tr: Aynı yıl Lalo, Sarasate için İspanyol rengi çok daha belirgin ikinci bir eser yazdı ve ona senfoni adını verdi. Sarasate *İspanyol Senfonisi*’ni 7 Şubat 1875’te Paris’te, ardından bütün Avrupa’da çaldı. Bir ay sonra Bizet’nin *Carmen*’i sahneye çıktı.
+      de: Noch im selben Jahr schrieb Lalo für Sarasate ein zweites Werk mit viel stärkerem spanischem Kolorit und nannte es Sinfonie. Sarasate spielte die *Symphonie espagnole* am 7. Februar 1875 in Paris, danach in ganz Europa. Einen Monat später kam Bizets *Carmen* heraus.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Paczka_Portrait_of_Pablo_de_Sarasate_1877.jpg
+      credit: Ferenc Paczka, Portrait of Pablo de Sarasate, 1877, Hungarian National Gallery
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: In March 1878, in Switzerland, Tchaikovsky played it through with the violinist Iosif Kotek. He wrote to Nadezhda von Meck of its freshness, lightness and piquant rhythms. Days later he began his own Violin Concerto.
+      tr: Mart 1878’de İsviçre’de Çaykovski, kemancı İosif Kotek’le birlikte eseri baştan sona çaldı. Nadejda von Meck’e yazdığı mektupta eserin tazeliğinden, hafifliğinden ve iğneleyici ritimlerinden söz etti. Birkaç gün sonra kendi Keman Konçertosu’na başladı.
+      de: Im März 1878 spielte Tschaikowsky das Werk in der Schweiz mit dem Geiger Iossif Kotek durch. An Nadeschda von Meck schrieb er von seiner Frische, Leichtigkeit und den pikanten Rhythmen. Wenige Tage später begann er sein eigenes Violinkonzert.
+    status: D
+  - kind: text
+    text:
+      en: Lalo’s greatest stage success came last. His opera *Le roi d’Ys*, on a Breton legend, was turned down for years. When the Opéra-Comique finally staged it in May 1888, he was 65; within a year it reached its hundredth performance.
+      tr: Lalo’nun en büyük sahne başarısı en sona kaldı. Bir Breton efsanesine dayanan *Le roi d’Ys* operası yıllarca geri çevrildi. Opéra-Comique onu sonunda Mayıs 1888’de sahnelediğinde Lalo 65 yaşındaydı; opera bir yıl içinde yüzüncü temsiline ulaştı.
+      de: Lalos größter Bühnenerfolg kam zuletzt. Seine Oper *Le roi d’Ys* nach einer bretonischen Sage wurde jahrelang abgelehnt. Als die Opéra-Comique sie im Mai 1888 endlich herausbrachte, war Lalo 65; binnen eines Jahres erlebte sie ihre hundertste Aufführung.
+    status: D
+  - kind: listen
+    piece: lalo-symphonie-espagnole
+    text:
+      en: 'The work Lalo wrote for Sarasate: Spain heard from Paris, one month before *Carmen*.'
+      tr: 'Lalo’nun Sarasate için yazdığı eser: Paris’ten duyulan İspanya, *Carmen*’den bir ay önce.'
+      de: 'Das Werk, das Lalo für Sarasate schrieb: Spanien, von Paris aus gehört, einen Monat vor *Carmen*.'
+    status: D
+  - kind: sources
+    items:
+    - Henle, preface to the *Symphonie espagnole* (HN 709)
+    - Chicago Symphony Orchestra programme note
+    - BIS booklet on Tchaikovsky’s Violin Concerto
+    - Lalo’s entry in the app
+- id: lalo-b
+  letter: B
+  free: false
+  year: 1882
+  title:
+    en: Namouna
+    tr: "*Namouna*"
+    de: "*Namouna*"
+  place:
+    en: Paris · 6 March 1882
+    tr: Paris · 6 Mart 1882
+    de: Paris · 6. März 1882
+  hook_image: lalo-B
+  cards:
+  - kind: hook
+    text:
+      en: The Opéra gives the first night of a ballet by Édouard Lalo. In the stalls, the wealthy subscribers turn their backs on the stage.
+      tr: Opera, Édouard Lalo’nun bir balesinin ilk gecesini sahneliyor. Salonun ön sıralarında varlıklı abone seyirciler sahneye sırtlarını dönüyor.
+      de: Die Oper gibt die Premiere eines Balletts von Édouard Lalo. Im Parkett kehren die wohlhabenden Abonnenten der Bühne den Rücken zu.
+    status: P
+  - kind: text
+    text:
+      en: The Opéra’s director, Auguste Vaucorbeil, had given Lalo a scenario drawn from Casanova’s memoirs, and little time. In seventeenth-century Corfu a young nobleman wins the slave girl Namouna at cards, then sets her free.
+      tr: Opera’nın müdürü Auguste Vaucorbeil, Lalo’ya Casanova’nın anılarından alınmış bir senaryo ve az bir süre vermişti. 17. yüzyılda Korfu’da genç bir soylu, köle kız Namouna’yı kumarda kazanır, sonra onu özgür bırakır.
+      de: Der Direktor der Oper, Auguste Vaucorbeil, hatte Lalo ein Szenario nach Casanovas Memoiren gegeben, und wenig Zeit. Im Korfu des 17. Jahrhunderts gewinnt ein junger Adliger die Sklavin Namouna beim Kartenspiel und schenkt ihr dann die Freiheit.
+    status: D
+  - kind: text
+    text:
+      en: On 10 December 1881, with the score unfinished, Lalo suffered a stroke that paralysed one side of his body. The Opéra would not wait. Charles Gounod and others helped him finish it, and Lalo dedicated the score to Gounod.
+      tr: 10 Aralık 1881’de, partisyon henüz bitmemişken Lalo felç geçirdi ve vücudunun bir yanı tutmaz oldu. Opera beklemedi. Charles Gounod ve başkaları eseri bitirmesine yardım etti; Lalo da partisyonu Gounod’ya ithaf etti.
+      de: Am 10. Dezember 1881, die Partitur war noch unvollendet, erlitt Lalo einen Schlaganfall, der eine Körperhälfte lähmte. Die Oper wartete nicht. Charles Gounod und andere halfen ihm, sie fertigzustellen, und Lalo widmete die Partitur Gounod.
+    status: D
+  - kind: text
+    text:
+      en: "*Namouna* came on after Rossini’s *Le comte Ory*, with Rita Sangalli in the title role. The score was rich and symphonic, too rich for many listeners. The subscribers, who came above all for the dancers, ostentatiously turned round, and nobody applauded."
+      tr: "*Namouna*, Rossini’nin *Le comte Ory*’sinin ardından, baş rolde Rita Sangalli ile sahnelendi. Müzik zengin ve senfonikti; birçok dinleyici için fazla zengin. Daha çok dansçılar için gelen aboneler gösterişli biçimde arkalarını döndü ve kimse alkışlamadı."
+      de: "*Namouna* folgte auf Rossinis *Le comte Ory*, mit Rita Sangalli in der Titelrolle. Die Musik war reich und sinfonisch, für viele Hörer zu reich. Die Abonnenten, die vor allem der Tänzerinnen wegen kamen, drehten sich demonstrativ um, und niemand applaudierte."
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Le_th%C3%A9%C3%A2tre_illustr%C3%A9,_grand_op%C3%A9ra,_Namouna,_ballet_en_deux_actes_et_trois_tableaux,_livret_de_MM._Charles_Nuitter_et_Petipa,_musique_de_M._Edouard_Lalo,_d%C3%A9cors_de_MM._Lavastre,_Rub%C3%A9_et_Chaperon,_costumes_de_M...._-_btv1b53116940x.jpg
+      credit: Adrien Marie, Namouna, last scene of Act 2, Le Théâtre illustré, 1882
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: One young listener felt the opposite. Claude Debussy, a nineteen-year-old Conservatoire student, is said to have cheered so loudly that he was put out of the theatre. After a few performances, *Namouna* left the repertoire.
+      tr: Genç bir dinleyici ise tam tersini hissetti. On dokuz yaşındaki Konservatuvar öğrencisi Claude Debussy’nin o kadar yüksek sesle tezahürat yaptığı anlatılır ki tiyatrodan çıkarılmış. *Namouna* birkaç temsilden sonra repertuvardan kalktı.
+      de: Ein junger Zuhörer empfand das Gegenteil. Claude Debussy, ein neunzehnjähriger Student des Conservatoire, soll so laut Beifall gerufen haben, dass man ihn aus dem Theater wies. Nach wenigen Vorstellungen verschwand *Namouna* vom Spielplan.
+    status: P
+  - kind: quote
+    text:
+      en: "“Among too many stupid ballets there was a kind of masterpiece, Lalo’s *Namouna* …”"
+      tr: "“Pek çok aptalca balenin arasında bir tür başyapıt vardı: Lalo’nun *Namouna*’sı …”"
+      de: "„Unter allzu vielen dummen Balletten gab es eine Art Meisterwerk, Lalos *Namouna* …“"
+    original: "«Parmi trop de stupides ballets, il y eut une manière de chef-d’œuvre, la *Namouna* de Lalo»"
+    attribution:
+      en: Claude Debussy
+      tr: Claude Debussy
+      de: Claude Debussy
+    status: P
+  - kind: text
+    text:
+      en: The music outlived the evening. Lalo drew concert suites from it; Charles Lamoureux conducted part of the first in January 1883. The Opéra revived the ballet in 1908, and in 1943 Serge Lifar used much of it for *Suite en blanc*.
+      tr: Müzik o akşamdan uzun yaşadı. Lalo ondan konser süitleri çıkardı; Charles Lamoureux ilkinin bir bölümünü Ocak 1883’te yönetti. Opera baleyi 1908’de yeniden sahneledi; 1943’te de Serge Lifar müziğin büyük bölümünü *Suite en blanc* için kullandı.
+      de: Die Musik überlebte den Abend. Lalo stellte Konzertsuiten daraus zusammen; Charles Lamoureux dirigierte im Januar 1883 einen Teil der ersten. Die Oper nahm das Ballett 1908 wieder auf, und 1943 verwendete Serge Lifar einen Großteil davon für *Suite en blanc*.
+    status: D
+  - kind: listen
+    piece: lalo-symphonie-espagnole
+    text:
+      en: Seven years earlier, a Spanish violinist had given him the success the Opéra now refused.
+      tr: Yedi yıl önce İspanyol bir kemancı ona, Opera’nın şimdi esirgediği başarıyı kazandırmıştı.
+      de: Sieben Jahre zuvor hatte ihm ein spanischer Geiger den Erfolg verschafft, den die Oper ihm jetzt verweigerte.
+    status: D
+  - kind: sources
+    items:
+    - Wikipedia, “Namouna (Lalo ballet)”
+    - Henry Malherbe in *Le Ménestrel*, 1921
+    - "*Mercure de France*, 15 June 1935"
+    - IMSLP, *Namouna*

@@ -1,0 +1,101 @@
+piece: beethoven-piano-concerto-4
+questions:
+  - id: beethoven-piano-concerto-4-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Beethoven’s Fourth Piano Concerto broke the rules from its very first bars. How does it begin?"
+      tr: "Beethoven’ın 4. Piyano Konçertosu daha ilk ölçülerinde kuralları bozdu. Nasıl başlıyor?"
+      de: "Beethovens 4. Klavierkonzert brach schon in den ersten Takten mit den Regeln. Wie beginnt es?"
+    options:
+      - { en: "The piano alone, softly", tr: "Piyano tek başına, usulca", de: "Das Klavier allein, leise" }
+      - { en: "Loud chords for everyone", tr: "Herkesin çaldığı gür akorlarla", de: "Mit lauten Akkorden aller" }
+      - { en: "A timpani solo", tr: "Bir timpani solosuyla", de: "Mit einem Paukensolo" }
+      - { en: "A long orchestral introduction", tr: "Uzun bir orkestra girişiyle", de: "Mit langer Orchestereinleitung" }
+    answer: 0
+    fact:
+      en: "Early critics found that strange; after Beethoven’s death the concerto was rarely played until Felix Mendelssohn revived it in 1836."
+      tr: "İlk eleştirmenler bunu tuhaf buldu; Beethoven’ın ölümünden sonra konçerto, 1836’da Felix Mendelssohn yeniden canlandırana dek pek çalınmadı."
+      de: "Frühe Kritiker fanden das seltsam; nach Beethovens Tod wurde das Konzert kaum gespielt, bis Felix Mendelssohn Bartholdy es 1836 wiederbelebte."
+    links: [beethoven-piano-concerto-4]
+    source: "app: content/en/pieces/beethoven-piano-concerto-4.md (The big picture)"
+
+  - id: beethoven-piano-concerto-4-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the slow movement, stern loud strings and a pleading piano answer each other. In 1859 a writer compared it to which legend?"
+      tr: "Ağır bölümde sert, gür yaylılarla yalvaran bir piyano birbirine cevap veriyor. 1859’da bir yazar bunu hangi efsaneye benzetti?"
+      de: "Im langsamen Satz antworten sich strenge, laute Streicher und ein flehendes Klavier. Mit welcher Sage verglich es 1859 ein Autor?"
+    options:
+      - { en: "Orpheus taming the Furies", tr: "Furyaları yatıştıran Orfeus", de: "Orpheus besänftigt die Furien" }
+      - { en: "Prometheus stealing fire", tr: "Ateşi çalan Prometheus", de: "Prometheus raubt das Feuer" }
+      - { en: "Odysseus and the Sirens", tr: "Odysseus ve Sirenler", de: "Odysseus und die Sirenen" }
+      - { en: "Icarus flying to the sun", tr: "Güneşe uçan İkaros", de: "Ikarus fliegt zur Sonne" }
+    answer: 0
+    fact:
+      en: "The image is Adolf Bernhard Marx’s, not Beethoven’s, but it has stuck; in the end the quiet voice wins."
+      tr: "Bu benzetme Beethoven’ın değil, Adolf Bernhard Marx’ın; ama tuttu. Sonunda kazanan sessiz ses oluyor."
+      de: "Das Bild stammt von Adolf Bernhard Marx, nicht von Beethoven, aber es ist geblieben; am Ende siegt die leise Stimme."
+    links: [beethoven-piano-concerto-4]
+    source: "app: content/en/pieces/beethoven-piano-concerto-4.md (The big picture; Threads)"
+
+  - id: beethoven-piano-concerto-4-q3
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Beethoven played the public premiere on 22 December 1808, in a marathon concert. Which other works were first heard that night?"
+      tr: "Beethoven ilk halka açık seslendirmeyi 22 Aralık 1808’de maraton gibi bir konserde çaldı. O gece başka hangi eserler ilk kez duyuldu?"
+      de: "Beethoven spielte die öffentliche Uraufführung am 22. Dezember 1808 in einem Mammutkonzert. Welche Werke erklangen dort ebenfalls erstmals?"
+    options:
+      - { en: "Symphonies Nos. 5 and 6", tr: "5. ve 6. senfoniler", de: "Die Sinfonien Nr. 5 und 6" }
+      - { en: "Symphonies Nos. 3 and 4", tr: "3. ve 4. senfoniler", de: "Die Sinfonien Nr. 3 und 4" }
+      - { en: "Symphonies Nos. 7 and 8", tr: "7. ve 8. senfoniler", de: "Die Sinfonien Nr. 7 und 8" }
+      - { en: "The Ninth Symphony", tr: "9. Senfoni", de: "Die 9. Sinfonie" }
+    answer: 0
+    fact:
+      en: "It was Beethoven’s last appearance as soloist with an orchestra."
+      tr: "Bu, Beethoven’ın bir orkestrayla solist olarak son çıkışıydı."
+      de: "Es war Beethovens letzter Auftritt als Solist mit Orchester."
+    links: [beethoven-piano-concerto-4]
+    source: "app: content/en/pieces/beethoven-piano-concerto-4.md (The big picture)"
+
+  - id: beethoven-piano-concerto-4-q4
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The Fourth Piano Concerto was first heard privately in March 1807. Where?"
+      tr: "4. Piyano Konçertosu ilk kez Mart 1807’de özel bir ortamda duyuldu. Nerede?"
+      de: "Das 4. Klavierkonzert erklang erstmals im März 1807 im privaten Kreis. Wo?"
+    options:
+      - { en: "Prince Lobkowitz’s palace", tr: "Prens Lobkowitz’in sarayında", de: "Im Palais des Fürsten Lobkowitz" }
+      - { en: "The imperial Hofburg", tr: "İmparatorluk Hofburg’unda", de: "In der kaiserlichen Hofburg" }
+      - { en: "Haydn’s house", tr: "Haydn’ın evinde", de: "In Haydns Haus" }
+      - { en: "St Stephen’s Cathedral", tr: "Aziz Stefan Katedrali’nde", de: "Im Stephansdom" }
+    answer: 0
+    fact:
+      en: "Beethoven dedicated the concerto to his pupil and patron Archduke Rudolf."
+      tr: "Beethoven konçertoyu öğrencisi ve hamisi Arşidük Rudolf’a ithaf etti."
+      de: "Beethoven widmete das Konzert seinem Schüler und Gönner Erzherzog Rudolf."
+    links: [beethoven-piano-concerto-4]
+    source: "app: content/en/pieces/beethoven-piano-concerto-4.md (The big picture)"
+
+  - id: beethoven-piano-concerto-4-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "In the Fourth Piano Concerto, Beethoven keeps two instruments silent until the finale. Which?"
+      tr: "Beethoven 4. Piyano Konçertosu’nda iki çalgıyı finale kadar susturuyor. Hangileri?"
+      de: "Im 4. Klavierkonzert lässt Beethoven zwei Instrumente bis zum Finale schweigen. Welche?"
+    options:
+      - { en: "Trumpets and timpani", tr: "Trompetler ve timpani", de: "Trompeten und Pauken" }
+      - { en: "Horns and bassoons", tr: "Kornolar ve fagotlar", de: "Hörner und Fagotte" }
+      - { en: "Flute and clarinets", tr: "Flüt ve klarnetler", de: "Flöte und Klarinetten" }
+      - { en: "Oboes and horns", tr: "Obualar ve kornolar", de: "Oboen und Hörner" }
+    answer: 0
+    fact:
+      en: "Even the finale starts in a whisper, and in C major rather than the home key of G."
+      tr: "Final bile fısıltıyla başlıyor, üstelik ana ton Sol’de değil, Do majörde."
+      de: "Selbst das Finale beginnt im Flüsterton, und zwar in C-Dur statt in der Grundtonart G."
+    links: [beethoven-piano-concerto-4]
+    source: "app: content/en/pieces/beethoven-piano-concerto-4.md (Threads)"

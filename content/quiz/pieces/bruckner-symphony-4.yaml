@@ -1,0 +1,100 @@
+piece: bruckner-symphony-4
+questions:
+  - id: bruckner-symphony-4-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Bruckner’s Fourth Symphony is known as the “Romantic”. Where does the nickname come from?"
+      tr: "Bruckner’in 4. Senfonisi “Romantik” diye bilinir. Bu ad nereden geliyor?"
+      de: "Bruckners 4. Sinfonie heißt die „Romantische“. Woher stammt der Beiname?"
+    options:
+      - { en: "From his publisher", tr: "Yayıncısından", de: "Von seinem Verleger" }
+      - { en: "From a Viennese critic", tr: "Viyanalı bir eleştirmenden", de: "Von einem Wiener Kritiker" }
+      - { en: "From Bruckner himself", tr: "Bruckner’in kendisinden", de: "Von Bruckner selbst" }
+      - { en: "From the premiere’s conductor", tr: "Prömiyerin şefinden", de: "Vom Dirigenten der Uraufführung" }
+    answer: 2
+    fact:
+      en: "In letters he later sketched a programme: in the first movement, a horn announces the day from the town hall."
+      tr: "Sonradan mektuplarında bir program da çizdi: birinci bölümde bir korno belediye kulesinden günü müjdeler."
+      de: "Später skizzierte er in Briefen ein Programm: Im ersten Satz ruft ein Horn vom Rathaus den Tag aus."
+    links: [bruckner-symphony-4]
+    source: "app: content/en/pieces/bruckner-symphony-4.md (The big picture); content/research/bruckner-symphony-4.md §4"
+
+  - id: bruckner-symphony-4-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In 1878 Bruckner gave his Fourth Symphony a new scherzo, full of horn calls. What did he say it depicts?"
+      tr: "Bruckner 1878’de 4. Senfoni’ye korno çağrılarıyla dolu yeni bir scherzo yazdı. Onun neyi anlattığını söyledi?"
+      de: "1878 schrieb Bruckner für seine 4. Sinfonie ein neues Scherzo voller Hornrufe. Was stellt es nach seinen Worten dar?"
+    options:
+      - { en: "A thunderstorm", tr: "Bir fırtına", de: "Ein Gewitter" }
+      - { en: "A hunt", tr: "Bir av", de: "Eine Jagd" }
+      - { en: "A village wedding", tr: "Bir köy düğünü", de: "Eine Dorfhochzeit" }
+      - { en: "A cavalry battle", tr: "Bir süvari savaşı", de: "Eine Reiterschlacht" }
+    answer: 1
+    fact:
+      en: "Its trio is a slow country dance, which Bruckner described as a tune played during the hunters’ meal in the forest."
+      tr: "Triosu ağır bir köy dansıdır; Bruckner onu ormanda avcıların yemeği sırasında çalınan bir ezgi diye anlattı."
+      de: "Sein Trio ist ein langsamer ländlicher Tanz, laut Bruckner eine Weise, die den Jägern bei der Mahlzeit im Wald aufgespielt wird."
+    links: [bruckner-symphony-4]
+    source: "app: content/en/pieces/bruckner-symphony-4.md (The big picture; III. Scherzo); content/research/bruckner-symphony-4.md §4"
+
+  - id: bruckner-symphony-4-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Bruckner himself conducted the successful 1881 premiere of the revised Fourth Symphony in Vienna."
+      tr: "Efsane mi, gerçek mi? 4. Senfoni’nin gözden geçirilmiş biçiminin 1881’deki başarılı Viyana prömiyerini Bruckner kendisi yönetti."
+      de: "Mythos oder Wahrheit? Bruckner dirigierte die erfolgreiche Wiener Uraufführung der überarbeiteten 4. Sinfonie 1881 selbst."
+    answer: myth
+    verdict:
+      en: "Myth. Hans Richter conducted it, on 20 February 1881: the first Bruckner symphony premiere that he did not conduct himself."
+      tr: "Efsane. 20 Şubat 1881’de Hans Richter yönetti; Bruckner’in kendisinin yönetmediği ilk senfoni prömiyeriydi bu."
+      de: "Mythos. Hans Richter dirigierte am 20. Februar 1881; erstmals leitete Bruckner die Uraufführung einer seiner Sinfonien nicht selbst."
+    fact:
+      en: "Bruckner revised the symphony again and again between 1874 and 1888; this version was the one that made it a success."
+      tr: "Bruckner senfoniyi 1874 ile 1888 arasında defalarca elden geçirdi; ona başarıyı getiren bu versiyon oldu."
+      de: "Bruckner überarbeitete die Sinfonie zwischen 1874 und 1888 immer wieder; erst diese Fassung brachte ihr den Erfolg."
+    links: [bruckner-symphony-4]
+    source: "app: content/en/pieces/bruckner-symphony-4.md (The big picture; Threads); content/research/bruckner-symphony-4.md §4"
+
+  - id: bruckner-symphony-4-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Bruckner said the lilting second theme of the first movement was the song of a bird. Which one?"
+      tr: "Bruckner, birinci bölümün salınan ikinci temasının bir kuşun şarkısı olduğunu söyledi. Hangi kuşun?"
+      de: "Bruckner sagte, das wiegende zweite Thema des ersten Satzes sei der Gesang eines Vogels. Welches Vogels?"
+    options:
+      - { en: "Nightingale", tr: "Bülbül", de: "Nachtigall" }
+      - { en: "Cuckoo", tr: "Guguk kuşu", de: "Kuckuck" }
+      - { en: "Blackbird", tr: "Karatavuk", de: "Amsel" }
+      - { en: "Great tit", tr: "Baştankara", de: "Kohlmeise" }
+    answer: 3
+    fact:
+      en: "The violas sing the tune, in D-flat major, while the violins chirp a little bird call above them."
+      tr: "Ezgiyi Re bemol majörde viyolalar söyler; kemanlar da üstlerinde küçük bir kuş sesiyle cıvıldar."
+      de: "Die Bratschen singen die Melodie in Des-Dur, während die Violinen darüber einen kleinen Vogelruf zwitschern."
+    links: [bruckner-symphony-4]
+    source: "app: content/en/pieces/bruckner-symphony-4.md (The big picture; I. Main ideas); content/research/bruckner-symphony-4.md §4"
+
+  - id: bruckner-symphony-4-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "A rhythm stamps through this symphony that is so typical of its composer that it is called the “Bruckner rhythm”. What is it?"
+      tr: "Bu senfoninin içinden, bestecisine öylesine özgü bir ritim geçer ki adı “Bruckner ritmi” olmuştur. Nedir bu ritim?"
+      de: "Durch diese Sinfonie zieht sich ein Rhythmus, so typisch für ihren Komponisten, dass er „Bruckner-Rhythmus“ heißt. Was ist das?"
+    options:
+      - { en: "Two notes, then three in the same time", tr: "İki nota, sonra aynı sürede üç nota", de: "Zwei Töne, dann drei in derselben Zeit" }
+      - { en: "Three short notes, then a long one", tr: "Üç kısa nota, ardından uzun bir nota", de: "Drei kurze Töne, dann ein langer" }
+      - { en: "A long note, then two short ones", tr: "Uzun bir nota, ardından iki kısa nota", de: "Ein langer Ton, dann zwei kurze" }
+      - { en: "Five even beats in every bar", tr: "Her ölçüde beş eşit vuruş", de: "Fünf gleiche Schläge in jedem Takt" }
+    answer: 0
+    fact:
+      en: "Bruckner was an organist, and his orchestra often works in blocks, strings, woodwinds and brass taking turns like the stops of an organ."
+      tr: "Bruckner bir orgcuydu; orkestrası çoğu zaman bloklar halinde çalışır, yaylılar, tahta üflemeliler ve bakırlar bir orgun registerleri gibi sırayla devreye girer."
+      de: "Bruckner war Organist, und sein Orchester arbeitet oft in Blöcken: Streicher, Holzbläser und Blechbläser lösen einander ab wie die Register einer Orgel."
+    links: [bruckner-symphony-4]
+    source: "app: content/en/pieces/bruckner-symphony-4.md (The big picture; Threads); content/research/bruckner-symphony-4.md §4"

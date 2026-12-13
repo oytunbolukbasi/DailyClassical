@@ -1,0 +1,101 @@
+piece: beethoven-piano-sonata-23
+questions:
+  - id: beethoven-piano-sonata-23-q1
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Beethoven himself named his F minor Piano Sonata No. 23 the “Appassionata”."
+      tr: "Efsane mi, gerçek mi? Beethoven Fa minör 23. Piyano Sonatı’na “Appassionata” adını kendisi verdi."
+      de: "Mythos oder Wahrheit? Beethoven selbst nannte seine Klaviersonate Nr. 23 f-Moll „Appassionata“."
+    answer: myth
+    verdict:
+      en: "Myth. A publisher put the name on a four-hand arrangement in 1838, eleven years after Beethoven’s death."
+      tr: "Efsane. Adı 1838’de, Beethoven’ın ölümünden on bir yıl sonra, bir yayıncı dört el düzenlemesinin üzerine koydu."
+      de: "Mythos. Ein Verlag setzte den Namen 1838 auf eine vierhändige Bearbeitung, elf Jahre nach Beethovens Tod."
+    fact:
+      en: "“Appassionata” means “impassioned”, and the name stuck."
+      tr: "“Appassionata” “tutkulu” demek; ad tuttu."
+      de: "„Appassionata“ heißt „die Leidenschaftliche“, und der Name blieb."
+    links: [beethoven-piano-sonata-23]
+    source: "app: content/en/pieces/beethoven-piano-sonata-23.md (The big picture)"
+
+  - id: beethoven-piano-sonata-23-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The first movement of the “Appassionata” keeps returning to one note at the very edge of Beethoven’s piano. Which?"
+      tr: "“Appassionata”nın ilk bölümü sürekli olarak Beethoven’ın piyanosunun en ucundaki bir notaya dönüyor. Hangisi?"
+      de: "Der erste Satz der „Appassionata“ kehrt immer wieder zu einem Ton am äußersten Rand von Beethovens Klavier zurück. Zu welchem?"
+    options:
+      - { en: "Its lowest F", tr: "En pes Fa", de: "Das tiefste F" }
+      - { en: "Its highest C", tr: "En tiz Do", de: "Das höchste C" }
+      - { en: "Its lowest C", tr: "En pes Do", de: "Das tiefste C" }
+      - { en: "Its highest F", tr: "En tiz Fa", de: "Das höchste F" }
+    answer: 0
+    fact:
+      en: "Its closing pages sweep across almost the whole keyboard: the sonata pushes the piano of the time to its limits."
+      tr: "Bölümün son sayfaları neredeyse bütün klavyeyi tarıyor: Sonat, dönemin piyanosunu sınırlarına kadar zorluyor."
+      de: "Die Schlussseiten fegen über fast die ganze Tastatur: Die Sonate führt das Klavier ihrer Zeit an seine Grenzen."
+    links: [beethoven-piano-sonata-23]
+    source: "app: content/en/pieces/beethoven-piano-sonata-23.md (The big picture)"
+
+  - id: beethoven-piano-sonata-23-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "After a calm hymn with variations at its centre, how does the “Appassionata” end?"
+      tr: "Ortasında sakin bir ilahi ve varyasyonları olan “Appassionata” nasıl bitiyor?"
+      de: "Nach einem ruhigen Choral mit Variationen in der Mitte: Wie endet die „Appassionata“?"
+    options:
+      - { en: "In a whirlwind, in the minor", tr: "Minörde, bir kasırgayla", de: "In einem Wirbel, in Moll" }
+      - { en: "In triumph, in the major", tr: "Majörde, zaferle", de: "Triumphierend in Dur" }
+      - { en: "Quietly, with the hymn", tr: "Sessizce, ilahiyle", de: "Leise, mit dem Choral" }
+      - { en: "With a slow fugue", tr: "Ağır bir fügle", de: "Mit einer langsamen Fuge" }
+    answer: 0
+    fact:
+      en: "The Andante’s hymn is broken off by a single chord: the calm at the centre does not last."
+      tr: "Andante’nin ilahisi tek bir akorla kesiliyor: Ortadaki sükûnet uzun sürmüyor."
+      de: "Der Choral des Andante wird von einem einzigen Akkord abgebrochen: Die Ruhe in der Mitte hält nicht."
+    links: [beethoven-piano-sonata-23]
+    source: "app: content/en/pieces/beethoven-piano-sonata-23.md (The big picture; Threads)"
+
+  - id: beethoven-piano-sonata-23-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Beethoven dedicated the “Appassionata” to his friend Count Franz von Brunsvik. Which instrument did the count play?"
+      tr: "Beethoven “Appassionata”yı dostu Kont Franz von Brunsvik’e ithaf etti. Kont hangi çalgıyı çalıyordu?"
+      de: "Beethoven widmete die „Appassionata“ seinem Freund Graf Franz von Brunsvik. Welches Instrument spielte der Graf?"
+    options:
+      - { en: "Cello", tr: "Viyolonsel", de: "Violoncello" }
+      - { en: "Violin", tr: "Keman", de: "Violine" }
+      - { en: "Flute", tr: "Flüt", de: "Flöte" }
+      - { en: "Horn", tr: "Korno", de: "Horn" }
+    answer: 0
+    fact:
+      en: "Beethoven wrote the sonata mostly in 1804–05, the years of the Eroica and Fidelio; it was published in Vienna in February 1807."
+      tr: "Beethoven sonatı büyük ölçüde 1804–05’te, Eroica ve Fidelio yıllarında yazdı; eser Şubat 1807’de Viyana’da yayımlandı."
+      de: "Beethoven schrieb die Sonate größtenteils 1804–1805, in den Jahren der Eroica und des Fidelio; sie erschien im Februar 1807 in Wien."
+    links: [beethoven-piano-sonata-23]
+    source: "app: content/en/pieces/beethoven-piano-sonata-23.md (The big picture)"
+
+  - id: beethoven-piano-sonata-23-q5
+    format: painting
+    difficulty: medium
+    image: beethoven-piano-sonata-23
+    prompt:
+      en: "A volcano bursts into fire above a dark, still bay: long quiet broken by sudden explosions. Which Beethoven sonata does it go with in DailyClassical?"
+      tr: "Karanlık, durgun bir koyun üzerinde bir yanardağ alev alıyor: uzun bir sessizliği ani patlamalar bölüyor. Tablo DailyClassical’da Beethoven’ın hangi sonatına eşlik ediyor?"
+      de: "Ein Vulkan bricht über einer dunklen, stillen Bucht in Flammen aus: lange Stille, jäh durchbrochen. Zu welcher Sonate Beethovens gehört das Bild?"
+    options:
+      - { piece: beethoven-piano-sonata-23, en: "No. 23, “Appassionata”", tr: "23. Sonat, “Appassionata”", de: "Nr. 23 „Appassionata“" }
+      - { piece: beethoven-piano-sonata-17, en: "No. 17, “Tempest”", tr: "17. Sonat, “Fırtına”", de: "Nr. 17 „Der Sturm“" }
+      - { piece: beethoven-piano-sonata-14, en: "No. 14, “Moonlight”", tr: "14. Sonat, “Ay Işığı”", de: "Nr. 14 „Mondscheinsonate“" }
+      - { piece: beethoven-piano-sonata-8, en: "No. 8, “Pathétique”", tr: "8. Sonat, “Patetik”", de: "Nr. 8 „Pathétique“" }
+    answer: 0
+    fact:
+      en: "Johan Christian Dahl painted this eruption of Vesuvius in 1824."
+      tr: "Johan Christian Dahl, Vezüv’ün bu patlamasını 1824’te resmetti."
+      de: "Johan Christian Dahl malte diesen Ausbruch des Vesuvs im Jahr 1824."
+    links: [beethoven-piano-sonata-23]
+    source: "app: content/en/pieces/beethoven-piano-sonata-23.md (painting, pairing_note)"

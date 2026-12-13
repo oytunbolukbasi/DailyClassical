@@ -1,0 +1,100 @@
+piece: beethoven-string-quartet-16
+questions:
+  - id: beethoven-string-quartet-16-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Above the slow opening of the finale of his last quartet, Beethoven wrote a short question. What was it?"
+      tr: "Beethoven son dörtlüsünün finalindeki yavaş girişin üstüne kısa bir soru yazdı. Neydi?"
+      de: "Über die langsame Einleitung zum Finale seines letzten Quartetts schrieb Beethoven eine kurze Frage. Wie lautete sie?"
+    options:
+      - { en: "“Must it be?”", tr: "“Böyle mi olmalı?”", de: "„Muß es sein?“" }
+      - { en: "“Who is there?”", tr: "“Kim var orada?”", de: "„Wer ist da?“" }
+      - { en: "“Is it over?”", tr: "“Bitti mi?”", de: "„Ist es vorbei?“" }
+      - { en: "“Why so sad?”", tr: "“Neden bu kadar hüzünlü?”", de: "„Warum so traurig?“" }
+    answer: 0
+    fact:
+      en: "The quick answer is headed “Es muss sein!” (“It must be!”), and the whole finale “Der schwer gefasste Entschluss”: “The difficult decision”."
+      tr: "Hızlı cevabın başında “Es muss sein!” (“Böyle olmalı!”) yazar; finalin tamamının başlığı ise “Der schwer gefasste Entschluss”, yani “Güçlükle verilen karar”."
+      de: "Über der raschen Antwort steht „Es muß sein!“, über dem ganzen Finale „Der schwer gefasste Entschluss“."
+    links: [beethoven-string-quartet-16]
+    source: "app: content/en/pieces/beethoven-string-quartet-16.md (The big picture; IV); content/research/beethoven-string-quartet-16.md"
+
+  - id: beethoven-string-quartet-16-q2
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? “Must it be?” began with Beethoven’s housekeeper asking for her wages."
+      tr: "Efsane mi, gerçek mi? “Böyle mi olmalı?” sözü, Beethoven’ın hizmetçisinin haftalığını istemesiyle doğdu."
+      de: "Mythos oder Wahrheit? „Muß es sein?“ geht darauf zurück, dass Beethovens Haushälterin ihren Lohn verlangte."
+    answer: myth
+    verdict:
+      en: "Myth. His biographer Anton Schindler invented that story."
+      tr: "Efsane. Bu hikâyeyi biyografi yazarı Anton Schindler uydurdu."
+      de: "Mythos. Diese Geschichte erfand sein Biograf Anton Schindler."
+    fact:
+      en: "It began as a joke: a music lover was told he must pay to have Op. 130 played at home, and Beethoven wrote a comic canon on it."
+      tr: "Söz bir şakayla doğdu: Op. 130’u evinde çaldırmak isteyen bir müzikseverden para istendi, Beethoven de buna komik bir kanon yazdı."
+      de: "Die Worte begannen als Scherz: Ein Musikliebhaber sollte zahlen, um op. 130 bei sich spielen zu lassen, und Beethoven schrieb dazu einen komischen Kanon."
+    links: [beethoven-string-quartet-16]
+    source: "app: content/en/pieces/beethoven-string-quartet-16.md (The big picture); content/research/beethoven-string-quartet-16.md"
+
+  - id: beethoven-string-quartet-16-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Where did Beethoven finish his String Quartet No. 16 in October 1826?"
+      tr: "Beethoven 16. Yaylı Dörtlüsü’nü Ekim 1826’da nerede bitirdi?"
+      de: "Wo vollendete Beethoven im Oktober 1826 sein Streichquartett Nr. 16?"
+    options:
+      - { en: "At his brother’s country estate", tr: "Kardeşinin kırdaki çiftliğinde", de: "Auf dem Landgut seines Bruders" }
+      - { en: "In his birthplace, Bonn", tr: "Doğduğu kent Bonn’da", de: "In seiner Geburtsstadt Bonn" }
+      - { en: "In a Paris hotel", tr: "Paris’te bir otelde", de: "In einem Pariser Hotel" }
+      - { en: "At a prince’s palace in Prague", tr: "Prag’da bir prensin sarayında", de: "Im Palais eines Fürsten in Prag" }
+    answer: 0
+    fact:
+      en: "It was the last major work Beethoven completed; only a new finale for Op. 130 came after it, and he died in March 1827."
+      tr: "Beethoven’ın tamamladığı son büyük eserdi; ondan sonra yalnızca Op. 130 için yeni bir final yazdı ve Mart 1827’de öldü."
+      de: "Es war das letzte große Werk, das Beethoven abschloss; danach entstand nur noch ein neues Finale für op. 130, und im März 1827 starb er."
+    links: [beethoven-string-quartet-16]
+    source: "app: content/en/pieces/beethoven-string-quartet-16.md (The big picture); content/research/beethoven-string-quartet-16.md"
+
+  - id: beethoven-string-quartet-16-q4
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "After his long, unusual late quartets, Beethoven’s last one returns to four short movements. Whose style does it recall?"
+      tr: "Uzun ve alışılmadık geç dönem dörtlülerinin ardından Beethoven’ın sonuncusu dört kısa bölüme döner. Kimlerin üslubunu hatırlatır?"
+      de: "Nach den langen, ungewöhnlichen späten Quartetten kehrt Beethovens letztes zu vier kurzen Sätzen zurück. An wessen Stil erinnert es?"
+    options:
+      - { en: "Haydn and Mozart", tr: "Haydn ve Mozart", de: "Haydn und Mozart" }
+      - { en: "Bach and Handel", tr: "Bach ve Händel", de: "Bach und Händel" }
+      - { en: "Schubert and Weber", tr: "Schubert ve Weber", de: "Schubert und Weber" }
+      - { en: "Palestrina and Monteverdi", tr: "Palestrina ve Monteverdi", de: "Palestrina und Monteverdi" }
+    answer: 0
+    fact:
+      en: "It is the shortest of Beethoven’s late quartets, about 25 minutes long."
+      tr: "Beethoven’ın geç dönem dörtlülerinin en kısası; yaklaşık 25 dakika sürer."
+      de: "Es ist das kürzeste von Beethovens späten Quartetten und dauert etwa 25 Minuten."
+    links: [beethoven-string-quartet-16]
+    source: "app: content/en/pieces/beethoven-string-quartet-16.md (The big picture, Threads; duration_min); content/research/beethoven-string-quartet-16.md"
+
+  - id: beethoven-string-quartet-16-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The hero of a famous 20th-century novel borrows Beethoven’s “Es muss sein!”. Which novel?"
+      tr: "20. yüzyılın ünlü bir romanının kahramanı Beethoven’ın “Es muss sein!” sözünü ödünç alır. Hangi roman?"
+      de: "Die Hauptfigur eines berühmten Romans des 20. Jahrhunderts greift Beethovens „Es muß sein!“ auf. Welcher Roman?"
+    options:
+      - { en: "The Unbearable Lightness of Being", tr: "Varolmanın Dayanılmaz Hafifliği", de: "Die unerträgliche Leichtigkeit des Seins" }
+      - { en: "The Magic Mountain", tr: "Büyülü Dağ", de: "Der Zauberberg" }
+      - { en: "Doctor Zhivago", tr: "Doktor Jivago", de: "Doktor Schiwago" }
+      - { en: "The Trial", tr: "Dava", de: "Der Prozess" }
+    answer: 0
+    fact:
+      en: "Beethoven dedicated the quartet to Johann Nepomuk Wolfmayer, a Viennese cloth merchant and long-standing admirer."
+      tr: "Beethoven dörtlüyü, Viyanalı kumaş tüccarı ve eski bir hayranı olan Johann Nepomuk Wolfmayer’e ithaf etti."
+      de: "Beethoven widmete das Quartett Johann Nepomuk Wolfmayer, einem Wiener Tuchhändler und langjährigen Verehrer."
+    links: [beethoven-string-quartet-16]
+    source: "app: content/en/pieces/beethoven-string-quartet-16.md (Threads; The big picture); content/research/beethoven-string-quartet-16.md"

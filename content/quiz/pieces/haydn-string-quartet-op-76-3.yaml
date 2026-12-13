@@ -1,0 +1,96 @@
+piece: haydn-string-quartet-op-76-3
+questions:
+  - id: haydn-string-quartet-op-76-3-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The slow movement of the “Emperor” Quartet varies a hymn Haydn had just written for a ruler. For whom?"
+      tr: "“İmparator” Dörtlüsü’nün ağır bölümü, Haydn’ın bir hükümdar için yeni yazdığı bir ilahiyi çeşitler. Kimin için?"
+      de: "Der langsame Satz des „Kaiserquartetts“ variiert eine Hymne, die Haydn gerade für einen Herrscher geschrieben hatte. Für wen?"
+    options:
+      - { en: "Emperor Francis II", tr: "İmparator II. Franz", de: "Kaiser Franz II." }
+      - { en: "Empress Maria Theresa", tr: "İmparatoriçe Maria Theresia", de: "Kaiserin Maria Theresia" }
+      - { en: "Napoleon Bonaparte", tr: "Napolyon Bonapart", de: "Napoleon Bonaparte" }
+      - { en: "King George III", tr: "Kral III. George", de: "König Georg III." }
+    answer: 0
+    fact:
+      en: "The hymn, Gott erhalte Franz den Kaiser, was first sung on the emperor’s birthday, 12 February 1797, at the Burgtheater in Vienna."
+      tr: "Gott erhalte Franz den Kaiser ilahisi ilk kez imparatorun doğum gününde, 12 Şubat 1797’de, Viyana’daki Burgtheater’da söylendi."
+      de: "Die Hymne Gott erhalte Franz den Kaiser wurde am Geburtstag des Kaisers, dem 12. Februar 1797, im Wiener Burgtheater zum ersten Mal gesungen."
+    links: [haydn-string-quartet-op-76-3]
+    source: "app: content/en/pieces/haydn-string-quartet-op-76-3.md; content/research/haydn-string-quartet-op-76-3.md"
+  - id: haydn-string-quartet-op-76-3-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Haydn’s hymn tune is still sung today, as the melody of a national anthem. Which country’s?"
+      tr: "Haydn’ın ilahi ezgisi bugün hâlâ bir milli marşın melodisi olarak söyleniyor. Hangi ülkenin?"
+      de: "Haydns Hymnenmelodie wird bis heute gesungen, als Melodie einer Nationalhymne. Welches Landes?"
+    options:
+      - { en: "Germany", tr: "Almanya", de: "Deutschlands" }
+      - { en: "Austria", tr: "Avusturya", de: "Österreichs" }
+      - { en: "Hungary", tr: "Macaristan", de: "Ungarns" }
+      - { en: "Switzerland", tr: "İsviçre", de: "Der Schweiz" }
+    answer: 0
+    fact:
+      en: "The tune outlived the empire it was written for; the words sung today were written in 1841."
+      tr: "Ezgi, yazıldığı imparatorluktan uzun yaşadı; bugün söylenen sözler 1841’de yazıldı."
+      de: "Die Melodie überlebte die Monarchie, für die sie geschrieben war; der heute gesungene Text stammt von 1841."
+    links: [haydn-string-quartet-op-76-3]
+    source: "app: content/en/pieces/haydn-string-quartet-op-76-3.md"
+  - id: haydn-string-quartet-op-76-3-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the four variations on the hymn, what happens to the tune itself?"
+      tr: "İlahi üzerine dört varyasyonda ezginin kendisine ne olur?"
+      de: "Was geschieht in den vier Variationen mit der Hymnenmelodie selbst?"
+    options:
+      - { en: "It passes from player to player", tr: "Çalgıdan çalgıya geçer", de: "Sie wandert von Spieler zu Spieler" }
+      - { en: "It is played upside down", tr: "Tersine çevrilerek çalınır", de: "Sie wird gespiegelt" }
+      - { en: "It moves into a minor key", tr: "Minör bir tona geçer", de: "Sie wechselt nach Moll" }
+      - { en: "It gets faster each time", tr: "Her seferinde hızlanır", de: "Sie wird jedes Mal schneller" }
+    answer: 0
+    fact:
+      en: "The tune hardly changes; in Variation 3 it sits in the viola, the quartet’s middle voice, with lines above and below it."
+      tr: "Ezgi neredeyse hiç değişmez; 3. varyasyonda dörtlünün orta sesi viyoladadır, üstünde ve altında başka çizgiler vardır."
+      de: "Die Melodie ändert sich kaum; in Variation 3 liegt sie in der Bratsche, der Mittelstimme des Quartetts, mit Linien darüber und darunter."
+    links: [haydn-string-quartet-op-76-3]
+    source: "app: content/en/pieces/haydn-string-quartet-op-76-3.md"
+  - id: haydn-string-quartet-op-76-3-q4
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? According to his servant, Haydn’s hymn for the emperor was the last music Haydn ever played."
+      tr: "Efsane mi, gerçek mi? Uşağına göre, Haydn’ın çaldığı son müzik imparator için yazdığı ilahiydi."
+      de: "Mythos oder Wahrheit? Laut seinem Diener war die Kaiserhymne die letzte Musik, die Haydn je spielte."
+    answer: fact
+    verdict:
+      en: "Fact, in his servant’s account. In his last years Haydn often played the hymn at the piano."
+      tr: "Gerçek; uşağının anlattığına göre öyle. Haydn son yıllarında bu ilahiyi sık sık piyanoda çalardı."
+      de: "Wahrheit, nach dem Bericht seines Dieners. In seinen letzten Jahren spielte Haydn die Hymne oft am Klavier."
+    fact:
+      en: "A later account says Haydn had heard God Save the King in England and wanted his own country to have a song like it."
+      tr: "Sonraki bir anlatıya göre Haydn İngiltere’de God Save the King’i duymuş ve kendi ülkesinin de böyle bir şarkısı olsun istemişti."
+      de: "Einem späteren Bericht zufolge hatte Haydn in England God Save the King gehört und wollte, dass sein Land ein ähnliches Lied bekam."
+    links: [haydn-string-quartet-op-76-3]
+    source: "app: content/en/pieces/haydn-string-quartet-op-76-3.md; content/research/haydn-string-quartet-op-76-3.md"
+  - id: haydn-string-quartet-op-76-3-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "The six quartets of Op. 76, including the “Emperor”, are dedicated to a Hungarian nobleman. Who?"
+      tr: "“İmparator” da içinde olmak üzere Op. 76’nın altı dörtlüsü bir Macar soyluya ithaf edilmiştir. Kime?"
+      de: "Die sechs Quartette op. 76, darunter das „Kaiserquartett“, sind einem ungarischen Adligen gewidmet. Wem?"
+    options:
+      - { en: "Count Joseph Erdődy", tr: "Kont Joseph Erdődy", de: "Graf Joseph Erdődy" }
+      - { en: "Prince Nikolaus Esterházy", tr: "Prens Nikolaus Esterházy", de: "Fürst Nikolaus Esterházy" }
+      - { en: "Prince Karl Lichnowsky", tr: "Prens Karl Lichnowsky", de: "Fürst Karl Lichnowsky" }
+      - { en: "Baron Gottfried van Swieten", tr: "Baron Gottfried van Swieten", de: "Baron Gottfried van Swieten" }
+    answer: 0
+    fact:
+      en: "Haydn wrote the quartet in 1797, aged 65, after his second stay in London; the set was published in 1799."
+      tr: "Haydn dörtlüyü 1797’de, 65 yaşında, ikinci Londra yolculuğundan sonra yazdı; seri 1799’da yayımlandı."
+      de: "Haydn schrieb das Quartett 1797, mit 65 Jahren, nach seinem zweiten Aufenthalt in London; die Serie erschien 1799."
+    links: [haydn-string-quartet-op-76-3]
+    source: "app: content/en/pieces/haydn-string-quartet-op-76-3.md; content/research/haydn-string-quartet-op-76-3.md"

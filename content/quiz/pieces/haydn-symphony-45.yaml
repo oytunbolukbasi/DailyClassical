@@ -1,0 +1,97 @@
+piece: haydn-symphony-45
+questions:
+  - id: haydn-symphony-45-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "At the end of the “Farewell” Symphony the players stop and leave one by one. What was Haydn telling his prince?"
+      tr: "“Veda” Senfonisi’nin sonunda çalgıcılar birer birer susup çıkıyor. Haydn prensine ne anlatıyordu?"
+      de: "Am Ende der „Abschiedssinfonie“ hören die Musiker nacheinander auf und gehen. Was wollte Haydn seinem Fürsten sagen?"
+    options:
+      - { en: "The musicians wanted to go home", tr: "Çalgıcılar eve dönmek istiyor", de: "Die Musiker wollten nach Hause" }
+      - { en: "The orchestra wanted more pay", tr: "Orkestra daha çok ücret istiyor", de: "Das Orchester wollte mehr Lohn" }
+      - { en: "Haydn was resigning", tr: "Haydn istifa ediyor", de: "Haydn kündigte seine Stelle" }
+      - { en: "The candles had run out", tr: "Mumlar tükenmiş", de: "Die Kerzen waren aufgebraucht" }
+    answer: 0
+    fact:
+      en: "The summer at Eszterháza had run long, and the wives were at home. According to the story, the court left the next day."
+      tr: "Eszterháza’daki yaz kalışı uzamıştı ve eşler evdeydi. Hikâyeye göre saray ertesi gün yola çıktı."
+      de: "Der Sommer in Eszterháza hatte sich hingezogen, und die Frauen waren zu Hause. Der Geschichte nach reiste der Hof am nächsten Tag ab."
+    links: [haydn-symphony-45]
+    source: "app: content/en/pieces/haydn-symphony-45.md"
+  - id: haydn-symphony-45-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Who is left playing at the very end of the “Farewell” Symphony?"
+      tr: "“Veda” Senfonisi’nin en sonunda çalmaya kimler devam ediyor?"
+      de: "Wer spielt ganz am Ende der „Abschiedssinfonie“ noch?"
+    options:
+      - { en: "Two muted violins", tr: "Sordinli iki keman", de: "Zwei Violinen mit Dämpfer" }
+      - { en: "A solo cello", tr: "Solo bir viyolonsel", de: "Ein Solocello" }
+      - { en: "An oboe and a horn", tr: "Bir obua ve bir korno", de: "Eine Oboe und ein Horn" }
+      - { en: "The double bass alone", tr: "Yalnızca kontrbas", de: "Der Kontrabass allein" }
+    answer: 0
+    fact:
+      en: "The last two players were Haydn himself and his leader, Luigi Tomasini."
+      tr: "Son iki çalgıcı Haydn’ın kendisi ve baş kemancısı Luigi Tomasini’ydi."
+      de: "Die letzten beiden waren Haydn selbst und sein Konzertmeister Luigi Tomasini."
+    links: [haydn-symphony-45]
+    source: "app: content/en/pieces/haydn-symphony-45.md; content/research/haydn-symphony-45.md"
+  - id: haydn-symphony-45-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the story of the first performance, what did each player do on the music stand before walking out?"
+      tr: "İlk seslendirmenin hikâyesine göre her çalgıcı çıkmadan önce nota sehpasında ne yaptı?"
+      de: "Was tat der Geschichte nach jeder Musiker an seinem Notenpult, bevor er hinausging?"
+    options:
+      - { en: "Snuffed out the candle", tr: "Mumu söndürdü", de: "Er löschte die Kerze" }
+      - { en: "Closed the music", tr: "Notayı kapattı", de: "Er klappte die Noten zu" }
+      - { en: "Left a written note", tr: "Yazılı bir not bıraktı", de: "Er hinterließ einen Zettel" }
+      - { en: "Laid down a white glove", tr: "Beyaz bir eldiven bıraktı", de: "Er legte einen weißen Handschuh ab" }
+    answer: 0
+    fact:
+      en: "DailyClassical pairs the symphony with Georges de La Tour’s Magdalen with the Smoking Flame: one candle, the last light in a dark room."
+      tr: "DailyClassical senfoniyi Georges de La Tour’un “Tüten Mumla Magdalena” tablosuyla eşleştiriyor: karanlık bir odada son ışık, tek bir mum."
+      de: "DailyClassical zeigt zur Sinfonie Georges de La Tours „Magdalena mit der rauchenden Flamme“: eine Kerze, das letzte Licht in einem dunklen Raum."
+    links: [haydn-symphony-45]
+    source: "app: content/en/pieces/haydn-symphony-45.md"
+  - id: haydn-symphony-45-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The symphony’s key, F-sharp minor, was so unusual that Haydn had to order something special. What?"
+      tr: "Senfoninin tonu Fa diyez minör o kadar alışılmadıktı ki Haydn özel bir şey sipariş etmek zorunda kaldı. Ne?"
+      de: "Die Tonart fis-Moll war so ungewöhnlich, dass Haydn eigens etwas bestellen musste. Was?"
+    options:
+      - { en: "Extra tubing for the horns", tr: "Kornolar için ek borular", de: "Krummbögen für die Hörner" }
+      - { en: "A new harpsichord", tr: "Yeni bir klavsen", de: "Ein neues Cembalo" }
+      - { en: "Retuned timpani", tr: "Yeniden akort edilmiş timpani", de: "Umgestimmte Pauken" }
+      - { en: "Strings for a larger viola", tr: "Daha büyük bir viyolaya teller", de: "Saiten für eine größere Bratsche" }
+    answer: 0
+    fact:
+      en: "It seems to be the only known symphony of the 18th century written in F-sharp minor."
+      tr: "Fa diyez minörde yazılmış, bilinen tek 18. yüzyıl senfonisi gibi görünüyor."
+      de: "Offenbar ist sie die einzige bekannte Sinfonie des 18. Jahrhunderts in fis-Moll."
+    links: [haydn-symphony-45]
+    source: "app: content/en/pieces/haydn-symphony-45.md; content/research/haydn-symphony-45.md"
+  - id: haydn-symphony-45-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "In 1772 most of Prince Esterházy’s musicians had left their wives at home while the court summered at Eszterháza. In which town?"
+      tr: "1772’de saray yazı Eszterháza’da geçirirken Prens Esterházy’nin çalgıcılarının çoğu eşlerini evde bırakmıştı. Hangi kasabada?"
+      de: "1772, während der Hof den Sommer in Eszterháza verbrachte, hatten die meisten Musiker des Fürsten ihre Frauen zu Hause gelassen. In welcher Stadt?"
+    options:
+      - { en: "Eisenstadt", tr: "Eisenstadt", de: "Eisenstadt" }
+      - { en: "Vienna", tr: "Viyana", de: "Wien" }
+      - { en: "Pressburg", tr: "Pressburg", de: "Pressburg" }
+      - { en: "Budapest", tr: "Budapeşte", de: "Budapest" }
+    answer: 0
+    fact:
+      en: "Haydn told the story himself in old age, to his biographers Griesinger and Dies."
+      tr: "Haydn hikâyeyi yaşlılığında kendisi, biyografi yazarları Griesinger ve Dies’e anlattı."
+      de: "Haydn erzählte die Geschichte im Alter selbst seinen Biografen Griesinger und Dies."
+    links: [haydn-symphony-45]
+    source: "app: content/en/pieces/haydn-symphony-45.md; content/research/haydn-symphony-45.md"

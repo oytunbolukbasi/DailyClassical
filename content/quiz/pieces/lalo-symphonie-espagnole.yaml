@@ -1,0 +1,96 @@
+piece: lalo-symphonie-espagnole
+questions:
+  - id: lalo-symphonie-espagnole-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Lalo called it a “Spanish symphony”, but violinists treat the Symphonie espagnole as something else. What?"
+      tr: "Lalo esere “İspanyol senfonisi” dedi ama kemancılar onu başka bir şey olarak görür. Ne olarak?"
+      de: "Lalo nannte das Werk „spanische Sinfonie“, doch Geigerinnen und Geiger behandeln es als etwas anderes. Als was?"
+    options:
+      - { en: "A violin concerto", tr: "Bir keman konçertosu", de: "Als Violinkonzert" }
+      - { en: "A violin sonata", tr: "Bir keman sonatı", de: "Als Violinsonate" }
+      - { en: "A ballet suite", tr: "Bir bale süiti", de: "Als Ballettsuite" }
+      - { en: "An opera overture", tr: "Bir opera uvertürü", de: "Als Opernouvertüre" }
+    answer: 0
+    fact:
+      en: "Lalo called it a symphony because the orchestra is far more than an accompaniment and because it has five movements."
+      tr: "Lalo ona senfoni dedi, çünkü orkestra eşlikten çok daha fazlasıdır ve eserin beş bölümü vardır."
+      de: "Lalo nannte es Sinfonie, weil das Orchester weit mehr als Begleitung ist und weil das Werk fünf Sätze hat."
+    links: [lalo-symphonie-espagnole]
+    source: "app: content/en/pieces/lalo-symphonie-espagnole.md"
+  - id: lalo-symphonie-espagnole-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Lalo wrote the Symphonie espagnole for a Spanish virtuoso from Pamplona. Who?"
+      tr: "Lalo İspanyol Senfonisi’ni Pamplonalı bir İspanyol virtüöz için yazdı. Kimdi?"
+      de: "Lalo schrieb die Symphonie espagnole für einen spanischen Virtuosen aus Pamplona. Für wen?"
+    options:
+      - { en: "Pablo de Sarasate", tr: "Pablo de Sarasate", de: "Pablo de Sarasate" }
+      - { en: "Eugène Ysaÿe", tr: "Eugène Ysaÿe", de: "Eugène Ysaÿe" }
+      - { en: "Joseph Joachim", tr: "Joseph Joachim", de: "Joseph Joachim" }
+      - { en: "Henri Vieuxtemps", tr: "Henri Vieuxtemps", de: "Henri Vieuxtemps" }
+    answer: 0
+    fact:
+      en: "Lalo himself was French, born in Lille, though his surname is of Spanish origin."
+      tr: "Lalo’nun kendisi Lille doğumlu bir Fransızdı; ama soyadı İspanyol kökenliydi."
+      de: "Lalo selbst war Franzose, geboren in Lille, doch sein Familienname ist spanischen Ursprungs."
+    links: [lalo-symphonie-espagnole]
+    source: "app: content/en/pieces/lalo-symphonie-espagnole.md"
+  - id: lalo-symphonie-espagnole-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "For decades violinists, Jascha Heifetz among them, left out one of the five movements. Which?"
+      tr: "Onlarca yıl boyunca aralarında Jascha Heifetz’in de olduğu kemancılar beş bölümden birini çalmadı. Hangisini?"
+      de: "Jahrzehntelang wurde einer der fünf Sätze oft weggelassen, auch von Jascha Heifetz. Welcher?"
+    options:
+      - { en: "The Intermezzo", tr: "Intermezzo’yu", de: "Das Intermezzo" }
+      - { en: "The slow Andante", tr: "Ağır Andante’yi", de: "Das langsame Andante" }
+      - { en: "The Rondo finale", tr: "Rondo finali", de: "Das Rondo-Finale" }
+      - { en: "The Scherzando", tr: "Scherzando’yu", de: "Das Scherzando" }
+    answer: 0
+    fact:
+      en: "It is one of the most Spanish movements: the violin digs a sultry melody out of its lowest string over a habanera rhythm."
+      tr: "Eserin en İspanyol bölümlerinden biridir: keman, habanera ritminin üzerinde baştan çıkarıcı bir ezgiyi en kalın telinden çıkarır."
+      de: "Es ist einer der spanischsten Sätze: Über einem Habanera-Rhythmus holt die Violine eine schwüle Melodie aus ihrer tiefsten Saite."
+    links: [lalo-symphonie-espagnole]
+    source: "app: content/en/pieces/lalo-symphonie-espagnole.md"
+  - id: lalo-symphonie-espagnole-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The Symphonie espagnole was first heard in Paris in February 1875. Which famous Spanish-flavoured opera opened there a month later?"
+      tr: "İspanyol Senfonisi ilk kez Şubat 1875’te Paris’te çalındı. Bir ay sonra orada hangi ünlü, İspanyol havalı opera sahnelendi?"
+      de: "Die Symphonie espagnole erklang erstmals im Februar 1875 in Paris. Welche berühmte Oper mit spanischem Kolorit kam dort einen Monat später heraus?"
+    options:
+      - { en: "Carmen", tr: "Carmen", de: "Carmen" }
+      - { en: "Don Carlos", tr: "Don Carlos", de: "Don Carlos" }
+      - { en: "Faust", tr: "Faust", de: "Faust" }
+      - { en: "The Barber of Seville", tr: "Sevil Berberi", de: "Der Barbier von Sevilla" }
+    answer: 0
+    fact:
+      en: "Lalo got there first in the French fashion for Spain; the Scherzando even uses the seguidilla rhythm that Carmen made famous."
+      tr: "Fransızların İspanya modasında Lalo önden gitti; Scherzando bölümü, Carmen’in ünlendirdiği seguidilla ritmini bile kullanır."
+      de: "In der französischen Spanienmode war Lalo zuerst da; das Scherzando nutzt sogar den Seguidilla-Rhythmus, den Carmen berühmt machte."
+    links: [lalo-symphonie-espagnole]
+    source: "app: content/en/pieces/lalo-symphonie-espagnole.md; content/research/lalo-symphonie-espagnole.md"
+  - id: lalo-symphonie-espagnole-q5
+    format: myth
+    difficulty: hard
+    prompt:
+      en: "Myth or fact? Tchaikovsky played through Lalo’s Symphonie espagnole shortly before he began his own Violin Concerto."
+      tr: "Efsane mi, gerçek mi? Çaykovski, kendi Keman Konçertosu’na başlamadan kısa süre önce Lalo’nun İspanyol Senfonisi’ni çaldı."
+      de: "Mythos oder Wahrheit? Tschaikowsky spielte Lalos Symphonie espagnole durch, kurz bevor er sein eigenes Violinkonzert begann."
+    answer: fact
+    verdict:
+      en: "Fact. In March 1878, in Switzerland, he played it with the violinist Iosif Kotek, and soon after began his concerto."
+      tr: "Gerçek. Mart 1878’de İsviçre’de kemancı İosif Kotek’le birlikte çaldı ve kısa süre sonra konçertosuna başladı."
+      de: "Wahrheit. Im März 1878 spielte er das Werk in der Schweiz mit dem Geiger Iossif Kotek und begann bald darauf sein Konzert."
+    fact:
+      en: "Tchaikovsky praised Lalo’s work for its “freshness, lightness” and “piquant rhythms”."
+      tr: "Çaykovski, Lalo’nun eserini “tazeliği, hafifliği” ve “keskin ritimleri” için övdü."
+      de: "Tschaikowsky lobte an Lalos Werk die Frische, die Leichtigkeit und die pikanten Rhythmen."
+    links: [lalo-symphonie-espagnole]
+    source: "app: content/en/pieces/lalo-symphonie-espagnole.md; content/research/lalo-symphonie-espagnole.md (BIS booklet; Wikipedia)"

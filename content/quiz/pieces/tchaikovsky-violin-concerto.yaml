@@ -1,0 +1,100 @@
+piece: tchaikovsky-violin-concerto
+questions:
+  - id: tchaikovsky-violin-concerto-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In 1878 Tchaikovsky wrote his Violin Concerto in about a month, by a lake. In which country?"
+      tr: "Çaykovski Keman Konçertosu’nu 1878’de, bir göl kıyısında, yaklaşık bir ayda yazdı. Hangi ülkede?"
+      de: "1878 schrieb Tschaikowsky sein Violinkonzert in etwa einem Monat an einem See. In welchem Land?"
+    options:
+      - { en: "Switzerland", tr: "İsviçre", de: "Schweiz" }
+      - { en: "Italy", tr: "İtalya", de: "Italien" }
+      - { en: "Austria", tr: "Avusturya", de: "Österreich" }
+      - { en: "Finland", tr: "Finlandiya", de: "Finnland" }
+    answer: 0
+    fact:
+      en: "His pupil Iosif Kotek joined him in Clarens; since Tchaikovsky was not a violinist, Kotek helped him shape the solo part."
+      tr: "Öğrencisi İosif Kotek, Clarens’ta ona katıldı; Çaykovski kemancı olmadığı için solo partiyi biçimlendirmesine yardım etti."
+      de: "Sein Schüler Iossif Kotek kam nach Clarens; da Tschaikowsky kein Geiger war, half Kotek ihm bei der Gestaltung der Solostimme."
+    links: [tchaikovsky-violin-concerto]
+    source: "app: content/en/pieces/tchaikovsky-violin-concerto.md (The big picture)"
+
+  - id: tchaikovsky-violin-concerto-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Tchaikovsky dedicated his Violin Concerto to a famous violinist who refused to play it. Who?"
+      tr: "Çaykovski Keman Konçertosu’nu, onu çalmayı reddeden ünlü bir kemancıya ithaf etti. Kime?"
+      de: "Tschaikowsky widmete sein Violinkonzert einem berühmten Geiger, der es nicht spielen wollte. Wem?"
+    options:
+      - { en: "Leopold Auer", tr: "Leopold Auer", de: "Leopold Auer" }
+      - { en: "Adolph Brodsky", tr: "Adolf Brodski", de: "Adolph Brodsky" }
+      - { en: "Iosif Kotek", tr: "İosif Kotek", de: "Iossif Kotek" }
+      - { en: "Joseph Joachim", tr: "Joseph Joachim", de: "Joseph Joachim" }
+    answer: 0
+    fact:
+      en: "Adolph Brodsky gave the premiere in Vienna in 1881, and the dedication went to him instead."
+      tr: "İlk seslendirilişi 1881’de Viyana’da Adolf Brodski yaptı ve ithaf ona geçti."
+      de: "Adolph Brodsky spielte 1881 in Wien die Uraufführung, und die Widmung ging an ihn."
+    links: [tchaikovsky-violin-concerto]
+    source: "app: content/en/pieces/tchaikovsky-violin-concerto.md (The big picture)"
+
+  - id: tchaikovsky-violin-concerto-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the Canzonetta of Tchaikovsky’s Violin Concerto, the solo violin sounds veiled and far away. Why?"
+      tr: "Çaykovski’nin Keman Konçertosu’ndaki Canzonetta’da solo keman örtülü ve uzaktan geliyormuş gibi duyulur. Neden?"
+      de: "In der Canzonetta von Tschaikowskys Violinkonzert klingt die Solovioline verschleiert und fern. Warum?"
+    options:
+      - { en: "It plays with a mute", tr: "Sürdinle çalar", de: "Sie spielt mit Dämpfer" }
+      - { en: "It plays offstage", tr: "Sahne arkasında çalar", de: "Sie spielt hinter der Bühne" }
+      - { en: "It plays only plucked notes", tr: "Yalnızca parmakla çeker", de: "Sie spielt nur gezupft" }
+      - { en: "It plays only harmonics", tr: "Yalnızca flajole çalar", de: "Sie spielt nur Flageoletttöne" }
+    answer: 0
+    fact:
+      en: "The Canzonetta runs straight into the finale, where the mute comes off and the difference is immediate."
+      tr: "Canzonetta ara vermeden finale bağlanır; orada sürdin çıkar ve fark hemen duyulur."
+      de: "Die Canzonetta geht ohne Pause ins Finale über; dort kommt der Dämpfer ab, und der Unterschied ist sofort zu hören."
+    links: [tchaikovsky-violin-concerto]
+    source: "app: content/en/pieces/tchaikovsky-violin-concerto.md (II. Canzonetta)"
+
+  - id: tchaikovsky-violin-concerto-q4
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? The Canzonetta is the slow movement Tchaikovsky first wrote for his Violin Concerto."
+      tr: "Efsane mi, gerçek mi? Canzonetta, Çaykovski’nin Keman Konçertosu için yazdığı ilk yavaş bölümdür."
+      de: "Mythos oder Wahrheit? Die Canzonetta ist der langsame Satz, den Tschaikowsky zuerst für sein Violinkonzert schrieb."
+    answer: myth
+    verdict:
+      en: "Myth. He threw out his first slow movement and wrote the Canzonetta in its place."
+      tr: "Efsane. İlk yazdığı yavaş bölümü attı ve yerine Canzonetta’yı yazdı."
+      de: "Mythos. Er verwarf seinen ersten langsamen Satz und schrieb die Canzonetta an dessen Stelle."
+    fact:
+      en: "The discarded movement survives as the Méditation, the first of the three pieces Souvenir d’un lieu cher."
+      tr: "Atılan bölüm, Sevgili Bir Yerin Anısı’nın üç parçasından ilki olan Méditation olarak yaşıyor."
+      de: "Der verworfene Satz lebt als Méditation fort, das erste der drei Stücke von Souvenir d’un lieu cher."
+    links: [tchaikovsky-violin-concerto, tchaikovsky-souvenir-dun-lieu-cher]
+    source: "app: content/en/pieces/tchaikovsky-violin-concerto.md (The big picture); content/research/tchaikovsky-violin-concerto.md (facts table)"
+
+  - id: tchaikovsky-violin-concerto-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Which Viennese critic called Tchaikovsky’s Violin Concerto long and pretentious, and mocked its Russian-sounding finale?"
+      tr: "Hangi Viyanalı eleştirmen Çaykovski’nin Keman Konçertosu’nu uzun ve iddialı buldu, Rus havalı finalini de alaya aldı?"
+      de: "Welcher Wiener Kritiker fand Tschaikowskys Violinkonzert lang und anspruchsvoll und spottete über das russisch klingende Finale?"
+    options:
+      - { en: "Eduard Hanslick", tr: "Eduard Hanslick", de: "Eduard Hanslick" }
+      - { en: "César Cui", tr: "César Cui", de: "César Cui" }
+      - { en: "Hans von Bülow", tr: "Hans von Bülow", de: "Hans von Bülow" }
+      - { en: "Hans Richter", tr: "Hans Richter", de: "Hans Richter" }
+    answer: 0
+    fact:
+      en: "Many violinists long followed Auer’s edition with small cuts in the finale; Hilary Hahn plays it complete in DailyClassical’s recording."
+      tr: "Birçok kemancı uzun süre Auer’in düzenlemesine uyup finalde küçük kesintiler yaptı; DailyClassical’daki kayıtta Hilary Hahn finali eksiksiz çalar."
+      de: "Lange folgte man Auers Ausgabe mit kleinen Strichen im Finale; Hilary Hahn spielt es in der Aufnahme in DailyClassical vollständig."
+    links: [tchaikovsky-violin-concerto]
+    source: "app: content/en/pieces/tchaikovsky-violin-concerto.md (The big picture; III, Cuts; In this recording)"

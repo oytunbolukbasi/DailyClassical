@@ -1,0 +1,81 @@
+# Generated from content/drafts/seruven/allegri.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: allegri
+moments:
+- id: allegri-a
+  letter: A
+  free: true
+  year: 1630
+  title:
+    en: The candles go out
+    tr: Mumlar sönüyor
+    de: Die Kerzen erlöschen
+  place:
+    en: Sistine Chapel · Holy Week, 1630s
+    tr: Sistina Şapeli · Paskalya Haftası, 1630’lar
+    de: Sixtinische Kapelle · Karwoche, 1630er-Jahre
+  hook_image: allegri-A
+  cards:
+  - kind: hook
+    text:
+      en: One by one the candles go out. In the dark the Pope kneels, and his singers begin a psalm written by one of their own.
+      tr: Mumlar birer birer sönüyor. Karanlıkta Papa diz çöküyor ve şarkıcıları, içlerinden birinin bestelediği bir mezmura başlıyor.
+      de: Eine Kerze nach der anderen erlischt. Im Dunkeln kniet der Papst nieder, und seine Sänger beginnen einen Psalm, den einer der Ihren vertont hat.
+    status: P
+  - kind: text
+    text:
+      en: Gregorio Allegri grew up as a choirboy in Rome and served for years at the cathedral of Fermo, writing church music. It came to the notice of Pope Urban VIII, and on 6 December 1629 Allegri joined the papal choir as an alto.
+      tr: Gregorio Allegri, Roma’da bir koro çocuğu olarak yetişti ve yıllarca Fermo katedralinde görev yaparak çok sayıda kilise müziği yazdı. Bu eserler Papa VIII. Urbanus’un dikkatini çekti ve Allegri 6 Aralık 1629’da papalık korosuna kontralto olarak katıldı.
+      de: Gregorio Allegri wuchs als Chorknabe in Rom auf und diente jahrelang an der Kathedrale von Fermo, wo er viel Kirchenmusik schrieb. Sie fiel Papst Urban VIII. auf, und am 6. Dezember 1629 trat Allegri als Altus in den päpstlichen Chor ein.
+    status: D
+  - kind: text
+    text:
+      en: His *Miserere*, a setting of Psalm 51, was written in the 1630s for Tenebrae, the night offices of Holy Week. During the psalms before it, a candle is put out after each one, until the chapel is almost dark. Then the *Miserere* begins.
+      tr: 51. Mezmur’un bestesi olan *Miserere*’sini 1630’larda, Paskalya Haftası’nın gece ayinleri Tenebrae için yazdı. Ondan önceki mezmurlar boyunca her mezmurun sonunda bir mum söndürülür, sonunda şapel neredeyse karanlığa gömülür. Ardından *Miserere* başlar.
+      de: Sein *Miserere*, eine Vertonung von Psalm 51, entstand in den 1630er-Jahren für die Tenebrae, die nächtlichen Stundengebete der Karwoche. Während der vorausgehenden Psalmen wird nach jedem Psalm eine Kerze gelöscht, bis die Kapelle fast dunkel ist. Dann beginnt das *Miserere*.
+    status: D
+  - kind: text
+    text:
+      en: 'On the page Allegri’s music is simple: plain chords, verse after verse, alternating with chant. Over generations the papal singers added ornaments of their own, handed on within the choir, and visitors came from far away to hear it.'
+      tr: 'Allegri’nin müziği kâğıt üzerinde sadedir: Kıta kıta yalın akorlar, aralarında düz bir ilahi ezgisi. Kuşaklar boyunca papalık şarkıcıları ona kendi süslemelerini ekledi, bunları koro içinde birbirlerine aktardılar; uzak yerlerden gelenler onu dinlemek için yola çıktı.'
+      de: 'Auf dem Papier ist Allegris Musik schlicht: Vers für Vers einfache Akkorde, im Wechsel mit Choral. Über Generationen fügten die päpstlichen Sänger eigene Verzierungen hinzu, die im Chor weitergegeben wurden, und von weither kamen Menschen, um sie zu hören.'
+    status: D
+  - kind: text
+    text:
+      en: Allegri sang in the choir until his death in February 1652. A history of the papal singers printed in 1711 remembered his good nature, and said that he visited prisoners every day and gave them generous alms.
+      tr: Allegri, Şubat 1652’deki ölümüne kadar koroda şarkı söyledi. Papalık şarkıcılarının 1711’de basılan bir tarihçesi onun iyi huyunu andı; her gün mahkûmları ziyaret ettiğini ve onlara cömertçe sadaka verdiğini yazdı.
+      de: Allegri sang bis zu seinem Tod im Februar 1652 im Chor. Eine 1711 gedruckte Geschichte der päpstlichen Sänger rühmte seine Gutmütigkeit und berichtete, er habe täglich Gefangene besucht und ihnen reichlich Almosen gegeben.
+    status: D
+  - kind: text
+    text:
+      en: Almost two centuries later, in Holy Week 1831, Felix Mendelssohn, aged twenty-two, climbed a ladder that happened to stand against the chapel wall. From up there he saw the kneeling Pope, the cardinals, the crowd and the singers in the gloom.
+      tr: Neredeyse iki yüzyıl sonra, 1831’in Paskalya Haftası’nda, yirmi iki yaşındaki Felix Mendelssohn şapelin duvarına dayalı duran bir merdivene tırmandı. Oradan diz çökmüş Papa’yı, kardinalleri, kalabalığı ve loşluktaki şarkıcıları gördü.
+      de: Fast zwei Jahrhunderte später, in der Karwoche 1831, stieg der zweiundzwanzigjährige Felix Mendelssohn auf eine Leiter, die zufällig an der Wand der Kapelle lehnte. Von dort oben sah er den knienden Papst, die Kardinäle, die Menge und die Sänger im Halbdunkel.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Theodor_Hildebrandt_-_Felix_Mendelssohn_Bartholdy.tif
+      credit: Theodor Hildebrandt, Felix Mendelssohn Bartholdy, oil, c. 1834, Staatsbibliothek zu Berlin (MA BA 136)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: quote
+    text:
+      en: "“I could not discover anything unearthly or mysterious in the music; indeed, I am perfectly contented that its beauty should be earthly and comprehensible.”"
+      tr: "“Bu müzikte o anlaşılmaz, dünya dışı şeyi bulamadım; anlaşılır ve dünyevi bir güzellikte olması bana fazlasıyla yetiyor.”"
+      de: "„Das Unbegreifliche, Überirdische habe ich nicht finden können; es ist mir auch ganz genug, wenn es begreiflich und irdisch schön ist.“"
+    original: "„Das Unbegreifliche, Überirdische habe ich nicht finden können; es ist mir auch ganz genug, wenn es begreiflich und irdisch schön ist.“"
+    attribution:
+      en: Felix Mendelssohn, letter from Rome, 4 April 1831 (tr. Lady Wallace, 1862)
+      tr: Felix Mendelssohn, Roma’dan mektup, 4 Nisan 1831
+      de: Felix Mendelssohn, Brief aus Rom, 4. April 1831
+    status: D
+  - kind: listen
+    piece: allegri-miserere
+    text:
+      en: 'The version sung today is a 19th-century edition, not the papal singers’ own ornaments. The plan is Allegri’s: plain choir, chant and a solo quartet in turn, verse after verse.'
+      tr: 'Bugün söylenen versiyon, papalık şarkıcılarının kendi süslemeleri değil, 19. yüzyılda hazırlanmış bir edisyon. Plan ise Allegri’nin: Kıta kıta, sırayla koro, düz ilahi ezgisi ve solo dörtlü.'
+      de: 'Gesungen wird heute eine Ausgabe des 19. Jahrhunderts, nicht die Verzierungen der päpstlichen Sänger selbst. Der Plan aber ist Allegris: Vers für Vers wechseln Chor, Choral und Soloquartett.'
+    status: D
+  - kind: sources
+    items:
+    - Andrea Adami, *Osservazioni per ben regolare il coro dei cantori della Cappella Pontificia* (1711)
+    - Felix Mendelssohn, *Reisebriefe aus den Jahren 1830 bis 1832* (1861)
+    - Ben Byram-Wigfield, notes on the Allegri *Miserere* (Ancient Groove Music)

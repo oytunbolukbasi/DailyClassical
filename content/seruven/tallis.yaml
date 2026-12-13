@@ -1,0 +1,160 @@
+# Generated from content/drafts/seruven/tallis.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: tallis
+moments:
+- id: tallis-b
+  letter: B
+  free: false
+  year: 1540
+  title:
+    en: The last day at Waltham
+    tr: Waltham’da son gün
+    de: Der letzte Tag in Waltham
+  place:
+    en: Waltham Abbey, Essex · 23 March 1540
+    tr: Waltham Manastırı, Essex · 23 Mart 1540
+    de: Waltham Abbey, Essex · 23. März 1540
+  hook_image: tallis-B
+  cards:
+  - kind: hook
+    text:
+      en: The abbot surrenders his abbey to Henry VIII. One of its musicians, about thirty-five, leaves with forty shillings and a book.
+      tr: Başrahip manastırını VIII. Henry’ye teslim ediyor. Otuz beş yaşlarındaki müzisyenlerinden biri, kırk şilin ve bir kitapla ayrılıyor.
+      de: Der Abt übergibt seine Abtei Heinrich VIII. Einer ihrer Musiker, etwa fünfunddreißig, geht mit vierzig Schilling und einem Buch.
+    status: P
+  - kind: text
+    text:
+      en: Thomas Tallis is first recorded in 1531, as organist of the priory at Dover, which was shut down in 1535. After two years at a London parish church, he moved late in 1538 to Waltham, a great abbey of Augustinian canons in Essex.
+      tr: Thomas Tallis’in adı ilk kez 1531’de, Dover’daki manastırın orgcusu olarak geçer; o manastır 1535’te kapatıldı. Londra’daki bir kilisede geçen iki yılın ardından, 1538’in sonunda Essex’teki büyük Augustinus tarikatı manastırı Waltham’a geçti.
+      de: Thomas Tallis ist zuerst 1531 bezeugt, als Organist des Priorats in Dover, das 1535 aufgelöst wurde. Nach zwei Jahren an einer Londoner Pfarrkirche wechselte er Ende 1538 nach Waltham, einer großen Abtei der Augustiner-Chorherren in Essex.
+    status: D
+  - kind: text
+    text:
+      en: Since 1536 the king had been closing England’s monasteries and taking their lands. Waltham, rich and close to London, was among the very last to go. On 23 March 1540 its abbot, Robert Fuller, signed the surrender.
+      tr: VIII. Henry 1536’dan beri İngiltere’deki manastırları kapatıyor, topraklarına el koyuyordu. Zengin ve Londra’ya yakın Waltham, en son kapananlardan biri oldu. 23 Mart 1540’ta başrahip Robert Fuller teslim belgesini imzaladı.
+      de: Seit 1536 ließ der König die Klöster Englands auflösen und zog ihren Besitz ein. Das reiche Waltham nahe London gehörte zu den allerletzten. Am 23. März 1540 unterzeichnete Abt Robert Fuller die Übergabe.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:John_Greig_-_Interior_of_Waltham_Abbey_Church,_Outer_Suburb_-_East_-_B1977.14.16607_-_Yale_Center_for_British_Art.jpg
+      credit: John Greig, Interior of Waltham Abbey Church, engraving, 1804, Yale Center for British Art, B1977.14.16607
+      license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  - kind: text
+    text:
+      en: The abbot was provided for with £200 a year, the prior with £20. Tallis, a lay musician, got no pension at all, only a single payment of forty shillings. He had to find work elsewhere.
+      tr: Başrahibe yılda 200 sterlin, başrahip yardımcısına 20 sterlin bağlandı. Ruhban olmayan bir müzisyen olan Tallis ise hiç emekli maaşı alamadı; yalnızca bir defalık kırk şilin. Başka yerde iş bulması gerekiyordu.
+      de: Der Abt wurde mit 200 Pfund im Jahr versorgt, der Prior mit 20. Tallis, ein Musiker ohne geistlichen Stand, bekam keine Pension, nur eine einmalige Zahlung von vierzig Schilling. Er musste sich eine neue Stelle suchen.
+    status: P
+  - kind: text
+    text:
+      en: He did not leave empty-handed. He took with him a volume of writings on music, copied out in the previous century by John Wylde, once precentor of the abbey. Among them was a treatise by the English composer Leonel Power.
+      tr: Eli boş ayrılmadı. Yanına, bir önceki yüzyılda manastırın eski baş kantoru John Wylde’ın kopyaladığı, müzik üzerine yazılardan oluşan bir cilt aldı. Aralarında İngiliz besteci Leonel Power’ın bir incelemesi de vardı.
+      de: Mit leeren Händen ging er nicht. Er nahm einen Band mit Schriften über Musik mit, die John Wylde, einst Präzentor der Abtei, im Jahrhundert zuvor abgeschrieben hatte. Darunter war eine Abhandlung des englischen Komponisten Leonel Power.
+    status: D
+  - kind: text
+    text:
+      en: On the last page of the book is his name, “Thomas Tallys”, thought to be his own signature, one of very few that survive. The volume is now in the British Library in London, where it is still called the Waltham Abbey manuscript.
+      tr: 'Kitabın son sayfasında adı yazılı: “Thomas Tallys”. Bunun onun kendi imzası olduğu düşünülüyor; günümüze ulaşan pek az imzasından biri. Cilt bugün Londra’daki British Library’de ve hâlâ Waltham Manastırı el yazması diye anılıyor.'
+      de: Auf der letzten Seite des Bandes steht sein Name, „Thomas Tallys“, vermutlich seine eigene Unterschrift, eine der ganz wenigen, die erhalten sind. Der Band liegt heute in der British Library in London und heißt dort noch immer die Waltham-Abbey-Handschrift.
+    status: P
+  - kind: text
+    text:
+      en: By the summer of 1540 he was singing at Canterbury Cathedral, his name at the head of the list of men in its newly enlarged choir. About three years later he joined the Chapel Royal, and served the Crown for the rest of his life.
+      tr: 1540 yazında Canterbury Katedrali’nde şarkı söylüyordu; adı, yeni genişletilen korodaki yetişkin şarkıcılar listesinin başındaydı. Yaklaşık üç yıl sonra Kraliyet Şapeli’ne girdi ve ömrünün sonuna kadar Taç’a hizmet etti.
+      de: Im Sommer 1540 sang er an der Kathedrale von Canterbury; sein Name stand an der Spitze der Sänger im eben vergrößerten Chor. Etwa drei Jahre später trat er in die Chapel Royal ein und diente der Krone bis an sein Lebensende.
+    status: D
+  - kind: listen
+    piece: vaughan-williams-tallis-fantasia
+    text:
+      en: Waltham never became an abbey again. Under Elizabeth he wrote nine tunes for Archbishop Parker’s English psalter of 1567; in 1910 Vaughan Williams built a fantasia on one of them.
+      tr: Waltham bir daha manastır olmadı. Elizabeth döneminde Tallis, Başpiskopos Parker’ın 1567 tarihli İngilizce mezmur kitabı için dokuz ezgi yazdı; 1910’da Vaughan Williams bunlardan birinin üzerine bir fantezi kurdu.
+      de: Waltham wurde nie wieder eine Abtei. Unter Elisabeth schrieb Tallis neun Weisen für Erzbischof Parkers englischen Psalter von 1567; 1910 baute Vaughan Williams über eine davon eine Fantasie.
+    status: D
+  - kind: sources
+    items:
+    - John Harley, *Thomas Tallis* (2015)
+    - Paul Doe and David Allinson, “Thomas Tallis”, *Grove Music Online*
+    - surrender of Waltham Abbey, *Letters and Papers of Henry VIII*, vol. 15 (1540)
+    - British Library, Lansdowne MS 763
+- id: tallis-a
+  letter: A
+  free: true
+  year: 1575
+  title:
+    en: The Queen’s privilege
+    tr: Kraliçenin ayrıcalığı
+    de: Das Privileg der Königin
+  place:
+    en: London · 1575
+    tr: Londra · 1575
+    de: London · 1575
+  hook_image: tallis-A
+  cards:
+  - kind: hook
+    text:
+      en: The Queen gives two of her chapel musicians the sole right to print music in England. One of them is about seventy.
+      tr: Kraliçe, şapel müzisyenlerinden ikisine İngiltere’de müzik basma tekelini veriyor. Biri yetmiş yaşlarında.
+      de: Die Königin gewährt zwei Musikern ihrer Kapelle das alleinige Recht, in England Noten zu drucken. Einer von ihnen ist um die siebzig.
+    status: P
+  - kind: text
+    text:
+      en: Thomas Tallis had sung and played in the royal chapel for some thirty years. He served Henry VIII, Edward VI, Mary I and Elizabeth I, writing Latin music for one reign and English music for the next.
+      tr: Thomas Tallis otuz yıla yakın süredir kraliyet şapelinde şarkı söylüyor ve org çalıyordu. VIII. Henry’ye, VI. Edward’a, I. Mary’ye ve I. Elizabeth’e hizmet etti; bir dönem için Latince, bir sonraki dönem için İngilizce müzik yazdı.
+      de: Thomas Tallis sang und spielte seit rund dreißig Jahren in der königlichen Kapelle. Er diente Heinrich VIII., Eduard VI., Maria I. und Elisabeth I. und schrieb unter der einen Regierung lateinische, unter der nächsten englische Kirchenmusik.
+    status: D
+  - kind: text
+    text:
+      en: In 1575 Elizabeth granted Tallis and his former pupil William Byrd a monopoly, for twenty-one years, on printing music in parts and on selling ruled music paper. It was a sign of royal favour, and they hoped it would pay.
+      tr: 1575’te Elizabeth, Tallis’e ve eski öğrencisi William Byrd’e, çok sesli müzik basma ve nota kâğıdı satma konusunda yirmi bir yıllık bir tekel verdi. Bu, kraliyetin gözdesi olduklarının bir işaretiydi; ikisi de bundan para kazanmayı umuyordu.
+      de: 1575 gewährte Elisabeth Tallis und seinem früheren Schüler William Byrd für einundzwanzig Jahre das Monopol, mehrstimmige Musik zu drucken und Notenpapier zu verkaufen. Es war ein Zeichen königlicher Gunst, und beide hofften, daran zu verdienen.
+    status: D
+  - kind: text
+    text:
+      en: 'That year they published a book of Latin motets for the Queen, *Cantiones sacrae*: seventeen by each of them, thirty-four in all, one for each year of her reign. Its preface presented them as composers to rank with Europe’s best.'
+      tr: 'Aynı yıl Kraliçe’ye ithaf ettikleri bir Latince motet kitabı yayımladılar: *Cantiones sacrae*. Her birinden on yedi, toplam otuz dört motet; Kraliçe’nin tahttaki her yılı için bir tane. Kitabın önsözü onları Avrupa’nın en iyileriyle aynı sıraya koyuyordu.'
+      de: 'Im selben Jahr gaben sie ein Buch lateinischer Motetten heraus, der Königin gewidmet: die *Cantiones sacrae*, je siebzehn von jedem, vierunddreißig insgesamt, eine für jedes Regierungsjahr. Das Vorwort stellte sie in eine Reihe mit den besten Komponisten Europas.'
+    status: P
+  - kind: text
+    text:
+      en: 'It did not sell. Latin church music had few buyers in Protestant England, and the two men had no press of their own. In 1577 they petitioned the Queen: the licence had “fallen oute to oure greate losse”.'
+      tr: 'Kitap satmadı. Protestan İngiltere’de Latince kilise müziğinin pek alıcısı yoktu, üstelik iki adamın kendi matbaası da yoktu. 1577’de Kraliçe’ye bir dilekçe yazdılar: Bu ayrıcalık onlara “büyük bir zarara” yol açmıştı.'
+      de: 'Das Buch verkaufte sich nicht. Lateinische Kirchenmusik fand im protestantischen England wenige Käufer, und die beiden besaßen keine eigene Druckerpresse. 1577 wandten sie sich mit einer Bittschrift an die Königin: Das Privileg habe ihnen großen Verlust gebracht.'
+    status: D
+  - kind: text
+    text:
+      en: Tallis, the petition said, was now “verie aged”. A letter in their support noted that he had served the Queen and her ancestors for almost forty years. Elizabeth granted them leases of Crown lands for twenty-one years.
+      tr: Dilekçeye göre Tallis artık “çok yaşlı”ydı. Onları destekleyen bir mektup, Kraliçe’ye ve atalarına neredeyse kırk yıldır hizmet ettiğini hatırlatıyordu. Elizabeth onlara yirmi bir yıllığına Taç’a ait toprakların kiracılığını verdi.
+      de: Tallis, so hieß es in der Bittschrift, sei nun „sehr betagt“. Ein Schreiben zu ihren Gunsten hob hervor, dass er der Königin und ihren Vorfahren fast vierzig Jahre gedient habe. Elisabeth überließ ihnen für einundzwanzig Jahre Kronland in Pacht.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Darnley_stage_3.jpg
+      credit: Darnley Portrait of Elizabeth I, c. 1575, National Portrait Gallery, London, NPG 2082
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'Tallis died at his house in Greenwich in November 1585 and was buried in the parish church of St Alfege. Byrd mourned him in a song for voice and viols whose last line is repeated: “Tallis is dead, and Music dies.”'
+      tr: 'Tallis, Kasım 1585’te Greenwich’teki evinde öldü ve St Alfege kilisesine gömüldü. Byrd onun için ses ve viyoller için bir ağıt yazdı; şarkının tekrar tekrar söylenen son dizesi şöyle: “Tallis öldü ve müzik ölüyor.”'
+      de: 'Tallis starb im November 1585 in seinem Haus in Greenwich und wurde in der Pfarrkirche St Alfege beigesetzt. Byrd betrauerte ihn in einem Lied für Singstimme und Gamben, dessen letzte Zeile wiederholt wird: „Tallis ist tot, und die Musik stirbt.“'
+    status: D
+  - kind: quote
+    text:
+      en: "“He serv’d long tyme in chappel with grete prayse / Fower sovereygnes reygnes (a thing not often seen)”"
+      tr: "“Uzun yıllar şapelde büyük övgüyle hizmet etti / Dört hükümdarın saltanatında (pek görülmemiş bir şey)”"
+      de: "„Lange diente er in der Kapelle, hoch gelobt, / unter vier Herrschern (das sieht man nicht oft)“"
+    original: "“He serv’d long tyme in chappel with grete prayse / Fower sovereygnes reygnes (a thing not often seen)”"
+    attribution:
+      en: epitaph of Thomas Tallis, St Alfege, Greenwich, as recorded in 1720
+      tr: Thomas Tallis’in mezar yazıtı, St Alfege, Greenwich; 1720’de kaydedildiği biçimiyle
+      de: Grabinschrift für Thomas Tallis, St Alfege, Greenwich, nach der Aufzeichnung von 1720
+    status: D
+  - kind: listen
+    piece: tallis-spem-in-alium
+    text:
+      en: 'His most famous work is not in the 1575 book, and nobody knows when it was first sung: *Spem in alium*, for forty voices in eight choirs of five.'
+      tr: 'En ünlü eseri 1575’teki kitapta yok ve ilk kez ne zaman söylendiğini kimse bilmiyor: Beşer kişilik sekiz koro, toplam kırk ses için *Spem in alium*.'
+      de: 'Sein berühmtestes Werk steht nicht in dem Buch von 1575, und niemand weiß, wann es zum ersten Mal erklang: *Spem in alium*, für vierzig Stimmen in acht Chören zu je fünf.'
+    status: D
+  - kind: sources
+    items:
+    - John Harley, *Thomas Tallis* (2015) and *The World of William Byrd* (2016)
+    - Paul Doe and David Allinson, “Thomas Tallis”, *Grove Music Online*
+    - John Strype, edition of Stow’s *Survey of London* (1720)

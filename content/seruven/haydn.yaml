@@ -1,0 +1,483 @@
+# Generated from content/drafts/seruven/haydn.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: haydn
+moments:
+- id: haydn-a
+  letter: A
+  free: true
+  year: 1749
+  title:
+    en: Thrown out of the choir
+    tr: Korodan atılan çocuk
+    de: Aus dem Chor geworfen
+  place:
+    en: St Stephen’s Cathedral, Vienna · November 1749
+    tr: Aziz Stefan Katedrali, Viyana · Kasım 1749
+    de: Stephansdom, Wien · November 1749
+  hook_image: haydn-A
+  cards:
+  - kind: hook
+    text:
+      en: Joseph Haydn, 17, is thrown out of the cathedral choir school, with no money and nowhere to sleep.
+      tr: 17 yaşındaki Joseph Haydn katedralin koro okulundan atılıyor; ne parası var ne kalacak yeri.
+      de: Joseph Haydn, 17 Jahre alt, wird aus dem Kapellhaus des Doms gewiesen, ohne Geld und ohne Bleibe.
+    status: P
+  - kind: text
+    text:
+      en: He had come to Vienna at about eight, a wheelwright’s son from Rohrau, picked for his voice by the cathedral’s music director, Georg Reutter. In the choir school food was short. He later told a biographer that his stomach kept a perpetual fast.
+      tr: 'Viyana’ya sekiz yaşlarında gelmişti: Rohrau’lu bir araba tekerleği ustasının oğluydu, katedralin müzik direktörü Georg Reutter onu sesi için seçmişti. Koro okulunda yemek kıttı. Yıllar sonra bir biyografi yazarına, midesinin sürekli oruç tuttuğunu anlattı.'
+      de: Mit etwa acht Jahren war er nach Wien gekommen, Sohn eines Wagnermeisters aus Rohrau, von Domkapellmeister Georg Reutter seiner Stimme wegen ausgewählt. Im Kapellhaus war das Essen knapp. Einem Biographen erzählte er später, sein Magen habe ständig gefastet.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Portret_van_Johann_Georg_Reutter,_RP-P-1914-887.jpg
+      credit: Johann Putz, print portrait of Johann Georg Reutter, Rijksmuseum, Amsterdam (RP-P-1914-887)
+      license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  - kind: text
+    text:
+      en: 'By 1749 his voice was breaking. The Empress Maria Theresa, the story goes, remarked that young Haydn no longer sang: he crowed. His solos passed to his younger brother, Michael, also a choirboy at St Stephen’s.'
+      tr: 1749’a gelindiğinde sesi değişiyordu. Anlatılana göre İmparatoriçe Maria Theresia, genç Haydn’ın artık şarkı söylemediğini, horoz gibi öttüğünü söyledi. Solo partileri, o da Aziz Stefan’da korist olan küçük kardeşi Michael’a geçti.
+      de: 1749 kam er in den Stimmbruch. Kaiserin Maria Theresia soll bemerkt haben, der junge Haydn singe nicht mehr, er krähe. Seine Soli übernahm sein jüngerer Bruder Michael, ebenfalls Chorknabe am Stephansdom.
+    status: P
+  - kind: text
+    text:
+      en: Then, in a prank, he cut off another choirboy’s pigtail. Reutter had him caned and sent him away. His first night out, the old accounts say, he spent on a bench in the open air.
+      tr: Derken bir şaka uğruna başka bir koro çocuğunun saç örgüsünü kesti. Reutter onu sopayla cezalandırttı ve kapı dışarı etti. Eski anlatılara göre dışarıdaki ilk gecesini açık havada bir bankta geçirdi.
+      de: Dann schnitt er aus Übermut einem anderen Chorknaben den Zopf ab. Reutter ließ ihn züchtigen und entließ ihn. Die erste Nacht draußen verbrachte er, so die alten Berichte, auf einer Bank unter freiem Himmel.
+    status: P
+  - kind: text
+    text:
+      en: A friend, the singer Johann Michael Spangler, took him into his own tiny attic room, already shared with a wife and a baby. For years Haydn lived on teaching and playing, and taught himself composition from books.
+      tr: Şarkıcı arkadaşı Johann Michael Spangler onu, karısı ve bebeğiyle paylaştığı küçük çatı odasına aldı. Haydn yıllarca ders vererek ve çalgı çalarak geçindi, besteciliği kitaplardan kendi kendine öğrendi.
+      de: Ein Freund, der Sänger Johann Michael Spangler, nahm ihn in seine winzige Dachkammer auf, die er schon mit Frau und Kind teilte. Jahrelang lebte Haydn vom Unterrichten und Musizieren und brachte sich das Komponieren aus Büchern selbst bei.
+    status: P
+  - kind: listen
+    piece: haydn-symphony-104
+    text:
+      en: Forty-six years later, the boy turned out without a penny earned 4,000 gulden in a single London evening, with his last symphony on the programme.
+      tr: Kırk altı yıl sonra, beş parasız kapı dışarı edilen çocuk Londra’da tek bir akşamda 4.000 gulden kazandı; programda son senfonisi vardı.
+      de: Sechsundvierzig Jahre später verdiente der Junge, der ohne einen Kreuzer auf der Straße gestanden hatte, an einem einzigen Londoner Abend 4.000 Gulden, mit seiner letzten Sinfonie auf dem Programm.
+    status: D
+  - kind: sources
+    items:
+    - G. A. Griesinger, *Biographische Notizen über Joseph Haydn* (1810)
+    - A. C. Dies, *Biographische Nachrichten von Joseph Haydn* (1810)
+    - L. Nohl, *Life of Haydn*, trans. G. P. Upton (1883)
+    - 'K. Geiringer, *Haydn: A Creative Life in Music* (1982)'
+- id: haydn-b
+  letter: B
+  free: false
+  year: 1761
+  title:
+    en: In the prince’s service
+    tr: Prensin hizmetinde
+    de: Im Dienst des Fürsten
+  place:
+    en: Vienna · 1 May 1761
+    tr: Viyana · 1 Mayıs 1761
+    de: Wien · 1. Mai 1761
+  hook_image: haydn-B
+  cards:
+  - kind: hook
+    text:
+      en: Haydn, 29, enters the service of Prince Paul Anton Esterházy. He will serve the family for almost thirty years.
+      tr: 29 yaşındaki Haydn, Prens Paul Anton Esterházy’nin hizmetine giriyor. Bu aileye yaklaşık otuz yıl hizmet edecek.
+      de: Haydn, 29 Jahre alt, tritt in den Dienst des Fürsten Paul Anton Esterházy. Er wird der Familie fast dreißig Jahre dienen.
+    status: D
+  - kind: text
+    text:
+      en: He was to be Vice-Kapellmeister, at 400 florins a year, paid quarterly. The old Kapellmeister, Gregor Werner, kept the church music; everything else, the orchestra above all, was Haydn’s. In 1766, when Werner died, he took the full title.
+      tr: Yıllık 400 florin maaşla, üç ayda bir ödenmek üzere Kapellmeister yardımcısı olacaktı. Yaşlı Kapellmeister Gregor Werner kilise müziğini elinde tuttu; geri kalan her şey, özellikle de orkestra, Haydn’ındı. 1766’da Werner ölünce unvanın tamamını aldı.
+      de: Er sollte Vizekapellmeister werden, mit 400 Gulden im Jahr, vierteljährlich ausbezahlt. Der alte Kapellmeister Gregor Werner behielt die Kirchenmusik; alles andere, vor allem das Orchester, unterstand Haydn. Als Werner 1766 starb, erhielt er den vollen Titel.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Haydnportrait.jpg
+      credit: Ludwig Guttenbrunn, Joseph Haydn, c. 1770
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: The contract read like a servant’s. He was to appear in uniform, “in white stockings, white linen, powdered”, with a pigtail or a wig, and to wait in the antechamber every morning and afternoon to ask whether the prince wanted music.
+      tr: Sözleşme bir hizmetkârınkini andırıyordu. Üniformayla, beyaz çorap ve beyaz gömlekle, saçları pudralı, saç örgüsü ya da perukla görünecek; her gün öğleden önce ve sonra bekleme odasına gelip prensin müzik isteyip istemediğini soracaktı.
+      de: Der Vertrag las sich wie der eines Dieners. Er hatte in Uniform zu erscheinen, in weißen Strümpfen, weißer Wäsche, gepudert, mit Zopf oder Perücke, und täglich vor und nach Mittag im Vorzimmer zu fragen, ob der Fürst Musik wünsche.
+    status: D
+  - kind: text
+    text:
+      en: What he wrote belonged to the prince. He was not to give his music to anyone or let it be copied, nor compose for others without permission. Only a new contract in 1779 let him sell his works to publishers all over Europe.
+      tr: Yazdığı her şey prense aitti. Müziğini kimseye veremez, kopyalatamaz, izin almadan başkası için beste yapamazdı. Ancak 1779’daki yeni sözleşme ona eserlerini bütün Avrupa’daki yayıncılara satma hakkı verdi.
+      de: Was er schrieb, gehörte dem Fürsten. Er durfte seine Musik niemandem geben oder abschreiben lassen und ohne Erlaubnis für niemanden sonst komponieren. Erst ein neuer Vertrag von 1779 erlaubte ihm, seine Werke an Verleger in ganz Europa zu verkaufen.
+    status: D
+  - kind: text
+    text:
+      en: Paul Anton died in 1762. His brother Nikolaus, a lover of splendour, built a vast new palace, Eszterháza, in the Hungarian countryside, with an opera house and a marionette theatre. For much of the year Haydn and his musicians lived there, far from Vienna.
+      tr: 'Paul Anton 1762’de öldü. Gösterişi seven kardeşi Nikolaus, Macar kırsalında opera binası ve kukla tiyatrosu olan büyük yeni bir saray yaptırdı: Eszterháza. Haydn ve müzisyenleri yılın büyük bölümünü orada, Viyana’dan uzakta geçirdi.'
+      de: Paul Anton starb 1762. Sein Bruder Nikolaus, ein prachtliebender Fürst, ließ in der ungarischen Ebene ein riesiges neues Schloss errichten, Eszterháza, mit Opernhaus und Marionettentheater. Einen großen Teil des Jahres lebten Haydn und seine Musiker dort, fern von Wien.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Esterh%C3%A1za_Plan.jpg
+      credit: General plan of Eszterháza palace and park, from Beschreibung des hochfürstlichen Schlosses Esterhaß (Pressburg 1784), p. 65
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: quote
+    text:
+      en: "“I was cut off from the world … and so I had to become original.”"
+      tr: "“Dünyadan kopmuştum … ve böylece özgün olmak zorunda kaldım.”"
+      de: "„ich war von der Welt abgesondert, … und so mußte ich original werden.“"
+    original: "„ich war von der Welt abgesondert, Niemand in meiner Nähe konnte mich an mir selbst irre machen und quälen, und so mußte ich original werden.“"
+    attribution:
+      en: Haydn, as reported by Georg August Griesinger (1810)
+      tr: Haydn; Georg August Griesinger’in aktarımıyla (1810)
+      de: Haydn, nach Georg August Griesinger (1810)
+    status: D
+  - kind: listen
+    piece: haydn-cello-concerto-1
+    text:
+      en: He wrote this concerto in the early 1760s for the cellist of his new orchestra, his friend Joseph Weigl.
+      tr: Bu konçertoyu 1760’ların başında, yeni orkestrasının çellisti olan arkadaşı Joseph Weigl için yazdı.
+      de: Dieses Konzert schrieb er Anfang der 1760er Jahre für den Cellisten seines neuen Orchesters, seinen Freund Joseph Weigl.
+    status: D
+  - kind: sources
+    items:
+    - Esterházy agreement with Haydn, Vienna, 1 May 1761, trans. in J. C. Hadden, *Haydn* (1902)
+    - G. A. Griesinger, *Biographische Notizen über Joseph Haydn* (1810)
+    - "*Beschreibung des hochfürstlichen Schlosses Esterhaß* (1784)"
+- id: haydn-c
+  letter: C
+  free: false
+  year: 1772
+  title:
+    en: The *Farewell* Symphony
+    tr: "*Veda* Senfonisi"
+    de: Die *Abschiedssinfonie*
+  place:
+    en: Eszterháza, Hungary · autumn 1772
+    tr: Eszterháza, Macaristan · 1772 sonbaharı
+    de: Eszterháza, Ungarn · Herbst 1772
+  hook_image: haydn-C
+  cards:
+  - kind: hook
+    text:
+      en: In the middle of a symphony, the musicians blow out their candles one by one and walk off.
+      tr: Bir senfoninin ortasında müzisyenler mumlarını birer birer söndürüp sahneyi terk ediyor.
+      de: Mitten in einer Sinfonie löschen die Musiker einer nach dem anderen ihre Kerzen und gehen hinaus.
+    status: P
+  - kind: text
+    text:
+      en: Prince Nikolaus Esterházy loved his new palace at Eszterháza, and that year he stayed on longer than usual. Most of the musicians had left their wives at home in Eisenstadt, about a day’s journey away. The season seemed to have no end.
+      tr: Prens Nikolaus Esterházy, Eszterháza’daki yeni sarayını çok seviyordu ve o yıl orada her zamankinden uzun kaldı. Müzisyenlerin çoğu karılarını, bir günlük yol uzaklıktaki Eisenstadt’ta bırakmıştı. Sezonun sonu gelmeyecek gibiydi.
+      de: Fürst Nikolaus Esterházy liebte sein neues Schloss Eszterháza, und in jenem Jahr blieb er länger als sonst. Die meisten Musiker hatten ihre Frauen zu Hause in Eisenstadt gelassen, etwa eine Tagesreise entfernt. Die Saison schien kein Ende zu nehmen.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Esterh%C3%A1za_Bagatelle.jpg
+      credit: The Bagatelle pavilion at Eszterháza, from Beschreibung des hochfürstlichen Schlosses Esterhaß (1784)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: The musicians turned to their director. Haydn, as he told it decades later to his biographers Griesinger and Dies, did not petition the prince. He put the request into a new symphony instead.
+      tr: Müzisyenler yöneticilerine başvurdu. Haydn’ın yıllar sonra biyografi yazarları Griesinger ve Dies’e anlattığına göre, prense dilekçe yazmadı. Bunun yerine isteği yeni bir senfoninin içine yerleştirdi.
+      de: Die Musiker wandten sich an ihren Kapellmeister. Haydn, so erzählte er es Jahrzehnte später seinen Biographen Griesinger und Dies, richtete keine Bitte an den Fürsten. Er schrieb die Bitte stattdessen in eine neue Sinfonie.
+    status: P
+  - kind: text
+    text:
+      en: 'In the last pages the music slows to an Adagio. One after another the players finish their parts, snuff out the candle on their stand and leave, until only two muted violins are left: Haydn himself and his leader, Luigi Tomasini.'
+      tr: 'Son sayfalarda müzik bir adagioya yavaşlıyor. Çalgıcılar birer birer partilerini bitiriyor, nota sehpalarındaki mumu söndürüp çıkıyor; geriye yalnızca iki sürdinli keman kalıyor: Haydn’ın kendisi ve konsertmaysteri Luigi Tomasini.'
+      de: 'Auf den letzten Seiten verlangsamt sich die Musik zu einem Adagio. Einer nach dem anderen beenden die Spieler ihre Stimme, löschen die Kerze an ihrem Pult und gehen, bis nur zwei gedämpfte Violinen bleiben: Haydn selbst und sein Konzertmeister Luigi Tomasini.'
+    status: P
+  - kind: text
+    text:
+      en: The prince seems to have understood. According to the story, the court left for Eisenstadt the very next day, and the musicians went home to their families.
+      tr: Prens mesajı anlamış görünüyor. Anlatılana göre saray hemen ertesi gün Eisenstadt’a doğru yola çıktı, müzisyenler de ailelerine kavuştu.
+      de: Der Fürst scheint verstanden zu haben. Der Überlieferung nach brach der Hof gleich am nächsten Tag nach Eisenstadt auf, und die Musiker kehrten zu ihren Familien zurück.
+    status: P
+  - kind: text
+    text:
+      en: 'The symphony was unusual in another way too. It is in F-sharp minor, apparently unique among 18th-century symphonies. On 22 October 1772 Haydn signed an order for horn slides so that his players could manage the key: a receipt that dates the music.'
+      tr: 'Senfoni başka bir açıdan da olağandışıydı: Fa diyez minör tonunda; 18. yüzyılda bu tonda yazılmış bilinen tek senfoni gibi görünüyor. Haydn 22 Ekim 1772’de, kornocular bu tonda çalabilsin diye ek boru siparişi imzaladı. Bu makbuz eserin tarihini de veriyor.'
+      de: 'Auch sonst war die Sinfonie ungewöhnlich. Sie steht in fis-Moll und ist offenbar die einzige bekannte Sinfonie des 18. Jahrhunderts in dieser Tonart. Am 22. Oktober 1772 zeichnete Haydn eine Bestellung von Aufsteckbögen für die Hörner ab, damit sie die Tonart spielen konnten: ein Beleg, der die Musik datiert.'
+    status: D
+  - kind: listen
+    piece: haydn-symphony-45
+    text:
+      en: Hear the symphony that asked for leave without a word, and the two violins left at the end.
+      tr: Tek söz etmeden izin isteyen senfoniyi ve sonunda yalnız kalan iki kemanı dinleyin.
+      de: Hören Sie die Sinfonie, die ohne ein Wort um Urlaub bat, und die zwei Violinen, die am Ende bleiben.
+  - kind: sources
+    items:
+    - G. A. Griesinger, *Biographische Notizen über Joseph Haydn* (1810)
+    - A. C. Dies, *Biographische Nachrichten von Joseph Haydn* (1810)
+    - autograph score, 1772 (National Széchényi Library, Budapest)
+    - J. Webster, *Haydn’s “Farewell” Symphony* (1991)
+- id: haydn-d
+  letter: D
+  free: false
+  year: 1785
+  title:
+    en: Haydn and Mozart
+    tr: Haydn ve Mozart
+    de: Haydn und Mozart
+  place:
+    en: Vienna · 12 February 1785
+    tr: Viyana · 12 Şubat 1785
+    de: Wien · 12. Februar 1785
+  hook_image: haydn-D
+  cards:
+  - kind: hook
+    text:
+      en: At Mozart’s home, Haydn, 52, listens to Mozart’s new string quartets. Then he turns to Mozart’s father.
+      tr: 52 yaşındaki Haydn, Mozart’ın evinde onun yeni yaylı dörtlülerini dinliyor. Sonra Mozart’ın babasına dönüyor.
+      de: In Mozarts Wohnung hört Haydn, 52 Jahre alt, Mozarts neue Streichquartette. Dann wendet er sich an Mozarts Vater.
+    status: D
+  - kind: text
+    text:
+      en: The two had become friends around 1784, despite twenty-four years between them, and sometimes played quartets together. Haydn’s six quartets of 1781, written, he said, “in a completely new and special way”, are often said to have set Mozart writing six of his own.
+      tr: İkisi 1784 dolaylarında, aralarındaki yirmi dört yaşa rağmen dost olmuş, zaman zaman birlikte dörtlü çalmışlardı. Haydn’ın kendi deyişiyle “bambaşka, özel bir biçimde” yazdığı 1781 tarihli altı dörtlünün, Mozart’ı kendi altı dörtlüsünü yazmaya yönelttiği sık sık söylenir.
+      de: Die beiden waren um 1784 Freunde geworden, trotz 24 Jahren Altersunterschied, und spielten gelegentlich zusammen Quartett. Haydns sechs Quartette von 1781, nach seinen Worten „auf eine ganz neue besondere Art“ geschrieben, sollen Mozart zu sechs eigenen angeregt haben.
+    status: P
+  - kind: text
+    text:
+      en: The work took Mozart more than two years. In January and February 1785 he had all six played for Haydn at his home. His father, Leopold, had just arrived from Salzburg, and on 12 February he was in the room.
+      tr: Bu iş Mozart’ın iki yılı aşkın zamanını aldı. Ocak ve Şubat 1785’te altı dörtlünün hepsini evinde Haydn için çaldırdı. Babası Leopold Salzburg’dan yeni gelmişti; 12 Şubat akşamı o da oradaydı.
+      de: Mozart brauchte dafür mehr als zwei Jahre. Im Januar und Februar 1785 ließ er alle sechs bei sich zu Hause vor Haydn spielen. Sein Vater Leopold war gerade aus Salzburg gekommen und am 12. Februar dabei.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Leopold_Mozart.jpg
+      credit: Pietro Antonio Lorenzoni, Leopold Mozart, c. 1765
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: quote
+    text:
+      en: "“I tell you before God, as an honest man: your son is the greatest composer I know, in person or by name.”"
+      tr: "“Size Tanrı huzurunda, dürüst bir insan olarak söylüyorum: Oğlunuz, şahsen ya da adıyla tanıdığım en büyük besteci.”"
+      de: "„Ich sage ihnen vor Gott, als ein ehrlicher Mann, ihr Sohn ist der größte Componist, den ich von Person und den Nahmen nach kenne.“"
+    original: "„Ich sage ihnen vor Gott, als ein ehrlicher Mann, ihr Sohn ist der größte Componist, den ich von Person und den Nahmen nach kenne“"
+    attribution:
+      en: Haydn to Leopold Mozart, as Leopold wrote to his daughter, 16 February 1785
+      tr: Haydn’ın Leopold Mozart’a sözleri; Leopold’un kızına mektubundan, 16 Şubat 1785
+      de: Haydn zu Leopold Mozart, nach Leopolds Brief an seine Tochter vom 16. Februar 1785
+    status: D
+  - kind: text
+    text:
+      en: Mozart, Haydn went on, had taste and, beyond that, the greatest knowledge of composition. That September Mozart published the six quartets with a dedication to Haydn, calling them the fruit of a long and laborious effort.
+      tr: 'Haydn sözlerini şöyle sürdürdü: Mozart’ın zevki vardı, üstelik besteciliği herkesten derin biliyordu. O eylül Mozart altı dörtlüyü Haydn’a ithafla yayımladı; ithafta onlara uzun ve yorucu bir emeğin meyvesi dedi.'
+      de: Mozart, fuhr Haydn fort, habe Geschmack und darüber hinaus die größte Kompositionswissenschaft. Im September veröffentlichte Mozart die sechs Quartette mit einer Widmung an Haydn und nannte sie die Frucht langer, mühsamer Arbeit.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Mozart_Haydn_Quartette_Widmung.jpg
+      credit: Dedication page of the first edition (Artaria, Vienna, 1785), Bayerische Staatsbibliothek
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: They never met again after Haydn left for London in December 1790. When the news of Mozart’s death reached him there, Haydn wrote to a friend in Vienna that posterity would not see such a talent again for a hundred years.
+      tr: Haydn Aralık 1790’da Londra’ya gittikten sonra bir daha hiç görüşmediler. Mozart’ın ölüm haberi ona orada ulaştığında Haydn, Viyana’daki bir dostuna, gelecek kuşakların yüz yıl içinde böyle bir yetenek daha göremeyeceğini yazdı.
+      de: Nachdem Haydn im Dezember 1790 nach London gereist war, sahen sie sich nie wieder. Als ihn dort die Nachricht von Mozarts Tod erreichte, schrieb Haydn einer Freundin in Wien, die Nachwelt werde in hundert Jahren kein solches Talent wieder erleben.
+    status: P
+  - kind: listen
+    piece: haydn-string-quartet-op-33-2
+    text:
+      en: 'Hear one of the 1781 quartets said to have set Mozart going: the one nicknamed “The Joke”.'
+      tr: Mozart’ı harekete geçirdiği söylenen 1781 dörtlülerinden birini, “Şaka” lakaplı olanı dinleyin.
+      de: 'Hören Sie eines der Quartette von 1781, die Mozart angeregt haben sollen: das mit dem Beinamen „Der Scherz“.'
+    status: D
+  - kind: sources
+    items:
+    - Leopold Mozart to his daughter, 14–16 February 1785 (Österreichische Nationalbibliothek
+    - Bauer/Deutsch No. 847)
+    - first edition of Mozart’s six quartets, Artaria, Vienna, 1785
+    - M. Kelly, *Reminiscences* (1826)
+- id: haydn-e
+  letter: E
+  free: false
+  year: 1790
+  title:
+    en: "“I am Salomon of London”"
+    tr: "“Ben Londralı Salomon’um”"
+    de: "„Ich bin Salomon aus London“"
+  place:
+    en: Vienna · December 1790
+    tr: Viyana · Aralık 1790
+    de: Wien · Dezember 1790
+  hook_image: haydn-E
+  cards:
+  - kind: hook
+    text:
+      en: 'A visitor walks into Haydn’s room: “I am Salomon, of London, and have come to take you away.”'
+      tr: 'Bir ziyaretçi Haydn’ın odasına giriyor: “Ben Londralı Salomon’um, sizi götürmeye geldim.”'
+      de: 'Ein Besucher tritt in Haydns Zimmer: Er sei Salomon aus London und gekommen, ihn abzuholen.'
+    status: P
+  - kind: text
+    text:
+      en: Prince Nikolaus Esterházy had died that autumn. His heir dismissed most of the musicians; Haydn kept his title and a pension, and was free. The violinist and impresario Johann Peter Salomon heard the news in Cologne and set out for Vienna.
+      tr: Prens Nikolaus Esterházy o sonbahar ölmüştü. Varisi müzisyenlerin çoğunu dağıttı; Haydn unvanını ve bir emekli maaşını korudu, artık özgürdü. Kemancı ve konser düzenleyicisi Johann Peter Salomon haberi Köln’de duydu ve Viyana’ya doğru yola çıktı.
+      de: Fürst Nikolaus Esterházy war im Herbst gestorben. Sein Erbe entließ die meisten Musiker; Haydn behielt Titel und Pension und war frei. Der Geiger und Konzertunternehmer Johann Peter Salomon erfuhr davon in Köln und machte sich auf den Weg nach Wien.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Thomas_Hardy_(1757-1804)_-_Johann_Peter_Salomon_(1745%E2%80%931815)_-_PPHC000297_-_Royal_College_of_Music.jpg
+      credit: Thomas Hardy, Johann Peter Salomon, c. 1790–92, Royal College of Music, London (PPHC000297)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'Mozart, the story goes, tried to talk him out of it: he was too old, and spoke too few languages. Haydn is said to have answered that his language was understood all over the world. They parted on 15 December and never met again.'
+      tr: 'Anlatılana göre Mozart onu vazgeçirmeye çalıştı: Haydn fazla yaşlıydı, çok az dil biliyordu. Haydn’ın, kendi dilinin bütün dünyada anlaşıldığı yanıtını verdiği söylenir. 15 Aralık’ta vedalaştılar ve bir daha hiç görüşmediler.'
+      de: 'Mozart soll versucht haben, ihn umzustimmen: Er sei zu alt und spreche zu wenige Sprachen. Haydn soll geantwortet haben, seine Sprache verstehe man in der ganzen Welt. Am 15. Dezember nahmen sie Abschied und sahen sich nie wieder.'
+    status: P
+  - kind: text
+    text:
+      en: On New Year’s Day 1791 they crossed the Channel from Calais. Haydn was 58, and it was the first time he had seen the sea. A week later he described the crossing in a letter from London.
+      tr: 1791’in ilk günü Calais’den Manş Denizi’ni geçtiler. Haydn 58 yaşındaydı ve denizi ilk kez görüyordu. Bir hafta sonra Londra’dan yazdığı bir mektupta yolculuğu anlattı.
+      de: Am Neujahrstag 1791 setzten sie von Calais über den Ärmelkanal. Haydn war 58 und sah zum ersten Mal das Meer. Eine Woche später beschrieb er die Überfahrt in einem Brief aus London.
+    status: P
+  - kind: text
+    text:
+      en: Salomon’s concerts at the Hanover Square Rooms opened on 11 March. The music historian Charles Burney wrote that the mere sight of Haydn at the keyboard “electrified the audience”. That summer Oxford made him a Doctor of Music.
+      tr: Salomon’un Hanover Square Rooms’daki konserleri 11 Mart’ta başladı. Müzik tarihçisi Charles Burney’ye göre Haydn’ı klavyenin başında görmek bile dinleyicileri “elektriklendirdi”. O yaz Oxford Üniversitesi ona müzik doktoru unvanı verdi.
+      de: Salomons Konzerte in den Hanover Square Rooms begannen am 11. März. Der Musikhistoriker Charles Burney schrieb, schon der Anblick Haydns am Tasteninstrument habe das Publikum elektrisiert. Im Sommer ernannte ihn die Universität Oxford zum Doktor der Musik.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:John_Hoppner_(1758-1810)_-_Franz_Joseph_Haydn_(1732-1809)_-_RCIN_406987_-_Royal_Collection.jpg
+      credit: John Hoppner, Joseph Haydn, 1791, painted in London for the Prince of Wales, Royal Collection (RCIN 406987)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: listen
+    piece: haydn-symphony-101
+    text:
+      en: Haydn later called his days in England the happiest of his life. On his second visit, in 1794, the first two movements of this symphony had to be played twice.
+      tr: Haydn sonradan İngiltere’de geçirdiği günleri hayatının en mutlu günleri diye andı. İkinci ziyaretinde, 1794’te, bu senfoninin ilk iki bölümü tekrar çalınmak zorunda kalındı.
+      de: Haydn nannte seine Zeit in England später die glücklichste seines Lebens. Bei seinem zweiten Besuch, 1794, mussten die ersten beiden Sätze dieser Sinfonie wiederholt werden.
+    status: P
+  - kind: sources
+    items:
+    - G. A. Griesinger, *Biographische Notizen über Joseph Haydn* (1810)
+    - A. C. Dies, *Biographische Nachrichten von Joseph Haydn* (1810)
+    - 'C. Burney, memoirs, in H. C. Robbins Landon, *Haydn: Chronicle and Works*, vol. 3 (1976)'
+    - L. Nohl, *Life of Haydn*, trans. G. P. Upton (1883)
+- id: haydn-f
+  letter: F
+  free: false
+  year: 1792
+  title:
+    en: The *Surprise*
+    tr: "*Sürpriz*"
+    de: Der *Paukenschlag*
+  place:
+    en: Hanover Square Rooms, London · 23 March 1792
+    tr: Hanover Square Rooms, Londra · 23 Mart 1792
+    de: Hanover Square Rooms, London · 23. März 1792
+  hook_image: haydn-F
+  cards:
+  - kind: hook
+    text:
+      en: A quiet tune, then quieter still. Then the whole orchestra strikes, with a stroke of the timpani.
+      tr: Sessiz bir ezgi, ardından daha da sessizi. Sonra bütün orkestra bir timpani darbesiyle vuruyor.
+      de: Eine leise Melodie, dann noch leiser. Dann schlägt das ganze Orchester zu, mit einem Paukenschlag.
+    status: D
+  - kind: text
+    text:
+      en: It was Haydn’s second season in London, and this time he had a rival. The Professional Concerts had engaged his own former pupil, Ignaz Pleyel, whose concerts had opened a week before Haydn’s first new symphony was heard.
+      tr: Haydn’ın Londra’daki ikinci sezonuydu ve bu kez bir rakibi vardı. Rakip konser dizisi Professional Concerts, Haydn’ın eski öğrencisi Ignaz Pleyel’i getirtmişti; Pleyel’in konserleri, Haydn’ın ilk yeni senfonisi çalınmadan bir hafta önce başlamıştı.
+      de: 'Es war Haydns zweite Londoner Saison, und diesmal hatte er einen Rivalen: Die Professional Concerts hatten seinen früheren Schüler Ignaz Pleyel verpflichtet, dessen Konzerte eine Woche vor der ersten neuen Sinfonie Haydns begonnen hatten.'
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Pleyel_after_Hardy.jpg
+      credit: William Nutter after Thomas Hardy, Ignaz Pleyel, engraving, 15 May 1793, Bibliothèque nationale de France
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: In the slow movement of his new symphony a simple tune is played softly, then repeated even more softly, and cut off by a loud chord from the whole orchestra, timpani included. In German it is still the symphony “with the drumstroke”.
+      tr: Yeni senfonisinin ağır bölümünde basit bir ezgi önce yumuşakça çalınıyor, sonra daha da yumuşak tekrarlanıyor ve bütün orkestranın timpanili güçlü bir akoruyla kesiliyor. Almancada eser bugün de “timpani darbeli” senfoni diye anılır.
+      de: Im langsamen Satz seiner neuen Sinfonie erklingt eine schlichte Melodie leise, dann noch leiser, bis ein lauter Akkord des ganzen Orchesters samt Pauken sie abschneidet. Im Deutschen heißt das Werk bis heute die Sinfonie „mit dem Paukenschlag“.
+    status: D
+  - kind: text
+    text:
+      en: The joke was an afterthought. In Haydn’s manuscript, the first version of the opening bars is crossed out, and it has no loud chord. He added it later, and the original version survives in a copy in Washington.
+      tr: Şaka sonradan akla gelmişti. Haydn’ın el yazmasında açılış ölçülerinin ilk hâli üstü çizili duruyor ve orada güçlü akor yok. Haydn onu sonradan ekledi; ilk hâli Washington’daki bir kopyada korunuyor.
+      de: Der Scherz war ein nachträglicher Einfall. In Haydns Autograph ist die erste Fassung der Anfangstakte durchgestrichen, und sie enthält noch keinen lauten Schlag. Er fügte ihn später ein; die ursprüngliche Fassung ist in einer Abschrift in Washington erhalten.
+    status: D
+  - kind: text
+    text:
+      en: 'A popular story says he wanted to wake listeners who dozed through slow movements. Griesinger later asked him. No, Haydn said: he had wanted to surprise the public with something new, a brilliant debut, so that his pupil would not outshine him.'
+      tr: 'Yaygın bir hikâyeye göre Haydn, ağır bölümlerde uyuklayan dinleyicileri uyandırmak istemişti. Biyografi yazarı Griesinger yıllar sonra bunu ona sordu. Haydn hayır dedi: Dinleyicileri yeni bir şeyle şaşırtmak, parlak bir başlangıç yapmak istemişti ki öğrencisi onu gölgede bırakmasın.'
+      de: 'Eine verbreitete Geschichte besagt, er habe Zuhörer wecken wollen, die bei langsamen Sätzen einnickten. Jahre später fragte ihn sein Biograph Griesinger danach. Nein, sagte Haydn: Er habe das Publikum mit etwas Neuem überraschen und glänzend debütieren wollen, damit sein Schüler ihn nicht übertreffe.'
+    status: L
+  - kind: text
+    text:
+      en: The audience loved it. The *Morning Herald* reported that the applause was “fervid and abundant”. Nine years later Haydn reused the tune in his oratorio *The Seasons*, where a ploughman whistles it as he works.
+      tr: Dinleyiciler bayıldı. *Morning Herald*, alkışların “ateşli ve bol” olduğunu yazdı. Dokuz yıl sonra Haydn ezgiyi *Mevsimler* oratoryosunda yeniden kullandı; orada bir çiftçi tarlasını sürerken ıslıkla çalıyor.
+      de: Das Publikum war begeistert. Der *Morning Herald* schrieb, der Beifall sei leidenschaftlich und reichlich gewesen. Neun Jahre später verwendete Haydn die Melodie in seinem Oratorium *Die Jahreszeiten* wieder, wo ein Ackersmann sie bei der Arbeit pfeift.
+    status: D
+  - kind: listen
+    piece: haydn-symphony-94
+    text:
+      en: Hear the quiet tune, and the chord that cuts it off.
+      tr: Sessiz ezgiyi ve onu kesen akoru dinleyin.
+      de: Hören Sie die leise Melodie und den Akkord, der sie abschneidet.
+  - kind: sources
+    items:
+    - G. A. Griesinger, *Biographische Notizen über Joseph Haydn* (1810)
+    - "*Morning Herald*, London, March 1792"
+    - Haydn’s autograph score and the preface to the Henle edition (HN 9062)
+- id: haydn-g
+  letter: G
+  free: false
+  year: 1809
+  title:
+    en: Haydn’s head
+    tr: Haydn’ın kafatası
+    de: Haydns Kopf
+  place:
+    en: Hundsturm cemetery, Vienna · 4 June 1809
+    tr: Hundsturm Mezarlığı, Viyana · 4 Haziran 1809
+    de: Hundsturmer Friedhof, Wien · 4. Juni 1809
+  hook_image: haydn-G
+  cards:
+  - kind: hook
+    text:
+      en: Haydn has been dead for five days. Two of his admirers have his grave opened, and take his head.
+      tr: Haydn öleli beş gün oldu. İki hayranı mezarını açtırıyor ve başını alıp götürüyor.
+      de: Haydn ist seit fünf Tagen tot. Zwei Verehrer lassen sein Grab öffnen und nehmen seinen Kopf mit.
+    status: D
+  - kind: text
+    text:
+      en: Haydn had died in the early hours of 31 May, aged 77, in a Vienna occupied by Napoleon’s army. When shells fell near his house, he told his frightened servants that where Haydn was, no harm could come to them.
+      tr: Haydn 31 Mayıs’ın ilk saatlerinde, 77 yaşında, Napolyon’un ordusunun işgal ettiği Viyana’da ölmüştü. Evinin yakınına top mermileri düştüğünde korkan hizmetkârlarına, Haydn’ın olduğu yerde onlara bir kötülük gelmeyeceğini söylemişti.
+      de: Haydn war in den frühen Morgenstunden des 31. Mai gestorben, 77 Jahre alt, in einem von Napoleons Armee besetzten Wien. Als Granaten nahe seinem Haus einschlugen, sagte er seinen verängstigten Dienern, wo Haydn sei, könne ihnen nichts geschehen.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Haydn_Creation_Vienna_1808-03-27.jpg
+      credit: Balthasar Wigand, Performance of Haydn’s “Creation” in the Old University Hall, Vienna, 27 March 1808 (his last public appearance; Haydn seated at the bottom centre), Wien Museum
+      license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  - kind: text
+    text:
+      en: The two were Joseph Carl Rosenbaum, a former Esterházy clerk, and Johann Nepomuk Peter, a prison administrator. They had bribed the gravedigger, Jakob Demuth. Both were followers of phrenology, the new theory that the skull’s shape reveals a person’s gifts.
+      tr: Bu iki kişi, bir zamanlar Esterházy hanesinde katiplik yapmış Joseph Carl Rosenbaum ile bir cezaevi yöneticisi olan Johann Nepomuk Peter’di. Mezarcı Jakob Demuth’a rüşvet vermişlerdi. İkisi de kafatasının biçiminin insanın yeteneklerini ele verdiğini öne süren yeni frenoloji kuramına inanıyordu.
+      de: Die beiden waren Joseph Carl Rosenbaum, einst Schreiber im Haus Esterházy, und der Gefängnisverwalter Johann Nepomuk Peter. Sie hatten den Totengräber Jakob Demuth bestochen. Beide hingen der Phrenologie an, der neuen Lehre, nach der die Form des Schädels die Begabungen eines Menschen verrät.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Joseph_Carl_Rosenbaum.jpg
+      credit: Carl Hummel, Joseph Carl Rosenbaum, 1815, Wien Museum (Inv. 61.100)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: In 1820 Prince Nikolaus II Esterházy had Haydn’s remains moved to Eisenstadt. When the grave was opened, the wig was there, but the head was gone. Suspicion soon fell on Peter and Rosenbaum.
+      tr: 1820’de Prens II. Nikolaus Esterházy, Haydn’ın naaşını Eisenstadt’a taşıttı. Mezar açıldığında peruk yerindeydi ama baş yoktu. Şüpheler çok geçmeden Peter ile Rosenbaum’a yöneldi.
+      de: 1820 ließ Fürst Nikolaus II. Esterházy Haydns Gebeine nach Eisenstadt überführen. Als man das Grab öffnete, lag die Perücke noch da, der Kopf aber fehlte. Der Verdacht fiel bald auf Peter und Rosenbaum.
+    status: P
+  - kind: text
+    text:
+      en: When the prince’s men searched Rosenbaum’s house, the skull lay hidden in a straw mattress, and his wife, the singer Therese Gassmann, stayed in bed, saying she was unwell. In the end Rosenbaum handed over another man’s skull.
+      tr: Prensin adamları Rosenbaum’un evini aradığında kafatası bir saman şiltenin içinde saklıydı; şarkıcı karısı Therese Gassmann da rahatsız olduğunu söyleyerek yatakta kaldı. Sonunda Rosenbaum prense başka birinin kafatasını teslim etti.
+      de: Als die Leute des Fürsten Rosenbaums Haus durchsuchten, lag der Schädel in einer Strohmatratze versteckt, und seine Frau, die Sängerin Therese Gassmann, blieb im Bett und gab vor, unpässlich zu sein. Am Ende übergab Rosenbaum einen fremden Schädel.
+    status: P
+  - kind: text
+    text:
+      en: The real skull passed from hand to hand and in 1895 reached the Gesellschaft der Musikfreunde in Vienna. Only on 5 June 1954, 145 years after his death, was it laid in Haydn’s tomb in Eisenstadt. The substitute was left there too.
+      tr: Gerçek kafatası elden ele geçti ve 1895’te Viyana’daki Gesellschaft der Musikfreunde’ye ulaştı. Ancak 5 Haziran 1954’te, ölümünden 145 yıl sonra, Eisenstadt’taki mezarına kondu. Yerine konan kafatası da orada bırakıldı.
+      de: Der echte Schädel ging von Hand zu Hand und gelangte 1895 an die Gesellschaft der Musikfreunde in Wien. Erst am 5. Juni 1954, 145 Jahre nach Haydns Tod, wurde er in seiner Gruft in Eisenstadt beigesetzt. Der falsche Schädel blieb ebenfalls dort.
+    status: P
+  - kind: listen
+    piece: haydn-string-quartet-op-76-3
+    text:
+      en: Five days before he died, Haydn played his Emperor’s Hymn at the piano three times. Hear it with its four variations.
+      tr: Ölümünden beş gün önce Haydn, İmparator İlahisi’ni piyanoda üç kez çaldı. Onu dört çeşitlemesiyle dinleyin.
+      de: Fünf Tage vor seinem Tod spielte Haydn seine Kaiserhymne dreimal am Klavier. Hören Sie sie mit ihren vier Variationen.
+    status: D
+  - kind: sources
+    items:
+    - G. A. Griesinger, *Biographische Notizen über Joseph Haydn* (1810)
+    - J. C. Rosenbaum, diaries (Österreichische Nationalbibliothek)
+    - 'K. and I. Geiringer, *Haydn: A Creative Life in Music* (1982)'
+    - 'H. C. Robbins Landon, *Haydn: Chronicle and Works*, vol. 5 (1977)'

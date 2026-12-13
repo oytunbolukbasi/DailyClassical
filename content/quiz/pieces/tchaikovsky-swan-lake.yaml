@@ -1,0 +1,100 @@
+piece: tchaikovsky-swan-lake
+questions:
+  - id: tchaikovsky-swan-lake-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "At the moonlit lake in Act 2 of Swan Lake, which solo instrument plays the famous swan theme?"
+      tr: "Kuğu Gölü’nün 2. perdesinde, ay ışığındaki gölde ünlü kuğu temasını hangi solo çalgı çalar?"
+      de: "Welches Soloinstrument spielt im 2. Akt von Schwanensee am mondbeschienenen See das berühmte Schwanenthema?"
+    options:
+      - { en: "Oboe", tr: "Obua", de: "Oboe" }
+      - { en: "Flute", tr: "Flüt", de: "Flöte" }
+      - { en: "Violin", tr: "Keman", de: "Violine" }
+      - { en: "Cornet", tr: "Kornet", de: "Kornett" }
+    answer: 0
+    fact:
+      en: "The swan theme returns at every turning point of the story: quiet at the lake, harsh in the brass at the betrayal, radiant at the end."
+      tr: "Kuğu teması öykünün her dönüm noktasında geri gelir: gölde sessiz, ihanette bakırlarda sert, sonda ışıl ışıl."
+      de: "Das Schwanenthema kehrt an jedem Wendepunkt wieder: leise am See, schroff im Blech beim Verrat, strahlend am Schluss."
+    links: [tchaikovsky-swan-lake]
+    source: "app: content/en/pieces/tchaikovsky-swan-lake.md (II. Scene; Threads)"
+
+  - id: tchaikovsky-swan-lake-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "At the ball in Swan Lake, Prince Siegfried is tricked into swearing his love to a woman who looks just like Odette. Who is she?"
+      tr: "Kuğu Gölü’ndeki baloda Prens Siegfried, Odette’e tıpatıp benzeyen bir kadına aşk yemini etmeye kandırılır. Kimdir o?"
+      de: "Auf dem Ball in Schwanensee wird Prinz Siegfried überlistet und schwört einer Frau die Liebe, die Odette gleicht. Wer ist sie?"
+    options:
+      - { en: "Odile", tr: "Odile", de: "Odile" }
+      - { en: "Giselle", tr: "Giselle", de: "Giselle" }
+      - { en: "Undina", tr: "Undina", de: "Undine" }
+      - { en: "Aurora", tr: "Aurora", de: "Aurora" }
+    answer: 0
+    fact:
+      en: "Odile is the daughter of Baron von Rothbart, who is revealed at the ball as a demon."
+      tr: "Odile, baloda bir iblis olduğu ortaya çıkan Baron von Rothbart’ın kızıdır."
+      de: "Odile ist die Tochter des Barons von Rothbart, der sich auf dem Ball als Dämon entpuppt."
+    links: [tchaikovsky-swan-lake]
+    source: "app: content/en/pieces/tchaikovsky-swan-lake.md (The big picture; V. Scene)"
+
+  - id: tchaikovsky-swan-lake-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Swan Lake was a triumph with the critics at its first production, at the Bolshoi in 1877."
+      tr: "Efsane mi, gerçek mi? Kuğu Gölü, 1877’de Bolşoy’daki ilk sahnelenişinde eleştirmenlerden büyük övgü aldı."
+      de: "Mythos oder Wahrheit? Schwanensee war bei der ersten Inszenierung 1877 am Bolschoi-Theater ein Triumph bei der Kritik."
+    answer: myth
+    verdict:
+      en: "Myth. Critics found the score too noisy and too symphonic for dancing."
+      tr: "Efsane. Eleştirmenler müziği dans için fazla gürültülü ve fazla senfonik buldu."
+      de: "Mythos. Die Kritik fand die Musik zu laut und zu sinfonisch zum Tanzen."
+    fact:
+      en: "The Swan Lake most companies dance today comes from an 1895 St Petersburg production by Marius Petipa and Lev Ivanov."
+      tr: "Bugün çoğu topluluğun sahnelediği Kuğu Gölü, Marius Petipa ile Lev İvanov’un 1895 St. Petersburg prodüksiyonundan gelir."
+      de: "Das heute meistgetanzte Schwanensee geht auf eine Sankt Petersburger Inszenierung von 1895 durch Marius Petipa und Lew Iwanow zurück."
+    links: [tchaikovsky-swan-lake]
+    source: "app: content/en/pieces/tchaikovsky-swan-lake.md (The big picture); content/research/tchaikovsky-swan-lake.md (Original production of 1877)"
+
+  - id: tchaikovsky-swan-lake-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In the Neapolitan Dance of Swan Lake, which brass instrument sings the sunny Italian tune?"
+      tr: "Kuğu Gölü’nün Napoli Dansı’nda güneşli İtalyan ezgisini hangi bakır üflemeli çalgı söyler?"
+      de: "Welches Blechblasinstrument singt im Neapolitanischen Tanz aus Schwanensee die sonnige italienische Melodie?"
+    options:
+      - { en: "Cornet", tr: "Kornet", de: "Kornett" }
+      - { en: "Horn", tr: "Korno", de: "Horn" }
+      - { en: "Trombone", tr: "Trombon", de: "Posaune" }
+      - { en: "Tuba", tr: "Tuba", de: "Tuba" }
+    answer: 0
+    fact:
+      en: "Tchaikovsky later arranged the dance as the “Neapolitan Song” in his Children’s Album for piano."
+      tr: "Çaykovski bu dansı sonradan piyano için yazdığı Çocuk Albümü’nde “Napoli Şarkısı” olarak düzenledi."
+      de: "Später bearbeitete Tschaikowsky den Tanz als „Neapolitanisches Lied“ in seinem Kinderalbum für Klavier."
+    links: [tchaikovsky-swan-lake]
+    source: "app: content/en/pieces/tchaikovsky-swan-lake.md (IV. Neapolitan Dance); content/research/tchaikovsky-swan-lake.md (facts table)"
+
+  - id: tchaikovsky-swan-lake-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Tchaikovsky took the melody of the love duet in Act 2 of Swan Lake from one of his own abandoned operas. Which one?"
+      tr: "Çaykovski, Kuğu Gölü’nün 2. perdesindeki aşk düetinin ezgisini kendi yarım bıraktığı operalarından birinden aldı. Hangisi?"
+      de: "Die Melodie des Liebesduetts im 2. Akt von Schwanensee entnahm Tschaikowsky einer eigenen, aufgegebenen Oper. Welcher?"
+    options:
+      - { en: "Undina", tr: "Undina", de: "Undine" }
+      - { en: "The Voyevoda", tr: "Voyevoda", de: "Der Wojewode" }
+      - { en: "Eugene Onegin", tr: "Yevgeni Onegin", de: "Eugen Onegin" }
+      - { en: "The Queen of Spades", tr: "Maça Kızı", de: "Pique Dame" }
+    answer: 0
+    fact:
+      en: "Another discarded opera, The Voyevoda, supplied the opening bars of the ballet’s final scene."
+      tr: "Bir başka vazgeçilmiş opera, Voyevoda, balenin final sahnesinin açılış ölçülerini verdi."
+      de: "Eine weitere verworfene Oper, Der Wojewode, lieferte die ersten Takte der Schlussszene des Balletts."
+    links: [tchaikovsky-swan-lake]
+    source: "app: content/en/pieces/tchaikovsky-swan-lake.md (III. Dances of the Swans; VI. Final Scene); content/research/tchaikovsky-swan-lake.md (Related Works)"

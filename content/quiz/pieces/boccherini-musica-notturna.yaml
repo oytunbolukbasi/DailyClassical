@@ -1,0 +1,102 @@
+piece: boccherini-musica-notturna
+questions:
+  - id: boccherini-musica-notturna-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Boccherini’s quintet follows the music heard at night in the streets of one city, from the evening bells to the curfew. Which city?"
+      tr: "Boccherini’nin beşlisi bir kentin sokaklarında gece duyulan müziği, akşam çanlarından sokağa çıkma yasağına dek izliyor. Hangi kent?"
+      de: "Boccherinis Quintett folgt der Musik, die nachts durch die Straßen einer Stadt zieht, von den Abendglocken bis zum Zapfenstreich. Welche Stadt?"
+    options:
+      - { en: "Madrid", tr: "Madrid", de: "Madrid" }
+      - { en: "Seville", tr: "Sevilla", de: "Sevilla" }
+      - { en: "Naples", tr: "Napoli", de: "Neapel" }
+      - { en: "Lisbon", tr: "Lizbon", de: "Lissabon" }
+    answer: 0
+    fact:
+      en: "He wrote it in 1780 in Arenas de San Pedro, a mountain town where his employer, the Infante Don Luis, lived away from court."
+      tr: "Eseri 1780’de, işvereni Infante Don Luis’in saraydan uzak yaşadığı dağ kasabası Arenas de San Pedro’da yazdı."
+      de: "Er schrieb es 1780 in Arenas de San Pedro, einem Bergstädtchen, in dem sein Dienstherr, der Infant Don Luis, fern vom Hof lebte."
+    links: [boccherini-musica-notturna]
+    source: "app: content/en/pieces/boccherini-musica-notturna.md (The big picture); content/research/boccherini-musica-notturna.md (facts)"
+
+  - id: boccherini-musica-notturna-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the Minuet of the blind beggars, the two cellists play their instruments in an unusual way. How?"
+      tr: "Kör dilencilerin menüetinde iki viyolonselci çalgılarını alışılmadık bir biçimde çalıyor. Nasıl?"
+      de: "Im Menuett der blinden Bettler spielen die beiden Cellisten ihre Instrumente auf ungewöhnliche Weise. Wie?"
+    options:
+      - { en: "Across the knees, strummed", tr: "Dizlerinde, gitar gibi tıngırdatarak", de: "Quer auf den Knien, geschlagen" }
+      - { en: "With the bow held upside down", tr: "Yayı ters tutarak", de: "Mit verkehrt gehaltenem Bogen" }
+      - { en: "Tapped with the wood of the bow", tr: "Yayın tahtasıyla vurarak", de: "Mit dem Holz des Bogens geklopft" }
+      - { en: "Muted with a cloth", tr: "Bir bezle susturarak", de: "Mit einem Tuch gedämpft" }
+    answer: 0
+    fact:
+      en: "Boccherini marked the minuet “con mala grazia”, with bad grace: it is meant to limp and sound clumsy."
+      tr: "Boccherini menüete “con mala grazia”, yani “kabaca” diye not düştü: aksayarak, beceriksizce çalınması isteniyor."
+      de: "Boccherini schrieb über das Menuett „con mala grazia“, mit schlechter Anmut: Es soll hinken und unbeholfen klingen."
+    links: [boccherini-musica-notturna]
+    source: "app: content/en/pieces/boccherini-musica-notturna.md (I. Ave Maria bells – Minuet); content/research/boccherini-musica-notturna.md (directions quoted from the score)"
+
+  - id: boccherini-musica-notturna-q3
+    format: painting
+    difficulty: medium
+    image: boccherini-musica-notturna
+    prompt:
+      en: "This painting goes with one of the chamber works in DailyClassical. Which one?"
+      tr: "Bu tablo DailyClassical’daki oda müziği eserlerinden birine eşlik ediyor. Hangisine?"
+      de: "Dieses Gemälde gehört in DailyClassical zu einem Kammermusikwerk. Zu welchem?"
+    options:
+      - { en: "Boccherini – Musica notturna", tr: "Boccherini – Musica notturna", de: "Boccherini – Musica notturna" }
+      - { en: "Schubert – String Quintet", tr: "Schubert – Yaylı Beşlisi", de: "Schubert – Streichquintett" }
+      - { en: "Haydn – Quartet “The Joke”", tr: "Haydn – “Şaka” Dörtlüsü", de: "Haydn – Quartett „Der Scherz“" }
+      - { en: "Dvořák – “American” Quartet", tr: "Dvořák – “Amerikan” Dörtlüsü", de: "Dvořák – „Amerikanisches“ Quartett" }
+    answer: 0
+    fact:
+      en: "Goya’s Blind Guitarist shows a Madrid street singer drawing a crowd, two years before Boccherini put the city’s blind musicians into his minuet."
+      tr: "Goya’nın Kör Gitarcı’sı kalabalığı başına toplayan bir Madrid sokak şarkıcısını gösteriyor; Boccherini kentin kör çalgıcılarını menüetine iki yıl sonra kattı."
+      de: "Goyas Der blinde Gitarrist zeigt einen Madrider Straßensänger inmitten einer Menge, zwei Jahre bevor Boccherini die blinden Musikanten der Stadt in sein Menuett holte."
+    links: [boccherini-musica-notturna]
+    source: "app: content/en/pieces/boccherini-musica-notturna.md (painting, pairing_note); content/paintings.yaml; content/research/boccherini-musica-notturna.md §3"
+
+  - id: boccherini-musica-notturna-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Boccherini thought this quintet would be useless outside Spain. What did he send the publisher Pleyel in its place?"
+      tr: "Boccherini bu beşlinin İspanya dışında işe yaramayacağını düşünüyordu. Yayıncı Pleyel’e onun yerine ne gönderdi?"
+      de: "Boccherini hielt das Quintett außerhalb Spaniens für nutzlos. Was schickte er dem Verleger Pleyel an seiner Stelle?"
+    options:
+      - { en: "A symphony", tr: "Bir senfoni", de: "Eine Sinfonie" }
+      - { en: "A cello concerto", tr: "Bir viyolonsel konçertosu", de: "Ein Cellokonzert" }
+      - { en: "A guitar quintet", tr: "Bir gitar beşlisi", de: "Ein Gitarrenquintett" }
+      - { en: "A set of minuets", tr: "Bir dizi menüet", de: "Eine Reihe von Menuetten" }
+    answer: 0
+    fact:
+      en: "The quintet stayed unpublished in his lifetime, yet it became one of his best-known works."
+      tr: "Beşli onun sağlığında hiç yayımlanmadı; yine de en tanınmış eserlerinden biri oldu."
+      de: "Zu seinen Lebzeiten blieb das Quintett ungedruckt, und doch wurde es eines seiner bekanntesten Werke."
+    links: [boccherini-musica-notturna]
+    source: "app: content/en/pieces/boccherini-musica-notturna.md (The big picture); content/research/boccherini-musica-notturna.md (facts)"
+
+  - id: boccherini-musica-notturna-q5
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The last movement is the Ritirata, the Retreat. What does it depict?"
+      tr: "Son bölüm Ritirata. Neyi anlatıyor?"
+      de: "Der letzte Satz ist die Ritirata, der Zapfenstreich. Was stellt er dar?"
+    options:
+      - { en: "Soldiers called back to barracks", tr: "Kışlaya çağrılan askerler", de: "Soldaten, in die Kaserne gerufen" }
+      - { en: "A funeral procession", tr: "Bir cenaze alayı", de: "Einen Trauerzug" }
+      - { en: "Fishermen returning to port", tr: "Limana dönen balıkçılar", de: "Fischer bei der Heimkehr" }
+      - { en: "A royal hunt at dawn", tr: "Şafakta bir kraliyet avı", de: "Eine königliche Jagd im Morgengrauen" }
+    answer: 0
+    fact:
+      en: "Its march tune comes from a real source: an official 1761 book of fife and drum calls for the Spanish infantry."
+      tr: "Marş ezgisi gerçek bir kaynaktan geliyor: İspanyol piyadesi için 1761 tarihli resmî bir fifre ve davul işaretleri kitabı."
+      de: "Die Marschmelodie stammt aus einer echten Quelle: einem amtlichen Buch der Pfeifen- und Trommelsignale für die spanische Infanterie von 1761."
+    links: [boccherini-musica-notturna]
+    source: "app: content/en/pieces/boccherini-musica-notturna.md (IV. Ritirata); content/research/boccherini-musica-notturna.md (Ritirata, 1761 Libro de la ordenanza)"

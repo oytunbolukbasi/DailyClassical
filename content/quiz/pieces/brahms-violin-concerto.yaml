@@ -1,0 +1,101 @@
+piece: brahms-violin-concerto
+questions:
+  - id: brahms-violin-concerto-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Brahms wrote his Violin Concerto for a friend, the leading violinist of the day, who also advised on the solo part. Who was he?"
+      tr: "Brahms Keman Konçertosu’nu bir dostu için yazdı: dönemin en önde gelen kemancısı, solo partiye de öneriler verdi. Kimdi?"
+      de: "Brahms schrieb sein Violinkonzert für einen Freund, den führenden Geiger seiner Zeit, der ihn auch bei der Solostimme beriet. Wer war es?"
+    options:
+      - { en: Pablo de Sarasate, tr: Pablo de Sarasate, de: Pablo de Sarasate }
+      - { en: Joseph Joachim, tr: Joseph Joachim, de: Joseph Joachim }
+      - { en: Joseph Hellmesberger, tr: Joseph Hellmesberger, de: Joseph Hellmesberger }
+      - { en: Henryk Wieniawski, tr: Henryk Wieniawski, de: Henryk Wieniawski }
+    answer: 1
+    fact:
+      en: "Joachim gave the premiere in Leipzig on 1 January 1879, with Brahms himself conducting."
+      tr: "İlk seslendirmeyi Joachim 1 Ocak 1879’da Leipzig’de yaptı; orkestrayı Brahms’ın kendisi yönetti."
+      de: "Joachim spielte die Uraufführung am 1. Januar 1879 in Leipzig; Brahms selbst dirigierte."
+    links: [brahms-violin-concerto]
+    source: "app: content/en/pieces/brahms-violin-concerto.md (The big picture); content/research/brahms-violin-concerto.md §2"
+
+  - id: brahms-violin-concerto-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the slow movement of Brahms’s Violin Concerto, which instrument sings the long main melody before the violin comes in?"
+      tr: "Brahms’ın Keman Konçertosu’nun ağır bölümünde, keman girmeden önce uzun ana ezgiyi hangi çalgı söylüyor?"
+      de: "Welches Instrument singt im langsamen Satz von Brahms’ Violinkonzert die lange Hauptmelodie, bevor die Violine einsetzt?"
+    options:
+      - { en: Clarinet, tr: Klarnet, de: Klarinette }
+      - { en: Horn, tr: Korno, de: Horn }
+      - { en: Oboe, tr: Obua, de: Oboe }
+      - { en: Cello, tr: Viyolonsel, de: Violoncello }
+    answer: 2
+    fact:
+      en: "The story goes that the virtuoso Pablo de Sarasate refused to play the concerto because the oboe has the only tune in the Adagio."
+      tr: "Anlatılana göre virtüöz Pablo de Sarasate, Adagio’daki tek ezgiyi obua çaldığı için konçertoyu çalmayı reddetmişti."
+      de: "Der Virtuose Pablo de Sarasate soll sich geweigert haben, das Konzert zu spielen, weil im Adagio die einzige Melodie der Oboe gehöre."
+    links: [brahms-violin-concerto]
+    source: "app: content/en/pieces/brahms-violin-concerto.md (The big picture; II. Adagio); content/research/brahms-violin-concerto.md §2"
+
+  - id: brahms-violin-concerto-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Brahms wrote his own cadenza for the first movement of his Violin Concerto."
+      tr: "Efsane mi, gerçek mi? Brahms, Keman Konçertosu’nun birinci bölümü için kadansı kendisi yazdı."
+      de: "Mythos oder Wahrheit? Brahms schrieb die Kadenz für den ersten Satz seines Violinkonzerts selbst."
+    answer: myth
+    verdict:
+      en: "Myth. Brahms wrote no cadenza; almost every violinist plays Joachim’s."
+      tr: "Efsane. Brahms kadans yazmadı; kemancıların neredeyse tamamı Joachim’inkini çalar."
+      de: "Mythos. Brahms schrieb keine Kadenz; gespielt wird fast immer die von Joachim."
+    fact:
+      en: "Joachim’s cadenza ends in long trills; then the violin, very high, sings the opening tune in the most peaceful moment of the movement."
+      tr: "Joachim’in kadansı uzun trillerle biter; ardından keman çok tizde açılış ezgisini söyler, bölümün en huzurlu anıdır."
+      de: "Joachims Kadenz endet mit langen Trillern; danach singt die Violine sehr hoch das Anfangsthema, der friedlichste Moment des Satzes."
+    links: [brahms-violin-concerto]
+    source: "app: content/en/pieces/brahms-violin-concerto.md (The big picture; I. listening stops ≈ 17:13 and ≈ 20:01); content/research/brahms-violin-concerto.md §2"
+
+  - id: brahms-violin-concerto-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Brahms planned the concerto in four movements, then dropped the two middle ones. What did he call the single movement he wrote instead?"
+      tr: "Brahms konçertoyu dört bölüm olarak tasarlamış, sonra ortadaki iki bölümü çıkarmıştı. Yerine yazdığı tek bölüme ne ad verdi?"
+      de: "Brahms plante das Konzert in vier Sätzen und strich dann die beiden mittleren. Wie nannte er den einen Satz, den er stattdessen schrieb?"
+    options:
+      - { en: A feeble Adagio, tr: Cılız bir Adagio, de: Ein armes Adagio }
+      - { en: A little Scherzo, tr: Küçük bir Scherzo, de: Ein kleines Scherzo }
+      - { en: A Hungarian dance, tr: Bir Macar dansı, de: Ein ungarischer Tanz }
+      - { en: A song without words, tr: Sözsüz bir şarkı, de: Ein Lied ohne Worte }
+    answer: 0
+    fact:
+      en: "He wrote the concerto in the summer of 1878 at Pörtschach, on a lake in southern Austria."
+      tr: "Brahms konçertoyu 1878 yazında, güney Avusturya’da bir göl kıyısındaki Pörtschach’ta yazdı."
+      de: "Brahms schrieb das Konzert im Sommer 1878 in Pörtschach am Wörthersee, im Süden Österreichs."
+    links: [brahms-violin-concerto]
+    source: "app: content/en/pieces/brahms-violin-concerto.md (The big picture); content/research/brahms-violin-concerto.md §2 (Steinberg via Wikipedia)"
+
+  - id: brahms-violin-concerto-q5
+    format: painting
+    difficulty: medium
+    image: brahms-violin-concerto
+    prompt:
+      en: "This sunlit picnic on a Hungarian hillside goes with a violin concerto in DailyClassical. Which one?"
+      tr: "Bir Macar yamacındaki bu güneşli piknik, DailyClassical’da bir keman konçertosuna eşlik ediyor. Hangisine?"
+      de: "Dieses sonnige Picknick an einem ungarischen Hang gehört in DailyClassical zu einem Violinkonzert. Zu welchem?"
+    options:
+      - { en: "Brahms – Violin Concerto in D major", tr: "Brahms – Re majör Keman Konçertosu", de: "Brahms – Violinkonzert D-Dur", piece: brahms-violin-concerto }
+      - { en: "Mendelssohn – Violin Concerto in E minor", tr: "Mendelssohn – Mi minör Keman Konçertosu", de: "Mendelssohn – Violinkonzert e-Moll", piece: mendelssohn-violin-concerto }
+      - { en: "Sibelius – Violin Concerto in D minor", tr: "Sibelius – Re minör Keman Konçertosu", de: "Sibelius – Violinkonzert d-Moll", piece: sibelius-violin-concerto }
+      - { en: "Tchaikovsky – Violin Concerto in D major", tr: "Çaykovski – Re majör Keman Konçertosu", de: "Tschaikowsky – Violinkonzert D-Dur", piece: tchaikovsky-violin-concerto }
+    answer: 0
+    fact:
+      en: "Pál Szinyei Merse painted *Picnic in May* in 1873; the concerto’s finale has a Hungarian flavour, a nod to Joachim, who was Hungarian."
+      tr: "Pál Szinyei Merse *Mayıs Pikniği*’ni 1873’te yaptı; konçertonun finalindeki Macar havası, Macar olan Joachim’e bir selam."
+      de: "Pál Szinyei Merse malte *Picknick im Mai* 1873; das Finale des Konzerts hat ungarisches Kolorit, eine Verbeugung vor dem Ungarn Joachim."
+    links: [brahms-violin-concerto]
+    source: "app: content/en/pieces/brahms-violin-concerto.md (painting, pairing_note; The big picture); content/research/brahms-violin-concerto.md §3"

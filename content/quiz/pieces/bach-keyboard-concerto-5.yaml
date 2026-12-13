@@ -1,0 +1,102 @@
+piece: bach-keyboard-concerto-5
+questions:
+  - id: bach-keyboard-concerto-5-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the famous Largo of Bach’s F minor keyboard concerto, what do the strings do under the harpsichord’s melody?"
+      tr: "Bach’ın Fa minör klavye konçertosunun ünlü Largo’sunda yaylılar klavsenin ezgisinin altında ne yapıyor?"
+      de: "Was tun die Streicher im berühmten Largo von Bachs Cembalokonzert f-Moll unter der Melodie des Cembalos?"
+    options:
+      - { en: "Pluck soft chords", tr: "Parmakla hafif akorlar çekiyor", de: "Sie zupfen leise Akkorde" }
+      - { en: "Hold long notes with mutes", tr: "Sürdinle uzun notalar tutuyor", de: "Sie halten lange Töne mit Dämpfer" }
+      - { en: "Play the tune in canon", tr: "Ezgiyi kanon hâlinde çalıyor", de: "Sie spielen die Melodie im Kanon" }
+      - { en: "Stay silent", tr: "Susuyor", de: "Sie schweigen" }
+    answer: 0
+    fact:
+      en: "A harpsichord cannot hold a note as an oboe or a voice can, so Bach keeps the line alive with trills, turns and little runs."
+      tr: "Klavsen bir notayı obua ya da insan sesi gibi uzatamaz; Bach da çizgiyi trillerle, grupetolarla ve küçük koşularla canlı tutuyor."
+      de: "Ein Cembalo kann einen Ton nicht halten wie eine Oboe oder eine Stimme, also hält Bach die Linie mit Trillern, Doppelschlägen und kleinen Läufen lebendig."
+    links: [bach-keyboard-concerto-5]
+    source: "app: content/en/pieces/bach-keyboard-concerto-5.md (II. Largo; Threads)"
+
+  - id: bach-keyboard-concerto-5-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The Largo of this concerto has been heard on its own in films, among them a 1986 Woody Allen film. Which?"
+      tr: "Bu konçertonun Largo’su filmlerde de tek başına kullanıldı; bunlardan biri Woody Allen’ın 1986 tarihli filmi. Hangisi?"
+      de: "Das Largo dieses Konzerts erklang auch für sich allein in Filmen, darunter in einem Film von Woody Allen aus dem Jahr 1986. In welchem?"
+    options:
+      - { en: "Hannah and Her Sisters", tr: "Hannah ve Kız Kardeşleri", de: "Hannah und ihre Schwestern" }
+      - { en: "Annie Hall", tr: "Annie Hall", de: "Der Stadtneurotiker" }
+      - { en: "Manhattan", tr: "Manhattan", de: "Manhattan" }
+      - { en: "Radio Days", tr: "Radyo Günleri", de: "Radio Days" }
+    answer: 0
+    fact:
+      en: "The same music opens Bach’s cantata “Ich steh mit einem Fuß im Grabe” (I stand with one foot in the grave), where an oboe sings the melody."
+      tr: "Aynı müzik Bach’ın “Ich steh mit einem Fuß im Grabe” (Bir ayağım mezarda) kantatını da açıyor; orada ezgiyi bir obua söylüyor."
+      de: "Dieselbe Musik eröffnet Bachs Kantate „Ich steh mit einem Fuß im Grabe“; dort singt eine Oboe die Melodie."
+    links: [bach-keyboard-concerto-5]
+    source: "app: content/en/pieces/bach-keyboard-concerto-5.md (The big picture). German film titles: https://de.wikipedia.org/wiki/Hannah_und_ihre_Schwestern ; https://de.wikipedia.org/wiki/Der_Stadtneurotiker"
+
+  - id: bach-keyboard-concerto-5-q3
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The outer movements probably come from a lost violin concerto in G minor. What clue did Bach leave in his manuscript?"
+      tr: "Dış bölümler büyük olasılıkla kayıp bir Sol minör keman konçertosundan geliyor. Bach el yazmasında nasıl bir ipucu bıraktı?"
+      de: "Die Ecksätze stammen wohl aus einem verschollenen Violinkonzert g-Moll. Welchen Hinweis hinterließ Bach in seiner Handschrift?"
+    options:
+      - { en: "Notes first written a step too high", tr: "Önce bir derece tize yazılmış notalar", de: "Zuerst einen Ton zu hoch notiert" }
+      - { en: "A title naming the violin", tr: "Kemanı anan bir başlık", de: "Ein Titel, der die Violine nennt" }
+      - { en: "A note to his copyist", tr: "Kopyacısına bir not", de: "Eine Notiz an seinen Kopisten" }
+      - { en: "A spare violin part", tr: "Yedek bir keman partisi", de: "Eine zusätzliche Violinstimme" }
+    answer: 0
+    fact:
+      en: "He wrote the notes as if copying from a G minor original, then corrected them; violinists today play a reconstruction of that concerto."
+      tr: "Notaları Sol minör bir asıldan kopyalıyormuş gibi yazıp sonra düzeltti; kemancılar bugün o konçertonun yeniden kurulmuş hâlini çalıyor."
+      de: "Er schrieb sie, als kopiere er aus einer Vorlage in g-Moll, und korrigierte sie dann; heute spielen Geigerinnen und Geiger eine Rekonstruktion dieses Konzerts."
+    links: [bach-keyboard-concerto-5]
+    source: "app: content/en/pieces/bach-keyboard-concerto-5.md (The big picture)"
+
+  - id: bach-keyboard-concerto-5-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The first bars of the Largo almost match the opening of a flute concerto by a friend of Bach. Who?"
+      tr: "Largo’nun ilk ölçüleri, Bach’ın bir dostunun flüt konçertosunun açılışıyla neredeyse aynı. Kimin?"
+      de: "Die ersten Takte des Largos gleichen fast dem Beginn eines Flötenkonzerts von einem Freund Bachs. Von wem?"
+    options:
+      - { en: "Georg Philipp Telemann", tr: "Georg Philipp Telemann", de: "Georg Philipp Telemann" }
+      - { en: "George Frideric Handel", tr: "Georg Friedrich Händel", de: "Georg Friedrich Händel" }
+      - { en: "Antonio Vivaldi", tr: "Antonio Vivaldi", de: "Antonio Vivaldi" }
+      - { en: "Johann Pachelbel", tr: "Johann Pachelbel", de: "Johann Pachelbel" }
+    answer: 0
+    fact:
+      en: "The Largo itself probably began as the slow movement of a lost oboe concerto."
+      tr: "Largo’nun kendisi de büyük olasılıkla kayıp bir obua konçertosunun ağır bölümü olarak doğdu."
+      de: "Das Largo selbst begann wahrscheinlich als langsamer Satz eines verschollenen Oboenkonzerts."
+    links: [bach-keyboard-concerto-5]
+    source: "app: content/en/pieces/bach-keyboard-concerto-5.md (The big picture, Threads)"
+
+  - id: bach-keyboard-concerto-5-q5
+    format: painting
+    difficulty: friendly
+    image: bach-keyboard-concerto-5
+    prompt:
+      en: "A woman plays a small keyboard instrument while a bass viol waits nearby: keyboard and strings. Which piece does this painting go with in DailyClassical?"
+      tr: "Bir kadın küçük bir klavyeli çalgı çalıyor, yanında bir bas viyol bekliyor: klavye ve yaylı. Tablo DailyClassical’da hangi esere eşlik ediyor?"
+      de: "Eine Frau spielt ein kleines Tasteninstrument, daneben wartet eine Bassgambe: Tasten und Streicher. Zu welchem Werk gehört das Bild in DailyClassical?"
+    options:
+      - { piece: bach-keyboard-concerto-5, en: "Bach: Keyboard Concerto No. 5", tr: "Bach: 5. Klavye Konçertosu", de: "Bach: Cembalokonzert Nr. 5" }
+      - { piece: bach-keyboard-partita-6, en: "Bach: Partita No. 6", tr: "Bach: 6. Partita", de: "Bach: Partita Nr. 6" }
+      - { piece: bach-cello-suite-1, en: "Bach: Cello Suite No. 1", tr: "Bach: 1. Çello Süiti", de: "Bach: Cellosuite Nr. 1" }
+      - { piece: bach-brandenburg-concerto-3, en: "Bach: Brandenburg Concerto No. 3", tr: "Bach: 3. Brandenburg Konçertosu", de: "Bach: Brandenburgisches Konzert Nr. 3" }
+    answer: 0
+    fact:
+      en: "It is Vermeer’s Young Woman seated at a Virginal, painted around 1670–72; a virginal belongs to the harpsichord family."
+      tr: "Tablo Vermeer’in 1670–72 dolaylarında yaptığı “Virjinal Başında Oturan Genç Kadın”; virjinal, klavsen ailesinden bir çalgı."
+      de: "Es ist Vermeers „Sitzende Virginalspielerin“, gemalt um 1670–1672; das Virginal gehört zur Familie des Cembalos."
+    links: [bach-keyboard-concerto-5]
+    source: "app: content/en/pieces/bach-keyboard-concerto-5.md (painting, pairing_note)"

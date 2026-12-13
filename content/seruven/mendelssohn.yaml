@@ -1,0 +1,401 @@
+# Generated from content/drafts/seruven/mendelssohn.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: mendelssohn
+moments:
+- id: mendelssohn-a
+  letter: A
+  free: true
+  year: 1821
+  title:
+    en: A boy at Goethe’s piano
+    tr: Goethe’nin piyanosunda bir çocuk
+    de: Ein Junge an Goethes Klavier
+  place:
+    en: Weimar · November 1821
+    tr: Weimar · Kasım 1821
+    de: Weimar · November 1821
+  hook_image: mendelssohn-A
+  cards:
+  - kind: hook
+    text:
+      en: A twelve-year-old from Berlin plays the piano for the most famous writer in Germany. Goethe is seventy-two.
+      tr: Berlinli on iki yaşında bir çocuk, Almanya’nın en ünlü yazarına piyano çalıyor. Goethe yetmiş iki yaşında.
+      de: Ein Zwölfjähriger aus Berlin spielt dem berühmtesten Dichter Deutschlands auf dem Klavier vor. Goethe ist zweiundsiebzig.
+    status: D
+  - kind: text
+    text:
+      en: His composition teacher was Carl Friedrich Zelter, head of the Berlin Singakademie and an old friend of Goethe. On 26 October 1821 Zelter wrote to Weimar that he would like to show his “dearest pupil”, Felix Mendelssohn, Goethe’s face.
+      tr: Kompozisyon hocası, Berlin Singakademie’nin başındaki Carl Friedrich Zelter’di; Goethe’nin de eski bir dostuydu. Zelter 26 Ekim 1821’de Weimar’a yazdığı mektupta, “en sevgili öğrencisi” Felix Mendelssohn’a Goethe’nin yüzünü göstermek istediğini bildirdi.
+      de: Sein Kompositionslehrer war Carl Friedrich Zelter, Leiter der Berliner Singakademie und ein alter Freund Goethes. Am 26. Oktober 1821 schrieb Zelter nach Weimar, er wolle seinem „liebsten Schüler“, Felix Mendelssohn, gern noch Goethes Antlitz zeigen.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Zelter.jpg
+      credit: Carl Joseph Begas, Carl Friedrich Zelter, 1827
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'One afternoon Felix played for Goethe for more than two hours: Bach fugues and improvisations of his own. In a letter home he reported that the poet was very friendly and looked nothing like his portraits. He stayed sixteen days.'
+      tr: 'Felix bir öğleden sonra Goethe’ye iki saatten uzun süre çaldı: Bach füglerini ve kendi doğaçlamalarını. Eve yazdığı mektupta şairin çok dostça davrandığını ve portrelerine hiç benzemediğini anlattı. On altı gün kaldı.'
+      de: 'An einem Nachmittag spielte Felix Goethe mehr als zwei Stunden lang vor: Fugen von Bach und eigene Improvisationen. In einem Brief nach Hause berichtete er, der Dichter sei sehr freundlich und sehe seinen Bildnissen gar nicht ähnlich. Er blieb sechzehn Tage.'
+    status: D
+  - kind: text
+    text:
+      en: Goethe tested him. Felix sight-read a small Mozart manuscript with ease. Then Goethe brought out a sheet so smudged it was hard to read. Zelter recognised Beethoven’s handwriting. Felix stumbled once, then played it through without a mistake.
+      tr: Goethe onu sınadı. Felix küçük bir Mozart el yazmasını ilk görüşte rahatça çaldı. Sonra Goethe öyle lekeli bir sayfa çıkardı ki okumak zordu. Zelter, Beethoven’ın el yazısını tanıdı. Felix bir kez takıldı, sonra baştan sona hatasız çaldı.
+      de: Goethe stellte ihn auf die Probe. Ein kleines Mozart-Autograph spielte Felix mühelos vom Blatt. Dann holte Goethe ein so verschmiertes Blatt hervor, dass man es kaum lesen konnte. Zelter erkannte Beethovens Handschrift. Felix stolperte einmal und spielte es dann fehlerfrei durch.
+    status: P
+  - kind: text
+    text:
+      en: Lobe also remembered Goethe comparing the boy with Mozart, whom he had heard as a child prodigy in Frankfurt. What Felix could already do, Goethe said, was to that Mozart as grown-up talk is to a child’s prattle.
+      tr: Lobe, Goethe’nin çocuğu Frankfurt’ta harika çocukken dinlediği Mozart’la karşılaştırdığını da hatırlıyordu. Goethe’ye göre Felix’in şimdiden yapabildikleri, o zamanki Mozart’ın yanında, bir yetişkinin konuşması ile bir çocuğun agucuğu gibiydi.
+      de: Lobe erinnerte sich auch daran, dass Goethe den Jungen mit Mozart verglich, den er als Wunderkind in Frankfurt gehört hatte. Was Felix schon könne, verhalte sich zu jenem Mozart wie die Rede eines Erwachsenen zum Lallen eines Kindes.
+    status: P
+  - kind: text
+    text:
+      en: Felix was delighted. “Every morning I get a kiss from the author of Faust and Werther,” he wrote to his family, “and every afternoon two kisses from my friend and father Goethe.”
+      tr: 'Felix çok mutluydu. Ailesine şöyle yazdı: “Her sabah *Faust*’un ve *Werther*’in yazarından bir öpücük alıyorum, her öğleden sonra da dostum ve babam Goethe’den iki öpücük.”'
+      de: Felix war glücklich. Jeden Morgen, schrieb er nach Hause, bekomme er vom Verfasser des *Faust* und des *Werther* einen Kuss und jeden Nachmittag zwei Küsse von seinem Freund und Vater Goethe.
+    status: D
+  - kind: text
+    text:
+      en: Felix came back several times. On his last visit, in May 1830, he played Goethe the first movement of Beethoven’s Fifth on the piano. Goethe found it “very grand, quite wild”. When they parted, the old poet kissed him.
+      tr: Felix birkaç kez yeniden geldi. Son ziyaretinde, Mayıs 1830’da, Goethe’ye piyanoda Beethoven’ın 5. Senfonisi’nin ilk bölümünü çaldı. Goethe eseri “çok büyük, çılgınca” buldu. Ayrılırken yaşlı şair onu öptü.
+      de: Felix kam noch mehrmals wieder. Bei seinem letzten Besuch im Mai 1830 spielte er Goethe den ersten Satz von Beethovens 5. Sinfonie auf dem Klavier vor. Goethe fand ihn sehr groß und ganz wild. Beim Abschied küsste ihn der alte Dichter.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Mendelssohn_plays_to_Goethe,_1830.jpg
+      credit: Moritz Daniel Oppenheim, Mendelssohn plays to Goethe, 1830, painted 1864
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: listen
+    piece: mendelssohn-octet
+    text:
+      en: 'At sixteen Felix wrote his Octet. Its scherzo is thought to come from Goethe’s *Faust*: a night of spirits and fairies that ends with everything vanishing.'
+      tr: 'Felix on altı yaşında Yaylı Sekizli’sini yazdı. Skerzosunun Goethe’nin *Faust*’undan esinlendiği düşünülüyor: Ruhların ve perilerin gecesi, sonunda her şey kaybolup gidiyor.'
+      de: 'Mit sechzehn schrieb Felix sein Oktett. Das Scherzo soll auf Goethes *Faust* zurückgehen: eine Nacht der Geister und Elfen, an deren Ende alles verschwindet.'
+    status: P
+  - kind: sources
+    items:
+    - Karl Mendelssohn Bartholdy, *Goethe and Mendelssohn*, trans. M. E. von Glehn (1872), with J. C. Lobe’s reminiscences (1867)
+    - Felix’s letter of 6 November 1821
+    - Goethe–Zelter correspondence
+- id: mendelssohn-b
+  letter: B
+  free: false
+  year: 1829
+  title:
+    en: The Passion that came back
+    tr: Geri dönen Passion
+    de: Die Passion, die zurückkam
+  place:
+    en: Berlin · 11 March 1829
+    tr: Berlin · 11 Mart 1829
+    de: Berlin · 11. März 1829
+  hook_image: mendelssohn-B
+  cards:
+  - kind: hook
+    text:
+      en: 'A twenty-year-old conducts a work not heard since Bach’s own day: the *St Matthew Passion*.'
+      tr: 'Yirmi yaşında bir genç, Bach’ın kendi zamanından beri çalınmamış bir eseri yönetiyor: *Matta Pasyonu*’nu.'
+      de: 'Ein Zwanzigjähriger dirigiert ein Werk, das seit Bachs Zeiten niemand mehr gehört hat: die *Matthäus-Passion*.'
+    status: P
+  - kind: text
+    text:
+      en: After Bach’s death in 1750 his Passion lay almost forgotten in manuscript. At Christmas 1823 Felix’s grandmother, Bella Salomon, gave the fourteen-year-old a copy of the score. He studied it for years.
+      tr: Bach’ın 1750’deki ölümünden sonra *Matta Pasyonu* el yazması halinde neredeyse unutulmuştu. 1823 Noeli’nde Felix’in büyükannesi Bella Salomon, on dört yaşındaki torununa eserin partisyonunun bir kopyasını hediye etti. Felix yıllarca bu partisyonu inceledi.
+      de: Nach Bachs Tod 1750 lag die Passion fast vergessen in Handschriften. Zu Weihnachten 1823 schenkte Felix’ Großmutter Bella Salomon dem Vierzehnjährigen eine Abschrift der Partitur. Er studierte sie jahrelang.
+    status: P
+  - kind: text
+    text:
+      en: 'In January 1829 the actor and singer Eduard Devrient came to Felix early one morning with a plan: they would perform it. Together they went to Zelter, who doubted it could be done but in the end lent them his Singakademie choir.'
+      tr: 'Ocak 1829’da oyuncu ve şarkıcı Eduard Devrient bir sabah erkenden Felix’e bir planla geldi: Eseri seslendireceklerdi. Birlikte Zelter’e gittiler. Zelter bunun yapılabileceğinden kuşkuluydu, ama sonunda Singakademie korosunu onlara verdi.'
+      de: 'Im Januar 1829 kam der Schauspieler und Sänger Eduard Devrient eines frühen Morgens mit einem Plan zu Felix: Sie würden die Passion aufführen. Gemeinsam gingen sie zu Zelter, der zweifelte, ob das zu machen sei, ihnen aber schließlich seinen Chor der Singakademie überließ.'
+    status: D
+  - kind: text
+    text:
+      en: Felix cut the work to about half its length, keeping the drama and dropping many arias and chorales. Devrient sang Jesus. Felix accompanied the recitatives at a fortepiano. On 11 March 1829 the Singakademie hall was full.
+      tr: Felix eseri yaklaşık yarı uzunluğuna indirdi; dramı korudu, pek çok aryayı ve korali çıkardı. İsa’yı Devrient söyledi. Resitatiflere Felix bir fortepiyanoda eşlik etti. 11 Mart 1829’da Singakademie’nin salonu tıklım tıklımdı.
+      de: Felix kürzte das Werk auf etwa die Hälfte; er behielt das Drama und strich viele Arien und Choräle. Devrient sang den Jesus. Die Rezitative begleitete Felix am Hammerflügel. Am 11. März 1829 war der Saal der Singakademie voll.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Gaertner2.jpg
+      credit: Eduard Gaertner, the Singakademie building in Berlin, 1843
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Felix had been baptised a Protestant as a child; his grandfather was the Jewish philosopher Moses Mendelssohn. Devrient, who wrote down his memories forty years later, says Felix seldom spoke of his origins. One remark during those weeks was an exception.
+      tr: Felix çocukken Protestan olarak vaftiz edilmişti; dedesi Yahudi filozof Moses Mendelssohn’du. Anılarını kırk yıl sonra yazan Devrient’e göre Felix kökeninden pek söz etmezdi. O haftalarda söylediği bir söz bunun istisnasıydı.
+      de: Felix war als Kind protestantisch getauft worden; sein Großvater war der jüdische Philosoph Moses Mendelssohn. Devrient, der seine Erinnerungen vierzig Jahre später aufschrieb, berichtet, Felix habe selten von seiner Herkunft gesprochen. Eine Bemerkung aus jenen Wochen war eine Ausnahme.
+    status: D
+  - kind: quote
+    text:
+      en: "“To think that it should be an actor and a Jewish boy who give people back the greatest Christian music!”"
+      tr: "“İnsanlara en büyük Hristiyan müziğini geri getirenlerin bir oyuncuyla bir Yahudi oğlan olması gerekiyormuş!”"
+      de: "„… dass es ein Komödiant und ein Judenjunge sein müssen, die den Leuten die größte christliche Musik wiederbringen!“"
+    original: "„… daß es ein Komödiant und ein Judenjunge sein müssen, die den Leuten die größte christliche Musik wiederbringen!“"
+    attribution:
+      en: Felix Mendelssohn, as remembered by Eduard Devrient
+      tr: Felix Mendelssohn, Eduard Devrient’in anılarından
+      de: Felix Mendelssohn, nach der Erinnerung Eduard Devrients
+    status: P
+  - kind: text
+    text:
+      en: The performance was repeated on 21 March, Bach’s birthday, to an equally full hall. Zelter conducted a third on Good Friday. Within weeks the Passion was sung in Frankfurt too. Bach’s music was on its way back into concert life.
+      tr: Konser 21 Mart’ta, Bach’ın doğum gününde, yine dolu bir salonda tekrarlandı. Zelter üçüncüsünü Kutsal Cuma’da yönetti. Birkaç hafta içinde *Pasyon* Frankfurt’ta da söylendi. Bach’ın müziği konser hayatına geri dönüyordu.
+      de: Am 21. März, Bachs Geburtstag, wurde die Aufführung wiederholt, vor einem ebenso vollen Saal. Am Karfreitag dirigierte Zelter eine dritte. Wenige Wochen später erklang die Passion auch in Frankfurt. Bachs Musik kehrte ins Konzertleben zurück.
+    status: D
+  - kind: listen
+    piece: bach-keyboard-concerto-1
+    text:
+      en: The Bach revival went on in the family. Fanny played this concerto in Berlin in 1824; Felix played it in Leipzig in 1835.
+      tr: Bach’ı yeniden keşif ailede sürdü. Fanny bu konçertoyu 1824’te Berlin’de çaldı; Felix de 1835’te Leipzig’de.
+      de: Die Bach-Renaissance setzte sich in der Familie fort. Fanny spielte dieses Konzert 1824 in Berlin, Felix 1835 in Leipzig.
+    status: D
+  - kind: sources
+    items:
+    - Eduard Devrient, *Meine Erinnerungen an Felix Mendelssohn-Bartholdy* (1869)
+    - the Sing-Akademie zu Berlin and the 1829 performances, as summarised in reference works
+- id: mendelssohn-c
+  letter: C
+  free: false
+  year: 1842
+  title:
+    en: A song at Buckingham Palace
+    tr: Buckingham Sarayı’nda bir şarkı
+    de: Ein Lied im Buckingham Palace
+  place:
+    en: London · 9 July 1842
+    tr: Londra · 9 Temmuz 1842
+    de: London · 9. Juli 1842
+  hook_image: mendelssohn-C
+  cards:
+  - kind: hook
+    text:
+      en: At Buckingham Palace, Queen Victoria sings Mendelssohn a song published under his name. He did not write it.
+      tr: Kraliçe Victoria, Buckingham Sarayı’nda Mendelssohn’a onun adıyla yayımlanmış bir şarkı söylüyor. Şarkıyı o yazmadı.
+      de: Im Buckingham Palace singt Queen Victoria Mendelssohn ein Lied vor, das unter seinem Namen erschienen ist. Geschrieben hat er es nicht.
+    status: D
+  - kind: text
+    text:
+      en: Mendelssohn visited Britain many times, and London loved him. In 1842 Prince Albert asked him to the palace to try the organ before he left. Albert played a chorale from memory, pedals and all; then Felix played.
+      tr: Mendelssohn Britanya’yı defalarca ziyaret etti ve Londra onu çok sevdi. 1842’de Prens Albert, ayrılmadan önce saraydaki orgu denemesi için onu davet etti. Albert ezbere, pedallarıyla birlikte bir koral çaldı; ardından Felix çaldı.
+      de: Mendelssohn reiste viele Male nach Großbritannien, und London liebte ihn. 1842 lud Prinz Albert ihn in den Palast ein, damit er vor seiner Abreise die Orgel ausprobiere. Albert spielte auswendig einen Choral, mit Pedal; dann spielte Felix.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Franz_Xaver_Winterhalter_(1805-73)_-_Prince_Albert_(1819-61)_-_RCIN_401412_-_Royal_Collection.jpg
+      credit: Winterhalter, Prince Albert, 1842
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: The Queen came in alone, in a simple morning dress. The wind had scattered sheets of music across the room, and she knelt to gather them. Before singing, she asked for the parrot to be taken out. Felix carried the cage himself.
+      tr: Kraliçe yalnız başına, sade bir sabah elbisesiyle içeri girdi. Rüzgâr nota sayfalarını odaya dağıtmıştı; kraliçe diz çöküp onları topladı. Şarkı söylemeden önce papağanın dışarı çıkarılmasını istedi. Kafesi Felix kendisi taşıdı.
+      de: Die Queen kam allein herein, in einem schlichten Morgenkleid. Der Wind hatte Notenblätter im Zimmer verstreut, und sie kniete nieder, um sie aufzusammeln. Bevor sie sang, ließ sie den Papagei hinausbringen. Den Käfig trug Felix selbst hinaus.
+    status: D
+  - kind: text
+    text:
+      en: From a set of songs printed under Felix’s name in the 1820s she chose “Italien”, to words by Grillparzer. She sang it well, he wrote, apart from one wrong note. But the song was by his sister Fanny.
+      tr: Felix’in adıyla 1820’lerde basılmış bir şarkı derlemesinden, sözleri Grillparzer’e ait “Italien”i seçti. Felix’in yazdığına göre, tek bir yanlış nota dışında güzel söyledi. Oysa şarkı ablası Fanny’nindi.
+      de: Aus einer Liedersammlung, die in den 1820er-Jahren unter Felix’ Namen erschienen war, wählte sie „Italien“ nach Worten von Grillparzer. Sie sang es gut, schrieb er, bis auf einen falschen Ton. Doch das Lied stammte von seiner Schwester Fanny.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Fanny_Hensel_1842.jpg
+      credit: Moritz Daniel Oppenheim, Fanny Hensel, 1842
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Fanny was four years older and a fine composer too. But in 1820 their father had written to her that music might become Felix’s profession, while for her it could only be an ornament. So her songs had appeared under her brother’s name.
+      tr: Fanny ondan dört yaş büyüktü ve o da iyi bir besteciydi. Ama babaları 1820’de ona, müziğin belki Felix’in mesleği olacağını, kendisi içinse ancak bir süs olabileceğini yazmıştı. Bu yüzden şarkıları kardeşinin adıyla yayımlanmıştı.
+      de: Fanny war vier Jahre älter und ebenfalls eine bedeutende Komponistin. Doch der Vater hatte ihr 1820 geschrieben, die Musik werde vielleicht Felix’ Beruf, für sie aber könne und müsse sie nur Zierde sein. So waren ihre Lieder unter dem Namen des Bruders erschienen.
+    status: D
+  - kind: text
+    text:
+      en: Felix had to confess. “I found it very hard,” he told his mother, “but pride must have a fall.” Then he asked the Queen to sing one of his own songs, and she sang it, he reported, “really quite faultlessly”.
+      tr: Felix itiraf etmek zorunda kaldı. Annesine “Bu bana çok zor geldi,” diye yazdı, “ama kibrin sonu düşüştür.” Sonra kraliçeden kendi şarkılarından birini söylemesini rica etti; kraliçe, Felix’in anlattığına göre, onu “gerçekten kusursuz” söyledi.
+      de: Felix musste gestehen. Das sei ihm sehr schwer gefallen, schrieb er der Mutter, aber Hochmut komme vor dem Fall. Dann bat er die Queen, eines seiner eigenen Lieder zu singen, und sie sang es, so berichtete er, wirklich ganz fehlerlos.
+    status: D
+  - kind: text
+    text:
+      en: "“Oh, if only I had not been so frightened,” she said; “generally I have such a long breath.” Albert gave Felix a ring engraved “V. R. 1842”. Before he left, Felix asked permission to dedicate a symphony to the Queen."
+      tr: Kraliçe “Ah, keşke bu kadar heyecanlanmasaydım,” dedi, “normalde nefesim çok uzundur.” Albert, Felix’e üzerinde “V. R. 1842” yazan bir yüzük verdi. Felix ayrılmadan önce bir senfonisini kraliçeye ithaf etmek için izin istedi.
+      de: Wenn sie nur nicht so ängstlich gewesen wäre, sagte die Queen, sonst habe sie einen so langen Atem. Albert schenkte Felix einen Ring mit der Gravur „V. R. 1842“. Vor dem Abschied bat Felix um die Erlaubnis, der Queen eine Sinfonie zu widmen.
+    status: D
+  - kind: listen
+    piece: mendelssohn-symphony-3
+    text:
+      en: The symphony was the “Scottish”, begun in a ruined chapel in Edinburgh in 1829 and finished in 1842. The Queen accepted the dedication.
+      tr: 'Bu senfoni *İskoç* Senfonisi’ydi: 1829’da Edinburgh’da yıkık bir şapelde başlanmış, 1842’de tamamlanmıştı. Kraliçe ithafı kabul etti.'
+      de: Es war die *Schottische*, 1829 in einer verfallenen Kapelle in Edinburgh begonnen und 1842 vollendet. Die Queen nahm die Widmung an.
+    status: D
+  - kind: sources
+    items:
+    - Felix Mendelssohn to his mother, 19 July 1842, in Sebastian Hensel, *The Mendelssohn Family*, vol. 2 (1881)
+    - Queen Victoria’s journal, 9 July 1842
+    - Abraham Mendelssohn to Fanny, 16 July 1820
+- id: mendelssohn-e
+  letter: E
+  free: false
+  year: 1846
+  title:
+    en: "*Elijah*"
+    tr: "*İlyas*"
+    de: "*Elias*"
+  place:
+    en: Birmingham Town Hall · 26 August 1846
+    tr: Birmingham Belediye Binası · 26 Ağustos 1846
+    de: Rathaus von Birmingham · 26. August 1846
+  hook_image: mendelssohn-E
+  cards:
+  - kind: hook
+    text:
+      en: Half past eleven in the morning. Mendelssohn steps up to conduct his new oratorio, *Elijah*, before some two thousand people.
+      tr: Sabah on bir buçuk. Mendelssohn yeni oratoryosu *İlyas*’ı yönetmek için iki bin kadar dinleyicinin önüne çıkıyor.
+      de: Halb zwölf am Vormittag. Mendelssohn tritt vor rund zweitausend Menschen, um sein neues Oratorium *Elias* zu dirigieren.
+    status: D
+  - kind: text
+    text:
+      en: In June 1845 the Birmingham Festival asked him to conduct its next festival and, if he could, to bring a new oratorio. He had first spoken of an *Elijah* in 1836. His boyhood friend Julius Schubring helped him build the text from the Bible.
+      tr: Haziran 1845’te Birmingham Festivali ondan bir sonraki festivali yönetmesini ve mümkünse yeni bir oratoryo getirmesini istedi. Bir *İlyas* fikrinden ilk kez 1836’da söz etmişti. Çocukluk arkadaşı Julius Schubring, metni Kutsal Kitap’tan derlemesine yardım etti.
+      de: Im Juni 1845 bat das Birmingham Festival ihn, das nächste Fest zu dirigieren und, wenn möglich, ein neues Oratorium mitzubringen. Von einem *Elias* hatte er schon 1836 gesprochen. Sein Jugendfreund Julius Schubring half ihm, den Text aus der Bibel zusammenzustellen.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Manuscript_of_Mendelssohn%27s_Oratorio_%27Elijah%27.jpg
+      credit: A page of the Elijah manuscript, 1846
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: The Austrian bass Joseph Staudigl sang the prophet. For two and a half hours, Mendelssohn wrote, there was not the slightest sound from the audience. Eight numbers had to be sung twice, four choruses and four arias.
+      tr: Peygamberi Avusturyalı bas Joseph Staudigl söyledi. Mendelssohn’un yazdığına göre iki buçuk saat boyunca dinleyicilerden en ufak bir ses çıkmadı. Sekiz bölüm, dört koro ve dört arya, yeniden söylenmek zorunda kaldı.
+      de: Den Propheten sang der österreichische Bass Joseph Staudigl. Zweieinhalb Stunden lang, schrieb Mendelssohn, sei aus dem Publikum nicht der leiseste Laut zu hören gewesen. Acht Nummern mussten wiederholt werden, vier Chöre und vier Arien.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Josef_Staudigl_Kriehuber.jpg
+      credit: Josef Kriehuber, Joseph Staudigl, lithograph, 1846
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: quote
+    text:
+      en: "“Never was there a more complete triumph – never a more thorough and speedy recognition of a great work of art.”"
+      tr: "“Hiçbir zafer bundan daha eksiksiz, büyük bir sanat eserinin değeri hiçbir zaman bundan daha tam ve hızlı anlaşılmamıştı.”"
+      de: "„Nie gab es einen vollkommeneren Triumph – nie eine gründlichere und raschere Anerkennung eines großen Kunstwerks.“"
+    original: "“Never was there a more complete triumph – never a more thorough and speedy recognition of a great work of art.”"
+    attribution:
+      en: "*The Times*, on the first performance of *Elijah*, 1846"
+      tr: "*The Times*, *İlyas*’ın ilk seslendirilişi üzerine, 1846"
+      de: "*The Times* über die Uraufführung des *Elias*, 1846"
+    status: D
+  - kind: text
+    text:
+      en: 'Afterwards he took friends along a canal among coal and cinder heaps, “the prettiest walk in Birmingham”, he joked. To his brother Paul he wrote: “No work of mine ever went so admirably the first time of execution.”'
+      tr: 'Konserden sonra dostlarını kömür ve cüruf yığınları arasından geçen bir kanal boyunca yürüyüşe çıkardı; şakayla buna “Birmingham’ın en güzel yürüyüşü” dedi. Kardeşi Paul’e şöyle yazdı: “Hiçbir eserim ilk seslendirilişinde bu kadar iyi gitmemişti.”'
+      de: 'Danach führte er Freunde einen Kanal entlang, zwischen Kohlen- und Schlackenhalden: den „hübschesten Spaziergang in Birmingham“, wie er scherzte. Seinem Bruder Paul schrieb er, keine seiner Arbeiten sei bei der ersten Aufführung so vortrefflich gegangen.'
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Felix_Mendelssohn_-_pen_and_ink_sketch_of_Birmingham_etc_from_a_letter_written_in_1840_(white).jpg
+      credit: Felix Mendelssohn, pen-and-ink sketch of Birmingham from a letter of 1840
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Still, he was not satisfied. Back in Leipzig, exhausted, he rewrote large parts over the winter, so that Elijah became “far more impressive and solemn”. The new version was first heard at Exeter Hall, London, on 16 April 1847.
+      tr: Yine de içine sinmemişti. Yorgun argın Leipzig’e döndü ve kış boyunca eserin büyük bölümlerini yeniden yazdı; İlyas artık “çok daha etkileyici ve ağırbaşlı” olmuştu. Yeni hali ilk kez 16 Nisan 1847’de Londra’daki Exeter Hall’da seslendirildi.
+      de: Zufrieden war er trotzdem nicht. Zurück in Leipzig, erschöpft, arbeitete er im Winter große Teile um, damit Elias eindrucksvoller und feierlicher werde. Die neue Fassung erklang zum ersten Mal am 16. April 1847 in der Exeter Hall in London.
+    status: D
+  - kind: text
+    text:
+      en: 'Queen Victoria and Prince Albert came on 23 April. The next day Albert wrote in German in his book of words: to the noble artist who, amid the Baal-worship of debased art, had kept faith, like another Elijah, with true art.'
+      tr: 'Kraliçe Victoria ve Prens Albert 23 Nisan’daki konsere geldi. Ertesi gün Albert, kendi metin kitapçığına Almanca şunu yazdı: Bozulmuş sanatın Baal’e tapınmasının ortasında, ikinci bir İlyas gibi gerçek sanata sadık kalan soylu sanatçıya.'
+      de: Am 23. April kamen Queen Victoria und Prinz Albert. Am Tag darauf schrieb Albert auf Deutsch in sein Textbuch eine Widmung an den edlen Künstler, der inmitten des Baalsdienstes einer verfälschten Kunst wie ein zweiter Elias der wahren Kunst treu geblieben sei.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Franz_Xaver_Winterhalter_(1805-73)_-_Prince_Albert_(1819-61)_-_RCIN_401412_-_Royal_Collection.jpg
+      credit: Franz Xaver Winterhalter, Prince Albert, 1842
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: listen
+    piece: mendelssohn-hebrides-overture
+    text:
+      en: It was the last of his ten visits to Britain. The first, in 1829, took him to the Hebrides and gave him the opening of this overture.
+      tr: Bu, Britanya’ya yaptığı on ziyaretin sonuncusuydu. İlki, 1829’da, onu Hebridler’e götürmüş ve bu uvertürün açılışını ona armağan etmişti.
+      de: Es war die letzte seiner zehn Reisen nach Großbritannien. Die erste führte ihn 1829 zu den Hebriden und schenkte ihm den Beginn dieser Ouvertüre.
+    status: D
+  - kind: sources
+    items:
+    - F. G. Edwards, *The History of Mendelssohn’s Oratorio ‘Elijah’* (1896)
+    - "*Letters of Felix Mendelssohn Bartholdy from 1833 to 1847*, trans. Lady Wallace (1863)"
+    - "*The Times*, August 1846"
+- id: mendelssohn-d
+  letter: D
+  free: false
+  year: 1847
+  title:
+    en: A summer without Fanny
+    tr: Fanny’siz bir yaz
+    de: Ein Sommer ohne Fanny
+  place:
+    en: Switzerland · summer 1847
+    tr: İsviçre · 1847 yazı
+    de: Schweiz · Sommer 1847
+  hook_image: mendelssohn-D
+  cards:
+  - kind: hook
+    text:
+      en: Felix Mendelssohn sits by a lake and paints watercolours. A few weeks earlier, his sister Fanny died.
+      tr: Felix Mendelssohn bir göl kıyısında oturmuş, suluboya resim yapıyor. Birkaç hafta önce ablası Fanny öldü.
+      de: Felix Mendelssohn sitzt an einem See und malt Aquarelle. Wenige Wochen zuvor ist seine Schwester Fanny gestorben.
+    status: D
+  - kind: text
+    text:
+      en: Fanny was four years older. As children they had learned music side by side, and all his life Felix valued her judgement. In Berlin she ran the family’s Sunday concerts, where much of her own music was first heard.
+      tr: Fanny ondan dört yaş büyüktü. Çocukken müziği yan yana öğrenmişlerdi; Felix ömrü boyunca onun yargısına değer verdi. Fanny Berlin’de ailenin pazar konserlerini yönetiyordu; kendi müziğinin çoğu ilk kez orada duyuldu.
+      de: Fanny war vier Jahre älter. Als Kinder hatten die beiden Seite an Seite Musik gelernt, und Felix schätzte ihr Urteil sein Leben lang. In Berlin leitete sie die sonntäglichen Konzerte der Familie, in denen viel von ihrer eigenen Musik zuerst erklang.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Fannymendelssohn-improved.jpg
+      credit: Wilhelm Hensel, drawing of Fanny, 1829
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: On 14 May 1847 she was rehearsing her choir in Berlin, playing the piano herself, when her hands fell powerless. She had suffered a stroke and died that night. The music was a cantata by Felix, *The First Walpurgis Night*.
+      tr: '14 Mayıs 1847’de Berlin’de korosuyla prova yapıyor, piyanoda kendisi eşlik ediyordu; birden elleri yanına düştü. Bir felç geçirmişti, o gece öldü. Çalıştıkları eser, Felix’in bir kantatıydı: *İlk Walpurgis Gecesi*.'
+      de: Am 14. Mai 1847 probte sie in Berlin mit ihrem Chor und spielte selbst Klavier, als ihr die Hände kraftlos herabsanken. Sie hatte einen Schlaganfall erlitten und starb in der Nacht. Geprobt wurde eine Kantate von Felix, *Die erste Walpurgisnacht*.
+    status: D
+  - kind: text
+    text:
+      en: 'The news reached Felix in Frankfurt. To Fanny’s husband, the painter Wilhelm Hensel, he wrote that he was “too much stunned yet by the blow” to write as he wished: “we have nothing left now but to weep from our inmost hearts.”'
+      tr: 'Haber Felix’e Frankfurt’ta ulaştı. Fanny’nin eşi, ressam Wilhelm Hensel’e, darbenin sersemliğinden henüz istediği gibi yazamadığını anlattı: “Artık yüreğimizin en derininden ağlamaktan başka bir şeyimiz kalmadı.”'
+      de: Die Nachricht erreichte Felix in Frankfurt. Fannys Mann, dem Maler Wilhelm Hensel, schrieb er, er sei von dem Schlag noch zu betäubt, um so zu schreiben, wie er wolle; nun bleibe ihnen nichts, als aus tiefstem Herzen zu weinen.
+    status: P
+  - kind: text
+    text:
+      en: In the summer the family went to Switzerland. Felix painted watercolours of lakes and mountains and wrote a string quartet in F minor, restless and dark from its first bars. It is often heard as a requiem for Fanny.
+      tr: Yazın aile İsviçre’ye gitti. Felix göllerin ve dağların suluboya resimlerini yaptı, ilk ölçülerinden itibaren huzursuz ve karanlık bir Fa minör yaylı dörtlü yazdı. Bu eser çoğu zaman Fanny için bir ağıt olarak dinlenir.
+      de: Im Sommer reiste die Familie in die Schweiz. Felix malte Aquarelle von Seen und Bergen und schrieb ein Streichquartett f-Moll, unruhig und dunkel vom ersten Takt an. Man hört es oft als Requiem für Fanny.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Ansicht_von_Luzern_-_Aquarell_Mendelsohn_1847FXD.jpg
+      credit: Felix Mendelssohn, View of Lucerne, watercolour, 1847
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Back in Leipzig he seemed older and exhausted. On 9 October he was taken ill with a violent headache, and further attacks followed. He died on 4 November 1847, aged 38, less than six months after his sister.
+      tr: Leipzig’e döndüğünde daha yaşlı ve bitkin görünüyordu. 9 Ekim’de şiddetli bir baş ağrısıyla hastalandı; ardından yeni krizler geldi. 4 Kasım 1847’de, ablasından altı ay bile geçmeden, 38 yaşında öldü.
+      de: Zurück in Leipzig wirkte er älter und erschöpft. Am 9. Oktober erkrankte er mit heftigen Kopfschmerzen, weitere Anfälle folgten. Er starb am 4. November 1847, mit 38 Jahren, keine sechs Monate nach seiner Schwester.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Felix_Mendelssohn_Bartholdy_by_Eduard_Magnus_(1833).jpg
+      credit: Eduard Magnus, Felix Mendelssohn, 1846
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: After a funeral service in Leipzig, he was taken to Berlin and buried in the Trinity churchyard, where Fanny lay beside their parents. A year before her death, she had at last begun publishing music under her own name.
+      tr: Leipzig’deki cenaze töreninden sonra Berlin’e götürüldü ve Fanny’nin anne babalarının yanında yattığı Kutsal Üçlü Mezarlığı’na gömüldü. Fanny ölümünden bir yıl önce, sonunda kendi adıyla müzik yayımlamaya başlamıştı.
+      de: Nach einer Trauerfeier in Leipzig wurde er nach Berlin gebracht und auf dem Dreifaltigkeitsfriedhof beigesetzt, wo Fanny neben den Eltern ruhte. Ein Jahr vor ihrem Tod hatte sie endlich begonnen, Musik unter eigenem Namen zu veröffentlichen.
+    status: D
+  - kind: listen
+    piece: mendelssohn-symphony-4
+    text:
+      en: In 1831 Felix had written to Fanny from Rome that his new symphony would be “the jolliest piece I have ever done”.
+      tr: Felix 1831’de Roma’dan Fanny’ye, yeni senfonisinin “o güne dek yaptığı en neşeli eser” olacağını yazmıştı.
+      de: 1831 hatte Felix Fanny aus Rom geschrieben, seine neue Sinfonie werde das lustigste Stück, das er je gemacht habe.
+    status: D
+  - kind: sources
+    items:
+    - Sebastian Hensel, *The Mendelssohn Family (1729–1847)*, vol. 2 (1881)
+    - Felix Mendelssohn’s letters of 1847
+    - R. Larry Todd and other biographies, as summarised in reference works

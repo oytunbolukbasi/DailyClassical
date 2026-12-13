@@ -1,0 +1,100 @@
+piece: rimsky-korsakov-capriccio-espagnol
+questions:
+  - id: rimsky-korsakov-capriccio-espagnol-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "To whom did Rimsky-Korsakov dedicate his Capriccio espagnol?"
+      tr: "Rimski-Korsakov İspanyol Kapriçyosu’nu kime ithaf etti?"
+      de: "Wem widmete Rimski-Korsakow sein Capriccio espagnol?"
+    options:
+      - { en: The 67 players of the orchestra, tr: Orkestranın 67 çalgıcısına, de: Den 67 Mitgliedern des Orchesters }
+      - { en: The King of Spain, tr: İspanya Kralı’na, de: Dem König von Spanien }
+      - { en: His late friend Borodin, tr: Ölen dostu Borodin’e, de: Seinem verstorbenen Freund Borodin }
+      - { en: His wife, tr: Karısına, de: Seiner Frau }
+    answer: 0
+    fact:
+      en: "At the first rehearsal the players began to applaud as soon as they finished the first movement; the printed score lists them all by name."
+      tr: "İlk provada çalgıcılar birinci bölümü bitirir bitirmez alkışlamaya başladı; basılı partisyonda hepsinin adı tek tek yazılı."
+      de: "Bei der ersten Probe applaudierten die Musiker, kaum dass der erste Satz zu Ende war; die gedruckte Partitur nennt sie alle mit Namen."
+    links: [rimsky-korsakov-capriccio-espagnol]
+    source: "app: content/en/pieces/rimsky-korsakov-capriccio-espagnol.md (The big picture); content/research/rimsky-korsakov-capriccio-espagnol.md §4"
+
+  - id: rimsky-korsakov-capriccio-espagnol-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Capriccio espagnol opens and closes with an alborada. What is an alborada?"
+      tr: "İspanyol Kapriçyosu bir alborada ile açılıp kapanıyor. Alborada nedir?"
+      de: "Das Capriccio espagnol beginnt und endet mit einer Alborada. Was ist eine Alborada?"
+    options:
+      - { en: A morning song to greet the sunrise, tr: Güneşi selamlayan bir sabah şarkısı, de: Ein Morgenlied zum Sonnenaufgang }
+      - { en: An evening serenade, tr: Bir akşam serenadı, de: Ein Abendständchen }
+      - { en: A bullfighters’ march, tr: Bir boğa güreşçisi marşı, de: Ein Stierkämpfermarsch }
+      - { en: A lament for the dead, tr: Ölüler için bir ağıt, de: Eine Totenklage }
+    answer: 0
+    fact:
+      en: "This one is in the manner of Asturias in northern Spain, and the Capriccio’s finale is a fandango from the same region."
+      tr: "Buradaki, kuzey İspanya’daki Asturias usulünde; Kapriçyo’nun finali de aynı bölgeden bir fandango."
+      de: "Diese hier ist nach Art Asturiens im Norden Spaniens gehalten, und das Finale des Capriccio ist ein Fandango aus derselben Gegend."
+    links: [rimsky-korsakov-capriccio-espagnol]
+    source: "app: content/en/pieces/rimsky-korsakov-capriccio-espagnol.md (I. Alborada; V. Fandango asturiano)"
+
+  - id: rimsky-korsakov-capriccio-espagnol-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the gypsy scene of Capriccio espagnol, solo instruments take turns with free, unaccompanied cadenzas. How many cadenzas?"
+      tr: "İspanyol Kapriçyosu’nun çingene sahnesinde solo çalgılar sırayla serbest, eşliksiz kadanslar çalıyor. Kaç kadans var?"
+      de: "In der Gitano-Szene des Capriccio espagnol spielen Soloinstrumente nacheinander freie, unbegleitete Kadenzen. Wie viele?"
+    options:
+      - { en: Five, tr: Beş, de: Fünf }
+      - { en: Two, tr: İki, de: Zwei }
+      - { en: Three, tr: Üç, de: Drei }
+      - { en: Eight, tr: Sekiz, de: Acht }
+    answer: 0
+    fact:
+      en: "Then the gypsy song begins, and the string players pluck chords like guitarists."
+      tr: "Ardından çingene şarkısı başlıyor; yaylı çalgıcılar akorları gitarist gibi parmakla çekiyor."
+      de: "Dann beginnt das Gitano-Lied, und die Streicher zupfen Akkorde wie Gitarristen."
+    links: [rimsky-korsakov-capriccio-espagnol]
+    source: "app: content/en/pieces/rimsky-korsakov-capriccio-espagnol.md (IV. Scena e canto gitano)"
+
+  - id: rimsky-korsakov-capriccio-espagnol-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In summer 1887 Rimsky-Korsakov broke off another task to write the Capriccio: orchestrating a late friend’s opera. Which?"
+      tr: "Rimski-Korsakov 1887 yazında Kapriçyo’yu yazmak için başka bir işe ara verdi: ölen bir dostunun operasını orkestralıyordu. Hangisi?"
+      de: "Im Sommer 1887 unterbrach Rimski-Korsakow für das Capriccio eine andere Arbeit: die Instrumentierung der Oper eines verstorbenen Freundes. Welcher?"
+    options:
+      - { en: Borodin’s Prince Igor, tr: Borodin’in Knyaz İgor’u, de: Borodins Fürst Igor }
+      - { en: Glinka’s Ruslan and Lyudmila, tr: Glinka’nın Ruslan ve Lyudmila’sı, de: Glinkas Ruslan und Ljudmila }
+      - { en: Tchaikovsky’s Eugene Onegin, tr: Çaykovski’nin Yevgeni Onegin’i, de: Tschaikowskys Eugen Onegin }
+      - { en: Dargomyzhsky’s Rusalka, tr: Dargomıjski’nin Rusalka’sı, de: Dargomyschskis Russalka }
+    answer: 0
+    fact:
+      en: "The Capriccio grew out of sketches for a showpiece for violin and orchestra; the solo violin kept a part among many other solos."
+      tr: "Kapriçyo, keman ve orkestra için tasarlanan bir gösteri parçasının taslaklarından doğdu; solo keman pek çok başka solo arasında yerini korudu."
+      de: "Das Capriccio ging aus Skizzen zu einem Virtuosenstück für Violine und Orchester hervor; die Solovioline behielt eine Partie neben vielen anderen Soli."
+    links: [rimsky-korsakov-capriccio-espagnol]
+    source: "app: content/en/pieces/rimsky-korsakov-capriccio-espagnol.md (The big picture); content/research/rimsky-korsakov-capriccio-espagnol.md §4"
+
+  - id: rimsky-korsakov-capriccio-espagnol-q5
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Rimsky-Korsakov was pleased when people praised the Capriccio espagnol for its fine orchestration."
+      tr: "Efsane mi, gerçek mi? Rimski-Korsakov, İspanyol Kapriçyosu orkestrasyonu için övülünce memnun oldu."
+      de: "Mythos oder Wahrheit? Rimski-Korsakow freute sich, als man das Capriccio espagnol für seine gelungene Instrumentation lobte."
+    answer: myth
+    verdict:
+      en: "Myth. He thought they missed the point: the changes of colour and the solo cadenzas are the music itself, “not its garb”."
+      tr: "Efsane. Asıl noktanın kaçırıldığını düşündü: renk değişimleri ve solo kadanslar müziğin kendisiydi, “giysisi değil”."
+      de: "Mythos. Er fand, man verfehle das Entscheidende: Klangfarbenwechsel und Solokadenzen seien die Musik selbst, „nicht ihr Gewand“."
+    fact:
+      en: "He called the Capriccio “a brilliant composition for the orchestra”; nearly every player has a solo moment."
+      tr: "Kapriçyo’ya “orkestra için parlak bir beste” dedi; neredeyse her çalgıcının bir solo anı var."
+      de: "Er nannte das Capriccio „eine glänzende Komposition für Orchester“; fast jedes Orchestermitglied hat einen Solomoment."
+    links: [rimsky-korsakov-capriccio-espagnol]
+    source: "app: content/en/pieces/rimsky-korsakov-capriccio-espagnol.md (The big picture; Threads); content/research/rimsky-korsakov-capriccio-espagnol.md §4"

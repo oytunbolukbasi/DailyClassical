@@ -1,0 +1,167 @@
+# Generated from content/drafts/seruven/wagner.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: wagner
+moments:
+- id: wagner-a
+  letter: A
+  free: true
+  year: 1849
+  title:
+    en: Wanted
+    tr: Aranıyor
+    de: Steckbrieflich gesucht
+  place:
+    en: Dresden · 6 May 1849
+    tr: Dresden · 6 Mayıs 1849
+    de: Dresden · 6. Mai 1849
+  hook_image: wagner-A
+  cards:
+  - kind: hook
+    text:
+      en: The conductor of the King of Saxony’s opera spends the night in a church tower, watching soldiers fight the barricades below.
+      tr: Saksonya Kralı’nın operasının şefi, geceyi bir kilise kulesinde geçiriyor; aşağıda askerlerle barikatlardakiler çarpışıyor.
+      de: Der Kapellmeister der sächsischen Hofoper verbringt die Nacht in einem Kirchturm und beobachtet, wie Soldaten die Barrikaden unter ihm angreifen.
+    status: P
+  - kind: text
+    text:
+      en: Since 1843 Richard Wagner had been Royal Saxon Kapellmeister in Dresden, where The Flying Dutchman and Tannhäuser were first staged. He was also deep in debt, and Lohengrin, finished in 1848, still waited for a stage. He wrote for his friend August Röckel’s radical paper.
+      tr: Richard Wagner 1843’ten beri Dresden’de Saksonya Krallığı’nın kapellmeister’ıydı; *Uçan Hollandalı* ve *Tannhäuser* ilk kez orada sahnelenmişti. Ama borç içindeydi ve 1848’de bitirdiği *Lohengrin* hâlâ sahne bekliyordu. Dostu August Röckel’in radikal gazetesine yazılar yazıyordu.
+      de: Seit 1843 war Richard Wagner Königlich Sächsischer Kapellmeister in Dresden, wo *Der fliegende Holländer* und *Tannhäuser* uraufgeführt worden waren. Zugleich steckte er tief in Schulden, und der 1848 vollendete *Lohengrin* wartete noch auf eine Bühne. Für die radikalen *Volksblätter* seines Freundes August Röckel schrieb er Artikel.
+    status: D
+  - kind: text
+    text:
+      en: 'On 3 May the city rose against the king. Wagner was in the middle of it: he wrote and printed appeals, met the Russian anarchist Bakunin at the town hall and, by his own account, climbed the tower twice to report what he could see.'
+      tr: '3 Mayıs’ta şehir krala karşı ayaklandı. Wagner olayların tam ortasındaydı: Çağrılar yazıp bastırdı, belediye binasında Rus anarşist Bakunin’le görüştü ve kendi anlattığına göre gördüklerini aktarmak için kuleye iki kez tırmandı.'
+      de: 'Am 3. Mai erhob sich die Stadt gegen den König. Wagner war mittendrin: Er schrieb und druckte Aufrufe, traf im Rathaus den russischen Anarchisten Bakunin und stieg, nach eigener Darstellung, zweimal auf den Turm, um zu melden, was er sah.'
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Dresden_May_revolt_1849.jpg
+      credit: Barricades in Dresden, 1849 (CC BY 3.0)
+      license_url: https://creativecommons.org/licenses/by/3.0/
+  - kind: text
+    text:
+      en: Prussian and Saxon troops crushed the uprising by 9 May. Röckel and Bakunin were caught and sentenced to death; both sentences were later commuted. Wagner got away. On 16 May a warrant was issued for his arrest, for “substantial participation” in the revolt.
+      tr: Prusya ve Saksonya birlikleri ayaklanmayı 9 Mayıs’a kadar bastırdı. Röckel ile Bakunin yakalanıp ölüm cezasına çarptırıldı; iki ceza da sonradan hafifletildi. Wagner kaçmayı başardı. 16 Mayıs’ta, isyana “önemli ölçüde katıldığı” gerekçesiyle hakkında tutuklama emri çıkarıldı.
+      de: Preußische und sächsische Truppen schlugen den Aufstand bis zum 9. Mai nieder. Röckel und Bakunin wurden gefasst und zum Tode verurteilt; beide Urteile wurden später umgewandelt. Wagner entkam. Am 16. Mai erging ein Steckbrief gegen ihn, „wegen wesentlicher Teilnahme“ an der Erhebung.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Richard_Wagners_Steckbrief_1849.jpg
+      credit: The printed warrant
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: He had fled to Liszt in Weimar, who urged him to leave Germany. On a borrowed passport he reached Lake Constance and crossed it by steamer into Switzerland. By late May he was in Zurich, where more than ten years of exile began.
+      tr: 'Weimar’a, Liszt’in yanına kaçmıştı; Liszt ona Almanya’dan ayrılmasını öğütledi. Ödünç bir pasaportla Konstanz Gölü’ne ulaştı ve vapurla İsviçre’ye geçti. Mayıs sonunda Zürih’teydi: On yılı aşkın bir sürgünün başındaydı.'
+      de: Er war zu Liszt nach Weimar geflohen, der ihn drängte, Deutschland zu verlassen. Mit einem geliehenen Pass erreichte er den Bodensee und setzte mit dem Dampfer in die Schweiz über. Ende Mai war er in Zürich, am Beginn eines Exils von mehr als zehn Jahren.
+    status: P
+  - kind: text
+    text:
+      en: In Zurich he wrote about a new kind of music drama, and something else. In 1850, under a false name, he published “Judaism in Music”, an attack on Jewish composers, Mendelssohn and Meyerbeer among them. In 1869 he reissued it under his own name.
+      tr: 'Zürih’te yeni bir müzikli dram anlayışı üzerine yazılar yazdı; bir şey daha yazdı. 1850’de takma adla “Müzikte Yahudilik” adlı bir yazı yayımladı: Mendelssohn ve Meyerbeer’in de aralarında olduğu Yahudi bestecilere bir saldırıydı bu. 1869’da yazıyı kendi adıyla yeniden bastırdı.'
+      de: In Zürich schrieb er über eine neue Art des Musikdramas – und noch etwas anderes. 1850 veröffentlichte er unter falschem Namen „Das Judenthum in der Musik“, einen Angriff auf jüdische Komponisten, darunter Mendelssohn und Meyerbeer. 1869 gab er die Schrift unter seinem eigenen Namen neu heraus.
+    status: D
+  - kind: text
+    text:
+      en: Lohengrin finally reached the stage on 28 August 1850, in Weimar, conducted by Liszt on Goethe’s birthday. Its composer could not be there; a warrant still stood against him in Saxony. He first heard a complete performance in Vienna, in 1861.
+      tr: "*Lohengrin* sonunda 28 Ağustos 1850’de, Goethe’nin doğum gününde, Weimar’da Liszt’in yönetiminde sahnelendi. Bestecisi orada olamadı; Saksonya’da hakkındaki tutuklama emri hâlâ geçerliydi. Eseri baştan sona ilk kez 1861’de Viyana’da dinledi."
+      de: "*Lohengrin* kam schließlich am 28. August 1850 in Weimar auf die Bühne, dirigiert von Liszt an Goethes Geburtstag. Der Komponist konnte nicht dabei sein; in Sachsen wurde er noch immer steckbrieflich gesucht. Eine vollständige Aufführung hörte er erstmals 1861 in Wien."
+    status: D
+  - kind: listen
+    piece: wagner-tristan-prelude-and-liebestod
+    text:
+      en: In 1857, still in exile near Zurich, he began an opera about two lovers who find peace only in death. Its first chord still has no settled answer.
+      tr: 1857’de, hâlâ Zürih yakınlarında sürgündeyken, ancak ölümde huzur bulan iki âşık üzerine bir opera yazmaya başladı. İlk akoru bugün bile kesin bir yanıta kavuşmuş değil.
+      de: 1857, noch im Exil bei Zürich, begann er eine Oper über zwei Liebende, die erst im Tod Frieden finden. Ihr erster Akkord hat bis heute keine endgültige Erklärung.
+    status: D
+  - kind: sources
+    items:
+    - Richard Wagner, *Mein Leben* (English translation, *My Life*, 1911)
+    - the warrant of 16 May 1849
+    - Wagner, “Das Judenthum in der Musik”, *Neue Zeitschrift für Musik* (1850)
+- id: wagner-b
+  letter: B
+  free: false
+  year: 1864
+  title:
+    en: The king’s secretary
+    tr: Kralın sekreteri
+    de: Der Sekretär des Königs
+  place:
+    en: Stuttgart · 3 May 1864
+    tr: Stuttgart · 3 Mayıs 1864
+    de: Stuttgart · 3. Mai 1864
+  hook_image: wagner-B
+  cards:
+  - kind: hook
+    text:
+      en: A stranger from Munich has been asking for Richard Wagner in Vienna and in Switzerland. Wagner, fifty and deep in debt, sends word that he is not in.
+      tr: Münih’ten gelen bir yabancı, Richard Wagner’i Viyana’da ve İsviçre’de sormuş. Elli yaşındaki, borca batmış Wagner, evde olmadığını söyletiyor.
+      de: Ein Fremder aus München hat in Wien und in der Schweiz nach Richard Wagner gefragt. Wagner, fünfzig und tief verschuldet, lässt sich verleugnen.
+    status: P
+  - kind: text
+    text:
+      en: Near Vienna, Wagner had been living in a style he could not pay for. After more than seventy rehearsals, the Vienna Court Opera had given up Tristan as unperformable. In March 1864, with prison for debt hanging over him, he fled.
+      tr: Wagner, Viyana yakınlarında gücünün yetmediği bir hayat sürüyordu. Viyana Saray Operası yetmişi aşkın provadan sonra *Tristan ve Isolde*’yi sahnelenemez bularak bırakmıştı. Mart 1864’te, borç yüzünden hapse girme tehlikesiyle karşı karşıyayken kaçtı.
+      de: Bei Wien hatte Wagner über seine Verhältnisse gelebt. Nach mehr als siebzig Proben hatte die Wiener Hofoper den *Tristan* als unaufführbar aufgegeben. Im März 1864, als ihm Schuldhaft drohte, floh er.
+    status: P
+  - kind: text
+    text:
+      en: 'Two days later, in Munich, he wrote to a creditor that he had to travel urgently and would pay by the end of April. In a shop window he saw a portrait of Bavaria’s new king: Ludwig II, eighteen.'
+      tr: 'İki gün sonra Münih’te bir alacaklısına acil bir iş için yola çıkması gerektiğini, borcunu nisan sonuna kadar kapatacağını yazdı. Bir vitrinde Bavyera’nın yeni kralının portresini gördü: On sekiz yaşındaki II. Ludwig.'
+      de: 'Zwei Tage später schrieb er in München einem Gläubiger, er müsse dringend verreisen und werde seine Schuld bis Ende April begleichen. In einem Schaufenster sah er ein Porträt des neuen bayerischen Königs: Ludwig II., achtzehn Jahre alt.'
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Richard_Wagner_an_einen_Gl%C3%A4ubiger_1864-03-25.jpg
+      credit: Wagner’s letter to a creditor, Munich, 25 March 1864
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Ludwig had been fifteen when he first saw Lohengrin, in Munich. In 1863 Wagner had printed the poem of his Ring with a preface that asked whether a prince would ever be found to make its performance possible.
+      tr: Ludwig, *Lohengrin*’i ilk kez on beş yaşındayken Münih’te izlemişti. Wagner de 1863’te *Nibelung Yüzüğü*’nün metnini bastırmış; önsözde, eserin sahnelenmesini mümkün kılacak bir hükümdarın bir gün çıkıp çıkmayacağını sormuştu.
+      de: Ludwig hatte den *Lohengrin* mit fünfzehn zum ersten Mal gesehen, in München. Und 1863 hatte Wagner die Dichtung seines *Ring des Nibelungen* drucken lassen, mit einem Vorwort, das fragte, ob sich je ein Fürst finden werde, der die Aufführung möglich mache.
+    status: D
+  - kind: text
+    text:
+      en: 'The stranger was Franz von Pfistermeister, the king’s secretary. Wagner received him the next morning. He brought a ring, a portrait and a note: the king wanted Wagner near him, as a friend. At five that afternoon they took the train to Munich.'
+      tr: 'Yabancı, kralın kâtibi Franz von Pfistermeister’di. Wagner onu ertesi sabah kabul etti. Pfistermeister bir yüzük, bir portre ve bir not getirmişti: Kral, Wagner’i bir dost olarak yanında istiyordu. Saat beşte birlikte Münih trenine bindiler.'
+      de: 'Der Fremde war Franz von Pfistermeister, der Kabinettssekretär des Königs. Wagner empfing ihn am nächsten Morgen. Pfistermeister brachte einen Ring, ein Porträt und ein Schreiben: Der König wolle Wagner als Freund in seiner Nähe haben. Um fünf Uhr nachmittags fuhren beide nach München.'
+    status: P
+  - kind: text
+    text:
+      en: On 4 May 1864 Ludwig received him at the Residenz in Munich. The king paid his debts and promised to stage his works, the Ring included. Wagner wrote soon afterwards that he feared so gifted a young king might fade away in this vulgar world.
+      tr: 4 Mayıs 1864’te Ludwig onu Münih’teki sarayında, Residenz’de kabul etti. Kral borçlarını ödedi; *Yüzük* de dahil, eserlerini sahneleteceğine söz verdi. Wagner kısa süre sonra, böylesine yetenekli genç bir kralın bu bayağı dünyada solup gitmesinden korktuğunu yazdı.
+      de: Am 4. Mai 1864 empfing Ludwig ihn in der Münchner Residenz. Der König bezahlte seine Schulden und versprach, seine Werke aufzuführen, den *Ring* eingeschlossen. Bald darauf schrieb Wagner, er fürchte, ein so begabter junger König könne in dieser gemeinen Welt vergehen.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:K%C3%B6nig_Ludwig_II._von_Bayern_in_Generalsuniform_mit_dem_Kr%C3%B6nungsmantel.jpg
+      credit: Ferdinand von Piloty, King Ludwig II in general’s uniform with the coronation mantle, 1865, König-Ludwig-II.-Museum, Herrenchiemsee
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: quote
+    text:
+      en: "“I was never again to feel the weight of the everyday hardships of existence under the protection of my exalted friend.”"
+      tr: "“Yüce dostumun koruması altında, gündelik hayatın sıkıntılarının yükünü bir daha hiç hissetmeyecektim.”"
+      de: "„Nie jedoch hat unter dem Schutze meines erhabenen Freundes die Last des gemeinsten Lebensdruckes mich wieder berühren sollen.“"
+    original: "„Nie jedoch hat unter dem Schutze meines erhabenen Freundes die Last des gemeinsten Lebensdruckes mich wieder berühren sollen.“"
+    attribution:
+      en: Wagner, the last lines of *Mein Leben* (English translation, 1911)
+      tr: Wagner, *Mein Leben*’in son satırları
+      de: Wagner, die letzten Zeilen von *Mein Leben*
+    status: D
+  - kind: text
+    text:
+      en: It did not stay simple. Tristan reached the stage in Munich on 10 June 1865, after bailiffs and a hoarse Isolde had delayed it. Six months later, amid hostility at court and scandal, the king had to ask Wagner to leave the city.
+      tr: Her şey bu kadar kolay kalmadı. İcra memurları ve sesi kısılan bir Isolde yüzünden ertelenen *Tristan ve Isolde*, 10 Haziran 1865’te Münih’te sahnelendi. Altı ay sonra saraydaki düşmanlık ve dedikodular yüzünden kral, Wagner’den şehri terk etmesini istemek zorunda kaldı.
+      de: Einfach blieb es nicht. Der *Tristan* kam am 10. Juni 1865 in München auf die Bühne, nachdem Gerichtsvollzieher und eine heisere Isolde ihn verzögert hatten. Ein halbes Jahr später musste der König Wagner nach Anfeindungen am Hof und einem Skandal bitten, die Stadt zu verlassen.
+    status: D
+  - kind: listen
+    piece: wagner-siegfried-idyll
+    text:
+      en: Ludwig paid the rent on his next home, Tribschen on Lake Lucerne. There, on Christmas morning 1870, a small orchestra on the stairs played a birthday surprise for Cosima, by then Wagner’s wife.
+      tr: Bir sonraki evinin, Luzern Gölü kıyısındaki Tribschen’in kirasını da Ludwig ödedi. Orada, 1870’in Noel sabahı, merdivenlere dizilmiş küçük bir orkestra, artık Wagner’in eşi olan Cosima için bir doğum günü sürprizi çaldı.
+      de: Auch die Miete seines nächsten Hauses, Tribschen am Vierwaldstättersee, bezahlte Ludwig. Dort spielte am Weihnachtsmorgen 1870 ein kleines Orchester auf der Treppe eine Geburtstagsüberraschung für Cosima, inzwischen Wagners Frau.
+    status: D
+  - kind: sources
+    items:
+    - Richard Wagner, *Mein Leben* (English translation, *My Life*, 1911)
+    - Wagner to a creditor, Munich, 25 March 1864
+    - Bayerische Schlösserverwaltung, chronology of Ludwig II

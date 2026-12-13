@@ -54,7 +54,7 @@ painting:
 
 ### The big picture
 
-- First performed on 7 May 1824 in Vienna. Beethoven, by then deaf, had to be turned around to see the applause.
+- First performed on 7 May 1824 in Vienna. Beethoven, by then deaf, could not hear the applause; someone turned him to see it, though eyewitness accounts differ on who did it and when.
 - The first major symphony to include singers. The finale sets Friedrich Schiller's poem "Ode to Joy".
 - The order of the middle movements is reversed: the fast [[scherzo]] comes second and the slow movement third.
 - The finale begins by quoting, and rejecting, each of the earlier movements before the joy theme is found.

@@ -1,0 +1,543 @@
+# Generated from content/drafts/seruven/mahler.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: mahler
+moments:
+- id: mahler-a
+  letter: A
+  free: true
+  year: 1896
+  title:
+    en: The composing hut at Steinbach
+    tr: Steinbach’taki besteleme kulübesi
+    de: Das Komponierhäuschen in Steinbach
+  place:
+    en: Steinbach am Attersee, Upper Austria · July 1896
+    tr: Steinbach am Attersee, Yukarı Avusturya · Temmuz 1896
+    de: Steinbach am Attersee, Oberösterreich · Juli 1896
+  hook_image: mahler-A
+  cards:
+  - kind: hook
+    text:
+      en: A 19-year-old conductor steps off the lake steamer. Mahler is waiting on the jetty and insists on carrying his bag.
+      tr: 19 yaşında genç bir şef göl vapurundan iniyor. Mahler onu iskelede bekliyor ve çantasını taşımakta ısrar ediyor.
+      de: Ein 19-jähriger Dirigent geht vom Seedampfer an Land. Mahler erwartet ihn am Steg und besteht darauf, seine Tasche zu tragen.
+    status: P
+  - kind: text
+    text:
+      en: The young man was Bruno Walter, Mahler’s assistant at the Hamburg opera. Mahler conducted there all season, so composing had to wait for the summer holidays. Since 1893 he had spent them here, at an inn by the lake.
+      tr: Genç adam, Mahler’in Hamburg Operası’ndaki yardımcısı Bruno Walter’di. Mahler bütün sezon orada orkestra yönettiği için beste yapmak yaz tatilini beklemek zorundaydı. 1893’ten beri yazları burada, göl kıyısındaki bir handa geçiriyordu.
+      de: Der junge Mann war Bruno Walter, Mahlers Assistent an der Hamburger Oper. Dort dirigierte Mahler die ganze Spielzeit hindurch; das Komponieren musste bis zu den Sommerferien warten. Seit 1893 verbrachte er sie hier, in einem Gasthof am See.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Gustav_Mahler_1896.jpg
+      credit: Unknown photographer, Gustav Mahler, 1896
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'On the walk from the jetty, Walter looked up at the Höllengebirge, the sheer cliffs that rise behind the lake. Mahler told him he need not bother looking: he had already composed all of that.'
+      tr: 'İskeleden yürürken Walter başını kaldırıp gölün ardında yükselen sarp kayalıklara, Höllengebirge’ye baktı. Mahler ona hiç bakmasına gerek olmadığını söyledi: Bunların hepsini zaten bestelemişti.'
+      de: 'Auf dem Weg vom Steg blickte Walter zum Höllengebirge hinauf, den steilen Felswänden hinter dem See. Mahler meinte, das Hinschauen könne er sich sparen: Das alles habe er schon wegkomponiert.'
+    status: P
+  - kind: text
+    text:
+      en: His workplace was a one-room hut on the meadow between the inn and the shore, built for him and ready in June 1894. Inside stood a table, a chair, a stove and a piano. He worked there every morning until midday.
+      tr: Çalıştığı yer, hanla göl kıyısı arasındaki çayırda onun için yapılan ve Haziran 1894’te hazır olan tek odalı bir kulübeydi. İçinde bir masa, bir sandalye, bir soba ve bir piyano vardı. Her sabah öğlene kadar orada çalışıyordu.
+      de: Sein Arbeitsplatz war ein Häuschen mit einem einzigen Raum, auf der Wiese zwischen Gasthof und Ufer für ihn errichtet und im Juni 1894 bezugsfertig. Darin standen ein Tisch, ein Stuhl, ein Ofen und ein Klavier. Dort arbeitete er jeden Morgen bis Mittag.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Steinbach_Gustav_Mahler_Komponierh%C3%A4uschen_3.jpg
+      credit: 'Thomas Ledl, the hut today, 2013. Foto: Thomas Ledl, CC BY-SA 3.0 AT'
+      license_url: https://creativecommons.org/licenses/by-sa/3.0/at/
+  - kind: text
+    text:
+      en: 'In this hut he had finished his Second Symphony in 1894. Now, in the summer of 1896, the Third was done too: six movements, well over an hour and a half of music, the longest symphony in the standard repertoire.'
+      tr: '2. Senfoni’yi 1894’te bu kulübede bitirmişti. Şimdi, 1896 yazında, 3. Senfoni de tamamdı: altı bölüm, bir buçuk saati rahatça aşan bir müzik, standart repertuvarın en uzun senfonisi.'
+      de: 'In diesem Häuschen hatte er 1894 seine 2. Sinfonie vollendet. Jetzt, im Sommer 1896, war auch die 3. fertig: sechs Sätze, weit über anderthalb Stunden Musik, die längste Sinfonie des gängigen Repertoires.'
+    status: D
+  - kind: text
+    text:
+      en: It was his last summer there. The inn changed hands, and Mahler could not agree terms with the new tenants. The hut later served as a laundry, a slaughterhouse and a toilet block. Since 1985 it has been a small museum.
+      tr: Bu, oradaki son yazı oldu. Han el değiştirdi ve Mahler yeni işletmecilerle anlaşamadı. Kulübe sonraki yıllarda çamaşırhane, mezbaha ve tuvalet olarak kullanıldı. 1985’ten beri küçük bir müze.
+      de: Es war sein letzter Sommer dort. Der Gasthof bekam neue Pächter, und Mahler wurde mit ihnen nicht einig. Das Häuschen diente später als Waschküche, Schlachthaus und Toilettenanlage. Seit 1985 ist es ein kleines Museum.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Steinbach_Gustav_Mahler_Komponierh%C3%A4uschen_2.JPG
+      credit: Thomas Ledl, Mahler’s piano in the hut, 2013 (CC BY-SA 3.0 AT)
+      license_url: https://creativecommons.org/licenses/by-sa/3.0/at/
+  - kind: quote
+    text:
+      en: "“What the mountains of rock tell me”"
+      tr: "“Kayalık dağların bana anlattıkları”"
+      de: "„Was mir das Felsgebirge erzählt“"
+    original: "„Was mir das Felsgebirge erzählt“"
+    attribution:
+      en: a title Mahler considered for the opening movement of the Third, 1896
+      tr: Mahler’in 1896’da 3. Senfoni’nin ilk bölümü için düşündüğü bir başlık
+      de: ein Titel, den Mahler 1896 für den ersten Satz der Dritten erwog
+    status: P
+  - kind: listen
+    piece: mahler-symphony-3
+    text:
+      en: Hear the symphony he had just finished when Walter stepped off the boat.
+      tr: Walter vapurdan indiğinde Mahler’in yeni bitirdiği senfoniyi dinleyin.
+      de: Hören Sie die Sinfonie, die Mahler gerade vollendet hatte, als Walter vom Schiff stieg.
+    status: D
+  - kind: sources
+    items:
+    - Bruno Walter, *Gustav Mahler* (1936)
+    - Mahler to Anna von Mildenburg, June 1896
+    - Mahler Foundation, “Steinbach am Attersee”
+    - Internationale Gustav Mahler Gesellschaft, Steinbach exhibition
+- id: mahler-b
+  letter: B
+  free: false
+  year: 1897
+  title:
+    en: Baptism for Vienna
+    tr: Viyana için vaftiz
+    de: Die Taufe für Wien
+  place:
+    en: Hamburg · 23 February 1897
+    tr: Hamburg · 23 Şubat 1897
+    de: Hamburg · 23. Februar 1897
+  hook_image: mahler-B
+  cards:
+  - kind: hook
+    text:
+      en: Gustav Mahler, 36, a Jew from Bohemia, is quietly baptised a Catholic. His mind is on Vienna.
+      tr: Bohemyalı bir Yahudi olan 36 yaşındaki Gustav Mahler, sessiz sedasız Katolik olarak vaftiz ediliyor. Aklı Viyana’da.
+      de: Gustav Mahler, 36 Jahre alt, Jude aus Böhmen, lässt sich in aller Stille katholisch taufen. Sein Ziel heißt Wien.
+    status: D
+  - kind: text
+    text:
+      en: For six years he had been chief conductor of the Hamburg opera. The post he wanted most was director of the Vienna Court Opera. But in practice no Jew could be given the top post at a court theatre.
+      tr: Altı yıldır Hamburg Operası’nın baş şefiydi. En çok istediği görev, Viyana Saray Operası’nın yöneticiliğiydi. Ama uygulamada hiçbir Yahudi bir saray tiyatrosunun en üst görevine getirilemiyordu.
+      de: Seit sechs Jahren war er Erster Kapellmeister der Hamburger Oper. Am meisten wünschte er sich die Leitung der Wiener Hofoper. Doch an die Spitze eines Hoftheaters konnte damals faktisch kein Jude gelangen.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Gustav_Mahler_in_Hamburg,_1892.jpg
+      credit: Leonard Berlin, Gustav Mahler in Hamburg, 1892
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Since December he and his sister Justine had been taking instruction in the Catholic faith. He was baptised in the church of St Ansgar, known in Hamburg as the “Little Michel”. Few people were told.
+      tr: Aralık ayından beri kız kardeşi Justine ile birlikte Katolik inancı üzerine ders alıyordu. Hamburg’da “Küçük Michel” diye bilinen St. Ansgar Kilisesi’nde vaftiz edildi. Pek az kişiye haber verildi.
+      de: Seit Dezember hatten er und seine Schwester Justine katholischen Religionsunterricht genommen. Getauft wurde er in der St.-Ansgar-Kirche, die man in Hamburg den „Kleinen Michel“ nennt. Nur wenige wussten davon.
+    status: D
+  - kind: text
+    text:
+      en: It worked quickly. In April he signed a contract with the Court Opera, and on 11 May he made his debut there with Wagner’s *Lohengrin*, a great success. On 8 October 1897 he became its director.
+      tr: Sonuç çabuk geldi. Nisan’da Saray Operası’yla sözleşme imzaladı, 11 Mayıs’ta da Wagner’in *Lohengrin*’iyle orada ilk kez orkestranın başına geçti ve büyük başarı kazandı. 8 Ekim 1897’de operanın yöneticisi oldu.
+      de: Es ging schnell. Im April unterschrieb er den Vertrag mit der Hofoper, am 11. Mai debütierte er dort mit Wagners *Lohengrin*, mit großem Erfolg. Am 8. Oktober 1897 wurde er ihr Direktor.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Gustav_Mahler_-_Debut_am_Hofoperntheater_11-05-1897_Lohengrin.jpg
+      credit: Playbill of the k.k. Hof-Operntheater, 11 May 1897, Lohengrin
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'Was it only a career move? Alma Mahler later thought so. Others point out that Christian ideas of death and resurrection had gripped him for years: they are the subject of his Second Symphony, finished in 1894.'
+      tr: 'Bu yalnızca bir kariyer hamlesi miydi? Alma Mahler sonradan öyle düşündü. Başkaları ise ölüm ve dirilişe dair Hristiyan düşüncelerin onu yıllardır etkisi altına aldığını hatırlatıyor: 1894’te bitirdiği 2. Senfoni’nin konusu tam da bu.'
+      de: 'War es nur ein Karriereschritt? Alma Mahler sah es später so. Andere geben zu bedenken, dass ihn christliche Vorstellungen von Tod und Auferstehung seit Jahren beschäftigten: Davon handelt seine 2. Sinfonie, vollendet 1894.'
+    status: P
+  - kind: text
+    text:
+      en: Baptism did not silence his enemies. Through his ten years in charge, antisemitic papers in Vienna attacked him as a Jew all the same, and the press campaign of 1907 helped drive him out.
+      tr: Vaftiz düşmanlarını susturmadı. Operayı yönettiği on yıl boyunca Viyana’nın antisemit gazeteleri ona yine de Yahudi olduğu için saldırdı; 1907’deki basın kampanyası da onun gidişinde rol oynadı.
+      de: Die Taufe brachte seine Gegner nicht zum Schweigen. In den zehn Jahren seiner Direktion griff ihn die antisemitische Presse in Wien trotzdem als Juden an, und die Pressekampagne von 1907 trug dazu bei, ihn aus dem Amt zu drängen.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Mahler_conducting_caricature.jpg
+      credit: Hans Schließmann, silhouettes of Mahler conducting, Fliegende Blätter, 1901
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: listen
+    piece: mahler-symphony-2
+    text:
+      en: Hear the Second, the symphony that ends with a choir singing of rising again.
+      tr: Bir koronun yeniden dirilişi söylediği finalle biten 2. Senfoni’yi dinleyin.
+      de: Hören Sie die Zweite, an deren Ende ein Chor von der Auferstehung singt.
+    status: D
+  - kind: sources
+    items:
+    - Mahler Foundation, “Mahler and religion” and chronology 1897
+    - playbill of the Vienna Court Opera, 11 May 1897 (Austrian National Library)
+    - Jens Malte Fischer, *Gustav Mahler. Der fremde Vertraute* (2003)
+- id: mahler-c
+  letter: C
+  free: false
+  year: 1901
+  title:
+    en: One composer in the house
+    tr: Evde tek besteci
+    de: Ein Komponist im Haus
+  place:
+    en: Dresden · 19 December 1901
+    tr: Dresden · 19 Aralık 1901
+    de: Dresden · 19. Dezember 1901
+  hook_image: mahler-C
+  cards:
+  - kind: hook
+    text:
+      en: 'Mahler, 41, writes some twenty pages to the young woman he wants to marry. The question: which of them will be the composer?'
+      tr: '41 yaşındaki Mahler, evlenmek istediği genç kadına yirmi sayfa kadar bir mektup yazıyor. Soru şu: İkisinden hangisi besteci olacak?'
+      de: 'Mahler, 41, schreibt der jungen Frau, die er heiraten will, rund zwanzig Seiten. Die Frage: Wer von beiden wird komponieren?'
+    status: D
+  - kind: text
+    text:
+      en: They had met six weeks earlier, on 7 November, at the salon of the journalist Berta Zuckerkandl in Vienna. Alma Schindler was 22, the daughter of a well-known painter, and she was studying composition and writing songs.
+      tr: Altı hafta önce, 7 Kasım’da, Viyana’da gazeteci Berta Zuckerkandl’ın salonunda tanışmışlardı. Alma Schindler 22 yaşındaydı, tanınmış bir ressamın kızıydı; kompozisyon çalışıyor, şarkılar yazıyordu.
+      de: Kennengelernt hatten sie sich sechs Wochen zuvor, am 7. November, im Salon der Journalistin Berta Zuckerkandl in Wien. Alma Schindler war 22, Tochter eines bekannten Malers; sie studierte Komposition und schrieb Lieder.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Alma_1899.jpg
+      credit: Unknown photographer, Alma Schindler, 1899
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'By early December they were secretly engaged. Then came the letter. In it Mahler set out what marriage would mean for them: there could be only one composer in the house, and it would be him.'
+      tr: 'Aralık başında gizlice nişanlanmışlardı. Sonra mektup geldi. Mahler mektupta evliliğin onlar için ne anlama geleceğini anlatıyordu: Evde yalnızca bir besteci olabilirdi, o da kendisi olacaktı.'
+      de: 'Anfang Dezember waren sie heimlich verlobt. Dann kam der Brief. Darin legte Mahler dar, was die Ehe für sie beide bedeuten würde: Im Haus könne es nur einen Komponisten geben, und das werde er sein.'
+    status: D
+  - kind: text
+    text:
+      en: Her part, he wrote, was to be his loving companion, the partner who understood his work. Alma’s diary shows her struggling with the demand. She accepted, and their engagement was announced on 23 December.
+      tr: Ona düşen rol, diye yazmıştı, sevgi dolu bir yol arkadaşı, işini anlayan bir eş olmaktı. Alma’nın günlüğü, bu istekle nasıl boğuştuğunu gösteriyor. Sonunda kabul etti; nişanları 23 Aralık’ta duyuruldu.
+      de: Für Alma, schrieb er, sei die Rolle der liebenden Gefährtin bestimmt, der Partnerin, die sein Werk versteht. In ihrem Tagebuch ringt sie sichtlich mit dieser Forderung. Alma willigte ein, und am 23. Dezember wurde die Verlobung bekannt gegeben.
+    status: D
+  - kind: text
+    text:
+      en: They married on 9 March 1902 in Vienna’s Karlskirche. For decades the letter was read as a ban on composing. Some biographers now disagree, and say Alma herself, much later, did most to spread that story.
+      tr: 9 Mart 1902’de Viyana’daki Karlskirche’de evlendiler. Mektup on yıllar boyunca bir beste yasağı olarak okundu. Bugün bazı biyografi yazarları buna katılmıyor ve bu hikâyeyi çok sonraları en çok Alma’nın kendisinin yaydığını söylüyor.
+      de: 'Am 9. März 1902 heirateten sie in der Wiener Karlskirche. Jahrzehntelang galt der Brief als Komponierverbot. Manche Biographen sehen das heute anders: Gerade Alma selbst habe diese Geschichte viel später verbreitet.'
+    status: P
+  - kind: text
+    text:
+      en: In 1910, in the worst crisis of their marriage, Mahler went through Alma’s songs, urged her to publish them and helped prepare them. Five appeared that year with his own publisher, Universal Edition.
+      tr: 1910’da, evliliklerinin en ağır bunalımında Mahler, Alma’nın şarkılarını gözden geçirdi, onları yayımlaması için ısrar etti ve hazırlanmalarına yardım etti. Beşi o yıl, Mahler’in kendi yayıncısı Universal Edition’da çıktı.
+      de: 1910, in der schwersten Krise ihrer Ehe, sah Mahler Almas Lieder durch, drängte sie zur Veröffentlichung und half bei der Vorbereitung. Fünf davon erschienen noch im selben Jahr bei seinem eigenen Verlag, der Universal Edition.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Gustav_Mahler_(1860%E2%80%931911)_und_Alma_Mahler_(1879%E2%80%931964)_1909_OeNB_12881075.jpg
+      credit: Unknown photographer, Gustav and Alma Mahler near Toblach, 1909, ÖNB Bildarchiv Austria (NB 610.838-B)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: listen
+    piece: mahler-symphony-5
+    text:
+      en: His Fifth Symphony was written in the summers before and after he met Alma. Its Adagietto is often heard as a love letter to her.
+      tr: 5. Senfoni, Alma ile tanışmadan önceki ve sonraki yazlarda yazıldı. Adagietto bölümü çoğu zaman ona yazılmış bir aşk mektubu olarak dinlenir.
+      de: Seine 5. Sinfonie entstand in den Sommern vor und nach der Begegnung mit Alma. Das Adagietto daraus gilt oft als Liebesbrief an sie.
+    status: P
+  - kind: sources
+    items:
+    - Mahler to Alma Schindler, 19 December 1901, in *Ein Glück ohne Ruh’. Die Briefe Gustav Mahlers an Alma* (1995)
+    - Alma Mahler-Werfel, *Diaries 1898–1902* (1998)
+    - Oliver Hilmes, *Witwe im Wahn* (2004)
+- id: mahler-d
+  letter: D
+  free: false
+  year: 1907
+  title:
+    en: Three blows
+    tr: Üç darbe
+    de: Drei Schicksalsschläge
+  place:
+    en: Maiernigg, Lake Wörthersee · July 1907
+    tr: Maiernigg, Wörthersee · Temmuz 1907
+    de: Maiernigg am Wörthersee · Juli 1907
+  hook_image: mahler-D
+  cards:
+  - kind: hook
+    text:
+      en: Within a few months Mahler loses his post in Vienna, his elder daughter and his health.
+      tr: Mahler birkaç ay içinde Viyana’daki görevini, büyük kızını ve sağlığını yitiriyor.
+      de: Innerhalb weniger Monate verliert Mahler sein Amt in Wien, seine ältere Tochter und seine Gesundheit.
+    status: D
+  - kind: text
+    text:
+      en: 'In Vienna, ten years of quarrels with singers, officials and a hostile press had worn him down. In June he signed with the Metropolitan Opera in New York: more than twice his Vienna salary, for a third of the work.'
+      tr: 'Viyana’da şarkıcılarla, yetkililerle ve düşmanca bir basınla geçen on yıllık çekişme onu yıpratmıştı. Haziran’da New York’taki Metropolitan Operası’yla anlaştı: Viyana’daki maaşının iki katından fazlası, işin üçte biri karşılığında.'
+      de: 'Zehn Jahre Streit mit Sängern, Behörden und einer feindseligen Presse hatten ihn in Wien zermürbt. Im Juni unterschrieb er bei der Metropolitan Opera in New York: mehr als das Doppelte seines Wiener Gehalts für ein Drittel der Arbeit.'
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Photo_of_Gustav_Mahler_by_Moritz_N%C3%A4hr_01.jpg
+      credit: Moritz Nähr, Mahler in the foyer of the Vienna Court Opera, 1907
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: At Maiernigg that summer both daughters fell ill with scarlet fever and diphtheria. Anna, who was three, recovered. Maria, who was four, died in July after a fortnight’s struggle.
+      tr: O yaz Maiernigg’de iki kızı da kızıl ve difteriye yakalandı. Üç yaşındaki Anna iyileşti. Dört yaşındaki Maria ise iki haftalık bir mücadelenin ardından Temmuz’da öldü.
+      de: In jenem Sommer erkrankten in Maiernigg beide Töchter an Scharlach und Diphtherie. Die dreijährige Anna wurde gesund. Maria, vier Jahre alt, starb im Juli nach zwei Wochen Kampf.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Alma_Mahler_with_Maria_and_Anna.jpg
+      credit: Unknown photographer, Alma Mahler with Maria (left) and Anna, carte de visite, c. 1905–06
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Soon after, a doctor at Maiernigg heard a murmur in Mahler’s heart, and a specialist in Vienna found a valve defect. He was told to spare himself. A third doctor later judged the heart compensated, but the worry stayed.
+      tr: Kısa süre sonra Maiernigg’deki bir doktor Mahler’in kalbinde bir üfürüm duydu, Viyana’daki bir uzman da kapak kusuru buldu. Kendini yormaması söylendi. Üçüncü bir doktor sonradan kalbin bu kusuru dengelediğine karar verdi, ama kaygı geçmedi.
+      de: Bald darauf hörte ein Arzt in Maiernigg bei Mahler ein Herzgeräusch, und ein Wiener Spezialist stellte einen Klappenfehler fest. Er solle sich schonen, hieß es. Ein dritter Arzt hielt den Fehler später für kompensiert, doch die Sorge blieb.
+    status: P
+  - kind: text
+    text:
+      en: 'On 15 October he conducted his last performance at the Court Opera, Beethoven’s *Fidelio*. On 9 December admirers crowded the Westbahnhof to see him off. As the train pulled out, Gustav Klimt is said to have exclaimed: “It’s over!”'
+      tr: 15 Ekim’de Saray Operası’ndaki son temsilini, Beethoven’ın *Fidelio*’sunu yönetti. 9 Aralık’ta hayranları onu uğurlamak için Westbahnhof garına doldu. Anlatıldığına göre tren kalkarken Gustav Klimt “Bitti!” diye haykırdı.
+      de: Am 15. Oktober dirigierte er seine letzte Vorstellung an der Hofoper, Beethovens *Fidelio*. Am 9. Dezember drängten sich Bewunderer am Westbahnhof, um ihn zu verabschieden. Als der Zug anfuhr, soll Gustav Klimt gerufen haben, nun sei es vorbei.
+    status: L
+  - kind: text
+    text:
+      en: 'Alma later tied that year to the hammer blows in his Sixth Symphony, written in 1903–04: three blows of fate, she said, the last felling the hero like a tree. Yet Mahler had already cut the third blow from the score.'
+      tr: 'Alma sonradan o yılı, 1903–04’te yazılan 6. Senfoni’deki çekiç darbelerine bağladı: Ona göre bunlar kaderin üç darbesiydi, sonuncusu kahramanı bir ağaç gibi deviriyordu. Oysa Mahler üçüncü darbeyi partisyondan çoktan çıkarmıştı.'
+      de: 'Alma brachte jenes Jahr später mit den Hammerschlägen seiner 6. Sinfonie in Verbindung, entstanden 1903–1904: drei Schicksalsschläge, deren letzter den Helden fälle wie einen Baum. Doch den dritten Schlag hatte Mahler längst aus der Partitur gestrichen.'
+    status: L
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Gustav_Mahler_Caricature.PNG
+      credit: Fritz Schönpflug, caricature of Mahler and his Sixth (hammer, cowbells, horns), Die Muskete, Vienna, 10 January 1907
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: quote
+    text:
+      en: "“A short, mighty but dully resounding blow, not metallic in character (like the stroke of an axe)”"
+      tr: "“Kısa, güçlü ama boğuk yankılanan, metal tınısı olmayan bir darbe (balta vuruşu gibi)”"
+      de: "„kurzer, mächtig, aber dumpf hallender Schlag von nicht metallischem Charakter (wie ein Axthieb)“"
+    original: "„kurzer, mächtig, aber dumpf hallender Schlag von nicht metallischem Charakter (wie ein Axthieb)“"
+    attribution:
+      en: Mahler’s note on the hammer, in the score of the Sixth Symphony
+      tr: Mahler’in 6. Senfoni’nin partisyonunda çekiç için düştüğü not
+      de: Mahlers Anmerkung zum Hammer in der Partitur der 6. Sinfonie
+    status: D
+  - kind: listen
+    piece: mahler-symphony-6
+    text:
+      en: Hear the hammer fall, twice, in the Sixth.
+      tr: 6. Senfoni’de çekicin iki kez inişini dinleyin.
+      de: Hören Sie, wie in der 6. Sinfonie zweimal der Hammer fällt.
+    status: D
+  - kind: sources
+    items:
+    - Alma Mahler, *Gustav Mahler. Erinnerungen und Briefe* (1940)
+    - Mahler, Symphony No. 6, score (1906)
+    - Österreichische Mediathek, “The final chord”
+    - "*BBC Music Magazine*, “1907: the year Gustav Mahler lost everything”"
+- id: mahler-e
+  letter: E
+  free: false
+  year: 1908
+  title:
+    en: A drum in New York
+    tr: New York’ta bir davul
+    de: Eine Trommel in New York
+  place:
+    en: Hotel Majestic, New York · 16 February 1908
+    tr: Hotel Majestic, New York · 16 Şubat 1908
+    de: Hotel Majestic, New York · 16. Februar 1908
+  hook_image: mahler-E
+  cards:
+  - kind: hook
+    text:
+      en: From his hotel window on Central Park West, Mahler watches a funeral procession stop in the street below.
+      tr: Mahler, Central Park West’teki otel penceresinden aşağıdaki sokakta duran bir cenaze alayını izliyor.
+      de: Aus seinem Hotelfenster am Central Park West sieht Mahler, wie unten auf der Straße ein Trauerzug anhält.
+    status: P
+  - kind: text
+    text:
+      en: The Mahlers had landed on 21 December 1907. On New Year’s Day he made his debut at the Metropolitan Opera with Wagner’s *Tristan und Isolde*, and New York liked what it heard. They lived in a suite at the Hotel Majestic.
+      tr: Mahlerler 21 Aralık 1907’de New York’a varmıştı. Mahler yılbaşı günü Metropolitan Operası’nda Wagner’in *Tristan und Isolde*’siyle ilk kez orkestranın başına geçti ve New York duyduğunu beğendi. Hotel Majestic’te bir dairede kalıyorlardı.
+      de: Am 21. Dezember 1907 waren die Mahlers in New York angekommen. Am Neujahrstag debütierte er an der Metropolitan Opera mit Wagners *Tristan und Isolde*, und New York war angetan. Untergebracht waren sie in einer Suite im Hotel Majestic.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Hotel_Majestic_Central_Park_West_and_72nd_Street,_asset_BGjO3sZYPaVTpHrSNhLshZtH.jpg
+      credit: Postcard, “Hotel Majestic”, Central Park West and 72nd Street, undated, Museum aan de Stroom (MAS), Antwerp
+      license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  - kind: text
+    text:
+      en: On 14 February a fire in Canal Street killed Deputy Fire Chief Charles W. Kruger, who had served for 36 years. Two days later, Alma remembered, his funeral procession came along the street beneath their windows.
+      tr: 14 Şubat’ta Canal Street’teki bir yangın, 36 yıldır görevde olan itfaiye müdür yardımcısı Charles W. Kruger’in canını aldı. Alma’nın hatırladığına göre iki gün sonra cenaze alayı pencerelerinin altındaki sokaktan geçti.
+      de: Am 14. Februar kam der stellvertretende Feuerwehrchef Charles W. Kruger, seit 36 Jahren im Dienst, bei einem Brand in der Canal Street ums Leben. Zwei Tage später, so erinnerte sich Alma, zog sein Trauerzug unter ihren Fenstern vorbei.
+    status: D
+  - kind: text
+    text:
+      en: The procession halted. There was a single stroke on a muffled drum, then silence, and it moved on. Alma saw her husband leaning out of the window, his face wet with tears.
+      tr: Alay durdu. Boğuk bir davula tek bir kez vuruldu, ardından sessizlik oldu ve alay yoluna devam etti. Alma, kocasının pencereden sarktığını, yüzünün gözyaşlarıyla ıslandığını gördü.
+      de: Der Zug hielt an. Ein einzelner Schlag auf eine gedämpfte Trommel, dann Stille, dann ging es weiter. Alma sah ihren Mann aus dem Fenster gelehnt, das Gesicht nass von Tränen.
+    status: P
+  - kind: text
+    text:
+      en: The sound stayed with him, she wrote. In 1910, in the sketches of his Tenth Symphony, muffled drum strokes close one movement and open the next. Some scholars suspect that Alma shaped the story after the fact.
+      tr: Alma’ya göre o ses aklından hiç çıkmadı. 1910’da 10. Senfoni’nin taslaklarında boğuk davul vuruşları bir bölümü kapatıp ötekini açar. Bazı araştırmacılar Alma’nın hikâyeyi sonradan biçimlendirdiğinden kuşkulanıyor.
+      de: Der Klang ließ ihn nicht los, schrieb sie. 1910 beschließen in den Skizzen zur 10. Sinfonie gedämpfte Trommelschläge einen Satz und eröffnen den nächsten. Manche in der Forschung vermuten, Alma habe die Geschichte nachträglich zurechtgelegt.
+    status: P
+  - kind: text
+    text:
+      en: 'That summer, back in Europe at Toblach in the Dolomites, he set Chinese poems in German versions: *Das Lied von der Erde*. It ends with a long farewell, and the word “ewig”, “forever”, sung again and again.'
+      tr: 'O yaz Avrupa’ya, Dolomitler’deki Toblach’a dönünce Almancaya uyarlanmış Çin şiirlerini besteledi: *Das Lied von der Erde*. Eser uzun bir vedayla ve tekrar tekrar söylenen “ewig” (sonsuza dek) sözcüğüyle biter.'
+      de: 'In jenem Sommer, zurück in Europa, vertonte er in Toblach in den Dolomiten chinesische Gedichte in deutscher Nachdichtung: *Das Lied von der Erde*. Es endet mit einem langen Abschied und dem immer wiederholten Wort „ewig“.'
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:%22Ha%C3%BCschen%22_de_Toblach_(Dobbiaco),_maisonnette_o%C3%B9_Gustav_Mahler_s%27isolait_pour_composer_-_btv1b8422173g.jpg
+      credit: Mahler’s composing hut at Toblach, undated photograph, Bibliothèque nationale de France (Gallica btv1b8422173g)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: listen
+    piece: mahler-das-lied-von-der-erde
+    text:
+      en: Hear the farewell he wrote in his first summer after New York.
+      tr: New York’tan sonraki ilk yazında yazdığı vedayı dinleyin.
+      de: Hören Sie den Abschied, den er im ersten Sommer nach New York schrieb.
+    status: D
+  - kind: sources
+    items:
+    - Alma Mahler, *Gustav Mahler. Erinnerungen und Briefe* (1940)
+    - "*The Charlotte Observer*, 15 February 1908"
+    - Mahler, sketches of the Tenth Symphony (facsimile, 1924)
+    - Mahler Foundation, “Hotel Majestic”
+- id: mahler-f
+  letter: F
+  free: false
+  year: 1910
+  title:
+    en: A walk with Freud
+    tr: Freud’la bir yürüyüş
+    de: Ein Spaziergang mit Freud
+  place:
+    en: Leiden, the Netherlands · 26 August 1910
+    tr: Leiden, Hollanda · 26 Ağustos 1910
+    de: Leiden, Niederlande · 26. August 1910
+  hook_image: mahler-F
+  cards:
+  - kind: hook
+    text:
+      en: Mahler, 50, walks through the town for four hours with Sigmund Freud. It will be their only meeting.
+      tr: 50 yaşındaki Mahler, Sigmund Freud’la birlikte kentte dört saat yürüyor. Bu, ikisinin tek buluşması olacak.
+      de: Mahler, 50, geht vier Stunden lang mit Sigmund Freud durch die Stadt. Es bleibt ihre einzige Begegnung.
+    status: D
+  - kind: text
+    text:
+      en: That summer Mahler had found out that Alma was having an affair with Walter Gropius, a young architect. He was badly shaken. Freud was on holiday on the Dutch coast, and Mahler asked to see him.
+      tr: O yaz Mahler, Alma’nın genç bir mimar olan Walter Gropius’la ilişkisi olduğunu öğrenmişti. Derinden sarsılmıştı. Freud tatil için Hollanda kıyısındaydı ve Mahler onunla görüşmek istedi.
+      de: In jenem Sommer hatte Mahler erfahren, dass Alma eine Affäre mit dem jungen Architekten Walter Gropius hatte. Er war tief erschüttert. Freud machte an der holländischen Küste Urlaub, und Mahler bat um ein Treffen.
+    status: D
+  - kind: text
+    text:
+      en: Three times he made an appointment and cancelled it. At last he travelled to Holland. Freud came over by tram from Noordwijk, and the two men set off on foot through the streets of Leiden.
+      tr: Üç kez randevu alıp üçünü de iptal etti. Sonunda Hollanda’ya gitti. Freud Noordwijk’ten tramvayla geldi ve iki adam Leiden sokaklarında yürümeye koyuldu.
+      de: Dreimal vereinbarte er einen Termin und sagte ihn wieder ab. Schließlich reiste er nach Holland. Freud kam mit der Straßenbahn aus Noordwijk, und die beiden machten sich zu Fuß auf durch die Straßen von Leiden.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Breestraat,_Objectnr_PV_PV3762.19b.jpg
+      credit: Breestraat, Leiden, c. 1910, Erfgoed Leiden en Omstreken (PV_PV3762.19b)
+      license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  - kind: text
+    text:
+      en: Nobody took notes; what we know comes from Freud and from Alma, years later. Freud reportedly told Mahler that he sought his mother in every woman, and that Alma, who lost her father at twelve, sought a father in him.
+      tr: Kimse not almadı; bildiklerimiz yıllar sonra Freud’dan ve Alma’dan geliyor. Anlatıldığına göre Freud, Mahler’e her kadında annesini aradığını, on iki yaşında babasını kaybeden Alma’nın da onda bir baba aradığını söyledi.
+      de: Notizen machte niemand; was wir wissen, stammt Jahre später von Freud und von Alma. Freud soll Mahler gesagt haben, er suche in jeder Frau seine Mutter, und Alma, die mit zwölf ihren Vater verloren hatte, suche in ihm einen Vater.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Sigmund_Freud_by_Max_Halberstadt_1909_cph.3c33801.jpg
+      credit: Max Halberstadt, Sigmund Freud, 1909
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Mahler in turn told Freud a childhood memory. After a violent quarrel between his parents he ran out into the street, where a barrel organ was playing “Ach, du lieber Augustin”. Since then, he said, tragedy and cheap fun were bound together for him.
+      tr: Mahler de Freud’a bir çocukluk anısını anlattı. Anne babası arasındaki şiddetli bir kavganın ardından sokağa kaçmış, orada bir laterna “Ach, du lieber Augustin”i çalıyormuş. O günden beri, dedi, onun için trajediyle ucuz eğlence iç içeydi.
+      de: Mahler erzählte Freud seinerseits eine Erinnerung aus der Kindheit. Nach einem heftigen Streit der Eltern sei er auf die Straße gelaufen, wo ein Leierkasten „Ach, du lieber Augustin“ spielte. Seitdem, meinte er, gehörten für ihn Tragik und billiges Vergnügen zusammen.
+    status: P
+  - kind: text
+    text:
+      en: Mahler went home calmer, and he dedicated his Eighth Symphony, about to be premiered, to Alma. Freud later said he had never met anyone who grasped the ideas of psychoanalysis so quickly.
+      tr: Mahler eve daha sakin döndü ve prömiyeri yaklaşan 8. Senfoni’sini Alma’ya ithaf etti. Freud sonradan, psikanalizin fikirlerini bu kadar çabuk kavrayan birine hiç rastlamadığını söyledi.
+      de: Mahler kehrte ruhiger zurück und widmete seine 8. Sinfonie, deren Uraufführung bevorstand, Alma. Freud sagte später, er habe nie jemanden getroffen, der die Gedanken der Psychoanalyse so schnell erfasst habe.
+    status: P
+  - kind: listen
+    piece: mahler-symphony-1
+    text:
+      en: 'Twenty years before Leiden his First Symphony had already done it: a funeral march on “Frère Jacques”, interrupted by a cheap, sobbing village band.'
+      tr: 'Leiden’dan yirmi yıl önce 1. Senfoni bunu zaten yapmıştı: “Frère Jacques” üzerine bir cenaze marşı ve araya giren bayağı, gözü yaşlı bir köy bandosu.'
+      de: 'Zwanzig Jahre vor Leiden tat es schon seine 1. Sinfonie: ein Trauermarsch über „Bruder Jakob“, unterbrochen von einer derben, weinerlichen Dorfkapelle.'
+    status: D
+  - kind: sources
+    items:
+    - Ernest Jones, *The Life and Work of Sigmund Freud*, vol. 2 (1955)
+    - Alma Mahler, *Gustav Mahler. Erinnerungen und Briefe* (1940)
+    - Mahler Foundation, “Gustav Mahler meeting Sigmund Freud”
+- id: mahler-g
+  letter: G
+  free: false
+  year: 1910
+  title:
+    en: The last premiere and the “curse of the ninth”
+    tr: Son prömiyer ve “dokuzuncunun laneti”
+    de: Die letzte Uraufführung und der „Fluch der Neunten“
+  place:
+    en: Neue Musik-Festhalle, Munich · 12 September 1910
+    tr: Neue Musik-Festhalle, Münih · 12 Eylül 1910
+    de: Neue Musik-Festhalle, München · 12. September 1910
+  hook_image: mahler-G
+  cards:
+  - kind: hook
+    text:
+      en: About a thousand singers and players wait for Mahler’s downbeat. It is the last premiere he will conduct.
+      tr: Bine yakın şarkıcı ve çalgıcı, Mahler’in ilk vuruşunu bekliyor. Bu, onun yöneteceği son prömiyer.
+      de: Rund tausend Mitwirkende warten auf Mahlers Einsatz. Es ist die letzte Uraufführung, die er dirigiert.
+    status: D
+  - kind: text
+    text:
+      en: He had written the Eighth in a single summer, 1906, at Maiernigg. Part one sets the Latin hymn *Veni creator spiritus*; part two sets the final scene of Goethe’s *Faust*, ending with the “Eternal Feminine” that draws us upward.
+      tr: 8. Senfoni’yi tek bir yazda, 1906’da Maiernigg’de yazmıştı. Birinci bölüm Latince *Veni creator spiritus* ilahisini, ikinci bölüm Goethe’nin *Faust*’unun son sahnesini besteler; sahne bizi yukarı çeken “Ebedî Dişil” ile biter.
+      de: 'Die 8. Sinfonie hatte er in einem einzigen Sommer geschrieben, 1906 in Maiernigg. Der erste Teil vertont den lateinischen Hymnus *Veni creator spiritus*, der zweite die Schlussszene aus Goethes *Faust*, bis zu den Worten: „Das Ewig-Weibliche / Zieht uns hinan.“'
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Plakat_zur_Urauff%C3%BChrung_der_VIII._Symphonie_von_Gustav_Mahler.jpg
+      credit: Alfred Roller, poster for the premiere, 1910, ÖNB (PLA16305505)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: The impresario Emil Gutmann sold the work as the “Symphony of a Thousand”. Mahler disliked the name and feared a circus. All 3,200 seats were taken; Richard Strauss, Thomas Mann and Arthur Schnitzler were in the audience.
+      tr: Organizatör Emil Gutmann eseri “Binlerin Senfonisi” diye pazarladı. Mahler bu adı sevmedi, işin bir sirke dönmesinden korktu. 3.200 koltuğun hepsi doluydu; dinleyiciler arasında Richard Strauss, Thomas Mann ve Arthur Schnitzler vardı.
+      de: Der Konzertagent Emil Gutmann vermarktete das Werk als „Sinfonie der Tausend“. Mahler mochte den Namen nicht und fürchtete einen Zirkus. Alle 3.200 Plätze waren verkauft; im Publikum saßen Richard Strauss, Thomas Mann und Arthur Schnitzler.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Mahler_8_Rehearsal.png
+      credit: Jaeger & Goergen, dress rehearsal, Munich, September 1910
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: After the last chord there was a moment’s silence, then about twenty minutes of applause. Eight months later, on 18 May 1911, Mahler died in Vienna. He never heard *Das Lied von der Erde* or his Ninth.
+      tr: Son akordun ardından kısa bir sessizlik oldu, sonra yaklaşık yirmi dakika süren bir alkış. Sekiz ay sonra, 18 Mayıs 1911’de Mahler Viyana’da öldü. Ne *Das Lied von der Erde*’yi ne de 9. Senfoni’sini duyabildi.
+      de: Nach dem letzten Akkord herrschte einen Augenblick Stille, dann folgten rund zwanzig Minuten Beifall. Acht Monate später, am 18. Mai 1911, starb Mahler in Wien. *Das Lied von der Erde* und seine 9. Sinfonie hat er nie gehört.
+    status: D
+  - kind: text
+    text:
+      en: 'Alma later wrote that he would not give *Das Lied* a number: it would have been his ninth symphony, and neither Beethoven nor Bruckner had got past nine. In 1912 Schoenberg spoke of the Ninth as a limit.'
+      tr: 'Alma’nın sonradan yazdığına göre Mahler *Das Lied*’e numara vermek istememişti: Dokuzuncu senfonisi olacaktı ve ne Beethoven ne de Bruckner dokuzu aşabilmişti. 1912’de Schönberg bir konuşmasında Dokuzuncu’dan bir sınır olarak söz etti.'
+      de: 'Alma schrieb später, er habe dem *Lied* keine Nummer geben wollen: Es wäre seine neunte Sinfonie gewesen, und weder Beethoven noch Bruckner seien über neun hinausgekommen. 1912 sprach Schönberg in einem Vortrag von der Neunten als einer Grenze.'
+    status: L
+  - kind: text
+    text:
+      en: 'The “curse” is a pattern found after the fact. Haydn wrote over a hundred symphonies, Mozart’s numbering runs to 41, Shostakovich wrote 15. And Mahler did not dodge his Ninth: he finished it, then began a Tenth.'
+      tr: "“Lanet”, sonradan bulunmuş bir örüntü. Haydn yüzden fazla senfoni yazdı, Mozart’ın numaralandırması 41’e kadar gider, Şostakoviç 15 senfoni yazdı. Mahler de Dokuzuncu’sundan kaçmadı: Onu bitirdi, ardından bir Onuncu’ya başladı."
+      de: 'Der „Fluch“ ist ein Muster, das man im Nachhinein gefunden hat. Haydn schrieb über hundert Sinfonien, Mozarts Zählung reicht bis 41, Schostakowitsch schrieb 15. Und Mahler wich seiner Neunten nicht aus: Er vollendete sie und begann eine Zehnte.'
+    status: L
+  - kind: quote
+    text:
+      en: "“To live for you! To die for you!”"
+      tr: "“Senin için yaşamak! Senin için ölmek!”"
+      de: "„für dich leben! für dich sterben!“"
+    original: "„für dich leben! für dich sterben!“"
+    attribution:
+      en: Mahler, on the last page of his unfinished Tenth Symphony, 1910, followed by “Almschi!”, his name for Alma
+      tr: 'Mahler, yarım kalan 10. Senfoni’nin son sayfasında, 1910; ardından Alma’ya taktığı ad: “Almschi!”'
+      de: Mahler auf der letzten Seite seiner unvollendeten 10. Sinfonie, 1910; darunter „Almschi!“, sein Kosename für Alma
+    status: D
+  - kind: listen
+    piece: mahler-symphony-9
+    text:
+      en: Hear the Ninth he wrote anyway, and never heard.
+      tr: Yine de yazdığı ve hiç duyamadığı 9. Senfoni’yi dinleyin.
+      de: Hören Sie die Neunte, die er trotzdem schrieb und nie hörte.
+    status: D
+  - kind: sources
+    items:
+    - Alma Mahler, *Gustav Mahler. Erinnerungen und Briefe* (1940)
+    - Arnold Schoenberg, lecture on Mahler, Prague, 1912
+    - Mahler, Tenth Symphony (facsimile, 1924)
+    - Henry-Louis de La Grange, *Gustav Mahler*, vol. 4 (2008)

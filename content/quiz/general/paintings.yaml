@@ -1,0 +1,673 @@
+topic: paintings
+questions:
+  - id: paintings-q1
+    format: painting
+    difficulty: friendly
+    image: beethoven-piano-sonata-14
+    prompt:
+      en: "Two figures stand under bare branches and watch the moon, painted by Caspar David Friedrich. Which piece does it go with in DailyClassical?"
+      tr: "Çıplak dalların altında iki kişi durmuş ayı seyrediyor; tablo Caspar David Friedrich’in. DailyClassical’da hangi esere eşlik ediyor?"
+      de: "Zwei Gestalten stehen unter kahlen Ästen und betrachten den Mond, gemalt von Caspar David Friedrich. Zu welchem Werk gehört das Bild in DailyClassical?"
+    options:
+      - { piece: beethoven-piano-sonata-14, en: "Beethoven: “Moonlight” Sonata", tr: "Beethoven: “Ay Işığı” Sonatı", de: "Beethoven: „Mondscheinsonate“" }
+      - { piece: beethoven-piano-sonata-8, en: "Beethoven: “Pathétique” Sonata", tr: "Beethoven: “Patetik” Sonatı", de: "Beethoven: „Pathétique“" }
+      - { piece: mozart-symphony-40, en: "Mozart: Symphony No. 40", tr: "Mozart: 40. Senfoni", de: "Mozart: Sinfonie Nr. 40" }
+      - { piece: schubert-symphony-8, en: "Schubert: “Unfinished” Symphony", tr: "Schubert: “Bitmemiş” Senfoni", de: "Schubert: „Unvollendete“" }
+    answer: 0
+    fact:
+      en: "It was in the 1820s, the decade Friedrich painted this, that a critic first heard moonlight in the sonata’s slow opening."
+      tr: "Friedrich’in bu tabloyu yaptığı 1820’lerde bir eleştirmen, sonatın ağır girişinde ilk kez ay ışığını duydu."
+      de: "In den 1820er-Jahren, als Friedrich dieses Bild malte, hörte ein Kritiker erstmals Mondschein im langsamen Beginn der Sonate."
+    links: [beethoven-piano-sonata-14]
+    source: "app: content/en/pieces/beethoven-piano-sonata-14.md (painting, pairing_note)"
+
+  - id: paintings-q2
+    format: painting
+    difficulty: friendly
+    image: beethoven-symphony-3
+    prompt:
+      en: "Antoine-Jean Gros’s young general charges across a bridge, flag in hand, in 1796. Which symphony does the painting go with in DailyClassical?"
+      tr: "Antoine-Jean Gros’un genç generali 1796’da elinde bayrakla bir köprüye atılıyor. Tablo DailyClassical’da hangi senfoniye eşlik ediyor?"
+      de: "Antoine-Jean Gros’ junger General stürmt 1796 mit der Fahne in der Hand über eine Brücke. Zu welcher Sinfonie gehört das Bild in DailyClassical?"
+    options:
+      - { piece: beethoven-symphony-3, en: "Beethoven: Symphony No. 3, “Eroica”", tr: "Beethoven: 3. Senfoni, “Eroica”", de: "Beethoven: Sinfonie Nr. 3 „Eroica“" }
+      - { piece: beethoven-symphony-7, en: "Beethoven: Symphony No. 7", tr: "Beethoven: 7. Senfoni", de: "Beethoven: Sinfonie Nr. 7" }
+      - { piece: haydn-symphony-104, en: "Haydn: Symphony No. 104, “London”", tr: "Haydn: 104. Senfoni, “Londra”", de: "Haydn: Sinfonie Nr. 104 „London“" }
+      - { piece: mozart-symphony-41, en: "Mozart: Symphony No. 41, “Jupiter”", tr: "Mozart: 41. Senfoni, “Jüpiter”", de: "Mozart: Sinfonie Nr. 41 „Jupiter“" }
+    answer: 0
+    fact:
+      en: "Gros painted the young Bonaparte in Milan: the hero Beethoven admired before Napoleon crowned himself emperor."
+      tr: "Gros genç Bonaparte’ı Milano’da resmetti: Napoléon kendini imparator ilan etmeden önce Beethoven’ın hayran olduğu kahraman."
+      de: "Gros malte den jungen Bonaparte in Mailand: den Helden, den Beethoven bewunderte, bevor Napoleon sich zum Kaiser krönte."
+    links: [beethoven-symphony-3]
+    source: "app: content/en/pieces/beethoven-symphony-3.md (painting, pairing_note)"
+
+  - id: paintings-q3
+    format: painting
+    difficulty: friendly
+    image: haydn-symphony-104
+    prompt:
+      en: "Canaletto’s river crowded with ceremonial barges on Lord Mayor’s Day, painted in 1747. Which symphony does it go with in DailyClassical?"
+      tr: "Canaletto’nun 1747’de resmettiği, Lord Mayor Günü’nde tören kayıklarıyla dolu nehir. Tablo DailyClassical’da hangi senfoniye eşlik ediyor?"
+      de: "Canalettos Fluss voller Prunkbarken am Lord Mayor’s Day, gemalt 1747. Zu welcher Sinfonie gehört das Bild in DailyClassical?"
+    options:
+      - { piece: haydn-symphony-104, en: "Haydn: Symphony No. 104, “London”", tr: "Haydn: 104. Senfoni, “Londra”", de: "Haydn: Sinfonie Nr. 104 „London“" }
+      - { piece: mozart-symphony-38, en: "Mozart: Symphony No. 38, “Prague”", tr: "Mozart: 38. Senfoni, “Prag”", de: "Mozart: Sinfonie Nr. 38 „Prager“" }
+      - { piece: mendelssohn-symphony-4, en: "Mendelssohn: “Italian” Symphony", tr: "Mendelssohn: “İtalyan” Senfonisi", de: "Mendelssohn: „Italienische“" }
+      - { piece: schumann-symphony-3, en: "Schumann: “Rhenish” Symphony", tr: "Schumann: “Ren” Senfonisi", de: "Schumann: „Rheinische“" }
+    answer: 0
+    fact:
+      en: "Half a century later, the same rich, music-loving city paid Haydn handsomely for his last symphony."
+      tr: "Yarım yüzyıl sonra aynı zengin, müziksever şehir Haydn’a son senfonisi için cömertçe ödeme yaptı."
+      de: "Ein halbes Jahrhundert später bezahlte dieselbe reiche, musikliebende Stadt Haydn großzügig für seine letzte Sinfonie."
+    links: [haydn-symphony-104]
+    source: "app: content/en/pieces/haydn-symphony-104.md (painting, pairing_note)"
+
+  - id: paintings-q4
+    format: painting
+    difficulty: medium
+    image: rossini-william-tell-overture
+    prompt:
+      en: "Boatmen fight the waves of a Swiss lake as a storm breaks, in François Diday’s painting. Which piece does it go with in DailyClassical?"
+      tr: "François Diday’nin tablosunda fırtına koparken kayıkçılar bir İsviçre gölünün dalgalarıyla boğuşuyor. DailyClassical’da hangi esere eşlik ediyor?"
+      de: "In François Didays Bild kämpfen Bootsleute gegen die Wellen eines Schweizer Sees, als das Unwetter losbricht. Zu welchem Werk gehört es in DailyClassical?"
+    options:
+      - { piece: rossini-william-tell-overture, en: "Rossini: William Tell Overture", tr: "Rossini: Guillaume Tell Uvertürü", de: "Rossini: Ouvertüre zu Wilhelm Tell" }
+      - { piece: mendelssohn-midsummer-nights-dream-overture, en: "Mendelssohn: A Midsummer Night’s Dream", tr: "Mendelssohn: Bir Yaz Gecesi Rüyası", de: "Mendelssohn: Ein Sommernachtstraum" }
+      - { piece: liszt-les-preludes, en: "Liszt: Les préludes", tr: "Liszt: Les préludes", de: "Liszt: Les Préludes" }
+      - { piece: brahms-academic-festival-overture, en: "Brahms: Academic Festival Overture", tr: "Brahms: Akademik Şenlik Uvertürü", de: "Brahms: Akademische Festouvertüre" }
+    answer: 0
+    fact:
+      en: "In Rossini’s opera Tell is an expert boatman, forced to steer across Lake Lucerne in a storm."
+      tr: "Rossini’nin operasında Tell usta bir kayıkçıdır ve fırtınada Luzern Gölü’nü geçmek zorunda kalır."
+      de: "In Rossinis Oper ist Tell ein erfahrener Bootsmann, der im Sturm über den Vierwaldstättersee steuern muss."
+    links: [rossini-william-tell-overture]
+    source: "app: content/en/pieces/rossini-william-tell-overture.md (painting, pairing_note)"
+
+  - id: paintings-q5
+    format: painting
+    difficulty: medium
+    image: mozart-piano-sonata-11
+    prompt:
+      en: "Ottoman soldiers throw themselves at dishes of rice in a courtyard of the Topkapı Palace. Which piece does this painting go with in DailyClassical?"
+      tr: "Osmanlı askerleri Topkapı Sarayı’nın bir avlusunda pilav kazanlarına koşuyor. Bu tablo DailyClassical’da hangi esere eşlik ediyor?"
+      de: "Osmanische Soldaten stürzen sich in einem Hof des Topkapı-Palasts auf Schüsseln mit Reis. Zu welchem Werk gehört das Bild in DailyClassical?"
+    options:
+      - { piece: mozart-piano-sonata-11, en: "Mozart: Piano Sonata No. 11", tr: "Mozart: 11. Piyano Sonatı", de: "Mozart: Klaviersonate Nr. 11" }
+      - { piece: mozart-piano-concerto-21, en: "Mozart: Piano Concerto No. 21", tr: "Mozart: 21. Piyano Konçertosu", de: "Mozart: Klavierkonzert Nr. 21" }
+      - { piece: haydn-symphony-94, en: "Haydn: “Surprise” Symphony", tr: "Haydn: “Sürpriz” Senfonisi", de: "Haydn: „Paukenschlag“-Sinfonie" }
+      - { piece: beethoven-piano-sonata-14, en: "Beethoven: “Moonlight” Sonata", tr: "Beethoven: “Ay Işığı” Sonatı", de: "Beethoven: „Mondscheinsonate“" }
+    answer: 0
+    fact:
+      en: "Jean Baptiste Vanmour painted it around 1727–30, in the reign of Sultan Ahmed III, half a century before Mozart’s sonata."
+      tr: "Jean Baptiste Vanmour onu Sultan III. Ahmed döneminde, 1727–30 dolaylarında, Mozart’ın sonatından yarım yüzyıl önce yaptı."
+      de: "Jean Baptiste Vanmour malte es um 1727–30 unter Sultan Ahmed III., ein halbes Jahrhundert vor Mozarts Sonate."
+    links: [mozart-piano-sonata-11]
+    source: "app: content/en/pieces/mozart-piano-sonata-11.md (painting, pairing_note)"
+
+  - id: paintings-q6
+    format: painting
+    difficulty: medium
+    image: mozart-sinfonia-concertante-k364
+    prompt:
+      en: "A family portrait from Salzburg, 1780–81: the father holds his violin, and the late mother hangs on the wall. Which piece does it go with?"
+      tr: "Salzburg’dan, 1780–81 tarihli bir aile portresi: Baba kemanını tutuyor, ölmüş anne duvarda bir tabloda. Hangi esere eşlik ediyor?"
+      de: "Ein Familienbild aus Salzburg, 1780–81: Der Vater hält seine Violine, die verstorbene Mutter hängt als Bild an der Wand. Zu welchem Werk gehört es?"
+    options:
+      - { piece: mozart-sinfonia-concertante-k364, en: "Mozart: Sinfonia concertante K. 364", tr: "Mozart: Sinfonia Concertante K. 364", de: "Mozart: Sinfonia concertante KV 364" }
+      - { piece: haydn-cello-concerto-1, en: "Haydn: Cello Concerto No. 1", tr: "Haydn: 1. Viyolonsel Konçertosu", de: "Haydn: Cellokonzert Nr. 1" }
+      - { piece: bach-double-violin-concerto, en: "Bach: Concerto for Two Violins", tr: "Bach: İki Keman için Konçerto", de: "Bach: Konzert für zwei Violinen" }
+      - { piece: boccherini-musica-notturna, en: "Boccherini: Musica notturna", tr: "Boccherini: Musica notturna", de: "Boccherini: Musica notturna" }
+    answer: 0
+    fact:
+      en: "The picture of the Mozart family is attributed to Johann Nepomuk della Croce; it was painted the year after the Sinfonia concertante."
+      tr: "Mozart ailesinin bu tablosu Johann Nepomuk della Croce’ye atfediliyor; Sinfonia concertante’den bir yıl sonra yapıldı."
+      de: "Das Bild der Familie Mozart wird Johann Nepomuk della Croce zugeschrieben; es entstand im Jahr nach der Sinfonia concertante."
+    links: [mozart-sinfonia-concertante-k364]
+    source: "app: content/en/pieces/mozart-sinfonia-concertante-k364.md (painting, pairing_note)"
+
+  - id: paintings-q7
+    format: painting
+    difficulty: friendly
+    image: smetana-vltava
+    prompt:
+      en: "A quiet bend of a Czech river just north of Prague, painted by Zdenka Braunerová in 1885. Which piece does it go with in DailyClassical?"
+      tr: "Prag’ın hemen kuzeyinde bir Çek ırmağının sakin bir kıvrımı; Zdenka Braunerová 1885’te resmetmiş. DailyClassical’da hangi esere eşlik ediyor?"
+      de: "Eine stille Biegung eines tschechischen Flusses nördlich von Prag, gemalt 1885 von Zdenka Braunerová. Zu welchem Werk gehört das Bild in DailyClassical?"
+    options:
+      - { piece: smetana-vltava, en: "Smetana: Vltava", tr: "Smetana: Vltava", de: "Smetana: Die Moldau" }
+      - { piece: sibelius-finlandia, en: "Sibelius: Finlandia", tr: "Sibelius: Finlandia", de: "Sibelius: Finlandia" }
+      - { piece: grieg-peer-gynt-suite-1, en: "Grieg: Peer Gynt Suite No. 1", tr: "Grieg: Peer Gynt, 1. Süit", de: "Grieg: Peer-Gynt-Suite Nr. 1" }
+      - { piece: rimsky-korsakov-scheherazade, en: "Rimsky-Korsakov: Scheherazade", tr: "Rimski-Korsakov: Şehrazat", de: "Rimski-Korsakow: Scheherazade" }
+    answer: 0
+    fact:
+      en: "Braunerová painted it three years after Smetana’s Má vlast was first played complete."
+      tr: "Braunerová onu, Smetana’nın Má vlast’ı ilk kez eksiksiz çalındıktan üç yıl sonra yaptı."
+      de: "Braunerová malte es drei Jahre, nachdem Smetanas Má vlast erstmals vollständig erklungen war."
+    links: [smetana-vltava]
+    source: "app: content/en/pieces/smetana-vltava.md (painting, pairing_note)"
+
+  - id: paintings-q8
+    format: painting
+    difficulty: medium
+    image: sibelius-finlandia
+    prompt:
+      en: "A woman rinses laundry through a hole in the lake ice, painted by Pekka Halonen. Which piece does it go with in DailyClassical?"
+      tr: "Bir kadın göl buzundaki bir delikten çamaşır çalkalıyor; tablo Pekka Halonen’in. DailyClassical’da hangi esere eşlik ediyor?"
+      de: "Eine Frau spült Wäsche durch ein Loch im Seeeis, gemalt von Pekka Halonen. Zu welchem Werk gehört das Bild in DailyClassical?"
+    options:
+      - { piece: sibelius-finlandia, en: "Sibelius: Finlandia", tr: "Sibelius: Finlandia", de: "Sibelius: Finlandia" }
+      - { piece: grieg-holberg-suite, en: "Grieg: Holberg Suite", tr: "Grieg: Holberg Süiti", de: "Grieg: Holberg-Suite" }
+      - { piece: tchaikovsky-1812-overture, en: "Tchaikovsky: 1812 Overture", tr: "Çaykovski: 1812 Uvertürü", de: "Tschaikowsky: Ouvertüre 1812" }
+      - { piece: dvorak-symphony-8, en: "Dvořák: Symphony No. 8", tr: "Dvořák: 8. Senfoni", de: "Dvořák: Sinfonie Nr. 8" }
+    answer: 0
+    fact:
+      en: "It dates from 1900, the year Finlandia was first heard; Halonen belonged to the same circle of Finnish artists as Sibelius."
+      tr: "1900 tarihli, yani Finlandia’nın ilk kez duyulduğu yıldan; Halonen, Sibelius’la aynı Finli sanatçılar çevresindendi."
+      de: "Es stammt von 1900, dem Jahr der Uraufführung von Finlandia; Halonen gehörte zum selben Kreis finnischer Künstler wie Sibelius."
+    links: [sibelius-finlandia]
+    source: "app: content/en/pieces/sibelius-finlandia.md (painting, pairing_note)"
+
+  - id: paintings-q9
+    format: painting
+    difficulty: friendly
+    image: dvorak-symphony-9
+    prompt:
+      en: "Albert Bierstadt’s vast, luminous mountains of California, painted in 1868. Which symphony does it go with in DailyClassical?"
+      tr: "Albert Bierstadt’ın 1868’de resmettiği Kaliforniya’nın uçsuz bucaksız, ışıl ışıl dağları. DailyClassical’da hangi senfoniye eşlik ediyor?"
+      de: "Albert Bierstadts weite, leuchtende Berge Kaliforniens, gemalt 1868. Zu welcher Sinfonie gehört das Bild in DailyClassical?"
+    options:
+      - { piece: dvorak-symphony-9, en: "Dvořák: “New World” Symphony", tr: "Dvořák: “Yeni Dünya” Senfonisi", de: "Dvořák: „Aus der Neuen Welt“" }
+      - { piece: mahler-symphony-1, en: "Mahler: Symphony No. 1", tr: "Mahler: 1. Senfoni", de: "Mahler: Sinfonie Nr. 1" }
+      - { piece: tchaikovsky-symphony-5, en: "Tchaikovsky: Symphony No. 5", tr: "Çaykovski: 5. Senfoni", de: "Tschaikowsky: Sinfonie Nr. 5" }
+      - { piece: brahms-symphony-2, en: "Brahms: Symphony No. 2", tr: "Brahms: 2. Senfoni", de: "Brahms: Sinfonie Nr. 2" }
+    answer: 0
+    fact:
+      en: "It is America as a European-trained artist imagined it, which is exactly what Dvořák did in sound."
+      tr: "Avrupa’da yetişmiş bir sanatçının hayal ettiği Amerika; Dvořák da seslerle tam olarak bunu yaptı."
+      de: "Es ist Amerika, wie ein in Europa ausgebildeter Künstler es sich vorstellte, und genau das tat Dvořák in Tönen."
+    links: [dvorak-symphony-9]
+    source: "app: content/en/pieces/dvorak-symphony-9.md (painting, pairing_note)"
+
+  - id: paintings-q10
+    format: painting
+    difficulty: medium
+    image: grieg-piano-concerto
+    prompt:
+      en: "A bridal procession of boats crosses a fjord, painted by Hans Gude and Adolph Tidemand. Which concerto does it go with in DailyClassical?"
+      tr: "Bir gelin alayı kayıklarla bir fiyordu geçiyor; tablo Hans Gude ile Adolph Tidemand’ın. DailyClassical’da hangi konçertoya eşlik ediyor?"
+      de: "Ein Brautzug in Booten überquert einen Fjord, gemalt von Hans Gude und Adolph Tidemand. Zu welchem Konzert gehört das Bild in DailyClassical?"
+    options:
+      - { piece: grieg-piano-concerto, en: "Grieg: Piano Concerto", tr: "Grieg: Piyano Konçertosu", de: "Grieg: Klavierkonzert" }
+      - { piece: schumann-piano-concerto, en: "Schumann: Piano Concerto", tr: "Schumann: Piyano Konçertosu", de: "Schumann: Klavierkonzert" }
+      - { piece: rachmaninoff-piano-concerto-2, en: "Rachmaninoff: Piano Concerto No. 2", tr: "Rahmaninov: 2. Piyano Konçertosu", de: "Rachmaninow: Klavierkonzert Nr. 2" }
+      - { piece: tchaikovsky-piano-concerto-1, en: "Tchaikovsky: Piano Concerto No. 1", tr: "Çaykovski: 1. Piyano Konçertosu", de: "Tschaikowsky: Klavierkonzert Nr. 1" }
+    answer: 0
+    fact:
+      en: "Norway’s best-loved picture of its fjords and folk life was painted in 1848, twenty years before the concerto."
+      tr: "Norveç’in fiyortlarını ve halk yaşamını gösteren en sevilen tablosu, konçertodan yirmi yıl önce, 1848’de yapıldı."
+      de: "Norwegens beliebtestes Bild seiner Fjorde und seines Volkslebens entstand 1848, zwanzig Jahre vor dem Konzert."
+    links: [grieg-piano-concerto]
+    source: "app: content/en/pieces/grieg-piano-concerto.md (painting, pairing_note)"
+
+  - id: paintings-q11
+    format: painting
+    difficulty: friendly
+    image: tchaikovsky-swan-lake
+    prompt:
+      en: "Dancers practise under an old ballet master in Edgar Degas’s Paris rehearsal room. Which Tchaikovsky piece does it go with in DailyClassical?"
+      tr: "Edgar Degas’nın Paris’teki prova salonunda dansçılar yaşlı bir bale ustasının önünde çalışıyor. DailyClassical’da Çaykovski’nin hangi eserine eşlik ediyor?"
+      de: "In Edgar Degas’ Pariser Probensaal üben Tänzerinnen unter einem alten Ballettmeister. Zu welchem Werk Tschaikowskys gehört das Bild in DailyClassical?"
+    options:
+      - { piece: tchaikovsky-swan-lake, en: "Tchaikovsky: Swan Lake", tr: "Çaykovski: Kuğu Gölü", de: "Tschaikowsky: Schwanensee" }
+      - { piece: tchaikovsky-serenade-for-strings, en: "Tchaikovsky: Serenade for Strings", tr: "Çaykovski: Yaylı Çalgılar Serenadı", de: "Tschaikowsky: Streicherserenade" }
+      - { piece: tchaikovsky-violin-concerto, en: "Tchaikovsky: Violin Concerto", tr: "Çaykovski: Keman Konçertosu", de: "Tschaikowsky: Violinkonzert" }
+      - { piece: tchaikovsky-symphony-6, en: "Tchaikovsky: Symphony No. 6", tr: "Çaykovski: 6. Senfoni", de: "Tschaikowsky: Sinfonie Nr. 6" }
+    answer: 0
+    fact:
+      en: "The ballet master is Jules Perrot, who created Giselle and once led the Imperial Ballet in St Petersburg."
+      tr: "Bale ustası Jules Perrot: Giselle’i yaratan ve bir zamanlar St. Petersburg’daki İmparatorluk Balesi’ni yöneten isim."
+      de: "Der Ballettmeister ist Jules Perrot, der Giselle schuf und einst das Kaiserliche Ballett in St. Petersburg leitete."
+    links: [tchaikovsky-swan-lake]
+    source: "app: content/en/pieces/tchaikovsky-swan-lake.md (painting, pairing_note)"
+
+  - id: paintings-q12
+    format: painting
+    difficulty: friendly
+    image: ravel-bolero
+    prompt:
+      en: "A dancer in a Spanish tavern, lit from below and egged on by guitars and clapping: John Singer Sargent’s El Jaleo. Which piece does it go with?"
+      tr: "Bir İspanyol meyhanesinde, aşağıdan aydınlanan ve gitarlarla, el çırpmalarla coşturulan bir dansçı: Sargent’ın El Jaleo’su. Hangi esere eşlik ediyor?"
+      de: "Eine Tänzerin in einer spanischen Schenke, von unten beleuchtet, angefeuert von Gitarren und Klatschen: Sargents El Jaleo. Zu welchem Werk gehört es?"
+    options:
+      - { piece: ravel-bolero, en: "Ravel: Boléro", tr: "Ravel: Bolero", de: "Ravel: Boléro" }
+      - { piece: ravel-string-quartet, en: "Ravel: String Quartet", tr: "Ravel: Yaylı Dörtlü", de: "Ravel: Streichquartett" }
+      - { piece: debussy-la-mer, en: "Debussy: La mer", tr: "Debussy: Deniz (La mer)", de: "Debussy: La Mer" }
+      - { piece: dukas-the-sorcerers-apprentice, en: "Dukas: The Sorcerer’s Apprentice", tr: "Dukas: Büyücünün Çırağı", de: "Dukas: Der Zauberlehrling" }
+    answer: 0
+    fact:
+      en: "A Spanish tavern like this one was the scene in which Boléro was first staged, as a ballet."
+      tr: "Bolero ilk kez sahnelendiğinde, bir bale olarak, sahne tam da böyle bir İspanyol meyhanesiydi."
+      de: "Eine solche spanische Schenke war die Szene, in der Boléro zuerst als Ballett auf die Bühne kam."
+    links: [ravel-bolero]
+    source: "app: content/en/pieces/ravel-bolero.md (painting, pairing_note)"
+
+  - id: paintings-q13
+    format: painting
+    difficulty: medium
+    image: rimsky-korsakov-scheherazade
+    prompt:
+      en: "Survivors cling to a ship’s mast as the sea calms at sunrise, painted by Ivan Aivazovsky. Which piece does it go with in DailyClassical?"
+      tr: "Deniz gün doğarken durulurken kazazedeler bir geminin direğine tutunuyor; tablo İvan Ayvazovski’nin. DailyClassical’da hangi esere eşlik ediyor?"
+      de: "Schiffbrüchige klammern sich an einen Mast, während sich das Meer bei Sonnenaufgang beruhigt, gemalt von Iwan Aiwasowski. Zu welchem Werk gehört es?"
+    options:
+      - { piece: rimsky-korsakov-scheherazade, en: "Rimsky-Korsakov: Scheherazade", tr: "Rimski-Korsakov: Şehrazat", de: "Rimski-Korsakow: Scheherazade" }
+      - { piece: borodin-polovtsian-dances, en: "Borodin: Polovtsian Dances", tr: "Borodin: Polovets Dansları", de: "Borodin: Polowetzer Tänze" }
+      - { piece: tchaikovsky-symphony-4, en: "Tchaikovsky: Symphony No. 4", tr: "Çaykovski: 4. Senfoni", de: "Tschaikowsky: Sinfonie Nr. 4" }
+      - { piece: rachmaninoff-symphony-2, en: "Rachmaninoff: Symphony No. 2", tr: "Rahmaninov: 2. Senfoni", de: "Rachmaninow: Sinfonie Nr. 2" }
+    answer: 0
+    fact:
+      en: "The painting is The Ninth Wave (1850); its shipwreck and calm match the last pages of Scheherazade."
+      tr: "Tablo, Dokuzuncu Dalga (1850); gemi kazası ve ardından gelen sükûnet Şehrazat’ın son sayfalarına denk düşer."
+      de: "Das Bild ist Die neunte Woge (1850); Schiffbruch und Stille entsprechen den letzten Seiten der Scheherazade."
+    links: [rimsky-korsakov-scheherazade]
+    source: "app: content/en/pieces/rimsky-korsakov-scheherazade.md (painting, pairing_note)"
+
+  - id: paintings-q14
+    format: painting
+    difficulty: friendly
+    image: holst-the-planets
+    prompt:
+      en: "Two astronomers turn a long telescope towards Jupiter, its stripes and moons plainly visible, in Donato Creti’s painting of 1711. Which piece?"
+      tr: "Donato Creti’nin 1711 tarihli tablosunda iki gökbilimci uzun bir teleskopu çizgileri ve uyduları açıkça görünen Jüpiter’e çeviriyor. Hangi eser?"
+      de: "Auf Donato Cretis Bild von 1711 richten zwei Astronomen ein langes Fernrohr auf Jupiter, Streifen und Monde deutlich sichtbar. Welches Werk?"
+    options:
+      - { piece: holst-the-planets, en: "Holst: The Planets", tr: "Holst: Gezegenler", de: "Holst: Die Planeten" }
+      - { piece: vaughan-williams-tallis-fantasia, en: "Vaughan Williams: Tallis Fantasia", tr: "Vaughan Williams: Tallis Fantezisi", de: "Vaughan Williams: Tallis-Fantasie" }
+      - { piece: elgar-symphony-2, en: "Elgar: Symphony No. 2", tr: "Elgar: 2. Senfoni", de: "Elgar: Sinfonie Nr. 2" }
+      - { piece: debussy-nocturnes, en: "Debussy: Nocturnes", tr: "Debussy: Noktürnler", de: "Debussy: Nocturnes" }
+    answer: 0
+    fact:
+      en: "It is one of eight small canvases showing the Sun, the Moon, a comet and the planets known in 1711."
+      tr: "Güneş’i, Ay’ı, bir kuyruklu yıldızı ve 1711’de bilinen gezegenleri gösteren sekiz küçük tablodan biri."
+      de: "Es ist eines von acht kleinen Bildern mit Sonne, Mond, einem Kometen und den 1711 bekannten Planeten."
+    links: [holst-the-planets]
+    source: "app: content/en/pieces/holst-the-planets.md (painting, pairing_note)"
+
+  - id: paintings-q15
+    format: painting
+    difficulty: friendly
+    image: saint-saens-danse-macabre
+    prompt:
+      en: "Skeletons lead a pope, an emperor and a king in a dance, while one of them plays the bagpipes. Which piece does this go with in DailyClassical?"
+      tr: "İskeletler bir papayı, bir imparatoru ve bir kralı dansa sürüklüyor, içlerinden biri gayda çalıyor. Bu tablo DailyClassical’da hangi esere eşlik ediyor?"
+      de: "Skelette führen einen Papst, einen Kaiser und einen König zum Tanz, eines spielt Dudelsack. Zu welchem Werk gehört das Bild in DailyClassical?"
+    options:
+      - { piece: saint-saens-danse-macabre, en: "Saint-Saëns: Danse macabre", tr: "Saint-Saëns: Danse macabre", de: "Saint-Saëns: Danse macabre" }
+      - { piece: saint-saens-symphony-3, en: "Saint-Saëns: “Organ” Symphony", tr: "Saint-Saëns: “Org” Senfonisi", de: "Saint-Saëns: „Orgelsinfonie“" }
+      - { piece: saint-saens-cello-concerto-1, en: "Saint-Saëns: Cello Concerto No. 1", tr: "Saint-Saëns: 1. Viyolonsel Konç.", de: "Saint-Saëns: Cellokonzert Nr. 1" }
+      - { piece: liszt-les-preludes, en: "Liszt: Les préludes", tr: "Liszt: Les préludes", de: "Liszt: Les Préludes" }
+    answer: 0
+    fact:
+      en: "Bernt Notke’s late 15th-century frieze makes the same point as the poem behind the music: in Death’s dance everyone is equal."
+      tr: "Bernt Notke’nin 15. yüzyıl sonundan kalma frizi, müziğin ardındaki şiirle aynı şeyi söyler: Ölümün dansında herkes eşittir."
+      de: "Bernt Notkes Fries aus dem späten 15. Jahrhundert sagt dasselbe wie das Gedicht hinter der Musik: Im Totentanz sind alle gleich."
+    links: [saint-saens-danse-macabre]
+    source: "app: content/en/pieces/saint-saens-danse-macabre.md (painting, pairing_note)"
+
+  - id: paintings-q16
+    format: painting
+    difficulty: medium
+    image: mussorgsky-night-on-bald-mountain
+    prompt:
+      en: "Witches gather at their cauldron by firelight while a conjured skeleton flies overhead. Which piece does this painting go with in DailyClassical?"
+      tr: "Cadılar ateş ışığında kazanlarının başında toplanmış, tepelerinde çağrılmış bir iskelet uçuyor. Bu tablo DailyClassical’da hangi esere eşlik ediyor?"
+      de: "Hexen versammeln sich im Feuerschein um ihren Kessel, über ihnen fliegt ein beschworenes Skelett. Zu welchem Werk gehört das Bild in DailyClassical?"
+    options:
+      - { piece: mussorgsky-night-on-bald-mountain, en: "Mussorgsky: Night on Bald Mountain", tr: "Musorgski: Kel Dağda Bir Gece", de: "Mussorgski: Nacht auf dem kahlen Berge" }
+      - { piece: rimsky-korsakov-capriccio-espagnol, en: "Rimsky-Korsakov: Capriccio espagnol", tr: "Rimski-Korsakov: İspanyol Kapriçyosu", de: "Rimski-Korsakow: Capriccio espagnol" }
+      - { piece: borodin-string-quartet-2, en: "Borodin: String Quartet No. 2", tr: "Borodin: 2. Yaylı Dörtlü", de: "Borodin: Streichquartett Nr. 2" }
+      - { piece: tchaikovsky-romeo-and-juliet, en: "Tchaikovsky: Romeo and Juliet", tr: "Çaykovski: Romeo ve Juliet", de: "Tschaikowsky: Romeo und Julia" }
+    answer: 0
+    fact:
+      en: "Salvator Rosa painted his Scenes of Witchcraft in the 1640s, more than two centuries before Mussorgsky’s music."
+      tr: "Salvator Rosa, Büyücülük Sahneleri’ni 1640’larda, Musorgski’nin müziğinden iki yüzyılı aşkın süre önce yaptı."
+      de: "Salvator Rosa malte seine Hexenszenen in den 1640er-Jahren, mehr als zwei Jahrhunderte vor Mussorgskis Musik."
+    links: [mussorgsky-night-on-bald-mountain]
+    source: "app: content/en/pieces/mussorgsky-night-on-bald-mountain.md (painting, pairing_note)"
+
+  - id: paintings-q17
+    format: painting
+    difficulty: friendly
+    image: wagner-tristan-prelude-and-liebestod
+    prompt:
+      en: "Two lovers lie united in death, painted by Rogelio de Egusquiza. Which piece does this painting go with in DailyClassical?"
+      tr: "İki âşık ölümde birleşmiş yatıyor; tablo Rogelio de Egusquiza’nın. Bu tablo DailyClassical’da hangi esere eşlik ediyor?"
+      de: "Zwei Liebende liegen im Tod vereint, gemalt von Rogelio de Egusquiza. Zu welchem Werk gehört das Bild in DailyClassical?"
+    options:
+      - { piece: wagner-tristan-prelude-and-liebestod, en: "Wagner: Tristan, Prelude and Liebestod", tr: "Wagner: Tristan, Prelüd ve Liebestod", de: "Wagner: Tristan, Vorspiel und Liebestod" }
+      - { piece: wagner-siegfried-idyll, en: "Wagner: Siegfried Idyll", tr: "Wagner: Siegfried İdili", de: "Wagner: Siegfried-Idyll" }
+      - { piece: bruckner-symphony-7, en: "Bruckner: Symphony No. 7", tr: "Bruckner: 7. Senfoni", de: "Bruckner: Sinfonie Nr. 7" }
+      - { piece: liszt-les-preludes, en: "Liszt: Les préludes", tr: "Liszt: Les préludes", de: "Liszt: Les Préludes" }
+    answer: 0
+    fact:
+      en: "Egusquiza, a Spanish friend of Wagner, devoted his later career to Wagner’s characters."
+      tr: "Wagner’in İspanyol dostu Egusquiza, kariyerinin son dönemini Wagner’in karakterlerine adadı."
+      de: "Egusquiza, ein spanischer Freund Wagners, widmete sein späteres Schaffen Wagners Gestalten."
+    links: [wagner-tristan-prelude-and-liebestod]
+    source: "app: content/en/pieces/wagner-tristan-prelude-and-liebestod.md (painting, pairing_note)"
+
+  - id: paintings-q18
+    format: painting
+    difficulty: friendly
+    image: mendelssohn-midsummer-nights-dream-overture
+    prompt:
+      en: "A fairy king and queen quarrel in a moonlit wood crowded with tiny fairies and elves, painted by Joseph Noel Paton. Which piece does it go with?"
+      tr: "Minik perilerle, cinlerle dolu, ay ışıklı bir ormanda bir peri kralı ile kraliçesi kavga ediyor; tablo Joseph Noel Paton’ın. Hangi esere eşlik ediyor?"
+      de: "Ein Elfenkönig und eine Elfenkönigin streiten in einem mondhellen Wald voller winziger Feen und Elfen, gemalt von Joseph Noel Paton. Welches Werk?"
+    options:
+      - { piece: mendelssohn-midsummer-nights-dream-overture, en: "Mendelssohn: A Midsummer Night’s Dream", tr: "Mendelssohn: Bir Yaz Gecesi Rüyası", de: "Mendelssohn: Ein Sommernachtstraum" }
+      - { piece: mendelssohn-piano-trio-1, en: "Mendelssohn: Piano Trio No. 1", tr: "Mendelssohn: 1. Piyano Triosu", de: "Mendelssohn: Klaviertrio Nr. 1" }
+      - { piece: mendelssohn-symphony-4, en: "Mendelssohn: “Italian” Symphony", tr: "Mendelssohn: “İtalyan” Senfonisi", de: "Mendelssohn: „Italienische“" }
+      - { piece: mendelssohn-violin-concerto, en: "Mendelssohn: Violin Concerto", tr: "Mendelssohn: Keman Konçertosu", de: "Mendelssohn: Violinkonzert" }
+    answer: 0
+    fact:
+      en: "They are Shakespeare’s Oberon and Titania; Mendelssohn’s whispering violins conjure the same night world."
+      tr: "Bunlar Shakespeare’in Oberon’u ile Titania’sı; Mendelssohn’un fısıldayan kemanları aynı gece dünyasını çağırır."
+      de: "Es sind Shakespeares Oberon und Titania; Mendelssohns wispernde Violinen beschwören dieselbe nächtliche Welt."
+    links: [mendelssohn-midsummer-nights-dream-overture]
+    source: "app: content/en/pieces/mendelssohn-midsummer-nights-dream-overture.md (painting, pairing_note)"
+
+  - id: paintings-q19
+    format: painting
+    difficulty: medium
+    image: debussy-prelude-faune
+    prompt:
+      en: "Nymphs dance in a hazy, softly lit glade in Camille Corot’s painting. Which piece does it go with in DailyClassical?"
+      tr: "Camille Corot’nun tablosunda periler puslu, yumuşak ışıklı bir ormanlık açıklıkta dans ediyor. DailyClassical’da hangi esere eşlik ediyor?"
+      de: "Auf Camille Corots Bild tanzen Nymphen auf einer dunstigen, sanft beleuchteten Lichtung. Zu welchem Werk gehört es in DailyClassical?"
+    options:
+      - { piece: debussy-prelude-faune, en: "Debussy: Afternoon of a Faun", tr: "Debussy: Bir Faunun Öğleden Sonrası", de: "Debussy: Nachmittag eines Fauns" }
+      - { piece: debussy-nocturnes, en: "Debussy: Nocturnes", tr: "Debussy: Noktürnler", de: "Debussy: Nocturnes" }
+      - { piece: debussy-string-quartet, en: "Debussy: String Quartet", tr: "Debussy: Yaylı Dörtlü", de: "Debussy: Streichquartett" }
+      - { piece: debussy-la-mer, en: "Debussy: La mer", tr: "Debussy: Deniz (La mer)", de: "Debussy: La Mer" }
+    answer: 0
+    fact:
+      en: "In Mallarmé’s poem behind the music, the faun is never sure whether the nymphs were real."
+      tr: "Müziğin ardındaki Mallarmé şiirinde faun, perilerin gerçek olup olmadığından hiçbir zaman emin olamaz."
+      de: "In Mallarmés Gedicht hinter der Musik ist sich der Faun nie sicher, ob die Nymphen wirklich da waren."
+    links: [debussy-prelude-faune]
+    source: "app: content/en/pieces/debussy-prelude-faune.md (painting, pairing_note)"
+
+  - id: paintings-q20
+    format: painting
+    difficulty: friendly
+    image: dukas-the-sorcerers-apprentice
+    prompt:
+      en: "An experiment bursts out of control, glass flying and smoke rising, while an alchemist nearly falls off his chair. Which piece does it go with?"
+      tr: "Bir deney kontrolden çıkıyor, camlar uçuşuyor, duman yükseliyor; simyacı neredeyse sandalyesinden düşüyor. Tablo hangi esere eşlik ediyor?"
+      de: "Ein Experiment gerät außer Kontrolle, Glas fliegt, Rauch steigt auf, und ein Alchemist fällt fast vom Stuhl. Zu welchem Werk gehört das Bild?"
+    options:
+      - { piece: dukas-the-sorcerers-apprentice, en: "Dukas: The Sorcerer’s Apprentice", tr: "Dukas: Büyücünün Çırağı", de: "Dukas: Der Zauberlehrling" }
+      - { piece: saint-saens-danse-macabre, en: "Saint-Saëns: Danse macabre", tr: "Saint-Saëns: Danse macabre", de: "Saint-Saëns: Danse macabre" }
+      - { piece: debussy-prelude-faune, en: "Debussy: Afternoon of a Faun", tr: "Debussy: Bir Faunun Öğleden Sonrası", de: "Debussy: Nachmittag eines Fauns" }
+      - { piece: bizet-carmen-suite-1, en: "Bizet: Carmen Suite No. 1", tr: "Bizet: Carmen, 1. Süit", de: "Bizet: Carmen-Suite Nr. 1" }
+    answer: 0
+    fact:
+      en: "On the floor lies a mortar and pestle, the object that comes to life in the oldest version of the apprentice’s story."
+      tr: "Yerde bir havan ile havaneli duruyor: Çırak hikâyesinin en eski biçiminde canlanan nesne."
+      de: "Am Boden liegen Mörser und Stößel, der Gegenstand, der in der ältesten Fassung der Geschichte zum Leben erwacht."
+    links: [dukas-the-sorcerers-apprentice]
+    source: "app: content/en/pieces/dukas-the-sorcerers-apprentice.md (painting, pairing_note)"
+
+  - id: paintings-q21
+    format: painting
+    difficulty: friendly
+    image: handel-music-for-the-royal-fireworks
+    prompt:
+      en: "Rockets burst over a castle at night in clouds of smoke, painted by Joseph Wright of Derby. Which piece does it go with in DailyClassical?"
+      tr: "Gece bir kalenin üzerinde duman bulutları içinde roketler patlıyor; tablo Joseph Wright of Derby’nin. DailyClassical’da hangi esere eşlik ediyor?"
+      de: "Raketen zerplatzen nachts in Rauchwolken über einer Burg, gemalt von Joseph Wright of Derby. Zu welchem Werk gehört es in DailyClassical?"
+    options:
+      - { piece: handel-music-for-the-royal-fireworks, en: "Handel: Royal Fireworks", tr: "Händel: Kraliyet Havai Fişekleri", de: "Händel: Feuerwerksmusik" }
+      - { piece: bach-orchestral-suite-3, en: "Bach: Orchestral Suite No. 3", tr: "Bach: 3. Orkestra Süiti", de: "Bach: Orchestersuite Nr. 3" }
+      - { piece: vivaldi-four-seasons-winter, en: "Vivaldi: Winter", tr: "Vivaldi: Kış", de: "Vivaldi: Der Winter" }
+      - { piece: corelli-concerto-grosso-op-6-8, en: "Corelli: Christmas Concerto", tr: "Corelli: Noel Konçertosu", de: "Corelli: Weihnachtskonzert" }
+    answer: 0
+    fact:
+      en: "The scene is the annual Girandola at the Castel Sant’Angelo in Rome, one of the great firework shows of the 18th century."
+      tr: "Sahne, Roma’daki Castel Sant’Angelo’da her yıl düzenlenen Girandola; 18. yüzyılın büyük havai fişek gösterilerinden biri."
+      de: "Die Szene ist die alljährliche Girandola an der Engelsburg in Rom, eines der großen Feuerwerke des 18. Jahrhunderts."
+    links: [handel-music-for-the-royal-fireworks]
+    source: "app: content/en/pieces/handel-music-for-the-royal-fireworks.md (painting, pairing_note)"
+
+  - id: paintings-q22
+    format: painting
+    difficulty: friendly
+    image: respighi-pines-of-rome
+    prompt:
+      en: "Tall umbrella pines with small figures at play in the grass below, painted in Rome by Hendrik Voogd in 1807. Which piece does it go with?"
+      tr: "Hendrik Voogd’un 1807’de Roma’da resmettiği, altında çimenlerde küçük insanların oynadığı uzun şemsiye çamları. Hangi esere eşlik ediyor?"
+      de: "Hohe Schirmpinien mit kleinen spielenden Figuren im Gras darunter, gemalt 1807 in Rom von Hendrik Voogd. Zu welchem Werk gehört es?"
+    options:
+      - { piece: respighi-pines-of-rome, en: "Respighi: Pines of Rome", tr: "Respighi: Roma’nın Çamları", de: "Respighi: Pinien von Rom" }
+      - { piece: holst-the-planets, en: "Holst: The Planets", tr: "Holst: Gezegenler", de: "Holst: Die Planeten" }
+      - { piece: debussy-la-mer, en: "Debussy: La mer", tr: "Debussy: Deniz (La mer)", de: "Debussy: La Mer" }
+      - { piece: elgar-serenade-for-strings, en: "Elgar: Serenade for Strings", tr: "Elgar: Yaylı Çalgılar Serenadı", de: "Elgar: Streicherserenade" }
+    answer: 0
+    fact:
+      en: "Voogd painted the very place and scene of Respighi’s first movement, a century before the music."
+      tr: "Voogd, Respighi’nin birinci bölümündeki yeri ve sahneyi, müzikten bir yüzyıl önce resmetti."
+      de: "Voogd malte genau den Ort und die Szene von Respighis erstem Satz, ein Jahrhundert vor der Musik."
+    links: [respighi-pines-of-rome]
+    source: "app: content/en/pieces/respighi-pines-of-rome.md (painting, pairing_note)"
+
+  - id: paintings-q23
+    format: painting
+    difficulty: medium
+    image: beethoven-symphony-7
+    prompt:
+      en: "Villagers stamp and spin to the drone of a bagpipe in Pieter Bruegel the Elder’s Peasant Dance. Which symphony does it go with in DailyClassical?"
+      tr: "Yaşlı Pieter Bruegel’in Köylü Dansı’nda köylüler bir gaydanın dem sesiyle tepiniyor, dönüyor. Tablo DailyClassical’da hangi senfoniye eşlik ediyor?"
+      de: "In Pieter Bruegels d. Ä. Bauerntanz stampfen und drehen sich Dorfleute zum Bordun eines Dudelsacks. Zu welcher Sinfonie gehört das Bild?"
+    options:
+      - { piece: beethoven-symphony-7, en: "Beethoven: Symphony No. 7", tr: "Beethoven: 7. Senfoni", de: "Beethoven: Sinfonie Nr. 7" }
+      - { piece: beethoven-symphony-4, en: "Beethoven: Symphony No. 4", tr: "Beethoven: 4. Senfoni", de: "Beethoven: Sinfonie Nr. 4" }
+      - { piece: brahms-symphony-3, en: "Brahms: Symphony No. 3", tr: "Brahms: 3. Senfoni", de: "Brahms: Sinfonie Nr. 3" }
+      - { piece: schubert-symphony-9, en: "Schubert: “Great” Symphony", tr: "Schubert: “Büyük” Senfoni", de: "Schubert: „Große“ Sinfonie" }
+    answer: 0
+    fact:
+      en: "The symphony’s trio has a drone of its own, like the bagpipe in the painting."
+      tr: "Senfoninin triosunda da tablodaki gayda gibi bir dem sesi var."
+      de: "Das Trio der Sinfonie hat seinen eigenen Bordun, wie der Dudelsack auf dem Bild."
+    links: [beethoven-symphony-7]
+    source: "app: content/en/pieces/beethoven-symphony-7.md (painting, pairing_note)"
+
+  - id: paintings-q24
+    format: painting
+    difficulty: friendly
+    image: bach-mass-in-b-minor
+    prompt:
+      en: "Lucas Cranach the Younger’s Weimar altarpiece shows the crucified Christ, the risen Christ and the Lamb of God. Which Bach work does it go with?"
+      tr: "Genç Lucas Cranach’ın Weimar sunağı, çarmıha gerilmiş İsa’yı, dirilen İsa’yı ve Tanrı’nın Kuzusu’nu gösteriyor. Bach’ın hangi eserine eşlik ediyor?"
+      de: "Lucas Cranachs d. J. Weimarer Altar zeigt den gekreuzigten Christus, den Auferstandenen und das Lamm Gottes. Zu welchem Werk Bachs gehört er?"
+    options:
+      - { piece: bach-mass-in-b-minor, en: "Bach: Mass in B minor", tr: "Bach: Si minör Missa", de: "Bach: h-Moll-Messe" }
+      - { piece: bach-orchestral-suite-2, en: "Bach: Orchestral Suite No. 2", tr: "Bach: 2. Orkestra Süiti", de: "Bach: Orchestersuite Nr. 2" }
+      - { piece: bach-cello-suite-1, en: "Bach: Cello Suite No. 1", tr: "Bach: 1. Çello Süiti", de: "Bach: Cellosuite Nr. 1" }
+      - { piece: bach-keyboard-partita-6, en: "Bach: Partita No. 6", tr: "Bach: 6. Partita", de: "Bach: Partita Nr. 6" }
+    answer: 0
+    fact:
+      en: "It hangs in Weimar’s city church, where in 1714 Bach wrote the lament that later became the Mass’s Crucifixus."
+      tr: "Sunak, Bach’ın 1714’te sonradan Missa’nın Crucifixus’u olacak ağıdı yazdığı Weimar şehir kilisesinde duruyor."
+      de: "Er steht in der Weimarer Stadtkirche, wo Bach 1714 die Klage schrieb, die später zum Crucifixus der Messe wurde."
+    links: [bach-mass-in-b-minor]
+    source: "app: content/en/pieces/bach-mass-in-b-minor.md (painting, pairing_note)"
+
+  - id: paintings-q25
+    format: painting
+    difficulty: medium
+    image: tallis-spem-in-alium
+    prompt:
+      en: "Tintoretto fills heaven with ring upon ring of saints and angels around one point of light. Which choral work does this painting go with?"
+      tr: "Tintoretto cenneti, tek bir ışık noktasının çevresinde halka halka azizler ve meleklerle dolduruyor. Tablo hangi koro eserine eşlik ediyor?"
+      de: "Tintoretto füllt den Himmel mit Ring um Ring von Heiligen und Engeln um einen einzigen Lichtpunkt. Zu welchem Chorwerk gehört das Bild?"
+    options:
+      - { piece: tallis-spem-in-alium, en: "Tallis: Spem in alium", tr: "Tallis: Spem in alium", de: "Tallis: Spem in alium" }
+      - { piece: handel-dixit-dominus, en: "Handel: Dixit Dominus", tr: "Händel: Dixit Dominus", de: "Händel: Dixit Dominus" }
+      - { piece: pergolesi-stabat-mater, en: "Pergolesi: Stabat Mater", tr: "Pergolesi: Stabat Mater", de: "Pergolesi: Stabat Mater" }
+      - { piece: faure-requiem, en: "Fauré: Requiem", tr: "Fauré: Requiem", de: "Fauré: Requiem" }
+    answer: 0
+    fact:
+      en: "Tintoretto’s Paradise dates from about 1579, within a decade of Tallis’s motet, written around 1570."
+      tr: "Tintoretto’nun Cennet’i yaklaşık 1579 tarihli; Tallis’in 1570 dolaylarında yazdığı motetten en fazla on yıl sonra."
+      de: "Tintorettos Paradies entstand um 1579, kaum zehn Jahre nach Tallis’ Motette von etwa 1570."
+    links: [tallis-spem-in-alium]
+    source: "app: content/en/pieces/tallis-spem-in-alium.md (painting; The big picture)"
+
+  - id: paintings-q26
+    format: painting
+    difficulty: medium
+    image: khachaturian-masquerade-suite
+    prompt:
+      en: "At dawn after a masked ball, a Pierrot lies dying in the snow, in Jean-Léon Gérôme’s painting. Which piece does it go with in DailyClassical?"
+      tr: "Jean-Léon Gérôme’un tablosunda maskeli balonun ertesi sabahı bir Pierrot karda ölüyor. DailyClassical’da hangi esere eşlik ediyor?"
+      de: "Auf Jean-Léon Gérômes Bild liegt im Morgengrauen nach einem Maskenball ein Pierrot sterbend im Schnee. Zu welchem Werk gehört es in DailyClassical?"
+    options:
+      - { piece: khachaturian-masquerade-suite, en: "Khachaturian: Masquerade Suite", tr: "Haçaturyan: Maskeli Balo Süiti", de: "Chatschaturjan: Maskerade-Suite" }
+      - { piece: prokofiev-symphony-1, en: "Prokofiev: “Classical” Symphony", tr: "Prokofyev: “Klasik” Senfoni", de: "Prokofjew: „Symphonie classique“" }
+      - { piece: shostakovich-piano-concerto-2, en: "Shostakovich: Piano Concerto No. 2", tr: "Şostakoviç: 2. Piyano Konçertosu", de: "Schostakowitsch: Klavierkonzert Nr. 2" }
+      - { piece: rachmaninoff-symphonic-dances, en: "Rachmaninoff: Symphonic Dances", tr: "Rahmaninov: Senfonik Danslar", de: "Rachmaninow: Sinfonische Tänze" }
+    answer: 0
+    fact:
+      en: "The play behind the music also turns a night of masks into a death, and its author was himself killed in a duel."
+      tr: "Müziğin ardındaki oyun da bir maske gecesini ölüme çevirir; oyunun yazarı da bir düelloda öldürülmüştü."
+      de: "Auch das Stück hinter der Musik verwandelt eine Maskennacht in einen Tod, und sein Autor fiel selbst in einem Duell."
+    links: [khachaturian-masquerade-suite]
+    source: "app: content/en/pieces/khachaturian-masquerade-suite.md (painting, pairing_note)"
+
+  - id: paintings-q27
+    format: painting
+    difficulty: medium
+    image: shostakovich-symphony-7
+    prompt:
+      en: "Fyodor Alekseyev’s peaceful view of the Peter and Paul Fortress and the Palace Embankment, painted in 1799. Which symphony does it go with?"
+      tr: "Fyodor Alekseyev’in 1799’da resmettiği Petropavlovsk Kalesi ile Saray Rıhtımı’nın huzurlu manzarası. Hangi senfoniye eşlik ediyor?"
+      de: "Fjodor Alexejews friedliche Ansicht der Peter-und-Paul-Festung und des Palastufers, gemalt 1799. Zu welcher Sinfonie gehört das Bild?"
+    options:
+      - { piece: shostakovich-symphony-7, en: "Shostakovich: Symphony No. 7", tr: "Şostakoviç: 7. Senfoni", de: "Schostakowitsch: Sinfonie Nr. 7" }
+      - { piece: shostakovich-symphony-5, en: "Shostakovich: Symphony No. 5", tr: "Şostakoviç: 5. Senfoni", de: "Schostakowitsch: Sinfonie Nr. 5" }
+      - { piece: shostakovich-symphony-8, en: "Shostakovich: Symphony No. 8", tr: "Şostakoviç: 8. Senfoni", de: "Schostakowitsch: Sinfonie Nr. 8" }
+      - { piece: shostakovich-symphony-10, en: "Shostakovich: Symphony No. 10", tr: "Şostakoviç: 10. Senfoni", de: "Schostakowitsch: Sinfonie Nr. 10" }
+    answer: 0
+    fact:
+      en: "It shows St Petersburg, the city Shostakovich was born in and dedicated the symphony to, almost a century and a half before the siege."
+      tr: "Tablo, Şostakoviç’in doğduğu ve senfoniyi adadığı St. Petersburg’u kuşatmadan neredeyse yüz elli yıl önce gösteriyor."
+      de: "Es zeigt St. Petersburg, wo Schostakowitsch geboren wurde und dem er die Sinfonie widmete, fast anderthalb Jahrhunderte vor der Blockade."
+    links: [shostakovich-symphony-7]
+    source: "app: content/en/pieces/shostakovich-symphony-7.md (painting, pairing_note)"
+
+  - id: paintings-q28
+    format: painting
+    difficulty: medium
+    image: stravinsky-firebird-suite
+    prompt:
+      en: "A prince escapes through a dark forest with his princess on the back of a magic grey wolf, painted by Viktor Vasnetsov. Which piece?"
+      tr: "Bir prens, prensesiyle birlikte sihirli bir boz kurdun sırtında karanlık bir ormandan kaçıyor; tablo Viktor Vasnetsov’un. Hangi eser?"
+      de: "Ein Prinz flieht mit seiner Prinzessin auf dem Rücken eines magischen grauen Wolfs durch einen dunklen Wald, gemalt von Viktor Wasnezow. Welches Werk?"
+    options:
+      - { piece: stravinsky-firebird-suite, en: "Stravinsky: The Firebird", tr: "Stravinski: Ateş Kuşu", de: "Strawinsky: Der Feuervogel" }
+      - { piece: prokofiev-symphony-5, en: "Prokofiev: Symphony No. 5", tr: "Prokofyev: 5. Senfoni", de: "Prokofjew: Sinfonie Nr. 5" }
+      - { piece: rachmaninoff-symphonic-dances, en: "Rachmaninoff: Symphonic Dances", tr: "Rahmaninov: Senfonik Danslar", de: "Rachmaninow: Sinfonische Tänze" }
+      - { piece: shostakovich-symphony-5, en: "Shostakovich: Symphony No. 5", tr: "Şostakoviç: 5. Senfoni", de: "Schostakowitsch: Sinfonie Nr. 5" }
+    answer: 0
+    fact:
+      en: "The rider is Prince Ivan, the hero of the ballet, from the same Russian fairy tales that Stravinsky’s collaborators drew on."
+      tr: "Atlı, balenin kahramanı Prens İvan; Stravinski’nin çalışma arkadaşlarının yararlandığı aynı Rus masallarından."
+      de: "Der Reiter ist Prinz Iwan, der Held des Balletts, aus denselben russischen Märchen, aus denen Strawinskys Mitarbeiter schöpften."
+    links: [stravinsky-firebird-suite]
+    source: "app: content/en/pieces/stravinsky-firebird-suite.md (painting, pairing_note)"
+
+  - id: paintings-q29
+    format: painting
+    difficulty: friendly
+    image: beethoven-egmont-overture
+    prompt:
+      en: "A Flemish count gazes out of a window in his last hours while a bishop waits beside him, painted by Louis Gallait. Which piece does it go with?"
+      tr: "Flaman bir kont son saatlerinde pencereden dışarı bakıyor, yanında bir piskopos bekliyor; tablo Louis Gallait’nin. Hangi esere eşlik ediyor?"
+      de: "Ein flämischer Graf blickt in seinen letzten Stunden aus dem Fenster, neben ihm wartet ein Bischof, gemalt von Louis Gallait. Welches Werk?"
+    options:
+      - { piece: beethoven-egmont-overture, en: "Beethoven: Egmont Overture", tr: "Beethoven: Egmont Uvertürü", de: "Beethoven: Ouvertüre zu Egmont" }
+      - { piece: beethoven-missa-solemnis, en: "Beethoven: Missa solemnis", tr: "Beethoven: Missa solemnis", de: "Beethoven: Missa solemnis" }
+      - { piece: beethoven-violin-concerto, en: "Beethoven: Violin Concerto", tr: "Beethoven: Keman Konçertosu", de: "Beethoven: Violinkonzert" }
+      - { piece: beethoven-symphony-4, en: "Beethoven: Symphony No. 4", tr: "Beethoven: 4. Senfoni", de: "Beethoven: Sinfonie Nr. 4" }
+    answer: 0
+    fact:
+      en: "The overture’s closing minutes pass from this hour to Egmont’s death, and turn it into victory."
+      tr: "Uvertürün son dakikaları bu saatten Egmont’un ölümüne geçer ve onu zafere dönüştürür."
+      de: "Die letzten Minuten der Ouvertüre führen von dieser Stunde zu Egmonts Tod und verwandeln ihn in einen Sieg."
+    links: [beethoven-egmont-overture]
+    source: "app: content/en/pieces/beethoven-egmont-overture.md (painting, pairing_note)"
+
+  - id: paintings-q30
+    format: painting
+    difficulty: friendly
+    image: erkin-violin-concerto
+    prompt:
+      en: "A coffee house on the shore of the Bosphorus, painted by Hoca Ali Rıza. Which piece does it go with in DailyClassical?"
+      tr: "Hoca Ali Rıza’nın resmettiği, Boğaz kıyısında bir kahvehane. DailyClassical’da hangi esere eşlik ediyor?"
+      de: "Ein Kaffeehaus am Ufer des Bosporus, gemalt von Hoca Ali Rıza. Zu welchem Werk gehört das Bild in DailyClassical?"
+    options:
+      - { piece: erkin-violin-concerto, en: "Erkin: Violin Concerto", tr: "Erkin: Keman Konçertosu", de: "Erkin: Violinkonzert" }
+      - { piece: barber-violin-concerto, en: "Barber: Violin Concerto", tr: "Barber: Keman Konçertosu", de: "Barber: Violinkonzert" }
+      - { piece: sibelius-violin-concerto, en: "Sibelius: Violin Concerto", tr: "Sibelius: Keman Konçertosu", de: "Sibelius: Violinkonzert" }
+      - { piece: khachaturian-masquerade-suite, en: "Khachaturian: Masquerade Suite", tr: "Haçaturyan: Maskeli Balo Süiti", de: "Chatschaturjan: Maskerade-Suite" }
+    answer: 0
+    fact:
+      en: "Hoca Ali Rıza was one of the first Turkish painters to work in the European manner, as Erkin joined European form and Turkish music."
+      tr: "Hoca Ali Rıza, Avrupa üslubunda çalışan ilk Türk ressamlardandı; Erkin de Avrupa formuyla Türk müziğini aynı ruhla birleştirdi."
+      de: "Hoca Ali Rıza malte als einer der ersten Türken im europäischen Stil, so wie Erkin europäische Form und türkische Musik verband."
+    links: [erkin-violin-concerto]
+    source: "app: content/en/pieces/erkin-violin-concerto.md (painting, pairing_note)"
+
+  - id: paintings-q31
+    format: painting
+    difficulty: medium
+    image: chopin-piano-sonata-2
+    prompt:
+      en: "Villagers in black gather round an open grave in Gustave Courbet’s A Burial at Ornans. Which Chopin piece does it go with in DailyClassical?"
+      tr: "Gustave Courbet’nin Ornans’da Bir Cenaze tablosunda siyahlar giymiş köylüler açık bir mezarın başında toplanmış. Chopin’in hangi eserine eşlik ediyor?"
+      de: "In Gustave Courbets Ein Begräbnis in Ornans stehen schwarz gekleidete Dorfleute um ein offenes Grab. Zu welchem Werk Chopins gehört das Bild?"
+    options:
+      - { piece: chopin-piano-sonata-2, en: "Chopin: Piano Sonata No. 2", tr: "Chopin: 2. Piyano Sonatı", de: "Chopin: Klaviersonate Nr. 2" }
+      - { piece: chopin-piano-sonata-3, en: "Chopin: Piano Sonata No. 3", tr: "Chopin: 3. Piyano Sonatı", de: "Chopin: Klaviersonate Nr. 3" }
+      - { piece: chopin-piano-concerto-1, en: "Chopin: Piano Concerto No. 1", tr: "Chopin: 1. Piyano Konçertosu", de: "Chopin: Klavierkonzert Nr. 1" }
+      - { piece: chopin-piano-concerto-2, en: "Chopin: Piano Concerto No. 2", tr: "Chopin: 2. Piyano Konçertosu", de: "Chopin: Klavierkonzert Nr. 2" }
+    answer: 0
+    fact:
+      en: "Courbet painted it in the months around Chopin’s own funeral in 1849, when the sonata’s funeral march was played at the graveside."
+      tr: "Courbet onu Chopin’in 1849’daki cenazesi sıralarında yaptı; o gün sonatın cenaze marşı mezar başında çalındı."
+      de: "Courbet malte es in den Monaten um Chopins eigenes Begräbnis 1849, als am Grab der Trauermarsch der Sonate erklang."
+    links: [chopin-piano-sonata-2]
+    source: "app: content/en/pieces/chopin-piano-sonata-2.md (painting, pairing_note)"
+
+  - id: paintings-q32
+    format: painting
+    difficulty: friendly
+    image: brahms-ein-deutsches-requiem
+    prompt:
+      en: "Tombs, a ruined church and a dead tree under a breaking storm, with a rainbow: Jacob van Ruisdael’s Jewish Cemetery. Which piece does it go with?"
+      tr: "Bir fırtına koparken mezarlar, yıkık bir kilise ve kurumuş bir ağaç, üstlerinde bir gökkuşağı: Ruisdael’in Yahudi Mezarlığı. Hangi esere eşlik ediyor?"
+      de: "Gräber, eine Kirchenruine und ein toter Baum unter aufbrechendem Gewitter, darüber ein Regenbogen: Ruisdaels Judenfriedhof. Welches Werk?"
+    options:
+      - { piece: brahms-ein-deutsches-requiem, en: "Brahms: A German Requiem", tr: "Brahms: Bir Alman Requiem’i", de: "Brahms: Ein deutsches Requiem" }
+      - { piece: brahms-symphony-2, en: "Brahms: Symphony No. 2", tr: "Brahms: 2. Senfoni", de: "Brahms: Sinfonie Nr. 2" }
+      - { piece: brahms-clarinet-quintet, en: "Brahms: Clarinet Quintet", tr: "Brahms: Klarnet Beşlisi", de: "Brahms: Klarinettenquintett" }
+      - { piece: brahms-piano-concerto-2, en: "Brahms: Piano Concerto No. 2", tr: "Brahms: 2. Piyano Konçertosu", de: "Brahms: Klavierkonzert Nr. 2" }
+    answer: 0
+    fact:
+      en: "Like the Requiem, Ruisdael sets the passing of all things beside a promise of hope."
+      tr: "Ruisdael de Requiem gibi her şeyin geçiciliğini bir umut vaadinin yanına koyar."
+      de: "Wie das Requiem stellt Ruisdael die Vergänglichkeit aller Dinge neben ein Versprechen der Hoffnung."
+    links: [brahms-ein-deutsches-requiem]
+    source: "app: content/en/pieces/brahms-ein-deutsches-requiem.md (painting, pairing_note)"

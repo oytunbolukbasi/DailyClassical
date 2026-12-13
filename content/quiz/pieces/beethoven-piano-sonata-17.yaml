@@ -1,0 +1,100 @@
+piece: beethoven-piano-sonata-17
+questions:
+  - id: beethoven-piano-sonata-17-q1
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Beethoven himself gave his Piano Sonata No. 17 the title “Tempest”."
+      tr: "Efsane mi, gerçek mi? Beethoven 17. Piyano Sonatı’na “Fırtına” adını kendisi verdi."
+      de: "Mythos oder Wahrheit? Beethoven selbst gab seiner Klaviersonate Nr. 17 den Titel „Der Sturm“."
+    answer: myth
+    verdict:
+      en: "Myth. His secretary Anton Schindler, often unreliable, said Beethoven told him: “Just read Shakespeare’s Tempest.”"
+      tr: "Efsane. Güvenilmez bir tanık olan sekreteri Anton Schindler, Beethoven’ın ona “Shakespeare’in Fırtına’sını okuyun yeter” dediğini anlattı."
+      de: "Mythos. Sein oft unzuverlässiger Sekretär Anton Schindler berichtete, Beethoven habe ihm gesagt: „Lesen Sie nur Shakespeare’s Sturm.“"
+    fact:
+      en: "Some scholars think Beethoven may have meant a different book altogether."
+      tr: "Bazı araştırmacılar Beethoven’ın bambaşka bir kitabı kastetmiş olabileceğini düşünüyor."
+      de: "Manche in der Forschung vermuten, Beethoven habe ein ganz anderes Buch gemeint."
+    links: [beethoven-piano-sonata-17]
+    source: "app: content/en/pieces/beethoven-piano-sonata-17.md (The big picture); German wording from content/de/pieces/beethoven-piano-sonata-17.md"
+
+  - id: beethoven-piano-sonata-17-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Twice in the first movement of the “Tempest” the piano stops and plays free, speaking phrases. What do they imitate?"
+      tr: "“Fırtına”nın ilk bölümünde piyano iki kez durup serbest, konuşur gibi cümleler çalıyor. Neyi taklit ediyorlar?"
+      de: "Zweimal hält das Klavier im ersten Satz der Sonate „Der Sturm“ inne und spielt freie, sprechende Phrasen. Was ahmen sie nach?"
+    options:
+      - { en: "A singer’s recitative", tr: "Bir şarkıcının resitatifini", de: "Das Rezitativ einer Singstimme" }
+      - { en: "A church chorale", tr: "Bir kilise koralini", de: "Einen Kirchenchoral" }
+      - { en: "A hunting horn call", tr: "Bir av borusu çağrısını", de: "Einen Jagdhornruf" }
+      - { en: "A village dance", tr: "Bir köy dansını", de: "Einen Dorftanz" }
+    answer: 0
+    fact:
+      en: "Slow, hushed chords also break into the storm, and even the slow movement stops on one frozen chord before its return."
+      tr: "Fırtınayı ağır, fısıltılı akorlar da bölüyor; ağır bölüm bile geri dönüşünden önce donmuş tek bir akorda duruyor."
+      de: "Auch langsame, leise Akkorde unterbrechen den Sturm, und selbst der langsame Satz hält vor seiner Wiederkehr auf einem erstarrten Akkord an."
+    links: [beethoven-piano-sonata-17]
+    source: "app: content/en/pieces/beethoven-piano-sonata-17.md (The big picture; Threads)"
+
+  - id: beethoven-piano-sonata-17-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "For a sonata nicknamed after a storm, how do its three movements end?"
+      tr: "Adını bir fırtınadan alan bu sonatın üç bölümü nasıl bitiyor?"
+      de: "Wie enden die drei Sätze dieser Sonate, die nach einem Sturm benannt ist?"
+    options:
+      - { en: "All three end softly", tr: "Üçü de sessizce", de: "Alle drei leise" }
+      - { en: "All three end loudly", tr: "Üçü de gürültüyle", de: "Alle drei laut" }
+      - { en: "Each with a cadenza", tr: "Her biri bir kadansla", de: "Jeder mit einer Kadenz" }
+      - { en: "The finale in a fanfare", tr: "Final bir fanfarla", de: "Das Finale mit einer Fanfare" }
+    answer: 0
+    fact:
+      en: "In the slow movement a soft, distant rumble in the bass sounds like a muffled drum."
+      tr: "Ağır bölümde basta duyulan yumuşak, uzak bir gürleme, boğuk bir davulu andırıyor."
+      de: "Im langsamen Satz klingt ein leises, fernes Grollen im Bass wie eine gedämpfte Trommel."
+    links: [beethoven-piano-sonata-17]
+    source: "app: content/en/pieces/beethoven-piano-sonata-17.md (Threads; II. Adagio)"
+
+  - id: beethoven-piano-sonata-17-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In October 1802, in a village near Vienna, Beethoven wrote a letter to his brothers about his growing deafness. Which village?"
+      tr: "Beethoven Ekim 1802’de Viyana yakınındaki bir köyde, artan sağırlığı üzerine kardeşlerine bir mektup yazdı. Hangi köyde?"
+      de: "Im Oktober 1802 schrieb Beethoven in einem Dorf bei Wien einen Brief an seine Brüder über seine zunehmende Taubheit. In welchem?"
+    options:
+      - { en: "Heiligenstadt", tr: "Heiligenstadt", de: "Heiligenstadt" }
+      - { en: "Grinzing", tr: "Grinzing", de: "Grinzing" }
+      - { en: "Mödling", tr: "Mödling", de: "Mödling" }
+      - { en: "Eisenstadt", tr: "Eisenstadt", de: "Eisenstadt" }
+    answer: 0
+    fact:
+      en: "The letter is now known as the Heiligenstadt Testament; the “Tempest” Sonata comes from these same months."
+      tr: "Mektup bugün Heiligenstadt Vasiyeti olarak biliniyor; “Fırtına” Sonatı da aynı aylardan."
+      de: "Der Brief ist heute als Heiligenstädter Testament bekannt; die Sonate „Der Sturm“ stammt aus denselben Monaten."
+    links: [beethoven-piano-sonata-17]
+    source: "app: content/en/pieces/beethoven-piano-sonata-17.md (The big picture)"
+
+  - id: beethoven-piano-sonata-17-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Beethoven had promised his three Op. 31 sonatas to a publisher in Zurich, but his brother Karl offered them elsewhere. Who was the Zurich publisher?"
+      tr: "Beethoven üç sonatlık Op. 31’i Zürih’teki bir yayıncıya söz vermişti, ama kardeşi Karl onları başka yere önerdi. Zürihli yayıncı kimdi?"
+      de: "Beethoven hatte die drei Sonaten op. 31 einem Zürcher Verleger versprochen, doch sein Bruder Karl bot sie anderswo an. Wer war der Zürcher Verleger?"
+    options:
+      - { en: "Hans Georg Nägeli", tr: "Hans Georg Nägeli", de: "Hans Georg Nägeli" }
+      - { en: "Breitkopf & Härtel", tr: "Breitkopf & Härtel", de: "Breitkopf & Härtel" }
+      - { en: "Nikolaus Simrock", tr: "Nikolaus Simrock", de: "Nikolaus Simrock" }
+      - { en: "Domenico Artaria", tr: "Domenico Artaria", de: "Domenico Artaria" }
+    answer: 0
+    fact:
+      en: "Karl offered the sonata to Breitkopf & Härtel in April 1802, and the brothers quarrelled bitterly over it."
+      tr: "Karl sonatı Nisan 1802’de Breitkopf & Härtel’e önerdi; iki kardeş bu yüzden sert bir kavgaya tutuştu."
+      de: "Karl bot die Sonate im April 1802 Breitkopf & Härtel an, und die Brüder zerstritten sich darüber heftig."
+    links: [beethoven-piano-sonata-17]
+    source: "app: content/en/pieces/beethoven-piano-sonata-17.md (The big picture)"

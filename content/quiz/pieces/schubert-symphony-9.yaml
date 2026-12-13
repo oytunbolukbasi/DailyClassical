@@ -1,0 +1,96 @@
+piece: schubert-symphony-9
+questions:
+  - id: schubert-symphony-9-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Ten years after Schubert’s death, which composer was shown the manuscript of his “Great” C major Symphony and later praised its “heavenly length”?"
+      tr: "Schubert’in ölümünden on yıl sonra hangi besteciye Do majör “Büyük” Senfoni’nin el yazması gösterildi ve o da eserin “ilahi uzunluğunu” övdü?"
+      de: "Welchem Komponisten wurde zehn Jahre nach Schuberts Tod die Handschrift der „Großen“ C-Dur-Sinfonie gezeigt, deren „himmlische Länge“ er rühmte?"
+    options:
+      - { en: Robert Schumann, tr: Robert Schumann, de: Robert Schumann }
+      - { en: Johannes Brahms, tr: Johannes Brahms, de: Johannes Brahms }
+      - { en: Franz Liszt, tr: Franz Liszt, de: Franz Liszt }
+      - { en: Richard Wagner, tr: Richard Wagner, de: Richard Wagner }
+    answer: 0
+    fact:
+      en: "It was Schubert’s brother Ferdinand who showed Schumann the manuscript in Vienna, in 1838."
+      tr: "El yazmasını 1838’de Viyana’da Schumann’a gösteren, Schubert’in kardeşi Ferdinand’dı."
+      de: "Es war Schuberts Bruder Ferdinand, der Schumann die Handschrift 1838 in Wien zeigte."
+    links: [schubert-symphony-9]
+    source: "app: content/en/pieces/schubert-symphony-9.md (hook, The big picture); content/research/schubert-symphony-9.md"
+  - id: schubert-symphony-9-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Schubert’s “Great” C major Symphony opens with a slow introduction. Who plays its first tune?"
+      tr: "Schubert’in Do majör “Büyük” Senfonisi ağır bir girişle açılıyor. İlk ezgiyi kim çalıyor?"
+      de: "Schuberts „Große“ C-Dur-Sinfonie beginnt mit einer langsamen Einleitung. Wer spielt die erste Melodie?"
+    options:
+      - { en: A solo oboe, tr: Solo bir obua, de: Eine Solo-Oboe }
+      - { en: Two horns alone, tr: Yalnızca iki korno, de: Zwei Hörner allein }
+      - { en: The cellos and basses, tr: Viyolonseller ve kontrbaslar, de: Celli und Kontrabässe }
+      - { en: The full orchestra, tr: Bütün orkestra, de: Das ganze Orchester }
+    answer: 1
+    fact:
+      en: "The horns’ opening tune comes back at the very end of the movement, played by the whole orchestra."
+      tr: "Kornoların açılış ezgisi bölümün en sonunda geri dönüyor, bu kez bütün orkestra çalıyor."
+      de: "Die Anfangsmelodie der Hörner kehrt ganz am Ende des Satzes zurück, gespielt vom ganzen Orchester."
+    links: [schubert-symphony-9]
+    source: "app: content/en/pieces/schubert-symphony-9.md (I. Summary); content/research/schubert-symphony-9.md"
+  - id: schubert-symphony-9-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? In 1827 the orchestra of Vienna’s Gesellschaft der Musikfreunde tried the “Great” and set it aside as too long and difficult."
+      tr: "Efsane mi, gerçek mi? 1827’de Viyana’daki Gesellschaft der Musikfreunde’nin orkestrası “Büyük”ü denedi ve fazla uzun ve zor bulup kenara koydu."
+      de: "Mythos oder Wahrheit? 1827 probierte das Orchester der Wiener Gesellschaft der Musikfreunde die „Große“ und legte sie als zu lang und zu schwer beiseite."
+    answer: fact
+    verdict:
+      en: "Fact. Its amateur orchestra tried it through and shelved it; it was never properly performed in Schubert’s lifetime."
+      tr: "Gerçek. Amatör orkestra eseri bir kez deneyip rafa kaldırdı; Schubert hayattayken hiç doğru dürüst çalınmadı."
+      de: "Wahrheit. Das Liebhaberorchester spielte sie einmal durch und legte sie weg; zu Schuberts Lebzeiten wurde sie nie richtig aufgeführt."
+    fact:
+      en: "For a long time the symphony was wrongly dated to 1828, Schubert’s last year; he had it fully scored by 1826."
+      tr: "Senfoni uzun süre yanlışlıkla Schubert’in son yılı olan 1828’e tarihlendi; oysa orkestrasyonu 1826’da tamamdı."
+      de: "Lange wurde die Sinfonie fälschlich auf 1828, Schuberts letztes Jahr, datiert; vollständig instrumentiert war sie schon 1826."
+    links: [schubert-symphony-9]
+    source: "app: content/en/pieces/schubert-symphony-9.md (The big picture); content/research/schubert-symphony-9.md"
+  - id: schubert-symphony-9-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Who conducted the first full performance of Schubert’s “Great” C major Symphony, in Leipzig in 1839?"
+      tr: "Schubert’in Do majör “Büyük” Senfonisi’nin 1839’da Leipzig’deki ilk tam seslendirmesini kim yönetti?"
+      de: "Wer dirigierte 1839 in Leipzig die erste vollständige Aufführung von Schuberts „Großer“ C-Dur-Sinfonie?"
+    options:
+      - { en: Robert Schumann, tr: Robert Schumann, de: Robert Schumann }
+      - { en: Felix Mendelssohn, tr: Felix Mendelssohn, de: Felix Mendelssohn Bartholdy }
+      - { en: Hector Berlioz, tr: Hector Berlioz, de: Hector Berlioz }
+      - { en: Carl Maria von Weber, tr: Carl Maria von Weber, de: Carl Maria von Weber }
+    answer: 1
+    fact:
+      en: "The nickname “The Great” first told it apart from Schubert’s shorter Symphony No. 6, also in C major."
+      tr: "“Büyük” adı ilk olarak onu Schubert’in yine Do majördeki daha kısa 6. Senfoni’sinden ayırmak için kullanıldı."
+      de: "Der Beiname „Große“ unterschied sie zuerst von Schuberts kürzerer Sinfonie Nr. 6, ebenfalls in C-Dur."
+    links: [schubert-symphony-9]
+    source: "app: content/en/pieces/schubert-symphony-9.md (The big picture); content/research/schubert-symphony-9.md"
+  - id: schubert-symphony-9-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Midway through the finale, the clarinets quietly play a tune close to a famous melody by another composer. Which one?"
+      tr: "Finalin ortasında klarnetler, başka bir bestecinin ünlü bir ezgisine çok yakın bir melodiyi sessizce çalıyor. Hangisi?"
+      de: "Mitten im Finale spielen die Klarinetten leise eine Weise, die einer berühmten Melodie eines anderen Komponisten nahekommt. Welcher?"
+    options:
+      - { en: "Haydn’s “Emperor’s Hymn”", tr: "Haydn’ın “İmparator İlahisi”", de: "Haydns „Kaiserhymne“" }
+      - { en: "Beethoven’s “Ode to Joy”", tr: "Beethoven’ın “Neşeye Övgü”sü", de: "Beethovens „Ode an die Freude“" }
+      - { en: "Mozart’s “Turkish March”", tr: "Mozart’ın “Türk Marşı”", de: "Mozarts „Türkischer Marsch“" }
+      - { en: "Handel’s “Hallelujah”", tr: "Händel’in “Hallelujah”ı", de: "Händels „Halleluja“" }
+    answer: 1
+    fact:
+      en: "Schubert worked on the symphony soon after Beethoven’s Ninth of 1824, the composer he revered."
+      tr: "Schubert bu senfoni üzerinde, çok saydığı Beethoven’ın 1824 tarihli Dokuzuncu’sundan kısa süre sonra çalıştı."
+      de: "Schubert arbeitete an der Sinfonie kurz nach Beethovens Neunter von 1824; Beethoven verehrte er sehr."
+    links: [schubert-symphony-9, beethoven-symphony-9]
+    source: "app: content/en/pieces/schubert-symphony-9.md (IV, Threads); content/research/schubert-symphony-9.md"

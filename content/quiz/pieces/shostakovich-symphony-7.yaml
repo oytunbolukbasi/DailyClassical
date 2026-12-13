@@ -1,0 +1,96 @@
+piece: shostakovich-symphony-7
+questions:
+  - id: shostakovich-symphony-7-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the first movement of the “Leningrad” Symphony, which instrument starts tapping far away before the famous march builds up?"
+      tr: "“Leningrad” Senfonisi’nin birinci bölümünde ünlü marş büyümeden önce uzaklarda hangi çalgı tıkırdamaya başlıyor?"
+      de: "Welches Instrument beginnt im ersten Satz der „Leningrader“ in der Ferne zu klopfen, bevor der berühmte Marsch anschwillt?"
+    options:
+      - { en: Snare drum, tr: Trampet, de: Kleine Trommel }
+      - { en: Timpani, tr: Timpani, de: Pauken }
+      - { en: Xylophone, tr: Ksilofon, de: Xylophon }
+      - { en: Triangle, tr: Üçgen, de: Triangel }
+    answer: 0
+    fact:
+      en: "Shostakovich called the music after the march, a requiem, the heart of the movement."
+      tr: "Şostakoviç marştan sonra gelen müziği, bir ağıtı, bölümün kalbi olarak görüyordu."
+      de: "Als Herzstück des Satzes bezeichnete Schostakowitsch die Musik nach dem Marsch, ein Requiem."
+    links: [shostakovich-symphony-7]
+    source: "app: content/en/pieces/shostakovich-symphony-7.md (I. Summary); content/research/shostakovich-symphony-7.md"
+  - id: shostakovich-symphony-7-q2
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Shostakovich wrote the whole “Leningrad” Symphony inside the besieged city."
+      tr: "Efsane mi, gerçek mi? Şostakoviç “Leningrad” Senfonisi’nin tamamını kuşatma altındaki kentte yazdı."
+      de: "Mythos oder Wahrheit? Schostakowitsch schrieb die ganze „Leningrader“ in der belagerten Stadt."
+    answer: myth
+    verdict:
+      en: "Myth. He wrote three movements there, was evacuated in October 1941 and finished the work in Kuybyshev."
+      tr: "Efsane. Üç bölümü orada yazdı, Ekim 1941’de tahliye edildi ve eseri Kuybişev’de bitirdi."
+      de: "Mythos. Drei Sätze entstanden dort; im Oktober 1941 wurde er evakuiert und vollendete das Werk in Kuibyschew."
+    fact:
+      en: "In September 1941 he spoke on Leningrad radio, telling listeners he had just finished two movements of a new symphony."
+      tr: "Eylül 1941’de Leningrad radyosunda konuşup dinleyicilere yeni bir senfoninin iki bölümünü henüz bitirdiğini söyledi."
+      de: "Im September 1941 sprach er im Leningrader Rundfunk und erzählte, er habe gerade zwei Sätze einer neuen Sinfonie beendet."
+    links: [shostakovich-symphony-7]
+    source: "app: content/en/pieces/shostakovich-symphony-7.md (The big picture); content/research/shostakovich-symphony-7.md"
+  - id: shostakovich-symphony-7-q3
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The score was copied onto microfilm and taken to the West. Who conducted it on American radio in July 1942?"
+      tr: "Partisyon mikrofilme çekilip Batı’ya götürüldü. Temmuz 1942’de Amerikan radyosunda eseri kim yönetti?"
+      de: "Die Partitur wurde auf Mikrofilm in den Westen gebracht. Wer dirigierte sie im Juli 1942 im amerikanischen Rundfunk?"
+    options:
+      - { en: Leopold Stokowski, tr: Leopold Stokowski, de: Leopold Stokowski }
+      - { en: Arturo Toscanini, tr: Arturo Toscanini, de: Arturo Toscanini }
+      - { en: Leonard Bernstein, tr: Leonard Bernstein, de: Leonard Bernstein }
+      - { en: Serge Koussevitzky, tr: Serge Koussevitzky, de: Serge Koussevitzky }
+    answer: 1
+    fact:
+      en: "The microfilm travelled via Tehran; within months the symphony was a symbol of resistance across the Allied world."
+      tr: "Mikrofilm Tahran üzerinden yolculuk etti; birkaç ay içinde senfoni bütün Müttefik dünyasında bir direniş simgesi oldu."
+      de: "Der Mikrofilm reiste über Teheran; binnen Monaten war die Sinfonie in der ganzen alliierten Welt ein Symbol des Widerstands."
+    links: [shostakovich-symphony-7]
+    source: "app: content/en/pieces/shostakovich-symphony-7.md (The big picture); content/research/shostakovich-symphony-7.md"
+  - id: shostakovich-symphony-7-q4
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "When the symphony was played in besieged Leningrad in August 1942, the Radio Orchestra had shrunk to about how many players?"
+      tr: "Senfoni Ağustos 1942’de kuşatma altındaki Leningrad’da çalındığında Radyo Orkestrası yaklaşık kaç çalıcıya düşmüştü?"
+      de: "Als die Sinfonie im August 1942 im belagerten Leningrad erklang, war das Rundfunkorchester auf etwa wie viele Musiker geschrumpft?"
+    options:
+      - { en: About 15, tr: Yaklaşık 15, de: Etwa 15 }
+      - { en: About 40, tr: Yaklaşık 40, de: Etwa 40 }
+      - { en: About 60, tr: Yaklaşık 60, de: Etwa 60 }
+      - { en: About 80, tr: Yaklaşık 80, de: Etwa 80 }
+    answer: 0
+    fact:
+      en: "The rest were found around the city or sent from army bands, and the musicians were given extra food."
+      tr: "Geri kalanlar kentin dört bir yanından bulundu ya da askerî bandolardan gönderildi; müzisyenlere fazladan yiyecek verildi."
+      de: "Die übrigen wurden in der Stadt gesucht oder aus Militärkapellen abgestellt, und die Musiker erhielten zusätzliche Lebensmittel."
+    links: [shostakovich-symphony-7]
+    source: "app: content/en/pieces/shostakovich-symphony-7.md (The big picture); content/research/shostakovich-symphony-7.md"
+  - id: shostakovich-symphony-7-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Shostakovich gave the four movements titles, then withdrew them. What was the first movement called?"
+      tr: "Şostakoviç dört bölüme başlıklar verdi, sonra geri çekti. Birinci bölümün adı neydi?"
+      de: "Schostakowitsch gab den vier Sätzen Titel und zog sie dann zurück. Wie hieß der erste Satz?"
+    options:
+      - { en: War, tr: Savaş, de: Krieg }
+      - { en: Invasion, tr: İstila, de: Invasion }
+      - { en: Leningrad, tr: Leningrad, de: Leningrad }
+      - { en: Peace, tr: Barış, de: Frieden }
+    answer: 0
+    fact:
+      en: "The other three were “Reminiscences”, “Home Expanses” and “Victory”."
+      tr: "Öteki üçü “Anılar”, “Yurdun Genişlikleri” ve “Zafer” idi."
+      de: "Die anderen drei hießen „Erinnerung“, „Die Weite der Heimat“ und „Sieg“."
+    links: [shostakovich-symphony-7]
+    source: "app: content/en/pieces/shostakovich-symphony-7.md (The big picture); content/research/shostakovich-symphony-7.md"

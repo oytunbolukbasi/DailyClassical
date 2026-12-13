@@ -1,0 +1,100 @@
+piece: dvorak-cello-concerto
+questions:
+  - id: dvorak-cello-concerto-q1
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Dvořák had always thought the cello a fine solo instrument and was eager to write a concerto for it."
+      tr: "Efsane mi, gerçek mi? Dvořák viyolonseli her zaman iyi bir solo çalgı saymıştı ve ona bir konçerto yazmaya can atıyordu."
+      de: "Mythos oder Wahrheit? Dvořák hielt das Cello schon immer für ein schönes Soloinstrument und brannte darauf, ein Konzert dafür zu schreiben."
+    answer: myth
+    verdict:
+      en: "Myth. For years he thought it weak as a soloist, with a nasal top and a mumbling bass."
+      tr: "Efsane. Yıllarca onu solist olarak zayıf buldu: tizi genizden, pesi mırıltı gibiydi."
+      de: "Mythos. Jahrelang hielt er es als Soloinstrument für schwach, mit näselnder Höhe und brummelndem Bass."
+    fact:
+      en: "Hearing Victor Herbert’s Second Cello Concerto in New York in 1894 changed his mind."
+      tr: "1894’te New York’ta Victor Herbert’in 2. Viyolonsel Konçertosu’nu dinlemek fikrini değiştirdi."
+      de: "Erst als er 1894 in New York das 2. Cellokonzert von Victor Herbert hörte, änderte er seine Meinung."
+    links: [dvorak-cello-concerto]
+    source: "app: content/en/pieces/dvorak-cello-concerto.md (The big picture); content/research/dvorak-cello-concerto.md §4"
+
+  - id: dvorak-cello-concerto-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Before the cello enters, the orchestra plays both main themes. Which instrument first sings the long, tender second theme?"
+      tr: "Viyolonsel girmeden önce orkestra iki ana temayı da çalar. Uzun, şefkatli ikinci temayı ilk kez hangi çalgı söyler?"
+      de: "Bevor das Cello einsetzt, spielt das Orchester beide Hauptthemen. Welches Instrument singt als Erstes das lange, zärtliche zweite Thema?"
+    options:
+      - { en: "Clarinet", tr: "Klarnet", de: "Klarinette" }
+      - { en: "Oboe", tr: "Obua", de: "Oboe" }
+      - { en: "Horn", tr: "Korno", de: "Horn" }
+      - { en: "Trumpet", tr: "Trompet", de: "Trompete" }
+    answer: 2
+    fact:
+      en: "In the recapitulation Dvořák skips the brooding opening tune and brings back the horn tune first, in full glory."
+      tr: "Yeniden serimde Dvořák kara kara düşünen açılış ezgisini atlar ve önce korno ezgisini bütün görkemiyle geri getirir."
+      de: "In der Reprise überspringt Dvořák das grüblerische Anfangsthema und bringt zuerst die Hornmelodie in vollem Glanz zurück."
+    links: [dvorak-cello-concerto]
+    source: "app: content/en/pieces/dvorak-cello-concerto.md (I. Allegro: Summary, Main ideas, Things to notice); content/research/dvorak-cello-concerto.md §4"
+
+  - id: dvorak-cello-concerto-q3
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In the slow movement Dvořák quoted his own song “Leave Me Alone”, the favourite of someone close to him. Whose?"
+      tr: "Ağır bölümde Dvořák kendi şarkısı “Beni Yalnız Bırakın”ı alıntıladı; bu, ona yakın birinin en sevdiği şarkıydı. Kimin?"
+      de: "Im langsamen Satz zitiert Dvořák sein eigenes Lied „Lasst mich allein“, das Lieblingslied eines ihm nahestehenden Menschen. Wessen?"
+    options:
+      - { en: "His wife’s", tr: "Karısının", de: "Seiner Frau" }
+      - { en: "His sister-in-law’s", tr: "Baldızının", de: "Seiner Schwägerin" }
+      - { en: "His mother’s", tr: "Annesinin", de: "Seiner Mutter" }
+      - { en: "His eldest daughter’s", tr: "En büyük kızının", de: "Seiner ältesten Tochter" }
+    answer: 1
+    fact:
+      en: "His sister-in-law Josefina, his first love, died in May 1895, and he rewrote the end of the finale in her memory."
+      tr: "Baldızı ve ilk aşkı Josefina Mayıs 1895’te öldü; Dvořák onun anısına finalin sonunu yeniden yazdı."
+      de: "Seine Schwägerin Josefina, seine erste Liebe, starb im Mai 1895; zu ihrem Gedenken schrieb er den Schluss des Finales neu."
+    links: [dvorak-cello-concerto]
+    source: "app: content/en/pieces/dvorak-cello-concerto.md (The big picture; II); content/research/dvorak-cello-concerto.md §4"
+
+  - id: dvorak-cello-concerto-q4
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The concerto was first performed on 19 March 1896, with Leo Stern as soloist and Dvořák conducting. In which city?"
+      tr: "Konçerto ilk kez 19 Mart 1896’da seslendirildi; solist Leo Stern’dü, şef Dvořák’ın kendisi. Hangi şehirde?"
+      de: "Das Konzert wurde am 19. März 1896 uraufgeführt, mit Leo Stern als Solisten und Dvořák am Pult. In welcher Stadt?"
+    options:
+      - { en: "Prague", tr: "Prag", de: "Prag" }
+      - { en: "New York", tr: "New York", de: "New York" }
+      - { en: "Vienna", tr: "Viyana", de: "Wien" }
+      - { en: "London", tr: "Londra", de: "London" }
+    answer: 3
+    fact:
+      en: "Dvořák had written it in New York in 1894–95, in his last season at the National Conservatory, and went home to Bohemia soon after."
+      tr: "Dvořák konçertoyu 1894–95’te, New York’taki Ulusal Konservatuvar’da son sezonunda yazmış ve kısa süre sonra Bohemya’ya dönmüştü."
+      de: "Dvořák hatte es 1894/95 in seiner letzten Saison am National Conservatory in New York geschrieben und kehrte bald danach nach Böhmen zurück."
+    links: [dvorak-cello-concerto]
+    source: "app: content/en/pieces/dvorak-cello-concerto.md (The big picture); content/research/dvorak-cello-concerto.md §4"
+
+  - id: dvorak-cello-concerto-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Dvořák refused to let anyone add a cadenza. Where is the nearest thing to one, a free, songlike passage for the cello?"
+      tr: "Dvořák kimsenin kadans eklemesine izin vermedi. Kadansa en yakın şey, viyolonselin serbest, şarkı gibi çaldığı pasaj nerede?"
+      de: "Dvořák verbot, eine Kadenz einzufügen. Wo steht das, was einer Kadenz am nächsten kommt: eine freie, gesangliche Passage für das Cello?"
+    options:
+      - { en: "At the end of the first movement", tr: "Birinci bölümün sonunda", de: "Am Ende des ersten Satzes" }
+      - { en: "In the slow movement", tr: "Ağır bölümde", de: "Im langsamen Satz" }
+      - { en: "At the start of the finale", tr: "Finalin başında", de: "Am Anfang des Finales" }
+      - { en: "In the first movement’s development", tr: "Birinci bölümün gelişmesinde", de: "In der Durchführung des 1. Satzes" }
+    answer: 1
+    fact:
+      en: "There the cello plays chords while plucking open strings with its left hand; the movement then fades out in soft, glassy harmonics."
+      tr: "Orada viyolonsel akorlar çalarken sol eliyle boş telleri parmakla çeker; bölüm de yumuşak, camsı flajole seslerle söner."
+      de: "Dort spielt das Cello Akkorde und zupft mit der linken Hand leere Saiten; danach verklingt der Satz in leisen, gläsernen Flageoletttönen."
+    links: [dvorak-cello-concerto]
+    source: "app: content/en/pieces/dvorak-cello-concerto.md (The big picture; II. listening stops; Threads); content/research/dvorak-cello-concerto.md §4"

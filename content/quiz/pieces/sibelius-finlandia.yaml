@@ -1,0 +1,96 @@
+piece: sibelius-finlandia
+questions:
+  - id: sibelius-finlandia-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Finlandia grew out of music for the 1899 Press Celebrations in Helsinki, a covert protest. Against what?"
+      tr: "Finlandia, 1899’da Helsinki’de düzenlenen Basın Şenlikleri için yazılan müzikten doğdu. Bu örtülü protesto neye karşıydı?"
+      de: "Finlandia entstand aus Musik für die Pressefeiern 1899 in Helsinki, einen verdeckten Protest. Wogegen?"
+    options:
+      - { en: "Russian censorship", tr: "Rus sansürüne", de: "Gegen die russische Zensur" }
+      - { en: "Swedish rule", tr: "İsveç yönetimine", de: "Gegen die schwedische Herrschaft" }
+      - { en: "A new tax on newspapers", tr: "Gazetelere yeni bir vergiye", de: "Gegen eine neue Zeitungssteuer" }
+      - { en: "The closing of the university", tr: "Üniversitenin kapatılmasına", de: "Gegen die Schließung der Universität" }
+    answer: 0
+    fact:
+      en: "The evening ended with a series of tableaux from Finnish history; the last one was called “Finland Awakes”."
+      tr: "Gece, Fin tarihinden sahnelerle sona erdi; sonuncusunun adı “Finlandiya Uyanıyor” idi."
+      de: "Der Abend bot lebende Bilder aus der finnischen Geschichte; das letzte hieß „Finnland erwacht“."
+    links: [sibelius-finlandia]
+    source: "app: content/en/pieces/sibelius-finlandia.md (The big picture); content/research/sibelius-finlandia.md"
+  - id: sibelius-finlandia-q2
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? The quiet hymn in the middle of Finlandia is an old Finnish folk tune."
+      tr: "Efsane mi, gerçek mi? Finlandia’nın ortasındaki sakin ilahi eski bir Fin halk ezgisi."
+      de: "Mythos oder Wahrheit? Der ruhige Hymnus in der Mitte von Finlandia ist ein altes finnisches Volkslied."
+    answer: myth
+    verdict:
+      en: "Myth. It is often taken for a folk tune, but the melody is Sibelius’s own."
+      tr: "Efsane. Çoğu zaman halk ezgisi sanılıyor, ama melodi Sibelius’un kendisine ait."
+      de: "Mythos. Oft wird sie für ein Volkslied gehalten, doch die Melodie stammt von Sibelius selbst."
+    fact:
+      en: "In 1941 the poet Veikko Antero Koskenniemi set words to it, and Finns sing it almost as a second national anthem."
+      tr: "1941’de şair Veikko Antero Koskenniemi ezgiye söz yazdı; Finler onu neredeyse ikinci bir milli marş gibi söylüyor."
+      de: "1941 unterlegte der Dichter Veikko Antero Koskenniemi ihr einen Text; in Finnland singt man sie fast wie eine zweite Nationalhymne."
+    links: [sibelius-finlandia]
+    source: "app: content/en/pieces/sibelius-finlandia.md (The big picture); content/research/sibelius-finlandia.md"
+  - id: sibelius-finlandia-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "How does Finlandia begin?"
+      tr: "Finlandia nasıl başlıyor?"
+      de: "Wie beginnt Finlandia?"
+    options:
+      - { en: "With a quiet hymn for strings", tr: "Yaylılar için sakin bir ilahiyle", de: "Mit einem leisen Hymnus der Streicher" }
+      - { en: "With heavy, groaning brass chords", tr: "Ağır, inleyen bakır akorlarıyla", de: "Mit schweren, stöhnenden Blechakkorden" }
+      - { en: "With a solo harp", tr: "Solo bir arpla", de: "Mit einer Soloharfe" }
+      - { en: "With a fast march", tr: "Hızlı bir marşla", de: "Mit einem schnellen Marsch" }
+    answer: 1
+    fact:
+      en: "From dark minor-key brass to a major-key hymn and a triumphant close, it makes in nine minutes a journey some symphonies take an hour for."
+      tr: "Minör tondaki karanlık bakırlardan majör bir ilahiye ve zafer dolu bir sona: bazı senfonilerin bir saatte yaptığı yolculuğu dokuz dakikada yapıyor."
+      de: "Von dunklem Moll-Blech zu einem Dur-Hymnus und einem triumphalen Schluss: ein Weg, für den manche Sinfonien eine Stunde brauchen, in neun Minuten."
+    links: [sibelius-finlandia]
+    source: "app: content/en/pieces/sibelius-finlandia.md (Summary, Threads)"
+  - id: sibelius-finlandia-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "With other words, Finlandia’s hymn is sung in churches in many countries. Under which English title?"
+      tr: "Finlandia’nın ilahisi başka sözlerle pek çok ülkede kiliselerde söyleniyor. İngilizce hangi adla?"
+      de: "Mit anderem Text wird der Hymnus aus Finlandia in vielen Ländern in Kirchen gesungen. Unter welchem englischen Titel?"
+    options:
+      - { en: "Amazing Grace", tr: "Amazing Grace", de: "Amazing Grace" }
+      - { en: "Abide with Me", tr: "Abide with Me", de: "Abide with Me" }
+      - { en: "Be Still, My Soul", tr: "Be Still, My Soul", de: "Be Still, My Soul" }
+      - { en: "Jerusalem", tr: "Jerusalem", de: "Jerusalem" }
+    answer: 2
+    fact:
+      en: "The hymn now lives on its own, far beyond the piece it came from."
+      tr: "İlahi bugün, içinden çıktığı eserden çok öteye uzanan kendi hayatını yaşıyor."
+      de: "Der Hymnus führt heute ein Eigenleben, weit über das Werk hinaus, aus dem er stammt."
+    links: [sibelius-finlandia]
+    source: "app: content/en/pieces/sibelius-finlandia.md (The big picture, Threads); content/research/sibelius-finlandia.md"
+  - id: sibelius-finlandia-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Under Russian rule, Finlandia is said to have been played at times under a harmless title. Which one?"
+      tr: "Rus yönetimi altında Finlandia’nın zaman zaman zararsız bir adla çalındığı anlatılır. Hangi adla?"
+      de: "Unter russischer Herrschaft soll Finlandia zuweilen unter einem harmlosen Titel gespielt worden sein. Unter welchem?"
+    options:
+      - { en: "Nocturne", tr: "Nocturne", de: "Nocturne" }
+      - { en: "Impromptu", tr: "Impromptu", de: "Impromptu" }
+      - { en: "Barcarolle", tr: "Barcarolle", de: "Barcarole" }
+      - { en: "Serenade", tr: "Serenat", de: "Serenade" }
+    answer: 1
+    fact:
+      en: "The name Finlandia itself was suggested by Sibelius’s friend Axel Carpelan and came into use soon after the 1900 premiere."
+      tr: "Finlandia adını Sibelius’un dostu Axel Carpelan önerdi; ad, 1900’deki ilk seslendirmeden kısa süre sonra kullanılmaya başlandı."
+      de: "Den Namen Finlandia schlug Sibelius’ Freund Axel Carpelan vor; er setzte sich kurz nach der Uraufführung 1900 durch."
+    links: [sibelius-finlandia]
+    source: "app: content/en/pieces/sibelius-finlandia.md (The big picture, Threads); content/research/sibelius-finlandia.md (told as “is said to”)"

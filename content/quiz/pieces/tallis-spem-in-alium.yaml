@@ -1,0 +1,100 @@
+piece: tallis-spem-in-alium
+questions:
+  - id: tallis-spem-in-alium-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "How many independent voice parts did Tallis write in Spem in alium?"
+      tr: "Tallis, Spem in alium’da kaç bağımsız ses partisi yazdı?"
+      de: "Wie viele selbstständige Stimmen schrieb Tallis in Spem in alium?"
+    options:
+      - { en: "40", tr: "40", de: "40" }
+      - { en: "30", tr: "30", de: "30" }
+      - { en: "24", tr: "24", de: "24" }
+      - { en: "16", tr: "16", de: "16" }
+    answer: 0
+    fact:
+      en: "The forty voices form eight choirs of five singers each: soprano, alto, tenor, baritone and bass."
+      tr: "Kırk ses, her biri beş şarkıcıdan oluşan sekiz koroya ayrılır: soprano, alto, tenor, bariton ve bas."
+      de: "Die vierzig Stimmen bilden acht Chöre mit je fünf Stimmen: Sopran, Alt, Tenor, Bariton und Bass."
+    links: [tallis-spem-in-alium]
+    source: "app: content/en/pieces/tallis-spem-in-alium.md (The big picture); content/research/tallis-spem-in-alium.md"
+
+  - id: tallis-spem-in-alium-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The Latin words of Spem in alium come from which book of the Bible?"
+      tr: "Spem in alium’un Latince sözleri Kutsal Kitap’ın hangi bölümünden alınmıştır?"
+      de: "Aus welchem Buch der Bibel stammt der lateinische Text von Spem in alium?"
+    options:
+      - { en: "The Book of Judith", tr: "Yudit Kitabı", de: "Das Buch Judit" }
+      - { en: "The Psalms", tr: "Mezmurlar", de: "Die Psalmen" }
+      - { en: "The Song of Songs", tr: "Ezgiler Ezgisi", de: "Das Hohelied" }
+      - { en: "The Book of Job", tr: "Eyüp Kitabı", de: "Das Buch Ijob" }
+    answer: 0
+    fact:
+      en: "The text begins with hope in God alone and ends with a plea to “look upon our lowliness”."
+      tr: "Metin yalnızca Tanrı’ya bağlanan bir umutla başlar ve “düşkünlüğümüze bak” yakarışıyla biter."
+      de: "Der Text beginnt mit der Hoffnung allein auf Gott und endet mit der Bitte, auf unsere Niedrigkeit zu schauen."
+    links: [tallis-spem-in-alium]
+    source: "app: content/en/pieces/tallis-spem-in-alium.md (The big picture; Threads)"
+
+  - id: tallis-spem-in-alium-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? We know that Tallis wrote Spem in alium for Elizabeth I’s fortieth birthday."
+      tr: "Efsane mi, gerçek mi? Tallis’in Spem in alium’u I. Elizabeth’in kırkıncı doğum günü için yazdığını biliyoruz."
+      de: "Mythos oder Wahrheit? Wir wissen, dass Tallis Spem in alium zum 40. Geburtstag von Elisabeth I. schrieb."
+    answer: myth
+    verdict:
+      en: "Myth. That is only one theory; nobody knows why the motet was written."
+      tr: "Efsane. Bu yalnızca bir teori; motetin neden yazıldığını kimse bilmiyor."
+      de: "Mythos. Das ist nur eine Theorie; warum die Motette entstand, weiß niemand."
+    fact:
+      en: "A 1611 story says a duke challenged English composers to match an Italian song in many parts, and rewarded Tallis with his gold chain."
+      tr: "1611’de yazıya geçirilen bir hikayeye göre bir dük, çok partili bir İtalyan şarkısına denk bir eser istedi ve Tallis’e altın zincirini verdi."
+      de: "Einer 1611 aufgeschriebenen Geschichte zufolge forderte ein Herzog ein ebenbürtiges Gegenstück zu einem vielstimmigen italienischen Lied und schenkte Tallis seine Goldkette."
+    links: [tallis-spem-in-alium]
+    source: "app: content/en/pieces/tallis-spem-in-alium.md (The big picture); content/research/tallis-spem-in-alium.md (facts table)"
+
+  - id: tallis-spem-in-alium-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In what shape were the forty singers of Spem in alium probably meant to stand, so the sound moves around the listeners?"
+      tr: "Spem in alium’un kırk şarkıcısının, ses dinleyenlerin çevresinde dolaşsın diye büyük olasılıkla hangi biçimde durması düşünülmüştü?"
+      de: "In welcher Form sollte der vierzigstimmige Chor wohl aufgestellt werden, damit der Klang um das Publikum wandert?"
+    options:
+      - { en: "A horseshoe", tr: "At nalı", de: "Hufeisen" }
+      - { en: "A single straight row", tr: "Tek düz sıra", de: "Eine gerade Reihe" }
+      - { en: "Two rows facing each other", tr: "Karşılıklı iki sıra", de: "Zwei Reihen gegenüber" }
+      - { en: "A pyramid on tiered steps", tr: "Basamaklarda piramit", de: "Pyramide auf Stufen" }
+    answer: 0
+    fact:
+      en: "Tallis uses all forty voices together only a few times; most of the time the sound travels from choir to choir."
+      tr: "Tallis kırk sesi yalnızca birkaç kez bir arada kullanır; çoğu zaman ses korodan koroya geçer."
+      de: "Alle vierzig Stimmen zugleich setzt Tallis nur wenige Male ein; meist wandert der Klang von Chor zu Chor."
+    links: [tallis-spem-in-alium]
+    source: "app: content/en/pieces/tallis-spem-in-alium.md (The big picture); content/research/tallis-spem-in-alium.md (facts table)"
+
+  - id: tallis-spem-in-alium-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "The earliest surviving copies of Spem in alium were made in 1610. For what occasion?"
+      tr: "Spem in alium’un günümüze ulaşan en eski kopyaları 1610’da hazırlandı. Hangi vesileyle?"
+      de: "Die frühesten erhaltenen Abschriften von Spem in alium entstanden 1610. Zu welchem Anlass?"
+    options:
+      - { en: "A Prince of Wales’s investiture", tr: "Galler Prensi’nin göreve başlaması", de: "Investitur eines Prince of Wales" }
+      - { en: "A royal wedding", tr: "Bir kraliyet düğünü", de: "Eine königliche Hochzeit" }
+      - { en: "A coronation", tr: "Bir taç giyme töreni", de: "Eine Krönung" }
+      - { en: "A royal funeral", tr: "Bir kraliyet cenazesi", de: "Ein königliches Begräbnis" }
+    answer: 0
+    fact:
+      en: "Those 1610 copies, made for Henry, Prince of Wales, set English words to the music instead of the Latin."
+      tr: "Galler Prensi Henry için hazırlanan bu 1610 kopyalarında müzik Latince değil İngilizce sözlerle yazılmıştı."
+      de: "Diese Abschriften von 1610 für Henry, Prince of Wales, unterlegten der Musik einen englischen statt des lateinischen Textes."
+    links: [tallis-spem-in-alium]
+    source: "app: content/en/pieces/tallis-spem-in-alium.md (Threads); content/research/tallis-spem-in-alium.md (facts table)"

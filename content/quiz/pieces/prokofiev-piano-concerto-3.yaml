@@ -1,0 +1,100 @@
+piece: prokofiev-piano-concerto-3
+questions:
+  - id: prokofiev-piano-concerto-3-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Prokofiev’s Piano Concerto No. 3 opens not with the piano but with a quiet, folk-like melody on one instrument. Which?"
+      tr: "Prokofyev’in 3. Piyano Konçertosu piyanoyla değil, tek bir çalgının sakin, halk ezgisi gibi melodisiyle açılıyor. Hangi çalgı?"
+      de: "Prokofjews Klavierkonzert Nr. 3 beginnt nicht mit dem Klavier, sondern mit einer ruhigen, volksliedhaften Melodie. Auf welchem Instrument?"
+    options:
+      - { en: Clarinet, tr: Klarnet, de: Klarinette }
+      - { en: Oboe, tr: Obua, de: Oboe }
+      - { en: Horn, tr: Korno, de: Horn }
+      - { en: Cello, tr: Viyolonsel, de: Violoncello }
+    answer: 0
+    fact:
+      en: "The concerto grew slowly: Prokofiev wrote the theme of its second movement in 1913, eight years before he finished it."
+      tr: "Konçerto yavaş yavaş olgunlaştı: Prokofyev ikinci bölümün temasını 1913’te, eseri bitirmeden sekiz yıl önce yazmıştı."
+      de: "Das Konzert reifte langsam: Das Thema des zweiten Satzes schrieb Prokofjew schon 1913, acht Jahre vor der Vollendung."
+    links: [prokofiev-piano-concerto-3]
+    source: "app: content/en/pieces/prokofiev-piano-concerto-3.md (I. Andante – Allegro; The big picture)"
+
+  - id: prokofiev-piano-concerto-3-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Prokofiev himself played the first performance of his Piano Concerto No. 3 in December 1921. In which city?"
+      tr: "Prokofyev 3. Piyano Konçertosu’nun ilk seslendirilişini Aralık 1921’de kendisi çaldı. Hangi şehirde?"
+      de: "Prokofjew spielte die Uraufführung seines Klavierkonzerts Nr. 3 im Dezember 1921 selbst. In welcher Stadt?"
+    options:
+      - { en: Chicago, tr: Chicago, de: Chicago }
+      - { en: Moscow, tr: Moskova, de: Moskau }
+      - { en: Paris, tr: Paris, de: Paris }
+      - { en: Berlin, tr: Berlin, de: Berlin }
+    answer: 0
+    fact:
+      en: "Real success came a year later, after a much-praised performance in Paris conducted by Serge Koussevitzky."
+      tr: "Asıl başarı bir yıl sonra, Serge Koussevitzky’nin yönettiği ve çok övülen bir Paris konseriyle geldi."
+      de: "Der eigentliche Erfolg kam ein Jahr später, mit einer viel gelobten Aufführung in Paris unter Serge Koussevitzky."
+    links: [prokofiev-piano-concerto-3]
+    source: "app: content/en/pieces/prokofiev-piano-concerto-3.md (The big picture); content/research/prokofiev-piano-concerto-3.md §4"
+
+  - id: prokofiev-piano-concerto-3-q3
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Prokofiev left Russia in 1918. Where was he staying in the summer of 1921 when he finally put this concerto together?"
+      tr: "Prokofyev 1918’de Rusya’dan ayrıldı. Bu konçertoyu sonunda bir araya getirdiği 1921 yazında nerede kalıyordu?"
+      de: "Prokofjew verließ Russland 1918. Wo hielt er sich im Sommer 1921 auf, als er dieses Konzert endlich vollendete?"
+    options:
+      - { en: The coast of Brittany, tr: Bretanya kıyısında, de: An der bretonischen Küste }
+      - { en: The Swiss Alps, tr: İsviçre Alpleri’nde, de: In den Schweizer Alpen }
+      - { en: Lake Como, tr: Como Gölü’nde, de: Am Comer See }
+      - { en: A New York apartment, tr: New York’ta bir dairede, de: In einer Wohnung in New York }
+    answer: 0
+    fact:
+      en: "That is why DailyClassical pairs the concerto with Gauguin’s Breton Girls Dancing, a round dance in a Brittany hayfield."
+      tr: "DailyClassical’ın konçertoyu Gauguin’in Dans Eden Bretanyalı Kızlar tablosuyla, Bretanya’da bir saman tarlasındaki halka dansıyla eşleştirmesi bu yüzden."
+      de: "Deshalb zeigt DailyClassical zum Konzert Gauguins Bretonische Mädchen beim Tanz, einen Reigen auf einer Heuwiese in der Bretagne."
+    links: [prokofiev-piano-concerto-3]
+    source: "app: content/en/pieces/prokofiev-piano-concerto-3.md (The big picture; painting, pairing_note)"
+
+  - id: prokofiev-piano-concerto-3-q4
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The second movement is a theme in the rhythm of a gavotte, followed by variations. How many variations?"
+      tr: "İkinci bölüm, gavot ritminde bir tema ve onu izleyen çeşitlemelerden oluşuyor. Kaç çeşitleme var?"
+      de: "Der zweite Satz besteht aus einem Thema im Rhythmus einer Gavotte und Variationen darüber. Wie viele Variationen?"
+    options:
+      - { en: Five, tr: Beş, de: Fünf }
+      - { en: Three, tr: Üç, de: Drei }
+      - { en: Eight, tr: Sekiz, de: Acht }
+      - { en: Twelve, tr: On iki, de: Zwölf }
+    answer: 0
+    fact:
+      en: "When the theme returns at the end, the orchestra and the piano play at two different speeds at once."
+      tr: "Tema sonda geri döndüğünde orkestra ve piyano aynı anda iki farklı hızda çalıyor."
+      de: "Wenn das Thema am Ende wiederkehrt, spielen Orchester und Klavier gleichzeitig in zwei verschiedenen Tempi."
+    links: [prokofiev-piano-concerto-3]
+    source: "app: content/en/pieces/prokofiev-piano-concerto-3.md (II. Tema con variazioni); content/research/prokofiev-piano-concerto-3.md §4"
+
+  - id: prokofiev-piano-concerto-3-q5
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Prokofiev, a great pianist, never made a recording of any of his own piano concertos."
+      tr: "Efsane mi, gerçek mi? Büyük bir piyanist olan Prokofyev, kendi piyano konçertolarından hiçbirini kaydetmedi."
+      de: "Mythos oder Wahrheit? Prokofjew, ein großer Pianist, hat keines seiner eigenen Klavierkonzerte aufgenommen."
+    answer: myth
+    verdict:
+      en: "Myth. In 1932 he recorded this concerto with the London Symphony Orchestra, his only recording of one of his concertos."
+      tr: "Efsane. 1932’de bu konçertoyu Londra Senfoni Orkestrası’yla kaydetti; kendi konçertolarından birini çaldığı tek kayıt bu."
+      de: "Mythos. 1932 nahm er dieses Konzert mit dem London Symphony Orchestra auf, seine einzige Aufnahme eines eigenen Konzerts."
+    fact:
+      en: "It is the most popular of his five piano concertos, written for his own technique: hammered chords, lightning runs and leaps."
+      tr: "Beş piyano konçertosunun en sevileni bu; kendi tekniği için yazıldı: vurgulu akorlar, şimşek hızında koşular ve sıçramalar."
+      de: "Es ist das beliebteste seiner fünf Klavierkonzerte, geschrieben für seine eigene Technik: gehämmerte Akkorde, blitzschnelle Läufe und Sprünge."
+    links: [prokofiev-piano-concerto-3]
+    source: "app: content/en/pieces/prokofiev-piano-concerto-3.md (Threads; The big picture); content/research/prokofiev-piano-concerto-3.md §4"

@@ -1,0 +1,100 @@
+piece: tchaikovsky-souvenir-dun-lieu-cher
+questions:
+  - id: tchaikovsky-souvenir-dun-lieu-cher-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The Méditation that opens Souvenir d’un lieu cher was first written as the slow movement of which work?"
+      tr: "Sevgili Bir Yerin Anısı’nı açan Méditation ilk olarak hangi eserin yavaş bölümü olarak yazılmıştı?"
+      de: "Die Méditation, mit der Souvenir d’un lieu cher beginnt, entstand zuerst als langsamer Satz welchen Werkes?"
+    options:
+      - { en: "His Violin Concerto", tr: "Keman Konçertosu", de: "Sein Violinkonzert" }
+      - { en: "His First Piano Concerto", tr: "1. Piyano Konçertosu", de: "Sein 1. Klavierkonzert" }
+      - { en: "His Serenade for Strings", tr: "Yaylı Çalgılar Serenadı", de: "Seine Serenade für Streichorchester" }
+      - { en: "His Fourth Symphony", tr: "4. Senfoni", de: "Seine 4. Sinfonie" }
+    answer: 0
+    fact:
+      en: "Tchaikovsky wrote another andante for the concerto, the Canzonetta, and kept the first one as an independent violin piece."
+      tr: "Çaykovski konçerto için başka bir andante, Canzonetta’yı yazdı; ilkini bağımsız bir keman parçası olarak sakladı."
+      de: "Tschaikowsky schrieb für das Konzert ein anderes Andante, die Canzonetta, und behielt das erste als selbstständiges Violinstück."
+    links: [tchaikovsky-souvenir-dun-lieu-cher, tchaikovsky-violin-concerto]
+    source: "app: content/en/pieces/tchaikovsky-souvenir-dun-lieu-cher.md (The big picture)"
+
+  - id: tchaikovsky-souvenir-dun-lieu-cher-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "What does the title Souvenir d’un lieu cher mean?"
+      tr: "Souvenir d’un lieu cher başlığı ne anlama gelir?"
+      de: "Was bedeutet der Titel Souvenir d’un lieu cher?"
+    options:
+      - { en: "Memory of a dear place", tr: "Sevgili bir yerin anısı", de: "Erinnerung an einen lieben Ort" }
+      - { en: "Gift from a dear friend", tr: "Sevgili bir dosttan armağan", de: "Geschenk eines lieben Freundes" }
+      - { en: "Farewell to a lost love", tr: "Kayıp bir aşka veda", de: "Abschied von einer Liebe" }
+      - { en: "Song of a summer journey", tr: "Bir yaz yolculuğunun şarkısı", de: "Lied einer Sommerreise" }
+    answer: 0
+    fact:
+      en: "The printed dedication, “B******”, hides the name Brailov, Nadezhda von Meck’s estate in Ukraine."
+      tr: "Basılı ithaftaki “B******”, Nadejda von Meck’in Ukrayna’daki malikânesi Brailov’un adını gizler."
+      de: "Die gedruckte Widmung „B******“ verbirgt den Namen Brailow, Nadeschda von Mecks Landgut in der Ukraine."
+    links: [tchaikovsky-souvenir-dun-lieu-cher]
+    source: "app: content/en/pieces/tchaikovsky-souvenir-dun-lieu-cher.md (The big picture)"
+
+  - id: tchaikovsky-souvenir-dun-lieu-cher-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Tchaikovsky wrote the three pieces of Souvenir d’un lieu cher for violin and orchestra."
+      tr: "Efsane mi, gerçek mi? Çaykovski, Sevgili Bir Yerin Anısı’nın üç parçasını keman ve orkestra için yazdı."
+      de: "Mythos oder Wahrheit? Tschaikowsky schrieb die drei Stücke von Souvenir d’un lieu cher für Violine und Orchester."
+    answer: myth
+    verdict:
+      en: "Myth. He wrote them for violin and piano; Glazunov arranged them for violin and orchestra in 1896."
+      tr: "Efsane. Onları keman ve piyano için yazdı; Glazunov 1896’da keman ve orkestra için düzenledi."
+      de: "Mythos. Er schrieb sie für Violine und Klavier; Glasunow bearbeitete sie 1896 für Violine und Orchester."
+    fact:
+      en: "DailyClassical’s recording uses yet another arrangement, by Alexandru Lascae, in which a string orchestra plays the piano part."
+      tr: "DailyClassical’daki kayıt bir başka düzenlemeyi, Alexandru Lascae’nin versiyonunu kullanır; piyano partisini yaylı orkestra çalar."
+      de: "Die Aufnahme in DailyClassical verwendet noch eine andere Bearbeitung, von Alexandru Lascae, in der ein Streichorchester die Klavierstimme spielt."
+    links: [tchaikovsky-souvenir-dun-lieu-cher]
+    source: "app: content/en/pieces/tchaikovsky-souvenir-dun-lieu-cher.md (The big picture)"
+
+  - id: tchaikovsky-souvenir-dun-lieu-cher-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In March 1878, recovering from his marriage, Tchaikovsky wrote the Méditation in Clarens. On which lake?"
+      tr: "Mart 1878’de, evliliğinin ardından toparlanan Çaykovski Méditation’u Clarens’ta yazdı. Hangi gölün kıyısında?"
+      de: "Im März 1878 schrieb Tschaikowsky, der sich von seiner Ehe erholte, die Méditation in Clarens. An welchem See?"
+    options:
+      - { en: "Lake Geneva", tr: "Cenevre Gölü", de: "Genfer See" }
+      - { en: "Lake Como", tr: "Como Gölü", de: "Comer See" }
+      - { en: "Lake Constance", tr: "Konstanz Gölü", de: "Bodensee" }
+      - { en: "Lake Ladoga", tr: "Ladoga Gölü", de: "Ladogasee" }
+    answer: 0
+    fact:
+      en: "His former pupil, the violinist Iosif Kotek, joined him there; within weeks Tchaikovsky had written his Violin Concerto."
+      tr: "Eski öğrencisi, kemancı İosif Kotek de oraya gelip ona katıldı; birkaç hafta içinde Çaykovski Keman Konçertosu’nu yazmıştı."
+      de: "Sein früherer Schüler, der Geiger Iossif Kotek, kam dorthin; binnen weniger Wochen hatte Tschaikowsky sein Violinkonzert geschrieben."
+    links: [tchaikovsky-souvenir-dun-lieu-cher]
+    source: "app: content/en/pieces/tchaikovsky-souvenir-dun-lieu-cher.md (The big picture)"
+
+  - id: tchaikovsky-souvenir-dun-lieu-cher-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "What did Tchaikovsky first call the third piece of the set, the Mélodie?"
+      tr: "Çaykovski setin üçüncü parçası Mélodie’ye önce hangi adı vermişti?"
+      de: "Wie nannte Tschaikowsky das dritte Stück der Folge, die Mélodie, zuerst?"
+    options:
+      - { en: "Chant sans paroles", tr: "Chant sans paroles", de: "Chant sans paroles" }
+      - { en: "Romance", tr: "Romance", de: "Romance" }
+      - { en: "Berceuse", tr: "Berceuse", de: "Berceuse" }
+      - { en: "Nocturne", tr: "Nocturne", de: "Nocturne" }
+    answer: 0
+    fact:
+      en: "He finished the set at Brailov in late May 1878; when he began the fair copy, he wrote, the lilacs were in full bloom."
+      tr: "Seti Mayıs 1878’in sonunda Brailov’da bitirdi; yazdığına göre temiz kopyaya başladığında leylaklar tam çiçekteydi."
+      de: "Er vollendete die Stücke Ende Mai 1878 in Brailow; als er mit der Reinschrift begann, schrieb er, stand der Flieder in voller Blüte."
+    links: [tchaikovsky-souvenir-dun-lieu-cher]
+    source: "app: content/en/pieces/tchaikovsky-souvenir-dun-lieu-cher.md (III. Mélodie; The big picture); content/research/tchaikovsky-souvenir-dun-lieu-cher.md (Chant sans paroles)"

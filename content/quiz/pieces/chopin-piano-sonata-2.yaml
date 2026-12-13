@@ -1,0 +1,100 @@
+piece: chopin-piano-sonata-2
+questions:
+  - id: chopin-piano-sonata-2-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "One movement of Chopin’s Second Piano Sonata was written about two years before the rest, which he then built around it. Which?"
+      tr: "Chopin’in 2. Piyano Sonatı’nın bir bölümü ötekilerden yaklaşık iki yıl önce yazıldı; Chopin sonatı sonra onun çevresine kurdu. Hangisi?"
+      de: "Ein Satz von Chopins 2. Klaviersonate entstand etwa zwei Jahre vor den übrigen, die er dann um ihn herum baute. Welcher?"
+    options:
+      - { en: "The stormy first movement", tr: "Fırtınalı birinci bölüm", de: "Der stürmische erste Satz" }
+      - { en: "The scherzo", tr: "Scherzo", de: "Das Scherzo" }
+      - { en: "The funeral march", tr: "Cenaze marşı", de: "Der Trauermarsch" }
+      - { en: "The whispering finale", tr: "Fısıldayan final", de: "Das flüsternde Finale" }
+    answer: 2
+    fact:
+      en: "He built the sonata in the summer of 1839 at Nohant, George Sand’s country house in central France; it was published in 1840."
+      tr: "Sonatı 1839 yazında, George Sand’ın Orta Fransa’daki kır evi Nohant’ta kurdu; eser 1840’ta yayımlandı."
+      de: "Die Sonate entstand im Sommer 1839 in Nohant, George Sands Landhaus in Mittelfrankreich; sie erschien 1840."
+    links: [chopin-piano-sonata-2]
+    source: "app: content/en/pieces/chopin-piano-sonata-2.md (The big picture); content/research/chopin-piano-sonata-2.md §4"
+
+  - id: chopin-piano-sonata-2-q2
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Which composer wrote that Chopin had brought together four of his maddest children under one roof in this sonata?"
+      tr: "Bu sonat için Chopin’in en çılgın dört çocuğunu aynı çatı altında topladığını yazan besteci kimdi?"
+      de: "Welcher Komponist schrieb über diese Sonate, Chopin habe hier „vier seiner tollsten Kinder“ zusammengekoppelt?"
+    options:
+      - { en: "Franz Liszt", tr: "Franz Liszt", de: "Franz Liszt" }
+      - { en: "Hector Berlioz", tr: "Hector Berlioz", de: "Hector Berlioz" }
+      - { en: "Felix Mendelssohn", tr: "Felix Mendelssohn", de: "Felix Mendelssohn" }
+      - { en: "Robert Schumann", tr: "Robert Schumann", de: "Robert Schumann" }
+    answer: 3
+    fact:
+      en: "He was even harder on the finale, which he found more like mockery than music."
+      tr: "Finale karşı daha da sertti: onu müzikten çok bir alaya benzetti."
+      de: "Noch strenger urteilte er über das Finale: Es gleiche „eher einem Spott, als irgend Musik“."
+    links: [chopin-piano-sonata-2]
+    source: "app: content/en/pieces/chopin-piano-sonata-2.md (The big picture); content/research/chopin-piano-sonata-2.md §4"
+
+  - id: chopin-piano-sonata-2-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Chopin himself described the sonata’s finale as the wind howling around the gravestones."
+      tr: "Efsane mi, gerçek mi? Sonatın finalini mezar taşlarının arasında uğuldayan rüzgâra Chopin’in kendisi benzetti."
+      de: "Mythos oder Wahrheit? Chopin selbst verglich das Finale der Sonate mit dem Wind, der um die Grabsteine heult."
+    answer: myth
+    verdict:
+      en: "Myth. Tradition credits that image to Anton Rubinstein; Chopin said the two hands “gossip in unison after the March”."
+      tr: "Efsane. Bu benzetme, anlatılana göre Anton Rubinstein’a ait; Chopin ise marştan sonra iki elin unison dedikodu ettiğini söyledi."
+      de: "Mythos. Das Bild wird Anton Rubinstein zugeschrieben; Chopin sagte, die beiden Hände „schwatzen nach dem Marsch im Unisono“."
+    fact:
+      en: "The finale lasts barely a minute and a half: both hands play the same notes an octave apart, softly, with no chords until the final blow."
+      tr: "Final bir buçuk dakika bile sürmez: iki el aynı notaları bir oktav arayla, sessizce çalar; son darbeye dek tek bir akor yoktur."
+      de: "Das Finale dauert kaum anderthalb Minuten: Beide Hände spielen leise dieselben Töne im Oktavabstand, ohne Akkord bis zum letzten Schlag."
+    links: [chopin-piano-sonata-2]
+    source: "app: content/en/pieces/chopin-piano-sonata-2.md (The big picture; IV. Finale); content/research/chopin-piano-sonata-2.md §4"
+
+  - id: chopin-piano-sonata-2-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "On 30 October 1849 the funeral march was played at Chopin’s own graveside in Paris. In what form?"
+      tr: "30 Ekim 1849’da cenaze marşı Paris’te Chopin’in kendi mezarı başında çalındı. Hangi biçimde?"
+      de: "Am 30. Oktober 1849 erklang der Trauermarsch in Paris an Chopins eigenem Grab. In welcher Form?"
+    options:
+      - { en: "Arranged for orchestra", tr: "Orkestra düzenlemesiyle", de: "In einer Orchesterfassung" }
+      - { en: "On solo piano", tr: "Solo piyanoda", de: "Auf dem Klavier allein" }
+      - { en: "Sung by a choir", tr: "Bir koronun sesinden", de: "Von einem Chor gesungen" }
+      - { en: "Arranged for brass band", tr: "Bando düzenlemesiyle", de: "In einer Blaskapellenfassung" }
+    answer: 0
+    fact:
+      en: "It has since been heard at the state funerals of John F. Kennedy, Winston Churchill and Queen Elizabeth II, among many others."
+      tr: "O günden beri John F. Kennedy, Winston Churchill ve Kraliçe II. Elizabeth başta olmak üzere pek çok devlet cenazesinde duyuldu."
+      de: "Seitdem war er bei den Staatsbegräbnissen von John F. Kennedy, Winston Churchill und Königin Elisabeth II. zu hören, neben vielen anderen."
+    links: [chopin-piano-sonata-2]
+    source: "app: content/en/pieces/chopin-piano-sonata-2.md (The big picture); content/research/chopin-piano-sonata-2.md §3, §4"
+
+  - id: chopin-piano-sonata-2-q5
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the funeral march, the left hand keeps swinging between two heavy, low chords. What do they sound like?"
+      tr: "Cenaze marşında sol el iki ağır, pes akor arasında durmadan gidip gelir. Neye benzer bu akorlar?"
+      de: "Im Trauermarsch pendelt die linke Hand unablässig zwischen zwei schweren, tiefen Akkorden. Wonach klingen sie?"
+    options:
+      - { en: "Distant cannon fire", tr: "Uzaktan gelen top sesleri", de: "Fernes Kanonenfeuer" }
+      - { en: "Tolling bells", tr: "Çalan çanlar", de: "Läutende Glocken" }
+      - { en: "A beating heart", tr: "Atan bir kalp", de: "Ein schlagendes Herz" }
+      - { en: "Horses’ hooves", tr: "At nalı sesleri", de: "Hufschläge" }
+    answer: 1
+    fact:
+      en: "In the middle, the bells stop for a long, calm song in D-flat major, like a nocturne, a memory of happier days."
+      tr: "Ortada çanlar susar; Re bemol majörde uzun, sakin bir şarkı gelir, bir noktürn gibi, mutlu günlerden bir anı."
+      de: "In der Mitte verstummen die Glocken für einen langen, ruhigen Gesang in Des-Dur, wie ein Nocturne, eine Erinnerung an glücklichere Tage."
+    links: [chopin-piano-sonata-2]
+    source: "app: content/en/pieces/chopin-piano-sonata-2.md (III. Marche funèbre); content/research/chopin-piano-sonata-2.md §4"

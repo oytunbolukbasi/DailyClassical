@@ -1,0 +1,142 @@
+# Generated from content/drafts/seruven/palestrina.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: palestrina
+moments:
+- id: palestrina-a
+  letter: A
+  free: true
+  year: 1555
+  title:
+    en: Three popes in one year
+    tr: Bir yılda üç papa
+    de: Drei Päpste in einem Jahr
+  place:
+    en: Rome · 1555
+    tr: Roma · 1555
+    de: Rom · 1555
+  hook_image: palestrina-A
+  cards:
+  - kind: hook
+    text:
+      en: A married layman joins the Pope’s own choir, against its rules. Within months, three popes come and go, and he is out.
+      tr: Evli, ruhban olmayan bir adam, kurallara aykırı olarak Papa’nın kendi korosuna alınıyor. Birkaç ay içinde üç papa gelip gidiyor ve o da kapı dışarı ediliyor.
+      de: Ein verheirateter Laie wird gegen die Regeln in den Chor des Papstes aufgenommen. Binnen Monaten kommen und gehen drei Päpste, und er verliert seinen Platz.
+    status: D
+  - kind: text
+    text:
+      en: Giovanni Pierluigi took his name from his home town, Palestrina. When its bishop became Pope Julius III, he brought him to Rome as choirmaster of St Peter’s. In 1554 Palestrina dedicated his first book of masses to him.
+      tr: Giovanni Pierluigi adını memleketi Palestrina’dan alıyordu. Kasabanın piskoposu Papa III. Julius olunca onu Aziz Petrus Bazilikası’na koro şefi olarak Roma’ya getirdi. 1554’te Palestrina ilk missa kitabını ona ithaf etti.
+      de: Giovanni Pierluigi nannte sich nach seiner Heimatstadt Palestrina. Als deren Bischof Papst Julius III. wurde, holte er ihn als Kapellmeister von St. Peter nach Rom. 1554 widmete Palestrina ihm sein erstes Messenbuch.
+    status: D
+  - kind: text
+    text:
+      en: On 13 January 1555 Julius admitted him to the Sistine Chapel choir, the singers of the papal household. There was no audition, and he was a married man with children, not a cleric. The other singers resented it.
+      tr: '13 Ocak 1555’te Julius onu Sistina Şapeli korosuna, papanın kendi şarkıcılarına kattı. Ne bir sınav yapıldı ne de Palestrina din adamıydı: Evli ve çocuk sahibi bir adamdı. Diğer şarkıcılar buna içerledi.'
+      de: Am 13. Januar 1555 nahm Julius ihn in den Chor der Sixtinischen Kapelle auf, die Sänger des päpstlichen Hofes. Ein Vorsingen gab es nicht, und er war kein Geistlicher, sondern verheiratet und Vater. Die übrigen Sänger nahmen ihm das übel.
+    status: P
+  - kind: text
+    text:
+      en: Julius died in March. On 9 April the cardinals chose Marcellus II, a reformer. On Good Friday he called the papal singers together and told them that Holy Week music should suit the day, and that the words must be heard and understood.
+      tr: Julius mart ayında öldü. 9 Nisan’da kardinaller reformcu II. Marcellus’u seçti. Marcellus Kutsal Cuma günü papalık şarkıcılarını topladı ve Paskalya Haftası müziğinin günün anlamına uygun olması, sözlerin duyulup anlaşılması gerektiğini söyledi.
+      de: Julius starb im März. Am 9. April wählten die Kardinäle den Reformer Marcellus II. Am Karfreitag rief er die päpstlichen Sänger zusammen und sagte ihnen, die Musik der Karwoche solle dem Tag angemessen sein, und die Worte müssten zu hören und zu verstehen sein.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Attribuito_a_Iacopino_del_Conte_(Firenze_1510_-_Roma_1598)_-_Ritratto_del_cardinale_Marcello_Cervini_Spannocchi_-_408_-_Galleria_Borghese.jpg
+      credit: Attributed to Jacopino del Conte, Cardinal Marcello Cervini, c. 1550, Galleria Borghese, inv. 408
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Marcellus died on 1 May, after twenty-two days. On 23 May the stern Paul IV was elected. That summer he ordered that only clergy might sing in his chapel, and Palestrina and two other married singers were dismissed.
+      tr: Marcellus yirmi iki gün sonra, 1 Mayıs’ta öldü. 23 Mayıs’ta sert mizaçlı IV. Paulus seçildi. O yaz, şapelinde yalnızca din adamlarının şarkı söyleyebileceğini buyurdu; Palestrina ve evli iki şarkıcı daha kovuldu.
+      de: Marcellus starb am 1. Mai, nach zweiundzwanzig Tagen. Am 23. Mai wurde der strenge Paul IV. gewählt. Im Sommer verfügte er, dass nur Geistliche in seiner Kapelle singen dürften; Palestrina und zwei weitere verheiratete Sänger wurden entlassen.
+    status: D
+  - kind: text
+    text:
+      en: 'Each was given a small pension: six scudi a month, by an old account. Nineteenth-century biographers said the blow made Palestrina ill for weeks. By October he had a new post, as choirmaster of St John Lateran.'
+      tr: 'Her birine küçük bir emekli maaşı bağlandı; eski bir anlatıma göre ayda altı scudo. 19. yüzyıl biyografi yazarları, bu darbenin Palestrina’yı haftalarca hasta ettiğini yazdı. Ekim ayına gelindiğinde yeni bir görevi vardı: Laterano’daki San Giovanni Bazilikası’nda koro şefliği.'
+      de: Jeder erhielt eine kleine Pension, nach einer älteren Darstellung sechs Scudi im Monat. Biographen des 19. Jahrhunderts schrieben, der Schlag habe Palestrina für Wochen krank gemacht. Im Oktober hatte er eine neue Stelle, als Kapellmeister an San Giovanni in Laterano.
+    status: L
+  - kind: text
+    text:
+      en: 'Twelve years later a mass of his appeared in print under the name of the three-week pope: *Missa Papae Marcelli*, published in 1567. Nobody knows whether he wrote it in Marcellus’s memory, but a famous legend grew around it.'
+      tr: 'On iki yıl sonra, üç hafta süren papalığın sahibinin adını taşıyan bir missası basıldı: 1567’de yayımlanan *Missa Papae Marcelli*. Onu Marcellus’un anısına yazıp yazmadığını kimse bilmiyor, ama çevresinde ünlü bir efsane doğdu.'
+      de: 'Zwölf Jahre später erschien eine Messe von ihm unter dem Namen des Papstes, der drei Wochen regiert hatte: die *Missa Papae Marcelli*, gedruckt 1567. Ob er sie zum Gedenken an Marcellus schrieb, weiß niemand, doch um sie rankte sich eine berühmte Legende.'
+    status: D
+  - kind: listen
+    piece: palestrina-missa-papae-marcelli
+    text:
+      en: 'The legend says this Mass saved church music. It did not, but it does what Marcellus asked for: in its long movements you can follow the words.'
+      tr: 'Efsaneye göre bu missa kilise müziğini kurtardı. Kurtarmadı; ama Marcellus’un istediğini yapıyor: Uzun bölümlerinde sözleri izleyebiliyorsunuz.'
+      de: 'Der Legende nach rettete diese Messe die Kirchenmusik. Das tat sie nicht, aber sie erfüllt, was Marcellus verlangte: In den langen Sätzen lassen sich die Worte verfolgen.'
+    status: D
+  - kind: sources
+    items:
+    - Lewis Lockwood, Noel O’Regan and Jessie Ann Owens, “Palestrina”, *Grove Music Online*
+    - "*A Dictionary of Music and Musicians*, ed. George Grove (1900)"
+    - Angelo Massarelli’s diary, in *Concilium Tridentinum*, vol. 2
+- id: palestrina-b
+  letter: B
+  free: false
+  year: 1580
+  title:
+    en: The priest who married a furrier’s widow
+    tr: Kürkçü duluyla evlenen rahip
+    de: Der Priester, der eine Kürschnerswitwe heiratete
+  place:
+    en: Rome · 1580–1581
+    tr: Roma · 1580–1581
+    de: Rom · 1580–1581
+  hook_image: palestrina-B
+  cards:
+  - kind: hook
+    text:
+      en: Grief leads Rome’s great church composer to decide to become a priest. Within a year he is married again, and in the fur trade.
+      tr: Yas, Roma’nın büyük kilise bestecisini rahip olmaya karar verdiriyor. Bir yıl geçmeden yeniden evlenmiş, kürk ticaretine girmiş durumda.
+      de: In seiner Trauer beschließt Roms großer Kirchenkomponist, Priester zu werden. Ein Jahr später ist er wieder verheiratet und im Pelzhandel tätig.
+    status: P
+  - kind: text
+    text:
+      en: Since 1571 Palestrina had been back at St Peter’s, as choirmaster of the Cappella Giulia. But the 1570s had emptied his house. He lost his brother and two grown sons, Rodolfo in 1572 and Angelo in 1575. In 1580 his wife, Lucrezia, died.
+      tr: 'Palestrina 1571’den beri yeniden Aziz Petrus’taydı, Cappella Giulia’nın koro şefi olarak. Ama 1570’ler evini boşaltmıştı. Kardeşini ve iki yetişkin oğlunu kaybetti: 1572’de Rodolfo’yu, 1575’te Angelo’yu. 1580’de karısı Lucrezia öldü.'
+      de: Seit 1571 war Palestrina wieder an St. Peter, als Kapellmeister der Cappella Giulia. Doch die 1570er-Jahre hatten sein Haus geleert. Er verlor seinen Bruder und zwei erwachsene Söhne, Rodolfo 1572 und Angelo 1575. 1580 starb seine Frau Lucrezia.
+    status: D
+  - kind: text
+    text:
+      en: In his grief he decided to become a priest; one account says he had already received the tonsure, the first step. Within months he changed his mind. On 28 February 1581 he married again.
+      tr: Yasının içinde rahip olmaya karar verdi; bir anlatıma göre ilk adım olan tonsürü bile almıştı. Birkaç ay içinde fikrini değiştirdi. 28 Şubat 1581’de yeniden evlendi.
+      de: In seiner Trauer beschloss er, Priester zu werden; einem Bericht zufolge hatte er schon die Tonsur empfangen, den ersten Schritt. Binnen Monaten besann er sich anders. Am 28. Februar 1581 heiratete er erneut.
+    status: P
+  - kind: text
+    text:
+      en: His bride, Virginia Dormoli, was the widow of a wealthy Roman furrier, and she ran the business he had left. Rome’s most admired church composer now helped manage a fur trade, and put the profits into land and houses on the edge of the city.
+      tr: Yeni eşi Virginia Dormoli, varlıklı bir Romalı kürkçünün dul karısıydı ve kocasından kalan işi yürütüyordu. Roma’nın en çok saygı gören kilise bestecisi artık bir kürk ticaretinin yönetimine yardım ediyor, kazancı şehrin kenarındaki toprak ve evlere yatırıyordu.
+      de: Seine Braut, Virginia Dormoli, war die Witwe eines wohlhabenden römischen Kürschners und führte dessen Geschäft weiter. Roms angesehenster Kirchenkomponist half nun, einen Pelzhandel zu leiten, und legte den Gewinn in Land und Häusern am Stadtrand an.
+    status: P
+  - kind: text
+    text:
+      en: 'It changed his life. A choirmaster’s pay had never been generous; now he had money of his own at last. He could compose and publish as he pleased, and his output never slowed: seven books of his masses appeared even after his death.'
+      tr: 'Bu evlilik hayatını değiştirdi. Koro şefliğinin maaşı hiçbir zaman cömert olmamıştı; şimdi nihayet kendine ait parası vardı. Dilediği gibi besteleyip yayımlayabiliyordu ve üretkenliği hiç azalmadı: Ölümünden sonra bile yedi missa kitabı yayımlandı.'
+      de: 'Die Ehe veränderte sein Leben. Ein Kapellmeistergehalt war nie großzügig gewesen; jetzt hatte er endlich eigenes Geld. Er konnte komponieren und drucken lassen, wie er wollte, und er schrieb unvermindert weiter: Selbst nach seinem Tod erschienen noch sieben Messenbücher.'
+    status: P
+  - kind: text
+    text:
+      en: In 1584 he dedicated a book of motets on the Song of Songs to Pope Gregory XIII. In the preface he said he regretted, even repented of, the love songs of his youth. Two years later he published another book of madrigals.
+      tr: 1584’te Neşideler Neşidesi üzerine bir motet kitabını Papa XIII. Gregorius’a ithaf etti. Önsözde gençliğinde yazdığı aşk şarkılarından pişmanlık duyduğunu, hatta tövbe ettiğini söyledi. İki yıl sonra yeni bir madrigal kitabı yayımladı.
+      de: 1584 widmete er Papst Gregor XIII. ein Buch mit Motetten über das Hohelied. Im Vorwort bekannte er, die Liebeslieder seiner Jugend zu bedauern, ja zu bereuen. Zwei Jahre später veröffentlichte er ein weiteres Madrigalbuch.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Lavinia_Fontana_-_Portrait_of_Pope_Gregory_XIII.jpg
+      credit: Lavinia Fontana, Portrait of Pope Gregory XIII, oil, probably before 10 April 1585, private collection
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: listen
+    piece: palestrina-missa-papae-marcelli
+    text:
+      en: Of the more than a hundred masses he left, this is the one the world remembers, printed in 1567, years before the losses, the grief and the furs.
+      tr: 'Bıraktığı yüzü aşkın missa içinde dünyanın hatırladığı bu: kayıplardan, yastan ve kürklerden yıllar önce, 1567’de basılmış olanı.'
+      de: Von den mehr als hundert Messen, die er hinterließ, ist dies die eine, an die sich die Welt erinnert, gedruckt 1567, Jahre vor den Verlusten, der Trauer und den Pelzen.
+    status: D
+  - kind: sources
+    items:
+    - Lewis Lockwood, Noel O’Regan and Jessie Ann Owens, “Palestrina”, *Grove Music Online*
+    - Encyclopedia.com, “Palestrina, Giovanni Pierluigi da”
+    - Palestrina, *Motettorum liber quartus* (Song of Songs, 1584), dedication

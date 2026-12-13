@@ -1,0 +1,100 @@
+piece: dvorak-symphony-9
+questions:
+  - id: dvorak-symphony-9-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The famous melody of the Largo is sung by an instrument that rarely gets the spotlight. Which one?"
+      tr: "Largo’nun ünlü melodisini, spot ışığına pek çıkmayan bir çalgı söyler. Hangisi?"
+      de: "Die berühmte Melodie des Largos singt ein Instrument, das selten im Rampenlicht steht. Welches?"
+    options:
+      - { en: "Oboe", tr: "Obua", de: "Oboe" }
+      - { en: "English horn", tr: "İngiliz kornosu", de: "Englischhorn" }
+      - { en: "Clarinet", tr: "Klarnet", de: "Klarinette" }
+      - { en: "Flute", tr: "Flüt", de: "Flöte" }
+    answer: 1
+    fact:
+      en: "The Largo opens with a “gateway” of seven solemn brass chords, and closes with a soft chord for double basses alone."
+      tr: "Largo, ağırbaşlı yedi bakır akordan oluşan bir “kapı”yla açılır ve yalnız kontrbasların çaldığı yumuşak bir akorla kapanır."
+      de: "Das Largo beginnt mit einem „Tor“ aus sieben feierlichen Blechbläserakkorden und schließt mit einem leisen Akkord der Kontrabässe allein."
+    links: [dvorak-symphony-9]
+    source: "app: content/en/pieces/dvorak-symphony-9.md (II. Largo: Summary, listening stops)"
+
+  - id: dvorak-symphony-9-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The “New World” Symphony was first performed on 16 December 1893. Where?"
+      tr: "“Yeni Dünya’dan” Senfonisi ilk kez 16 Aralık 1893’te seslendirildi. Nerede?"
+      de: "Die Sinfonie „Aus der Neuen Welt“ wurde am 16. Dezember 1893 uraufgeführt. Wo?"
+    options:
+      - { en: "Rudolfinum, Prague", tr: "Rudolfinum, Prag", de: "Rudolfinum, Prag" }
+      - { en: "St James’s Hall, London", tr: "St James’s Hall, Londra", de: "St James’s Hall, London" }
+      - { en: "Musikverein, Vienna", tr: "Musikverein, Viyana", de: "Musikverein, Wien" }
+      - { en: "Carnegie Hall, New York", tr: "Carnegie Hall, New York", de: "Carnegie Hall, New York" }
+    answer: 3
+    fact:
+      en: "Dvořák wrote it in New York in the first half of 1893, while he directed the National Conservatory of Music."
+      tr: "Dvořák senfoniyi 1893’ün ilk yarısında, Ulusal Müzik Konservatuvarı’nı yönetirken New York’ta yazdı."
+      de: "Dvořák schrieb sie in der ersten Hälfte des Jahres 1893 in New York, wo er das National Conservatory of Music leitete."
+    links: [dvorak-symphony-9]
+    source: "app: content/en/pieces/dvorak-symphony-9.md (The big picture)"
+
+  - id: dvorak-symphony-9-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? The Largo’s famous tune is an old spiritual, “Goin’ Home”, that Dvořák borrowed."
+      tr: "Efsane mi, gerçek mi? Largo’nun ünlü ezgisi, Dvořák’ın ödünç aldığı eski bir spiritüel: “Goin’ Home”."
+      de: "Mythos oder Wahrheit? Die berühmte Melodie des Largos ist ein altes Spiritual, „Goin’ Home“, das Dvořák übernahm."
+    answer: myth
+    verdict:
+      en: "Myth. The tune is Dvořák’s own; a pupil added the words “Goin’ Home” almost thirty years later."
+      tr: "Efsane. Ezgi Dvořák’ın kendisine ait; “Goin’ Home” sözlerini neredeyse otuz yıl sonra bir öğrencisi ekledi."
+      de: "Mythos. Die Melodie stammt von Dvořák selbst; die Worte „Goin’ Home“ fügte fast dreißig Jahre später ein Schüler hinzu."
+    fact:
+      en: "Near the end of the Largo the tune falters twice into silence, and the pauses are written into the score."
+      tr: "Largo’nun sonuna doğru ezgi iki kez tökezleyip sessizliğe düşer; bu duraklar partisyonda yazılıdır."
+      de: "Gegen Ende des Largos stockt die Melodie zweimal und verstummt; diese Pausen stehen so in der Partitur."
+    links: [dvorak-symphony-9]
+    source: "app: content/en/pieces/dvorak-symphony-9.md (The big picture; II. Largo, listening stops and Things to notice)"
+
+  - id: dvorak-symphony-9-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Which poem did Dvořák say inspired the symphony’s two middle movements?"
+      tr: "Dvořák, senfoninin ortadaki iki bölümüne hangi şiirin ilham verdiğini söyledi?"
+      de: "Welches Gedicht regte Dvořák nach eigener Aussage zu den beiden Mittelsätzen der Sinfonie an?"
+    options:
+      - { en: "The Song of Hiawatha", tr: "Hiawatha’nın Şarkısı", de: "Das Lied von Hiawatha" }
+      - { en: "Leaves of Grass", tr: "Çimen Yaprakları", de: "Grashalme" }
+      - { en: "The Raven", tr: "Kuzgun", de: "Der Rabe" }
+      - { en: "Evangeline", tr: "Evangeline", de: "Evangeline" }
+    answer: 0
+    fact:
+      en: "He linked the scherzo to a dance at the wedding feast in Longfellow’s poem, yet its trio is a Czech village dance, not an American one."
+      tr: "Scherzoyu Longfellow’un şiirindeki düğün şölenindeki bir dansa bağladı; ama triosu Amerikan değil, bir Çek köy dansıdır."
+      de: "Das Scherzo verband er mit einem Tanz beim Hochzeitsfest in Longfellows Gedicht, doch sein Trio ist ein tschechischer Dorftanz, kein amerikanischer."
+    links: [dvorak-symphony-9]
+    source: "app: content/en/pieces/dvorak-symphony-9.md (The big picture; III. Scherzo)"
+
+  - id: dvorak-symphony-9-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "In the whole “New World” Symphony, how many times do the cymbals play?"
+      tr: "Bütün “Yeni Dünya’dan” Senfonisi boyunca ziller kaç kez çalar?"
+      de: "Wie oft spielen die Becken in der ganzen Sinfonie „Aus der Neuen Welt“?"
+    options:
+      - { en: "Not at all", tr: "Hiç", de: "Gar nicht" }
+      - { en: "Once", tr: "Bir kez", de: "Einmal" }
+      - { en: "Seven times", tr: "Yedi kez", de: "Siebenmal" }
+      - { en: "Twelve times", tr: "On iki kez", de: "Zwölfmal" }
+    answer: 1
+    fact:
+      en: "That single soft clash comes in the finale, which ends not with a bang: the winds hold the last chord and let it fade to nothing."
+      tr: "O tek yumuşak vuruş finalde gelir; final de bir patlamayla bitmez: üflemeliler son akoru tutar ve hiçliğe dek söndürür."
+      de: "Der einzige leise Schlag fällt im Finale, das nicht mit einem Knall endet: Die Bläser halten den letzten Akkord und lassen ihn ins Nichts verklingen."
+    links: [dvorak-symphony-9]
+    source: "app: content/en/pieces/dvorak-symphony-9.md (IV. Allegro con fuoco, listening stops)"

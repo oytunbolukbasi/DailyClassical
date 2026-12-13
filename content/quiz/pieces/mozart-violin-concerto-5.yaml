@@ -1,0 +1,100 @@
+piece: mozart-violin-concerto-5
+questions:
+  - id: mozart-violin-concerto-5-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Mozart finished his Violin Concerto No. 5 in Salzburg in December 1775. How old was he?"
+      tr: "Mozart 5. Keman Konçertosu’nu Aralık 1775’te Salzburg’da bitirdi. Kaç yaşındaydı?"
+      de: "Mozart vollendete sein Violinkonzert Nr. 5 im Dezember 1775 in Salzburg. Wie alt war er?"
+    options:
+      - { en: Fourteen, tr: On dört, de: Vierzehn }
+      - { en: Nineteen, tr: On dokuz, de: Neunzehn }
+      - { en: Twenty-five, tr: Yirmi beş, de: Fünfundzwanzig }
+      - { en: Thirty-one, tr: Otuz bir, de: Einunddreißig }
+    answer: 1
+    fact:
+      en: "It is the last of his five violin concertos, four of them written within a few months of that year."
+      tr: "Beş keman konçertosunun sonuncusu; dördünü o yıl birkaç ay içinde yazmıştı."
+      de: "Es ist das letzte seiner fünf Violinkonzerte; vier davon entstanden innerhalb weniger Monate jenes Jahres."
+    links: [mozart-violin-concerto-5]
+    source: "app: content/en/pieces/mozart-violin-concerto-5.md (The big picture)"
+
+  - id: mozart-violin-concerto-5-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The concerto’s nickname comes from its finale, a graceful minuet suddenly invaded by a stamping march. What is the nickname?"
+      tr: "Konçertonun lakabı, zarif bir menuetin içine birden tepinen bir marşın daldığı finalinden gelir. Lakabı ne?"
+      de: "Der Beiname des Konzerts kommt vom Finale, einem anmutigen Menuett, in das plötzlich ein stampfender Marsch einbricht. Wie lautet er?"
+    options:
+      - { en: “Turkish”, tr: “Türk”, de: „Türkisches“ }
+      - { en: “Hunting”, tr: “Av”, de: „Jagd“ }
+      - { en: “Military”, tr: “Askerî”, de: „Militär“ }
+      - { en: “Hungarian”, tr: “Macar”, de: „Ungarisches“ }
+    answer: 0
+    fact:
+      en: "The nickname is not Mozart’s, and the style was Europe’s idea of the Ottoman Janissary bands, not real Ottoman music."
+      tr: "Lakap Mozart’a ait değil; bu üslup da gerçek Osmanlı müziği değil, Avrupa’nın yeniçeri mehterine dair hayaliydi."
+      de: "Der Beiname stammt nicht von Mozart, und der Stil war Europas Vorstellung von der Janitscharenmusik, keine echte osmanische Musik."
+    links: [mozart-violin-concerto-5, mozart-piano-sonata-11]
+    source: "app: content/en/pieces/mozart-violin-concerto-5.md (The big picture)"
+
+  - id: mozart-violin-concerto-5-q3
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In the “Turkish” march there are no drums. How do the cellos and basses imitate them?"
+      tr: "“Türk” marşında davul yok. Viyolonseller ve kontrbaslar davulu nasıl taklit eder?"
+      de: "Im „türkischen“ Marsch gibt es keine Trommeln. Wie ahmen Celli und Bässe sie nach?"
+    options:
+      - { en: Strike strings with the bow’s wood, tr: Tellere yayın tahtasıyla vurarak, de: Mit dem Bogenholz auf die Saiten }
+      - { en: Tap on the instrument’s body, tr: Çalgının gövdesine vurarak, de: Durch Klopfen auf den Korpus }
+      - { en: Stamp their feet, tr: Ayaklarını yere vurarak, de: Durch Stampfen mit den Füßen }
+      - { en: Pluck with both hands, tr: İki elle telleri çekerek, de: Durch Zupfen mit beiden Händen }
+    answer: 0
+    fact:
+      en: "In 18th-century Europe armies copied the bass drum and cymbals of the Ottoman military bands, the mehter."
+      tr: "18. yüzyılda Avrupa orduları Osmanlı mehterinin büyük davulunu ve zillerini kopyaladı."
+      de: "Im 18. Jahrhundert übernahmen europäische Armeen die große Trommel und die Becken der osmanischen Militärmusik, der Mehter."
+    links: [mozart-violin-concerto-5]
+    source: "app: content/en/pieces/mozart-violin-concerto-5.md (III, Main ideas; What “Turkish” meant)"
+
+  - id: mozart-violin-concerto-5-q4
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? In Mozart’s Violin Concerto No. 5 the soloist first enters with six bars of slow music, as if a second movement had begun."
+      tr: "Efsane mi, gerçek mi? Mozart’ın 5. Keman Konçertosu’nda solist ilk kez altı ölçülük yavaş bir müzikle girer; sanki ikinci bölüm başlamış gibi."
+      de: "Mythos oder Wahrheit? In Mozarts Violinkonzert Nr. 5 setzt die Solovioline zuerst mit sechs Takten langsamer Musik ein, als hätte ein zweiter Satz begonnen."
+    answer: fact
+    verdict:
+      en: "Fact. No other Mozart concerto has an entry like it, and the slow passage is never heard again."
+      tr: "Gerçek. Mozart’ın başka hiçbir konçertosunda böyle bir giriş yok; bu yavaş pasaj bir daha hiç duyulmaz."
+      de: "Wahrheit. Kein anderes Mozart-Konzert hat einen solchen Einsatz, und die langsame Passage kehrt nie wieder."
+    fact:
+      en: "Then the quick music returns, and the violin plays a new melody of its own on top of the orchestra’s opening theme."
+      tr: "Ardından hızlı müzik geri gelir ve keman, orkestranın açılış temasının üzerinde kendine ait yeni bir ezgi çalar."
+      de: "Dann kehrt die schnelle Musik zurück, und die Violine spielt über dem Anfangsthema des Orchesters eine eigene neue Melodie."
+    links: [mozart-violin-concerto-5]
+    source: "app: content/en/pieces/mozart-violin-concerto-5.md (I. Allegro aperto)"
+
+  - id: mozart-violin-concerto-5-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Mozart’s manuscript of his Violin Concerto No. 5 is kept today in which library?"
+      tr: "Mozart’ın 5. Keman Konçertosu’nun el yazması bugün hangi kütüphanede?"
+      de: "In welcher Bibliothek liegt Mozarts Autograph des Violinkonzerts Nr. 5 heute?"
+    options:
+      - { en: "Library of Congress, Washington", tr: "Kongre Kütüphanesi, Washington", de: "Library of Congress, Washington" }
+      - { en: "British Library, London", tr: "British Library, Londra", de: "British Library, London" }
+      - { en: "Mozarteum, Salzburg", tr: "Mozarteum, Salzburg", de: "Mozarteum, Salzburg" }
+      - { en: "Austrian National Library, Vienna", tr: "Avusturya Ulusal Kütüphanesi, Viyana", de: "Österr. Nationalbibliothek, Wien" }
+    answer: 0
+    fact:
+      en: "Nobody knows for whom it was written: Mozart played his own concertos, and so did Antonio Brunetti, the Salzburg court’s leading violinist."
+      tr: "Kimin için yazıldığı bilinmiyor: Mozart kendi konçertolarını çalardı; Salzburg sarayının baş kemancısı Antonio Brunetti de onları çaldı."
+      de: "Für wen es entstand, weiß niemand: Mozart spielte seine Konzerte selbst, ebenso Antonio Brunetti, der erste Geiger der Salzburger Hofkapelle."
+    links: [mozart-violin-concerto-5]
+    source: "app: content/en/pieces/mozart-violin-concerto-5.md (The big picture); content/research/mozart-violin-concerto-5.md (Bärenreiter and Henle prefaces)"

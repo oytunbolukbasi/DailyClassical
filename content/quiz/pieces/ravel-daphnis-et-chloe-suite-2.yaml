@@ -1,0 +1,102 @@
+piece: ravel-daphnis-et-chloe-suite-2
+questions:
+  - id: ravel-daphnis-et-chloe-suite-2-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the Pantomime of Daphnis et Chloé, the god Pan plays a sad melody on a pipe he made from reeds. Which instrument plays it?"
+      tr: "Daphnis et Chloé’nin Pandomim bölümünde tanrı Pan, sazlardan yaptığı kavalla hüzünlü bir melodi çalıyor. Bu melodiyi hangi çalgı çalıyor?"
+      de: "In der Pantomime von Daphnis et Chloé spielt der Gott Pan auf einer Flöte aus Schilfrohr eine traurige Melodie. Welches Instrument spielt sie?"
+    options:
+      - { en: Flute, tr: Flüt, de: Flöte }
+      - { en: Oboe, tr: Obua, de: Oboe }
+      - { en: Clarinet, tr: Klarnet, de: Klarinette }
+      - { en: Solo violin, tr: Solo keman, de: Solovioline }
+    answer: 0
+    fact:
+      en: "It is one of the best-known flute solos in the orchestral repertoire, written so freely that it sounds almost improvised."
+      tr: "Orkestra repertuvarının en bilinen flüt sololarından biri; öyle serbest yazılmış ki neredeyse doğaçlama gibi duyuluyor."
+      de: "Es ist eines der bekanntesten Flötensoli des Orchesterrepertoires, so frei notiert, dass es fast improvisiert klingt."
+    links: [ravel-daphnis-et-chloe-suite-2]
+    source: "app: content/en/pieces/ravel-daphnis-et-chloe-suite-2.md (II. Pantomime)"
+
+  - id: ravel-daphnis-et-chloe-suite-2-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The final dance of Daphnis et Chloé feels limping and breathless because of its metre. How many beats are in each bar?"
+      tr: "Daphnis et Chloé’nin final dansı ölçüsü yüzünden aksak ve soluk soluğa duyuluyor. Her ölçüde kaç vuruş var?"
+      de: "Der Schlusstanz von Daphnis et Chloé wirkt wegen seiner Taktart hinkend und atemlos. Wie viele Schläge hat jeder Takt?"
+    options:
+      - { en: Five, tr: Beş, de: Fünf }
+      - { en: Three, tr: Üç, de: Drei }
+      - { en: Four, tr: Dört, de: Vier }
+      - { en: Six, tr: Altı, de: Sechs }
+    answer: 0
+    fact:
+      en: "In the ballet a wordless chorus joins the orchestra; the suite can be played with the chorus or without it."
+      tr: "Balede orkestraya sözsüz bir koro katılıyor; süit korolu ya da korosuz çalınabiliyor."
+      de: "Im Ballett tritt ein Chor ohne Worte zum Orchester hinzu; die Suite kann mit oder ohne Chor gespielt werden."
+    links: [ravel-daphnis-et-chloe-suite-2]
+    source: "app: content/en/pieces/ravel-daphnis-et-chloe-suite-2.md (III. Danse générale; The big picture)"
+
+  - id: ravel-daphnis-et-chloe-suite-2-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "For which ballet company did Ravel write Daphnis et Chloé, first staged in Paris in 1912?"
+      tr: "Ravel, 1912’de Paris’te ilk kez sahnelenen Daphnis et Chloé’yi hangi bale topluluğu için yazdı?"
+      de: "Für welche Ballettkompanie schrieb Ravel Daphnis et Chloé, 1912 in Paris uraufgeführt?"
+    options:
+      - { en: Diaghilev’s Ballets Russes, tr: Diaghilev’in Rus Baleleri, de: Djagilews Ballets Russes }
+      - { en: The Paris Opéra Ballet, tr: Paris Operası Balesi, de: Das Ballett der Pariser Oper }
+      - { en: The Bolshoi Ballet, tr: Bolşoy Balesi, de: Das Bolschoi-Ballett }
+      - { en: The Royal Ballet, tr: Kraliyet Balesi, de: Das Royal Ballet }
+    answer: 0
+    fact:
+      en: "Vaslav Nijinsky and Tamara Karsavina danced the lovers, with choreography by Michel Fokine and Pierre Monteux conducting."
+      tr: "Âşıkları Vaslav Nijinski ile Tamara Karsavina dans etti; koreografi Michel Fokine’nin, orkestra şefi Pierre Monteux’ydü."
+      de: "Vaslav Nijinsky und Tamara Karsawina tanzten das Liebespaar; die Choreografie stammte von Michel Fokine, es dirigierte Pierre Monteux."
+    links: [ravel-daphnis-et-chloe-suite-2]
+    source: "app: content/en/pieces/ravel-daphnis-et-chloe-suite-2.md (The big picture)"
+
+  - id: ravel-daphnis-et-chloe-suite-2-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "What did Ravel call Daphnis et Chloé, his longest work at almost an hour?"
+      tr: "Ravel, bir saate yakın süresiyle en uzun eseri olan Daphnis et Chloé’yi nasıl adlandırdı?"
+      de: "Wie nannte Ravel Daphnis et Chloé, mit fast einer Stunde sein längstes Werk?"
+    options:
+      - { en: A choreographic symphony, tr: Koreografik senfoni, de: Choreografische Sinfonie }
+      - { en: A symphonic poem, tr: Senfonik şiir, de: Sinfonische Dichtung }
+      - { en: A danced opera, tr: Dans edilen opera, de: Getanzte Oper }
+      - { en: A pastoral cantata, tr: Pastoral kantat, de: Pastorale Kantate }
+    answer: 0
+    fact:
+      en: "The story comes from an ancient Greek romance by Longus: the goatherd Daphnis, the shepherdess Chloé, pirates, and the god Pan."
+      tr: "Öykü Longus’un eski bir Yunan romanından geliyor: keçi çobanı Daphnis, çoban kızı Chloé, korsanlar ve tanrı Pan."
+      de: "Die Geschichte stammt aus einem antiken griechischen Roman von Longos: der Ziegenhirt Daphnis, die Hirtin Chloé, Piraten und der Gott Pan."
+    links: [ravel-daphnis-et-chloe-suite-2]
+    source: "app: content/en/pieces/ravel-daphnis-et-chloe-suite-2.md (The big picture)"
+
+  - id: ravel-daphnis-et-chloe-suite-2-q5
+    format: painting
+    difficulty: medium
+    image: ravel-daphnis-et-chloe-suite-2
+    prompt:
+      en: "Léon Bakst drew this set, a meadow with a grotto among cypresses, for a 1912 ballet premiere. Which piece does it go with in DailyClassical?"
+      tr: "Léon Bakst bu dekoru, selvilerin arasında bir mağarası olan bir çayırı, 1912’deki bir bale prömiyeri için çizdi. DailyClassical’da hangi esere eşlik ediyor?"
+      de: "Léon Bakst entwarf dieses Bühnenbild, eine Wiese mit einer Grotte zwischen Zypressen, für eine Ballettpremiere 1912. Zu welchem Werk gehört es in DailyClassical?"
+    options:
+      - { en: "Ravel: Daphnis et Chloé, Suite No. 2", tr: "Ravel: Daphnis et Chloé, 2. Süit", de: "Ravel: Daphnis et Chloé, Suite Nr. 2" }
+      - { en: "Ravel: Le tombeau de Couperin", tr: "Ravel: Couperin’in Mezarı", de: "Ravel: Le Tombeau de Couperin" }
+      - { en: "Respighi: Pines of Rome", tr: "Respighi: Roma’nın Çamları", de: "Respighi: Pinien von Rom" }
+      - { en: "Saint-Saëns: Danse macabre", tr: "Saint-Saëns: Danse macabre", de: "Saint-Saëns: Danse macabre" }
+    answer: 0
+    fact:
+      en: "The same set, with the grotto of the Nymphs, returns in the ballet’s last part, where the dawn of this suite breaks."
+      tr: "Perilerin mağarasının bulunduğu bu dekor, balenin son bölümünde, bu süitin şafağının söktüğü yerde yeniden kullanılıyor."
+      de: "Dasselbe Bühnenbild mit der Grotte der Nymphen kehrt im letzten Teil des Balletts wieder, wo der Tagesanbruch dieser Suite beginnt."
+    links: [ravel-daphnis-et-chloe-suite-2]
+    source: "app: content/en/pieces/ravel-daphnis-et-chloe-suite-2.md (painting, pairing_note); content/research/ravel-daphnis-et-chloe-suite-2.md §3"

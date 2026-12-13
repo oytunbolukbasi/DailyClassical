@@ -1,0 +1,476 @@
+topic: myths
+questions:
+  - id: myths-q1
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Beethoven pointed to the opening of his Fifth Symphony and said: “Thus Fate knocks at the door!”"
+      tr: "Efsane mi, gerçek mi? Beethoven 5. Senfoni’nin girişini göstererek “Kader kapıyı işte böyle çalar!” dedi."
+      de: "Mythos oder Wahrheit? Beethoven zeigte auf den Beginn seiner 5. Sinfonie und sagte: „So pocht das Schicksal an die Pforte!“"
+    answer: myth
+    verdict:
+      en: "Myth. Probably: the only source is Anton Schindler, who met Beethoven years later and is known to have forged notes in his conversation books."
+      tr: "Efsane. Büyük olasılıkla: Tek kaynak, Beethoven’ı yıllar sonra tanıyan ve konuşma defterlerine sahte notlar eklediği bilinen Anton Schindler."
+      de: "Mythos. Wahrscheinlich: Einzige Quelle ist Anton Schindler, der Beethoven erst Jahre später kennenlernte und Konversationshefte nachweislich fälschte."
+    fact:
+      en: "Beethoven’s pupil Carl Czerny told a quieter story: the rhythm came from a yellowhammer’s song. That is unproven too."
+      tr: "Beethoven’ın öğrencisi Carl Czerny daha sakin bir hikâye anlattı: Ritim bir sarı kiraz kuşunun ötüşünden geliyordu. Bu da kanıtlanmış değil."
+      de: "Beethovens Schüler Carl Czerny erzählte es leiser: Der Rhythmus stamme vom Ruf einer Goldammer. Auch das ist unbewiesen."
+    links: [beethoven-symphony-5]
+    source: "seruven: content/drafts/seruven/myths.md (D) · P. Stadlen, “Schindler’s Beethoven Forgeries”, The Musical Times, July 1977"
+
+  - id: myths-q2
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Pachelbel’s Canon was already a hit in Pachelbel’s own lifetime."
+      tr: "Efsane mi, gerçek mi? Pachelbel’in Kanon’u daha Pachelbel hayattayken sevilen bir eserdi."
+      de: "Mythos oder Wahrheit? Pachelbels Kanon war schon zu Pachelbels Lebzeiten ein Erfolg."
+    answer: myth
+    verdict:
+      en: "Myth. As far as we can tell, Pachelbel was famous for his organ music; the only source of the Canon is a copy made around 1840."
+      tr: "Efsane. Bildiğimiz kadarıyla Pachelbel org müziğiyle ünlüydü; Kanon’un tek kaynağı 1840 dolaylarında yapılmış bir kopya."
+      de: "Mythos. Soweit wir wissen, war Pachelbel berühmt für seine Orgelmusik; einzige Quelle des Kanons ist eine Abschrift von etwa 1840."
+    fact:
+      en: "It was first printed in 1919, and fame came only with a slow, lush recording by Jean-François Paillard’s orchestra in 1968."
+      tr: "İlk kez 1919’da basıldı; ün ancak Jean-François Paillard’ın orkestrasının 1968’deki ağır, gösterişli kaydıyla geldi."
+      de: "Gedruckt wurde er erst 1919; berühmt machte ihn erst eine langsame, üppige Aufnahme von Jean-François Paillards Orchester 1968."
+    links: [pachelbel-canon]
+    source: "seruven: content/drafts/seruven/myths.md (F) · https://en.wikipedia.org/wiki/Pachelbel%27s_Canon"
+
+  - id: myths-q3
+    format: myth
+    difficulty: hard
+    prompt:
+      en: "Myth or fact? Stravinsky is on record saying Vivaldi wrote the same concerto 500 times."
+      tr: "Efsane mi, gerçek mi? Stravinski’nin, Vivaldi’nin aynı konçertoyu 500 kez yazdığını söylediği belgelidir."
+      de: "Mythos oder Wahrheit? Es ist belegt, dass Strawinsky sagte, Vivaldi habe 500-mal dasselbe Konzert geschrieben."
+    answer: myth
+    verdict:
+      en: "Myth. The quip is pinned on Stravinsky or on Luigi Dallapiccola, and the number changes with each telling; in print Stravinsky was milder."
+      tr: "Efsane. Espri kimine göre Stravinski’ye, kimine göre Luigi Dallapiccola’ya ait, sayı da her anlatışta değişiyor; Stravinski’nin basılı sözleri daha yumuşaktı."
+      de: "Mythos. Der Spruch wird Strawinsky oder Luigi Dallapiccola zugeschrieben, und die Zahl wechselt mit jeder Erzählung; gedruckt war Strawinsky milder."
+    fact:
+      en: "Vivaldi did write more than 500 concertos, about 230 of them for violin, the rest for instruments from bassoon to mandolin."
+      tr: "Vivaldi gerçekten de 500’den fazla konçerto yazdı; yaklaşık 230’u keman için, ötekiler fagottan mandoline uzanan çalgılar için."
+      de: "Vivaldi schrieb tatsächlich mehr als 500 Konzerte, etwa 230 davon für Violine, die übrigen für Instrumente vom Fagott bis zur Mandoline."
+    links: [vivaldi-four-seasons-spring]
+    source: "seruven: content/drafts/seruven/myths.md (G) · https://en.wikipedia.org/wiki/Antonio_Vivaldi ; https://en.wikiquote.org/wiki/Antonio_Vivaldi"
+
+  - id: myths-q4
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? After his death, Bach’s music was completely forgotten until Mendelssohn revived it in 1829."
+      tr: "Efsane mi, gerçek mi? Bach’ın müziği ölümünden sonra, Mendelssohn 1829’da yeniden canlandırana dek tamamen unutuldu."
+      de: "Mythos oder Wahrheit? Nach seinem Tod war Bachs Musik völlig vergessen, bis Mendelssohn sie 1829 wiederbelebte."
+    answer: myth
+    verdict:
+      en: "Myth. His great choral works were rarely heard, but musicians never forgot his keyboard music: copies of The Well-Tempered Clavier passed from hand to hand."
+      tr: "Efsane. Büyük koro eserleri pek seslendirilmedi, ama müzisyenler klavye müziğini hiç unutmadı: Eşit Düzenli Klavye’nin kopyaları elden ele dolaştı."
+      de: "Mythos. Seine großen Chorwerke erklangen kaum, doch seine Klaviermusik vergaß man nie: Abschriften des Wohltemperierten Klaviers gingen von Hand zu Hand."
+    fact:
+      en: "Beethoven played The Well-Tempered Clavier as a boy in Bonn; it was printed in 1801, and a Bach biography followed in 1802."
+      tr: "Beethoven, Eşit Düzenli Klavye’yi Bonn’da çocukken çalıyordu; eser 1801’de basıldı, 1802’de de bir Bach biyografisi çıktı."
+      de: "Beethoven spielte das Wohltemperierte Klavier als Junge in Bonn; 1801 erschien es im Druck, 1802 folgte eine Bach-Biographie."
+    links: [bach-mass-in-b-minor, bach-keyboard-partita-6]
+    source: "seruven: content/drafts/seruven/myths.md (I) · https://en.wikipedia.org/wiki/Bach_Revival"
+
+  - id: myths-q5
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Mozart wrote the tune of “Twinkle, Twinkle, Little Star”."
+      tr: "Efsane mi, gerçek mi? “Twinkle, Twinkle, Little Star” ezgisini Mozart besteledi."
+      de: "Mythos oder Wahrheit? Mozart komponierte die Melodie, die man als „Twinkle, Twinkle, Little Star“ kennt."
+    answer: myth
+    verdict:
+      en: "Myth. The tune is French, printed in 1761 as “Ah! vous dirai-je, maman”, when Mozart was five; later he wrote twelve variations on it."
+      tr: "Efsane. Ezgi Fransız; Mozart beş yaşındayken, 1761’de “Ah! vous dirai-je, maman” adıyla basıldı; Mozart sonra onun üzerine on iki çeşitleme yazdı."
+      de: "Mythos. Die Melodie ist französisch, 1761 als „Ah! vous dirai-je, maman“ gedruckt, als Mozart fünf war; später schrieb er zwölf Variationen darüber."
+    fact:
+      en: "The English words are Jane Taylor’s poem “The Star”, printed in 1806 and first set to the tune in 1838, long after Mozart’s death."
+      tr: "İngilizce sözler Jane Taylor’ın 1806’da basılan “The Star” şiirinden; ezgiyle ilk kez 1838’de, Mozart’ın ölümünden çok sonra buluştu."
+      de: "Der englische Text ist Jane Taylors Gedicht „The Star“, gedruckt 1806 und erst 1838, lange nach Mozarts Tod, mit der Melodie verbunden."
+    links: [mozart-piano-sonata-11]
+    source: "seruven: content/drafts/seruven/myths.md (J) · https://en.wikipedia.org/wiki/Twelve_Variations_on_%22Ah_vous_dirai-je,_Maman%22 ; https://en.wikipedia.org/wiki/Twinkle,_Twinkle,_Little_Star"
+
+  - id: myths-q6
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Mozart heard whole works in his head and wrote them down without a single correction."
+      tr: "Efsane mi, gerçek mi? Mozart eserlerin tamamını kafasında duyar ve tek bir düzeltme yapmadan kâğıda dökerdi."
+      de: "Mythos oder Wahrheit? Mozart hörte ganze Werke im Kopf und schrieb sie ohne eine einzige Korrektur nieder."
+    answer: myth
+    verdict:
+      en: "Myth. The best-known source is a letter printed in 1815 and now thought to be fake; about 320 of Mozart’s sketches and drafts survive."
+      tr: "Efsane. En bilinen kaynak 1815’te basılan ve bugün sahte sayılan bir mektup; Mozart’ın yaklaşık 320 eskizi ve taslağı günümüze ulaştı."
+      de: "Mythos. Bekannteste Quelle ist ein 1815 gedruckter Brief, der heute als Fälschung gilt; rund 320 Skizzen und Entwürfe Mozarts sind erhalten."
+    fact:
+      en: "There is a grain of truth: in 1780 he wrote of an opera, “Everything is composed, but not yet written.”"
+      tr: "İşin bir doğruluk payı var: 1780’de bir opera için “Her şey bestelendi, ama henüz yazılmadı” diye yazmıştı."
+      de: "Ein Körnchen Wahrheit steckt darin: 1780 schrieb er über eine Oper, komponiert sei schon alles, nur noch nicht geschrieben."
+    links: [mozart-requiem]
+    source: "seruven: content/drafts/seruven/myths.md (K) · https://en.wikipedia.org/wiki/Mozart%27s_compositional_method"
+
+  - id: myths-q7
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Listening to Mozart makes babies smarter."
+      tr: "Efsane mi, gerçek mi? Mozart dinlemek bebekleri daha zeki yapar."
+      de: "Mythos oder Wahrheit? Mozart zu hören macht Babys klüger."
+    answer: myth
+    verdict:
+      en: "Myth. The 1993 study behind it tested 36 college students, not babies, on one spatial task; the small effect lasted about fifteen minutes."
+      tr: "Efsane. Bunun dayandığı 1993 araştırması bebekleri değil, 36 üniversite öğrencisini tek bir uzamsal görevde sınadı; küçük etki on beş dakika kadar sürdü."
+      de: "Mythos. Die Studie von 1993 testete 36 Studierende, keine Babys, bei einer räumlichen Aufgabe; der kleine Effekt hielt etwa fünfzehn Minuten."
+    fact:
+      en: "The music was Mozart’s Sonata for Two Pianos, K. 448; a 2010 review of 39 studies found little evidence for any effect."
+      tr: "Dinletilen müzik Mozart’ın İki Piyano için Sonatı’ydı (K. 448); 39 araştırmayı inceleyen 2010 tarihli bir değerlendirme pek kanıt bulamadı."
+      de: "Gespielt wurde Mozarts Sonate für zwei Klaviere KV 448; eine Auswertung von 39 Studien fand 2010 kaum Belege für einen Effekt."
+    links: [mozart-eine-kleine-nachtmusik]
+    source: "seruven: content/drafts/seruven/myths.md (M) · https://en.wikipedia.org/wiki/Mozart_effect"
+
+  - id: myths-q8
+    format: myth
+    difficulty: hard
+    prompt:
+      en: "Myth or fact? Beethoven’s own manuscript of “Für Elise”, with its famous title, survives today."
+      tr: "Efsane mi, gerçek mi? Beethoven’ın ünlü başlığı taşıyan kendi “Für Elise” el yazması bugün de duruyor."
+      de: "Mythos oder Wahrheit? Beethovens eigene Handschrift von „Für Elise“ mit dem berühmten Titel ist bis heute erhalten."
+    answer: myth
+    verdict:
+      en: "Myth. The manuscript is lost; our only source is Ludwig Nohl, who copied it in 1865 and printed it in 1867."
+      tr: "Efsane. El yazması kayıp; tek kaynağımız onu 1865’te kopyalayıp 1867’de yayımlayan Ludwig Nohl."
+      de: "Mythos. Die Handschrift ist verschollen; einzige Quelle ist Ludwig Nohl, der sie 1865 abschrieb und 1867 veröffentlichte."
+    fact:
+      en: "Nobody knows who Elise was: one scholar suggested Nohl misread “Therese”, and others have proposed two different Elises."
+      tr: "Elise’in kim olduğunu kimse bilmiyor: Bir araştırmacı Nohl’un “Therese”i yanlış okuduğunu öne sürdü, başkaları iki ayrı Elise önerdi."
+      de: "Wer Elise war, weiß niemand: Ein Forscher vermutete, Nohl habe „Therese“ falsch gelesen; andere schlugen zwei verschiedene Elisen vor."
+    links: [beethoven-egmont-overture]
+    source: "seruven: content/drafts/seruven/myths.md (N) · https://en.wikipedia.org/wiki/F%C3%BCr_Elise"
+
+  - id: myths-q9
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Beethoven owned ear trumpets made by Johann Nepomuk Mälzel, the man behind the metronome."
+      tr: "Efsane mi, gerçek mi? Beethoven’ın, metronomun arkasındaki isim Johann Nepomuk Mälzel’in yaptığı kulak boruları vardı."
+      de: "Mythos oder Wahrheit? Beethoven besaß Hörrohre von Johann Nepomuk Mälzel, dem Mann hinter dem Metronom."
+    answer: fact
+    verdict:
+      en: "Fact. Mälzel made them around 1813, and several survive, most in the Beethoven-Haus in Bonn."
+      tr: "Gerçek. Mälzel onları 1813 dolaylarında yaptı; birkaçı bugün de duruyor, çoğu Bonn’daki Beethoven-Haus’ta."
+      de: "Wahrheit. Mälzel fertigte sie um 1813, und mehrere sind erhalten, die meisten im Beethoven-Haus in Bonn."
+    fact:
+      en: "They were for conversation, not composing, and helped less and less; by 1818 visitors wrote their side of a talk in notebooks."
+      tr: "Beste için değil, sohbet içindi ve giderek daha az işe yaradı; 1818’e gelindiğinde ziyaretçiler konuşmadaki paylarını defterlere yazıyordu."
+      de: "Sie dienten dem Gespräch, nicht dem Komponieren, und halfen immer weniger; ab 1818 schrieben Besucher ihren Gesprächsteil in Hefte."
+    links: [beethoven-symphony-9]
+    source: "seruven: content/drafts/seruven/myths.md (O) · https://artsandculture.google.com/asset/beethoven-s-medium-sized-ear-trumpet-made-by-johann-nepomuk-maelzel-1813-0057/RAEVpX1r_epv4Q ; https://www.dpma.de/en/explore/milestones/inventions-that-made-history/beethoven"
+
+  - id: myths-q10
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Paganini sold his soul to the devil in exchange for his violin playing."
+      tr: "Efsane mi, gerçek mi? Paganini, kemanı böyle çalabilmek için ruhunu şeytana sattı."
+      de: "Mythos oder Wahrheit? Paganini verkaufte seine Seele dem Teufel, um so Geige spielen zu können."
+    answer: myth
+    verdict:
+      en: "Myth. It is a legend, and one Paganini did not always discourage, though he once published a letter from his mother to show he had human parents."
+      tr: "Efsane. Paganini’nin her zaman karşı çıkmadığı bir söylenti; yine de bir keresinde insan bir anne babası olduğunu göstermek için annesinden bir mektup yayımladı."
+      de: "Mythos. Eine Legende, der Paganini nicht immer widersprach; einmal veröffentlichte er aber einen Brief seiner Mutter, um zu zeigen, dass er menschliche Eltern hatte."
+    fact:
+      en: "The legend outlived him: he died in Nice in 1840 without the last rites, and was refused burial in consecrated ground."
+      tr: "Efsane ondan uzun yaşadı: 1840’ta Nice’te son ayinler yapılmadan öldü ve kutsanmış toprağa gömülmesine izin verilmedi."
+      de: "Die Legende überlebte ihn: Er starb 1840 in Nizza ohne Sterbesakramente, und ein Begräbnis in geweihter Erde wurde ihm verweigert."
+    links: [saint-saens-danse-macabre]
+    source: "seruven: content/drafts/seruven/myths.md (P) · https://en.wikisource.org/wiki/A_Dictionary_of_Music_and_Musicians/Paganini,_Nicolo ; https://en.wikipedia.org/wiki/Niccol%C3%B2_Paganini"
+
+  - id: myths-q11
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Chopin’s “Minute Waltz” is meant to be played in one minute."
+      tr: "Efsane mi, gerçek mi? Chopin’in “Dakika Valsi” bir dakikada çalınsın diye yazıldı."
+      de: "Mythos oder Wahrheit? Chopins „Minutenwalzer“ soll in einer Minute gespielt werden."
+    answer: myth
+    verdict:
+      en: "Myth. “Minute” here means small, and the nickname is not Chopin’s; played well, the waltz lasts one and a half to two and a half minutes."
+      tr: "Efsane. İngilizcedeki “minute” burada “küçük” demek ve lakap Chopin’in değil; iyi çalındığında vals bir buçuk ile iki buçuk dakika sürer."
+      de: "Mythos. „Minute“ heißt hier winzig, und der Beiname stammt nicht von Chopin; gut gespielt dauert der Walzer anderthalb bis zweieinhalb Minuten."
+    fact:
+      en: "Chopin wrote it in 1847, the first of his three Op. 64 waltzes, and dedicated it to Countess Delfina Potocka."
+      tr: "Chopin onu 1847’de, Op. 64’teki üç valsin ilki olarak yazdı ve Kontes Delfina Potocka’ya adadı."
+      de: "Chopin schrieb ihn 1847 als ersten seiner drei Walzer op. 64 und widmete ihn der Gräfin Delfina Potocka."
+    links: [chopin-piano-sonata-3]
+    source: "seruven: content/drafts/seruven/myths.md (Q) · https://en.wikipedia.org/wiki/Minute_Waltz"
+
+  - id: myths-q12
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Real cannons were fired at the premiere of Tchaikovsky’s 1812 Overture."
+      tr: "Efsane mi, gerçek mi? Çaykovski’nin 1812 Uvertürü’nün prömiyerinde gerçek toplar ateşlendi."
+      de: "Mythos oder Wahrheit? Bei der Uraufführung von Tschaikowskys Ouvertüre 1812 wurden echte Kanonen abgefeuert."
+    answer: myth
+    verdict:
+      en: "Myth. Probably: the 1882 premiere was in a tent in Moscow; a grand open-air version with cannon fired electrically was planned but never happened."
+      tr: "Efsane. Büyük olasılıkla: 1882’deki prömiyer Moskova’da bir çadırda yapıldı; elektrikle ateşlenen toplarla açık havada büyük bir gösteri planlandı ama hiç gerçekleşmedi."
+      de: "Mythos. Wahrscheinlich: Die Uraufführung 1882 fand in Moskau in einem Zelt statt; eine Freiluftfassung mit elektrisch gezündeten Kanonen kam nie zustande."
+    fact:
+      en: "The tent stood near the unfinished Cathedral of Christ the Saviour, the church built to give thanks for the victory of 1812."
+      tr: "Çadır, 1812 zaferine şükran olarak yapılan ve henüz bitmemiş Kurtarıcı İsa Katedrali’nin yakınındaydı."
+      de: "Das Zelt stand nahe der unvollendeten Christ-Erlöser-Kathedrale, die zum Dank für den Sieg von 1812 gebaut wurde."
+    links: [tchaikovsky-1812-overture]
+    source: "seruven: content/drafts/seruven/myths.md (R) · https://en.wikipedia.org/wiki/1812_Overture ; app: content/en/pieces/tchaikovsky-1812-overture.md"
+
+  - id: myths-q13
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? A riot stopped the premiere of Stravinsky’s Rite of Spring halfway through."
+      tr: "Efsane mi, gerçek mi? Stravinski’nin Bahar Ayini’nin prömiyeri bir arbede yüzünden yarıda kesildi."
+      de: "Mythos oder Wahrheit? Ein Tumult brach die Uraufführung von Strawinskys Le Sacre du printemps mittendrin ab."
+    answer: myth
+    verdict:
+      en: "Myth. On 29 May 1913 there was uproar in Paris, but the performance went on to the end, with several curtain calls."
+      tr: "Efsane. 29 Mayıs 1913’te Paris’te kıyamet koptu, ama temsil sonuna kadar sürdü ve sanatçılar birkaç kez selamlamaya çıktı."
+      de: "Mythos. Am 29. Mai 1913 gab es in Paris Aufruhr, doch die Vorstellung lief bis zum Ende, mit mehreren Vorhängen."
+    fact:
+      en: "The word “riot” took hold only about ten years later; a year after the premiere, played in a concert, the music triumphed."
+      tr: "“Arbede” sözcüğü ancak on yıl kadar sonra yerleşti; prömiyerden bir yıl sonra bir konserde çalınan müzik zafer kazandı."
+      de: "Das Wort „Tumult“ setzte sich erst rund zehn Jahre später durch; ein Jahr nach der Premiere triumphierte die Musik im Konzert."
+    links: [stravinsky-firebird-suite]
+    source: "seruven: content/drafts/seruven/myths.md (S) · https://en.wikipedia.org/wiki/The_Rite_of_Spring"
+
+  - id: myths-q14
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Haydn invented the symphony and the string quartet."
+      tr: "Efsane mi, gerçek mi? Senfoniyi ve yaylı dörtlüyü Haydn icat etti."
+      de: "Mythos oder Wahrheit? Haydn hat die Sinfonie und das Streichquartett erfunden."
+    answer: myth
+    verdict:
+      en: "Myth. He is often called the father of both, but he did not invent them; he showed what they could do."
+      tr: "Efsane. Çoğu zaman ikisinin de babası diye anılır, ama onları icat etmedi; neler yapabileceklerini gösterdi."
+      de: "Mythos. Er gilt oft als Vater beider Gattungen, doch erfunden hat er sie nicht; er zeigte, was in ihnen steckt."
+    fact:
+      en: "Cut off at the remote palace of Eszterháza, with an orchestra of his own, he could experiment as he liked."
+      tr: "Uzak Eszterháza sarayında, kendi orkestrası elinin altındayken, dilediği gibi deney yapabiliyordu."
+      de: "Abgeschieden im Schloss Eszterháza, mit einem eigenen Orchester, konnte er nach Belieben experimentieren."
+    links: [haydn-string-quartet-op-33-2, haydn-symphony-104]
+    source: "app: content/composers.yaml (Haydn bio)"
+
+  - id: myths-q15
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Music marked “alla turca”, like the finale of Mozart’s Sonata No. 11, is real Ottoman music."
+      tr: "Efsane mi, gerçek mi? Mozart’ın 11. Sonatı’nın finali gibi “alla turca” diye işaretlenen müzik gerçek Osmanlı müziğidir."
+      de: "Mythos oder Wahrheit? Musik „alla turca“, wie das Finale von Mozarts Sonate Nr. 11, ist echte osmanische Musik."
+    answer: myth
+    verdict:
+      en: "Myth. It was an 18th-century European fashion that imitated the Janissary bands, often only distantly."
+      tr: "Efsane. Mehter takımlarını, çoğu zaman uzaktan, taklit eden 18. yüzyıl Avrupa modasıydı."
+      de: "Mythos. Es war eine europäische Mode des 18. Jahrhunderts, die die Janitscharenkapellen nachahmte, oft nur von fern."
+    fact:
+      en: "Composers caught the effect with a march rhythm, loud unison tunes, repeated figures and the sound of drums and cymbals."
+      tr: "Besteciler bu etkiyi marş ritmi, herkesin aynı ezgiyi çaldığı gür pasajlar, yinelenen figürler, davul ve zil sesiyle yakaladı."
+      de: "Komponisten erzielten den Effekt mit Marschrhythmus, lauten Unisono-Melodien, wiederholten Figuren und dem Klang von Trommeln und Becken."
+    links: [mozart-piano-sonata-11]
+    source: "app: content/en/glossary.md (Alla turca)"
+
+  - id: myths-q16
+    format: myth
+    difficulty: hard
+    prompt:
+      en: "Myth or fact? Schoenberg proudly called his music “atonal”."
+      tr: "Efsane mi, gerçek mi? Schönberg kendi müziğine gururla “atonal” derdi."
+      de: "Mythos oder Wahrheit? Schönberg nannte seine Musik stolz „atonal“."
+    answer: myth
+    verdict:
+      en: "Myth. Schoenberg and his pupils began writing music without a home key around 1908, but he himself disliked the word."
+      tr: "Efsane. Schönberg ve öğrencileri 1908 dolaylarında bir tona dayanmayan müzik yazmaya başladı, ama Schönberg sözcüğün kendisini sevmezdi."
+      de: "Mythos. Schönberg und sein Kreis schrieben ab etwa 1908 Musik ohne tonales Zentrum, doch er selbst mochte das Wort nicht."
+    fact:
+      en: "In the early 1920s he went further, with a method of building whole pieces from a row of all twelve notes."
+      tr: "1920’lerin başında daha da ileri gitti: Bütün eseri on iki notanın tamamından oluşan bir diziden kuran bir yöntem geliştirdi."
+      de: "Anfang der 1920er-Jahre ging er weiter, mit einer Methode, ganze Stücke aus einer Reihe aller zwölf Töne zu bauen."
+    links: [schoenberg-verklarte-nacht]
+    source: "app: content/en/glossary.md (Atonality; Twelve-tone technique)"
+
+  - id: myths-q17
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? The tarantella dance was invented as a cure for the bite of the tarantula spider."
+      tr: "Efsane mi, gerçek mi? Tarantella dansı, tarantula örümceğinin ısırığına çare olarak icat edildi."
+      de: "Mythos oder Wahrheit? Die Tarantella wurde als Heilmittel gegen den Biss der Tarantel erfunden."
+    answer: myth
+    verdict:
+      en: "Myth. The link to the spider’s bite is a legend; the tarantella is a folk dance from southern Italy."
+      tr: "Efsane. Örümcek ısırığıyla bağlantı bir efsane; tarantella Güney İtalya’nın bir halk dansı."
+      de: "Mythos. Die Verbindung zum Biss der Spinne ist eine Legende; die Tarantella ist ein Volkstanz aus Süditalien."
+    fact:
+      en: "It is fast and whirling, in 6/8 time; the finale of Mendelssohn’s “Italian” Symphony brings in the Neapolitan tarantella."
+      tr: "Hızlı ve fırıl fırıl döner, 6/8’liktir; Mendelssohn’un “İtalyan” Senfonisi’nin finalinde Napoli tarantellası da yer alır."
+      de: "Sie ist schnell und wirbelnd, im 6/8-Takt; im Finale von Mendelssohns „Italienischer“ erklingt auch die neapolitanische Tarantella."
+    links: [mendelssohn-symphony-4]
+    source: "app: content/en/glossary.md (Tarantella); content/en/pieces/mendelssohn-symphony-4.md"
+
+  - id: myths-q18
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Schubert’s friends nicknamed him “Schwammerl”, little mushroom."
+      tr: "Efsane mi, gerçek mi? Schubert’in arkadaşları ona “Schwammerl”, yani küçük mantar derdi."
+      de: "Mythos oder Wahrheit? Schuberts Freunde nannten ihn „Schwammerl“, Pilzchen."
+    answer: fact
+    verdict:
+      en: "Fact. It was the friends’ affectionate name for him in Vienna."
+      tr: "Gerçek. Viyana’daki arkadaşlarının ona taktığı sevecen bir addı."
+      de: "Wahrheit. So nannten ihn seine Freunde in Wien liebevoll."
+    fact:
+      en: "The same friends gathered for evenings of his music, which they called Schubertiades."
+      tr: "Aynı arkadaşlar onun müziğiyle geçen akşamlarda buluşurdu; bu akşamlara Schubertiade derlerdi."
+      de: "Dieselben Freunde trafen sich zu Abenden mit seiner Musik, den Schubertiaden."
+    links: [schubert-piano-quintet-trout]
+    source: "app: content/composers.yaml (Schubert, birthday note)"
+
+  - id: myths-q19
+    format: myth
+    difficulty: hard
+    prompt:
+      en: "Myth or fact? Pergolesi was born with a different surname, Draghi."
+      tr: "Efsane mi, gerçek mi? Pergolesi başka bir soyadıyla, Draghi olarak doğdu."
+      de: "Mythos oder Wahrheit? Pergolesi kam mit einem anderen Familiennamen zur Welt: Draghi."
+    answer: fact
+    verdict:
+      en: "Fact. He was born Giovanni Battista Draghi in Jesi in 1710; “Pergolesi” means “the one from Pergola”."
+      tr: "Gerçek. 1710’da Jesi’de Giovanni Battista Draghi adıyla doğdu; “Pergolesi”, “Pergolalı” demek."
+      de: "Wahrheit. Er wurde 1710 in Jesi als Giovanni Battista Draghi geboren; „Pergolesi“ heißt „der aus Pergola“."
+    fact:
+      en: "Pergola, in the Marche, was the town his ancestors came from, and the nickname became the name the world remembers."
+      tr: "Pergola, Marche bölgesinde atalarının geldiği kasabaydı; lakap, dünyanın hatırladığı ad oldu."
+      de: "Pergola in den Marken war die Stadt seiner Vorfahren, und aus dem Beinamen wurde der Name, den die Welt kennt."
+    links: [pergolesi-stabat-mater]
+    source: "app: content/composers.yaml (Pergolesi)"
+
+  - id: myths-q20
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Mozart kept a pet starling that could whistle a tune from one of his piano concertos."
+      tr: "Efsane mi, gerçek mi? Mozart’ın, piyano konçertolarından birinin ezgisini ıslıkla çalabilen bir evcil sığırcığı vardı."
+      de: "Mythos oder Wahrheit? Mozart hielt einen Star, der eine Melodie aus einem seiner Klavierkonzerte pfeifen konnte."
+    answer: fact
+    verdict:
+      en: "Fact. He bought the bird in 1784 and wrote the purchase into his household accounts."
+      tr: "Gerçek. Kuşu 1784’te aldı ve bunu ev hesaplarına not etti."
+      de: "Wahrheit. Er kaufte den Vogel 1784 und vermerkte den Kauf in seinem Haushaltsbuch."
+    fact:
+      en: "When the starling died three years later, Mozart buried it in the garden and wrote a poem for it."
+      tr: "Sığırcık üç yıl sonra ölünce Mozart onu bahçeye gömdü ve onun için bir şiir yazdı."
+      de: "Als der Star drei Jahre später starb, begrub Mozart ihn im Garten und schrieb ein Gedicht für ihn."
+    links: []
+    source: "app: content/composers.yaml (Mozart, birthday note)"
+
+  - id: myths-q21
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Shostakovich was a football fan who qualified as a referee."
+      tr: "Efsane mi, gerçek mi? Şostakoviç, hakemlik belgesi almış bir futbol tutkunuydu."
+      de: "Mythos oder Wahrheit? Schostakowitsch war Fußballfan und legte die Prüfung als Schiedsrichter ab."
+    answer: fact
+    verdict:
+      en: "Fact. He loved football and kept careful notes of matches and scores."
+      tr: "Gerçek. Futbolu severdi ve maçları, skorları özenle not ederdi."
+      de: "Wahrheit. Er liebte Fußball und führte sorgfältig Buch über Spiele und Ergebnisse."
+    fact:
+      en: "His ballet The Golden Age even puts a football team on stage."
+      tr: "Altın Çağ balesi sahneye bir futbol takımı bile çıkarır."
+      de: "Sein Ballett Das goldene Zeitalter bringt sogar eine Fußballmannschaft auf die Bühne."
+    links: [shostakovich-symphony-5]
+    source: "app: content/composers.yaml (Shostakovich, birthday note)"
+
+  - id: myths-q22
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Rossini was born on 29 February, so his real birthday comes round only once every four years."
+      tr: "Efsane mi, gerçek mi? Rossini 29 Şubat’ta doğdu, yani gerçek doğum günü dört yılda bir gelir."
+      de: "Mythos oder Wahrheit? Rossini wurde am 29. Februar geboren; sein echter Geburtstag kommt also nur alle vier Jahre."
+    answer: fact
+    verdict:
+      en: "Fact. He was born in Pesaro on 29 February 1792."
+      tr: "Gerçek. 29 Şubat 1792’de Pesaro’da doğdu."
+      de: "Wahrheit. Er kam am 29. Februar 1792 in Pesaro zur Welt."
+    fact:
+      en: "In other years DailyClassical celebrates him a day early, with the gallop that ends the William Tell Overture."
+      tr: "Öbür yıllarda DailyClassical onu bir gün erken, Guillaume Tell Uvertürü’nü bitiren dörtnala koşuyla kutluyor."
+      de: "In den anderen Jahren feiert DailyClassical ihn einen Tag früher, mit dem Galopp am Ende der Ouvertüre zu Wilhelm Tell."
+    links: [rossini-william-tell-overture]
+    source: "app: content/composers.yaml (Rossini, birthday note)"
+
+  - id: myths-q23
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? At the height of “Lisztomania”, an admirer had a cigar stump Liszt threw away set in a locket."
+      tr: "Efsane mi, gerçek mi? “Lisztomani” doruktayken bir hayran, Liszt’in attığı bir puro izmaritini madalyona yerleştirtti."
+      de: "Mythos oder Wahrheit? Auf dem Höhepunkt der „Lisztomanie“ ließ jemand einen weggeworfenen Zigarrenstummel Liszts in ein Medaillon fassen."
+    answer: fact
+    verdict:
+      en: "Fact. Fans also fought over his gloves and handkerchiefs."
+      tr: "Gerçek. Hayranlar eldivenleri ve mendilleri için de kapışırdı."
+      de: "Wahrheit. Die Fans rissen sich auch um seine Handschuhe und Taschentücher."
+    fact:
+      en: "The poet Heinrich Heine coined the word “Lisztomania”; Liszt also gave the solo piano recital its modern form."
+      tr: "“Lisztomani” sözcüğünü şair Heinrich Heine uydurdu; Liszt solo piyano resitaline de bugünkü biçimini verdi."
+      de: "Das Wort „Lisztomanie“ prägte der Dichter Heinrich Heine; Liszt gab auch dem Klavierabend seine heutige Form."
+    links: [liszt-piano-concerto-1]
+    source: "app: content/composers.yaml (Liszt, birthday note and bio)"
+
+  - id: myths-q24
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Brahms’s famous lullaby was written as a present for a friend’s new baby."
+      tr: "Efsane mi, gerçek mi? Brahms’ın ünlü ninnisi bir arkadaşının yeni doğan bebeği için armağan olarak yazıldı."
+      de: "Mythos oder Wahrheit? Brahms’ berühmtes Wiegenlied war ein Geschenk für das neugeborene Kind einer Freundin."
+    answer: fact
+    verdict:
+      en: "Fact. Brahms wrote it in 1868 as a gift for the baby."
+      tr: "Gerçek. Brahms onu 1868’de bebek için bir armağan olarak yazdı."
+      de: "Wahrheit. Brahms schrieb es 1868 als Geschenk für das Kind."
+    fact:
+      en: "Brahms shares his birthday, 7 May, with Tchaikovsky, born seven years later."
+      tr: "Brahms doğum gününü, 7 Mayıs’ı, yedi yıl sonra doğan Çaykovski’yle paylaşır."
+      de: "Brahms teilt seinen Geburtstag, den 7. Mai, mit Tschaikowsky, der sieben Jahre später zur Welt kam."
+    links: [brahms-symphony-2]
+    source: "app: content/composers.yaml (Brahms and Tchaikovsky, birthday notes)"
+
+  - id: myths-q25
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? As a young man, Bach travelled about 450 km to Lübeck to hear the organist Dieterich Buxtehude."
+      tr: "Efsane mi, gerçek mi? Bach gençken orgcu Dieterich Buxtehude’yi dinlemek için Lübeck’e 450 km kadar yol gitti."
+      de: "Mythos oder Wahrheit? Als junger Mann reiste Bach rund 450 Kilometer nach Lübeck, um den Organisten Dieterich Buxtehude zu hören."
+    answer: fact
+    verdict:
+      en: "Fact. In 1705 he went from Arnstadt to Lübeck, reportedly on foot."
+      tr: "Gerçek. 1705’te Arnstadt’tan Lübeck’e gitti, anlatılana göre yürüyerek."
+      de: "Wahrheit. 1705 reiste er von Arnstadt nach Lübeck, angeblich zu Fuß."
+    fact:
+      en: "He stayed some three months longer than his leave allowed."
+      tr: "İzninin izin verdiğinden üç ay kadar fazla kaldı."
+      de: "Er blieb etwa drei Monate länger, als sein Urlaub erlaubte."
+    links: [bach-keyboard-partita-6]
+    source: "app: content/composers.yaml (Bach, birthday note)"

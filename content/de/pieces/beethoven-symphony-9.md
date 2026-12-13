@@ -55,7 +55,7 @@ painting:
 
 ### Überblick
 
-- Uraufgeführt am 7. Mai 1824 in Wien. Beethoven, damals schon taub, musste zum Publikum umgedreht werden, um den Beifall zu sehen.
+- Uraufgeführt am 7. Mai 1824 in Wien. Beethoven, damals schon taub, konnte den Beifall nicht hören; jemand drehte ihn zum Publikum um, doch die Augenzeugen berichten unterschiedlich, wer das tat und wann.
 - Die erste große Sinfonie mit Gesangsstimmen. Das Finale vertont Friedrich Schillers Gedicht „An die Freude“.
 - Die Reihenfolge der Mittelsätze ist vertauscht: Das schnelle [[scherzo|Scherzo]] steht an zweiter Stelle, der langsame Satz an dritter.
 - Das Finale zitiert zu Beginn jeden der vorangegangenen Sätze und verwirft ihn, bevor das Freudenthema gefunden ist.

@@ -1,0 +1,96 @@
+piece: schubert-piano-sonata-21
+questions:
+  - id: schubert-piano-sonata-21-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In Schubert’s last piano sonata, the calm opening tune is broken by a soft, rumbling sound deep in the bass. What is it?"
+      tr: "Schubert’in son piyano sonatında sakin açılış ezgisini, baslarda derinden gelen yumuşak, gürleyen bir ses bölüyor. Bu ne?"
+      de: "In Schuberts letzter Klaviersonate wird die ruhige Anfangsmelodie von einem leisen Grollen tief im Bass unterbrochen. Was ist es?"
+    options:
+      - { en: A trill, tr: Bir tril, de: Ein Triller }
+      - { en: A glissando, tr: Bir glissando, de: Ein Glissando }
+      - { en: A fast scale, tr: Hızlı bir gam, de: Eine schnelle Tonleiter }
+      - { en: A broken chord, tr: Bir arpej, de: Ein gebrochener Akkord }
+    answer: 0
+    fact:
+      en: "The trill sits on G-flat, and it keeps opening doors into distant keys throughout the movement."
+      tr: "Tril Sol bemol notasında; bölüm boyunca müziğe uzak tonların kapısını açıp duruyor."
+      de: "Der Triller liegt auf Ges und öffnet im ganzen Satz immer wieder die Tür zu entfernten Tonarten."
+    links: [schubert-piano-sonata-21]
+    source: "app: content/en/pieces/schubert-piano-sonata-21.md (The big picture, Threads); content/research/schubert-piano-sonata-21.md"
+  - id: schubert-piano-sonata-21-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Schubert finished the Piano Sonata No. 21 in September 1828 and died that November. How old was he?"
+      tr: "Schubert 21. Piyano Sonatı’nı Eylül 1828’de bitirdi ve aynı yılın kasımında öldü. Kaç yaşındaydı?"
+      de: "Schubert vollendete die Klaviersonate Nr. 21 im September 1828 und starb im November. Wie alt war er?"
+    options:
+      - { en: "27", tr: "27", de: "27" }
+      - { en: "31", tr: "31", de: "31" }
+      - { en: "35", tr: "35", de: "35" }
+      - { en: "39", tr: "39", de: "39" }
+    answer: 1
+    fact:
+      en: "It is the third of three piano sonatas he wrote out in that single September."
+      tr: "Bu sonat, onun yalnızca o eylül ayında yazıya geçirdiği üç piyano sonatının üçüncüsü."
+      de: "Sie ist die dritte von drei Klaviersonaten, die er in diesem einen September niederschrieb."
+    links: [schubert-piano-sonata-21]
+    source: "app: content/en/pieces/schubert-piano-sonata-21.md (The big picture); content/research/schubert-piano-sonata-21.md"
+  - id: schubert-piano-sonata-21-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Schubert finished his Piano Sonata No. 21 only about eight weeks before he died."
+      tr: "Efsane mi, gerçek mi? Schubert 21. Piyano Sonatı’nı ölümünden yalnızca sekiz hafta kadar önce bitirdi."
+      de: "Mythos oder Wahrheit? Schubert vollendete seine Klaviersonate Nr. 21 nur etwa acht Wochen vor seinem Tod."
+    answer: fact
+    verdict:
+      en: "Fact. He finished it on 26 September 1828 and died on 19 November."
+      tr: "Gerçek. Sonatı 26 Eylül 1828’de bitirdi, 19 Kasım’da öldü."
+      de: "Wahrheit. Er vollendete sie am 26. September 1828 und starb am 19. November."
+    fact:
+      en: "Two days after finishing it, he played from his last three sonatas at an evening gathering in Vienna."
+      tr: "Bitirdikten iki gün sonra, Viyana’daki bir akşam toplantısında son üç sonatından çaldı."
+      de: "Zwei Tage nach der Vollendung spielte er bei einer Abendgesellschaft in Wien aus seinen letzten drei Sonaten."
+    links: [schubert-piano-sonata-21]
+    source: "app: content/en/pieces/schubert-piano-sonata-21.md (hook, The big picture); content/research/schubert-piano-sonata-21.md"
+  - id: schubert-piano-sonata-21-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "About ten years after Schubert’s death, Diabelli published his last three sonatas with a dedication to which composer?"
+      tr: "Schubert’in ölümünden yaklaşık on yıl sonra Diabelli son üç sonatını yayımladı ve hangi besteciye ithaf etti?"
+      de: "Etwa zehn Jahre nach Schuberts Tod veröffentlichte Diabelli die letzten drei Sonaten. Wem widmete er sie?"
+    options:
+      - { en: Felix Mendelssohn, tr: Felix Mendelssohn, de: Felix Mendelssohn Bartholdy }
+      - { en: Robert Schumann, tr: Robert Schumann, de: Robert Schumann }
+      - { en: Franz Liszt, tr: Franz Liszt, de: Franz Liszt }
+      - { en: Frédéric Chopin, tr: Frédéric Chopin, de: Frédéric Chopin }
+    answer: 1
+    fact:
+      en: "Schubert had chosen the pianist Johann Nepomuk Hummel, but Hummel had died by the time the sonatas appeared."
+      tr: "Schubert ithaf için piyanist Johann Nepomuk Hummel’i seçmişti, ama sonatlar yayımlandığında Hummel ölmüştü."
+      de: "Schubert hatte den Pianisten Johann Nepomuk Hummel vorgesehen, doch Hummel war gestorben, als die Sonaten erschienen."
+    links: [schubert-piano-sonata-21]
+    source: "app: content/en/pieces/schubert-piano-sonata-21.md (The big picture); content/research/schubert-piano-sonata-21.md"
+  - id: schubert-piano-sonata-21-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "The sonata is in B-flat major, but its slow movement is in a key very far from home. Which one?"
+      tr: "Sonat Si bemol majör, ama yavaş bölümü bu tondan çok uzak bir tonda. Hangisi?"
+      de: "Die Sonate steht in B-Dur, ihr langsamer Satz aber in einer weit entfernten Tonart. In welcher?"
+    options:
+      - { en: G minor, tr: Sol minör, de: g-Moll }
+      - { en: E-flat major, tr: Mi bemol majör, de: Es-Dur }
+      - { en: C-sharp minor, tr: Do diyez minör, de: cis-Moll }
+      - { en: F major, tr: Fa majör, de: F-Dur }
+    answer: 2
+    fact:
+      en: "The finale answers this wandering in its own way: its theme seems to start in the wrong key before finding its way to B-flat."
+      tr: "Final bu gezintiye kendince yanıt veriyor: teması yanlış tonda başlıyormuş gibi duyuluyor, sonra Si bemole yolunu buluyor."
+      de: "Das Finale antwortet auf seine Weise: Sein Thema scheint in der falschen Tonart zu beginnen und findet erst dann nach B-Dur."
+    links: [schubert-piano-sonata-21]
+    source: "app: content/en/pieces/schubert-piano-sonata-21.md (Movements, II, IV); content/research/schubert-piano-sonata-21.md"

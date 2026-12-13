@@ -1,0 +1,100 @@
+piece: mahler-symphony-5
+questions:
+  - id: mahler-symphony-5-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Mahler’s Fifth opens with a funeral fanfare played by a single instrument. Which one?"
+      tr: "Mahler’in 5. Senfonisi tek bir çalgının çaldığı bir cenaze fanfarıyla açılıyor. Hangisi?"
+      de: "Mahlers 5. Sinfonie beginnt mit einer Trauerfanfare, die ein einzelnes Instrument spielt. Welches?"
+    options:
+      - { en: Trumpet, tr: Trompet, de: Trompete }
+      - { en: Horn, tr: Korno, de: Horn }
+      - { en: Timpani, tr: Timpani, de: Pauken }
+      - { en: Flute, tr: Flüt, de: Flöte }
+    answer: 0
+    fact:
+      en: "Its rhythm, three short notes and a long one, is a deliberate echo of the motto of Beethoven’s Fifth."
+      tr: "Fanfarın ritmi, üç kısa ve bir uzun nota, Beethoven’ın 5. Senfonisi’nin motifine bilinçli bir göndermedir."
+      de: "Ihr Rhythmus aus drei kurzen Tönen und einem langen ist ein bewusstes Echo auf das Motto von Beethovens 5. Sinfonie."
+    links: [mahler-symphony-5]
+    source: "app: content/en/pieces/mahler-symphony-5.md (I. Trauermarsch, stops; Threads)"
+
+  - id: mahler-symphony-5-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The symphony’s Adagietto became world famous through a film. Which one?"
+      tr: "Senfoninin Adagietto bölümü bir film sayesinde dünyaca ünlendi. Hangisi?"
+      de: "Das Adagietto der Sinfonie wurde durch einen Film weltberühmt. Durch welchen?"
+    options:
+      - { en: Death in Venice, tr: Venedik’te Ölüm, de: Tod in Venedig }
+      - { en: Amadeus, tr: Amadeus, de: Amadeus }
+      - { en: "2001: A Space Odyssey", tr: "2001: Bir Uzay Destanı", de: "2001: Odyssee im Weltraum" }
+      - { en: Platoon, tr: Müfreze, de: Platoon }
+    answer: 0
+    fact:
+      en: "The Adagietto is scored for strings and harp alone; the rest of Mahler’s large orchestra stays silent."
+      tr: "Adagietto yalnızca yaylılar ve arp için yazılmıştır; Mahler’in büyük orkestrasının geri kalanı susar."
+      de: "Das Adagietto ist nur für Streicher und Harfe geschrieben; der Rest von Mahlers großem Orchester schweigt."
+    links: [mahler-symphony-5]
+    source: "app: content/en/pieces/mahler-symphony-5.md (The big picture; IV. Adagietto)"
+
+  - id: mahler-symphony-5-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Between the two summers in which he wrote the Fifth, Mahler met and married the woman the Adagietto is thought to be for. Who?"
+      tr: "Mahler, 5. Senfoni’yi yazdığı iki yaz arasında, Adagietto’nun kendisi için yazıldığı düşünülen kadınla tanışıp evlendi. Kim?"
+      de: "Zwischen den beiden Sommern, in denen er die Fünfte schrieb, lernte Mahler die Frau kennen, der das Adagietto gelten soll, und heiratete sie. Wer?"
+    options:
+      - { en: Alma Schindler, tr: Alma Schindler, de: Alma Schindler }
+      - { en: Clara Wieck, tr: Clara Wieck, de: Clara Wieck }
+      - { en: Cosima Liszt, tr: Cosima Liszt, de: Cosima Liszt }
+      - { en: Constanze Weber, tr: Constanze Weber, de: Constanze Weber }
+    answer: 0
+    fact:
+      en: "In the same months Mahler nearly died of a haemorrhage, so the symphony spans both a brush with death and a new love."
+      tr: "Aynı aylarda Mahler bir kanamadan neredeyse ölüyordu; senfoni hem ölümün kıyısından dönüşü hem de yeni bir aşkı kapsar."
+      de: "In denselben Monaten wäre Mahler beinahe an einer Blutung gestorben; die Sinfonie umspannt also Todesnähe und eine neue Liebe."
+    links: [mahler-symphony-5]
+    source: "app: content/en/pieces/mahler-symphony-5.md (The big picture)"
+
+  - id: mahler-symphony-5-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Mahler conducted the premiere of his Fifth on 18 October 1904. In which city?"
+      tr: "Mahler, 5. Senfoni’sinin ilk seslendirmesini 18 Ekim 1904’te kendisi yönetti. Hangi şehirde?"
+      de: "Mahler dirigierte die Uraufführung seiner Fünften am 18. Oktober 1904 selbst. In welcher Stadt?"
+    options:
+      - { en: Cologne, tr: Köln, de: Köln }
+      - { en: Vienna, tr: Viyana, de: Wien }
+      - { en: Munich, tr: Münih, de: München }
+      - { en: Prague, tr: Prag, de: Prag }
+    answer: 0
+    fact:
+      en: "The Scherzo, with its leading solo horn, is the longest of the five movements and the hinge of the whole symphony."
+      tr: "Solo kornonun başrolde olduğu Scherzo, beş bölümün en uzunu ve bütün senfoninin menteşesidir."
+      de: "Das Scherzo mit seinem führenden Solohorn ist der längste der fünf Sätze und der Angelpunkt der ganzen Sinfonie."
+    links: [mahler-symphony-5]
+    source: "app: content/en/pieces/mahler-symphony-5.md (The big picture; III. Scherzo)"
+
+  - id: mahler-symphony-5-q5
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Mahler’s Fifth begins and ends in the same key."
+      tr: "Efsane mi, gerçek mi? Mahler’in 5. Senfonisi aynı tonda başlar ve biter."
+      de: "Mythos oder Wahrheit? Mahlers 5. Sinfonie beginnt und endet in derselben Tonart."
+    answer: myth
+    verdict:
+      en: "Myth. It begins in C-sharp minor and ends in D major."
+      tr: "Efsane. Do diyez minörde başlar, Re majörde biter."
+      de: "Mythos. Sie beginnt in cis-Moll und endet in D-Dur."
+    fact:
+      en: "The brass hymn that collapses in the second movement returns in the finale, and this time it holds."
+      tr: "İkinci bölümde çöken bakır koral finalde geri döner ve bu kez ayakta kalır."
+      de: "Der Bläserchoral, der im zweiten Satz zusammenbricht, kehrt im Finale wieder, und diesmal hält er stand."
+    links: [mahler-symphony-5]
+    source: "app: content/en/pieces/mahler-symphony-5.md (The big picture; II and V stops; Threads)"

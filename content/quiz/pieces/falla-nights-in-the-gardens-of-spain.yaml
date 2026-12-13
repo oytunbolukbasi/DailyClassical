@@ -1,0 +1,102 @@
+piece: falla-nights-in-the-gardens-of-spain
+questions:
+  - id: falla-nights-in-the-gardens-of-spain-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Falla would not call *Nights in the Gardens of Spain* a concerto. What did he call it instead?"
+      tr: "Falla *İspanya Bahçelerinde Geceler*’e konçerto demedi. Ona ne ad verdi?"
+      de: "Falla wollte *Nächte in spanischen Gärten* nicht Konzert nennen. Wie nannte er das Werk stattdessen?"
+    options:
+      - { en: Spanish rhapsodies, tr: İspanyol rapsodileri, de: Spanische Rhapsodien }
+      - { en: Symphonic impressions, tr: Senfonik izlenimler, de: Sinfonische Impressionen }
+      - { en: Andalusian poems, tr: Endülüs şiirleri, de: Andalusische Gedichte }
+      - { en: A garden suite, tr: Bir bahçe süiti, de: Eine Gartensuite }
+    answer: 1
+    fact:
+      en: "The piano part is brilliant but rarely dominates: it is woven into the orchestra rather than set against it."
+      tr: "Piyano partisi parlaktır ama nadiren öne geçer: orkestranın karşısına konmaz, dokusuna örülür."
+      de: "Der Klavierpart ist brillant, beherrscht das Geschehen aber selten: Er ist in das Orchester eingewoben, statt ihm gegenüberzustehen."
+    links: [falla-nights-in-the-gardens-of-spain]
+    source: "app: content/en/pieces/falla-nights-in-the-gardens-of-spain.md (The big picture; I. Things to notice); content/research/falla-nights-in-the-gardens-of-spain.md §4"
+
+  - id: falla-nights-in-the-gardens-of-spain-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In *Nights in the Gardens of Spain* the piano often imitates the strummed and plucked sounds of an instrument that never appears. Which?"
+      tr: "*İspanya Bahçelerinde Geceler*’de piyano sık sık, eserde hiç yer almayan bir çalgının tıngırdatılan, parmakla çekilen seslerini taklit eder. Hangisi?"
+      de: "In *Nächte in spanischen Gärten* ahmt das Klavier oft den geschlagenen und gezupften Klang eines Instruments nach, das nie mitspielt. Welches?"
+    options:
+      - { en: Mandolin, tr: Mandolin, de: Mandoline }
+      - { en: Harp, tr: Arp, de: Harfe }
+      - { en: Lute, tr: Lavta, de: Laute }
+      - { en: Guitar, tr: Gitar, de: Gitarre }
+    answer: 3
+    fact:
+      en: "The work’s colours owe much to Debussy and Ravel, Falla’s friends in Paris."
+      tr: "Eserin renkleri, Falla’nın Paris’teki dostları Debussy ile Ravel’e çok şey borçludur."
+      de: "Die Klangfarben des Werks verdanken viel Debussy und Ravel, Fallas Freunden in Paris."
+    links: [falla-nights-in-the-gardens-of-spain]
+    source: "app: content/en/pieces/falla-nights-in-the-gardens-of-spain.md (The big picture; Threads); content/research/falla-nights-in-the-gardens-of-spain.md §4"
+
+  - id: falla-nights-in-the-gardens-of-spain-q3
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Falla began the music in Paris in 1909 as nocturnes for solo piano. Which pianist suggested a work for piano and orchestra?"
+      tr: "Falla müziğe 1909’da Paris’te solo piyano için noktürnler olarak başladı. Piyano ve orkestra için bir eser yazmasını hangi piyanist önerdi?"
+      de: "Falla begann die Musik 1909 in Paris als Nocturnes für Klavier solo. Welcher Pianist regte ein Werk für Klavier und Orchester an?"
+    options:
+      - { en: Ricardo Viñes, tr: Ricardo Viñes, de: Ricardo Viñes }
+      - { en: Alfred Cortot, tr: Alfred Cortot, de: Alfred Cortot }
+      - { en: José Cubiles, tr: José Cubiles, de: José Cubiles }
+      - { en: Enrique Granados, tr: Enrique Granados, de: Enrique Granados }
+    answer: 0
+    fact:
+      en: "When the First World War broke out Falla returned to Spain; he finished the work there in 1915 and dedicated it to Viñes."
+      tr: "Birinci Dünya Savaşı çıkınca İspanya’ya dönen Falla eseri 1915’te orada bitirdi ve Viñes’e ithaf etti."
+      de: "Bei Ausbruch des Ersten Weltkriegs kehrte Falla nach Spanien zurück, vollendete das Werk dort 1915 und widmete es Viñes."
+    links: [falla-nights-in-the-gardens-of-spain]
+    source: "app: content/en/pieces/falla-nights-in-the-gardens-of-spain.md (The big picture); content/research/falla-nights-in-the-gardens-of-spain.md §4"
+
+  - id: falla-nights-in-the-gardens-of-spain-q4
+    format: painting
+    difficulty: friendly
+    image: falla-nights-in-the-gardens-of-spain
+    prompt:
+      en: "This cypress walk in a garden in Granada, painted in 1909, goes with a piece in DailyClassical. Which one?"
+      tr: "Granada’daki bir bahçenin 1909’da resmedilen bu servili yolu, DailyClassical’da bir esere eşlik ediyor. Hangisine?"
+      de: "Dieser Zypressenweg in einem Garten in Granada, gemalt 1909, gehört in DailyClassical zu einem Werk. Zu welchem?"
+    options:
+      - { en: "Rodrigo – Concierto de Aranjuez", tr: "Rodrigo – Concierto de Aranjuez", de: "Rodrigo – Concierto de Aranjuez", piece: rodrigo-concierto-de-aranjuez }
+      - { en: "Lalo – Symphonie espagnole", tr: "Lalo – İspanyol Senfonisi", de: "Lalo – Symphonie espagnole", piece: lalo-symphonie-espagnole }
+      - { en: "Falla – Nights in the Gardens of Spain", tr: "Falla – İspanya Bahçelerinde Geceler", de: "Falla – Nächte in spanischen Gärten", piece: falla-nights-in-the-gardens-of-spain }
+      - { en: "Rimsky-Korsakov – Capriccio espagnol", tr: "Rimski-Korsakov – İspanyol Kapriçyosu", de: "Rimski-Korsakow – Capriccio espagnol", piece: rimsky-korsakov-capriccio-espagnol }
+    answer: 2
+    fact:
+      en: "Santiago Rusiñol painted the Generalife, the summer garden of the Moorish kings beside the Alhambra, where the first movement is set."
+      tr: "Santiago Rusiñol, Elhamra’nın yanındaki Mağribi hükümdarların yazlık bahçesi Generalife’yi resmetti; eserin ilk bölümü de orada geçer."
+      de: "Santiago Rusiñol malte den Generalife, den Sommergarten der maurischen Könige neben der Alhambra; dort spielt der erste Satz."
+    links: [falla-nights-in-the-gardens-of-spain]
+    source: "app: content/en/pieces/falla-nights-in-the-gardens-of-spain.md (painting, pairing_note; I. Summary); content/research/falla-nights-in-the-gardens-of-spain.md §3, §4"
+
+  - id: falla-nights-in-the-gardens-of-spain-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Where was *Nights in the Gardens of Spain* first performed, in April 1916?"
+      tr: "*İspanya Bahçelerinde Geceler* ilk kez Nisan 1916’da nerede seslendirildi?"
+      de: "Wo wurden die *Nächte in spanischen Gärten* im April 1916 uraufgeführt?"
+    options:
+      - { en: "Gran Teatre del Liceu, Barcelona", tr: "Gran Teatre del Liceu, Barselona", de: "Gran Teatre del Liceu, Barcelona" }
+      - { en: "Opéra-Comique, Paris", tr: "Opéra-Comique, Paris", de: "Opéra-Comique, Paris" }
+      - { en: "Teatro Real, Madrid", tr: "Teatro Real, Madrid", de: "Teatro Real, Madrid" }
+      - { en: "Wigmore Hall, London", tr: "Wigmore Hall, Londra", de: "Wigmore Hall, London" }
+    answer: 2
+    fact:
+      en: "José Cubiles played the piano, and Enrique Fernández Arbós conducted the Orquesta Sinfónica de Madrid."
+      tr: "Piyanoda José Cubiles vardı; Madrid Senfoni Orkestrası’nı Enrique Fernández Arbós yönetti."
+      de: "Am Klavier saß José Cubiles; Enrique Fernández Arbós dirigierte die Orquesta Sinfónica de Madrid."
+    links: [falla-nights-in-the-gardens-of-spain]
+    source: "app: content/en/pieces/falla-nights-in-the-gardens-of-spain.md (The big picture); content/research/falla-nights-in-the-gardens-of-spain.md §4"

@@ -1,0 +1,96 @@
+piece: sibelius-violin-concerto
+questions:
+  - id: sibelius-violin-concerto-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "As a young man, Sibelius wanted “at any price” to become what?"
+      tr: "Sibelius gençliğinde “ne pahasına olursa olsun” ne olmak istiyordu?"
+      de: "Was wollte Sibelius als junger Mann „um jeden Preis“ werden?"
+    options:
+      - { en: A celebrated pianist, tr: Ünlü bir piyanist, de: Ein gefeierter Pianist }
+      - { en: A celebrated violinist, tr: Ünlü bir kemancı, de: Ein gefeierter Geiger }
+      - { en: An opera singer, tr: Bir opera şarkıcısı, de: Ein Opernsänger }
+      - { en: A famous conductor, tr: Ünlü bir şef, de: Ein berühmter Dirigent }
+    answer: 1
+    fact:
+      en: "He realised he had started too late; his Violin Concerto is the only concerto he ever wrote."
+      tr: "Çok geç başladığını anladı; Keman Konçertosu, yazdığı tek konçerto."
+      de: "Er erkannte, dass er zu spät angefangen hatte; sein Violinkonzert ist das einzige Konzert, das er je schrieb."
+    links: [sibelius-violin-concerto]
+    source: "app: content/en/pieces/sibelius-violin-concerto.md (The big picture); content/research/sibelius-violin-concerto.md"
+  - id: sibelius-violin-concerto-q2
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? The first version of Sibelius’s Violin Concerto, heard in Helsinki in 1904, was a great success."
+      tr: "Efsane mi, gerçek mi? Sibelius’un Keman Konçertosu’nun 1904’te Helsinki’de çalınan ilk versiyonu büyük başarı kazandı."
+      de: "Mythos oder Wahrheit? Die erste Fassung von Sibelius’ Violinkonzert, 1904 in Helsinki gespielt, war ein großer Erfolg."
+    answer: myth
+    verdict:
+      en: "Myth. It was a failure: finished too late and very hard to play."
+      tr: "Efsane. Başarısız oldu: çok geç bitmişti ve çalması çok zordu."
+      de: "Mythos. Sie fiel durch: zu spät fertig und sehr schwer zu spielen."
+    fact:
+      en: "Sibelius withdrew it, cut it and revised it; the revised version is the one played today."
+      tr: "Sibelius eseri geri çekti, kısalttı ve yeniden düzenledi; bugün çalınan bu yeni versiyon."
+      de: "Sibelius zog es zurück, kürzte und überarbeitete es; gespielt wird heute die Neufassung."
+    links: [sibelius-violin-concerto]
+    source: "app: content/en/pieces/sibelius-violin-concerto.md (The big picture); content/research/sibelius-violin-concerto.md"
+  - id: sibelius-violin-concerto-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The critic Donald Tovey called the finale’s stamping dance “a polonaise for …” whom?"
+      tr: "Eleştirmen Donald Tovey, finaldeki yere basa basa ilerleyen dansa “… için bir polonez” dedi. Kimin için?"
+      de: "Der Kritiker Donald Tovey nannte den stampfenden Tanz des Finales „eine Polonaise für …“ wen?"
+    options:
+      - { en: Polar bears, tr: Kutup ayıları, de: Eisbären }
+      - { en: Reindeer, tr: Ren geyikleri, de: Rentiere }
+      - { en: Lumberjacks, tr: Oduncular, de: Holzfäller }
+      - { en: Wolves, tr: Kurtlar, de: Wölfe }
+    answer: 0
+    fact:
+      en: "Timpani and low strings set up the rhythm, and the violin enters with a bold tune on its lowest string."
+      tr: "Timpaniler ve pes yaylılar ritmi kuruyor; keman cesur bir ezgiyle en kalın telinden giriyor."
+      de: "Pauken und tiefe Streicher legen den Rhythmus, und die Violine setzt mit einer kühnen Melodie auf ihrer tiefsten Saite ein."
+    links: [sibelius-violin-concerto]
+    source: "app: content/en/pieces/sibelius-violin-concerto.md (The big picture, III); content/research/sibelius-violin-concerto.md"
+  - id: sibelius-violin-concerto-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The revised Violin Concerto was first heard in Berlin in 1905. Which composer conducted?"
+      tr: "Keman Konçertosu’nun yeni versiyonu ilk kez 1905’te Berlin’de çalındı. Hangi besteci yönetti?"
+      de: "Die Neufassung des Violinkonzerts erklang erstmals 1905 in Berlin. Welcher Komponist dirigierte?"
+    options:
+      - { en: Gustav Mahler, tr: Gustav Mahler, de: Gustav Mahler }
+      - { en: Richard Strauss, tr: Richard Strauss, de: Richard Strauss }
+      - { en: Max Bruch, tr: Max Bruch, de: Max Bruch }
+      - { en: Edward Elgar, tr: Edward Elgar, de: Edward Elgar }
+    answer: 1
+    fact:
+      en: "The soloist on 19 October 1905 was Karel Halíř."
+      tr: "19 Ekim 1905’teki solist Karel Halíř’dı."
+      de: "Solist am 19. Oktober 1905 war Karel Halíř."
+    links: [sibelius-violin-concerto]
+    source: "app: content/en/pieces/sibelius-violin-concerto.md (The big picture); content/research/sibelius-violin-concerto.md"
+  - id: sibelius-violin-concerto-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In the first movement, a long cadenza for the violin alone takes the place of one section. Which?"
+      tr: "Birinci bölümde kemanın tek başına çaldığı uzun bir kadans, bir kesitin yerini alıyor. Hangisinin?"
+      de: "Im ersten Satz tritt eine lange Kadenz der Violine allein an die Stelle eines Formteils. Welches?"
+    options:
+      - { en: The introduction, tr: Girişin, de: Der Einleitung }
+      - { en: The exposition, tr: Serimin, de: Der Exposition }
+      - { en: The development, tr: Gelişme bölümünün, de: Der Durchführung }
+      - { en: The coda, tr: Codanın, de: Der Coda }
+    answer: 2
+    fact:
+      en: "The orchestra is a full partner, almost as in a symphony, with long passages of its own."
+      tr: "Orkestra, neredeyse bir senfonideki gibi tam bir ortak; kendine ait uzun pasajları var."
+      de: "Das Orchester ist ein vollwertiger Partner, fast wie in einer Sinfonie, mit langen eigenen Passagen."
+    links: [sibelius-violin-concerto]
+    source: "app: content/en/pieces/sibelius-violin-concerto.md (The big picture, Threads); content/research/sibelius-violin-concerto.md"

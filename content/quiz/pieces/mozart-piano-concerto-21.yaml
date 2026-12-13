@@ -1,0 +1,100 @@
+piece: mozart-piano-concerto-21
+questions:
+  - id: mozart-piano-concerto-21-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The slow movement of Mozart’s Piano Concerto No. 21 became famous through a 1967 Swedish film, which still gives it a nickname. Which film?"
+      tr: "Mozart’ın 21. Piyano Konçertosu’nun yavaş bölümü 1967 tarihli bir İsveç filmiyle ünlendi; konçerto hâlâ bu filmin adıyla anılıyor. Hangi film?"
+      de: "Der langsame Satz von Mozarts Klavierkonzert Nr. 21 wurde durch einen schwedischen Film von 1967 berühmt, nach dem es bis heute heißt. Welcher Film?"
+    options:
+      - { en: Elvira Madigan, tr: Elvira Madigan, de: Elvira Madigan }
+      - { en: Amadeus, tr: Amadeus, de: Amadeus }
+      - { en: Wild Strawberries, tr: Yaban Çilekleri, de: Wilde Erdbeeren }
+      - { en: Death in Venice, tr: Venedik’te Ölüm, de: Tod in Venedig }
+    answer: 0
+    fact:
+      en: "The film used this very recording by Géza Anda; Mozart himself called the movement simply “Andante”."
+      tr: "Film, Géza Anda’nın bu kaydını kullandı; Mozart ise bölüme yalnızca “Andante” demişti."
+      de: "Der Film verwendete genau diese Aufnahme mit Géza Anda; Mozart selbst nannte den Satz schlicht „Andante“."
+    links: [mozart-piano-concerto-21]
+    source: "app: content/en/pieces/mozart-piano-concerto-21.md (The big picture; II, One word, many names)"
+
+  - id: mozart-piano-concerto-21-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The concerto is festive, with trumpets and drums. How does its first movement begin?"
+      tr: "Konçerto trompetli, davullu, şenlikli bir eser. Birinci bölümü nasıl başlar?"
+      de: "Das Konzert ist festlich, mit Trompeten und Pauken. Wie beginnt sein erster Satz?"
+    options:
+      - { en: A quiet march on tiptoe, tr: Parmak uçlarında sessiz bir marşla, de: Mit einem leisen Marsch auf Zehenspitzen }
+      - { en: A loud fanfare with drums, tr: Davullu gür bir fanfarla, de: Mit einer lauten Fanfare samt Pauken }
+      - { en: A slow solo for the piano, tr: Piyanonun yavaş bir solosuyla, de: Mit einem langsamen Klaviersolo }
+      - { en: A long cadenza, tr: Uzun bir kadansla, de: Mit einer langen Kadenz }
+    answer: 0
+    fact:
+      en: "After all the trumpets and drums, the movement closes as quietly as it began."
+      tr: "Bütün trompetlerden ve davullardan sonra bölüm, başladığı kadar sessiz kapanır."
+      de: "Nach all den Trompeten und Pauken endet der Satz so leise, wie er begann."
+    links: [mozart-piano-concerto-21]
+    source: "app: content/en/pieces/mozart-piano-concerto-21.md (The big picture; I)"
+
+  - id: mozart-piano-concerto-21-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Mozart’s own cadenzas for Piano Concerto No. 21 survive."
+      tr: "Efsane mi, gerçek mi? Mozart’ın 21. Piyano Konçertosu için yazdığı kadanslar günümüze ulaştı."
+      de: "Mythos oder Wahrheit? Mozarts eigene Kadenzen zum Klavierkonzert Nr. 21 sind erhalten."
+    answer: myth
+    verdict:
+      en: "Myth. They are lost, so every pianist has to supply them; Géza Anda plays his own."
+      tr: "Efsane. Kayıplar; bu yüzden her piyanist kadansları kendisi sağlamak zorunda. Géza Anda kendi kadanslarını çalıyor."
+      de: "Mythos. Sie sind verloren, jeder Pianist muss sie selbst beisteuern; Géza Anda spielt eigene."
+    fact:
+      en: "Anda also directs the orchestra from the keyboard, as Mozart did; there is no separate conductor."
+      tr: "Anda orkestrayı da Mozart gibi klavyenin başından yönetiyor; ayrı bir şef yok."
+      de: "Anda leitet das Orchester zudem vom Klavier aus, wie Mozart; einen eigenen Dirigenten gibt es nicht."
+    links: [mozart-piano-concerto-21]
+    source: "app: content/en/pieces/mozart-piano-concerto-21.md (The big picture; I, In this recording)"
+
+  - id: mozart-piano-concerto-21-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In the famous Andante, what do the violins use to give their melody a soft, veiled sound?"
+      tr: "Ünlü Andante’de kemanlar melodilerine yumuşak, örtülü bir ses vermek için ne kullanır?"
+      de: "Womit geben die Violinen im berühmten Andante ihrer Melodie einen weichen, verschleierten Klang?"
+    options:
+      - { en: Mutes, tr: Sordin, de: Dämpfer }
+      - { en: Plucked strings, tr: Parmakla çekilen teller, de: Gezupfte Saiten }
+      - { en: The wood of the bow, tr: Yayın tahtası, de: Das Holz des Bogens }
+      - { en: Very fast tremolo, tr: Çok hızlı tremolo, de: Sehr schnelles Tremolo }
+    answer: 0
+    fact:
+      en: "Under the melody the middle strings pulse in groups of three, like a heartbeat, while cellos and basses pluck."
+      tr: "Melodinin altında orta yaylılar üçlü gruplar hâlinde bir kalp atışı gibi nabız tutar, viyolonseller ve kontrbaslar telleri parmakla çeker."
+      de: "Unter der Melodie pulsieren die mittleren Streicher in Dreiergruppen wie ein Herzschlag, Celli und Bässe zupfen."
+    links: [mozart-piano-concerto-21]
+    source: "app: content/en/pieces/mozart-piano-concerto-21.md (II. Andante)"
+
+  - id: mozart-piano-concerto-21-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Mozart finished the concerto on 9 March 1785 and played it the very next day at his own concert. Where?"
+      tr: "Mozart konçertoyu 9 Mart 1785’te bitirdi ve hemen ertesi gün kendi konserinde çaldı. Nerede?"
+      de: "Mozart vollendete das Konzert am 9. März 1785 und spielte es gleich am nächsten Tag in einem eigenen Konzert. Wo?"
+    options:
+      - { en: The Burgtheater in Vienna, tr: Viyana’daki Burgtheater, de: Im Wiener Burgtheater }
+      - { en: The Estates Theatre in Prague, tr: Prag’daki Stavovské Divadlo, de: Im Prager Ständetheater }
+      - { en: Salzburg Cathedral, tr: Salzburg Katedrali, de: Im Salzburger Dom }
+      - { en: The Gewandhaus in Leipzig, tr: Leipzig’deki Gewandhaus, de: Im Leipziger Gewandhaus }
+    answer: 0
+    fact:
+      en: "He had finished the dark D minor concerto, K. 466, only about four weeks earlier, for the same season of concerts."
+      tr: "Karanlık Re minör konçertoyu (K. 466) yalnızca dört hafta kadar önce, aynı konser sezonu için bitirmişti."
+      de: "Das dunkle d-Moll-Konzert KV 466 hatte er nur etwa vier Wochen zuvor vollendet, für dieselbe Konzertsaison."
+    links: [mozart-piano-concerto-21, mozart-piano-concerto-20]
+    source: "app: content/en/pieces/mozart-piano-concerto-21.md (The big picture)"

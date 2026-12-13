@@ -1,0 +1,96 @@
+piece: shostakovich-symphony-10
+questions:
+  - id: shostakovich-symphony-10-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Shostakovich’s Tenth was his first symphony after the death of which Soviet leader, in March 1953?"
+      tr: "Şostakoviç’in 10. Senfonisi, Mart 1953’te hangi Sovyet liderinin ölümünden sonra yazdığı ilk senfoniydi?"
+      de: "Schostakowitschs Zehnte war seine erste Sinfonie nach dem Tod welches sowjetischen Führers im März 1953?"
+    options:
+      - { en: "Vladimir Lenin", tr: "Vladimir Lenin", de: "Wladimir Lenin" }
+      - { en: "Joseph Stalin", tr: "Josef Stalin", de: "Josef Stalin" }
+      - { en: "Leon Trotsky", tr: "Lev Troçki", de: "Leo Trotzki" }
+      - { en: "Nikita Khrushchev", tr: "Nikita Kruşçev", de: "Nikita Chruschtschow" }
+    answer: 1
+    fact:
+      en: "He had written no symphony since his Ninth in 1945; in 1948 his music had been officially condemned."
+      tr: "1945’teki 9. Senfoni’den beri hiç senfoni yazmamıştı; 1948’de müziği resmen kınanmıştı."
+      de: "Seit seiner Neunten von 1945 hatte er keine Sinfonie mehr geschrieben; 1948 war seine Musik offiziell verurteilt worden."
+    links: [shostakovich-symphony-10]
+    source: "app: content/en/pieces/shostakovich-symphony-10.md (The big picture); content/research/shostakovich-symphony-10.md"
+  - id: shostakovich-symphony-10-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the third movement, a horn call spells out a name in notes. Whose?"
+      tr: "Üçüncü bölümde bir korno çağrısı notalarla bir isim yazıyor. Kimin adı?"
+      de: "Im dritten Satz buchstabiert ein Hornruf einen Namen in Tönen. Wessen Namen?"
+    options:
+      - { en: "His wife Nina", tr: "Karısı Nina’nın", de: "Den seiner Frau Nina" }
+      - { en: "His mother Sofia", tr: "Annesi Sofya’nın", de: "Den seiner Mutter Sofia" }
+      - { en: "The pianist Elmira Nazirova", tr: "Piyanist Elmira Nazirova’nın", de: "Den der Pianistin Elmira Nasirowa" }
+      - { en: "The singer Galina Vishnevskaya", tr: "Şarkıcı Galina Vişnevskaya’nın", de: "Den der Sängerin Galina Wischnewskaja" }
+    answer: 2
+    fact:
+      en: "Nazirova was a young pianist and former pupil he was writing to at the time; in his letters he described the horn call himself."
+      tr: "Nazirova, o sırada mektuplaştığı genç bir piyanist ve eski öğrencisiydi; korno çağrısını mektuplarında kendisi anlattı."
+      de: "Nasirowa war eine junge Pianistin und frühere Schülerin, mit der er damals Briefe wechselte; darin beschrieb er den Hornruf selbst."
+    links: [shostakovich-symphony-10]
+    source: "app: content/en/pieces/shostakovich-symphony-10.md (The big picture, Threads); content/research/shostakovich-symphony-10.md"
+  - id: shostakovich-symphony-10-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "At the very end of the Tenth, the timpani pound out four notes. What are they?"
+      tr: "10. Senfoni’nin en sonunda timpaniler dört nota vuruyor. Bunlar ne?"
+      de: "Ganz am Ende der Zehnten hämmern die Pauken vier Töne. Was sind sie?"
+    options:
+      - { en: "The Soviet anthem’s opening", tr: "Sovyet marşının açılışı", de: "Der Beginn der Sowjethymne" }
+      - { en: "The composer’s initials, DSCH", tr: "Bestecinin baş harfleri DSCH", de: "Die Initialen DSCH des Komponisten" }
+      - { en: "A funeral bell pattern", tr: "Bir cenaze çanı kalıbı", de: "Ein Totenglockenmuster" }
+      - { en: "The horn call for Elmira", tr: "Elmira’nın korno çağrısı", de: "Der Hornruf für Elmira" }
+    answer: 1
+    fact:
+      en: "Shostakovich used the DSCH signature again in later works, most famously in his String Quartet No. 8 of 1960."
+      tr: "Şostakoviç DSCH imzasını sonraki eserlerinde de kullandı; en ünlüsü 1960 tarihli 8. Yaylı Dörtlü."
+      de: "Schostakowitsch verwendete die Signatur DSCH auch in späteren Werken, am berühmtesten im Streichquartett Nr. 8 von 1960."
+    links: [shostakovich-symphony-10, shostakovich-string-quartet-8]
+    source: "app: content/en/pieces/shostakovich-symphony-10.md (IV. Summary, Threads)"
+  - id: shostakovich-symphony-10-q4
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Documents from 1953 confirm that the violent second movement of the Tenth is a portrait of Stalin."
+      tr: "Efsane mi, gerçek mi? 1953 tarihli belgeler, 10. Senfoni’nin şiddet dolu ikinci bölümünün bir Stalin portresi olduğunu doğruluyor."
+      de: "Mythos oder Wahrheit? Dokumente aus dem Jahr 1953 bestätigen, dass der gewaltsame zweite Satz der Zehnten ein Stalin-Porträt ist."
+    answer: myth
+    verdict:
+      en: "Myth. The claim comes from “Testimony”, a disputed memoir published in 1979; nothing from 1953 confirms it."
+      tr: "Efsane. Bu iddia 1979’da yayımlanan ve gerçekliği tartışmalı “Tanıklık” anı kitabından geliyor; 1953’ten hiçbir şey bunu doğrulamıyor."
+      de: "Mythos. Die Behauptung stammt aus der umstrittenen, 1979 erschienenen „Zeugenaussage“; nichts aus dem Jahr 1953 bestätigt sie."
+    fact:
+      en: "The second movement lasts only about four minutes, of relentless speed and violence."
+      tr: "İkinci bölüm yalnızca dört dakika kadar sürüyor: durmak bilmeyen bir hız ve şiddet."
+      de: "Der zweite Satz dauert nur etwa vier Minuten, voller rastlosem Tempo und Gewalt."
+    links: [shostakovich-symphony-10]
+    source: "app: content/en/pieces/shostakovich-symphony-10.md (The big picture, II); content/research/shostakovich-symphony-10.md"
+  - id: shostakovich-symphony-10-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In which city was Shostakovich’s Tenth Symphony first performed, in December 1953?"
+      tr: "Şostakoviç’in 10. Senfonisi Aralık 1953’te ilk kez hangi kentte seslendirildi?"
+      de: "In welcher Stadt wurde Schostakowitschs Zehnte im Dezember 1953 uraufgeführt?"
+    options:
+      - { en: "Moscow", tr: "Moskova", de: "Moskau" }
+      - { en: "Leningrad", tr: "Leningrad", de: "Leningrad" }
+      - { en: "Kyiv", tr: "Kiev", de: "Kiew" }
+      - { en: "Kuybyshev", tr: "Kuybişev", de: "Kuibyschew" }
+    answer: 1
+    fact:
+      en: "The Leningrad Philharmonic played it under Evgeny Mravinsky; a long debate in the Composers’ Union followed about whether it was too gloomy."
+      tr: "Eseri Yevgeni Mravinski yönetimindeki Leningrad Filarmoni çaldı; ardından Besteciler Birliği’nde eserin fazla karamsar olup olmadığı uzun uzun tartışıldı."
+      de: "Es spielten die Leningrader Philharmoniker unter Jewgeni Mrawinski; danach stritt der Komponistenverband lange, ob das Werk zu düster sei."
+    links: [shostakovich-symphony-10]
+    source: "app: content/en/pieces/shostakovich-symphony-10.md (The big picture, Threads); content/research/shostakovich-symphony-10.md"

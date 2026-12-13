@@ -1,0 +1,387 @@
+# Generated from content/drafts/seruven/chopin.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: chopin
+moments:
+- id: chopin-a
+  letter: A
+  free: true
+  year: 1830
+  title:
+    en: Leaving Warsaw
+    tr: Varşova’dan ayrılış
+    de: Abschied von Warschau
+  place:
+    en: Warsaw · 2 November 1830
+    tr: Varşova · 2 Kasım 1830
+    de: Warschau · 2. November 1830
+  hook_image: chopin-A
+  cards:
+  - kind: hook
+    text:
+      en: Chopin, twenty, boards the mail coach heading west. He will never see Poland again.
+      tr: Yirmi yaşındaki Chopin batıya giden posta arabasına biniyor. Polonya’yı bir daha hiç görmeyecek.
+      de: Chopin, zwanzig, steigt in die Postkutsche nach Westen. Polen wird er nie wiedersehen.
+    status: D
+  - kind: text
+    text:
+      en: Three weeks earlier he had given a farewell concert at Warsaw’s National Theatre, playing his E minor Piano Concerto. Now he was setting out to make his name abroad. His friend Tytus Woyciechowski was to join him on the road to Vienna.
+      tr: Üç hafta önce Varşova Ulusal Tiyatrosu’nda bir veda konseri vermiş, Mi minör Piyano Konçertosu’nu çalmıştı. Şimdi adını yurtdışında duyurmak için yola çıkıyordu. Arkadaşı Tytus Woyciechowski, Viyana yolunda ona katılacaktı.
+      de: Drei Wochen zuvor hatte er im Warschauer Nationaltheater ein Abschiedskonzert gegeben und sein e-Moll-Klavierkonzert gespielt. Nun brach er auf, um sich im Ausland einen Namen zu machen. Sein Freund Tytus Woyciechowski sollte unterwegs nach Wien zu ihm stoßen.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Fryderyk_Chopin.jpg
+      credit: Mieroszewski’s 1829 portrait
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: According to his biographer Maurycy Karasowski, who knew the family, friends rode with him to Wola, just outside the city. Students sang a cantata by his teacher Józef Elsner, and he was given a silver goblet filled with Polish earth.
+      tr: Aileyi tanıyan biyografi yazarı Maurycy Karasowski’ye göre arkadaşları onunla birlikte şehrin hemen dışındaki Wola’ya kadar geldi. Öğrenciler hocası Józef Elsner’in bestelediği bir kantatı söyledi, Chopin’e de Polonya toprağıyla dolu gümüş bir kadeh verildi.
+      de: Nach seinem Biographen Maurycy Karasowski, der die Familie kannte, begleiteten ihn Freunde bis nach Wola vor den Toren der Stadt. Studenten sangen eine Kantate seines Lehrers Józef Elsner, und man überreichte ihm einen silbernen Pokal voll polnischer Erde.
+    status: P
+  - kind: text
+    text:
+      en: Soon after they reached Vienna, on 29 November, Warsaw rose against Russian rule. Tytus hurried home to fight. Chopin stayed, lonely and unsure what to do, and spent about eight months in Vienna before moving on towards Paris.
+      tr: Viyana’ya varmalarından kısa süre sonra, 29 Kasım’da, Varşova Rus yönetimine karşı ayaklandı. Tytus savaşmak için hemen geri döndü. Chopin kaldı; yalnızdı, ne yapacağını bilemiyordu. Viyana’da sekiz ay kadar geçirdikten sonra Paris’e doğru yola koyuldu.
+      de: Kurz nachdem sie Wien erreicht hatten, am 29. November, erhob sich Warschau gegen die russische Herrschaft. Tytus eilte zurück, um zu kämpfen. Chopin blieb, einsam und unschlüssig, und verbrachte rund acht Monate in Wien, bevor er weiter Richtung Paris reiste.
+    status: D
+  - kind: text
+    text:
+      en: He carried a small album his friends had given him at the farewell. In September 1831, in Stuttgart, he wrote in it the news that Warsaw had fallen. The Russian assault had come through Wola, where his friends had said goodbye.
+      tr: Yanında, arkadaşlarının vedada armağan ettiği küçük bir albüm taşıyordu. Eylül 1831’de Stuttgart’ta, Varşova’nın düştüğü haberini bu albüme yazdı. Rus saldırısı, arkadaşlarının ona veda ettiği Wola’dan gelmişti.
+      de: Er trug ein kleines Album bei sich, das ihm die Freunde zum Abschied geschenkt hatten. Im September 1831 schrieb er in Stuttgart hinein, dass Warschau gefallen war. Der russische Sturm hatte über Wola geführt, wo die Freunde ihm Lebewohl gesagt hatten.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Russian_assault_on_Wola_redoubt_1831.JPG
+      credit: Russian assault on the Wola redoubt, 1831, anonymous plate (from W. Tokarz, Wojna polsko-rosyjska 1830 i 1831)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: quote
+    text:
+      en: "“O God, You are there! You are there, and You do not take vengeance!”"
+      tr: "“Tanrım, varsın sen! Varsın, ama öç almıyorsun!”"
+      de: "„O Gott, du bist da! Du bist da und rächst dich nicht!“"
+    original: "„O Boże jesteś ty! – Jesteś i nie mścisz się!“"
+    attribution:
+      en: Chopin, Stuttgart notebook, September 1831
+      tr: Chopin, Stuttgart defteri, Eylül 1831
+      de: Chopin, Stuttgarter Notizbuch, September 1831
+    status: D
+  - kind: text
+    text:
+      en: The album itself burned in Warsaw in 1944; its words survive in copies made before the war. Chopin reached Paris that autumn and stayed there for the rest of his life. He never went back to Poland.
+      tr: Albümün kendisi 1944’te Varşova’da yandı; içindeki sözler savaştan önce alınmış kopyalar sayesinde bugüne ulaştı. Chopin o sonbahar Paris’e vardı ve hayatının geri kalanını orada geçirdi. Polonya’ya bir daha hiç dönmedi.
+      de: Das Album selbst verbrannte 1944 in Warschau; seine Einträge sind in Abschriften aus der Vorkriegszeit erhalten. Chopin erreichte Paris im Herbst und blieb dort für den Rest seines Lebens. Nach Polen kehrte er nie zurück.
+    status: D
+  - kind: listen
+    piece: chopin-piano-concerto-1
+    text:
+      en: Hear the concerto he played at his Warsaw farewell, with the slow movement he called a reverie in the moonlight.
+      tr: Varşova’daki veda konserinde çaldığı, yavaş bölümüne “ay ışığında bir hayal” dediği konçertoyu dinleyin.
+      de: Hören Sie das Konzert, das er bei seinem Warschauer Abschied spielte, mit dem langsamen Satz, den er eine Träumerei im Mondschein nannte.
+    status: D
+  - kind: sources
+    items:
+    - 'Maurycy Karasowski, *Frederic Chopin: His Life, Letters, and Works* (1879)'
+    - Chopin’s Stuttgart notes, in *Korespondencja Fryderyka Chopina*, ed. B. E. Sydow
+    - Ewa Hoffmann-Piotrowska, “Nieupozowane oblicze Chopina”, *Teologia Polityczna*
+- id: chopin-e
+  letter: E
+  free: false
+  year: 1831
+  title:
+    en: The king of pianists and the newcomer
+    tr: Piyanistlerin kralı ve yeni gelen
+    de: Der König der Pianisten und der Neuankömmling
+  place:
+    en: Pleyel’s rooms, Paris · 26 February 1832
+    tr: Pleyel salonları, Paris · 26 Şubat 1832
+    de: Salons Pleyel, Paris · 26. Februar 1832
+  hook_image: chopin-E
+  cards:
+  - kind: hook
+    text:
+      en: Chopin, a few months in Paris, gives his first concert there. Weeks before, he nearly became another pianist’s pupil.
+      tr: Paris’e geleli birkaç ay olan Chopin, şehirdeki ilk konserini veriyor. Birkaç hafta önce az kalsın başka bir piyanistin öğrencisi oluyordu.
+      de: Chopin, seit wenigen Monaten in Paris, gibt dort sein erstes Konzert. Wenige Wochen zuvor wäre er beinahe Schüler eines anderen Pianisten geworden.
+    status: D
+  - kind: text
+    text:
+      en: 'That winter he went to hear the famous pianists of Paris. In December 1831 he wrote to his friend Tytus Woyciechowski that most were nothing beside Friedrich Kalkbrenner, then the most admired of them all: a giant who threw every other artist into the shade.'
+      tr: 'O kış Paris’in ünlü piyanistlerini dinlemeye gitti. Aralık 1831’de arkadaşı Tytus Woyciechowski’ye, çoğunun o dönemin en beğenilen piyanisti Friedrich Kalkbrenner’in yanında hiç kaldığını yazdı: Ona göre Kalkbrenner, öteki bütün sanatçıları gölgede bırakan bir devdi.'
+      de: 'In diesem Winter hörte er die berühmten Pianisten von Paris. Im Dezember 1831 schrieb er seinem Freund Tytus Woyciechowski, die meisten seien nichts neben Friedrich Kalkbrenner, dem damals meistbewunderten von allen: ein Riese, der alle anderen Künstler in den Schatten stelle.'
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Friedrich_Kalkbrenner_1829.jpg
+      credit: Henri Grevedon, Friedrich Kalkbrenner, lithograph, 1829
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'Chopin played him his E minor Concerto. Kalkbrenner asked whether he was a pupil of John Field: he had Cramer’s style, he said, but Field’s touch. Then he offered to teach him for three years and make a great artist of him.'
+      tr: 'Chopin ona Mi minör Konçertosu’nu çaldı. Kalkbrenner, John Field’in öğrencisi olup olmadığını sordu: Ona göre Chopin’in üslubu Cramer’inkini, tuşesi ise Field’inkini andırıyordu. Sonra ona üç yıl ders vermeyi ve onu büyük bir sanatçı yapmayı önerdi.'
+      de: 'Chopin spielte ihm sein e-Moll-Konzert vor. Kalkbrenner fragte, ob er ein Schüler John Fields sei: Er habe den Stil Cramers, aber den Anschlag Fields. Dann bot er an, ihn drei Jahre lang zu unterrichten und einen großen Künstler aus ihm zu machen.'
+    status: D
+  - kind: text
+    text:
+      en: 'Chopin was tempted. He knew, he wrote, what he still lacked. In Warsaw his old teacher Józef Elsner was astonished that anyone needed three years. Chopin assured him he would never become a copy of Kalkbrenner: he hoped to open a new era in art.'
+      tr: 'Chopin’in aklı çelinmişti. Yazdığına göre, eksiğinin ne olduğunu çok iyi biliyordu. Varşova’daki eski hocası Józef Elsner, bunun için üç yıl gerektiğine şaşırmıştı. Chopin ona hiçbir zaman Kalkbrenner’in bir kopyası olmayacağına dair güvence verdi: Sanatta yeni bir çağ açmayı umuyordu.'
+      de: 'Chopin war versucht. Er wisse sehr wohl, schrieb er, was ihm noch fehle. In Warschau wunderte sich sein alter Lehrer Józef Elsner, dass jemand dafür drei Jahre brauche. Chopin versicherte ihm, er werde nie eine Kopie Kalkbrenners werden: Er hoffe, eine neue Epoche der Kunst zu eröffnen.'
+    status: D
+  - kind: text
+    text:
+      en: His concert was put off twice, first because the opera houses would not lend him a singer. When it finally came, he played a concerto of his own and took one of six pianos in a showpiece by Kalkbrenner.
+      tr: Konseri iki kez ertelendi; ilkinde opera binaları ona şarkıcı vermeye yanaşmamıştı. Sonunda Chopin kendi konçertolarından birini çaldı ve Kalkbrenner’in altı piyano için yazdığı gösterişli bir parçada piyanolardan birine oturdu.
+      de: Sein Konzert wurde zweimal verschoben, zuerst weil die Opernhäuser ihm keine Sängerin leihen wollten. Schließlich spielte er eines seiner Konzerte und saß bei einem Paradestück Kalkbrenners für sechs Klaviere an einem der Instrumente.
+    status: P
+  - kind: text
+    text:
+      en: The audience was mostly Polish, many of the French came on free tickets, and the takings did not cover the costs. But the musicians were won over. Ferdinand Hiller remembered Mendelssohn applauding in triumph; Liszt later wrote that no applause seemed enough.
+      tr: Dinleyicilerin çoğu Polonyalıydı, Fransızların birçoğu davetiyeyle gelmişti ve hasılat masrafları karşılamadı. Ama müzisyenleri kazanmıştı. Ferdinand Hiller, Mendelssohn’un coşkuyla alkışladığını hatırlıyordu; Liszt de yıllar sonra, en gür alkışın bile hayranlıklarına yetmediğini yazdı.
+      de: Das Publikum bestand vor allem aus Polen, viele Franzosen kamen mit Freikarten, und die Einnahmen deckten die Kosten nicht. Doch die Musiker waren gewonnen. Ferdinand Hiller erinnerte sich, wie Mendelssohn begeistert applaudierte; Liszt schrieb später, kein Beifall habe ihrer Begeisterung genügt.
+    status: D
+  - kind: quote
+    text:
+      en: "“… an abundance of original ideas of which the type is to be found nowhere.”"
+      tr: "“… örneği hiçbir yerde bulunmayan bir özgün fikir bolluğu.”"
+      de: "„… eine Fülle origineller Gedanken, deren Vorbild nirgends zu finden ist.“"
+    original: "« … une abondance d’idées originales … »"
+    attribution:
+      en: François-Joseph Fétis, *Revue musicale*, 3 March 1832 (translated by Frederick Niecks, 1888)
+      tr: François-Joseph Fétis, *Revue musicale*, 3 Mart 1832
+      de: François-Joseph Fétis, *Revue musicale*, 3. März 1832
+    status: D
+  - kind: listen
+    piece: chopin-piano-concerto-1
+    text:
+      en: Chopin went to Kalkbrenner’s class only a few times, but they stayed friends. When the E minor Concerto he had played for him was printed, in 1833, it was dedicated to Kalkbrenner.
+      tr: Chopin, Kalkbrenner’in derslerine yalnızca birkaç kez gitti, ama dost kaldılar. Ona çaldığı Mi minör Konçerto 1833’te basıldığında, Kalkbrenner’e ithaf edilmişti.
+      de: Chopin ging nur wenige Male in Kalkbrenners Klasse, doch die beiden blieben befreundet. Als das e-Moll-Konzert, das er ihm vorgespielt hatte, 1833 im Druck erschien, war es Kalkbrenner gewidmet.
+    status: P
+  - kind: sources
+    items:
+    - Chopin’s letters to Tytus Woyciechowski and Józef Elsner, December 1831
+    - François-Joseph Fétis, *Revue musicale*, 3 March 1832
+    - Franz Liszt, *F. Chopin* (1852)
+    - Frederick Niecks, *Frederick Chopin as a Man and Musician*, vol. 1 (1888)
+- id: chopin-b
+  letter: B
+  free: false
+  year: 1838
+  title:
+    en: A winter on Mallorca
+    tr: Mallorca’da bir kış
+    de: Ein Winter auf Mallorca
+  place:
+    en: Valldemossa, Mallorca · December 1838
+    tr: Valldemossa, Mallorca · Aralık 1838
+    de: Valldemossa, Mallorca · Dezember 1838
+  hook_image: chopin-B
+  cards:
+  - kind: hook
+    text:
+      en: In a cell of an old monastery, Chopin, ill and coughing, works at a poor local piano.
+      tr: Eski bir manastırın hücresinde Chopin, hasta ve öksürükler içinde, adanın derme çatma bir piyanosunda çalışıyor.
+      de: In der Zelle eines alten Klosters arbeitet Chopin, krank und hustend, an einem dürftigen Klavier von der Insel.
+    status: D
+  - kind: text
+    text:
+      en: In autumn 1838 Chopin and the novelist George Sand, newly a couple, left Paris with her two children, Maurice and Solange. They hoped a southern winter would do them good. On 8 November they landed at Palma, on Mallorca.
+      tr: 1838 sonbaharında Chopin ve romancı George Sand, yeni birlikte olmuş bir çift olarak, Sand’ın iki çocuğu Maurice ve Solange’la Paris’ten ayrıldı. Güneyde geçecek bir kışın hepsine iyi geleceğini umuyorlardı. 8 Kasım’da Mallorca’daki Palma’ya vardılar.
+      de: Im Herbst 1838 verließen Chopin und die Schriftstellerin George Sand, seit Kurzem ein Paar, Paris mit Sands beiden Kindern Maurice und Solange. Ein Winter im Süden sollte ihnen allen guttun. Am 8. November gingen sie in Palma auf Mallorca an Land.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Ferdinand_Victor_Delacroix_041.jpg
+      credit: Eugène Delacroix, George Sand, 1838 (the Ordrupgaard half of the double portrait, see moment C)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'The sun did not last. The rains came, and Chopin fell ill. On 3 December he wrote to his friend Julian Fontana that three doctors had examined him: one said he had died, the second that he was dying, the third that he would die.'
+      tr: 'Güneş uzun sürmedi. Yağmurlar başladı ve Chopin hastalandı. 3 Aralık’ta arkadaşı Julian Fontana’ya, üç doktorun onu muayene ettiğini yazdı: Biri öldüğünü, ikincisi ölmekte olduğunu, üçüncüsü de öleceğini söylemişti.'
+      de: 'Die Sonne hielt nicht lange. Der Regen kam, und Chopin wurde krank. Am 3. Dezember schrieb er seinem Freund Julian Fontana, drei Ärzte hätten ihn untersucht: Der erste habe gesagt, er sei gestorben, der zweite, er sterbe, der dritte, er werde sterben.'
+    status: D
+  - kind: text
+    text:
+      en: The owner of their rented villa, afraid of infection, asked them to leave. On 15 December they moved into two empty cells of the former Carthusian monastery at Valldemossa, high in the mountains. It was beautiful, damp and very cold.
+      tr: Kiraladıkları villanın sahibi hastalığın bulaşmasından korkup onlardan evi boşaltmalarını istedi. 15 Aralık’ta dağların yükseklerindeki Valldemossa’da, eskiden bir Kartuziyen manastırı olan binanın iki boş hücresine taşındılar. Yer çok güzeldi, ama nemli ve çok soğuktu.
+      de: Der Besitzer ihrer gemieteten Villa fürchtete Ansteckung und bat sie auszuziehen. Am 15. Dezember bezogen sie zwei leere Zellen der ehemaligen Kartause von Valldemossa, hoch in den Bergen. Der Ort war schön, feucht und bitterkalt.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Laurens-Souvenirs-Charterhouse-Valldemossa-1840.jpeg
+      credit: Bonaventure Laurens, the Charterhouse of Valldemossa, 1840
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: His own Pleyel piano, sent from Paris, took weeks to reach him and arrived only shortly before they left. He worked at first on a poor local instrument. That winter he finished his 24 Preludes and sent them to Paris.
+      tr: Paris’ten gönderilen kendi Pleyel piyanosu haftalarca yolda kaldı ve ancak ayrılmalarından kısa süre önce geldi. Chopin önce adadan bulunan derme çatma bir piyanoda çalıştı. O kış 24 Prelüd’ünü tamamlayıp Paris’e gönderdi.
+      de: Sein eigener Pleyel-Flügel, aus Paris verschickt, brauchte Wochen und kam erst kurz vor der Abreise an. Zunächst arbeitete er an einem dürftigen Instrument von der Insel. In diesem Winter vollendete er seine 24 Préludes und schickte sie nach Paris.
+    status: D
+  - kind: text
+    text:
+      en: In February 1839 they sailed back to Barcelona and went on to Marseille, where Chopin slowly recovered. Sand later wrote a book about the island, *A Winter in Majorca*. By early summer they were at her country house at Nohant.
+      tr: 'Şubat 1839’da gemiyle Barselona’ya döndüler, oradan da Marsilya’ya geçtiler; Chopin orada yavaş yavaş iyileşti. Sand daha sonra ada üzerine bir kitap yazdı: *Mallorca’da Bir Kış*. Yaz başında Sand’ın Nohant’taki kır evindeydiler.'
+      de: Im Februar 1839 segelten sie zurück nach Barcelona und reisten weiter nach Marseille, wo Chopin sich langsam erholte. Sand schrieb später ein Buch über die Insel, *Ein Winter auf Mallorca*. Im Frühsommer waren sie auf ihrem Landsitz in Nohant.
+    status: D
+  - kind: listen
+    piece: chopin-piano-sonata-2
+    text:
+      en: That first summer at Nohant he built a whole sonata around a funeral march he had written two years before.
+      tr: Nohant’taki o ilk yaz, iki yıl önce yazdığı bir cenaze marşının çevresine koca bir sonat kurdu.
+      de: In jenem ersten Sommer in Nohant baute er eine ganze Sonate um einen Trauermarsch, den er zwei Jahre zuvor geschrieben hatte.
+    status: D
+  - kind: sources
+    items:
+    - Chopin’s letters from Mallorca to Julian Fontana and Camille Pleyel (1838–39)
+    - George Sand, *Un hiver à Majorque* (1842)
+    - Fryderyk Chopin Institute, “Majorca”
+- id: chopin-c
+  letter: C
+  free: false
+  year: 1838
+  title:
+    en: The portrait cut in two
+    tr: İkiye kesilen portre
+    de: Das zerschnittene Doppelporträt
+  place:
+    en: Paris · 1838
+    tr: Paris · 1838
+    de: Paris · 1838
+  hook_image: chopin-C
+  cards:
+  - kind: hook
+    text:
+      en: Delacroix paints Chopin at the piano, with George Sand listening beside him. One day the canvas will be cut in two.
+      tr: Delacroix, Chopin’i piyano başında, yanında onu dinleyen George Sand’la birlikte resmediyor. Bir gün tuval ikiye kesilecek.
+      de: Delacroix malt Chopin am Klavier, neben ihm George Sand, die zuhört. Eines Tages wird die Leinwand zerschnitten.
+    status: D
+  - kind: text
+    text:
+      en: Chopin had met the novelist George Sand in 1836, and in 1838 they became a couple. Eugène Delacroix, the leading painter of French Romanticism, was a close friend of both. For their portrait he had a piano brought into his studio.
+      tr: Chopin romancı George Sand’la 1836’da tanışmıştı; 1838’de birlikte oldular. Fransız Romantizmi’nin önde gelen ressamı Eugène Delacroix, ikisinin de yakın dostuydu. Onların portresini yapmak için atölyesine bir piyano getirtti.
+      de: Chopin hatte die Schriftstellerin George Sand 1836 kennengelernt, 1838 wurden sie ein Paar. Eugène Delacroix, der führende Maler der französischen Romantik, war mit beiden eng befreundet. Für ihr Doppelbildnis ließ er ein Klavier in sein Atelier bringen.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Eug%C3%A8ne_Ferdinand_Victor_Delacroix_041.jpg
+      credit: Delacroix, George Sand, 1838
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'He painted Chopin playing and Sand beside him, sewing and listening. It is an unusual portrait: she is not posing but reacting to the music. Delacroix never finished it, and the piano itself was never painted. The canvas stayed in his studio.'
+      tr: 'Chopin’i piyano çalarken, Sand’ı da yanında dikiş dikip onu dinlerken resmetti. Alışılmadık bir portre: Sand poz vermiyor, müziğe karşılık veriyor. Delacroix tabloyu hiç bitirmedi; piyanonun kendisi bile hiç boyanmadı. Tuval atölyesinde kaldı.'
+      de: 'Er malte Chopin am Klavier und Sand neben ihm, nähend und lauschend. Ein ungewöhnliches Bildnis: Sie posiert nicht, sie reagiert auf die Musik. Delacroix vollendete es nie, selbst das Klavier blieb ungemalt. Die Leinwand blieb in seinem Atelier.'
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Delacroix,_Chopin_and_Sand,_sketch.jpg
+      credit: Delacroix’s sketch for the double portrait
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Most summers the couple lived at Nohant, Sand’s country house in central France, where Chopin wrote many of his finest works. Delacroix came to stay in June 1842. Through the window from the garden, he wrote, came gusts of music from Chopin at work.
+      tr: Çift, yazların çoğunu Sand’ın Orta Fransa’daki kır evi Nohant’ta geçirdi; Chopin en güzel eserlerinin birçoğunu orada yazdı. Delacroix Haziran 1842’de konuk oldu. Yazdığına göre bahçeye açılan pencereden, çalışan Chopin’in müziği dalga dalga geliyordu.
+      de: Die meisten Sommer verbrachte das Paar in Nohant, Sands Landsitz in Mittelfrankreich, wo Chopin viele seiner schönsten Werke schrieb. Im Juni 1842 kam Delacroix zu Besuch. Durch das Fenster zum Garten, schrieb er, wehe immer wieder Musik herein, von Chopin bei der Arbeit.
+    status: D
+  - kind: text
+    text:
+      en: In 1847 it ended. After a bitter quarrel over Sand’s grown-up children, angry letters passed between them; Sand called it a strange conclusion to nine years of exclusive friendship. They met only once more, for a moment, in March 1848.
+      tr: 1847’de her şey bitti. Sand’ın yetişkin çocukları yüzünden çıkan sert bir kavganın ardından aralarında öfkeli mektuplar gidip geldi; Sand bunu dokuz yıllık bir bağlılığın tuhaf bir sonu diye niteledi. Mart 1848’de yalnızca bir kez, bir anlığına yeniden karşılaştılar.
+      de: 1847 war es vorbei. Nach einem bitteren Streit um Sands erwachsene Kinder gingen zornige Briefe hin und her; Sand nannte es ein seltsames Ende von neun Jahren ausschließlicher Freundschaft. Nur noch einmal, für einen Augenblick, sahen sie sich im März 1848.
+    status: D
+  - kind: quote
+    text:
+      en: "“I pressed his trembling and icy hand. I wished to speak to him, he slipped away.”"
+      tr: "“Titreyen, buz gibi elini sıktım. Onunla konuşmak istedim; sıyrılıp gitti.”"
+      de: "„Ich drückte seine zitternde, eiskalte Hand. Ich wollte mit ihm sprechen, er entzog sich.“"
+    original: "« Je serrai sa main tremblante et glacée. Je voulus lui parler, il s’échappa. »"
+    attribution:
+      en: George Sand, *Story of My Life*
+      tr: George Sand, *Hayatımın Hikâyesi*
+      de: George Sand, *Geschichte meines Lebens*
+    status: D
+  - kind: text
+    text:
+      en: Delacroix died in 1863. Within a few years the unfinished double portrait was cut in two, perhaps because two pictures would sell for more than one. Chopin’s half hangs in the Louvre; Sand’s is in the Ordrupgaard museum near Copenhagen.
+      tr: Delacroix 1863’te öldü. Birkaç yıl içinde yarım kalmış çifte portre ikiye kesildi; belki de iki tablo tek bir tablodan daha pahalıya satılır diye. Chopin’in yarısı Louvre’da asılı, Sand’ınki ise Kopenhag yakınlarındaki Ordrupgaard Müzesi’nde.
+      de: Delacroix starb 1863. Wenige Jahre später wurde das unvollendete Doppelbildnis zerschnitten, vielleicht weil sich zwei Bilder besser verkaufen ließen als eines. Chopins Hälfte hängt im Louvre, Sands Hälfte im Museum Ordrupgaard bei Kopenhagen.
+    status: P
+  - kind: listen
+    piece: chopin-piano-sonata-3
+    text:
+      en: In 1844, at Nohant, Chopin wrote his last piano sonata. Its painting in the app is Delacroix’s view of Sand’s garden there.
+      tr: Chopin son piyano sonatını 1844’te Nohant’ta yazdı. Uygulamadaki tablosu, Delacroix’nın oradaki bahçeyi resmettiği tablo.
+      de: 1844 schrieb Chopin in Nohant seine letzte Klaviersonate. Das Gemälde dazu in der App ist Delacroix’ Blick in Sands Garten dort.
+    status: D
+  - kind: sources
+    items:
+    - George Sand, *Histoire de ma vie* (1854–55)
+    - Frederick Niecks, *Frederick Chopin as a Man and Musician* (1888)
+    - Musée du Louvre, collection record RF 1717
+- id: chopin-d
+  letter: D
+  free: false
+  year: 1850
+  title:
+    en: The heart that went home
+    tr: Eve dönen kalp
+    de: Das Herz, das heimkehrte
+  place:
+    en: Paris · 17 October 1849
+    tr: Paris · 17 Ekim 1849
+    de: Paris · 17. Oktober 1849
+  hook_image: chopin-D
+  cards:
+  - kind: hook
+    text:
+      en: Chopin dies, aged 39. His sister Ludwika will carry his heart home to Warsaw.
+      tr: Chopin 39 yaşında ölüyor. Kız kardeşi Ludwika onun kalbini memleketine, Varşova’ya götürecek.
+      de: Chopin stirbt mit 39 Jahren. Seine Schwester Ludwika wird sein Herz nach Warschau heimbringen.
+    status: D
+  - kind: text
+    text:
+      en: In February 1848 he gave his last concert in Paris. That spring he left for Britain, where much of his stay was arranged by his Scottish pupil Jane Stirling. His last public appearance was in London on 16 November 1848, for Polish refugees.
+      tr: Şubat 1848’de Paris’teki son konserini verdi. O bahar Britanya’ya gitti; orada kalışının büyük bölümünü İskoç öğrencisi Jane Stirling ayarlamıştı. Dinleyici önüne son çıkışı 16 Kasım 1848’de Londra’da, Polonyalı mülteciler yararınaydı.
+      de: Im Februar 1848 gab er sein letztes Konzert in Paris. Im Frühjahr reiste er nach Großbritannien, wo seine schottische Schülerin Jane Stirling einen Großteil des Aufenthalts organisierte. Zum letzten Mal öffentlich trat er am 16. November 1848 in London auf, zugunsten polnischer Flüchtlinge.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Frederic_Chopin_photo.jpeg
+      credit: Louis-Auguste Bisson, daguerreotype of Chopin, usually dated 1849 (one of only two known photographs)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Back in Paris he was seriously ill with the lung disease that had troubled him for years. In the summer of 1849 Ludwika came from Warsaw to nurse him. He died a little before two in the morning on 17 October, aged 39.
+      tr: Paris’e döndüğünde yıllardır onu rahatsız eden akciğer hastalığı ağırlaşmıştı. 1849 yazında Ludwika ona bakmak için Varşova’dan geldi. Chopin 17 Ekim’de, sabaha karşı saat ikiden biraz önce, 39 yaşında öldü.
+      de: Zurück in Paris war er schwer krank; das Lungenleiden quälte ihn seit Jahren. Im Sommer 1849 kam Ludwika aus Warschau, um ihn zu pflegen. Er starb am 17. Oktober kurz vor zwei Uhr morgens, mit 39 Jahren.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Ostatnie_chwile_Fryderyka_Chopina.jpg
+      credit: Teofil Kwiatkowski, The Last Moments of Frédéric Chopin, 1849–50
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: He had asked for his body to be opened after death; it is said he feared being buried alive. His doctor, Jean Cruveilhier, removed the heart and kept it in alcohol, probably cognac. Chopin was buried at Père Lachaise after a funeral at the Madeleine.
+      tr: Ölümünden sonra bedeninin açılmasını istemişti; anlatılana göre diri diri gömülmekten korkuyordu. Doktoru Jean Cruveilhier kalbini çıkarıp alkolde, büyük olasılıkla konyakta sakladı. Chopin, Madeleine Kilisesi’ndeki cenaze töreninden sonra Père Lachaise Mezarlığı’na gömüldü.
+      de: Er hatte verlangt, dass man seinen Leichnam nach dem Tod öffne; es heißt, er habe gefürchtet, lebendig begraben zu werden. Sein Arzt Jean Cruveilhier entnahm das Herz und bewahrte es in Alkohol auf, wahrscheinlich Cognac. Nach der Trauerfeier in der Madeleine wurde Chopin auf dem Père Lachaise beigesetzt.
+    status: P
+  - kind: text
+    text:
+      en: In January 1850 Ludwika took the heart to Warsaw. One account says she hid it under her skirts past the border guards. It was kept at home, then in the Holy Cross Church, and in 1879 it was sealed into a pillar there.
+      tr: Ocak 1850’de Ludwika kalbi Varşova’ya götürdü. Bir anlatıma göre onu eteklerinin altında saklayarak sınır muhafızlarının önünden geçirdi. Kalp önce evde, sonra Kutsal Haç Kilisesi’nde saklandı; 1879’da kilisedeki bir sütunun içine yerleştirilip mühürlendi.
+      de: Im Januar 1850 brachte Ludwika das Herz nach Warschau. Einem Bericht zufolge versteckte sie es unter ihren Röcken vor den Grenzbeamten. Es wurde zunächst zu Hause aufbewahrt, dann in der Heilig-Kreuz-Kirche, und 1879 in einen Pfeiler dort eingemauert.
+    status: L
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Pillar_containing_Chopin%27s_heart.JPG
+      credit: The pillar with Chopin’s heart, Holy Cross Church, Warsaw (photograph, June 2007, released into the public domain by the author)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: In 1944, during the Warsaw Uprising, German officers took the urn away; it was returned on 17 October 1945, the anniversary of his death. In 2014 scientists inspected the jar without opening it. They concluded he probably died of complications of tuberculosis.
+      tr: 1944’te, Varşova Ayaklanması sırasında Alman subayları kabı alıp götürdü; kap 17 Ekim 1945’te, ölümünün yıl dönümünde geri getirildi. 2014’te bilim insanları kavanozu açmadan incelediler. Ölümünün büyük olasılıkla vereme bağlı bir komplikasyondan olduğu sonucuna vardılar.
+      de: '1944, während des Warschauer Aufstands, nahmen deutsche Offiziere die Urne an sich; am 17. Oktober 1945, dem Todestag, kehrte sie zurück. 2014 untersuchten Fachleute das Glas, ohne es zu öffnen. Ihr Befund: Er starb wahrscheinlich an einer Komplikation der Tuberkulose.'
+    status: D
+  - kind: listen
+    piece: chopin-piano-concerto-2
+    text:
+      en: The church stands on the same Warsaw street where Chopin lived at nineteen, when he wrote this concerto for a singer he loved in silence.
+      tr: Kilise, Chopin’in on dokuz yaşındayken, sessizce sevdiği bir şarkıcı için bu konçertoyu yazdığı sırada yaşadığı Varşova caddesinin üzerinde.
+      de: Die Kirche steht an derselben Warschauer Straße, an der Chopin mit neunzehn lebte, als er dieses Konzert für eine Sängerin schrieb, die er still liebte.
+    status: P
+  - kind: sources
+    items:
+    - Frederick Niecks, *Frederick Chopin as a Man and Musician* (1888)
+    - M. Witt et al., “A Closer Look at Frederic Chopin’s Cause of Death”, *The American Journal of Medicine* (2018)

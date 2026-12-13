@@ -1,0 +1,313 @@
+# Generated from content/drafts/seruven/ravel.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: ravel
+moments:
+- id: ravel-a
+  letter: A
+  free: true
+  year: 1905
+  title:
+    en: The prize he was not allowed to win
+    tr: Kazanmasına izin verilmeyen ödül
+    de: Der Preis, den er nicht gewinnen durfte
+  place:
+    en: Paris · spring 1905
+    tr: Paris · 1905 baharı
+    de: Paris · Frühjahr 1905
+  hook_image: ravel-A
+  cards:
+  - kind: hook
+    text:
+      en: Maurice Ravel is thirty and already admired. For the fifth time he enters France’s great prize for young composers. The jury throws him out in the first round.
+      tr: Maurice Ravel otuz yaşında ve şimdiden beğeniliyor. Fransa’nın genç bestecilere verdiği büyük ödüle beşinci kez katılıyor. Jüri onu daha ilk turda eliyor.
+      de: Maurice Ravel ist dreißig und wird schon bewundert. Zum fünften Mal bewirbt er sich um Frankreichs großen Preis für junge Komponisten. Die Jury wirft ihn in der ersten Runde hinaus.
+    status: D
+  - kind: text
+    text:
+      en: 'The Prix de Rome sent its winner to study at the Villa Medici in Rome. Berlioz, Bizet and Debussy had won it. Ravel had tried since 1900: out in the first round, then a lesser prize in 1901, then nothing in 1902 and 1903.'
+      tr: 'Roma Ödülü’nü kazanan, Roma’daki Villa Medici’ye çalışmaya gönderilirdi. Berlioz, Bizet ve Debussy bu ödülü almıştı. Ravel 1900’den beri deniyordu: Önce ilk turda elendi, 1901’de daha küçük bir ödül aldı, 1902’de ve 1903’te ise hiçbir şey kazanamadı.'
+      de: 'Der Prix de Rome schickte seinen Gewinner zum Studium in die Villa Medici nach Rom. Berlioz, Bizet und Debussy hatten ihn gewonnen. Ravel versuchte es seit 1900: zuerst in der ersten Runde gescheitert, 1901 ein kleinerer Preis, 1902 und 1903 gar nichts.'
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Maurice_Ravel_-_btv1b8423943d.jpg
+      credit: Portrait photograph of Ravel, 1895 (age 20), BnF
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: By 1905 he was no beginner. Pianists played his *Jeux d’eau*, his String Quartet had been heard in public, and so had his songs *Shéhérazade*. The age limit was thirty, so this was his last chance.
+      tr: 1905’e gelindiğinde Ravel acemi değildi. Piyanistler *Jeux d’eau*’sunu çalıyordu; Yaylı Dörtlüsü de *Şehrazat* şarkıları da konserlerde seslendirilmişti. Yaş sınırı otuzdu; bu yüzden bu, son şansıydı.
+      de: 1905 war er längst kein Anfänger mehr. Pianisten spielten seine *Jeux d’eau*, sein Streichquartett war öffentlich aufgeführt worden, ebenso seine Lieder *Shéhérazade*. Die Altersgrenze lag bei dreißig, also war dies seine letzte Chance.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Ravel_Pierre_Petit.jpg
+      credit: Pierre Petit, photograph of Ravel, 1907 (age 32)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: The first round meant a fugue and a piece for choir and orchestra, written in a few days, alone and shut in. Ravel failed. All six candidates who passed were pupils of Charles Lenepveu, a professor who sat on the jury.
+      tr: İlk tur, birkaç gün içinde, kapalı bir odada tek başına yazılan bir füg ile koro ve orkestra için bir eserden oluşuyordu. Ravel elendi. Turu geçen altı adayın hepsi, jüride oturan profesör Charles Lenepveu’nün öğrencisiydi.
+      de: In der ersten Runde mussten eine Fuge und ein Stück für Chor und Orchester geschrieben werden, in wenigen Tagen, allein und eingeschlossen. Ravel fiel durch. Alle sechs Kandidaten, die weiterkamen, waren Schüler von Charles Lenepveu, einem Professor, der in der Jury saß.
+    status: D
+  - kind: text
+    text:
+      en: 'The press erupted. Even Pierre Lalo, a critic hostile to Ravel’s music, called the verdict unjustifiable. The writer Romain Rolland protested to the fine-arts administration: Ravel, he argued, was no mere promising student but already one of the leading young masters of French music.'
+      tr: 'Basın ayağa kalktı. Ravel’in müziğine karşı olan eleştirmen Pierre Lalo bile kararı savunulamaz buldu. Yazar Romain Rolland, güzel sanatlar yönetimine itiraz etti: Ona göre Ravel umut vadeden bir öğrenci değil, Fransız müziğinin önde gelen genç ustalarından biriydi.'
+      de: 'Die Presse empörte sich. Selbst Pierre Lalo, ein Kritiker, der Ravels Musik ablehnte, nannte das Urteil nicht zu rechtfertigen. Der Schriftsteller Romain Rolland protestierte bei der Kunstverwaltung: Ravel sei kein bloß vielversprechender Schüler mehr, sondern schon einer der führenden jungen Meister der französischen Musik.'
+    status: P
+  - kind: text
+    text:
+      en: Newspapers called it “the Ravel affair”. In June the Conservatoire’s director, Théodore Dubois, left, and Gabriel Fauré, Ravel’s own teacher, took his place. Dubois had asked to retire months earlier, but the timing made the story.
+      tr: Gazeteler buna “Ravel olayı” dedi. Haziranda Konservatuvar’ın müdürü Théodore Dubois görevden ayrıldı; yerine Ravel’in hocası Gabriel Fauré geldi. Dubois aslında aylar önce emekliliğini istemişti, ama zamanlama hikâyeyi büyüttü.
+      de: Die Zeitungen sprachen von der „Affäre Ravel“. Im Juni trat der Direktor des Conservatoire, Théodore Dubois, ab, und Gabriel Fauré, Ravels eigener Lehrer, trat an seine Stelle. Dubois hatte schon Monate zuvor um den Ruhestand gebeten, doch der Zeitpunkt machte die Geschichte.
+    status: D
+  - kind: text
+    text:
+      en: 'Ravel kept quiet. That June friends took him on a seven-week cruise along the Rhine on their yacht: his first journey outside France. He never entered the competition again, and he never needed to.'
+      tr: 'Ravel sesini çıkarmadı. O haziran dostları onu yatlarıyla Ren Nehri boyunca yedi haftalık bir geziye çıkardı: Fransa dışına ilk yolculuğuydu. Yarışmaya bir daha hiç katılmadı; buna gerek de kalmadı.'
+      de: 'Ravel schwieg. Im Juni nahmen ihn Freunde auf ihrer Jacht zu einer siebenwöchigen Fahrt den Rhein entlang mit: seine erste Reise ins Ausland. Am Wettbewerb nahm er nie wieder teil, und er hatte es auch nicht mehr nötig.'
+    status: P
+  - kind: listen
+    piece: ravel-string-quartet
+    text:
+      en: The jury had turned away the composer of this quartet. On the eve of its premiere in 1904, Debussy wrote to Ravel urging him to change nothing.
+      tr: Jüri, bu dörtlünün bestecisini geri çevirmişti. 1904’teki ilk seslendirmenin arifesinde Debussy, Ravel’e yazıp hiçbir şeyi değiştirmemesini öğütledi.
+      de: Die Jury hatte den Komponisten dieses Quartetts abgewiesen. Am Vorabend der Uraufführung 1904 schrieb Debussy an Ravel und riet ihm, nichts zu ändern.
+    status: D
+  - kind: sources
+    items:
+    - Marc Rigaudière, “Ravel and the Rome Prize – a tale of failure” (Carus-Verlag, 2024)
+    - Jean Marnold, “Le scandale du prix de Rome”, *Mercure de France* (June 1905)
+    - Romain Rolland to Paul Léon, May 1905
+- id: ravel-d
+  letter: D
+  free: false
+  year: 1909
+  title:
+    en: Five beats to the bar
+    tr: Ölçüde beş vuruş
+    de: Fünf Schläge im Takt
+  place:
+    en: Paris, Théâtre du Châtelet · June 1912
+    tr: Paris, Théâtre du Châtelet · Haziran 1912
+    de: Paris, Théâtre du Châtelet · Juni 1912
+  hook_image: ravel-D
+  cards:
+  - kind: hook
+    text:
+      en: Ravel’s ballet has taken three years to write. Now there is hardly time to rehearse it, and the company’s director has nearly dropped it.
+      tr: Ravel’in balesinin yazılması üç yıl sürdü. Şimdi prova için neredeyse hiç zaman yok ve topluluğun yöneticisi eseri az kalsın programdan çıkarıyordu.
+      de: Drei Jahre hat Ravel an seinem Ballett geschrieben. Nun bleibt kaum Zeit zum Proben, und der Leiter der Truppe hätte es beinahe abgesetzt.
+    status: D
+  - kind: text
+    text:
+      en: In 1909 Sergei Diaghilev’s Ballets Russes took Paris by storm, and he asked Ravel for a ballet. The choreographer Michel Fokine brought a story from an ancient Greek romance. That June, Ravel told a friend, he worked on the scenario almost every night until three.
+      tr: 1909’da Sergey Diaghilev’in Rus Baleleri Paris’i kasıp kavurdu; Diaghilev Ravel’den bir bale istedi. Koreograf Michel Fokine eski bir Yunan romanından bir öykü getirdi. Ravel’in bir dostuna yazdığına göre o haziran, senaryo üzerinde neredeyse her gece sabaha karşı üçe kadar çalıştı.
+      de: 1909 eroberten Sergei Djagilews Ballets Russes Paris im Sturm, und Djagilew bat Ravel um ein Ballett. Der Choreograf Michel Fokine brachte eine Geschichte aus einem antiken griechischen Roman mit. In jenem Juni, so schrieb Ravel einem Freund, arbeitete er fast jede Nacht bis drei Uhr am Szenario.
+    status: P
+  - kind: text
+    text:
+      en: The two men imagined different Greeces. Fokine first sought a faithful picture of antiquity. Ravel later said he had aimed less at archaeology than at “la Grèce de mes rêves”, the Greece of his dreams, close to that of late 18th-century French painters.
+      tr: İki adamın gözünde canlanan Yunanistan aynı değildi. Fokine önce Antik dünyanın aslına sadık bir resmini arıyordu. Ravel ise sonradan, arkeolojiden çok “la Grèce de mes rêves”i, yani düşlerindeki Yunanistan’ı, 18. yüzyıl sonu Fransız ressamlarının Yunanistan’ını amaçladığını söyledi.
+      de: Die beiden Männer stellten sich verschiedene Griechenlande vor. Fokine suchte zunächst ein getreues Bild der Antike. Ravel sagte später, ihm sei es weniger um Archäologie gegangen als um „la Grèce de mes rêves“, das Griechenland seiner Träume, näher an den französischen Malern des späten 18. Jahrhunderts.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Landscape_with_Shepherds,_Set_Design_for_the_Ballet_%27Daphnis_and_Chlo%C3%A9%27,_performed_at_the_Th%C3%A9%C3%A2tre_du_Ch%C3%A2telet_in_Paris,_1912_MET_DP804799.jpg
+      credit: Léon Bakst, Landscape with Shepherds, set design, Metropolitan Museum of Art
+      license_url: https://creativecommons.org/publicdomain/zero/1.0/
+  - kind: text
+    text:
+      en: 'The score came slowly. In April 1911 the conductor Gabriel Pierné played a concert suite from it in Paris, before the ballet had even been staged. Ravel kept reworking the final dance: he doubled its length and set it in five beats to the bar.'
+      tr: 'Partisyon ağır ilerledi. Nisan 1911’de şef Gabriel Pierné, bale daha sahnelenmeden ondan bir konser süitini Paris’te seslendirdi. Ravel ise final dansı üzerinde çalışmayı sürdürdü: uzunluğunu iki katına çıkardı ve onu ölçü başına beş vuruşa yerleştirdi.'
+      de: 'Die Partitur entstand langsam. Im April 1911 dirigierte Gabriel Pierné in Paris eine Konzertsuite daraus, noch bevor das Ballett überhaupt auf der Bühne war. Ravel arbeitete weiter am Schlusstanz: Er verdoppelte seine Länge und setzte ihn in einen Takt mit fünf Schlägen.'
+    status: D
+  - kind: text
+    text:
+      en: 'By spring 1912 the company was divided. Vaslav Nijinsky, Diaghilev’s star and partner, was dancing Daphnis for Fokine while making his own first ballet, to Debussy’s *Faune*. Diaghilev nearly dropped Ravel’s work: it was postponed, and at one point was to be a mere curtain-raiser.'
+      tr: '1912 baharında topluluk bölünmüştü. Diaghilev’in yıldızı ve sevgilisi Vaslav Nijinski, Fokine’nin koreografisinde Daphnis’i dans ederken bir yandan da Debussy’nin *Faun*’u üzerine kendi ilk balesini hazırlıyordu. Diaghilev, Ravel’in eserinden neredeyse vazgeçti: Gösterim ertelendi, bir ara da yalnızca gecenin kısa açılış gösterisi olması düşünüldü.'
+      de: 'Im Frühjahr 1912 war die Truppe gespalten. Vaslav Nijinsky, Djagilews Star und Lebensgefährte, tanzte für Fokine den Daphnis und schuf zugleich sein erstes eigenes Ballett, zu Debussys *Faun*. Beinahe hätte Djagilew Ravels Werk fallen lassen: Es wurde verschoben und sollte zeitweise nur noch den Abend eröffnen.'
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:George_Barbier_(1882-1932),_Vaslav_Nijinsky_(1890-1950),_1913_2.jpg
+      credit: George Barbier, drawing of Nijinsky, 1913 (Commons category “Daphnis and Chloe (Ballets Russes, 1912)”)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'There was little time to rehearse, and the final dance troubled the dancers. A story often told says they kept count of its five beats by chanting the five syllables of their director’s name: Ser-gei Dia-ghi-lev.'
+      tr: 'Prova için pek zaman yoktu ve final dansı dansçıları zorladı. Sık anlatılan bir hikâyeye göre beş vuruşu, yöneticilerinin adının beş hecesini tekrarlayarak sayıyorlardı: Ser-gey Dia-ghi-lev.'
+      de: 'Für Proben blieb wenig Zeit, und der Schlusstanz machte dem Ensemble zu schaffen. Einer oft erzählten Geschichte nach hielten sie die fünf Schläge, indem sie die fünf Silben des Namens ihres Direktors aufsagten: Ser-gej Dia-ghi-lew.'
+    status: L
+  - kind: text
+    text:
+      en: The premiere on 8 June came at the very end of the season, and *Daphnis* had just two performances. Critics were divided, though Ravel’s friend Émile Vuillermoz praised its complete unity of music, dance and design. Fokine left the company soon after.
+      tr: 8 Haziran’daki ilk gösterim sezonun en sonuna denk geldi ve *Daphnis* yalnızca iki kez sahnelendi. Eleştirmenler ikiye bölündü; Ravel’in dostu Émile Vuillermoz ise müzik, dans ve dekorun eksiksiz bütünlüğünü övdü. Fokine kısa süre sonra topluluktan ayrıldı.
+      de: Die Premiere am 8. Juni lag ganz am Ende der Saison, und *Daphnis* wurde nur zweimal gegeben. Die Kritik war geteilt; Ravels Freund Émile Vuillermoz lobte allerdings, wie vollkommen Musik, Tanz und Ausstattung zusammenfanden. Fokine verließ die Truppe bald darauf.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Bakst_Daphnis_et_Chlo%C3%AB_Set_Act_II_1912.jpg
+      credit: Léon Bakst, set design for Act II, 1912, Musée des Arts Décoratifs, Paris
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: listen
+    piece: ravel-daphnis-et-chloe-suite-2
+    text:
+      en: 'The dance they counted ends the ballet, and this suite: five beats to every bar.'
+      tr: 'Saydıkları dans baleyi de bu süiti de bitiriyor: Her ölçüde beş vuruş.'
+      de: 'Der Tanz, den sie zählten, beschließt das Ballett und diese Suite: fünf Schläge in jedem Takt.'
+    status: D
+  - kind: sources
+    items:
+    - Deborah Mawer, “Music-Dance (and Design) Relations in Ballet Productions of Ravel’s *Daphnis et Chloé*” (2012)
+    - James M. Keller, programme note, San Francisco Symphony
+    - Maurice Ravel, *Esquisse autobiographique* (1928)
+- id: ravel-b
+  letter: B
+  free: false
+  year: 1916
+  title:
+    en: A lorry called Adélaïde
+    tr: Adélaïde adlı bir kamyon
+    de: Ein Lastwagen namens Adélaïde
+  place:
+    en: Near Verdun · spring 1916
+    tr: Verdun yakınları · 1916 baharı
+    de: Bei Verdun · Frühjahr 1916
+  hook_image: ravel-B
+  cards:
+  - kind: hook
+    text:
+      en: 'Maurice Ravel, forty-one, drives an army lorry to the front, often at night and under fire. He has given it a name: Adélaïde.'
+      tr: 'Kırk bir yaşındaki Maurice Ravel, çoğu zaman geceleri ve top ateşi altında, cepheye bir ordu kamyonu sürüyor. Kamyona bir de isim vermiş: Adélaïde.'
+      de: 'Maurice Ravel, einundvierzig, fährt einen Armeelastwagen an die Front, oft nachts und unter Beschuss. Er hat ihm einen Namen gegeben: Adélaïde.'
+    status: P
+  - kind: text
+    text:
+      en: When war came in 1914, Ravel was thirty-nine, small and slight. The army found him two kilos too light. He hoped to fly, but the air force would not take him either. He kept writing to anyone who might help.
+      tr: 1914’te savaş başladığında Ravel otuz dokuz yaşındaydı; ufak tefek, zayıf bir adamdı. Ordu onu iki kilo hafif buldu. Pilot olmayı umuyordu, ama hava kuvvetleri de onu almadı. Yardımı dokunabilecek herkese yazmayı sürdürdü.
+      de: Als 1914 der Krieg kam, war Ravel neununddreißig, klein und schmächtig. Die Armee fand ihn zwei Kilo zu leicht. Er wollte fliegen, doch auch die Luftwaffe nahm ihn nicht. Er schrieb weiter an jeden, der helfen konnte.
+    status: D
+  - kind: text
+    text:
+      en: In March 1915 he finally joined an artillery regiment as a driver. A year later he was sent towards Verdun, carrying munitions and supplies, often at night under German shelling. With his name, Stravinsky noted, he could have stayed safely at home.
+      tr: Mart 1915’te sonunda bir topçu alayına şoför olarak katıldı. Bir yıl sonra Verdun yönüne gönderildi; çoğu zaman geceleri, Alman top ateşi altında cephane ve erzak taşıdı. Stravinsky’ye göre bu şöhretle pekâlâ evinde güvende kalabilirdi.
+      de: Im März 1915 kam er endlich als Fahrer zu einem Artillerieregiment. Ein Jahr später wurde er in Richtung Verdun geschickt und fuhr Munition und Nachschub, oft nachts unter deutschem Beschuss. Mit seinem Namen, bemerkte Strawinsky, hätte er sicher zu Hause bleiben können.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Maurice_Ravel_en_soldat_-_btv1b8423955m.jpg
+      credit: Ravel as a soldier, 1916
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: From the front he refused to join a patriotic league that wanted living German and Austrian composers banned from French concerts. Shutting out foreign music, he wrote in June 1916, would make French music stale. The league banned his works from its concerts.
+      tr: Cepheden, yaşayan Alman ve Avusturyalı bestecilerin Fransız konserlerinden yasaklanmasını isteyen yurtsever bir birliğe katılmayı reddetti. Haziran 1916’da yazdığına göre yabancı müziğe kapıyı kapatmak, Fransız müziğini bayatlatırdı. Birlik, onun eserlerini kendi konserlerinden yasakladı.
+      de: Von der Front aus lehnte er es ab, einer patriotischen Liga beizutreten, die lebende deutsche und österreichische Komponisten aus französischen Konzerten verbannen wollte. Fremde Musik auszusperren, schrieb er im Juni 1916, lasse die französische Musik verkümmern. Die Liga verbannte daraufhin seine Werke aus ihren Konzerten.
+    status: D
+  - kind: quote
+    text:
+      en: "“It matters little to me that Mr Schoenberg, for example, is Austrian.”"
+      tr: "“Örneğin Bay Schönberg’in Avusturyalı olması benim için pek önemli değil.”"
+      de: "„Es ist mir ziemlich gleich, dass zum Beispiel Herr Schönberg Österreicher ist.“"
+    original: "« Il m’importe peu que M. Schönberg, par exemple, soit de nationalité autrichienne. »"
+    attribution:
+      en: Ravel to the league’s committee, 7 June 1916
+      tr: Ravel’den birliğin yönetimine, 7 Haziran 1916
+      de: Ravel an den Vorstand der Liga, 7. Juni 1916
+    status: D
+  - kind: text
+    text:
+      en: His health gave way. In September 1916, after dysentery, he had an operation and was sent to Paris to recover. There, in January 1917, his mother died. He had been devoted to her, and it took him years to recover from the loss.
+      tr: Sağlığı çöktü. Eylül 1916’da dizanterinin ardından ameliyat edildi ve iyileşmesi için Paris’e gönderildi. Orada, Ocak 1917’de annesi öldü. Ravel ona çok bağlıydı; bu kaybın acısını atlatması yıllar aldı.
+      de: Seine Gesundheit gab nach. Im September 1916 wurde er nach einer Ruhr operiert und zur Genesung nach Paris geschickt. Dort starb im Januar 1917 seine Mutter. Er hatte sehr an ihr gehangen, und er brauchte Jahre, um den Verlust zu verwinden.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Joseph_Ravel_Marie_Delouart.jpg
+      credit: Portraits of Ravel’s parents (Joseph Ravel by Marcellin Desboutin; Marie Delouart by Édouard Ravel), 1886
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: That year he finished a piano suite in the manner of the old French harpsichord masters, *Le Tombeau de Couperin*. Each of its six pieces bears the name of a friend killed in the war; two of them were brothers.
+      tr: O yıl, eski Fransız klavsen ustalarının üslubunda bir piyano süiti olan *Couperin’in Mezarı*’nı tamamladı. Altı parçanın her biri, savaşta ölen bir dostunun adını taşır; bu dostlardan ikisi kardeşti.
+      de: In diesem Jahr vollendete er eine Klaviersuite im Stil der alten französischen Cembalomeister, *Le Tombeau de Couperin*. Jedes der sechs Stücke trägt den Namen eines im Krieg gefallenen Freundes; zwei von ihnen waren Brüder.
+    status: D
+  - kind: listen
+    piece: ravel-le-tombeau-de-couperin
+    text:
+      en: In 1919 he orchestrated four of the six pieces. Critics found the music too bright for a memorial; the dead, Ravel answered, are sad enough.
+      tr: 1919’da altı parçadan dördünü orkestraya uyarladı. Eleştirmenler müziği bir anma eseri için fazla neşeli buldu; Ravel, ölülerin zaten yeterince hüzünlü olduğunu söyledi.
+      de: 1919 orchestrierte er vier der sechs Stücke. Kritikern war die Musik zu heiter für ein Gedenken; die Toten, antwortete Ravel, seien traurig genug.
+    status: D
+  - kind: sources
+    items:
+    - Ravel to the Ligue nationale pour la défense de la musique française, 7 June 1916
+    - 'Arbie Orenstein (ed.), *Maurice Ravel: Lettres, écrits, entretiens* (1989)'
+    - Roger Nichols, *Ravel* (2011)
+- id: ravel-c
+  letter: C
+  free: false
+  year: 1935
+  title:
+    en: The music in his head
+    tr: Kafasındaki müzik
+    de: Die Musik in seinem Kopf
+  place:
+    en: Montfort-l’Amaury, west of Paris · about 1935
+    tr: Montfort-l’Amaury, Paris’in batısı · 1935 dolaylarında
+    de: Montfort-l’Amaury, westlich von Paris · um 1935
+  hook_image: ravel-C
+  cards:
+  - kind: hook
+    text:
+      en: Ravel is sixty and can still hear whole operas in his head. He can no longer write a single note of them down.
+      tr: Ravel altmış yaşında ve kafasında hâlâ koca operalar duyabiliyor. Ama artık bunların tek bir notasını bile kâğıda dökemiyor.
+      de: Ravel ist sechzig und hört noch ganze Opern im Kopf. Aufschreiben kann er keine einzige Note mehr davon.
+    status: D
+  - kind: text
+    text:
+      en: In January 1932 his Piano Concerto in G had a triumphant premiere, and he toured Europe with the soloist, Marguerite Long. Friends had worried for years about his absent-mindedness. That summer the first signs of a serious illness appeared.
+      tr: Ocak 1932’de Sol majör Piyano Konçertosu’nun ilk seslendirmesi büyük bir başarı oldu; Ravel solist Marguerite Long’la birlikte Avrupa turnesine çıktı. Dostları yıllardır onun dalgınlığından kaygılanıyordu. O yaz ciddi bir hastalığın ilk belirtileri görüldü.
+      de: Im Januar 1932 wurde die Uraufführung seines Klavierkonzerts G-Dur ein Triumph, und er reiste mit der Solistin Marguerite Long durch Europa. Freunde sorgten sich schon seit Jahren über seine Zerstreutheit. In diesem Sommer zeigten sich die ersten Anzeichen einer ernsten Krankheit.
+    status: D
+  - kind: text
+    text:
+      en: On 8 October 1932 the taxi he was riding in crashed in Paris, and he struck his head. It did not seem serious. Decades later a neurologist suggested that the blow may have worsened an illness that had already begun.
+      tr: 8 Ekim 1932’de bindiği taksi Paris’te kaza yaptı ve Ravel başını çarptı. Yara ciddi görünmüyordu. Onlarca yıl sonra bir nörolog, bu darbenin zaten başlamış olan bir hastalığı ağırlaştırmış olabileceğini öne sürdü.
+      de: Am 8. Oktober 1932 verunglückte in Paris das Taxi, in dem er saß, und er schlug mit dem Kopf auf. Es schien nicht schlimm. Jahrzehnte später vermutete ein Neurologe, der Schlag habe eine bereits begonnene Krankheit verschlimmert.
+    status: D
+  - kind: text
+    text:
+      en: Within a year he had trouble with words, with writing and with precise movement. His last work, three songs for a Don Quixote film, was finished in 1933 only with friends helping him write out the orchestral score.
+      tr: Bir yıl içinde sözcükleri bulmakta, yazmakta ve hareketlerini denetlemekte zorlanmaya başladı. Son eseri, bir Don Kişot filmi için üç şarkı, 1933’te ancak dostlarının orkestra partisyonunu temize çekmesine yardım etmesiyle tamamlanabildi.
+      de: Binnen eines Jahres hatte er Mühe mit Worten, mit dem Schreiben und mit genauen Bewegungen. Sein letztes Werk, drei Lieder für einen Don-Quijote-Film, wurde 1933 nur fertig, weil Freunde ihm halfen, die Orchesterpartitur niederzuschreiben.
+    status: D
+  - kind: text
+    text:
+      en: His mind and his inner ear stayed sharp. He had dreamed of an opera on Joan of Arc. He told a friend that it was all in his head, that he could hear it, and that he would never write it.
+      tr: Zihni ve iç kulağı keskinliğini korudu. Jeanne d’Arc üzerine bir opera hayal etmişti. Bir dostuna, operanın bütünüyle kafasında olduğunu, onu duyabildiğini ama asla yazamayacağını söyledi.
+      de: Sein Verstand und sein inneres Ohr blieben wach. Er hatte von einer Oper über Jeanne d’Arc geträumt. Einer Freundin sagte er, sie sei ganz in seinem Kopf, er höre sie, aber er werde sie nie schreiben.
+    status: P
+  - kind: text
+    text:
+      en: In 1935, at the dancer Ida Rubinstein’s invitation, he made a last journey to Spain and Morocco. Then he stayed mostly at Montfort, taking long walks alone in the forest. The public, unaware, still gave him ovations at his rare appearances.
+      tr: 1935’te dansçı Ida Rubinstein’ın davetiyle İspanya’ya ve Fas’a son bir yolculuk yaptı. Ardından çoğunlukla Montfort’ta kaldı, ormanda tek başına uzun yürüyüşlere çıktı. Hastalığından habersiz dinleyiciler, nadir göründüğü konserlerde onu hâlâ coşkuyla alkışlıyordu.
+      de: 1935 unternahm er auf Einladung der Tänzerin Ida Rubinstein eine letzte Reise nach Spanien und Marokko. Danach blieb er meist in Montfort und machte allein lange Spaziergänge im Wald. Das Publikum, das von nichts wusste, feierte ihn bei seinen seltenen Auftritten noch immer.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Ravel_Montfort.jpg
+      credit: Ravel on the balcony at Montfort-l’Amaury, c. 1930
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: In December 1937 the surgeon Clovis Vincent operated on his brain. Ravel woke briefly and asked for his brother, then slipped into a coma. He died on 28 December, aged 62. Doctors still debate what the illness was.
+      tr: Aralık 1937’de cerrah Clovis Vincent onun beynini ameliyat etti. Ravel kısa bir süre uyandı, kardeşini sordu, sonra komaya girdi. 28 Aralık’ta, 62 yaşında öldü. Hastalığın ne olduğu doktorlar arasında hâlâ tartışılıyor.
+      de: Im Dezember 1937 operierte der Chirurg Clovis Vincent sein Gehirn. Ravel erwachte kurz und fragte nach seinem Bruder, dann fiel er ins Koma. Er starb am 28. Dezember, 62 Jahre alt. Welche Krankheit er hatte, ist unter Ärzten bis heute umstritten.
+    status: P
+  - kind: listen
+    piece: ravel-piano-concerto-g
+    text:
+      en: The concerto’s slow movement unfolds one long, calm melody. Writing it, Ravel said, nearly killed him. It was among the last music he finished.
+      tr: Konçertonun ağır bölümü tek, uzun ve sakin bir ezgi gibi akar. Ravel onu yazmanın kendisini neredeyse öldürdüğünü söylemişti. Tamamlayabildiği son müziklerden biriydi.
+      de: Der langsame Satz des Konzerts entfaltet eine einzige lange, ruhige Melodie. Sie zu schreiben, sagte Ravel, habe ihn fast umgebracht. Es gehört zu der letzten Musik, die er vollendete.
+    status: D
+  - kind: sources
+    items:
+    - 'R. A. Henson, “Maurice Ravel’s illness: a tragedy of lost creativity”, *British Medical Journal* (1988)'
+    - 'Arbie Orenstein, *Ravel: Man and Musician* (1975)'
+    - Roger Nichols, *Ravel* (2011)

@@ -1,0 +1,100 @@
+piece: mendelssohn-symphony-3
+questions:
+  - id: mendelssohn-symphony-3-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In July 1829 Mendelssohn found the opening tune of his “Scottish” Symphony at dusk, in a roofless ruin in Edinburgh. Where?"
+      tr: "Mendelssohn, “İskoç” Senfonisi’nin açılış ezgisini Temmuz 1829’da alacakaranlıkta, Edinburgh’da çatısız bir yıkıntıda buldu. Neresiydi?"
+      de: "Im Juli 1829 fand Mendelssohn die Anfangsmelodie seiner „Schottischen“ in der Abenddämmerung, in einer dachlosen Ruine in Edinburgh. Wo?"
+    options:
+      - { en: The chapel of Holyrood Palace, tr: Holyrood Sarayı’nın şapeli, de: Kapelle des Holyrood-Palastes }
+      - { en: Edinburgh Castle, tr: Edinburgh Kalesi, de: Edinburgh Castle }
+      - { en: St Giles’ Cathedral, tr: St Giles Katedrali, de: St Giles’ Cathedral }
+      - { en: Melrose Abbey, tr: Melrose Manastırı, de: Melrose Abbey }
+    answer: 0
+    fact:
+      en: "He wrote home that the chapel was roofless and overgrown with grass and ivy, and sent the first bars of the tune with the letter."
+      tr: "Ailesine şapelin çatısız, otlar ve sarmaşıklarla kaplı olduğunu yazdı ve mektupla birlikte ezginin ilk ölçülerini gönderdi."
+      de: "Er schrieb nach Hause, der Kapelle fehle das Dach, sie sei von Gras und Efeu überwachsen, und legte die ersten Takte der Melodie bei."
+    links: [mendelssohn-symphony-3]
+    source: "app: content/en/pieces/mendelssohn-symphony-3.md (The big picture); content/research/mendelssohn-symphony-3.md §4"
+
+  - id: mendelssohn-symphony-3-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "How long after that 1829 visit to Scotland did Mendelssohn finish the “Scottish” Symphony?"
+      tr: "Mendelssohn “İskoç” Senfonisi’ni 1829’daki İskoçya gezisinden kaç yıl sonra bitirdi?"
+      de: "Wie lange nach seiner Schottlandreise von 1829 vollendete Mendelssohn die „Schottische“?"
+    options:
+      - { en: One year, tr: Bir yıl, de: Ein Jahr }
+      - { en: Five years, tr: Beş yıl, de: Fünf Jahre }
+      - { en: Thirteen years, tr: On üç yıl, de: Dreizehn Jahre }
+      - { en: Twenty-five years, tr: Yirmi beş yıl, de: Fünfundzwanzig Jahre }
+    answer: 2
+    fact:
+      en: "He worked on it in Italy, gave up after 1831, and finished it in Berlin only on 20 January 1842."
+      tr: "Senfoni üzerinde İtalya’da çalıştı, 1831’den sonra bıraktı ve ancak 20 Ocak 1842’de Berlin’de bitirdi."
+      de: "Er arbeitete in Italien daran, gab nach 1831 auf und vollendete die Sinfonie erst am 20. Januar 1842 in Berlin."
+    links: [mendelssohn-symphony-3]
+    source: "app: content/en/pieces/mendelssohn-symphony-3.md (The big picture)"
+
+  - id: mendelssohn-symphony-3-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In 1842 a British monarch accepted the dedication of Mendelssohn’s “Scottish” Symphony. Who?"
+      tr: "1842’de bir İngiliz hükümdarı Mendelssohn’un “İskoç” Senfonisi’nin kendisine ithaf edilmesini kabul etti. Kim?"
+      de: "1842 nahm ein britisches Staatsoberhaupt die Widmung von Mendelssohns „Schottischer“ an. Wer?"
+    options:
+      - { en: Queen Victoria, tr: Kraliçe Victoria, de: Königin Victoria }
+      - { en: King George IV, tr: Kral IV. George, de: König Georg IV. }
+      - { en: King William IV, tr: Kral IV. William, de: König Wilhelm IV. }
+      - { en: King Edward VII, tr: Kral VII. Edward, de: König Eduard VII. }
+    answer: 0
+    fact:
+      en: "Mendelssohn had conducted the first performance himself, in the Leipzig Gewandhaus on 3 March 1842."
+      tr: "İlk seslendirmeyi Mendelssohn 3 Mart 1842’de Leipzig Gewandhaus’ta kendisi yönetmişti."
+      de: "Die Uraufführung hatte Mendelssohn am 3. März 1842 im Leipziger Gewandhaus selbst dirigiert."
+    links: [mendelssohn-symphony-3]
+    source: "app: content/en/pieces/mendelssohn-symphony-3.md (The big picture)"
+
+  - id: mendelssohn-symphony-3-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The quick second movement sounds Scottish thanks to a jumpy rhythm: a very short note on the beat, then a longer one. What is it called?"
+      tr: "Hızlı ikinci bölüm, sıçrayan bir ritim sayesinde İskoç havası taşır: vuruşta çok kısa bir nota, ardından daha uzun bir nota. Adı ne?"
+      de: "Der rasche zweite Satz klingt schottisch dank eines sprunghaften Rhythmus: ein sehr kurzer Ton auf dem Schlag, dann ein längerer. Wie heißt er?"
+    options:
+      - { en: Scotch snap, tr: İskoç vuruşu, de: Scotch snap }
+      - { en: Hemiola, tr: Hemiola, de: Hemiole }
+      - { en: Dotted march rhythm, tr: Noktalı marş ritmi, de: Punktierter Marschrhythmus }
+      - { en: Habanera rhythm, tr: Habanera ritmi, de: Habanera-Rhythmus }
+    answer: 0
+    fact:
+      en: "Mendelssohn quotes no real Scottish tune; the clarinet melody uses the five-note scale of folk music instead."
+      tr: "Mendelssohn gerçek bir İskoç ezgisi alıntılamaz; klarnet ezgisi bunun yerine halk müziğinin beş notalı dizisini kullanır."
+      de: "Mendelssohn zitiert keine echte schottische Melodie; die Klarinettenweise nutzt stattdessen die Fünftonleiter der Volksmusik."
+    links: [mendelssohn-symphony-3]
+    source: "app: content/en/pieces/mendelssohn-symphony-3.md (II. Vivace non troppo)"
+
+  - id: mendelssohn-symphony-3-q5
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Mendelssohn wrote the title “Scottish” on the score of his Third Symphony."
+      tr: "Efsane mi, gerçek mi? Mendelssohn 3. Senfonisi’nin partisyonuna “İskoç” adını yazdı."
+      de: "Mythos oder Wahrheit? Mendelssohn schrieb den Titel „Schottische“ in die Partitur seiner 3. Sinfonie."
+    answer: myth
+    verdict:
+      en: "Myth. He used the name in a letter home, but never put it on the score or in print."
+      tr: "Efsane. Adı ailesine yazdığı bir mektupta kullandı, ama partisyona ya da basılı nüshaya hiç yazmadı."
+      de: "Mythos. Den Namen gebrauchte er in einem Brief nach Hause, doch weder in der Partitur noch im Druck."
+    fact:
+      en: "It was the last of his five symphonies to be completed but the third to be published, hence the number."
+      tr: "Tamamlanan beş senfonisinin sonuncusudur, ama yayımlanan üçüncüsü olduğu için bu numarayı taşır."
+      de: "Von seinen fünf Sinfonien wurde sie als letzte vollendet, aber als dritte veröffentlicht, daher die Nummer."
+    links: [mendelssohn-symphony-3]
+    source: "app: content/en/pieces/mendelssohn-symphony-3.md (The big picture; Threads)"

@@ -1,0 +1,100 @@
+piece: rachmaninoff-piano-concerto-2
+questions:
+  - id: rachmaninoff-piano-concerto-2-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Rachmaninoff dedicated his Piano Concerto No. 2 to the man who helped him out of a long depression. Who?"
+      tr: "Rahmaninov 2. Piyano Konçertosu’nu onu uzun bir depresyondan çıkaran adama ithaf etti. Kime?"
+      de: "Rachmaninow widmete sein Klavierkonzert Nr. 2 dem Mann, der ihm aus einer langen Depression half. Wem?"
+    options:
+      - { en: "Nikolai Dahl, a physician", tr: "Doktor Nikolay Dal", de: "Dem Arzt Nikolai Dahl" }
+      - { en: "Alexander Siloti, his cousin", tr: "Kuzeni Aleksandr Ziloti", de: "Seinem Cousin Alexander Siloti" }
+      - { en: Pyotr Tchaikovsky, tr: Pyotr Çaykovski, de: Peter Tschaikowsky }
+      - { en: Nikolai Rimsky-Korsakov, tr: Nikolay Rimski-Korsakov, de: Nikolai Rimski-Korsakow }
+    answer: 0
+    fact:
+      en: "From January to April 1900 Rachmaninoff saw Dahl almost daily, for treatment that included hypnosis."
+      tr: "Rahmaninov Ocak–Nisan 1900 arasında, tedavisinde hipnozdan da yararlanan Dal’a neredeyse her gün gitti."
+      de: "Von Januar bis April 1900 ging Rachmaninow fast täglich zu Dahl, dessen Behandlung auch Hypnose einschloss."
+    links: [rachmaninoff-piano-concerto-2]
+    source: "app: content/en/pieces/rachmaninoff-piano-concerto-2.md (The big picture); content/research/rachmaninoff-piano-concerto-2.md §4"
+
+  - id: rachmaninoff-piano-concerto-2-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "How does Rachmaninoff’s Piano Concerto No. 2 begin?"
+      tr: "Rahmaninov’un 2. Piyano Konçertosu nasıl başlıyor?"
+      de: "Wie beginnt Rachmaninows Klavierkonzert Nr. 2?"
+    options:
+      - { en: "Piano alone, with bell-like chords", tr: "Tek başına piyano, çan gibi akorlar", de: "Klavier allein mit Glockenakkorden" }
+      - { en: A loud chord for full orchestra, tr: Tüm orkestradan güçlü bir akor, de: Ein lauter Akkord des Orchesters }
+      - { en: A long horn solo, tr: Uzun bir korno solosu, de: Ein langes Hornsolo }
+      - { en: A roll on the timpani, tr: Timpanide bir tremolo, de: Ein Paukenwirbel }
+    answer: 0
+    fact:
+      en: "The chords sound like Russian church bells; in 1913 Rachmaninoff wrote a whole choral symphony called The Bells."
+      tr: "Akorlar Rus kilise çanları gibi duyuluyor; Rahmaninov 1913’te Çanlar adında koro ve orkestra için koca bir senfoni yazdı."
+      de: "Die Akkorde klingen wie russische Kirchenglocken; 1913 schrieb Rachmaninow eine ganze Chorsinfonie mit dem Titel Die Glocken."
+    links: [rachmaninoff-piano-concerto-2]
+    source: "app: content/en/pieces/rachmaninoff-piano-concerto-2.md (I. Moderato; Threads)"
+
+  - id: rachmaninoff-piano-concerto-2-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Melodies from Rachmaninoff’s Piano Concerto No. 2 were borrowed by a famous 1945 British film. Which?"
+      tr: "Rahmaninov’un 2. Piyano Konçertosu’nun melodileri 1945 tarihli ünlü bir İngiliz filminde kullanıldı. Hangisi?"
+      de: "Melodien aus Rachmaninows Klavierkonzert Nr. 2 wurden in einem berühmten britischen Film von 1945 verwendet. In welchem?"
+    options:
+      - { en: Brief Encounter, tr: Kısa Karşılaşma, de: Begegnung }
+      - { en: The Third Man, tr: Üçüncü Adam, de: Der dritte Mann }
+      - { en: Great Expectations, tr: Büyük Umutlar, de: Geheimnisvolle Erbschaft }
+      - { en: The Red Shoes, tr: Kırmızı Pabuçlar, de: Die roten Schuhe }
+    answer: 0
+    fact:
+      en: "Pop music borrowed it too: “All by Myself” uses a melody from the second movement, “Full Moon and Empty Arms” one from the third."
+      tr: "Pop müzik de ondan ödünç aldı: “All by Myself” ikinci bölümden, “Full Moon and Empty Arms” üçüncü bölümden bir melodi kullanıyor."
+      de: "Auch der Pop bediente sich: „All by Myself“ verwendet eine Melodie aus dem zweiten Satz, „Full Moon and Empty Arms“ eine aus dem dritten."
+    links: [rachmaninoff-piano-concerto-2]
+    source: "app: content/en/pieces/rachmaninoff-piano-concerto-2.md (The big picture); content/research/rachmaninoff-piano-concerto-2.md §4 (Wikipedia, Piano Concerto No. 2)"
+
+  - id: rachmaninoff-piano-concerto-2-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The first movement of Rachmaninoff’s Piano Concerto No. 2 does without something most concertos have. What?"
+      tr: "Rahmaninov’un 2. Piyano Konçertosu’nun birinci bölümünde, konçertoların çoğunda bulunan bir şey yok. Ne?"
+      de: "Dem ersten Satz von Rachmaninows Klavierkonzert Nr. 2 fehlt etwas, das die meisten Konzerte haben. Was?"
+    options:
+      - { en: A solo cadenza, tr: Solo kadans, de: Eine Solokadenz }
+      - { en: A second theme, tr: İkinci tema, de: Ein zweites Thema }
+      - { en: A recapitulation, tr: Yeniden serim, de: Eine Reprise }
+      - { en: A melody for the strings, tr: Yaylılar için bir melodi, de: Eine Melodie für die Streicher }
+    answer: 0
+    fact:
+      en: "Instead, the energy is held back for the moment the dark opening theme returns as a march, with the piano pounding against it."
+      tr: "Bunun yerine enerji, karanlık açılış temasının bir marş olarak geri döndüğü ana saklanıyor; piyano ona karşı kendi ritmini vuruyor."
+      de: "Die Energie wird stattdessen für den Moment aufgespart, in dem das dunkle Anfangsthema als Marsch wiederkehrt und das Klavier dagegen hämmert."
+    links: [rachmaninoff-piano-concerto-2]
+    source: "app: content/en/pieces/rachmaninoff-piano-concerto-2.md (The big picture; I. Moderato); content/research/rachmaninoff-piano-concerto-2.md §4"
+
+  - id: rachmaninoff-piano-concerto-2-q5
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? After the failure of his First Symphony in 1897, Rachmaninoff wrote almost nothing for three years."
+      tr: "Efsane mi, gerçek mi? Birinci Senfoni’si 1897’de başarısız olunca Rahmaninov üç yıl boyunca neredeyse hiçbir şey yazmadı."
+      de: "Mythos oder Wahrheit? Nach dem Misserfolg seiner 1. Sinfonie 1897 schrieb Rachmaninow drei Jahre lang fast nichts."
+    answer: fact
+    verdict:
+      en: "Fact. The critics savaged the symphony, and Rachmaninoff, then 23, fell into depression."
+      tr: "Gerçek. Eleştirmenler senfoniyi yerden yere vurdu; o sırada 23 yaşındaki Rahmaninov depresyona girdi."
+      de: "Wahrheit. Die Kritik verriss die Sinfonie, und der 23-jährige Rachmaninow verfiel in eine Depression."
+    fact:
+      en: "The concerto ended the silence: first heard complete in Moscow in November 1901, it is still his most popular work."
+      tr: "Konçerto bu sessizliği bitirdi: Kasım 1901’de Moskova’da ilk kez tamamıyla çalındı ve bugün de en sevilen eseri."
+      de: "Das Konzert beendete das Schweigen: Im November 1901 in Moskau erstmals vollständig gespielt, ist es bis heute sein beliebtestes Werk."
+    links: [rachmaninoff-piano-concerto-2]
+    source: "app: content/en/pieces/rachmaninoff-piano-concerto-2.md (The big picture); content/research/rachmaninoff-piano-concerto-2.md §4"

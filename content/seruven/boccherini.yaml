@@ -1,0 +1,150 @@
+# Generated from content/drafts/seruven/boccherini.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: boccherini
+moments:
+- id: boccherini-a
+  letter: A
+  free: true
+  year: 1784
+  title:
+    en: A court in the mountains
+    tr: Dağlarda bir saray
+    de: Ein Hof in den Bergen
+  place:
+    en: Arenas de San Pedro · 1784
+    tr: Arenas de San Pedro · 1784
+    de: Arenas de San Pedro · 1784
+  hook_image: boccherini-A
+  cards:
+  - kind: hook
+    text:
+      en: In a small mountain town, Goya paints a prince’s household by candlelight. Somewhere in the group, perhaps, stands the prince’s cellist.
+      tr: Küçük bir dağ kasabasında Goya, bir prensin ev halkını mum ışığında resmediyor. Kalabalığın bir yerinde, belki de prensin çellisti duruyor.
+      de: In einem kleinen Bergstädtchen malt Goya den Hofstaat eines Prinzen bei Kerzenlicht. Irgendwo in der Gruppe steht vielleicht der Cellist des Prinzen.
+    status: P
+  - kind: text
+    text:
+      en: Luigi Boccherini, a cellist from Lucca, had reached Madrid in 1768. From 1770 he served the Infante Don Luis, younger brother of King Charles III, as cellist and composer. He married a soprano from Rome, Clementina Pelliccia.
+      tr: Luccalı çellist Luigi Boccherini 1768’de Madrid’e gelmişti. 1770’ten itibaren Kral III. Carlos’un küçük kardeşi İnfante Don Luis’in hizmetinde çellist ve besteci olarak çalıştı. Romalı bir soprano olan Clementina Pelliccia ile evlendi.
+      de: Luigi Boccherini, ein Cellist aus Lucca, war 1768 nach Madrid gekommen. Ab 1770 diente er dem Infanten Don Luis, dem jüngeren Bruder König Karls III., als Cellist und Komponist. Er heiratete Clementina Pelliccia, eine Sopranistin aus Rom.
+    status: D
+  - kind: text
+    text:
+      en: 'In 1776 Don Luis, nearly fifty, married María Teresa de Vallabriga, a young Aragonese noblewoman far below his rank. The king allowed the match, but on hard terms: the couple and their children had to live away from the court.'
+      tr: '1776’da elli yaşına yaklaşan Don Luis, kendisinden rütbece çok aşağıda, genç bir Aragonlu soylu kadın olan María Teresa de Vallabriga ile evlendi. Kral evliliğe izin verdi, ama ağır bir koşulla: Çift ve çocukları saraydan uzakta yaşayacaktı.'
+      de: '1776 heiratete der fast fünfzigjährige Don Luis María Teresa de Vallabriga, eine junge aragonesische Adlige weit unter seinem Stand. Der König erlaubte die Verbindung, doch zu harten Bedingungen: Das Paar und seine Kinder mussten fern vom Hof leben.'
+    status: D
+  - kind: text
+    text:
+      en: The household settled at Arenas de San Pedro, a small town in the Gredos mountains about 130 kilometres west of Madrid, and Boccherini went with it. There he wrote quartets and quintets, and in 1780 a portrait of Madrid at night.
+      tr: Ev halkı, Madrid’in yaklaşık 130 kilometre batısında, Gredos dağlarındaki küçük Arenas de San Pedro kasabasına yerleşti; Boccherini de onlarla gitti. Orada dörtlüler ve beşliler yazdı, 1780’de de geceleyin Madrid’in bir portresini.
+      de: Der Hofstaat ließ sich in Arenas de San Pedro nieder, einem Städtchen im Gredos-Gebirge, etwa 130 Kilometer westlich von Madrid, und Boccherini zog mit. Dort schrieb er Quartette und Quintette, 1780 auch ein Porträt Madrids bei Nacht.
+    status: D
+  - kind: text
+    text:
+      en: 'In the summer of 1783 the painter Francisco Goya spent a month with the family and painted their portraits. In 1784 he came back with his wife and painted his largest group yet: fourteen people round a candlelit card table, Goya himself at his canvas.'
+      tr: '1783 yazında ressam Francisco Goya aileyle bir ay geçirdi ve portrelerini yaptı. 1784’te eşiyle birlikte geri döndü ve o güne kadarki en büyük grup resmini yaptı: Mum ışığında bir iskambil masasının çevresinde on dört kişi, tuvalinin başında Goya’nın kendisi.'
+      de: 'Im Sommer 1783 verbrachte der Maler Francisco Goya einen Monat bei der Familie und malte ihre Bildnisse. 1784 kam er mit seiner Frau zurück und malte sein bis dahin größtes Gruppenbild: vierzehn Menschen um einen Kartentisch bei Kerzenlicht, Goya selbst an seiner Leinwand.'
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:La_familia_del_infante_don_Luis.jpg
+      credit: Francisco Goya, The Family of the Infante Don Luis, 1784, oil on canvas, 248 × 328 cm, Fondazione Magnani-Rocca, Mamiano di Traversetolo (Parma)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'Is Boccherini in it? Many books name him as the man in the long red coat at the right. The Goya foundation’s catalogue is more careful: that figure may be a butler, the boy’s tutor, or possibly Boccherini.'
+      tr: 'Boccherini de resimde mi? Pek çok kitap onu sağdaki uzun kırmızı ceketli adam olarak gösterir. Goya vakfının kataloğu daha temkinli: Bu figür bir kâhya, oğlanın hocası ya da belki Boccherini olabilir.'
+      de: 'Ist Boccherini auf dem Bild? Viele Bücher sehen in ihm den Mann im langen roten Rock rechts. Der Katalog der Goya-Stiftung ist vorsichtiger: Die Figur könnte ein Haushofmeister sein, der Hauslehrer des Jungen oder vielleicht Boccherini.'
+    status: P
+  - kind: text
+    text:
+      en: The life in the mountains ended in 1785. Clementina died, leaving six children, and on 7 August Don Luis died too. Boccherini returned to Madrid and looked for new patrons, among them the cello-playing heir to the Prussian throne.
+      tr: Dağlardaki hayat 1785’te sona erdi. Clementina altı çocuk bırakarak öldü; 7 Ağustos’ta Don Luis da öldü. Boccherini Madrid’e döndü ve yeni koruyucular aradı; bunlardan biri, çello çalan Prusya veliahdıydı.
+      de: Das Leben in den Bergen endete 1785. Clementina starb und hinterließ sechs Kinder, am 7. August starb auch Don Luis. Boccherini kehrte nach Madrid zurück und suchte neue Gönner, darunter den Cello spielenden preußischen Thronfolger.
+    status: D
+  - kind: listen
+    piece: boccherini-musica-notturna
+    text:
+      en: 'From the mountains, Boccherini looked back at the capital: evening bells, soldiers’ drums, blind beggars and guitars in the streets.'
+      tr: 'Boccherini dağlardan başkente dönüp baktı: Akşam çanları, asker davulları, kör dilenciler ve sokaklarda gitarlar.'
+      de: 'Aus den Bergen blickte Boccherini auf die Hauptstadt zurück: Abendglocken, Soldatentrommeln, blinde Bettler und Gitarren in den Straßen.'
+    status: D
+  - kind: sources
+    items:
+    - Fundación Goya en Aragón, catalogue entry on *The Family of the Infante Don Luis*
+    - Goya to Martín Zapater, 20 September 1783
+    - Wikipedia, “Luigi Boccherini” and “Infante Luis of Spain”
+    - Interlude, “The Life of Luigi Boccherini”
+- id: boccherini-b
+  letter: B
+  free: false
+  year: 1786
+  title:
+    en: Composer to a king, by post
+    tr: Posta yoluyla saray bestecisi
+    de: Hofkomponist per Post
+  place:
+    en: Madrid · January 1786
+    tr: Madrid · Ocak 1786
+    de: Madrid · Januar 1786
+  hook_image: boccherini-B
+  cards:
+  - kind: hook
+    text:
+      en: A cellist in Madrid becomes chamber composer to the heir of Prussia. For eleven years he will serve him by post, apparently without ever going to Berlin.
+      tr: Madrid’deki bir çellist, Prusya veliahdının oda bestecisi oluyor. On bir yıl boyunca ona posta yoluyla hizmet edecek; anlaşılan Berlin’e hiç gitmeden.
+      de: Ein Cellist in Madrid wird Kammerkomponist des preußischen Thronfolgers. Elf Jahre lang wird er ihm mit der Post dienen, offenbar ohne je nach Berlin zu reisen.
+    status: P
+  - kind: text
+    text:
+      en: The heir was Frederick William, nephew of Frederick the Great and a passionate amateur cellist. His library already held almost all of Boccherini’s printed music, and in October 1783 he had written to Madrid to say how much it interested him.
+      tr: Veliaht, Büyük Friedrich’in yeğeni ve tutkulu bir amatör çellist olan Friedrich Wilhelm’di. Kitaplığında Boccherini’nin basılmış eserlerinin neredeyse tamamı vardı; Ekim 1783’te Madrid’e yazıp bu müziğe ne kadar ilgi duyduğunu bildirmişti.
+      de: Der Thronfolger war Friedrich Wilhelm, Neffe Friedrichs des Großen und ein leidenschaftlicher Amateurcellist. Seine Bibliothek besaß schon fast alle gedruckten Werke Boccherinis, und im Oktober 1783 hatte er nach Madrid geschrieben, wie sehr ihn diese Musik interessiere.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Friedrich_Wilhelm_II.,_K%C3%B6nig_von_Preu%C3%9Fen_(Graff_Kopie).jpg
+      credit: After Anton Graff, Frederick William II, King of Prussia, c. 1790, oil on canvas, Preußen-Museum Minden
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: 'In January 1786 the prince made Boccherini his chamber composer. That August he became king. The terms were simple: new music for the royal music room, written for him alone and not to be sold to publishers.'
+      tr: 'Ocak 1786’da prens Boccherini’yi oda bestecisi yaptı. Aynı yılın ağustosunda kral oldu. Koşullar basitti: Kraliyet müzik odası için, yalnızca onun için yazılmış ve yayıncılara satılmayacak yeni eserler.'
+      de: 'Im Januar 1786 ernannte der Prinz Boccherini zu seinem Kammerkomponisten. Im August desselben Jahres wurde er König. Die Bedingungen waren einfach: neue Musik für das königliche Musikzimmer, allein für ihn geschrieben und nicht an Verlage zu verkaufen.'
+    status: P
+  - kind: text
+    text:
+      en: So the scores travelled. From Madrid Boccherini sent quartets, quintets and symphonies to Prussia, about a hundred and ten works in eleven years. They were kept in the king’s palaces in Potsdam and Berlin, and catalogued in December 1795.
+      tr: Böylece partisyonlar yola düştü. Boccherini Madrid’den Prusya’ya dörtlüler, beşliler ve senfoniler gönderdi; on bir yılda yüz on kadar eser. Bunlar kralın Potsdam ve Berlin’deki saraylarında saklandı ve Aralık 1795’te kataloglandı.
+      de: So gingen die Partituren auf Reisen. Aus Madrid schickte Boccherini Quartette, Quintette und Sinfonien nach Preußen, etwa hundertzehn Werke in elf Jahren. Sie wurden in den Schlössern des Königs in Potsdam und Berlin aufbewahrt und im Dezember 1795 katalogisiert.
+    status: P
+  - kind: text
+    text:
+      en: Older books send him to Berlin, but no document puts him there. He stayed in Madrid, where for a time he also directed the orchestra of the Countess-Duchess of Benavente-Osuna, and raised his children there.
+      tr: Eski kitaplar onu Berlin’e gönderir, ama orada olduğunu gösteren hiçbir belge yok. Madrid’de kaldı; bir süre Benavente-Osuna Kontes-Düşesi’nin orkestrasını da yönetti ve çocuklarını orada büyüttü.
+      de: Ältere Bücher schicken ihn nach Berlin, doch kein Dokument belegt ihn dort. Er blieb in Madrid, leitete eine Zeit lang auch das Orchester der Gräfin-Herzogin von Benavente-Osuna und zog dort seine Kinder groß.
+    status: P
+  - kind: text
+    text:
+      en: He was in good company. The cello-playing king also received Haydn’s Opus 50 quartets in 1787, Mozart’s last three string quartets and, in 1796, Beethoven’s two cello sonatas Opus 5, which Beethoven played in Berlin.
+      tr: İyi bir topluluğun içindeydi. Çello çalan kral 1787’de Haydn’ın Opus 50 dörtlülerini, Mozart’ın son üç yaylı dörtlüsünü ve 1796’da Beethoven’ın, Berlin’de kendisinin çaldığı iki Opus 5 çello sonatını da aldı.
+      de: Er befand sich in guter Gesellschaft. Dem Cello spielenden König wurden auch Haydns Quartette op. 50 von 1787 zugeeignet, Mozarts letzte drei Streichquartette und 1796 Beethovens zwei Cellosonaten op. 5, die Beethoven in Berlin spielte.
+    status: D
+  - kind: text
+    text:
+      en: 'Frederick William died in November 1797, and the arrangement ended with him: his son did not renew it. Boccherini had to sell to publishers again. Many of the manuscripts he had posted to Prussia were later lost in the Second World War.'
+      tr: 'Friedrich Wilhelm Kasım 1797’de öldü ve anlaşma onunla birlikte sona erdi: Oğlu yenilemedi. Boccherini eserlerini yeniden yayıncılara satmak zorunda kaldı. Prusya’ya postaladığı el yazmalarının çoğu sonradan İkinci Dünya Savaşı’nda kayboldu.'
+      de: 'Friedrich Wilhelm starb im November 1797, und mit ihm endete die Vereinbarung: Sein Sohn erneuerte sie nicht. Boccherini musste wieder an Verlage verkaufen. Viele der Handschriften, die er nach Preußen geschickt hatte, gingen später im Zweiten Weltkrieg verloren.'
+    status: P
+  - kind: listen
+    piece: boccherini-musica-notturna
+    text:
+      en: That same year, writing to his new publisher, he called this quintet useless outside Spain.
+      tr: Aynı yıl yeni yayıncısına yazarken bu beşliyi İspanya dışında işe yaramaz diye niteledi.
+      de: Im selben Jahr nannte er dieses Quintett in einem Brief an seinen neuen Verleger außerhalb Spaniens nutzlos.
+    status: D
+  - kind: sources
+    items:
+    - Christina Drosopoulou, *Boccherini Online* 6 (2013)
+    - Wikipedia, “Frederick William II of Prussia”, “Prussian Quartets” and “Cello Sonatas Nos. 1 and 2 (Beethoven)”
+    - Interlude, “The Life of Luigi Boccherini”
+    - Baker’s Biographical Dictionary

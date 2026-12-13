@@ -1,0 +1,308 @@
+# Generated from content/drafts/seruven/dvorak.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: dvorak
+moments:
+- id: dvorak-a
+  letter: A
+  free: true
+  year: 1877
+  title:
+    en: "“Poor, besides!”"
+    tr: "“Üstelik yoksul!”"
+    de: "„Nebenbei arm!“"
+  place:
+    en: Vienna · December 1877
+    tr: Viyana · Aralık 1877
+    de: Wien · Dezember 1877
+  hook_image: dvorak-A
+  cards:
+  - kind: hook
+    text:
+      en: Johannes Brahms writes to his publisher about a composer in Prague. Very talented, he says. And poor.
+      tr: Johannes Brahms, yayıncısına Prag’da yaşayan bir besteciden söz ediyor. Çok yetenekli, diyor. Üstelik yoksul.
+      de: Johannes Brahms schreibt seinem Verleger über einen Komponisten in Prag. Sehr begabt, sagt er. Und arm.
+    status: D
+  - kind: text
+    text:
+      en: Antonín Dvořák was the son of a village butcher and innkeeper. For nine years he played the viola in the orchestra of Prague’s Provisional Theatre, for a time under Bedřich Smetana. By 1874 he was a church organist on a tiny wage.
+      tr: Antonín Dvořák bir köy kasabının ve hancısının oğluydu. Dokuz yıl boyunca Prag’daki Geçici Tiyatro’nun orkestrasında viyola çaldı; bir dönem Bedřich Smetana’nın yönetiminde. 1874’te çok az para kazanan bir kilise orgcusuydu.
+      de: Antonín Dvořák war der Sohn eines Dorffleischers und Gastwirts. Neun Jahre lang spielte er Bratsche im Orchester des Prager Interimstheaters, eine Zeit lang unter Bedřich Smetana. 1874 war er Organist an einer Kirche, für einen kärglichen Lohn.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Anton%C3%ADn_Dvo%C5%99%C3%A1k_31.7.1870.jpg
+      credit: Photograph of Dvořák, 1870 (age 28)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: That year he applied for an Austrian state grant for gifted artists without means, and sent in his scores, among them symphonies. The jury in Vienna awarded him 400 gulden, the highest grant, and for the young family a fortune.
+      tr: O yıl Avusturya devletinin yetenekli ama parasız sanatçılara verdiği bursa başvurdu ve aralarında senfonilerin de bulunduğu partisyonlarını gönderdi. Viyana’daki jüri ona en yüksek miktarı, 400 gulden verdi. Genç aile için bu bir servetti.
+      de: Im selben Jahr bewarb er sich um ein österreichisches Staatsstipendium für begabte, mittellose Künstler und reichte seine Partituren ein, darunter Sinfonien. Die Jury in Wien sprach ihm 400 Gulden zu, den höchsten Betrag; für die junge Familie ein Vermögen.
+    status: D
+  - kind: text
+    text:
+      en: He applied again in later years and won again. By then Johannes Brahms sat on the jury and had enjoyed Dvořák’s scores for years. In 1877 Dvořák sent in a set of duets for two sopranos, printed at a patron’s expense.
+      tr: Sonraki yıllarda yeniden başvurdu ve yeniden kazandı. Artık jüride Johannes Brahms da vardı ve yıllardır Dvořák’ın partisyonlarını zevkle inceliyordu. 1877’de Dvořák, bir hamisinin parasıyla basılmış, iki soprano için yazılmış bir düet kitabı gönderdi.
+      de: In den folgenden Jahren bewarb er sich erneut und gewann wieder. Inzwischen saß Johannes Brahms in der Jury und freute sich schon seit Jahren über Dvořáks Partituren. 1877 reichte Dvořák einen Band Duette für zwei Soprane ein, gedruckt auf Kosten eines Gönners.
+    status: D
+  - kind: quote
+    text:
+      en: "“In any case he is a very talented man. Poor, besides! And I ask you to bear that in mind!”"
+      tr: "“Her hâlükârda çok yetenekli biri. Üstelik yoksul! Bunu göz önünde bulundurmanızı rica ederim!”"
+      de: "„Jedenfalls ist er ein sehr talentvoller Mensch. Nebenbei arm! Und bitte ich das zu bedenken!“"
+    original: "„Jedenfalls ist er ein sehr talentvoller Mensch. Nebenbei arm! Und bitte ich das zu bedenken!“"
+    attribution:
+      en: Johannes Brahms to his publisher Fritz Simrock, December 1877
+      tr: Johannes Brahms’tan yayıncısı Fritz Simrock’a, Aralık 1877
+      de: Johannes Brahms an seinen Verleger Fritz Simrock, Dezember 1877
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Johannes_Brahms_(1833%E2%80%931897)_ca_1875.jpg
+      credit: Luckhardt’s photograph of Brahms, c. 1875
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Simrock printed the duets early in 1878, paying no fee, and asked for something in the same national spirit. Dvořák wrote a set of Slavonic Dances for piano duet. On 15 November 1878 a Berlin critic praised their “heavenly naturalness”.
+      tr: Simrock düetleri 1878’in başında, telif ödemeden bastı ve aynı ulusal havada yeni bir eser istedi. Dvořák piyano dört el için bir dizi Slav Dansı yazdı. 15 Kasım 1878’de Berlinli bir eleştirmen bu dansların “ilahi doğallığını” övdü.
+      de: Simrock druckte die Duette Anfang 1878, ohne ein Honorar zu zahlen, und bat um etwas im selben nationalen Geist. Dvořák schrieb Slawische Tänze für Klavier zu vier Händen. Am 15. November 1878 rühmte ein Berliner Kritiker ihre „himmlische Natürlichkeit“.
+    status: P
+  - kind: text
+    text:
+      en: Music shops in Germany could hardly meet the demand, and Dvořák’s name was soon known across Europe. He and Brahms became lifelong friends. Simrock published his music for years, though the two often quarrelled over fees.
+      tr: Almanya’daki müzik dükkânları talebe yetişemedi; Dvořák’ın adı kısa sürede bütün Avrupa’da duyuldu. Brahms’la ömür boyu dost kaldılar. Simrock yıllarca onun eserlerini yayımladı, ama ikisi ücret yüzünden sık sık tartıştı.
+      de: Die Musikalienhandlungen in Deutschland kamen mit der Nachfrage kaum nach, und Dvořáks Name war bald in ganz Europa bekannt. Mit Brahms verband ihn fortan eine lebenslange Freundschaft. Simrock verlegte seine Werke über Jahre, auch wenn beide oft ums Honorar stritten.
+    status: D
+  - kind: listen
+    piece: dvorak-serenade-for-strings
+    text:
+      en: In May 1875, a few months after his first grant, Dvořák wrote a serenade for strings in about twelve days.
+      tr: Mayıs 1875’te, ilk bursundan birkaç ay sonra, Dvořák yaylılar için bir serenatı on iki gün kadar bir sürede yazdı.
+      de: Im Mai 1875, wenige Monate nach dem ersten Stipendium, schrieb Dvořák in rund zwölf Tagen eine Serenade für Streichorchester.
+    status: D
+  - kind: sources
+    items:
+    - Brahms to Fritz Simrock, December 1877, in *Johannes Brahms Briefwechsel*, vol. X, ed. Max Kalbeck (1917)
+    - Louis Ehlert, *National-Zeitung*, Berlin, 15 November 1878
+    - Antonín Dvořák Museum, antonin-dvorak.cz
+- id: dvorak-b
+  letter: B
+  free: false
+  year: 1884
+  title:
+    en: Twelve thousand listeners
+    tr: On iki bin dinleyici
+    de: Zwölftausend Zuhörer
+  place:
+    en: Royal Albert Hall, London · 13 March 1884
+    tr: Royal Albert Hall, Londra · 13 Mart 1884
+    de: Royal Albert Hall, London · 13. März 1884
+  hook_image: dvorak-B
+  cards:
+  - kind: hook
+    text:
+      en: Antonín Dvořák, 42, conducts his Stabat Mater. More than 800 singers stand before him.
+      tr: 42 yaşındaki Antonín Dvořák, Stabat Mater’ini yönetiyor. Karşısında 800’den fazla şarkıcı var.
+      de: Antonín Dvořák, 42, dirigiert sein Stabat Mater. Vor ihm stehen mehr als 800 Sängerinnen und Sänger.
+    status: D
+  - kind: text
+    text:
+      en: The work, it is often said, began in grief. In August 1875 the Dvořáks lost their two-day-old daughter, Josefa. Early in 1876 he sketched a Stabat Mater, the medieval poem of Mary at the cross. Recent scholars doubt the link.
+      tr: Sık anlatıldığına göre eser bir yastan doğdu. Ağustos 1875’te Dvořák ailesi iki günlük kızları Josefa’yı kaybetti. 1876’nın başında Dvořák, Meryem’in çarmıhın dibindeki acısını anlatan Orta Çağ şiiri Stabat Mater’in taslağını yazdı. Günümüz araştırmacıları bu bağı sorguluyor.
+      de: Oft heißt es, das Werk sei aus Trauer entstanden. Im August 1875 verloren die Dvořáks ihre zwei Tage alte Tochter Josefa. Anfang 1876 skizzierte er ein Stabat Mater, das mittelalterliche Gedicht von Maria unter dem Kreuz. Die neuere Forschung bezweifelt diesen Zusammenhang.
+    status: P
+  - kind: text
+    text:
+      en: In 1877 a harder blow came. In August their eleven-month-old daughter Růžena died of poisoning; within a month their little son Otakar died of smallpox. That autumn Dvořák took up the sketch again and finished the score.
+      tr: 1877’de daha ağır bir darbe geldi. Ağustosta on bir aylık kızları Růžena zehirlenerek öldü; bir ay geçmeden küçük oğulları Otakar da çiçek hastalığından hayatını kaybetti. O sonbahar Dvořák taslağı yeniden ele aldı ve eseri tamamladı.
+      de: 1877 kam ein noch schwererer Schlag. Im August starb die elf Monate alte Tochter Růžena an einer Vergiftung, binnen eines Monats der kleine Sohn Otakar an den Pocken. In jenem Herbst nahm Dvořák die Skizze wieder auf und vollendete die Partitur.
+    status: D
+  - kind: text
+    text:
+      en: The Stabat Mater was first heard in Prague in 1880. In London, Joseph Barnby conducted it on 10 March 1883 with such success that Dvořák was invited to conduct it there himself the following year. It was his first journey to England.
+      tr: Stabat Mater ilk kez 1880’de Prag’da seslendirildi. Londra’da Joseph Barnby 10 Mart 1883’te eseri yönetti; başarı öyle büyüktü ki Dvořák ertesi yıl onu orada bizzat yönetmeye çağrıldı. Bu, İngiltere’ye ilk yolculuğuydu.
+      de: Uraufgeführt wurde das Stabat Mater 1880 in Prag. In London dirigierte es Joseph Barnby am 10. März 1883, mit solchem Erfolg, dass man Dvořák einlud, es im folgenden Jahr selbst dort zu leiten. Es war seine erste Reise nach England.
+    status: D
+  - kind: text
+    text:
+      en: 'He wrote to his Prague publisher that the hall could seat 12,000 people, and he counted the choir: 250 sopranos, 160 altos, 180 tenors, 250 basses. The ovation, he added, moved him so much that he could not say a word.'
+      tr: 'Prag’daki yayıncısına salonun 12.000 kişi alabildiğini yazdı ve koroyu da saydı: 250 soprano, 160 alto, 180 tenor, 250 bas. Konserden sonraki alkışın onu öyle duygulandırdığını ekledi ki tek kelime edememişti.'
+      de: 'Seinem Prager Verleger schrieb er, der Saal fasse 12.000 Menschen, und er zählte den Chor: 250 Sopran-, 160 Alt-, 180 Tenor- und 250 Bassstimmen. Der Beifall, fügte er hinzu, habe ihn so bewegt, dass er kein Wort herausbrachte.'
+    status: P
+  - kind: text
+    text:
+      en: To his father, the village butcher and innkeeper, he wrote that he had lived through a triumph that very few foreigners ever see. That June the Philharmonic Society of London made him an honorary member and asked him for a new symphony.
+      tr: Köy kasabı ve hancı olan babasına, pek az yabancının yaşayabildiği bir zafer yaşadığını yazdı. O haziran Londra Filarmoni Derneği onu onursal üye yaptı ve ondan yeni bir senfoni istedi.
+      de: Seinem Vater, dem Fleischer und Gastwirt vom Dorf, schrieb er, er habe einen Triumph erlebt, wie ihn nur sehr wenige Ausländer erleben. Im Juni ernannte ihn die Philharmonic Society of London zum Ehrenmitglied und bat ihn um eine neue Sinfonie.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Anton%C3%ADn_Dvo%C5%99%C3%A1k_with_his_wife_Anna_in_London,_1886.jpg
+      credit: Dvořák with Anna in London, 1886
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: England became his second musical home. He came back eight more times, wrote large choral works for its festivals, and in 1891 Cambridge made him an honorary doctor.
+      tr: İngiltere onun ikinci müzik yurdu oldu. Oraya sekiz kez daha gitti, festivalleri için büyük koro eserleri yazdı ve 1891’de Cambridge Üniversitesi ona fahri doktora verdi.
+      de: England wurde seine zweite musikalische Heimat. Er kehrte noch achtmal zurück, schrieb große Chorwerke für die dortigen Festivals, und 1891 verlieh ihm Cambridge die Ehrendoktorwürde.
+    status: D
+  - kind: listen
+    piece: dvorak-symphony-7
+    text:
+      en: The symphony London asked for became his darkest. He conducted its premiere there on 22 April 1885.
+      tr: Londra’nın istediği senfoni, onun en karanlık senfonisi oldu. İlk seslendirmesini 22 Nisan 1885’te orada kendisi yönetti.
+      de: Die Sinfonie, um die London gebeten hatte, wurde seine dunkelste. Die Uraufführung dort dirigierte er am 22. April 1885 selbst.
+    status: D
+  - kind: sources
+    items:
+    - Dvořák’s letters to Velebín Urbánek (14 March 1884) and to his father (21 March 1884)
+    - Antonín Dvořák Museum, antonin-dvorak.cz (*Stabat Mater*
+    - "“Heading towards England”)"
+- id: dvorak-d
+  letter: D
+  free: false
+  year: 1888
+  title:
+    en: A friend from Russia
+    tr: Rusya’dan bir dost
+    de: Ein Freund aus Russland
+  place:
+    en: Prague · February 1888
+    tr: Prag · Şubat 1888
+    de: Prag · Februar 1888
+  hook_image: dvorak-D
+  cards:
+  - kind: hook
+    text:
+      en: Tchaikovsky has come to conduct his own music. The next morning Antonín Dvořák calls on him and stays for two hours.
+      tr: Çaykovski kendi eserlerini yönetmek için şehre gelmiş. Ertesi sabah Antonín Dvořák onu ziyaret ediyor ve iki saat kalıyor.
+      de: Tschaikowsky ist gekommen, um eigene Werke zu dirigieren. Am nächsten Morgen besucht ihn Antonín Dvořák und bleibt zwei Stunden.
+    status: D
+  - kind: text
+    text:
+      en: 'Tchaikovsky, 47, was on his first big tour abroad as a conductor of his own works: Leipzig, Hamburg, Berlin, then Prague, Paris and London. Dvořák, a year younger, had been known across Europe for ten years. The two had never met.'
+      tr: '47 yaşındaki Çaykovski, kendi eserlerini yöneten bir şef olarak ilk büyük yurt dışı turnesindeydi: Leipzig, Hamburg, Berlin, ardından Prag, Paris ve Londra. Ondan bir yaş küçük Dvořák on yıldır bütün Avrupa’da tanınıyordu. İkisi daha önce hiç karşılaşmamıştı.'
+      de: 'Tschaikowsky, 47, war auf seiner ersten großen Auslandstournee als Dirigent eigener Werke: Leipzig, Hamburg, Berlin, dann Prag, Paris und London. Dvořák, ein Jahr jünger, war seit zehn Jahren in ganz Europa bekannt. Begegnet waren sich die beiden noch nie.'
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Tchaikovsky_by_Reutlinger.jpg
+      credit: Reutlinger’s Tchaikovsky, 1888
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: In the days that followed Tchaikovsky dined with the Dvořáks at home and, at an artists’ evening in his honour, heard Dvořák’s new piano quintet. In his diary he described Anna Dvořáková as a simple, likeable woman and a splendid housewife.
+      tr: Sonraki günlerde Çaykovski, Dvořák ailesinin evinde yemek yedi; onuruna düzenlenen bir sanatçılar akşamında da Dvořák’ın yeni piyanolu beşlisini dinledi. Günlüğüne Anna Dvořáková’yı sade, sevimli bir kadın ve çok iyi bir ev hanımı olarak yazdı.
+      de: In den folgenden Tagen aß Tschaikowsky bei den Dvořáks zu Hause und hörte bei einem Künstlerabend zu seinen Ehren Dvořáks neues Klavierquintett. In seinem Tagebuch beschrieb er Anna Dvořáková als schlichte, liebenswürdige Frau und vortreffliche Hausfrau.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Anton%C3%ADn_Dvo%C5%99%C3%A1k_with_his_wife_Anna_in_London,_1886.jpg
+      credit: Dvořák with Anna in London, 1886
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: Dvořák came to his rehearsals, and Tchaikovsky noted how kind he was. They exchanged gifts. Dvořák gave him the score of his D minor symphony, today’s No. 7, with a warm inscription; Tchaikovsky gave a photograph inscribed to his dear and deeply esteemed friend.
+      tr: Dvořák provalarına geldi; Çaykovski onun ne kadar nazik olduğunu not etti. Birbirlerine armağanlar verdiler. Dvořák, bugün 7. Senfoni olarak bilinen Re minör senfonisinin partisyonunu sıcak bir ithafla verdi. Çaykovski de sevgili ve derinden saygı duyduğu dostuna ithaf ettiği bir fotoğrafını armağan etti.
+      de: 'Dvořák kam zu seinen Proben, und Tschaikowsky vermerkte, wie freundlich er war. Sie tauschten Geschenke: Dvořák gab ihm die Partitur seiner d-Moll-Sinfonie, heute die Nr. 7, mit einer herzlichen Widmung; Tschaikowsky schenkte ihm eine Fotografie, gewidmet seinem lieben und hochverehrten Freund.'
+    status: D
+  - kind: text
+    text:
+      en: Tchaikovsky later counted his days in Prague among the happiest of his life. In December 1888 he came back to conduct *Eugene Onegin* at the National Theatre, the opera’s first performance outside Russia. Dvořák was in the audience, deeply impressed.
+      tr: Çaykovski, Prag’da geçirdiği günleri sonradan hayatının en mutlu günleri arasında saydı. Aralık 1888’de Ulusal Tiyatro’da *Yevgeni Onegin*’i yönetmek için geri döndü; bu, operanın Rusya dışındaki ilk seslendirilişiydi. Dvořák da salondaydı ve çok etkilendi.
+      de: Tschaikowsky zählte die Prager Tage später zu den glücklichsten seines Lebens. Im Dezember 1888 kam er zurück, um am Nationaltheater *Eugen Onegin* zu dirigieren, die erste Aufführung der Oper außerhalb Russlands. Dvořák saß im Publikum und war tief beeindruckt.
+    status: D
+  - kind: text
+    text:
+      en: On 14 January 1889 Dvořák wrote to him in Czech. None of Tchaikovsky’s works, he said, had pleased him as much as *Onegin*, a work full of warm feeling and poetry. In the theatre, he wrote, he felt carried into another world.
+      tr: '14 Ocak 1889’da Dvořák ona Çekçe bir mektup yazdı. Çaykovski’nin hiçbir eserinin onu *Onegin* kadar sevindirmediğini söylüyordu: Sıcak duygu ve şiirle dolu bir eserdi bu. Tiyatroda kendini başka bir dünyaya taşınmış hissettiğini de yazdı.'
+      de: Am 14. Januar 1889 schrieb Dvořák ihm auf Tschechisch. Kein Werk Tschaikowskys habe ihm so gefallen wie *Onegin*, ein Werk voll warmer Empfindung und Poesie. Im Theater fühle er sich in eine andere Welt versetzt.
+    status: D
+  - kind: text
+    text:
+      en: 'Tchaikovsky was already arranging for him to conduct in Russia, and Dvořák started Russian lessons. In March 1890 he conducted his own music in Moscow and St Petersburg. His host could not be there: Tchaikovsky was in Italy, writing an opera.'
+      tr: 'Çaykovski onun Rusya’da konser yönetmesi için çoktan girişimlere başlamıştı; Dvořák da Rusça dersleri almaya başladı. Mart 1890’da Moskova’da ve St. Petersburg’da kendi eserlerini yönetti. Ev sahibi orada olamadı: Çaykovski İtalya’da bir opera yazıyordu.'
+      de: 'Tschaikowsky bemühte sich bereits, ihn zu Konzerten nach Russland zu holen, und Dvořák nahm Russischunterricht. Im März 1890 dirigierte er eigene Werke in Moskau und Sankt Petersburg. Sein Gastgeber konnte nicht dabei sein: Tschaikowsky war in Italien und schrieb an einer Oper.'
+    status: D
+  - kind: listen
+    piece: dvorak-piano-quintet-2
+    text:
+      en: The quintet Tchaikovsky heard in Prague that February had been played for the first time only a little over a month before.
+      tr: Çaykovski’nin o şubat Prag’da dinlediği beşli, ilk kez yalnızca bir ay kadar önce çalınmıştı.
+      de: Das Quintett, das Tschaikowsky in jenem Februar in Prag hörte, war erst gut einen Monat zuvor uraufgeführt worden.
+    status: D
+  - kind: sources
+    items:
+    - Tchaikovsky’s diary and his letter to Modest Tchaikovsky, February 1888
+    - Dvořák to Tchaikovsky, 14 January 1889
+    - R. J. Wiley, “Chaikovskii’s Visit to Prague in 1888”, *Slavic Review* (1981)
+    - Tchaikovsky Research
+    - Antonín Dvořák Museum, antonin-dvorak.cz
+- id: dvorak-c
+  letter: C
+  free: false
+  year: 1893
+  title:
+    en: Burleigh’s songs
+    tr: Burleigh’nin şarkıları
+    de: Burleighs Lieder
+  place:
+    en: New York · 1893
+    tr: New York · 1893
+    de: New York · 1893
+  hook_image: dvorak-C
+  cards:
+  - kind: hook
+    text:
+      en: A young Black student sings spirituals for the director of his school, Antonín Dvořák. Dvořák wants to hear more.
+      tr: Genç, siyahi bir öğrenci, okulunun yöneticisi Antonín Dvořák’a spiritüeller söylüyor. Dvořák daha fazlasını dinlemek istiyor.
+      de: Ein junger Schwarzer Student singt dem Direktor seiner Schule, Antonín Dvořák, Spirituals vor. Dvořák will mehr hören.
+    status: P
+  - kind: text
+    text:
+      en: Dvořák had come to New York in September 1892 to direct the National Conservatory of Music, founded by Jeannette Thurber. She paid him 15,000 dollars a year. Her school set out to train women and Black students too, gifted ones often without fees.
+      tr: Dvořák, Jeannette Thurber’in kurduğu Ulusal Müzik Konservatuvarı’nı yönetmek için Eylül 1892’de New York’a gelmişti. Thurber ona yılda 15.000 dolar ödüyordu. Okul kadınları ve siyahi öğrencileri de yetiştirmeyi amaçlıyordu; yetenekliler çoğu zaman ücret ödemiyordu.
+      de: Dvořák war im September 1892 nach New York gekommen, um das von Jeannette Thurber gegründete National Conservatory of Music zu leiten. Sie zahlte ihm 15.000 Dollar im Jahr. Die Schule wollte ausdrücklich auch Frauen und Schwarze Studierende ausbilden, Begabte oft ohne Gebühren.
+    status: P
+  - kind: text
+    text:
+      en: Harry T. Burleigh, born in 1866 in Erie, Pennsylvania, had arrived in 1892 on a scholarship. To pay his way he did odd jobs around the building, and he played double bass in the school orchestra. He had a fine baritone voice.
+      tr: 1866’da Pennsylvania’nın Erie kentinde doğan Harry T. Burleigh, okula 1892’de bursla girmişti. Geçimini sağlamak için binada ufak tefek işler yapıyor, okul orkestrasında kontrbas çalıyordu. Güzel bir bariton sesi vardı.
+      de: Harry T. Burleigh, 1866 in Erie (Pennsylvania) geboren, war 1892 mit einem Stipendium gekommen. Um sich über Wasser zu halten, übernahm er Gelegenheitsarbeiten im Haus, und im Schulorchester spielte er Kontrabass. Er hatte eine schöne Baritonstimme.
+    status: P
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Harry_T_Burleigh,_March_1917_(PORTRAITS_293).jpg
+      credit: Mishkin Studio, Burleigh, 1917
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: The story goes that Dvořák heard him singing as he worked in the corridors. Burleigh later recalled singing the old spirituals for him very often; Dvořák, he said, steeped himself in their spirit before writing themes of his own.
+      tr: Anlatılana göre Dvořák onu koridorlarda çalışırken şarkı söylerken duydu. Burleigh yıllar sonra eski spiritüelleri ona çok sık söylediğini anlattı. Ona göre Dvořák, kendi temalarını yazmadan önce bu ezgilerin ruhuna iyice doymuştu.
+      de: Der Überlieferung nach hörte Dvořák ihn bei der Arbeit in den Gängen singen. Burleigh erinnerte sich später, er habe ihm die alten Spirituals sehr oft vorgesungen; Dvořák habe sich, so Burleigh, ganz mit ihrem Geist erfüllt, bevor er eigene Themen schrieb.
+    status: L
+  - kind: text
+    text:
+      en: In May 1893 Dvořák told the New York Herald that in these melodies he found all that was needed for a great and noble school of music. America’s own music, he argued, should be built on them.
+      tr: Mayıs 1893’te Dvořák, New York Herald gazetesine büyük ve soylu bir müzik okulu için gereken her şeyi bu ezgilerde bulduğunu söyledi. Ona göre Amerika’nın kendi müziği bunların üzerine kurulmalıydı.
+      de: Im Mai 1893 sagte Dvořák dem *New York Herald*, in diesen Melodien finde er alles, was eine große und edle Schule der Musik brauche. Amerikas eigene Musik, meinte er, solle auf ihnen aufbauen.
+    status: P
+  - kind: text
+    text:
+      en: The remark caused a storm on both sides of the Atlantic. Newspapers asked musicians in Vienna and Berlin for their views, and some American composers resented a visiting Bohemian telling them where their music should come from.
+      tr: Bu söz Atlantik’in iki yakasında fırtına kopardı. Gazeteler Viyana’daki ve Berlin’deki müzisyenlerin görüşünü sordu. Bazı Amerikalı besteciler de konuk bir Bohemyalının, müziklerini nerede aramaları gerektiğini onlara söylemesine içerledi.
+      de: Die Äußerung löste auf beiden Seiten des Atlantiks einen Sturm aus. Zeitungen fragten Musiker in Wien und Berlin nach ihrer Meinung, und manche amerikanischen Komponisten ärgerten sich, dass ihnen ein Böhme auf Besuch vorschreiben wollte, woher ihre Musik kommen solle.
+    status: D
+  - kind: text
+    text:
+      en: In 1893 Burleigh also helped copy out the orchestral parts of the symphony Dvořák had just finished. He became a celebrated singer and arranger, and his settings of spirituals, such as “Deep River” (1916), carried them into the concert hall.
+      tr: Burleigh 1893’te Dvořák’ın yeni bitirdiği senfoninin orkestra partilerinin kopyalanmasına da yardım etti. Sonraki yıllarda tanınmış bir şarkıcı ve düzenlemeci oldu; “Deep River” (1916) gibi spiritüel düzenlemeleri bu ezgileri konser salonlarına taşıdı.
+      de: 1893 half Burleigh auch, die Orchesterstimmen der Sinfonie abzuschreiben, die Dvořák gerade beendet hatte. Später wurde er ein gefeierter Sänger und Arrangeur; seine Bearbeitungen von Spirituals wie „Deep River“ (1916) brachten diese Lieder in den Konzertsaal.
+    status: D
+  - kind: listen
+    piece: dvorak-symphony-9
+    text:
+      en: The symphony was first heard at Carnegie Hall on 16 December 1893. Whether it quotes a spiritual is still debated; the famous slow tune is Dvořák’s own.
+      tr: Senfoni ilk kez 16 Aralık 1893’te Carnegie Hall’da seslendirildi. Bir spiritüelden alıntı yapıp yapmadığı hâlâ tartışılıyor; ünlü ağır bölüm ezgisi ise Dvořák’ın kendi buluşu.
+      de: Die Sinfonie wurde am 16. Dezember 1893 in der Carnegie Hall uraufgeführt. Ob sie ein Spiritual zitiert, ist bis heute umstritten; die berühmte Melodie des langsamen Satzes stammt von Dvořák selbst.
+    status: P
+  - kind: sources
+    items:
+    - "*New York Herald*, 21 May 1893"
+    - Harry T. Burleigh’s recollections of Dvořák
+    - 'Jean E. Snyder, *Harry T. Burleigh: From the Spiritual to the Harlem Renaissance* (2016)'
+    - dvoraknyc.org

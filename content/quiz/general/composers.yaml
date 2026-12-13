@@ -1,0 +1,1214 @@
+topic: composers
+questions:
+  - id: composers-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In 1792 the young Beethoven moved from Bonn to Vienna to study with which composer?"
+      tr: "Genç Beethoven 1792’de kiminle çalışmak için Bonn’dan Viyana’ya taşındı?"
+      de: "Bei welchem Komponisten wollte der junge Beethoven studieren, als er 1792 von Bonn nach Wien zog?"
+    options:
+      - { en: "Wolfgang Amadeus Mozart", tr: "Wolfgang Amadeus Mozart", de: "Wolfgang Amadeus Mozart" }
+      - { en: "Joseph Haydn", tr: "Joseph Haydn", de: "Joseph Haydn" }
+      - { en: "Luigi Boccherini", tr: "Luigi Boccherini", de: "Luigi Boccherini" }
+      - { en: "Carl Philipp Emanuel Bach", tr: "Carl Philipp Emanuel Bach", de: "Carl Philipp Emanuel Bach" }
+    answer: 1
+    fact:
+      en: "Mozart had died in Vienna eleven months earlier; Haydn had just come back from his first visit to London."
+      tr: "Mozart on bir ay önce Viyana’da ölmüştü; Haydn ise ilk Londra yolculuğundan yeni dönmüştü."
+      de: "Mozart war elf Monate zuvor in Wien gestorben; Haydn war gerade von seiner ersten Londonreise zurückgekehrt."
+    links: [beethoven-piano-sonata-8, haydn-symphony-94]
+    source: "app: content/composers.yaml (beethoven, haydn, mozart: bio); content/drafts/seruven/beethoven.md (E)"
+
+  - id: composers-q2
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Beethoven, Schubert and the young Liszt all had lessons from the same Vienna court composer. Who?"
+      tr: "Beethoven, Schubert ve genç Liszt aynı Viyana saray bestecisinden ders aldı. Kimdi?"
+      de: "Beethoven, Schubert und der junge Liszt nahmen alle Unterricht beim selben Wiener Hofkomponisten. Bei wem?"
+    options:
+      - { en: "Joseph Haydn", tr: "Joseph Haydn", de: "Joseph Haydn" }
+      - { en: "Wolfgang Amadeus Mozart", tr: "Wolfgang Amadeus Mozart", de: "Wolfgang Amadeus Mozart" }
+      - { en: "Antonio Salieri", tr: "Antonio Salieri", de: "Antonio Salieri" }
+      - { en: "Christoph Willibald Gluck", tr: "Christoph Willibald Gluck", de: "Christoph Willibald Gluck" }
+    answer: 2
+    fact:
+      en: "Salieri taught all but his wealthiest pupils for nothing; Beethoven dedicated his first violin sonatas, Op. 12, to him."
+      tr: "Salieri en varlıklıları dışında bütün öğrencilerine ücretsiz ders verdi; Beethoven ilk keman sonatlarını (Op. 12) ona adadı."
+      de: "Salieri unterrichtete alle außer den wohlhabendsten Schülern umsonst; Beethoven widmete ihm seine ersten Violinsonaten op. 12."
+    links: [salieri-requiem]
+    source: "app: content/composers.yaml (salieri, schubert, liszt: bio)"
+
+  - id: composers-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In 1853 a famous composer published an article hailing the 20-year-old Brahms as the future of music. Who?"
+      tr: "1853’te ünlü bir besteci, 20 yaşındaki Brahms’ı müziğin geleceği olarak selamlayan bir makale yayımladı. Kimdi?"
+      de: "1853 feierte ein berühmter Komponist den 20-jährigen Brahms in einem Artikel als die Zukunft der Musik. Wer?"
+    options:
+      - { en: "Franz Liszt", tr: "Franz Liszt", de: "Franz Liszt" }
+      - { en: "Richard Wagner", tr: "Richard Wagner", de: "Richard Wagner" }
+      - { en: "Robert Schumann", tr: "Robert Schumann", de: "Robert Schumann" }
+      - { en: "Felix Mendelssohn", tr: "Felix Mendelssohn", de: "Felix Mendelssohn Bartholdy" }
+    answer: 2
+    fact:
+      en: "The praise was also a burden: Brahms worked on his First Symphony for about twenty years, and it was premiered only in 1876."
+      tr: "Övgü bir yüke de dönüştü: Brahms 1. Senfoni’si üzerinde yaklaşık yirmi yıl çalıştı; eser ancak 1876’da seslendirildi."
+      de: "Das Lob war auch eine Last: Brahms arbeitete rund zwanzig Jahre an seiner 1. Sinfonie, die erst 1876 uraufgeführt wurde."
+    links: [brahms-symphony-1]
+    source: "app: content/composers.yaml (brahms, schumann: bio)"
+
+  - id: composers-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Which Italian took orchestration lessons from Rimsky-Korsakov while playing principal viola in the St Petersburg opera orchestra?"
+      tr: "St. Petersburg’daki opera orkestrasında başviyolacıyken Rimski-Korsakov’dan orkestrasyon dersi alan İtalyan besteci kimdi?"
+      de: "Welcher Italiener nahm als Solobratscher des Opernorchesters in Sankt Petersburg Orchestrierungsunterricht bei Rimski-Korsakow?"
+    options:
+      - { en: "Ottorino Respighi", tr: "Ottorino Respighi", de: "Ottorino Respighi" }
+      - { en: "Giacomo Puccini", tr: "Giacomo Puccini", de: "Giacomo Puccini" }
+      - { en: "Ferruccio Busoni", tr: "Ferruccio Busoni", de: "Ferruccio Busoni" }
+      - { en: "Pietro Mascagni", tr: "Pietro Mascagni", de: "Pietro Mascagni" }
+    answer: 0
+    fact:
+      en: "When Respighi finished his studies in 1901, his teacher Giuseppe Martucci said: “Respighi is not a pupil, Respighi is a master.”"
+      tr: "Respighi 1901’de kompozisyon öğrenimini bitirdiğinde hocası Giuseppe Martucci, “Respighi bir öğrenci değil, bir ustadır” dedi."
+      de: "Als Respighi 1901 sein Studium abschloss, sagte sein Lehrer Giuseppe Martucci: „Respighi ist kein Schüler, Respighi ist ein Meister.“"
+    links: [respighi-pines-of-rome]
+    source: "app: content/composers.yaml (respighi, rimsky-korsakov: bio)"
+
+  - id: composers-q5
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Who became the young Stravinsky’s teacher and mentor in 1902 and stayed so until his own death in 1908?"
+      tr: "1902’de genç Stravinski’nin hocası ve yol göstericisi olan, 1908’deki ölümüne dek de öyle kalan besteci kimdi?"
+      de: "Wer wurde 1902 Lehrer und Mentor des jungen Strawinsky und blieb es bis zu seinem Tod 1908?"
+    options:
+      - { en: "Pyotr Ilyich Tchaikovsky", tr: "Pyotr İlyiç Çaykovski", de: "Pjotr Iljitsch Tschaikowsky" }
+      - { en: "Modest Mussorgsky", tr: "Modest Musorgski", de: "Modest Mussorgski" }
+      - { en: "Alexander Borodin", tr: "Aleksandr Borodin", de: "Alexander Borodin" }
+      - { en: "Nikolai Rimsky-Korsakov", tr: "Nikolay Rimski-Korsakov", de: "Nikolai Rimski-Korsakow" }
+    answer: 3
+    fact:
+      en: "Stravinsky grew up among singers and scores: his father, Fyodor, was a leading bass at the Mariinsky Theatre."
+      tr: "Stravinski şarkıcıların ve notaların arasında büyüdü: Babası Fyodor, Mariinski Tiyatrosu’nun önde gelen baslarındandı."
+      de: "Strawinsky wuchs zwischen Sängern und Partituren auf: Sein Vater Fjodor war ein führender Bassist am Mariinski-Theater."
+    links: [stravinsky-firebird-suite, rimsky-korsakov-scheherazade]
+    source: "app: content/composers.yaml (stravinsky, rimsky-korsakov: bio)"
+
+  - id: composers-q6
+    format: four
+    difficulty: medium
+    prompt:
+      en: "At the École Niedermeyer in Paris, who was Gabriel Fauré’s piano teacher and later his friend for life?"
+      tr: "Paris’teki École Niedermeyer’de Gabriel Fauré’nin piyano öğretmeni olan ve sonra ömür boyu dostu kalan kimdi?"
+      de: "Wer war an der Pariser École Niedermeyer Gabriel Faurés Klavierlehrer und später sein Freund fürs Leben?"
+    options:
+      - { en: "César Franck", tr: "César Franck", de: "César Franck" }
+      - { en: "Camille Saint-Saëns", tr: "Camille Saint-Saëns", de: "Camille Saint-Saëns" }
+      - { en: "Georges Bizet", tr: "Georges Bizet", de: "Georges Bizet" }
+      - { en: "Hector Berlioz", tr: "Hector Berlioz", de: "Hector Berlioz" }
+    answer: 1
+    fact:
+      en: "Fauré left the school in 1865 with a prize for his Cantique de Jean Racine."
+      tr: "Fauré okuldan 1865’te Cantique de Jean Racine ile kazandığı bir ödülle ayrıldı."
+      de: "Fauré verließ die Schule 1865 mit einem Preis für sein Cantique de Jean Racine."
+    links: [faure-requiem, saint-saens-symphony-3]
+    source: "app: content/composers.yaml (faure, saint-saens: bio)"
+
+  - id: composers-q7
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Which composer taught composition at the Paris Conservatoire from 1896 and had Maurice Ravel as a pupil?"
+      tr: "1896’dan itibaren Paris Konservatuvarı’nda kompozisyon hocası olan ve öğrencileri arasında Maurice Ravel de bulunan besteci kimdi?"
+      de: "Welcher Komponist lehrte ab 1896 Komposition am Pariser Conservatoire und hatte Maurice Ravel als Schüler?"
+    options:
+      - { en: "Claude Debussy", tr: "Claude Debussy", de: "Claude Debussy" }
+      - { en: "Paul Dukas", tr: "Paul Dukas", de: "Paul Dukas" }
+      - { en: "Gabriel Fauré", tr: "Gabriel Fauré", de: "Gabriel Fauré" }
+      - { en: "Camille Saint-Saëns", tr: "Camille Saint-Saëns", de: "Camille Saint-Saëns" }
+    answer: 2
+    fact:
+      en: "Ravel tried five times for the Prix de Rome; his elimination in 1905, by then an established composer, caused a public scandal."
+      tr: "Ravel Roma Ödülü’nü beş kez denedi; artık tanınmış bir besteciyken 1905’te elenmesi kamuoyunda bir skandala dönüştü."
+      de: "Ravel bewarb sich fünfmal um den Prix de Rome; dass er 1905 als bereits bekannter Komponist ausschied, löste einen öffentlichen Skandal aus."
+    links: [ravel-string-quartet, faure-requiem]
+    source: "app: content/composers.yaml (faure, ravel: bio)"
+
+  - id: composers-q8
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Which Spanish composer studied composition with Paul Dukas in Paris from 1927?"
+      tr: "1927’den itibaren Paris’te Paul Dukas’tan kompozisyon dersi alan İspanyol besteci kimdi?"
+      de: "Welcher spanische Komponist studierte ab 1927 in Paris Komposition bei Paul Dukas?"
+    options:
+      - { en: "Manuel de Falla", tr: "Manuel de Falla", de: "Manuel de Falla" }
+      - { en: "Isaac Albéniz", tr: "Isaac Albéniz", de: "Isaac Albéniz" }
+      - { en: "Pablo de Sarasate", tr: "Pablo de Sarasate", de: "Pablo de Sarasate" }
+      - { en: "Joaquín Rodrigo", tr: "Joaquín Rodrigo", de: "Joaquín Rodrigo" }
+    answer: 3
+    fact:
+      en: "In Paris he met the pianist Victoria Kamhi, born in Istanbul; they married in 1933, and she worked at his side for the rest of her life."
+      tr: "Paris’te İstanbul doğumlu piyanist Victoria Kamhi ile tanıştı; 1933’te evlendiler ve Kamhi hayatının sonuna dek onun yanında çalıştı."
+      de: "In Paris lernte er die in Istanbul geborene Pianistin Victoria Kamhi kennen; 1933 heirateten die beiden, und sie arbeitete zeitlebens an seiner Seite."
+    links: [rodrigo-concierto-de-aranjuez, dukas-the-sorcerers-apprentice]
+    source: "app: content/composers.yaml (rodrigo, dukas: bio)"
+
+  - id: composers-q9
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In the winter of 1907–08 Ralph Vaughan Williams spent three months in Paris studying with whom?"
+      tr: "Ralph Vaughan Williams 1907–08 kışında Paris’te üç ay boyunca kiminle çalıştı?"
+      de: "Bei wem studierte Ralph Vaughan Williams im Winter 1907–1908 drei Monate lang in Paris?"
+    options:
+      - { en: "Maurice Ravel", tr: "Maurice Ravel", de: "Maurice Ravel" }
+      - { en: "Claude Debussy", tr: "Claude Debussy", de: "Claude Debussy" }
+      - { en: "Gabriel Fauré", tr: "Gabriel Fauré", de: "Gabriel Fauré" }
+      - { en: "Camille Saint-Saëns", tr: "Camille Saint-Saëns", de: "Camille Saint-Saëns" }
+    answer: 0
+    fact:
+      en: "His teacher called him “my only pupil who does not write my music”."
+      tr: "Hocası onun için “benim müziğimi yazmayan tek öğrencim” dedi."
+      de: "Sein Lehrer nannte ihn „mein einziger Schüler, der nicht meine Musik schreibt“."
+    links: [vaughan-williams-lark-ascending, ravel-string-quartet]
+    source: "app: content/composers.yaml (vaughan-williams: bio)"
+
+  - id: composers-q10
+    format: four
+    difficulty: hard
+    prompt:
+      en: "In Paris, George Gershwin asked Ravel and one other famous teacher for lessons. Both declined. Who was the other?"
+      tr: "George Gershwin Paris’te Ravel’den ve ünlü bir hocadan daha ders istedi. İkisi de geri çevirdi. Öteki kimdi?"
+      de: "In Paris bat George Gershwin Ravel und eine weitere berühmte Lehrkraft um Unterricht. Beide lehnten ab. Wer war die andere?"
+    options:
+      - { en: "Paul Dukas", tr: "Paul Dukas", de: "Paul Dukas" }
+      - { en: "Vincent d’Indy", tr: "Vincent d’Indy", de: "Vincent d’Indy" }
+      - { en: "Nadia Boulanger", tr: "Nadia Boulanger", de: "Nadia Boulanger" }
+      - { en: "Gabriel Fauré", tr: "Gabriel Fauré", de: "Gabriel Fauré" }
+    answer: 2
+    fact:
+      en: "Both feared strict training would spoil his style; later, in Hollywood, Gershwin played tennis with Arnold Schoenberg."
+      tr: "İkisi de sıkı bir eğitimin üslubunu bozacağından korktu; Gershwin sonradan Hollywood’da Arnold Schönberg’le tenis oynadı."
+      de: "Beide fürchteten, eine strenge Ausbildung würde seinen Stil verderben; später spielte Gershwin in Hollywood Tennis mit Arnold Schönberg."
+    links: [gershwin-rhapsody-in-blue]
+    source: "app: content/composers.yaml (gershwin: bio)"
+
+  - id: composers-q11
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In 1932 Ulvi Cemal Erkin married a pianist who became the leading interpreter of his piano music. Who?"
+      tr: "Ulvi Cemal Erkin 1932’de, piyano müziğinin en önemli yorumcusu olacak bir piyanistle evlendi. Kiminle?"
+      de: "1932 heiratete Ulvi Cemal Erkin eine Pianistin, die zur wichtigsten Interpretin seiner Klaviermusik wurde. Wen?"
+    options:
+      - { en: "Victoria Kamhi", tr: "Victoria Kamhi", de: "Victoria Kamhi" }
+      - { en: "Ferhunde Remzi", tr: "Ferhunde Remzi", de: "Ferhunde Remzi" }
+      - { en: "Yüksel Koptagel", tr: "Yüksel Koptagel", de: "Yüksel Koptagel" }
+      - { en: "İdil Biret", tr: "İdil Biret", de: "İdil Biret" }
+    answer: 1
+    fact:
+      en: "As Ferhunde Erkin she was the soloist in his Piano Concerto, which shared a national composition prize in 1943."
+      tr: "Ferhunde Erkin adıyla, 1943’te ulusal bir beste ödülünü paylaşan Piyano Konçertosu’nun solistiydi."
+      de: "Als Ferhunde Erkin war sie Solistin seines Klavierkonzerts, das 1943 einen nationalen Kompositionspreis teilte."
+    links: [erkin-violin-concerto]
+    source: "app: content/composers.yaml (erkin: bio; rodrigo: bio for Kamhi and Koptagel)"
+
+  - id: composers-q12
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Johann Pachelbel taught one member of the Bach family. Which one?"
+      tr: "Johann Pachelbel, Bach ailesinden birine ders verdi. Kime?"
+      de: "Johann Pachelbel unterrichtete ein Mitglied der Familie Bach. Wen?"
+    options:
+      - { en: "Johann Sebastian himself", tr: "Johann Sebastian’ın kendisine", de: "Johann Sebastian selbst" }
+      - { en: "Carl Philipp Emanuel", tr: "Carl Philipp Emanuel’e", de: "Carl Philipp Emanuel" }
+      - { en: "Johann Sebastian’s eldest brother", tr: "Johann Sebastian’ın en büyük ağabeyine", de: "Johann Sebastians ältesten Bruder" }
+      - { en: "Wilhelm Friedemann", tr: "Wilhelm Friedemann’a", de: "Wilhelm Friedemann" }
+    answer: 2
+    fact:
+      en: "Orphaned at ten, Johann Sebastian then lived for five years with this brother, an organist."
+      tr: "On yaşında öksüz kalan Johann Sebastian, sonra orgcu olan bu ağabeyinin yanında beş yıl yaşadı."
+      de: "Mit zehn Jahren verwaist, lebte Johann Sebastian danach fünf Jahre bei diesem Bruder, einem Organisten."
+    links: [pachelbel-canon]
+    source: "app: content/composers.yaml (pachelbel, bach: bio)"
+
+  - id: composers-q13
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Bruckner began composing in earnest at 37, after lessons with Otto Kitzler. Whose music did Kitzler introduce him to?"
+      tr: "Bruckner ciddi olarak beste yapmaya 37 yaşında, Otto Kitzler’den ders aldıktan sonra başladı. Kitzler onu kimin müziğiyle tanıştırdı?"
+      de: "Bruckner begann erst mit 37 ernsthaft zu komponieren, nach Unterricht bei Otto Kitzler. Mit wessen Musik machte Kitzler ihn bekannt?"
+    options:
+      - { en: "Johannes Brahms", tr: "Johannes Brahms", de: "Johannes Brahms" }
+      - { en: "Richard Wagner", tr: "Richard Wagner", de: "Richard Wagner" }
+      - { en: "Felix Mendelssohn", tr: "Felix Mendelssohn", de: "Felix Mendelssohn Bartholdy" }
+      - { en: "Robert Schumann", tr: "Robert Schumann", de: "Robert Schumann" }
+    answer: 1
+    fact:
+      en: "Bruckner later dedicated his Third Symphony to Wagner, and Vienna’s most powerful critic, Eduard Hanslick, treated him as a dangerous Wagnerite."
+      tr: "Bruckner sonradan 3. Senfoni’sini Wagner’e adadı; Viyana’nın en güçlü eleştirmeni Eduard Hanslick de ona tehlikeli bir Wagnerci gözüyle baktı."
+      de: "Später widmete Bruckner seine 3. Sinfonie Wagner, und Wiens mächtigster Kritiker, Eduard Hanslick, behandelte ihn als gefährlichen Wagnerianer."
+    links: [bruckner-symphony-7]
+    source: "app: content/composers.yaml (bruckner: bio)"
+
+  - id: composers-q14
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In 1895, at the Royal College of Music, Gustav Holst met the composer who became his lifelong friend and closest critic. Who?"
+      tr: "Gustav Holst 1895’te Kraliyet Müzik Koleji’nde, ömür boyu dostu ve en yakın eleştirmeni olacak besteciyle tanıştı. Kimdi?"
+      de: "1895 lernte Gustav Holst am Royal College of Music den Komponisten kennen, der sein lebenslanger Freund und wichtigster Kritiker wurde. Wer?"
+    options:
+      - { en: "Frederick Delius", tr: "Frederick Delius", de: "Frederick Delius" }
+      - { en: "Edward Elgar", tr: "Edward Elgar", de: "Edward Elgar" }
+      - { en: "Benjamin Britten", tr: "Benjamin Britten", de: "Benjamin Britten" }
+      - { en: "Ralph Vaughan Williams", tr: "Ralph Vaughan Williams", de: "Ralph Vaughan Williams" }
+    answer: 3
+    fact:
+      en: "To earn a living Holst played the trombone, from 1898 as first trombone of the Carl Rosa Opera Company."
+      tr: "Holst geçimini trombon çalarak sağladı; 1898’den itibaren Carl Rosa Opera Topluluğu’nun birinci trombonuydu."
+      de: "Seinen Lebensunterhalt verdiente Holst als Posaunist, ab 1898 als erster Posaunist der Carl Rosa Opera Company."
+    links: [holst-the-planets, vaughan-williams-tallis-fantasia]
+    source: "app: content/composers.yaml (holst: bio)"
+
+  - id: composers-q15
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "At the Budapest Academy of Music, Bartók met the composer with whom he later collected folk songs from village to village. Who?"
+      tr: "Bartók, Budapeşte Müzik Akademisi’nde sonradan birlikte köy köy dolaşıp halk şarkıları derleyeceği besteciyle tanıştı. Kimdi?"
+      de: "An der Budapester Musikakademie lernte Bartók den Komponisten kennen, mit dem er später von Dorf zu Dorf zog und Volkslieder sammelte. Wer?"
+    options:
+      - { en: "Zoltán Kodály", tr: "Zoltán Kodály", de: "Zoltán Kodály" }
+      - { en: "Franz Liszt", tr: "Franz Liszt", de: "Franz Liszt" }
+      - { en: "Ernő Dohnányi", tr: "Ernő Dohnányi", de: "Ernő Dohnányi" }
+      - { en: "György Ligeti", tr: "György Ligeti", de: "György Ligeti" }
+    answer: 0
+    fact:
+      en: "They recorded many of the songs with a phonograph; later Bartók also collected in Algeria and, in 1936, in Turkey."
+      tr: "Şarkıların çoğunu fonografla kaydettiler; Bartók sonradan Cezayir’de ve 1936’da Türkiye’de de derleme yaptı."
+      de: "Viele der Lieder nahmen sie mit dem Phonographen auf; später sammelte Bartók auch in Algerien und 1936 in der Türkei."
+    links: [bartok-concerto-for-orchestra]
+    source: "app: content/composers.yaml (bartok: bio)"
+
+  - id: composers-q16
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Liszt’s daughter Cosima later married which composer?"
+      tr: "Liszt’in kızı Cosima sonradan hangi besteciyle evlendi?"
+      de: "Welchen Komponisten heiratete Liszts Tochter Cosima später?"
+    options:
+      - { en: "Johannes Brahms", tr: "Johannes Brahms", de: "Johannes Brahms" }
+      - { en: "Hector Berlioz", tr: "Hector Berlioz", de: "Hector Berlioz" }
+      - { en: "Richard Wagner", tr: "Richard Wagner", de: "Richard Wagner" }
+      - { en: "Anton Bruckner", tr: "Anton Bruckner", de: "Anton Bruckner" }
+    answer: 2
+    fact:
+      en: "Liszt had conducted the premiere of Wagner’s Lohengrin in Weimar in 1850; Wagner and Cosima married in 1870."
+      tr: "Liszt, Wagner’in Lohengrin’inin ilk seslendirmesini 1850’de Weimar’da yönetmişti; Wagner ile Cosima 1870’te evlendi."
+      de: "Liszt hatte 1850 in Weimar die Uraufführung von Wagners Lohengrin dirigiert; Wagner und Cosima heirateten 1870."
+    links: [wagner-siegfried-idyll, liszt-les-preludes]
+    source: "app: content/composers.yaml (liszt, wagner: bio)"
+
+  - id: composers-q17
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Mahler is said to have told another composer that a symphony must be like the world: it must embrace everything. Whom?"
+      tr: "Mahler’in bir başka besteciye, senfoninin dünya gibi olması, her şeyi kucaklaması gerektiğini söylediği anlatılır. Kime?"
+      de: "Mahler soll einem anderen Komponisten gesagt haben, eine Sinfonie müsse sein wie die Welt, sie müsse alles umfassen. Wem?"
+    options:
+      - { en: "Anton Bruckner", tr: "Anton Bruckner", de: "Anton Bruckner" }
+      - { en: "Johannes Brahms", tr: "Johannes Brahms", de: "Johannes Brahms" }
+      - { en: "Jean Sibelius", tr: "Jean Sibelius", de: "Jean Sibelius" }
+      - { en: "Antonín Dvořák", tr: "Antonín Dvořák", de: "Antonín Dvořák" }
+    answer: 2
+    fact:
+      en: "Sibelius’s own symphonies work differently: large shapes grow slowly out of very small ideas."
+      tr: "Sibelius’un kendi senfonileri başka türlü işler: Büyük biçimler çok küçük fikirlerden ağır ağır büyür."
+      de: "Sibelius’ eigene Sinfonien gehen anders vor: Große Formen wachsen langsam aus ganz kleinen Gedanken."
+    links: [sibelius-symphony-5, mahler-symphony-1]
+    source: "app: content/composers.yaml (mahler, sibelius: bio)"
+
+  - id: composers-q18
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Prokofiev died in Moscow on 5 March 1953. Who died on the same day?"
+      tr: "Prokofyev 5 Mart 1953’te Moskova’da öldü. Aynı gün kim öldü?"
+      de: "Prokofjew starb am 5. März 1953 in Moskau. Wer starb am selben Tag?"
+    options:
+      - { en: "Vladimir Lenin", tr: "Vladimir Lenin", de: "Wladimir Lenin" }
+      - { en: "Joseph Stalin", tr: "Josef Stalin", de: "Josef Stalin" }
+      - { en: "Dmitri Shostakovich", tr: "Dmitri Şostakoviç", de: "Dmitri Schostakowitsch" }
+      - { en: "Sergei Rachmaninoff", tr: "Sergey Rahmaninov", de: "Sergei Rachmaninow" }
+    answer: 1
+    fact:
+      en: "The crowds mourning the dictator made it hard even to carry Prokofiev’s coffin through the streets."
+      tr: "Diktatörün yasını tutan kalabalıklar yüzünden Prokofyev’in tabutu sokaklardan güçlükle taşınabildi."
+      de: "Wegen der Menschenmengen, die um den Diktator trauerten, ließ sich selbst Prokofjews Sarg kaum durch die Straßen tragen."
+    links: [prokofiev-symphony-1, prokofiev-symphony-5]
+    source: "app: content/composers.yaml (prokofiev: bio)"
+
+  - id: composers-q19
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In 1829 the 20-year-old Mendelssohn conducted a Bach work in Berlin that helped bring Bach back into concert life. Which?"
+      tr: "1829’da 20 yaşındaki Mendelssohn, Berlin’de Bach’ın müziğini konser hayatına geri getirmeye yardım eden bir eserini yönetti. Hangisini?"
+      de: "1829 dirigierte der 20-jährige Mendelssohn in Berlin ein Werk Bachs, das half, Bachs Musik ins Konzertleben zurückzuholen. Welches?"
+    options:
+      - { en: "St Matthew Passion", tr: "Matta Pasyonu", de: "Matthäus-Passion" }
+      - { en: "Mass in B minor", tr: "Si minör Missa", de: "Messe h-Moll" }
+      - { en: "Brandenburg Concertos", tr: "Brandenburg Konçertoları", de: "Brandenburgische Konzerte" }
+      - { en: "The Well-Tempered Clavier", tr: "İyi Düzenlenmiş Klavye", de: "Das Wohltemperierte Klavier" }
+    answer: 0
+    fact:
+      en: "After Bach’s death in 1750 he was remembered mainly as an organist, and his music was thought old-fashioned."
+      tr: "Bach 1750’deki ölümünden sonra daha çok bir orgcu olarak hatırlanmış, müziği de eski moda sayılmıştı."
+      de: "Nach seinem Tod 1750 kannte man Bach vor allem als Organisten, und seine Musik galt als altmodisch."
+    links: [mendelssohn-violin-concerto, bach-brandenburg-concerto-3]
+    source: "app: content/composers.yaml (mendelssohn, bach: bio)"
+
+  - id: composers-q20
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "George Frideric Handel was born in 1685, the same year as which other composer?"
+      tr: "Georg Friedrich Händel 1685’te doğdu. Aynı yıl doğan öteki besteci kim?"
+      de: "Georg Friedrich Händel wurde 1685 geboren. Welcher andere Komponist kam im selben Jahr zur Welt?"
+    options:
+      - { en: "Antonio Vivaldi", tr: "Antonio Vivaldi", de: "Antonio Vivaldi" }
+      - { en: "Johann Sebastian Bach", tr: "Johann Sebastian Bach", de: "Johann Sebastian Bach" }
+      - { en: "Arcangelo Corelli", tr: "Arcangelo Corelli", de: "Arcangelo Corelli" }
+      - { en: "Giovanni Battista Pergolesi", tr: "Giovanni Battista Pergolesi", de: "Giovanni Battista Pergolesi" }
+    answer: 1
+    fact:
+      en: "Handel’s father, a barber-surgeon, wanted him to study law, and in 1702 he enrolled at the University of Halle; but music won."
+      tr: "Händel’in berber-cerrah babası onun hukuk okumasını istiyordu; Händel 1702’de Halle Üniversitesi’ne kaydoldu, ama müzik ağır bastı."
+      de: "Händels Vater, ein Barbier und Wundarzt, wollte ihn Jura studieren lassen, und 1702 schrieb er sich an der Universität Halle ein; doch die Musik siegte."
+    links: [handel-music-for-the-royal-fireworks, bach-brandenburg-concerto-5]
+    source: "app: content/composers.yaml (handel, bach: born; handel: bio)"
+
+  - id: composers-q21
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Which composer became a British subject in 1727 and that year wrote Zadok the Priest for the coronation of George II?"
+      tr: "1727’de İngiliz uyruğuna geçen ve aynı yıl II. George’un taç giyme töreni için Zadok the Priest’i yazan besteci kim?"
+      de: "Welcher Komponist wurde 1727 britischer Untertan und schrieb im selben Jahr Zadok the Priest für die Krönung Georgs II.?"
+    options:
+      - { en: "Henry Purcell", tr: "Henry Purcell", de: "Henry Purcell" }
+      - { en: "Joseph Haydn", tr: "Joseph Haydn", de: "Joseph Haydn" }
+      - { en: "Felix Mendelssohn", tr: "Felix Mendelssohn", de: "Felix Mendelssohn Bartholdy" }
+      - { en: "George Frideric Handel", tr: "Georg Friedrich Händel", de: "Georg Friedrich Händel" }
+    answer: 3
+    fact:
+      en: "The anthem has been sung at every British coronation since."
+      tr: "Bu ilahi o günden beri her İngiliz taç giyme töreninde söylendi."
+      de: "Das Anthem erklang seither bei jeder britischen Krönung."
+    links: [handel-music-for-the-royal-fireworks, handel-dixit-dominus]
+    source: "app: content/composers.yaml (handel: bio)"
+
+  - id: composers-q22
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Chopin was born near Warsaw to a Polish mother. Where did his father, Nicolas, come from?"
+      tr: "Chopin, Varşova yakınlarında Polonyalı bir annenin çocuğu olarak doğdu. Babası Nicolas nereliydi?"
+      de: "Chopin kam bei Warschau als Sohn einer Polin zur Welt. Woher stammte sein Vater Nicolas?"
+    options:
+      - { en: "Germany", tr: "Almanya", de: "Deutschland" }
+      - { en: "Italy", tr: "İtalya", de: "Italien" }
+      - { en: "France", tr: "Fransa", de: "Frankreich" }
+      - { en: "Lithuania", tr: "Litvanya", de: "Litauen" }
+    answer: 2
+    fact:
+      en: "Chopin left Poland in November 1830; weeks later the November Uprising broke out, and he never saw his homeland again."
+      tr: "Chopin Kasım 1830’da Polonya’dan ayrıldı; birkaç hafta sonra Kasım Ayaklanması patlak verdi ve yurdunu bir daha hiç görmedi."
+      de: "Chopin verließ Polen im November 1830; wenige Wochen später brach der Novemberaufstand aus, und er sah seine Heimat nie wieder."
+    links: [chopin-piano-concerto-1]
+    source: "app: content/composers.yaml (chopin: bio)"
+
+  - id: composers-q23
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "César Franck was born in Liège in 1822. In which country is Liège today?"
+      tr: "César Franck 1822’de Liège’de doğdu. Liège bugün hangi ülkede?"
+      de: "César Franck wurde 1822 in Lüttich geboren. In welchem Land liegt Lüttich heute?"
+    options:
+      - { en: "Belgium", tr: "Belçika", de: "Belgien" }
+      - { en: "France", tr: "Fransa", de: "Frankreich" }
+      - { en: "Luxembourg", tr: "Lüksemburg", de: "Luxemburg" }
+      - { en: "Netherlands", tr: "Hollanda", de: "Niederlande" }
+    answer: 0
+    fact:
+      en: "Franck took French nationality in 1872, when he became professor of organ at the Paris Conservatoire."
+      tr: "Franck 1872’de Paris Konservatuvarı’nda org profesörü olunca Fransız vatandaşlığına geçti."
+      de: "Franck nahm 1872 die französische Staatsbürgerschaft an, als er Orgelprofessor am Pariser Conservatoire wurde."
+    links: [franck-violin-sonata]
+    source: "app: content/composers.yaml (franck: born, bio)"
+
+  - id: composers-q24
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Richard Wagner died in 1883 in which city?"
+      tr: "Richard Wagner 1883’te hangi şehirde öldü?"
+      de: "In welcher Stadt starb Richard Wagner 1883?"
+    options:
+      - { en: "Bayreuth", tr: "Bayreuth", de: "Bayreuth" }
+      - { en: "Venice", tr: "Venedik", de: "Venedig" }
+      - { en: "Munich", tr: "Münih", de: "München" }
+      - { en: "Leipzig", tr: "Leipzig", de: "Leipzig" }
+    answer: 1
+    fact:
+      en: "His last opera, Parsifal, had been first staged the year before in his own theatre at Bayreuth."
+      tr: "Son operası Parsifal, bir yıl önce Bayreuth’taki kendi tiyatrosunda ilk kez sahnelenmişti."
+      de: "Seine letzte Oper, Parsifal, war im Jahr zuvor in seinem eigenen Theater in Bayreuth uraufgeführt worden."
+    links: [wagner-tristan-prelude-and-liebestod]
+    source: "app: content/composers.yaml (wagner: died, bio)"
+
+  - id: composers-q25
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Nadezhda von Meck paid Tchaikovsky an allowance for thirteen years. On what condition?"
+      tr: "Nadejda von Meck on üç yıl boyunca Çaykovski’ye maaş bağladı. Koşulu neydi?"
+      de: "Nadeschda von Meck zahlte Tschaikowsky dreizehn Jahre lang eine Zuwendung. Unter welcher Bedingung?"
+    options:
+      - { en: "A new symphony every year", tr: "Her yıl yeni bir senfoni", de: "Jedes Jahr eine neue Sinfonie" }
+      - { en: "That he teach her children", tr: "Çocuklarına ders vermesi", de: "Dass er ihre Kinder unterrichtet" }
+      - { en: "That they never meet", tr: "Hiç yüz yüze görüşmemeleri", de: "Dass sie einander nie begegnen" }
+      - { en: "That he never leave Russia", tr: "Rusya’dan hiç ayrılmaması", de: "Dass er Russland nie verlässt" }
+    answer: 2
+    fact:
+      en: "By the 1880s he was the first internationally celebrated Russian composer; in 1891 he took part in the opening of Carnegie Hall."
+      tr: "1880’lerde uluslararası üne kavuşan ilk Rus besteciydi; 1891’de Carnegie Hall’un açılışında yer aldı."
+      de: "In den 1880er-Jahren war er der erste international gefeierte russische Komponist; 1891 wirkte er bei der Eröffnung der Carnegie Hall mit."
+    links: [tchaikovsky-symphony-4]
+    source: "app: content/composers.yaml (tchaikovsky: bio)"
+
+  - id: composers-q26
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Tchaikovsky, Schumann and Stravinsky all studied the same subject before turning to music. Which?"
+      tr: "Çaykovski, Schumann ve Stravinski müziğe yönelmeden önce aynı alanda öğrenim gördü. Hangi alanda?"
+      de: "Tschaikowsky, Schumann und Strawinsky studierten vor ihrer Musikerlaufbahn dasselbe Fach. Welches?"
+    options:
+      - { en: "Medicine", tr: "Tıp", de: "Medizin" }
+      - { en: "Law", tr: "Hukuk", de: "Jura" }
+      - { en: "Chemistry", tr: "Kimya", de: "Chemie" }
+      - { en: "Theology", tr: "İlahiyat", de: "Theologie" }
+    answer: 1
+    fact:
+      en: "Tchaikovsky even worked as a clerk at the Ministry of Justice in St Petersburg before studying music seriously."
+      tr: "Çaykovski, müziği ciddi olarak okumaya başlamadan önce St. Petersburg’da Adalet Bakanlığı’nda memur olarak bile çalıştı."
+      de: "Tschaikowsky arbeitete sogar als Beamter im Justizministerium in Sankt Petersburg, bevor er ernsthaft Musik studierte."
+    links: [tchaikovsky-symphony-6, schumann-piano-concerto]
+    source: "app: content/composers.yaml (tchaikovsky, schumann, stravinsky: bio)"
+
+  - id: composers-q27
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Alexander Borodin composed in the time his day job left him. What was it?"
+      tr: "Aleksandr Borodin asıl mesleğinden arta kalan zamanda beste yaptı. Mesleği neydi?"
+      de: "Alexander Borodin komponierte in der Zeit, die ihm sein Hauptberuf ließ. Was war er von Beruf?"
+    options:
+      - { en: "Naval officer", tr: "Deniz subayı", de: "Marineoffizier" }
+      - { en: "Lawyer", tr: "Avukat", de: "Rechtsanwalt" }
+      - { en: "Bookseller", tr: "Kitapçı", de: "Buchhändler" }
+      - { en: "Professor of chemistry", tr: "Kimya profesörü", de: "Chemieprofessor" }
+    answer: 3
+    fact:
+      en: "He is credited, with the Frenchman Charles-Adolphe Wurtz, with discovering the aldol reaction."
+      tr: "Aldol tepkimesinin keşfi, Fransız Charles-Adolphe Wurtz’la birlikte ona atfedilir."
+      de: "Gemeinsam mit dem Franzosen Charles-Adolphe Wurtz gilt er als Entdecker der Aldolreaktion."
+    links: [borodin-polovtsian-dances, borodin-string-quartet-2]
+    source: "app: content/composers.yaml (borodin: bio)"
+
+  - id: composers-q28
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Which of these composers belonged to the circle around Balakirev later known as The Five?"
+      tr: "Bu bestecilerden hangisi, sonradan “Beşler” diye anılan Balakirev çevresine aitti?"
+      de: "Welcher dieser Komponisten gehörte zum Kreis um Balakirew, der später als „Gruppe der Fünf“ bekannt wurde?"
+    options:
+      - { en: "Pyotr Ilyich Tchaikovsky", tr: "Pyotr İlyiç Çaykovski", de: "Pjotr Iljitsch Tschaikowsky" }
+      - { en: "Modest Mussorgsky", tr: "Modest Musorgski", de: "Modest Mussorgski" }
+      - { en: "Sergei Rachmaninoff", tr: "Sergey Rahmaninov", de: "Sergei Rachmaninow" }
+      - { en: "Igor Stravinsky", tr: "İgor Stravinski", de: "Igor Strawinsky" }
+    answer: 1
+    fact:
+      en: "Mussorgsky earned his living for most of his life as a low-ranking civil servant, composing in the time left over."
+      tr: "Musorgski hayatının büyük kısmında geçimini alt kademede bir devlet memuru olarak sağladı, arta kalan zamanda beste yaptı."
+      de: "Mussorgski verdiente sein Geld die meiste Zeit als kleiner Beamter und komponierte in der Zeit, die ihm blieb."
+    links: [mussorgsky-night-on-bald-mountain, borodin-polovtsian-dances]
+    source: "app: content/composers.yaml (mussorgsky, borodin, rimsky-korsakov: bio)"
+
+  - id: composers-q29
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Mussorgsky wrote Pictures at an Exhibition in memory of a friend. Who was he?"
+      tr: "Musorgski Bir Sergiden Tablolar’ı bir dostunun anısına yazdı. Bu dost kimdi?"
+      de: "Mussorgski schrieb Bilder einer Ausstellung zum Andenken an einen Freund. Wer war er?"
+    options:
+      - { en: "Viktor Hartmann, architect", tr: "Mimar Viktor Hartmann", de: "Viktor Hartmann, Architekt" }
+      - { en: "Ilya Repin, painter", tr: "Ressam İlya Repin", de: "Ilja Repin, Maler" }
+      - { en: "Mily Balakirev, composer", tr: "Besteci Mili Balakirev", de: "Mili Balakirew, Komponist" }
+      - { en: "Alexander Borodin, chemist", tr: "Kimyacı Aleksandr Borodin", de: "Alexander Borodin, Chemiker" }
+    answer: 0
+    fact:
+      en: "Ravel’s orchestration of 1922 made the piano suite famous in the concert hall."
+      tr: "Piyano süitini konser salonlarında ünlü yapan, Ravel’in 1922 tarihli orkestrasyonu oldu."
+      de: "Berühmt im Konzertsaal wurde die Klaviersuite durch Ravels Orchestrierung von 1922."
+    links: [mussorgsky-night-on-bald-mountain, ravel-bolero]
+    source: "app: content/composers.yaml (mussorgsky, ravel: bio)"
+
+  - id: composers-q30
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Hector Berlioz was sent to Paris to study something else before he gave it up for music. What?"
+      tr: "Hector Berlioz, müzik uğruna bırakmadan önce Paris’e başka bir şey okumak için gönderilmişti. Neydi?"
+      de: "Hector Berlioz wurde nach Paris geschickt, um etwas anderes zu studieren, bevor er es für die Musik aufgab. Was?"
+    options:
+      - { en: "Law", tr: "Hukuk", de: "Jura" }
+      - { en: "Theology", tr: "İlahiyat", de: "Theologie" }
+      - { en: "Medicine", tr: "Tıp", de: "Medizin" }
+      - { en: "Architecture", tr: "Mimarlık", de: "Architektur" }
+    answer: 2
+    fact:
+      en: "Unusually for a composer, he never became a real pianist; his instruments were the flute and the guitar."
+      tr: "Bir besteci için alışılmadık biçimde hiçbir zaman gerçek bir piyanist olmadı; çalgıları flüt ve gitardı."
+      de: "Ungewöhnlich für einen Komponisten: Ein richtiger Pianist wurde er nie, seine Instrumente waren Flöte und Gitarre."
+    links: [berlioz-symphonie-fantastique]
+    source: "app: content/composers.yaml (berlioz: bio)"
+
+  - id: composers-q31
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Rachmaninoff dedicated his Second Piano Concerto to the man who helped him back to work after a crisis. Who was he?"
+      tr: "Rahmaninov 2. Piyano Konçertosu’nu, bir bunalımdan sonra yeniden çalışmasına yardım eden kişiye adadı. Kimdi?"
+      de: "Rachmaninow widmete sein 2. Klavierkonzert dem Mann, der ihm nach einer Krise half, wieder zu arbeiten. Wer war er?"
+    options:
+      - { en: "His teacher Nikolai Zverev", tr: "Hocası Nikolay Zverev", de: "Sein Lehrer Nikolai Swerew" }
+      - { en: "His physician Nikolai Dahl", tr: "Hekimi Nikolay Dal", de: "Sein Arzt Nikolai Dahl" }
+      - { en: "Pyotr Ilyich Tchaikovsky", tr: "Pyotr İlyiç Çaykovski", de: "Pjotr Iljitsch Tschaikowsky" }
+      - { en: "Nikolai Rimsky-Korsakov", tr: "Nikolay Rimski-Korsakov", de: "Nikolai Rimski-Korsakow" }
+    answer: 1
+    fact:
+      en: "The crisis followed the disastrous premiere of his First Symphony in 1897, after which he wrote almost nothing for three years."
+      tr: "Bunalım, 1. Senfoni’sinin 1897’deki felaketle sonuçlanan ilk seslendirmesinin ardından gelmişti; sonraki üç yıl neredeyse hiçbir şey yazmadı."
+      de: "Die Krise folgte auf die katastrophale Uraufführung seiner 1. Sinfonie 1897; danach schrieb er drei Jahre lang fast nichts."
+    links: [rachmaninoff-piano-concerto-2]
+    source: "app: content/composers.yaml (rachmaninoff: bio)"
+
+  - id: composers-q32
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "How did the teenage Shostakovich help support his family after his father died?"
+      tr: "Babası öldükten sonra genç Şostakoviç ailesinin geçimine nasıl katkıda bulundu?"
+      de: "Wie trug der junge Schostakowitsch nach dem Tod seines Vaters zum Unterhalt der Familie bei?"
+    options:
+      - { en: "Playing piano in cinemas", tr: "Sinemalarda piyano çalarak", de: "Als Klavierspieler im Kino" }
+      - { en: "Playing the organ in church", tr: "Kilisede org çalarak", de: "Als Organist in einer Kirche" }
+      - { en: "Copying music", tr: "Nota kopyalayarak", de: "Als Notenkopist" }
+      - { en: "Singing in a choir", tr: "Koroda şarkı söyleyerek", de: "Als Sänger in einem Chor" }
+    answer: 0
+    fact:
+      en: "His First Symphony, written as a graduation piece at 19, made him famous almost overnight."
+      tr: "19 yaşında mezuniyet çalışması olarak yazdığı 1. Senfoni onu neredeyse bir gecede ünlü yaptı."
+      de: "Seine 1. Sinfonie, mit 19 als Abschlussarbeit geschrieben, machte ihn fast über Nacht berühmt."
+    links: [shostakovich-symphony-5, shostakovich-piano-concerto-2]
+    source: "app: content/composers.yaml (shostakovich: bio)"
+
+  - id: composers-q33
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In 1936 Pravda attacked one of Shostakovich’s works as “muddle instead of music”. Which?"
+      tr: "1936’da Pravda, Şostakoviç’in bir eserini “müzik yerine karmaşa” diye yerden yere vurdu. Hangisini?"
+      de: "1936 griff die Prawda ein Werk Schostakowitschs als „Chaos statt Musik“ an. Welches?"
+    options:
+      - { en: "Boris Godunov", tr: "Boris Godunov", de: "Boris Godunow" }
+      - { en: "War and Peace", tr: "Savaş ve Barış", de: "Krieg und Frieden" }
+      - { en: "Eugene Onegin", tr: "Yevgeni Onegin", de: "Eugen Onegin" }
+      - { en: "Lady Macbeth of the Mtsensk District", tr: "Mtsensk İlçesinin Lady Macbeth’i", de: "Lady Macbeth von Mzensk" }
+    answer: 3
+    fact:
+      en: "He answered in 1937 with his Fifth Symphony, which was greeted with a long ovation."
+      tr: "Şostakoviç buna 1937’de, uzun bir alkışla karşılanan 5. Senfoni’siyle yanıt verdi."
+      de: "Er antwortete 1937 mit seiner 5. Sinfonie, die mit langem Beifall aufgenommen wurde."
+    links: [shostakovich-symphony-5]
+    source: "app: content/composers.yaml (shostakovich: bio)"
+
+  - id: composers-q34
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Haydn wrote a hymn for the emperor. Its tune is now the national anthem of which country?"
+      tr: "Haydn imparator için bir ilahi yazdı. Bu ezgi bugün hangi ülkenin milli marşı?"
+      de: "Haydn schrieb eine Hymne für den Kaiser. Ihre Melodie ist heute die Nationalhymne welches Landes?"
+    options:
+      - { en: "Austria", tr: "Avusturya", de: "Österreich" }
+      - { en: "Germany", tr: "Almanya", de: "Deutschland" }
+      - { en: "Hungary", tr: "Macaristan", de: "Ungarn" }
+      - { en: "Switzerland", tr: "İsviçre", de: "Schweiz" }
+    answer: 1
+    fact:
+      en: "Haydn died in Vienna in May 1809, while the city was occupied by Napoleon’s army."
+      tr: "Haydn Mayıs 1809’da, şehir Napolyon’un ordusunun işgali altındayken Viyana’da öldü."
+      de: "Haydn starb im Mai 1809 in Wien, während die Stadt von Napoleons Armee besetzt war."
+    links: [haydn-string-quartet-op-76-3]
+    source: "app: content/composers.yaml (haydn: bio)"
+
+  - id: composers-q35
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Mozart died in 1791 with his Requiem unfinished. Which of his pupils completed it?"
+      tr: "Mozart 1791’de öldüğünde Requiem’i yarım kalmıştı. Onu hangi öğrencisi tamamladı?"
+      de: "Mozart starb 1791, sein Requiem blieb unvollendet. Welcher seiner Schüler stellte es fertig?"
+    options:
+      - { en: "Antonio Salieri", tr: "Antonio Salieri", de: "Antonio Salieri" }
+      - { en: "Ludwig van Beethoven", tr: "Ludwig van Beethoven", de: "Ludwig van Beethoven" }
+      - { en: "Franz Xaver Süssmayr", tr: "Franz Xaver Süssmayr", de: "Franz Xaver Süßmayr" }
+      - { en: "Johann Nepomuk Hummel", tr: "Johann Nepomuk Hummel", de: "Johann Nepomuk Hummel" }
+    answer: 2
+    fact:
+      en: "Mozart had written his last three symphonies within a few weeks in the summer of 1788."
+      tr: "Mozart son üç senfonisini 1788 yazında birkaç hafta içinde yazmıştı."
+      de: "Seine letzten drei Sinfonien hatte Mozart im Sommer 1788 innerhalb weniger Wochen geschrieben."
+    links: [mozart-requiem, mozart-symphony-40]
+    source: "app: content/composers.yaml (mozart: bio)"
+
+  - id: composers-q36
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Beethoven’s exact birthday is not known: only his baptism, on 17 December 1770, was recorded."
+      tr: "Efsane mi, gerçek mi? Beethoven’ın doğum günü tam olarak bilinmiyor: Yalnızca 17 Aralık 1770’teki vaftizi kayda geçti."
+      de: "Mythos oder Wahrheit? Beethovens genauer Geburtstag ist unbekannt: Belegt ist nur seine Taufe am 17. Dezember 1770."
+    answer: fact
+    verdict:
+      en: "Fact. Only the baptism in Bonn was recorded, so DailyClassical celebrates him on 17 December."
+      tr: "Gerçek. Yalnızca Bonn’daki vaftiz kayda geçti; DailyClassical da onu bu yüzden 17 Aralık’ta kutluyor."
+      de: "Wahrheit. Belegt ist nur die Taufe in Bonn, darum feiert DailyClassical ihn am 17. Dezember."
+    fact:
+      en: "Posters for his first public concert, in 1778, gave his age as six; he was really seven."
+      tr: "1778’deki ilk halka açık konserinin afişleri onu altı yaşında gösteriyordu; gerçekte yedi yaşındaydı."
+      de: "Die Plakate zu seinem ersten öffentlichen Konzert 1778 gaben sein Alter mit sechs an; tatsächlich war er sieben."
+    links: [beethoven-symphony-5]
+    source: "app: content/composers.yaml (beethoven: birthday, birthday_basis, birthday_note)"
+
+  - id: composers-q37
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Max Bruch, composer of Kol Nidrei, was Jewish."
+      tr: "Efsane mi, gerçek mi? Kol Nidrei’nin bestecisi Max Bruch Yahudiydi."
+      de: "Mythos oder Wahrheit? Max Bruch, der Komponist von Kol Nidrei, war Jude."
+    answer: myth
+    verdict:
+      en: "Myth. He was a Protestant; Kol Nidrei, based on a Jewish melody, led many to assume otherwise."
+      tr: "Efsane. Protestandı; bir Yahudi ezgisine dayanan Kol Nidrei birçok kişinin aksini sanmasına yol açtı."
+      de: "Mythos. Er war Protestant; Kol Nidrei, das auf einer jüdischen Melodie beruht, ließ viele anderes vermuten."
+    fact:
+      en: "Even so, under the Nazis his music was restricted and largely forgotten in Germany."
+      tr: "Yine de Naziler döneminde müziği kısıtlandı ve Almanya’da büyük ölçüde unutuldu."
+      de: "Trotzdem wurde seine Musik unter den Nationalsozialisten eingeschränkt und geriet in Deutschland weitgehend in Vergessenheit."
+    links: [bruch-violin-concerto-1]
+    source: "app: content/composers.yaml (bruch: bio)"
+
+  - id: composers-q38
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Joaquín Rodrigo, who wrote the Concierto de Aranjuez for guitar, never played the guitar himself."
+      tr: "Efsane mi, gerçek mi? Gitar için Concierto de Aranjuez’i yazan Joaquín Rodrigo hiç gitar çalmadı."
+      de: "Mythos oder Wahrheit? Joaquín Rodrigo, der das Concierto de Aranjuez für Gitarre schrieb, spielte selbst nie Gitarre."
+    answer: fact
+    verdict:
+      en: "Fact. Rodrigo was a pianist; he wrote the concerto in Paris in 1939 for the guitarist Regino Sainz de la Maza."
+      tr: "Gerçek. Rodrigo piyanistti; konçertoyu 1939’da Paris’te gitarist Regino Sainz de la Maza için yazdı."
+      de: "Wahrheit. Rodrigo war Pianist; er schrieb das Konzert 1939 in Paris für den Gitarristen Regino Sainz de la Maza."
+    fact:
+      en: "He lost his sight almost completely at three and wrote all his music in Braille; it was copied out for publication."
+      tr: "Üç yaşında görme yetisini neredeyse tamamen yitirdi; bütün müziğini Braille alfabesiyle yazdı, yayın için başkaları temize çekti."
+      de: "Mit drei Jahren verlor er sein Augenlicht fast völlig; er schrieb all seine Musik in Brailleschrift, für den Druck wurde sie abgeschrieben."
+    links: [rodrigo-concierto-de-aranjuez]
+    source: "app: content/composers.yaml (rodrigo: bio)"
+
+  - id: composers-q39
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Bizet died believing that Carmen had failed."
+      tr: "Efsane mi, gerçek mi? Bizet, Carmen’in başarısız olduğuna inanarak öldü."
+      de: "Mythos oder Wahrheit? Bizet starb im Glauben, Carmen sei gescheitert."
+    answer: fact
+    verdict:
+      en: "Fact. The opening night shocked the audience, and he died three months later, aged 36."
+      tr: "Gerçek. İlk gece seyirciyi şoke etti; Bizet üç ay sonra, 36 yaşında öldü."
+      de: "Wahrheit. Die Premiere schockierte das Publikum, und Bizet starb drei Monate später mit 36 Jahren."
+    fact:
+      en: "He died on 3 June 1875, his sixth wedding anniversary; within a few years Carmen was being performed all over the world."
+      tr: "3 Haziran 1875’te, altıncı evlilik yıldönümünde öldü; birkaç yıl içinde Carmen bütün dünyada sahneleniyordu."
+      de: "Er starb am 3. Juni 1875, seinem sechsten Hochzeitstag; binnen weniger Jahre wurde Carmen in der ganzen Welt gespielt."
+    links: [bizet-carmen-suite-1]
+    source: "app: content/composers.yaml (bizet: bio)"
+
+  - id: composers-q40
+    format: myth
+    difficulty: hard
+    prompt:
+      en: "Myth or fact? The young Corelli travelled to Paris and was chased away by a jealous Lully."
+      tr: "Efsane mi, gerçek mi? Genç Corelli Paris’e gitti ve kıskanç Lully onu oradan kovdu."
+      de: "Mythos oder Wahrheit? Der junge Corelli reiste nach Paris und wurde vom eifersüchtigen Lully vertrieben."
+    answer: myth
+    verdict:
+      en: "Myth. Like many stories about his youth, it is a legend without contemporary evidence."
+      tr: "Efsane. Gençliğine dair pek çok öykü gibi bu da döneminden hiçbir kanıtı olmayan bir efsane."
+      de: "Mythos. Wie viele Geschichten über seine Jugend ist es eine Legende ohne zeitgenössische Belege."
+    fact:
+      en: "Corelli made his home in Rome, led celebrated concerts in Cardinal Ottoboni’s palace and was buried in the Pantheon."
+      tr: "Corelli Roma’ya yerleşti, Kardinal Ottoboni’nin sarayında ünlü konserler yönetti ve Pantheon’a gömüldü."
+      de: "Corelli lebte in Rom, leitete gefeierte Konzerte im Palast Kardinal Ottobonis und wurde im Pantheon beigesetzt."
+    links: [corelli-concerto-grosso-op-6-8]
+    source: "app: content/composers.yaml (corelli: bio)"
+
+  - id: composers-q41
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Sibelius published almost nothing in the last thirty years of his life."
+      tr: "Efsane mi, gerçek mi? Sibelius hayatının son otuz yılında neredeyse hiçbir şey yayımlamadı."
+      de: "Mythos oder Wahrheit? Sibelius veröffentlichte in den letzten dreißig Jahren seines Lebens fast nichts mehr."
+    answer: fact
+    verdict:
+      en: "Fact. After Tapiola (1926) and his music for The Tempest came the “silence of Järvenpää”."
+      tr: "Gerçek. Tapiola (1926) ve Fırtına için yazdığı müzikten sonra “Järvenpää sessizliği” geldi."
+      de: "Wahrheit. Nach Tapiola (1926) und seiner Musik zum Sturm folgte das „Schweigen von Järvenpää“."
+    fact:
+      en: "He worked for years on an Eighth Symphony, but it never appeared, and in the 1940s he burned many of his manuscripts."
+      tr: "Yıllarca bir 8. Senfoni üzerinde çalıştı ama eser hiç ortaya çıkmadı; 1940’larda birçok elyazmasını yaktı."
+      de: "Jahrelang arbeitete er an einer 8. Sinfonie, die nie erschien; in den 1940er-Jahren verbrannte er viele seiner Manuskripte."
+    links: [sibelius-symphony-7]
+    source: "app: content/composers.yaml (sibelius: bio)"
+
+  - id: composers-q42
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "“Land of Hope and Glory” is sung to a tune from which Elgar work?"
+      tr: "“Land of Hope and Glory” Elgar’ın hangi eserinden bir ezgiyle söylenir?"
+      de: "„Land of Hope and Glory“ wird auf eine Melodie aus welchem Werk Elgars gesungen?"
+    options:
+      - { en: "Enigma Variations", tr: "Enigma Varyasyonları", de: "Enigma-Variationen" }
+      - { en: "Pomp and Circumstance March No. 1", tr: "1. Pomp and Circumstance Marşı", de: "Pomp and Circumstance Nr. 1" }
+      - { en: "The Dream of Gerontius", tr: "The Dream of Gerontius", de: "The Dream of Gerontius" }
+      - { en: "Cello Concerto", tr: "Viyolonsel Konçertosu", de: "Cellokonzert" }
+    answer: 1
+    fact:
+      en: "The song grew more popular than ever in the First World War, though Elgar wished in vain for less nationalistic words."
+      tr: "Şarkı Birinci Dünya Savaşı’nda her zamankinden popüler oldu; Elgar ise boşuna daha az milliyetçi sözler istedi."
+      de: "Im Ersten Weltkrieg wurde das Lied beliebter denn je, obwohl sich Elgar vergeblich einen weniger nationalistischen Text wünschte."
+    links: [elgar-cello-concerto, elgar-serenade-for-strings]
+    source: "app: content/composers.yaml (elgar: bio)"
+
+  - id: composers-q43
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Vivaldi was nicknamed “the Red Priest”. Where did the “red” come from?"
+      tr: "Vivaldi’ye “Kızıl Rahip” denirdi. “Kızıl” nereden geliyordu?"
+      de: "Vivaldi hatte den Beinamen „der rote Priester“. Woher kam das „rot“?"
+    options:
+      - { en: "His red robes", tr: "Kırmızı cübbesi", de: "Sein rotes Gewand" }
+      - { en: "His fiery temper", tr: "Öfkeli mizacı", de: "Sein hitziges Temperament" }
+      - { en: "His red hair", tr: "Kızıl saçları", de: "Sein rotes Haar" }
+      - { en: "His love of red wine", tr: "Kırmızı şarap sevgisi", de: "Seine Vorliebe für Rotwein" }
+    answer: 2
+    fact:
+      en: "A chronic “tightness of the chest” soon excused him from saying Mass, and music became his whole career."
+      tr: "Süreğen bir “göğüs sıkışması” onu kısa sürede ayin yönetmekten muaf tuttu ve müzik bütün mesleği oldu."
+      de: "Ein chronisches „Engegefühl in der Brust“ befreite ihn bald vom Messelesen, und die Musik wurde sein ganzer Beruf."
+    links: [vivaldi-four-seasons-spring]
+    source: "app: content/composers.yaml (vivaldi: bio)"
+
+  - id: composers-q44
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Unable to make a living in Prague, Smetana spent five years as a teacher and choirmaster in which city?"
+      tr: "Prag’da geçimini sağlayamayan Smetana, beş yıl hangi şehirde öğretmen ve koro şefi olarak çalıştı?"
+      de: "Weil er in Prag nicht von der Musik leben konnte, verbrachte Smetana fünf Jahre als Lehrer und Chorleiter in welcher Stadt?"
+    options:
+      - { en: "Vienna", tr: "Viyana", de: "Wien" }
+      - { en: "Leipzig", tr: "Leipzig", de: "Leipzig" }
+      - { en: "St Petersburg", tr: "St. Petersburg", de: "Sankt Petersburg" }
+      - { en: "Gothenburg", tr: "Göteborg", de: "Göteborg" }
+    answer: 3
+    fact:
+      en: "Like most educated Czechs of his day he grew up speaking German and learned to write good Czech only as an adult."
+      tr: "Döneminin eğitimli Çeklerinin çoğu gibi Almanca konuşarak büyüdü; iyi Çekçe yazmayı ancak yetişkinken öğrendi."
+      de: "Wie die meisten gebildeten Tschechen seiner Zeit wuchs er deutschsprachig auf und lernte erst als Erwachsener, gut Tschechisch zu schreiben."
+    links: [smetana-vltava, smetana-string-quartet-1]
+    source: "app: content/composers.yaml (smetana: bio)"
+
+  - id: composers-q45
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Grieg, Rachmaninoff and Stravinsky have one thing in common. Whom did each of them marry?"
+      tr: "Grieg, Rahmaninov ve Stravinski’nin bir ortak noktası var. Üçü de kiminle evlendi?"
+      de: "Grieg, Rachmaninow und Strawinsky haben etwas gemeinsam. Wen heiratete jeder von ihnen?"
+    options:
+      - { en: "A pupil", tr: "Bir öğrencisiyle", de: "Eine Schülerin" }
+      - { en: "A cousin", tr: "Bir kuzeniyle", de: "Eine Cousine" }
+      - { en: "A ballerina", tr: "Bir balerinle", de: "Eine Ballerina" }
+      - { en: "A violinist", tr: "Bir kemancıyla", de: "Eine Geigerin" }
+    answer: 1
+    fact:
+      en: "Grieg’s wife, the soprano Nina Hagerup, sang his songs for the rest of his life."
+      tr: "Grieg’in eşi soprano Nina Hagerup, ömrü boyunca onun şarkılarını söyledi."
+      de: "Griegs Frau, die Sopranistin Nina Hagerup, sang zeitlebens seine Lieder."
+    links: [grieg-piano-concerto, rachmaninoff-piano-concerto-3]
+    source: "app: content/composers.yaml (grieg, rachmaninoff, stravinsky: bio)"
+
+  - id: composers-q46
+    format: four
+    difficulty: medium
+    prompt:
+      en: "At the 1889 World’s Fair in Paris, Debussy heard a gamelan orchestra whose sounds stayed with him. Where was it from?"
+      tr: "Debussy 1889 Paris Dünya Fuarı’nda, sesleri aklından hiç çıkmayacak bir gamelan orkestrası dinledi. Orkestra neredendi?"
+      de: "Auf der Pariser Weltausstellung 1889 hörte Debussy ein Gamelan-Orchester, dessen Klänge ihn nicht mehr losließen. Woher kam es?"
+    options:
+      - { en: "Java", tr: "Cava", de: "Java" }
+      - { en: "Japan", tr: "Japonya", de: "Japan" }
+      - { en: "India", tr: "Hindistan", de: "Indien" }
+      - { en: "China", tr: "Çin", de: "China" }
+    answer: 0
+    fact:
+      en: "Pierre Boulez later said that modern music was awakened by Debussy’s Prélude à l’après-midi d’un faune (1894)."
+      tr: "Pierre Boulez sonradan, modern müziğin Debussy’nin Bir Faunun Öğleden Sonrasına Prelüd’üyle (1894) uyandığını söyledi."
+      de: "Pierre Boulez sagte später, die moderne Musik sei durch Debussys Prélude à l’après-midi d’un faune (1894) erwacht."
+    links: [debussy-prelude-faune, debussy-la-mer]
+    source: "app: content/composers.yaml (debussy: bio)"
+
+  - id: composers-q47
+    format: four
+    difficulty: medium
+    prompt:
+      en: "When war came, Ravel insisted on serving. In 1915, aged forty, what did he become?"
+      tr: "Savaş başlayınca Ravel askere gitmekte ısrar etti. 1915’te, kırk yaşında, ne oldu?"
+      de: "Als der Krieg kam, bestand Ravel darauf, Dienst zu tun. Was wurde er 1915 mit vierzig Jahren?"
+    options:
+      - { en: "A stretcher-bearer", tr: "Sedyeci", de: "Krankenträger" }
+      - { en: "A fighter pilot", tr: "Savaş pilotu", de: "Kampfpilot" }
+      - { en: "An army lorry driver", tr: "Ordu kamyonu sürücüsü", de: "Lastwagenfahrer beim Heer" }
+      - { en: "A military bandmaster", tr: "Askerî bando şefi", de: "Militärkapellmeister" }
+    answer: 2
+    fact:
+      en: "Vaughan Williams, nearly 42 when the war began, volunteered too and served as a stretcher-bearer in France and Greece."
+      tr: "Savaş başladığında 42 yaşına girmek üzere olan Vaughan Williams da gönüllü oldu ve Fransa’da ve Yunanistan’da sedyeci olarak görev yaptı."
+      de: "Auch Vaughan Williams, bei Kriegsbeginn fast 42, meldete sich freiwillig und diente als Krankenträger in Frankreich und Griechenland."
+    links: [ravel-le-tombeau-de-couperin, vaughan-williams-lark-ascending]
+    source: "app: content/composers.yaml (ravel, vaughan-williams: bio)"
+
+  - id: composers-q48
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Which of his works did Saint-Saëns forbid to be performed in his lifetime, fearing it would harm his name?"
+      tr: "Saint-Saëns, adına zarar vereceğinden korkarak hangi eserinin sağlığında çalınmasını yasakladı?"
+      de: "Welches seiner Werke durfte zu Lebzeiten von Saint-Saëns nicht aufgeführt werden, weil er um seinen Ruf fürchtete?"
+    options:
+      - { en: "Danse macabre", tr: "Danse macabre", de: "Danse macabre" }
+      - { en: "The “Organ” Symphony", tr: "“Org” Senfonisi", de: "Die „Orgelsinfonie“" }
+      - { en: "Samson and Delilah", tr: "Samson ve Dalila", de: "Samson et Dalila" }
+      - { en: "The Carnival of the Animals", tr: "Hayvanlar Karnavalı", de: "Der Karneval der Tiere" }
+    answer: 3
+    fact:
+      en: "He finished it in 1886, the year the Philharmonic Society of London commissioned his “Organ” Symphony."
+      tr: "Eseri, Londra Filarmoni Derneği’nin “Org” Senfonisi’ni sipariş ettiği yıl, 1886’da bitirdi."
+      de: "Er vollendete es 1886, in dem Jahr, in dem die Londoner Philharmonic Society seine „Orgelsinfonie“ bestellte."
+    links: [saint-saens-symphony-3, saint-saens-danse-macabre]
+    source: "app: content/composers.yaml (saint-saens: bio)"
+
+  - id: composers-q49
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Pergolesi wrote his Stabat Mater in a monastery near Naples, shortly before he died. How old was he?"
+      tr: "Pergolesi Stabat Mater’i Napoli yakınlarındaki bir manastırda, ölümünden kısa süre önce yazdı. Kaç yaşındaydı?"
+      de: "Pergolesi schrieb sein Stabat Mater kurz vor seinem Tod in einem Kloster bei Neapel. Wie alt war er?"
+    options:
+      - { en: "31", tr: "31", de: "31" }
+      - { en: "26", tr: "26", de: "26" }
+      - { en: "38", tr: "38", de: "38" }
+      - { en: "35", tr: "35", de: "35" }
+    answer: 1
+    fact:
+      en: "His Stabat Mater became the most often printed piece of music of the 18th century."
+      tr: "Stabat Mater, 18. yüzyılın en çok basılan müzik eseri oldu."
+      de: "Sein Stabat Mater wurde zum meistgedruckten Musikstück des 18. Jahrhunderts."
+    links: [pergolesi-stabat-mater]
+    source: "app: content/composers.yaml (pergolesi: bio)"
+
+  - id: composers-q50
+    format: four
+    difficulty: medium
+    prompt:
+      en: "At fifteen George Gershwin left school to work in Tin Pan Alley. As what?"
+      tr: "George Gershwin on beş yaşında okulu bırakıp Tin Pan Alley’de çalışmaya başladı. Ne olarak?"
+      de: "Mit fünfzehn verließ George Gershwin die Schule und arbeitete in der Tin Pan Alley. Als was?"
+    options:
+      - { en: "A piano tuner", tr: "Piyano akortçusu", de: "Klavierstimmer" }
+      - { en: "A cinema pianist", tr: "Sinema piyanisti", de: "Kinopianist" }
+      - { en: "A song plugger", tr: "Şarkı tanıtıcısı", de: "Song-Plugger" }
+      - { en: "A music copyist", tr: "Nota kopyacısı", de: "Notenkopist" }
+    answer: 2
+    fact:
+      en: "He played a publisher’s new songs for customers all day, for fifteen dollars a week."
+      tr: "Bir yayıncının yeni şarkılarını bütün gün müşterilere çalıyor, haftada on beş dolar kazanıyordu."
+      de: "Für fünfzehn Dollar die Woche spielte er der Kundschaft eines Verlags den ganzen Tag dessen neue Lieder vor."
+    links: [gershwin-rhapsody-in-blue]
+    source: "app: content/composers.yaml (gershwin: bio)"
+
+  - id: composers-q51
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Two of Schoenberg’s pupils in Vienna became composers as important as he was. Who?"
+      tr: "Schönberg’in Viyana’daki öğrencilerinden ikisi en az onun kadar önemli besteciler oldu. Kimler?"
+      de: "Zwei von Schönbergs Wiener Schülern wurden Komponisten von gleichem Rang. Wer?"
+    options:
+      - { en: "Mahler and Richard Strauss", tr: "Mahler ve Richard Strauss", de: "Mahler und Richard Strauss" }
+      - { en: "Alban Berg and Anton Webern", tr: "Alban Berg ve Anton Webern", de: "Alban Berg und Anton Webern" }
+      - { en: "Bartók and Kodály", tr: "Bartók ve Kodály", de: "Bartók und Kodály" }
+      - { en: "Ravel and Dukas", tr: "Ravel ve Dukas", de: "Ravel und Dukas" }
+    answer: 1
+    fact:
+      en: "Schoenberg also painted, and showed his pictures with Kandinsky’s Blue Rider group."
+      tr: "Schönberg resim de yaptı ve tablolarını Kandinsky’nin Mavi Süvari grubuyla birlikte sergiledi."
+      de: "Schönberg malte auch und stellte seine Bilder mit Kandinskys Blauem Reiter aus."
+    links: [schoenberg-verklarte-nacht]
+    source: "app: content/composers.yaml (schoenberg: bio)"
+
+  - id: composers-q52
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In 1922 Manuel de Falla organised a festival of cante jondo in Granada to save the old songs. With which young poet?"
+      tr: "Manuel de Falla 1922’de eski şarkıları kurtarmak için Granada’da bir cante jondo festivali düzenledi. Hangi genç şairle?"
+      de: "1922 veranstaltete Manuel de Falla in Granada ein Festival des cante jondo, um die alten Gesänge zu retten. Mit welchem jungen Dichter?"
+    options:
+      - { en: "Pablo Neruda", tr: "Pablo Neruda", de: "Pablo Neruda" }
+      - { en: "Antonio Machado", tr: "Antonio Machado", de: "Antonio Machado" }
+      - { en: "Juan Ramón Jiménez", tr: "Juan Ramón Jiménez", de: "Juan Ramón Jiménez" }
+      - { en: "Federico García Lorca", tr: "Federico García Lorca", de: "Federico García Lorca" }
+    answer: 3
+    fact:
+      en: "After the Spanish Civil War, Falla left for Argentina in 1939, refused offers to come back, and died there in 1946."
+      tr: "İspanya İç Savaşı’ndan sonra Falla 1939’da Arjantin’e gitti, geri dönme önerilerini reddetti ve 1946’da orada öldü."
+      de: "Nach dem Spanischen Bürgerkrieg ging Falla 1939 nach Argentinien, lehnte Angebote zur Rückkehr ab und starb dort 1946."
+    links: [falla-nights-in-the-gardens-of-spain]
+    source: "app: content/composers.yaml (falla: bio)"
+
+  - id: composers-q53
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Which impresario asked the young Stravinsky to write The Firebird for the Ballets Russes?"
+      tr: "Genç Stravinski’den Rus Baleleri için Ateş Kuşu’nu yazmasını isteyen impresaryo kimdi?"
+      de: "Welcher Impresario bat den jungen Strawinsky, für die Ballets Russes den Feuervogel zu schreiben?"
+    options:
+      - { en: "Serge Koussevitzky", tr: "Serge Koussevitzky", de: "Serge Koussevitzky" }
+      - { en: "Sergei Diaghilev", tr: "Sergey Diaghilev", de: "Sergei Djagilew" }
+      - { en: "Paul Whiteman", tr: "Paul Whiteman", de: "Paul Whiteman" }
+      - { en: "Johann Peter Salomon", tr: "Johann Peter Salomon", de: "Johann Peter Salomon" }
+    answer: 1
+    fact:
+      en: "The Paris premiere in 1910 made Stravinsky famous overnight; he was later buried in Venice, near Diaghilev."
+      tr: "1910’daki Paris prömiyeri Stravinski’yi bir gecede ünlü yaptı; Stravinski sonradan Venedik’te, Diaghilev’in yakınına gömüldü."
+      de: "Die Pariser Uraufführung 1910 machte Strawinsky über Nacht berühmt; begraben wurde er später in Venedig, in der Nähe Djagilews."
+    links: [stravinsky-firebird-suite]
+    source: "app: content/composers.yaml (stravinsky: bio)"
+
+  - id: composers-q54
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "While he ran the Vienna Court Opera, when and where did Mahler find time to compose?"
+      tr: "Viyana Saray Operası’nı yönettiği yıllarda Mahler beste yapmaya ne zaman ve nerede vakit buldu?"
+      de: "Wann und wo fand Mahler Zeit zum Komponieren, solange er die Wiener Hofoper leitete?"
+    options:
+      - { en: "Summers, in small huts", tr: "Yazları, küçük kulübelerde", de: "Im Sommer, in kleinen Häuschen" }
+      - { en: "At night, in his office", tr: "Geceleri, makam odasında", de: "Nachts, in seinem Büro" }
+      - { en: "On tour, on trains", tr: "Turnelerde, trenlerde", de: "Auf Tournee, im Zug" }
+      - { en: "Winters, in Italy", tr: "Kışları, İtalya’da", de: "Im Winter, in Italien" }
+    answer: 0
+    fact:
+      en: "A fierce perfectionist, he demanded meticulously rehearsed performances, which won him admirers and enemies in equal measure."
+      tr: "Acımasız bir mükemmeliyetçiydi; titizlikle prova edilmiş temsiller istemesi ona hayranlar kadar düşmanlar da kazandırdı."
+      de: "Als unerbittlicher Perfektionist verlangte er sorgfältig geprobte Aufführungen, was ihm Bewunderer und Feinde in gleicher Zahl einbrachte."
+    links: [mahler-symphony-3, mahler-symphony-5]
+    source: "app: content/composers.yaml (mahler: bio)"
+
+  - id: composers-q55
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Ulvi Cemal Erkin is counted among the “Turkish Five” with Saygun, Akses, Cemal Reşit Rey and which composer?"
+      tr: "Ulvi Cemal Erkin; Saygun, Akses, Cemal Reşit Rey ve hangi besteciyle birlikte “Türk Beşleri”nden sayılır?"
+      de: "Ulvi Cemal Erkin zählt mit Saygun, Akses, Cemal Reşit Rey und welchem Komponisten zur „Türkischen Fünf“?"
+    options:
+      - { en: "Yüksel Koptagel", tr: "Yüksel Koptagel", de: "Yüksel Koptagel" }
+      - { en: "Ferhunde Erkin", tr: "Ferhunde Erkin", de: "Ferhunde Erkin" }
+      - { en: "Hasan Ferit Alnar", tr: "Hasan Ferit Alnar", de: "Hasan Ferit Alnar" }
+      - { en: "Muammer Sun", tr: "Muammer Sun", de: "Muammer Sun" }
+    answer: 2
+    fact:
+      en: "Born within a few years of one another, they joined European forms with the modes of Turkish music and the uneven rhythms of Anatolian dance."
+      tr: "Birkaç yıl arayla doğan bu besteciler Avrupa’nın biçimlerini Türk müziğinin makamlarıyla ve Anadolu halk danslarının aksak ritimleriyle buluşturdu."
+      de: "Innerhalb weniger Jahre geboren, verbanden sie europäische Formen mit den Modi der türkischen Musik und den ungleichmäßigen Rhythmen anatolischer Tänze."
+    links: [erkin-violin-concerto]
+    source: "app: content/composers.yaml (erkin: bio)"
+
+  - id: composers-q56
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Boccherini wrote more than a hundred string quintets for two violins, a viola and two of which instrument?"
+      tr: "Boccherini iki keman, bir viyola ve hangi çalgıdan iki tane için yüzden fazla yaylı beşli yazdı?"
+      de: "Boccherini schrieb mehr als hundert Streichquintette für zwei Violinen, Bratsche und zwei weitere Instrumente derselben Art. Welche?"
+    options:
+      - { en: "Violas", tr: "Viyola", de: "Bratschen" }
+      - { en: "Cellos", tr: "Çello", de: "Celli" }
+      - { en: "Double basses", tr: "Kontrbas", de: "Kontrabässe" }
+      - { en: "Guitars", tr: "Gitar", de: "Gitarren" }
+    answer: 1
+    fact:
+      en: "A celebrated cellist himself, he was admired for playing high violin parts on the cello at their original pitch."
+      tr: "Kendisi de ünlü bir çellistti; kemanın tiz partilerini çelloda, özgün perdelerinde çalabilmesiyle hayranlık uyandırırdı."
+      de: "Als gefeierter Cellist bewunderte man ihn dafür, dass er hohe Violinstimmen in der Originallage auf dem Cello spielte."
+    links: [boccherini-musica-notturna]
+    source: "app: content/composers.yaml (boccherini: bio)"
+
+  - id: composers-q57
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In the Chapel Royal, Thomas Tallis served how many Tudor monarchs in turn?"
+      tr: "Thomas Tallis, Chapel Royal’de sırasıyla kaç Tudor hükümdarına hizmet etti?"
+      de: "Wie vielen Tudor-Herrschern diente Thomas Tallis nacheinander in der Chapel Royal?"
+    options:
+      - { en: "Two", tr: "İki", de: "Zwei" }
+      - { en: "Three", tr: "Üç", de: "Drei" }
+      - { en: "Four", tr: "Dört", de: "Vier" }
+      - { en: "Five", tr: "Beş", de: "Fünf" }
+    answer: 2
+    fact:
+      en: "As the official religion swung between Catholic and Protestant, he wrote Latin music for one reign and English music for the next."
+      tr: "Resmî din Katoliklikle Protestanlık arasında gidip gelirken bir dönem Latince, bir sonraki dönem İngilizce müzik yazdı."
+      de: "Während die Staatsreligion zwischen katholisch und protestantisch wechselte, schrieb er für eine Regierung lateinische, für die nächste englische Musik."
+    links: [tallis-spem-in-alium]
+    source: "app: content/composers.yaml (tallis: bio)"
+
+  - id: composers-q58
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Chopin and George Sand spent a difficult winter together on which island?"
+      tr: "Chopin ve George Sand zorlu bir kışı birlikte hangi adada geçirdi?"
+      de: "Auf welcher Insel verbrachten Chopin und George Sand einen schwierigen Winter?"
+    options:
+      - { en: "Corsica", tr: "Korsika", de: "Korsika" }
+      - { en: "Sicily", tr: "Sicilya", de: "Sizilien" }
+      - { en: "Malta", tr: "Malta", de: "Malta" }
+      - { en: "Mallorca", tr: "Mallorca", de: "Mallorca" }
+    answer: 3
+    fact:
+      en: "Most summers they spent at her country house at Nohant, where he wrote many of his finest works."
+      tr: "Yazların çoğunu Sand’ın Nohant’taki kır evinde geçirdiler; Chopin en güzel eserlerinin birçoğunu orada yazdı."
+      de: "Die meisten Sommer verbrachten sie auf Sands Landsitz in Nohant, wo er viele seiner schönsten Werke schrieb."
+    links: [chopin-piano-sonata-2, chopin-piano-sonata-3]
+    source: "app: content/composers.yaml (chopin: bio)"
+
+  - id: composers-q59
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Schubert died at 31. Roughly how many songs had he written?"
+      tr: "Schubert 31 yaşında öldü. Aşağı yukarı kaç şarkı yazmıştı?"
+      de: "Schubert starb mit 31. Wie viele Lieder hatte er ungefähr geschrieben?"
+    options:
+      - { en: "About 60", tr: "60 kadar", de: "Etwa 60" }
+      - { en: "About 200", tr: "200 kadar", de: "Etwa 200" }
+      - { en: "More than 600", tr: "600’ü aşkın", de: "Mehr als 600" }
+      - { en: "More than 2,000", tr: "2.000’i aşkın", de: "Mehr als 2.000" }
+    answer: 2
+    fact:
+      en: "He composed Erlkönig at 18; his friends gathered for evenings of his music that came to be called Schubertiades."
+      tr: "Erlkönig’i 18 yaşında besteledi; dostları, adı “Schubertiade” olarak kalan akşamlarda onun müziği için toplanırdı."
+      de: "Den Erlkönig komponierte er mit 18; seine Freunde trafen sich zu Abenden mit seiner Musik, die man Schubertiaden nannte."
+    links: [schubert-piano-quintet-trout, schubert-string-quartet-14]
+    source: "app: content/composers.yaml (schubert: bio)"
+
+  - id: composers-q60
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In his music journal Schumann often signed as two imaginary characters: dreamy Eusebius and fiery…?"
+      tr: "Schumann müzik dergisindeki yazılarını çoğu zaman iki hayalî karakterin adıyla imzaladı: hayalci Eusebius ve ateşli…?"
+      de: "In seiner Musikzeitschrift unterschrieb Schumann oft mit zwei erfundenen Figuren: dem träumerischen Eusebius und dem feurigen …?"
+    options:
+      - { en: "Leporello", tr: "Leporello", de: "Leporello" }
+      - { en: "Papageno", tr: "Papageno", de: "Papageno" }
+      - { en: "Florestan", tr: "Florestan", de: "Florestan" }
+      - { en: "Mephisto", tr: "Mefisto", de: "Mephisto" }
+    answer: 2
+    fact:
+      en: "He helped to found the journal, the Neue Zeitschrift für Musik, in 1834, and for ten years wrote much of it himself."
+      tr: "1834’te kurulmasına katkıda bulunduğu Neue Zeitschrift für Musik’in büyük kısmını on yıl boyunca kendisi yazdı."
+      de: "Die Neue Zeitschrift für Musik, die er 1834 mitgründete, schrieb er zehn Jahre lang zu einem großen Teil selbst."
+    links: [schumann-piano-concerto, schumann-symphony-1]
+    source: "app: content/composers.yaml (schumann: bio)"
+
+  - id: composers-q61
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Aram Khachaturian, whose portrait later appeared on an Armenian banknote, never lived in Armenia."
+      tr: "Efsane mi, gerçek mi? Portresi sonradan bir Ermeni banknotuna basılan Aram Haçaturyan, Ermenistan’da hiç yaşamadı."
+      de: "Mythos oder Wahrheit? Aram Chatschaturjan, dessen Porträt später auf einem armenischen Geldschein erschien, lebte nie in Armenien."
+    answer: fact
+    verdict:
+      en: "Fact. He was born to an Armenian family in Tiflis, now Tbilisi in Georgia, and later lived in Moscow."
+      tr: "Gerçek. Ermeni bir ailenin çocuğu olarak bugün Gürcistan’da bulunan Tiflis’te doğdu, sonra Moskova’da yaşadı."
+      de: "Wahrheit. Er kam in einer armenischen Familie in Tiflis zur Welt, dem heutigen Tbilissi in Georgien, und lebte später in Moskau."
+    fact:
+      en: "He died in Moscow in 1978 and was buried in the Komitas Pantheon in Yerevan."
+      tr: "1978’de Moskova’da öldü ve Erivan’daki Komitas Panteonu’na gömüldü."
+      de: "Er starb 1978 in Moskau und wurde im Komitas-Pantheon in Jerewan beigesetzt."
+    links: [khachaturian-masquerade-suite]
+    source: "app: content/composers.yaml (khachaturian: born, bio)"

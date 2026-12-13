@@ -1,0 +1,100 @@
+piece: mahler-symphony-6
+questions:
+  - id: mahler-symphony-6-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the finale of his Sixth Symphony, Mahler brings an unusual instrument onto the stage. Which one?"
+      tr: "Mahler, 6. Senfonisi’nin finalinde sahneye alışılmadık bir çalgı çıkarıyor. Hangisi?"
+      de: "Im Finale seiner 6. Sinfonie holt Mahler ein ungewöhnliches Instrument auf die Bühne. Welches?"
+    options:
+      - { en: A hammer, tr: Çekiç, de: Einen Hammer }
+      - { en: An anvil, tr: Örs, de: Einen Amboss }
+      - { en: A cannon, tr: Top, de: Eine Kanone }
+      - { en: A wind machine, tr: Rüzgâr makinesi, de: Eine Windmaschine }
+    answer: 0
+    fact:
+      en: "Mahler wanted a blow “brief and mighty, but dull in resonance … (like the fall of an axe)”."
+      tr: "Mahler’in istediği ses: “kısa ve güçlü, ama boğuk yankılanan, metalik olmayan bir darbe (bir baltanın inişi gibi)”."
+      de: "Mahlers Anweisung für den Klang: ein „kurzer, mächtig, aber dumpf hallender Schlag von nicht metallischem Charakter“, „wie ein Axthieb“."
+    links: [mahler-symphony-6]
+    source: "app: content/en/pieces/mahler-symphony-6.md (IV. Finale); content/research/mahler-symphony-6.md §3 (German wording, Oechsle)"
+
+  - id: mahler-symphony-6-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the first movement the march stops and a peaceful sound drifts in from offstage, like a vision of mountain pastures. What is it?"
+      tr: "Birinci bölümde marş durur ve sahne dışından, dağ otlaklarından bir görüntü gibi huzurlu bir ses gelir. Nedir?"
+      de: "Im ersten Satz hält der Marsch inne, und von hinter der Bühne dringt ein friedlicher Klang herein, wie eine Vision von Almweiden. Was ist es?"
+    options:
+      - { en: Cowbells, tr: İnek çanları, de: Herdenglocken }
+      - { en: Church bells, tr: Kilise çanları, de: Kirchenglocken }
+      - { en: Sleigh bells, tr: Kızak çanları, de: Schlittenschellen }
+      - { en: An alphorn, tr: Alphorn, de: Ein Alphorn }
+    answer: 0
+    fact:
+      en: "Mahler wanted them to sound like a herd grazing in the distance; in the Andante they play inside the orchestra."
+      tr: "Mahler bunların uzakta otlayan bir sürü gibi duyulmasını istedi; Andante’de ise orkestranın içinden çalarlar."
+      de: "Mahler wollte sie wie eine in der Ferne weidende Herde klingen lassen; im Andante erklingen sie im Orchester selbst."
+    links: [mahler-symphony-6]
+    source: "app: content/en/pieces/mahler-symphony-6.md (I stops and Things to notice; III. Andante moderato)"
+
+  - id: mahler-symphony-6-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? The Sixth is the only Mahler symphony that ends in a minor key."
+      tr: "Efsane mi, gerçek mi? 6. Senfoni, Mahler’in minör tonda biten tek senfonisidir."
+      de: "Mythos oder Wahrheit? Die Sechste ist Mahlers einzige Sinfonie, die in Moll endet."
+    answer: fact
+    verdict:
+      en: "Fact. It ends on a shattering A minor chord with no major left."
+      tr: "Gerçek. Sarsıcı bir La minör akorla biter; majörden eser kalmaz."
+      de: "Wahrheit. Sie endet mit einem niederschmetternden a-Moll-Akkord, ohne jedes Dur."
+    fact:
+      en: "Yet Mahler wrote it in happy years: he had married Alma in 1902, and their second daughter was born in June 1904."
+      tr: "Oysa Mahler onu mutlu yıllarında yazdı: 1902’de Alma ile evlenmişti, ikinci kızları Haziran 1904’te doğdu."
+      de: "Dabei schrieb Mahler sie in glücklichen Jahren: 1902 hatte er Alma geheiratet, im Juni 1904 kam die zweite Tochter zur Welt."
+    links: [mahler-symphony-6]
+    source: "app: content/en/pieces/mahler-symphony-6.md (The big picture; IV stops)"
+
+  - id: mahler-symphony-6-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The first printed score had three hammer blows. How many are left in Mahler’s revision?"
+      tr: "İlk basılı partisyonda üç çekiç darbesi vardı. Mahler’in düzeltmesinde kaç tane kaldı?"
+      de: "Die erste gedruckte Partitur enthielt drei Hammerschläge. Wie viele blieben in Mahlers Revision?"
+    options:
+      - { en: One, tr: Bir, de: Einer }
+      - { en: Two, tr: İki, de: Zwei }
+      - { en: Four, tr: Dört, de: Vier }
+      - { en: None, tr: Hiç, de: Keiner }
+    answer: 1
+    fact:
+      en: "Alma said Mahler described three blows of fate falling on a hero, “the third of which fells him like a tree”."
+      tr: "Alma’ya göre Mahler bunları bir kahramana inen üç kader darbesi olarak anlatmıştı; “üçüncüsü onu bir ağaç gibi devirir”."
+      de: "Alma berichtete, Mahler habe von drei Schicksalsschlägen gesprochen, die einen Helden treffen, „von denen ihn der dritte fällt wie einen Baum“."
+    links: [mahler-symphony-6]
+    source: "app: content/en/pieces/mahler-symphony-6.md (IV. Finale, stops and Things to notice); content/research/mahler-symphony-6.md §4"
+
+  - id: mahler-symphony-6-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "In 1919 a telegram to the conductor Willem Mengelberg said “first Scherzo, then Andante”, reviving a debate over the movement order. Who sent it?"
+      tr: "1919’da şef Willem Mengelberg’e giden bir telgraf “önce Scherzo, sonra Andante” diyordu ve bölüm sırası tartışmasını yeniden alevlendirdi. Gönderen kimdi?"
+      de: "1919 erhielt der Dirigent Willem Mengelberg ein Telegramm: „Erst Scherzo dann Andante“. Es entfachte den Streit um die Satzfolge neu. Wer schickte es?"
+    options:
+      - { en: Alma Mahler, tr: Alma Mahler, de: Alma Mahler }
+      - { en: Bruno Walter, tr: Bruno Walter, de: Bruno Walter }
+      - { en: Arnold Schoenberg, tr: Arnold Schönberg, de: Arnold Schönberg }
+      - { en: Richard Strauss, tr: Richard Strauss, de: Richard Strauss }
+    answer: 0
+    fact:
+      en: "Mahler himself had put the Andante second during the rehearsals for the 1906 premiere; conductors still choose either order."
+      tr: "Mahler, 1906’daki ilk seslendirmenin provalarında Andante’yi kendisi ikinci sıraya almıştı; şefler bugün de iki sıradan birini seçiyor."
+      de: "Mahler selbst hatte das Andante bei den Proben zur Uraufführung 1906 an die zweite Stelle gesetzt; Dirigenten wählen bis heute beide Folgen."
+    links: [mahler-symphony-6]
+    source: "app: content/en/pieces/mahler-symphony-6.md (The big picture); content/research/mahler-symphony-6.md §4 (telegram wording)"

@@ -1,0 +1,101 @@
+piece: brahms-double-concerto
+questions:
+  - id: brahms-double-concerto-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Brahms’s Double Concerto has two soloists who often sound like one huge instrument. Which two?"
+      tr: "Brahms’ın İkili Konçerto’sunda çoğu zaman tek bir dev çalgı gibi duyulan iki solist var. Hangileri?"
+      de: "Brahms’ Doppelkonzert hat zwei Solostimmen, die oft wie ein einziges riesiges Instrument klingen. Welche?"
+    options:
+      - { en: "Violin and cello", tr: "Keman ve viyolonsel", de: "Violine und Violoncello" }
+      - { en: "Violin and viola", tr: "Keman ve viyola", de: "Violine und Bratsche" }
+      - { en: "Two violins", tr: "İki keman", de: "Zwei Violinen" }
+      - { en: "Piano and violin", tr: "Piyano ve keman", de: "Klavier und Violine" }
+    answer: 0
+    fact:
+      en: "The first soloists were Joseph Joachim and Robert Hausmann, the cellist of Joachim’s quartet, in Cologne in 1887."
+      tr: "İlk solistler 1887’de Köln’de Joseph Joachim ve Joachim’in dörtlüsünün viyolonselcisi Robert Hausmann’dı."
+      de: "Die ersten Solisten waren 1887 in Köln Joseph Joachim und Robert Hausmann, der Cellist von Joachims Quartett."
+    links: [brahms-double-concerto]
+    source: "app: content/en/pieces/brahms-double-concerto.md (The big picture, Threads); content/research/brahms-double-concerto.md (facts)"
+
+  - id: brahms-double-concerto-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The concerto was partly a peace offering to an old friend Brahms had fallen out with. Who?"
+      tr: "Konçerto kısmen, Brahms’ın arasının açıldığı eski bir dosta barış teklifiydi. Kime?"
+      de: "Das Konzert war zum Teil ein Friedensangebot an einen alten Freund, mit dem Brahms gebrochen hatte. An wen?"
+    options:
+      - { en: "Joseph Joachim", tr: "Joseph Joachim", de: "Joseph Joachim" }
+      - { en: "Richard Wagner", tr: "Richard Wagner", de: "Richard Wagner" }
+      - { en: "Hans von Bülow", tr: "Hans von Bülow", de: "Hans von Bülow" }
+      - { en: "Franz Liszt", tr: "Franz Liszt", de: "Franz Liszt" }
+    answer: 0
+    fact:
+      en: "They had fallen out when Joachim divorced his wife, Amalie, and Brahms took her side."
+      tr: "Joachim eşi Amalie’den boşanırken Brahms Amalie’nin tarafını tutunca araları açılmıştı."
+      de: "Zum Bruch war es gekommen, als Joachim sich von seiner Frau Amalie scheiden ließ und Brahms ihre Partei ergriff."
+    links: [brahms-double-concerto]
+    source: "app: content/en/pieces/brahms-double-concerto.md (The big picture); content/research/brahms-double-concerto.md (facts)"
+
+  - id: brahms-double-concerto-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The Double Concerto was Brahms’s last work for orchestra. After it, what did he never write again?"
+      tr: "İkili Konçerto, Brahms’ın orkestra için son eseriydi. Ondan sonra bir daha neyi hiç yazmadı?"
+      de: "Das Doppelkonzert war Brahms’ letztes Orchesterwerk. Was schrieb er danach nie wieder?"
+    options:
+      - { en: "Symphonies or concertos", tr: "Senfoni ya da konçerto", de: "Sinfonien oder Konzerte" }
+      - { en: "Songs", tr: "Şarkı", de: "Lieder" }
+      - { en: "Piano pieces", tr: "Piyano parçası", de: "Klavierstücke" }
+      - { en: "Chamber music", tr: "Oda müziği", de: "Kammermusik" }
+    answer: 0
+    fact:
+      en: "He wrote the concerto in the summer of 1887 at Lake Thun in Switzerland, the lake in DailyClassical’s painting."
+      tr: "Konçertoyu 1887 yazında İsviçre’deki Thun Gölü kıyısında yazdı; DailyClassical’daki tabloda görülen göl de bu."
+      de: "Er schrieb das Konzert im Sommer 1887 am Thunersee in der Schweiz, dem See auf dem Gemälde in DailyClassical."
+    links: [brahms-double-concerto]
+    source: "app: content/en/pieces/brahms-double-concerto.md (The big picture, Threads, painting); content/research/brahms-double-concerto.md (facts)"
+
+  - id: brahms-double-concerto-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The concerto uses the notes A–E–F, a reordering of Joachim’s old motto F–A–E. What did the motto stand for?"
+      tr: "Konçerto La–Mi–Fa notalarını kullanıyor; bu, Joachim’in eski mottosu F–A–E’nin yeniden dizilişi. Motto ne anlama geliyordu?"
+      de: "Das Konzert verwendet die Töne A–E–F, eine Umstellung von Joachims altem Wahlspruch F–A–E. Wofür stand er?"
+    options:
+      - { en: "Free but lonely", tr: "Özgür ama yalnız", de: "Frei aber einsam" }
+      - { en: "Faithful and eternal", tr: "Sadık ve ebedî", de: "Fest auf Erden" }
+      - { en: "Fate always endures", tr: "Kader hep sürer", de: "Fern aber ewig" }
+      - { en: "Forever and ever", tr: "Sonsuza dek", de: "Freude am Ende" }
+    answer: 0
+    fact:
+      en: "In 1853 Brahms had used those notes in a sonata for Joachim, written together with Robert Schumann and Albert Dietrich."
+      tr: "Brahms bu notaları 1853’te, Robert Schumann ve Albert Dietrich’le birlikte Joachim için yazdıkları bir sonatta kullanmıştı."
+      de: "1853 hatte Brahms diese Töne in einer Sonate für Joachim verwendet, die er gemeinsam mit Robert Schumann und Albert Dietrich schrieb."
+    links: [brahms-double-concerto]
+    source: "app: content/en/pieces/brahms-double-concerto.md (Threads); content/research/brahms-double-concerto.md (A–E–F, F-A-E Sonata)"
+
+  - id: brahms-double-concerto-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Where was the Double Concerto first performed, on 18 October 1887, with Brahms conducting?"
+      tr: "İkili Konçerto 18 Ekim 1887’de, Brahms’ın yönetiminde ilk kez nerede seslendirildi?"
+      de: "Wo wurde das Doppelkonzert am 18. Oktober 1887 unter Brahms’ Leitung uraufgeführt?"
+    options:
+      - { en: "Cologne", tr: "Köln", de: "Köln" }
+      - { en: "Vienna", tr: "Viyana", de: "Wien" }
+      - { en: "Leipzig", tr: "Leipzig", de: "Leipzig" }
+      - { en: "Hamburg", tr: "Hamburg", de: "Hamburg" }
+    answer: 0
+    fact:
+      en: "In 1888 Brahms inscribed Joachim’s copy of the printed score “To him for whom it was written”."
+      tr: "Brahms 1888’de Joachim’in basılı partisyon nüshasına “Kimin için yazıldıysa ona” diye yazdı."
+      de: "1888 schrieb Brahms in Joachims Exemplar der gedruckten Partitur die Widmung „An den, für den es geschrieben“."
+    links: [brahms-double-concerto]
+    source: "app: content/en/pieces/brahms-double-concerto.md (The big picture); content/research/brahms-double-concerto.md (premiere, Gürzenich, Cologne; inscription)"

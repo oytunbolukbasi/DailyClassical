@@ -1,0 +1,141 @@
+# Generated from content/drafts/seruven/rimsky-korsakov.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: rimsky-korsakov
+moments:
+- id: rimsky-korsakov-a
+  letter: A
+  free: true
+  year: 1862
+  title:
+    en: A symphony at sea
+    tr: Denizde bir senfoni
+    de: Eine Sinfonie auf See
+  place:
+    en: Gravesend, England · winter 1862
+    tr: Gravesend, İngiltere · 1862 kışı
+    de: Gravesend, England · Winter 1862
+  hook_image: rimsky-korsakov-A
+  cards:
+  - kind: hook
+    text:
+      en: On a Russian warship anchored in the Thames, an eighteen-year-old midshipman is writing the slow movement of a symphony.
+      tr: Thames’te demirli bir Rus savaş gemisinde, on sekiz yaşında bir deniz harbiyelisi bir senfoninin ağır bölümünü yazıyor.
+      de: Auf einem russischen Kriegsschiff, das in der Themse vor Anker liegt, schreibt ein achtzehnjähriger Seekadett den langsamen Satz einer Sinfonie.
+    status: D
+  - kind: text
+    text:
+      en: 'Nikolai Rimsky-Korsakov followed his elder brother into the navy and trained as an officer in St Petersburg. At seventeen he met Mily Balakirev, who set him to write a symphony. Then, in 1862, came his orders: a long cruise on the clipper *Almaz*.'
+      tr: 'Nikolay Rimski-Korsakov ağabeyinin izinden donanmaya girdi ve Sankt Petersburg’da subay olarak yetişti. On yedi yaşında Mili Balakirev’le tanıştı; Balakirev ona bir senfoni yazdırmaya koyuldu. Derken 1862’de emir geldi: *Almaz* adlı klipere binip uzun bir sefere çıkacaktı.'
+      de: 'Nikolai Rimski-Korsakow ging wie sein älterer Bruder zur Marine und wurde in Sankt Petersburg zum Offizier ausgebildet. Mit siebzehn lernte er Mili Balakirew kennen, der ihn eine Sinfonie schreiben ließ. 1862 kam dann der Befehl: eine lange Fahrt auf dem Klipper *Almas*.'
+    status: D
+  - kind: text
+    text:
+      en: He did not want to go, and Balakirev offered, in vain, to have the voyage cancelled. The *Almaz* sailed from Kronstadt in October 1862. Work on the ship kept her about four months in England, where he wrote the Andante and posted it to Balakirev.
+      tr: Gitmek istemiyordu; Balakirev seferi iptal ettirmeye çalışmayı önerdi ama boşunaydı. *Almaz* Ekim 1862’de Kronştadt’tan denize açıldı. Gemideki çalışmalar onu yaklaşık dört ay İngiltere’de tuttu; Rimski-Korsakov orada Andante’yi yazıp postayla Balakirev’e gönderdi.
+      de: Er wollte nicht fort, und Balakirew bot vergeblich an, sich um eine Absage der Reise zu bemühen. Im Oktober 1862 lief die *Almas* aus Kronstadt aus. Arbeiten am Schiff hielten sie rund vier Monate in England fest; dort schrieb er das Andante und schickte es Balakirew mit der Post.
+    status: D
+  - kind: text
+    text:
+      en: Then the music faded. In 1863 the *Almaz* crossed to America, where the officers saw Niagara Falls, and later sailed on to Rio de Janeiro. Little by little, he wrote, the thought of becoming a musician and composer left him altogether.
+      tr: Sonra müzik silikleşti. *Almaz* 1863’te Amerika’ya geçti; subaylar Niagara Şelalesi’ni gördü. Gemi daha sonra Rio de Janeiro’ya gitti. Yazdığına göre müzisyen ve besteci olma düşüncesi onu yavaş yavaş tümüyle terk etti.
+      de: Dann verblasste die Musik. 1863 fuhr die *Almas* nach Amerika, wo die Offiziere die Niagarafälle sahen, später weiter nach Rio de Janeiro. Der Gedanke, Musiker und Komponist zu werden, schrieb er, habe ihn nach und nach ganz verlassen.
+    status: D
+  - kind: quote
+    text:
+      en: "“Marvellous is the tropical ocean, with its azure and its phosphorescent light.”"
+      tr: "“Masmavisi ve fosforlu ışığıyla tropik okyanus ne harikadır.”"
+      de: "„Wunderbar ist der tropische Ozean mit seinem Azur und seinem phosphoreszierenden Licht.“"
+    original: "«Чудесен тропический океан со своей лазурью и фосфорическим светом.»"
+    attribution:
+      en: Rimsky-Korsakov, *Chronicle of My Musical Life* (published 1909)
+      tr: Rimski-Korsakov, *Müzik Hayatımın Kroniği* (1909’da yayımlandı)
+      de: Rimski-Korsakow, *Chronik meines musikalischen Lebens* (erschienen 1909)
+    status: D
+  - kind: text
+    text:
+      en: The *Almaz* came home to Kronstadt in spring 1865. That December Balakirev conducted the symphony in St Petersburg. Called out to bow, the composer appeared in uniform, and his officer’s looks, he recalled, surprised the audience no end.
+      tr: "*Almaz* 1865 baharında Kronştadt’a döndü. Aynı yılın aralık ayında Balakirev senfoniyi Sankt Petersburg’da yönetti. Selamlamaya çağrılan besteci sahneye üniformasıyla çıktı; hatırladığına göre subay görünüşü dinleyicileri epey şaşırttı."
+      de: Im Frühjahr 1865 kehrte die *Almas* nach Kronstadt zurück. Im Dezember dirigierte Balakirew die Sinfonie in Sankt Petersburg. Als man den Komponisten auf die Bühne rief, erschien er in Uniform, und sein Offiziersaussehen, so erinnerte er sich, verwunderte das Publikum nicht wenig.
+    status: D
+  - kind: listen
+    piece: rimsky-korsakov-scheherazade
+    text:
+      en: He never forgot the sea. Twenty-three years later, it fills the first and last movements of *Scheherazade*, where Sinbad’s ship rides the waves and finally breaks up on a rock.
+      tr: Denizi hiç unutmadı. Yirmi üç yıl sonra deniz, Sinbad’ın gemisinin dalgalarda yol alıp sonunda bir kayaya çarparak parçalandığı *Şehrazat*’ın ilk ve son bölümünü dolduruyor.
+      de: Das Meer vergaß er nie. Dreiundzwanzig Jahre später erfüllt es den ersten und den letzten Satz von *Scheherazade*, in denen Sindbads Schiff über die Wellen fährt und schließlich an einem Felsen zerschellt.
+    status: P
+  - kind: sources
+    items:
+    - Nikolai Rimsky-Korsakov, *Chronicle of My Musical Life* (1909), chapters III–VI
+- id: rimsky-korsakov-b
+  letter: B
+  free: false
+  year: 1871
+  title:
+    en: The professor who knew nothing
+    tr: Hiçbir şey bilmeyen profesör
+    de: Der Professor, der nichts wusste
+  place:
+    en: St Petersburg · summer 1871
+    tr: St. Petersburg · 1871 yazı
+    de: Sankt Petersburg · Sommer 1871
+  hook_image: rimsky-korsakov-B
+  cards:
+  - kind: hook
+    text:
+      en: A naval officer of twenty-seven is invited to teach composition at the Conservatory. He has never written a single exercise in counterpoint.
+      tr: Yirmi yedi yaşında bir deniz subayı, Konservatuvar’da kompozisyon öğretmeye davet ediliyor. Hayatında tek bir kontrpuan alıştırması bile yazmamış.
+      de: Ein siebenundzwanzigjähriger Marineoffizier soll am Konservatorium Komposition unterrichten. Er hat noch nie eine einzige Kontrapunktübung geschrieben.
+    status: D
+  - kind: text
+    text:
+      en: Nikolai Rimsky-Korsakov was still serving in the navy and composing in his free time when Mikhail Azanchevsky, the new director of the St Petersburg Conservatory, offered him a professorship in practical composition and orchestration. His friends, Balakirev among them, urged him to accept.
+      tr: Nikolay Rimski-Korsakov hâlâ donanmada görevliydi ve boş vakitlerinde beste yapıyordu. Derken St. Petersburg Konservatuvarı’nın yeni müdürü Mihail Azançevski ona uygulamalı kompozisyon ve orkestrasyon profesörlüğü önerdi. Aralarında Balakirev’in de bulunduğu dostları kabul etmesi için ısrar etti.
+      de: Nikolai Rimski-Korsakow diente noch in der Marine und komponierte in seiner freien Zeit, als ihm Michail Asantschewski, der neue Direktor des Sankt Petersburger Konservatoriums, eine Professur für praktische Komposition und Instrumentation anbot. Seine Freunde, Balakirew unter ihnen, drängten ihn zuzusagen.
+    status: D
+  - kind: text
+    text:
+      en: He knew how little he knew. He could not harmonise a simple chorale, and he did not even know the names of the augmented and diminished intervals and chords. He accepted anyway, a decision he later put down to self-delusion.
+      tr: Ne kadar az şey bildiğinin farkındaydı. Basit bir korali armonize edemiyor, artık ve eksik aralıkların, akorların adlarını bile bilmiyordu. Yine de kabul etti; bu kararı sonradan bir yanılgıya bağladı.
+      de: Er wusste, wie wenig er wusste. Einen einfachen Choral konnte er nicht harmonisieren, und nicht einmal die Namen der übermäßigen und verminderten Intervalle und Akkorde kannte er. Er sagte trotzdem zu, eine Entscheidung, die er später einer Selbsttäuschung zuschrieb.
+    status: D
+  - kind: quote
+    text:
+      en: "“I was a dilettante, I knew nothing.”"
+      tr: "“Bir heveskârdım, hiçbir şey bilmiyordum.”"
+      de: "„Ich war ein Dilettant, ich wusste nichts.“"
+    original: "«я был дилетант, я ничего не знал»"
+    attribution:
+      en: Rimsky-Korsakov, *Chronicle of My Musical Life*
+      tr: Rimski-Korsakov, *Müzik Hayatımın Kroniği*
+      de: Rimski-Korsakow, *Chronik meines musikalischen Lebens* (übersetzt)
+    status: D
+  - kind: text
+    text:
+      en: So from the autumn of 1871 he taught in his naval uniform and pretended to know everything a professor should. He relied on general remarks, his own taste and his feeling for form, and picked up what he could from his students as he went.
+      tr: Böylece 1871 sonbaharından itibaren deniz üniformasıyla ders verdi ve bir profesörün bilmesi gereken her şeyi biliyormuş gibi davrandı. Genel yorumlara, kendi zevkine ve biçim duygusuna yaslandı; yeri geldikçe öğrencilerinden de bir şeyler kaptı.
+      de: So unterrichtete er vom Herbst 1871 an in Marineuniform und tat, als wisse er alles, was ein Professor wissen muss. Er stützte sich auf allgemeine Bemerkungen, seinen Geschmack und sein Formgefühl und schnappte nebenbei bei seinen Studierenden auf, was er konnte.
+    status: D
+  - kind: text
+    text:
+      en: 'Then he set out to learn. On Tchaikovsky’s advice he worked through a strict course of harmony and counterpoint: exercises, chorales, fugues. Later he called himself perhaps the Conservatory’s best pupil, judging by how much it had taught him.'
+      tr: 'Sonra öğrenmeye koyuldu. Çaykovski’nin tavsiyesiyle sıkı bir armoni ve kontrpuan çalışmasına girişti: Alıştırmalar, koraller, füglar. Sonradan, kendisine öğrettiklerine bakılırsa, belki de Konservatuvar’ın en iyi öğrencisinin kendisi olduğunu söyledi.'
+      de: 'Dann machte er sich ans Lernen. Auf Tschaikowskys Rat arbeitete er einen strengen Kurs in Harmonielehre und Kontrapunkt durch: Übungen, Choräle, Fugen. Später nannte er sich vielleicht den besten Schüler des Konservatoriums, gemessen an dem, was es ihn gelehrt hatte.'
+    status: D
+  - kind: text
+    text:
+      en: In 1873 the navy made him Inspector of Naval Bands, a civilian post, and he gladly took off his uniform. He got himself a trombone, a clarinet and a flute, and practised them at his summer house in Pargolovo, loud enough for all the neighbours.
+      tr: 1873’te donanma onu sivil bir görev olan Bahriye Bandoları Müfettişliği’ne getirdi; o da üniformasını seve seve çıkardı. Bir trombon, bir klarnet ve bir flüt edindi; Pargolovo’daki yazlığında, bütün komşuların duyacağı kadar yüksek sesle çalıştı.
+      de: 1873 ernannte ihn die Marine zum Inspektor der Marinekapellen, einem zivilen Posten, und er legte die Uniform mit Freuden ab. Er besorgte sich Posaune, Klarinette und Flöte und übte darauf in seiner Datscha in Pargolowo, so laut, dass die ganze Nachbarschaft mithörte.
+    status: D
+  - kind: listen
+    piece: rimsky-korsakov-capriccio-espagnol
+    text:
+      en: Fourteen years later, the professor who had learned on the job wrote a piece that he called “a brilliant composition for the orchestra”.
+      tr: On dört yıl sonra, mesleği yaparken öğrenen profesör, kendi deyişiyle “orkestra için parlak bir beste” yazdı.
+      de: Vierzehn Jahre später schrieb der Professor, der im Amt gelernt hatte, ein Werk, das er „eine glänzende Komposition für Orchester“ nannte.
+    status: D
+  - kind: sources
+    items:
+    - Nikolai Rimsky-Korsakov, *Chronicle of My Musical Life* (1909), chapters X–XI
+    - Francis Maes, *A History of Russian Music* (2002)

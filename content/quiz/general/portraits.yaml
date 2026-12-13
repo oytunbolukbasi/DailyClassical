@@ -1,0 +1,1233 @@
+topic: portraits
+questions:
+  - id: portraits-q1
+    format: portrait
+    difficulty: friendly
+    image: mozart
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "He was writing little pieces at five and toured Europe as a child with his father and his sister Nannerl."
+      tr: "Beş yaşında küçük parçalar yazıyordu; çocukken babası ve ablası Nannerl’le Avrupa’yı dolaştı."
+      de: "Mit fünf schrieb er schon kleine Stücke, und als Kind reiste er mit dem Vater und der Schwester Nannerl durch Europa."
+    options:
+      - { en: "Wolfgang Amadeus Mozart", tr: "Wolfgang Amadeus Mozart", de: "Wolfgang Amadeus Mozart" }
+      - { en: "Joseph Haydn", tr: "Joseph Haydn", de: "Joseph Haydn" }
+      - { en: "Ludwig van Beethoven", tr: "Ludwig van Beethoven", de: "Ludwig van Beethoven" }
+      - { en: "Antonio Salieri", tr: "Antonio Salieri", de: "Antonio Salieri" }
+    answer: 0
+    fact:
+      en: "Barbara Krafft painted this portrait in 1819, 28 years after his death; it is in the Gesellschaft der Musikfreunde in Vienna."
+      tr: "Barbara Krafft bu portreyi 1819’da, ölümünden 28 yıl sonra yaptı; tablo Viyana’daki Gesellschaft der Musikfreunde’de."
+      de: "Barbara Krafft malte dieses Bildnis 1819, 28 Jahre nach seinem Tod; es befindet sich in der Gesellschaft der Musikfreunde in Wien."
+    links: [mozart-symphony-40, mozart-requiem]
+    source: "app: content/composers.yaml (mozart: bio, portrait)"
+
+  - id: portraits-q2
+    format: portrait
+    difficulty: friendly
+    image: beethoven
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "He moved from Bonn to Vienna in 1792 to study with Haydn, and wrote his Ninth Symphony when almost completely deaf."
+      tr: "1792’de Haydn’la çalışmak için Bonn’dan Viyana’ya taşındı; Dokuzuncu Senfoni’sini neredeyse tamamen sağırken yazdı."
+      de: "1792 zog er von Bonn nach Wien, um bei Haydn zu lernen; seine 9. Sinfonie schrieb er, als er fast völlig taub war."
+    options:
+      - { en: "Franz Schubert", tr: "Franz Schubert", de: "Franz Schubert" }
+      - { en: "Ludwig van Beethoven", tr: "Ludwig van Beethoven", de: "Ludwig van Beethoven" }
+      - { en: "Joseph Haydn", tr: "Joseph Haydn", de: "Joseph Haydn" }
+      - { en: "Johannes Brahms", tr: "Johannes Brahms", de: "Johannes Brahms" }
+    answer: 1
+    fact:
+      en: "Joseph Karl Stieler painted him in 1820 holding the manuscript of the Missa solemnis; the picture is in the Beethoven-Haus in Bonn."
+      tr: "Joseph Karl Stieler onu 1820’de, elinde Missa solemnis’in elyazmasıyla resmetti; tablo Bonn’daki Beethoven-Haus’ta."
+      de: "Joseph Karl Stieler malte ihn 1820 mit dem Manuskript der Missa solemnis in der Hand; das Bild befindet sich im Beethoven-Haus in Bonn."
+    links: [beethoven-symphony-9, beethoven-missa-solemnis]
+    source: "app: content/composers.yaml (beethoven: bio, portrait)"
+
+  - id: portraits-q3
+    format: portrait
+    difficulty: friendly
+    image: schubert
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "The son of a Viennese schoolmaster, he wrote more than 600 songs and died in 1828, aged just 31."
+      tr: "Viyanalı bir okul öğretmeninin oğluydu; 600’den fazla şarkı yazdı ve 1828’de, henüz 31 yaşında öldü."
+      de: "Der Sohn eines Wiener Schullehrers schrieb mehr als 600 Lieder und starb 1828 mit nur 31 Jahren."
+    options:
+      - { en: "Felix Mendelssohn", tr: "Felix Mendelssohn", de: "Felix Mendelssohn Bartholdy" }
+      - { en: "Robert Schumann", tr: "Robert Schumann", de: "Robert Schumann" }
+      - { en: "Franz Schubert", tr: "Franz Schubert", de: "Franz Schubert" }
+      - { en: "Frédéric Chopin", tr: "Frédéric Chopin", de: "Frédéric Chopin" }
+    answer: 2
+    fact:
+      en: "Wilhelm August Rieder’s portrait dates from 1875, almost half a century after his death; it is in the Wien Museum."
+      tr: "Wilhelm August Rieder’in portresi 1875 tarihli, yani ölümünden neredeyse yarım yüzyıl sonra yapıldı; Viyana’daki Wien Museum’da."
+      de: "Wilhelm August Rieders Bildnis stammt von 1875, fast ein halbes Jahrhundert nach seinem Tod; es befindet sich im Wien Museum."
+    links: [schubert-symphony-8, schubert-piano-quintet-trout]
+    source: "app: content/composers.yaml (schubert: bio, portrait)"
+
+  - id: portraits-q4
+    format: portrait
+    difficulty: medium
+    image: berlioz
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "Sent to Paris to study medicine, he chose music instead; he never became a real pianist, and played the flute and the guitar."
+      tr: "Tıp okumak için Paris’e gönderildi ama müziği seçti; hiçbir zaman gerçek bir piyanist olmadı, flüt ve gitar çaldı."
+      de: "Er sollte in Paris Medizin studieren, wählte aber die Musik; ein richtiger Pianist wurde er nie, er spielte Flöte und Gitarre."
+    options:
+      - { en: "Georges Bizet", tr: "Georges Bizet", de: "Georges Bizet" }
+      - { en: "Camille Saint-Saëns", tr: "Camille Saint-Saëns", de: "Camille Saint-Saëns" }
+      - { en: "Franz Liszt", tr: "Franz Liszt", de: "Franz Liszt" }
+      - { en: "Hector Berlioz", tr: "Hector Berlioz", de: "Hector Berlioz" }
+    answer: 3
+    fact:
+      en: "The painter Gustave Courbet portrayed him in 1850, twenty years after the Symphonie fantastique; the picture is in the Musée d’Orsay, Paris."
+      tr: "Ressam Gustave Courbet onun portresini 1850’de, Fantastik Senfoni’den yirmi yıl sonra yaptı; tablo Paris’teki Musée d’Orsay’de."
+      de: "Der Maler Gustave Courbet malte ihn 1850, zwanzig Jahre nach der Symphonie fantastique; das Bild hängt im Musée d’Orsay in Paris."
+    links: [berlioz-symphonie-fantastique]
+    source: "app: content/composers.yaml (berlioz: bio, portrait)"
+
+  - id: portraits-q5
+    format: portrait
+    difficulty: friendly
+    image: brahms
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "Born in Hamburg, he was hailed at twenty by Robert Schumann as the future of music, then worked on his First Symphony for about twenty years."
+      tr: "Hamburg’da doğdu; yirmi yaşındayken Robert Schumann onu müziğin geleceği diye selamladı, ilk senfonisi üzerinde de yaklaşık yirmi yıl çalıştı."
+      de: "Der gebürtige Hamburger wurde mit zwanzig von Robert Schumann als Zukunft der Musik gefeiert und arbeitete rund zwanzig Jahre an seiner 1. Sinfonie."
+    options:
+      - { en: "Max Bruch", tr: "Max Bruch", de: "Max Bruch" }
+      - { en: "Anton Bruckner", tr: "Anton Bruckner", de: "Anton Bruckner" }
+      - { en: "Johannes Brahms", tr: "Johannes Brahms", de: "Johannes Brahms" }
+      - { en: "Richard Wagner", tr: "Richard Wagner", de: "Richard Wagner" }
+    answer: 2
+    fact:
+      en: "This portrait by C. Brasch dates from 1889 and shows him in his mid-fifties, eight years before his death in Vienna."
+      tr: "C. Brasch’ın bu portresi 1889 tarihli; onu ellili yaşlarının ortasında, Viyana’daki ölümünden sekiz yıl önce gösteriyor."
+      de: "Das Bildnis von C. Brasch stammt von 1889 und zeigt ihn Mitte fünfzig, acht Jahre vor seinem Tod in Wien."
+    links: [brahms-symphony-4, brahms-ein-deutsches-requiem]
+    source: "app: content/composers.yaml (brahms: bio, portrait)"
+
+  - id: portraits-q6
+    format: portrait
+    difficulty: friendly
+    image: tchaikovsky
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "He trained in law and worked as a clerk before music; a wealthy widow paid him an allowance on condition that they never meet."
+      tr: "Müzikten önce hukuk okudu ve memur olarak çalıştı; varlıklı bir dul, hiç yüz yüze görüşmemeleri şartıyla ona aylık bağladı."
+      de: "Er studierte Jura und arbeitete als Beamter, bevor er zur Musik kam; eine reiche Witwe zahlte ihm eine Rente, unter der Bedingung, dass sie sich nie trafen."
+    options:
+      - { en: "Nikolai Rimsky-Korsakov", tr: "Nikolay Rimski-Korsakov", de: "Nikolai Rimski-Korsakow" }
+      - { en: "Pyotr Ilyich Tchaikovsky", tr: "Pyotr İlyiç Çaykovski", de: "Pjotr Iljitsch Tschaikowsky" }
+      - { en: "Sergei Rachmaninoff", tr: "Sergey Rahmaninov", de: "Sergei Rachmaninow" }
+      - { en: "Modest Mussorgsky", tr: "Modest Musorgski", de: "Modest Mussorgski" }
+    answer: 1
+    fact:
+      en: "Nikolai Kuznetsov painted him in 1893, the year of the Pathétique and of his death; the portrait is in the State Tretyakov Gallery, Moscow."
+      tr: "Nikolai Kuznetsov onu 1893’te, Patetik’in ve ölümünün yılında resmetti; portre Moskova’daki Devlet Tretyakov Galerisi’nde."
+      de: "Nikolai Kuznetsov malte ihn 1893, im Jahr der Pathétique und seines Todes; das Bild hängt in der Staatlichen Tretjakow-Galerie in Moskau."
+    links: [tchaikovsky-symphony-6, tchaikovsky-swan-lake]
+    source: "app: content/composers.yaml (tchaikovsky: bio, portrait)"
+
+  - id: portraits-q7
+    format: portrait
+    difficulty: friendly
+    image: dvorak
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "A butcher’s son from a village on the Vltava, he wrote his Ninth Symphony, “From the New World”, in New York."
+      tr: "Vltava kıyısındaki bir köyde kasap bir babanın oğluydu; “Yeni Dünya’dan” adlı Dokuzuncu Senfoni’sini New York’ta yazdı."
+      de: "Der Sohn eines Metzgers aus einem Dorf an der Moldau schrieb seine 9. Sinfonie „Aus der Neuen Welt“ in New York."
+    options:
+      - { en: "Bedřich Smetana", tr: "Bedřich Smetana", de: "Bedřich Smetana" }
+      - { en: "Gustav Mahler", tr: "Gustav Mahler", de: "Gustav Mahler" }
+      - { en: "Béla Bartók", tr: "Béla Bartók", de: "Béla Bartók" }
+      - { en: "Antonín Dvořák", tr: "Antonín Dvořák", de: "Antonín Dvořák" }
+    answer: 3
+    fact:
+      en: "This photograph by an unknown photographer dates from 1882, a few years after the Slavonic Dances made his name across Europe."
+      tr: "Fotoğrafçısı bilinmeyen bu fotoğraf 1882 tarihli; Slav Dansları onu Avrupa’da tanınmış yapalı birkaç yıl olmuştu."
+      de: "Das Foto eines unbekannten Fotografen stammt von 1882, wenige Jahre nachdem ihn die Slawischen Tänze in ganz Europa bekannt gemacht hatten."
+    links: [dvorak-symphony-9, dvorak-cello-concerto]
+    source: "app: content/composers.yaml (dvorak: bio, portrait)"
+
+  - id: portraits-q8
+    format: portrait
+    difficulty: friendly
+    image: mahler
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "He ran the Vienna Court Opera for ten years, composed in summer huts by lakes, and left his Tenth Symphony unfinished."
+      tr: "Viyana Saray Operası’nı on yıl yönetti, yazları göl kıyısındaki kulübelerde besteledi ve Onuncu Senfoni’sini yarım bıraktı."
+      de: "Er leitete zehn Jahre die Wiener Hofoper, komponierte im Sommer in Häuschen an Seen und hinterließ seine 10. Sinfonie unvollendet."
+    options:
+      - { en: "Gustav Mahler", tr: "Gustav Mahler", de: "Gustav Mahler" }
+      - { en: "Anton Bruckner", tr: "Anton Bruckner", de: "Anton Bruckner" }
+      - { en: "Arnold Schoenberg", tr: "Arnold Schönberg", de: "Arnold Schönberg" }
+      - { en: "Richard Wagner", tr: "Richard Wagner", de: "Richard Wagner" }
+    answer: 0
+    fact:
+      en: "Akseli Gallen-Kallela painted him in 1907, his last year at the Vienna Opera; the portrait is in the Serlachius Museums in Mänttä."
+      tr: "Akseli Gallen-Kallela onu 1907’de, Viyana Operası’ndaki son yılında resmetti; portre Mänttä’daki Serlachius Müzeleri’nde."
+      de: "Akseli Gallen-Kallela malte ihn 1907, in seinem letzten Jahr an der Wiener Hofoper; das Bild befindet sich in den Serlachius-Museen in Mänttä."
+    links: [mahler-symphony-5, mahler-symphony-1]
+    source: "app: content/composers.yaml (mahler: bio, portrait)"
+
+  - id: portraits-q9
+    format: portrait
+    difficulty: friendly
+    image: rachmaninoff
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "After his First Symphony failed in 1897, treatment with Dr Nikolai Dahl helped him write his most popular piece, the Second Piano Concerto."
+      tr: "1. Senfoni’si 1897’de başarısız olunca, Dr. Nikolai Dahl’ın tedavisi en sevilen eseri 2. Piyano Konçertosu’nu yazmasına yardım etti."
+      de: "Nach dem Misserfolg seiner 1. Sinfonie 1897 half ihm die Behandlung bei Dr. Nikolai Dahl zu seinem beliebtesten Werk, dem 2. Klavierkonzert."
+    options:
+      - { en: "Pyotr Ilyich Tchaikovsky", tr: "Pyotr İlyiç Çaykovski", de: "Pjotr Iljitsch Tschaikowsky" }
+      - { en: "Sergei Prokofiev", tr: "Sergey Prokofyev", de: "Sergei Prokofjew" }
+      - { en: "Sergei Rachmaninoff", tr: "Sergey Rahmaninov", de: "Sergei Rachmaninow" }
+      - { en: "Igor Stravinsky", tr: "İgor Stravinski", de: "Igor Strawinsky" }
+    answer: 2
+    fact:
+      en: "The Bain News Service photographed him around 1920, when he was living in the United States as a touring pianist; it is in the Library of Congress."
+      tr: "Bain News Service onu 1920 dolaylarında, ABD’de turne piyanisti olarak yaşarken fotoğrafladı; fotoğraf Kongre Kütüphanesi’nde."
+      de: "Der Bain News Service fotografierte ihn um 1920, als er als reisender Pianist in den USA lebte; das Foto liegt in der Library of Congress."
+    links: [rachmaninoff-piano-concerto-2, rachmaninoff-symphonic-dances]
+    source: "app: content/composers.yaml (rachmaninoff: bio, portrait)"
+
+  - id: portraits-q10
+    format: portrait
+    difficulty: friendly
+    image: shostakovich
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "As a teenager he played the piano in cinemas; in 1936 Pravda attacked his opera Lady Macbeth of the Mtsensk District."
+      tr: "Gençken sinemalarda piyano çaldı; 1936’da Pravda, Mtsensk İlçesinin Lady Macbeth’i operasına saldırdı."
+      de: "Als Jugendlicher spielte er im Kino Klavier; 1936 griff die Prawda seine Oper Lady Macbeth von Mzensk an."
+    options:
+      - { en: "Sergei Prokofiev", tr: "Sergey Prokofyev", de: "Sergei Prokofjew" }
+      - { en: "Aram Khachaturian", tr: "Aram Haçaturyan", de: "Aram Chatschaturjan" }
+      - { en: "Igor Stravinsky", tr: "İgor Stravinski", de: "Igor Strawinsky" }
+      - { en: "Dmitri Shostakovich", tr: "Dmitri Şostakoviç", de: "Dmitri Schostakowitsch" }
+    answer: 3
+    fact:
+      en: "Leonid Dorensky’s portrait dates from 1940, a year before he wrote the Leningrad Symphony."
+      tr: "Leonid Dorenski’nin portresi 1940 tarihli, Leningrad Senfonisi’ni yazmasından bir yıl önce."
+      de: "Das Bildnis von Leonid Dorenski entstand 1940, ein Jahr vor der Leningrader Sinfonie."
+    links: [shostakovich-symphony-5, shostakovich-symphony-7]
+    source: "app: content/composers.yaml (shostakovich: bio, portrait)"
+
+  - id: portraits-q11
+    format: portrait
+    difficulty: medium
+    image: bruckner
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "A village schoolmaster’s son and choirboy at St Florian, he dedicated his Third Symphony to Wagner and revised his scores again and again."
+      tr: "Köy öğretmeninin oğluydu, St. Florian’da korist oldu; Üçüncü Senfoni’sini Wagner’e adadı ve partisyonlarını defalarca elden geçirdi."
+      de: "Der Sohn eines Dorfschullehrers und Sängerknabe in St. Florian widmete Wagner seine 3. Sinfonie und überarbeitete seine Partituren immer wieder."
+    options:
+      - { en: "Gustav Mahler", tr: "Gustav Mahler", de: "Gustav Mahler" }
+      - { en: "Anton Bruckner", tr: "Anton Bruckner", de: "Anton Bruckner" }
+      - { en: "Johannes Brahms", tr: "Johannes Brahms", de: "Johannes Brahms" }
+      - { en: "Antonín Dvořák", tr: "Antonín Dvořák", de: "Antonín Dvořák" }
+    answer: 1
+    fact:
+      en: "Ferry Bératon painted him in 1889, when he was in his mid-sixties; the portrait is in the Wien Museum."
+      tr: "Ferry Bératon onu 1889’da, altmışlı yaşlarının ortasındayken resmetti; portre Viyana’daki Wien Museum’da."
+      de: "Ferry Bératon malte ihn 1889, als er Mitte sechzig war; das Bild befindet sich im Wien Museum."
+    links: [bruckner-symphony-7, bruckner-symphony-4]
+    source: "app: content/composers.yaml (bruckner: bio, portrait)"
+
+  - id: portraits-q12
+    format: portrait
+    difficulty: friendly
+    image: haydn
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "He directed the Esterházy princes’ music for almost thirty years, then triumphed in London with twelve symphonies."
+      tr: "Esterházy prenslerinin müziğini neredeyse otuz yıl yönetti, sonra on iki senfonisiyle Londra’da büyük başarı kazandı."
+      de: "Fast dreißig Jahre leitete er die Musik der Fürsten Esterházy, dann feierte er mit zwölf Sinfonien Triumphe in London."
+    options:
+      - { en: "Wolfgang Amadeus Mozart", tr: "Wolfgang Amadeus Mozart", de: "Wolfgang Amadeus Mozart" }
+      - { en: "Antonio Salieri", tr: "Antonio Salieri", de: "Antonio Salieri" }
+      - { en: "Joseph Haydn", tr: "Joseph Haydn", de: "Joseph Haydn" }
+      - { en: "Luigi Boccherini", tr: "Luigi Boccherini", de: "Luigi Boccherini" }
+    answer: 2
+    fact:
+      en: "Thomas Hardy painted him in 1791, the year of his first journey to London; the portrait belongs to the Royal College of Music in London."
+      tr: "Thomas Hardy onu 1791’de, ilk Londra yolculuğunun yılında resmetti; portre Londra’daki Royal College of Music’e ait."
+      de: "Thomas Hardy malte ihn 1791, im Jahr seiner ersten Reise nach London; das Bild gehört dem Royal College of Music in London."
+    links: [haydn-symphony-94, haydn-symphony-104]
+    source: "app: content/composers.yaml (haydn: bio, portrait)"
+
+  - id: portraits-q13
+    format: portrait
+    difficulty: hard
+    image: allegri
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "A Roman who sang in the Sistine Chapel choir from 1629; his fame rests almost entirely on one work, the Miserere."
+      tr: "1629’dan itibaren Sistina Şapeli korosunda şarkı söyleyen bir Romalıydı; ünü neredeyse tümüyle tek bir esere, Miserere’ye dayanır."
+      de: "Der Römer sang ab 1629 im Chor der Sixtinischen Kapelle; sein Ruhm beruht fast ganz auf einem Werk, dem Miserere."
+    options:
+      - { en: "Giovanni Pierluigi da Palestrina", tr: "Giovanni Pierluigi da Palestrina", de: "Giovanni Pierluigi da Palestrina" }
+      - { en: "Arcangelo Corelli", tr: "Arcangelo Corelli", de: "Arcangelo Corelli" }
+      - { en: "Giovanni Battista Pergolesi", tr: "Giovanni Battista Pergolesi", de: "Giovanni Battista Pergolesi" }
+      - { en: "Gregorio Allegri", tr: "Gregorio Allegri", de: "Gregorio Allegri" }
+    answer: 3
+    fact:
+      en: "This anonymous portrait follows an image by Francesco Faraone Aquila; it is in the Bibliothèque nationale de France."
+      tr: "Bu anonim portre Francesco Faraone Aquila’nın bir resmini örnek alıyor; Fransa Ulusal Kütüphanesi’nde."
+      de: "Das anonyme Bildnis folgt einer Vorlage von Francesco Faraone Aquila; es befindet sich in der Bibliothèque nationale de France."
+    links: [allegri-miserere]
+    source: "app: content/composers.yaml (allegri: bio, portrait)"
+
+  - id: portraits-q14
+    format: portrait
+    difficulty: medium
+    image: schumann
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "He gave up law for music, founded a music journal, and married Clara Wieck after her father fought the match in court."
+      tr: "Hukuku bırakıp müziğe yöneldi, bir müzik dergisi kurdu ve babası mahkemede karşı çıktıktan sonra Clara Wieck’le evlendi."
+      de: "Er gab Jura für die Musik auf, gründete eine Musikzeitschrift und heiratete Clara Wieck, nachdem ihr Vater vor Gericht gegen die Ehe gekämpft hatte."
+    options:
+      - { en: "Robert Schumann", tr: "Robert Schumann", de: "Robert Schumann" }
+      - { en: "Felix Mendelssohn", tr: "Felix Mendelssohn", de: "Felix Mendelssohn Bartholdy" }
+      - { en: "Johannes Brahms", tr: "Johannes Brahms", de: "Johannes Brahms" }
+      - { en: "Franz Liszt", tr: "Franz Liszt", de: "Franz Liszt" }
+    answer: 0
+    fact:
+      en: "Josef Kriehuber made this portrait in 1839, the year before his wedding to Clara."
+      tr: "Josef Kriehuber bu portreyi 1839’da, Clara’yla evliliğinden bir yıl önce yaptı."
+      de: "Josef Kriehuber schuf dieses Bildnis 1839, ein Jahr vor der Hochzeit mit Clara."
+    links: [schumann-piano-concerto, schumann-symphony-1]
+    source: "app: content/composers.yaml (schumann: bio, portrait)"
+
+  - id: portraits-q15
+    format: portrait
+    difficulty: medium
+    image: mendelssohn
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "He wrote his String Octet at 16, and in 1829, aged 20, conducted Bach’s St Matthew Passion in Berlin."
+      tr: "Yaylı Oktet’ini 16 yaşında yazdı; 1829’da, 20 yaşındayken Berlin’de Bach’ın Matta Pasyonu’nu yönetti."
+      de: "Mit 16 schrieb er sein Streichoktett, und 1829, mit 20, dirigierte er in Berlin Bachs Matthäus-Passion."
+    options:
+      - { en: "Robert Schumann", tr: "Robert Schumann", de: "Robert Schumann" }
+      - { en: "Felix Mendelssohn", tr: "Felix Mendelssohn", de: "Felix Mendelssohn Bartholdy" }
+      - { en: "Frédéric Chopin", tr: "Frédéric Chopin", de: "Frédéric Chopin" }
+      - { en: "Franz Schubert", tr: "Franz Schubert", de: "Franz Schubert" }
+    answer: 1
+    fact:
+      en: "Theodor Hildebrandt painted him around 1834, a year before he took over the Gewandhaus Orchestra in Leipzig; it is in the Staatsbibliothek zu Berlin."
+      tr: "Theodor Hildebrandt onu 1834 dolaylarında, Leipzig Gewandhaus Orkestrası’nın başına geçmeden bir yıl önce resmetti; tablo Staatsbibliothek zu Berlin’de."
+      de: "Theodor Hildebrandt malte ihn um 1834, ein Jahr bevor er das Gewandhausorchester in Leipzig übernahm; das Bild liegt in der Staatsbibliothek zu Berlin."
+    links: [mendelssohn-violin-concerto, mendelssohn-octet]
+    source: "app: content/composers.yaml (mendelssohn: bio, portrait)"
+
+  - id: portraits-q16
+    format: portrait
+    difficulty: friendly
+    image: chopin
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "He left Warsaw in 1830, never saw his homeland again, and spent nine years with the novelist George Sand."
+      tr: "1830’da Varşova’dan ayrıldı, yurdunu bir daha hiç görmedi ve romancı George Sand’le dokuz yıl birlikte yaşadı."
+      de: "1830 verließ er Warschau, sah seine Heimat nie wieder und verbrachte neun Jahre mit der Schriftstellerin George Sand."
+    options:
+      - { en: "Franz Liszt", tr: "Franz Liszt", de: "Franz Liszt" }
+      - { en: "Robert Schumann", tr: "Robert Schumann", de: "Robert Schumann" }
+      - { en: "Frédéric Chopin", tr: "Frédéric Chopin", de: "Frédéric Chopin" }
+      - { en: "Felix Mendelssohn", tr: "Felix Mendelssohn", de: "Felix Mendelssohn Bartholdy" }
+    answer: 2
+    fact:
+      en: "This 1838 painting is by Eugène Delacroix and hangs in the Musée du Louvre in Paris."
+      tr: "Bu 1838 tarihli tablo Eugène Delacroix’nın eseri; Paris’teki Louvre Müzesi’nde."
+      de: "Das Gemälde von 1838 stammt von Eugène Delacroix und hängt im Musée du Louvre in Paris."
+    links: [chopin-piano-concerto-1, chopin-piano-sonata-2]
+    source: "app: content/composers.yaml (chopin: bio, portrait)"
+
+  - id: portraits-q17
+    format: portrait
+    difficulty: friendly
+    image: liszt
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "As a child he studied with Czerny and Salieri; in the 1860s he took minor orders in Rome and became an abbé."
+      tr: "Çocukken Czerny ve Salieri’den ders aldı; 1860’larda Roma’da küçük rahiplik yemini edip abbé oldu."
+      de: "Als Kind lernte er bei Czerny und Salieri; in den 1860er-Jahren empfing er in Rom die niederen Weihen und wurde Abbé."
+    options:
+      - { en: "Frédéric Chopin", tr: "Frédéric Chopin", de: "Frédéric Chopin" }
+      - { en: "Hector Berlioz", tr: "Hector Berlioz", de: "Hector Berlioz" }
+      - { en: "Richard Wagner", tr: "Richard Wagner", de: "Richard Wagner" }
+      - { en: "Franz Liszt", tr: "Franz Liszt", de: "Franz Liszt" }
+    answer: 3
+    fact:
+      en: "Henri Lehmann painted him in 1839, in his years as Europe’s touring piano star; the portrait is in the Musée Carnavalet, Paris."
+      tr: "Henri Lehmann onu 1839’da, Avrupa’yı dolaşan bir piyano yıldızı olduğu yıllarda resmetti; portre Paris’teki Carnavalet Müzesi’nde."
+      de: "Henri Lehmann malte ihn 1839, in seinen Jahren als reisender Klavierstar Europas; das Bild befindet sich im Musée Carnavalet in Paris."
+    links: [liszt-piano-sonata, liszt-les-preludes]
+    source: "app: content/composers.yaml (liszt: bio, portrait)"
+
+  - id: portraits-q18
+    format: portrait
+    difficulty: friendly
+    image: grieg
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "Born in Bergen, he wrote the music for Ibsen’s Peer Gynt, including “In the Hall of the Mountain King”."
+      tr: "Bergen’de doğdu; Ibsen’in Peer Gynt oyununa, “Dağ Kralının Sarayında” da içinde olmak üzere müzik yazdı."
+      de: "Der gebürtige Bergener schrieb die Musik zu Ibsens Peer Gynt, darunter „In der Halle des Bergkönigs“."
+    options:
+      - { en: "Jean Sibelius", tr: "Jean Sibelius", de: "Jean Sibelius" }
+      - { en: "Edvard Grieg", tr: "Edvard Grieg", de: "Edvard Grieg" }
+      - { en: "Antonín Dvořák", tr: "Antonín Dvořák", de: "Antonín Dvořák" }
+      - { en: "Edward Elgar", tr: "Edward Elgar", de: "Edward Elgar" }
+    answer: 1
+    fact:
+      en: "Eilif Peterssen painted him in 1891; the portrait now hangs in the Nasjonalmuseet in Oslo."
+      tr: "Eilif Peterssen onu 1891’de resmetti; portre bugün Oslo’daki Nasjonalmuseet’te."
+      de: "Eilif Peterssen malte ihn 1891; das Bild hängt heute im Nasjonalmuseet in Oslo."
+    links: [grieg-piano-concerto, grieg-peer-gynt-suite-1]
+    source: "app: content/composers.yaml (grieg: bio, portrait)"
+
+  - id: portraits-q19
+    format: portrait
+    difficulty: hard
+    image: bruch
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "Born in Cologne, he taught Respighi in Berlin and was exasperated that his First Violin Concerto eclipsed all his other works."
+      tr: "Köln’de doğdu, Berlin’de Respighi’ye hocalık etti; 1. Keman Konçertosu’nun diğer bütün eserlerini gölgede bırakması onu çileden çıkarırdı."
+      de: "Der gebürtige Kölner unterrichtete in Berlin Respighi und ärgerte sich, dass sein 1. Violinkonzert alle anderen Werke überstrahlte."
+    options:
+      - { en: "Johannes Brahms", tr: "Johannes Brahms", de: "Johannes Brahms" }
+      - { en: "Felix Mendelssohn", tr: "Felix Mendelssohn", de: "Felix Mendelssohn Bartholdy" }
+      - { en: "Max Bruch", tr: "Max Bruch", de: "Max Bruch" }
+      - { en: "Robert Schumann", tr: "Robert Schumann", de: "Robert Schumann" }
+    answer: 2
+    fact:
+      en: "This wood engraving by Adolf Neumann, made after a photograph, appeared in the magazine Die Gartenlaube in 1881."
+      tr: "Adolf Neumann’ın bir fotoğraftan yaptığı bu ağaç baskı, 1881’de Die Gartenlaube dergisinde yayımlandı."
+      de: "Der Holzstich von Adolf Neumann nach einer Fotografie erschien 1881 in der Zeitschrift Die Gartenlaube."
+    links: [bruch-violin-concerto-1]
+    source: "app: content/composers.yaml (bruch: bio, portrait)"
+
+  - id: portraits-q20
+    format: portrait
+    difficulty: friendly
+    image: sibelius
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "His Finlandia became bound up with his country’s resistance to Russian rule; he lived to 91 and published almost nothing in his last thirty years."
+      tr: "Finlandia’sı ülkesinin Rus yönetimine direnişiyle özdeşleşti; 91 yaşına kadar yaşadı, son otuz yılında neredeyse hiçbir şey yayımlamadı."
+      de: "Seine Finlandia wurde zum Zeichen des Widerstands seines Landes gegen Russland; er wurde 91 und veröffentlichte in den letzten dreißig Jahren fast nichts mehr."
+    options:
+      - { en: "Edvard Grieg", tr: "Edvard Grieg", de: "Edvard Grieg" }
+      - { en: "Antonín Dvořák", tr: "Antonín Dvořák", de: "Antonín Dvořák" }
+      - { en: "Bedřich Smetana", tr: "Bedřich Smetana", de: "Bedřich Smetana" }
+      - { en: "Jean Sibelius", tr: "Jean Sibelius", de: "Jean Sibelius" }
+    answer: 3
+    fact:
+      en: "Daniel Nyblin’s portrait dates from 1913, when he was living at Ainola, his house by Lake Tuusula north of Helsinki."
+      tr: "Daniel Nyblin’in portresi 1913 tarihli; besteci o sırada Helsinki’nin kuzeyinde, Tuusula Gölü kıyısındaki evi Ainola’da yaşıyordu."
+      de: "Daniel Nyblins Bildnis stammt von 1913, als er in Ainola lebte, seinem Haus am Tuusulasee nördlich von Helsinki."
+    links: [sibelius-finlandia, sibelius-violin-concerto]
+    source: "app: content/composers.yaml (sibelius: bio, portrait)"
+
+  - id: portraits-q21
+    format: portrait
+    difficulty: medium
+    image: elgar
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "A piano tuner’s son from near Worcester and almost entirely self-taught, he made his name at 42 with the Enigma Variations."
+      tr: "Worcester yakınlarından bir piyano akortçusunun oğluydu, neredeyse tamamen kendi kendini yetiştirdi; 42 yaşında Enigma Varyasyonları’yla tanındı."
+      de: "Der Sohn eines Klavierstimmers aus der Nähe von Worcester, fast ganz Autodidakt, wurde mit 42 durch die Enigma-Variationen bekannt."
+    options:
+      - { en: "Edward Elgar", tr: "Edward Elgar", de: "Edward Elgar" }
+      - { en: "Ralph Vaughan Williams", tr: "Ralph Vaughan Williams", de: "Ralph Vaughan Williams" }
+      - { en: "Gustav Holst", tr: "Gustav Holst", de: "Gustav Holst" }
+      - { en: "Edvard Grieg", tr: "Edvard Grieg", de: "Edvard Grieg" }
+    answer: 0
+    fact:
+      en: "The Bain News Service photographed him in 1924, the year he became Master of the King’s Music; it is in the Library of Congress."
+      tr: "Bain News Service onu 1924’te, Kralın Müzik Ustası olduğu yıl fotoğrafladı; fotoğraf Kongre Kütüphanesi’nde."
+      de: "Der Bain News Service fotografierte ihn 1924, im Jahr seiner Ernennung zum Master of the King’s Music; das Foto liegt in der Library of Congress."
+    links: [elgar-cello-concerto, elgar-violin-concerto]
+    source: "app: content/composers.yaml (elgar: bio, portrait)"
+
+  - id: portraits-q22
+    format: portrait
+    difficulty: friendly
+    image: vivaldi
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "A priest nicknamed for his red hair, he wrote hundreds of concertos, many for the girls of the Pietà in Venice."
+      tr: "Kızıl saçları yüzünden lakap takılan bir rahipti; çoğu Venedik’teki Pietà’nın kızları için yüzlerce konçerto yazdı."
+      de: "Ein Priester, der wegen seiner roten Haare einen Spitznamen trug; er schrieb Hunderte Konzerte, viele für die Mädchen der Pietà in Venedig."
+    options:
+      - { en: "Tomaso Albinoni", tr: "Tomaso Albinoni", de: "Tomaso Albinoni" }
+      - { en: "Antonio Vivaldi", tr: "Antonio Vivaldi", de: "Antonio Vivaldi" }
+      - { en: "Arcangelo Corelli", tr: "Arcangelo Corelli", de: "Arcangelo Corelli" }
+      - { en: "Johann Sebastian Bach", tr: "Johann Sebastian Bach", de: "Johann Sebastian Bach" }
+    answer: 1
+    fact:
+      en: "François Morellon de La Cave’s portrait of 1725 carries the Latin title Effigies Antonii Vivaldi; it is in the Rijksmuseum, Amsterdam."
+      tr: "François Morellon de La Cave’ın 1725 tarihli portresi Latince Effigies Antonii Vivaldi başlığını taşıyor; Amsterdam’daki Rijksmuseum’da."
+      de: "Das Bildnis von François Morellon de La Cave aus dem Jahr 1725 trägt den lateinischen Titel Effigies Antonii Vivaldi; es befindet sich im Rijksmuseum in Amsterdam."
+    links: [vivaldi-four-seasons-spring, vivaldi-four-seasons-winter]
+    source: "app: content/composers.yaml (vivaldi: bio, portrait)"
+
+  - id: portraits-q23
+    format: portrait
+    difficulty: friendly
+    image: bach
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "He was Thomaskantor in Leipzig for 27 years and had twenty children, four of whom became composers."
+      tr: "Leipzig’de 27 yıl Thomaskantor’du; yirmi çocuğu oldu, dördü besteci oldu."
+      de: "27 Jahre lang war er Thomaskantor in Leipzig; er hatte zwanzig Kinder, vier davon wurden Komponisten."
+    options:
+      - { en: "George Frideric Handel", tr: "Georg Friedrich Händel", de: "Georg Friedrich Händel" }
+      - { en: "Antonio Vivaldi", tr: "Antonio Vivaldi", de: "Antonio Vivaldi" }
+      - { en: "Johann Sebastian Bach", tr: "Johann Sebastian Bach", de: "Johann Sebastian Bach" }
+      - { en: "Johann Pachelbel", tr: "Johann Pachelbel", de: "Johann Pachelbel" }
+    answer: 2
+    fact:
+      en: "Elias Gottlob Haussmann painted him in 1746, four years before his death; it is in the Stadtgeschichtliches Museum, Leipzig."
+      tr: "Elias Gottlob Haussmann onu 1746’da, ölümünden dört yıl önce resmetti; portre Leipzig’deki Stadtgeschichtliches Museum’da."
+      de: "Elias Gottlob Haussmann malte ihn 1746, vier Jahre vor seinem Tod; das Bild befindet sich im Stadtgeschichtlichen Museum Leipzig."
+    links: [bach-brandenburg-concerto-5, bach-mass-in-b-minor]
+    source: "app: content/composers.yaml (bach: bio, portrait)"
+
+  - id: portraits-q24
+    format: portrait
+    difficulty: medium
+    image: franck
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "Born in Liège and organist of Sainte-Clotilde in Paris, he wrote almost all his best-known music, such as the Violin Sonata, in his last dozen years."
+      tr: "Liège’de doğdu, Paris’te Sainte-Clotilde’in orgcusu oldu; Keman Sonatı gibi en bilinen eserlerinin neredeyse hepsini son on iki yılında yazdı."
+      de: "In Lüttich geboren und Organist von Sainte-Clotilde in Paris, schrieb er fast alle seine bekannten Werke, etwa die Violinsonate, in seinen letzten zwölf Jahren."
+    options:
+      - { en: "Camille Saint-Saëns", tr: "Camille Saint-Saëns", de: "Camille Saint-Saëns" }
+      - { en: "Gabriel Fauré", tr: "Gabriel Fauré", de: "Gabriel Fauré" }
+      - { en: "Édouard Lalo", tr: "Édouard Lalo", de: "Édouard Lalo" }
+      - { en: "César Franck", tr: "César Franck", de: "César Franck" }
+    answer: 3
+    fact:
+      en: "The portrait by Fernand Desmoulin was made before 1914 and is in the Musée Carnavalet in Paris."
+      tr: "Fernand Desmoulin’in portresi 1914’ten önce yapıldı; Paris’teki Musée Carnavalet’de."
+      de: "Das Bildnis von Fernand Desmoulin entstand vor 1914; es befindet sich im Musée Carnavalet in Paris."
+    links: [franck-violin-sonata]
+    source: "app: content/composers.yaml (franck: bio, portrait)"
+
+  - id: portraits-q25
+    format: portrait
+    difficulty: hard
+    image: tallis
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "He served four Tudor monarchs in the Chapel Royal and wrote a motet for forty voices, Spem in alium."
+      tr: "Chapel Royal’de dört Tudor hükümdarına hizmet etti ve kırk ses için bir motet, Spem in alium’u yazdı."
+      de: "Er diente vier Tudor-Herrschern in der Chapel Royal und schrieb eine Motette für vierzig Stimmen, Spem in alium."
+    options:
+      - { en: "Thomas Tallis", tr: "Thomas Tallis", de: "Thomas Tallis" }
+      - { en: "Giovanni Pierluigi da Palestrina", tr: "Giovanni Pierluigi da Palestrina", de: "Giovanni Pierluigi da Palestrina" }
+      - { en: "Gregorio Allegri", tr: "Gregorio Allegri", de: "Gregorio Allegri" }
+      - { en: "Arcangelo Corelli", tr: "Arcangelo Corelli", de: "Arcangelo Corelli" }
+    answer: 0
+    fact:
+      en: "No portrait from his lifetime survives: this 18th-century engraving by Niccolò Haym, after Gerard Vandergucht, is an imagined likeness."
+      tr: "Hayattayken yapılmış bir portresi günümüze ulaşmadı: Niccolò Haym’ın Gerard Vandergucht’tan yaptığı bu 18. yüzyıl gravürü hayalî bir portre."
+      de: "Aus seiner Lebenszeit ist kein Bildnis erhalten: Der Stich von Niccolò Haym nach Gerard Vandergucht aus dem 18. Jahrhundert ist ein Fantasiebildnis."
+    links: [tallis-spem-in-alium]
+    source: "app: content/composers.yaml (tallis: bio, portrait)"
+
+  - id: portraits-q26
+    format: portrait
+    difficulty: medium
+    image: smetana
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "He went completely deaf in 1874, then wrote Má vlast, six orchestral pictures of his Czech homeland."
+      tr: "1874’te tamamen sağır oldu; ardından Çek yurdunu anlatan altı orkestra tablosundan oluşan Má vlast’ı yazdı."
+      de: "1874 wurde er völlig taub und schrieb danach Má vlast, sechs Orchesterbilder seiner tschechischen Heimat."
+    options:
+      - { en: "Antonín Dvořák", tr: "Antonín Dvořák", de: "Antonín Dvořák" }
+      - { en: "Bedřich Smetana", tr: "Bedřich Smetana", de: "Bedřich Smetana" }
+      - { en: "Béla Bartók", tr: "Béla Bartók", de: "Béla Bartók" }
+      - { en: "Gustav Mahler", tr: "Gustav Mahler", de: "Gustav Mahler" }
+    answer: 1
+    fact:
+      en: "This photograph by an unknown photographer was taken before 1884, the year he died; the copy is by the Bain News Service."
+      tr: "Fotoğrafçısı bilinmeyen bu fotoğraf, öldüğü yıl olan 1884’ten önce çekildi; kopya Bain News Service’e ait."
+      de: "Das Foto eines unbekannten Fotografen entstand vor 1884, seinem Todesjahr; die Kopie stammt vom Bain News Service."
+    links: [smetana-vltava, smetana-string-quartet-1]
+    source: "app: content/composers.yaml (smetana: bio, portrait)"
+
+  - id: portraits-q27
+    format: portrait
+    difficulty: friendly
+    image: debussy
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "He heard a Javanese gamelan at the 1889 World’s Fair, wrote La mer, and always rejected the label “Impressionist”."
+      tr: "1889 Dünya Fuarı’nda bir Cava gamelanı dinledi, La mer’i yazdı ve “empresyonist” etiketini hep reddetti."
+      de: "Er hörte auf der Weltausstellung 1889 ein javanisches Gamelan, schrieb La Mer und lehnte das Etikett „Impressionist“ stets ab."
+    options:
+      - { en: "Maurice Ravel", tr: "Maurice Ravel", de: "Maurice Ravel" }
+      - { en: "Gabriel Fauré", tr: "Gabriel Fauré", de: "Gabriel Fauré" }
+      - { en: "Claude Debussy", tr: "Claude Debussy", de: "Claude Debussy" }
+      - { en: "Paul Dukas", tr: "Paul Dukas", de: "Paul Dukas" }
+    answer: 2
+    fact:
+      en: "Marcel Baschet painted him in 1884, the year he won the Prix de Rome; the portrait is in the Musée d’Orsay, Paris."
+      tr: "Marcel Baschet onu 1884’te, Roma Ödülü’nü kazandığı yıl resmetti; portre Paris’teki Musée d’Orsay’de."
+      de: "Marcel Baschet malte ihn 1884, im Jahr seines Prix de Rome; das Bild hängt im Musée d’Orsay in Paris."
+    links: [debussy-la-mer, debussy-prelude-faune]
+    source: "app: content/composers.yaml (debussy: bio, portrait)"
+
+  - id: portraits-q28
+    format: portrait
+    difficulty: friendly
+    image: ravel
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "Born in a Basque town near Spain, he drove an army lorry in 1915 and wrote Boléro in 1928."
+      tr: "İspanya yakınlarındaki bir Bask kasabasında doğdu; 1915’te ordu kamyonu sürdü, 1928’de Bolero’yu yazdı."
+      de: "Geboren in einem baskischen Städtchen nahe Spanien, fuhr er 1915 einen Armeelastwagen und schrieb 1928 den Boléro."
+    options:
+      - { en: "Claude Debussy", tr: "Claude Debussy", de: "Claude Debussy" }
+      - { en: "Maurice Ravel", tr: "Maurice Ravel", de: "Maurice Ravel" }
+      - { en: "Manuel de Falla", tr: "Manuel de Falla", de: "Manuel de Falla" }
+      - { en: "Camille Saint-Saëns", tr: "Camille Saint-Saëns", de: "Camille Saint-Saëns" }
+    answer: 1
+    fact:
+      en: "This photograph by an unknown photographer dates from 1925, three years before his North American tour; it is in the Bibliothèque nationale de France."
+      tr: "Fotoğrafçısı bilinmeyen bu fotoğraf 1925 tarihli, Kuzey Amerika turnesinden üç yıl önce; Bibliothèque nationale de France’ta."
+      de: "Das Foto eines unbekannten Fotografen stammt von 1925, drei Jahre vor seiner Nordamerika-Tournee; es liegt in der Bibliothèque nationale de France."
+    links: [ravel-bolero, ravel-piano-concerto-g]
+    source: "app: content/composers.yaml (ravel: bio, portrait)"
+
+  - id: portraits-q29
+    format: portrait
+    difficulty: medium
+    image: rimsky-korsakov
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "A naval officer who sailed for nearly three years, he later taught Glazunov, Prokofiev and Respighi, and wrote Scheherazade."
+      tr: "Neredeyse üç yıl denizde kalan bir deniz subayıydı; sonra Glazunov, Prokofyev ve Respighi’ye hocalık etti, Şehrazat’ı yazdı."
+      de: "Der Marineoffizier, der fast drei Jahre zur See fuhr, unterrichtete später Glasunow, Prokofjew und Respighi und schrieb Scheherazade."
+    options:
+      - { en: "Alexander Borodin", tr: "Aleksandr Borodin", de: "Alexander Borodin" }
+      - { en: "Modest Mussorgsky", tr: "Modest Musorgski", de: "Modest Mussorgski" }
+      - { en: "Pyotr Ilyich Tchaikovsky", tr: "Pyotr İlyiç Çaykovski", de: "Pjotr Iljitsch Tschaikowsky" }
+      - { en: "Nikolai Rimsky-Korsakov", tr: "Nikolay Rimski-Korsakov", de: "Nikolai Rimski-Korsakow" }
+    answer: 3
+    fact:
+      en: "Valentin Serov painted him in 1898, ten years after Scheherazade; the portrait hangs in the State Tretyakov Gallery in Moscow."
+      tr: "Valentin Serov onu 1898’de, Şehrazat’tan on yıl sonra resmetti; portre Moskova’daki Devlet Tretyakov Galerisi’nde."
+      de: "Valentin Serow malte ihn 1898, zehn Jahre nach Scheherazade; das Bild hängt in der Staatlichen Tretjakow-Galerie in Moskau."
+    links: [rimsky-korsakov-scheherazade, rimsky-korsakov-capriccio-espagnol]
+    source: "app: content/composers.yaml (rimsky-korsakov: bio, portrait)"
+
+  - id: portraits-q30
+    format: portrait
+    difficulty: friendly
+    image: wagner
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "He wrote his own librettos, fled Dresden after the 1849 uprising, and built his own theatre at Bayreuth."
+      tr: "Libretto’larını kendisi yazdı, 1849 ayaklanmasından sonra Dresden’den kaçtı ve Bayreuth’ta kendi tiyatrosunu kurdu."
+      de: "Er schrieb seine Libretti selbst, floh nach dem Aufstand von 1849 aus Dresden und baute in Bayreuth sein eigenes Theater."
+    options:
+      - { en: "Richard Wagner", tr: "Richard Wagner", de: "Richard Wagner" }
+      - { en: "Franz Liszt", tr: "Franz Liszt", de: "Franz Liszt" }
+      - { en: "Anton Bruckner", tr: "Anton Bruckner", de: "Anton Bruckner" }
+      - { en: "Gustav Mahler", tr: "Gustav Mahler", de: "Gustav Mahler" }
+    answer: 0
+    fact:
+      en: "Pierre-Auguste Renoir painted him in 1882, the year Parsifal opened and a year before his death; it is in the Musée d’Orsay."
+      tr: "Pierre-Auguste Renoir onu 1882’de, Parsifal’in sahnelendiği yıl ve ölümünden bir yıl önce resmetti; tablo Musée d’Orsay’de."
+      de: "Pierre-Auguste Renoir malte ihn 1882, im Jahr der Parsifal-Premiere und ein Jahr vor seinem Tod; das Bild hängt im Musée d’Orsay."
+    links: [wagner-tristan-prelude-and-liebestod, wagner-siegfried-idyll]
+    source: "app: content/composers.yaml (wagner: bio, portrait)"
+
+  - id: portraits-q31
+    format: portrait
+    difficulty: medium
+    image: borodin
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "A professor of chemistry all his life, he composed in his spare time and never finished his opera Prince Igor."
+      tr: "Ömrü boyunca kimya profesörüydü; boş vakitlerinde besteledi ve Knyaz İgor operasını hiç bitiremedi."
+      de: "Sein Leben lang Professor für Chemie, komponierte er in seiner freien Zeit und vollendete seine Oper Fürst Igor nie."
+    options:
+      - { en: "Modest Mussorgsky", tr: "Modest Musorgski", de: "Modest Mussorgski" }
+      - { en: "Nikolai Rimsky-Korsakov", tr: "Nikolay Rimski-Korsakov", de: "Nikolai Rimski-Korsakow" }
+      - { en: "Alexander Borodin", tr: "Aleksandr Borodin", de: "Alexander Borodin" }
+      - { en: "Pyotr Ilyich Tchaikovsky", tr: "Pyotr İlyiç Çaykovski", de: "Pjotr Iljitsch Tschaikowsky" }
+    answer: 2
+    fact:
+      en: "This print of 1910 is after a painting by A. Levinstein; it is in the Bibliothèque nationale de France."
+      tr: "Bu 1910 tarihli baskı A. Levinstein’ın bir tablosundan yapıldı; Fransa Ulusal Kütüphanesi’nde."
+      de: "Der Druck von 1910 geht auf ein Gemälde von A. Levinstein zurück; er befindet sich in der Bibliothèque nationale de France."
+    links: [borodin-polovtsian-dances, borodin-string-quartet-2]
+    source: "app: content/composers.yaml (borodin: bio, portrait)"
+
+  - id: portraits-q32
+    format: portrait
+    difficulty: medium
+    image: vaughan-williams
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "He collected folk songs in English villages and studied with Ravel, who called him “my only pupil who does not write my music”."
+      tr: "İngiliz köylerinde halk şarkıları derledi; Ravel’le çalıştı, Ravel ona “müziğimi yazmayan tek öğrencim” dedi."
+      de: "Er sammelte Volkslieder in englischen Dörfern und lernte bei Ravel, der ihn „meinen einzigen Schüler, der nicht meine Musik schreibt“ nannte."
+    options:
+      - { en: "Edward Elgar", tr: "Edward Elgar", de: "Edward Elgar" }
+      - { en: "Béla Bartók", tr: "Béla Bartók", de: "Béla Bartók" }
+      - { en: "George Gershwin", tr: "George Gershwin", de: "George Gershwin" }
+      - { en: "Ralph Vaughan Williams", tr: "Ralph Vaughan Williams", de: "Ralph Vaughan Williams" }
+    answer: 3
+    fact:
+      en: "In William G. Whittaker’s picture, taken in the Malvern Hills in 1921, he stands on the right, beside his lifelong friend Gustav Holst."
+      tr: "William G. Whittaker’ın 1921’de Malvern Tepeleri’nde yaptığı bu portrede besteci sağda, ömür boyu dostu Gustav Holst’un yanında."
+      de: "Auf dem Bild von William G. Whittaker, 1921 in den Malvern Hills entstanden, steht er rechts neben seinem lebenslangen Freund Gustav Holst."
+    links: [vaughan-williams-lark-ascending, vaughan-williams-tallis-fantasia]
+    source: "app: content/composers.yaml (vaughan-williams: bio, portrait; holst: bio)"
+
+  - id: portraits-q33
+    format: portrait
+    difficulty: medium
+    image: prokofiev
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "He wrote his Classical Symphony in 1917, had an opera staged in Chicago, and in 1936 settled in Moscow and wrote Peter and the Wolf."
+      tr: "Klasik Senfoni’sini 1917’de yazdı, bir operası Chicago’da sahnelendi; 1936’da Moskova’ya yerleşip Peter ile Kurt’u yazdı."
+      de: "1917 schrieb er seine Symphonie classique, eine Oper von ihm kam in Chicago heraus, und 1936 ließ er sich in Moskau nieder und schrieb Peter und der Wolf."
+    options:
+      - { en: "Igor Stravinsky", tr: "İgor Stravinski", de: "Igor Strawinsky" }
+      - { en: "Sergei Prokofiev", tr: "Sergey Prokofyev", de: "Sergei Prokofjew" }
+      - { en: "Dmitri Shostakovich", tr: "Dmitri Şostakoviç", de: "Dmitri Schostakowitsch" }
+      - { en: "Sergei Rachmaninoff", tr: "Sergey Rahmaninov", de: "Sergei Rachmaninow" }
+    answer: 1
+    fact:
+      en: "The Bain News Service photographed him around 1918, the year he left Russia for the United States; it is in the Library of Congress."
+      tr: "Bain News Service onu 1918 dolaylarında, Rusya’dan ABD’ye gittiği yıl fotoğrafladı; fotoğraf Kongre Kütüphanesi’nde."
+      de: "Der Bain News Service fotografierte ihn um 1918, im Jahr seiner Ausreise aus Russland in die USA; das Foto liegt in der Library of Congress."
+    links: [prokofiev-symphony-1, prokofiev-piano-concerto-3]
+    source: "app: content/composers.yaml (prokofiev: bio, portrait)"
+
+  - id: portraits-q34
+    format: portrait
+    difficulty: medium
+    image: saint-saens
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "Organist of La Madeleine, he showed perfect pitch before he was three and banned The Carnival of the Animals in his lifetime."
+      tr: "La Madeleine’in orgcusuydu; üç yaşına basmadan mutlak kulağı belli oldu, Hayvanlar Karnavalı’nın yaşarken çalınmasını yasakladı."
+      de: "Der Organist der Madeleine zeigte vor seinem dritten Geburtstag das absolute Gehör und verbot zu Lebzeiten den Karneval der Tiere."
+    options:
+      - { en: "Gabriel Fauré", tr: "Gabriel Fauré", de: "Gabriel Fauré" }
+      - { en: "Georges Bizet", tr: "Georges Bizet", de: "Georges Bizet" }
+      - { en: "Camille Saint-Saëns", tr: "Camille Saint-Saëns", de: "Camille Saint-Saëns" }
+      - { en: "César Franck", tr: "César Franck", de: "César Franck" }
+    answer: 2
+    fact:
+      en: "Eugène Pirou’s portrait dates from 1880, six years before the “Organ” Symphony; it is in the Bibliothèque nationale de France."
+      tr: "Eugène Pirou’nun portresi 1880 tarihli, “Org” Senfonisi’nden altı yıl önce; Fransa Ulusal Kütüphanesi’nde."
+      de: "Das Bildnis von Eugène Pirou stammt von 1880, sechs Jahre vor der „Orgelsinfonie“; es befindet sich in der Bibliothèque nationale de France."
+    links: [saint-saens-symphony-3, saint-saens-danse-macabre]
+    source: "app: content/composers.yaml (saint-saens: bio, portrait)"
+
+  - id: portraits-q35
+    format: portrait
+    difficulty: friendly
+    image: bizet
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "He entered the Paris Conservatoire at nine and died aged 36, three months after his last opera opened at the Opéra-Comique."
+      tr: "Dokuz yaşında Paris Konservatuvarı’na girdi; son operası Opéra-Comique’te sahnelendikten üç ay sonra, 36 yaşında öldü."
+      de: "Mit neun kam er ans Pariser Conservatoire; er starb mit 36, drei Monate nach der Premiere seiner letzten Oper an der Opéra-Comique."
+    options:
+      - { en: "Georges Bizet", tr: "Georges Bizet", de: "Georges Bizet" }
+      - { en: "Hector Berlioz", tr: "Hector Berlioz", de: "Hector Berlioz" }
+      - { en: "Claude Debussy", tr: "Claude Debussy", de: "Claude Debussy" }
+      - { en: "Édouard Lalo", tr: "Édouard Lalo", de: "Édouard Lalo" }
+    answer: 0
+    fact:
+      en: "Étienne Carjat’s portrait dates from 1875, the year of Carmen and of his death."
+      tr: "Étienne Carjat’nın portresi 1875 tarihli: Carmen’in ve ölümünün yılı."
+      de: "Das Bildnis von Étienne Carjat stammt von 1875, dem Jahr der Carmen-Premiere und seines Todes."
+    links: [bizet-carmen-suite-1]
+    source: "app: content/composers.yaml (bizet: bio, portrait)"
+
+  - id: portraits-q36
+    format: portrait
+    difficulty: friendly
+    image: gershwin
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "At fifteen he was a “song plugger” in Tin Pan Alley; in 1924 a concert piece for jazz band made him famous overnight."
+      tr: "On beş yaşında Tin Pan Alley’de şarkı tanıtımcısıydı; 1924’te caz orkestrası için yazdığı bir konser parçası onu bir gecede ünlü yaptı."
+      de: "Mit fünfzehn war er „Song Plugger“ in der Tin Pan Alley; 1924 machte ihn ein Konzertstück für Jazzband über Nacht berühmt."
+    options:
+      - { en: "Igor Stravinsky", tr: "İgor Stravinski", de: "Igor Strawinsky" }
+      - { en: "George Gershwin", tr: "George Gershwin", de: "George Gershwin" }
+      - { en: "Maurice Ravel", tr: "Maurice Ravel", de: "Maurice Ravel" }
+      - { en: "Sergei Rachmaninoff", tr: "Sergey Rahmaninov", de: "Sergei Rachmaninow" }
+    answer: 1
+    fact:
+      en: "The Bain News Service took this photograph between about 1925 and 1935, the years of An American in Paris and Porgy and Bess."
+      tr: "Bain News Service bu fotoğrafı 1925–35 dolaylarında, Paris’te Bir Amerikalı ve Porgy and Bess’in yıllarında çekti."
+      de: "Der Bain News Service nahm das Foto zwischen etwa 1925 und 1935 auf, in den Jahren von Ein Amerikaner in Paris und Porgy and Bess."
+    links: [gershwin-rhapsody-in-blue]
+    source: "app: content/composers.yaml (gershwin: bio, portrait)"
+
+  - id: portraits-q37
+    format: portrait
+    difficulty: friendly
+    image: handel
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "Born in Halle in the same year as Bach, he settled in London, became a British subject and wrote Messiah."
+      tr: "Bach’la aynı yıl Halle’de doğdu; Londra’ya yerleşip İngiliz uyruğuna geçti ve Mesih’i yazdı."
+      de: "Im selben Jahr wie Bach in Halle geboren, ließ er sich in London nieder, wurde britischer Untertan und schrieb den Messiah."
+    options:
+      - { en: "Arcangelo Corelli", tr: "Arcangelo Corelli", de: "Arcangelo Corelli" }
+      - { en: "Antonio Vivaldi", tr: "Antonio Vivaldi", de: "Antonio Vivaldi" }
+      - { en: "Johann Pachelbel", tr: "Johann Pachelbel", de: "Johann Pachelbel" }
+      - { en: "George Frideric Handel", tr: "Georg Friedrich Händel", de: "Georg Friedrich Händel" }
+    answer: 3
+    fact:
+      en: "Thomas Hudson painted him in 1756, when he was already blind, three years before his death; it is in the National Portrait Gallery, London."
+      tr: "Thomas Hudson onu 1756’da, artık görme yetisini yitirmişken ve ölümünden üç yıl önce resmetti; portre Londra’daki Ulusal Portre Galerisi’nde."
+      de: "Thomas Hudson malte ihn 1756, als er bereits erblindet war, drei Jahre vor seinem Tod; das Bild hängt in der National Portrait Gallery in London."
+    links: [handel-music-for-the-royal-fireworks, handel-dixit-dominus]
+    source: "app: content/composers.yaml (handel: bio, portrait)"
+
+  - id: portraits-q38
+    format: portrait
+    difficulty: medium
+    image: mussorgsky
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "A Guards officer turned low-ranking civil servant, he wrote the opera Boris Godunov and Pictures at an Exhibition."
+      tr: "Muhafız subaylığından alt kademe bir memurluğa geçti; Boris Godunov operasını ve Bir Sergiden Tablolar’ı yazdı."
+      de: "Der Gardeoffizier, später ein kleiner Beamter, schrieb die Oper Boris Godunow und die Bilder einer Ausstellung."
+    options:
+      - { en: "Alexander Borodin", tr: "Aleksandr Borodin", de: "Alexander Borodin" }
+      - { en: "Modest Mussorgsky", tr: "Modest Musorgski", de: "Modest Mussorgski" }
+      - { en: "Nikolai Rimsky-Korsakov", tr: "Nikolay Rimski-Korsakov", de: "Nikolai Rimski-Korsakow" }
+      - { en: "Pyotr Ilyich Tchaikovsky", tr: "Pyotr İlyiç Çaykovski", de: "Pjotr Iljitsch Tschaikowsky" }
+    answer: 1
+    fact:
+      en: "Ilya Repin painted him in a St Petersburg military hospital in March 1881, days before his death."
+      tr: "İlya Repin onu Mart 1881’de, ölümünden günler önce St. Petersburg’daki bir askerî hastanede resmetti."
+      de: "Ilja Repin malte ihn im März 1881 in einem Militärkrankenhaus in Sankt Petersburg, wenige Tage vor seinem Tod."
+    links: [mussorgsky-night-on-bald-mountain]
+    source: "app: content/composers.yaml (mussorgsky: bio, portrait)"
+
+  - id: portraits-q39
+    format: portrait
+    difficulty: hard
+    image: palestrina
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "Named after his birthplace near Rome, he left more than a hundred masses and was buried in St Peter’s as “Prince of Music”."
+      tr: "Adını Roma yakınlarındaki doğduğu kasabadan aldı; yüzden fazla missa bıraktı ve “Müziğin Prensi” olarak Aziz Petrus’a gömüldü."
+      de: "Benannt nach seinem Geburtsort bei Rom, hinterließ er über hundert Messen und wurde als „Fürst der Musik“ im Petersdom beigesetzt."
+    options:
+      - { en: "Gregorio Allegri", tr: "Gregorio Allegri", de: "Gregorio Allegri" }
+      - { en: "Thomas Tallis", tr: "Thomas Tallis", de: "Thomas Tallis" }
+      - { en: "Giovanni Pierluigi da Palestrina", tr: "Giovanni Pierluigi da Palestrina", de: "Giovanni Pierluigi da Palestrina" }
+      - { en: "Arcangelo Corelli", tr: "Arcangelo Corelli", de: "Arcangelo Corelli" }
+    answer: 2
+    fact:
+      en: "The print, after Heinrich E. von Winter, was made around 1880–1928 from an early 19th-century lithograph; it is in the Bibliothèque nationale de France."
+      tr: "Heinrich E. von Winter’den yapılan bu baskı, 19. yüzyıl başından bir taş baskıya dayanıyor ve 1880–1928 dolaylarına tarihleniyor; Fransa Ulusal Kütüphanesi’nde."
+      de: "Der Druck nach Heinrich E. von Winter entstand um 1880–1928 nach einer Lithografie des frühen 19. Jahrhunderts; er befindet sich in der Bibliothèque nationale de France."
+    links: [palestrina-missa-papae-marcelli]
+    source: "app: content/composers.yaml (palestrina: bio, portrait)"
+
+  - id: portraits-q40
+    format: portrait
+    difficulty: medium
+    image: respighi
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "He took orchestration lessons from Rimsky-Korsakov and became famous in 1918, when Toscanini conducted his Fountains of Rome."
+      tr: "Rimski-Korsakov’dan orkestrasyon dersleri aldı; 1918’de Toscanini Roma’nın Çeşmeleri’ni yönetince ünlendi."
+      de: "Er nahm Instrumentationsunterricht bei Rimski-Korsakow und wurde 1918 berühmt, als Toscanini seine Brunnen von Rom dirigierte."
+    options:
+      - { en: "Gioachino Rossini", tr: "Gioachino Rossini", de: "Gioachino Rossini" }
+      - { en: "Ottorino Respighi", tr: "Ottorino Respighi", de: "Ottorino Respighi" }
+      - { en: "Igor Stravinsky", tr: "İgor Stravinski", de: "Igor Strawinsky" }
+      - { en: "Manuel de Falla", tr: "Manuel de Falla", de: "Manuel de Falla" }
+    answer: 1
+    fact:
+      en: "Becker & Maass (Marie Böhm) made this portrait in 1927, three years after Pines of Rome."
+      tr: "Becker & Maass (Marie Böhm) bu portreyi 1927’de, Roma’nın Çamları’ndan üç yıl sonra yaptı."
+      de: "Becker & Maass (Marie Böhm) schufen dieses Bildnis 1927, drei Jahre nach Pinien von Rom."
+    links: [respighi-pines-of-rome]
+    source: "app: content/composers.yaml (respighi: bio, portrait)"
+
+  - id: portraits-q41
+    format: portrait
+    difficulty: friendly
+    image: rossini
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "He wrote 34 operas in 13 years, among them The Barber of Seville, then stopped writing operas at 37."
+      tr: "13 yılda, aralarında Sevil Berberi’nin de olduğu 34 opera yazdı; sonra 37 yaşında opera yazmayı bıraktı."
+      de: "In 13 Jahren schrieb er 34 Opern, darunter Der Barbier von Sevilla, und hörte dann mit 37 auf, Opern zu schreiben."
+    options:
+      - { en: "Antonio Salieri", tr: "Antonio Salieri", de: "Antonio Salieri" }
+      - { en: "Giovanni Battista Pergolesi", tr: "Giovanni Battista Pergolesi", de: "Giovanni Battista Pergolesi" }
+      - { en: "Ottorino Respighi", tr: "Ottorino Respighi", de: "Ottorino Respighi" }
+      - { en: "Gioachino Rossini", tr: "Gioachino Rossini", de: "Gioachino Rossini" }
+    answer: 3
+    fact:
+      en: "Hortense Haudebourt-Lescot painted him in 1828, a year before his last opera; it is in the Rocca Estense in Lugo, where he partly grew up."
+      tr: "Hortense Haudebourt-Lescot onu 1828’de, son operasından bir yıl önce resmetti; portre, çocukluğunun bir kısmını geçirdiği Lugo’daki Rocca Estense’de."
+      de: "Hortense Haudebourt-Lescot malte ihn 1828, ein Jahr vor seiner letzten Oper; das Bild hängt in der Rocca Estense in Lugo, wo er zum Teil aufwuchs."
+    links: [rossini-william-tell-overture]
+    source: "app: content/composers.yaml (rossini: bio, portrait)"
+
+  - id: portraits-q42
+    format: portrait
+    difficulty: friendly
+    image: stravinsky
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "A pupil of Rimsky-Korsakov, he caused a near-riot in Paris in 1913 with The Rite of Spring."
+      tr: "Rimski-Korsakov’un öğrencisiydi; 1913’te Bahar Ayini’yle Paris’te neredeyse bir isyana yol açtı."
+      de: "Der Schüler Rimski-Korsakows löste 1913 in Paris mit Le Sacre du printemps beinahe einen Tumult aus."
+    options:
+      - { en: "Igor Stravinsky", tr: "İgor Stravinski", de: "Igor Strawinsky" }
+      - { en: "Sergei Prokofiev", tr: "Sergey Prokofyev", de: "Sergei Prokofjew" }
+      - { en: "Sergei Rachmaninoff", tr: "Sergey Rahmaninov", de: "Sergei Rachmaninow" }
+      - { en: "Arnold Schoenberg", tr: "Arnold Schönberg", de: "Arnold Schönberg" }
+    answer: 0
+    fact:
+      en: "The Bain News Service photographed him around 1920–25, when he lived in France and was turning to neoclassicism."
+      tr: "Bain News Service onu 1920–25 dolaylarında, Fransa’da yaşadığı ve neoklasisizme yöneldiği yıllarda fotoğrafladı."
+      de: "Der Bain News Service fotografierte ihn um 1920–1925, als er in Frankreich lebte und sich dem Neoklassizismus zuwandte."
+    links: [stravinsky-firebird-suite]
+    source: "app: content/composers.yaml (stravinsky: bio, portrait)"
+
+  - id: portraits-q43
+    format: portrait
+    difficulty: hard
+    image: corelli
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "A violinist who led Rome’s grandest performances for cardinals and a queen, he published twelve concerti grossi as his Op. 6."
+      tr: "Roma’da kardinaller ve bir kraliçe için en görkemli seslendirmeleri yöneten bir kemancıydı; on iki concerto grosso’yu 6. Opus olarak yayımladı."
+      de: "Der Geiger leitete in Rom die prächtigsten Aufführungen für Kardinäle und eine Königin und veröffentlichte zwölf Concerti grossi als Opus 6."
+    options:
+      - { en: "Antonio Vivaldi", tr: "Antonio Vivaldi", de: "Antonio Vivaldi" }
+      - { en: "Tomaso Albinoni", tr: "Tomaso Albinoni", de: "Tomaso Albinoni" }
+      - { en: "Arcangelo Corelli", tr: "Arcangelo Corelli", de: "Arcangelo Corelli" }
+      - { en: "George Frideric Handel", tr: "Georg Friedrich Händel", de: "Georg Friedrich Händel" }
+    answer: 2
+    fact:
+      en: "This portrait by Jacob Folkema is in the Rijksmuseum in Amsterdam, the city where his Op. 6 was printed in 1714."
+      tr: "Jacob Folkema’nın bu portresi Amsterdam’daki Rijksmuseum’da; 6. Opus da 1714’te bu kentte basılmıştı."
+      de: "Das Bildnis von Jacob Folkema befindet sich im Rijksmuseum in Amsterdam, der Stadt, in der 1714 sein Opus 6 erschien."
+    links: [corelli-concerto-grosso-op-6-8]
+    source: "app: content/composers.yaml (corelli: bio, portrait)"
+
+  - id: portraits-q44
+    format: portrait
+    difficulty: medium
+    image: faure
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "A pupil of Saint-Saëns, he became director of the Paris Conservatoire and was slowly going deaf when he wrote his late works."
+      tr: "Saint-Saëns’ın öğrencisiydi; Paris Konservatuvarı’nın müdürü oldu, son eserlerini yazarken yavaş yavaş sağırlaşıyordu."
+      de: "Der Schüler von Saint-Saëns wurde Direktor des Pariser Conservatoire und verlor beim Schreiben seiner späten Werke langsam das Gehör."
+    options:
+      - { en: "Claude Debussy", tr: "Claude Debussy", de: "Claude Debussy" }
+      - { en: "Gabriel Fauré", tr: "Gabriel Fauré", de: "Gabriel Fauré" }
+      - { en: "César Franck", tr: "César Franck", de: "César Franck" }
+      - { en: "Paul Dukas", tr: "Paul Dukas", de: "Paul Dukas" }
+    answer: 1
+    fact:
+      en: "John Singer Sargent painted him around 1889, the time of his Requiem; it is in the Musée de la Musique of the Philharmonie de Paris."
+      tr: "John Singer Sargent onu 1889 dolaylarında, Requiem’in yıllarında resmetti; tablo Philharmonie de Paris’nin Musée de la Musique’inde."
+      de: "John Singer Sargent malte ihn um 1889, in der Zeit seines Requiems; das Bild befindet sich im Musée de la Musique der Philharmonie de Paris."
+    links: [faure-requiem]
+    source: "app: content/composers.yaml (faure: bio, portrait)"
+
+  - id: portraits-q45
+    format: portrait
+    difficulty: hard
+    image: dukas
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "A fierce self-critic who destroyed many of his works, he is remembered for a scherzo after Goethe and taught Messiaen and Rodrigo."
+      tr: "Eserlerinin çoğunu yok eden sert bir özeleştirmenciydi; Goethe’den esinlenen bir scherzoyla hatırlanır, Messiaen ve Rodrigo’ya hocalık etti."
+      de: "Der strenge Selbstkritiker vernichtete viele seiner Werke; man kennt ihn durch ein Scherzo nach Goethe, und er unterrichtete Messiaen und Rodrigo."
+    options:
+      - { en: "Paul Dukas", tr: "Paul Dukas", de: "Paul Dukas" }
+      - { en: "Claude Debussy", tr: "Claude Debussy", de: "Claude Debussy" }
+      - { en: "Maurice Ravel", tr: "Maurice Ravel", de: "Maurice Ravel" }
+      - { en: "Gabriel Fauré", tr: "Gabriel Fauré", de: "Gabriel Fauré" }
+    answer: 0
+    fact:
+      en: "This undated photograph by an unknown photographer is in the Bibliothèque nationale de France."
+      tr: "Fotoğrafçısı bilinmeyen bu tarihsiz fotoğraf Bibliothèque nationale de France’ta."
+      de: "Das undatierte Foto eines unbekannten Fotografen liegt in der Bibliothèque nationale de France."
+    links: [dukas-the-sorcerers-apprentice]
+    source: "app: content/composers.yaml (dukas: bio, portrait)"
+
+  - id: portraits-q46
+    format: portrait
+    difficulty: medium
+    image: holst
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "A trombonist and music director at St Paul’s Girls’ School, he was led by astrology to the suite that made him famous."
+      tr: "Trombon çalıcısı ve St Paul’s Girls’ School’un müzik direktörüydü; astroloji onu ünlü yapan süite götürdü."
+      de: "Der Posaunist und Musikdirektor der St Paul’s Girls’ School kam über die Astrologie zu der Suite, die ihn berühmt machte."
+    options:
+      - { en: "Edward Elgar", tr: "Edward Elgar", de: "Edward Elgar" }
+      - { en: "Ralph Vaughan Williams", tr: "Ralph Vaughan Williams", de: "Ralph Vaughan Williams" }
+      - { en: "Gustav Holst", tr: "Gustav Holst", de: "Gustav Holst" }
+      - { en: "Ottorino Respighi", tr: "Ottorino Respighi", de: "Ottorino Respighi" }
+    answer: 2
+    fact:
+      en: "Herbert Lambert’s portrait dates from around 1921, soon after The Planets made him famous, a fame he found unwelcome."
+      tr: "Herbert Lambert’in portresi 1921 dolaylarına ait; Gezegenler onu yeni ünlü yapmıştı, o ise bu ünden hiç hoşlanmıyordu."
+      de: "Das Bildnis von Herbert Lambert entstand um 1921, kurz nachdem ihn Die Planeten berühmt gemacht hatten, ein Ruhm, der ihm lästig war."
+    links: [holst-the-planets]
+    source: "app: content/composers.yaml (holst: bio, portrait)"
+
+  - id: portraits-q47
+    format: portrait
+    difficulty: medium
+    image: falla
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "Born in Cádiz, he organised a cante jondo festival in Granada with the poet Lorca and died in Argentina."
+      tr: "Cádiz’de doğdu; şair Lorca’yla Granada’da bir cante jondo festivali düzenledi ve Arjantin’de öldü."
+      de: "Der gebürtige Gaditaner organisierte mit dem Dichter Lorca in Granada ein Festival des Cante jondo und starb in Argentinien."
+    options:
+      - { en: "Maurice Ravel", tr: "Maurice Ravel", de: "Maurice Ravel" }
+      - { en: "Joaquín Rodrigo", tr: "Joaquín Rodrigo", de: "Joaquín Rodrigo" }
+      - { en: "Ottorino Respighi", tr: "Ottorino Respighi", de: "Ottorino Respighi" }
+      - { en: "Manuel de Falla", tr: "Manuel de Falla", de: "Manuel de Falla" }
+    answer: 3
+    fact:
+      en: "This undated photograph by an unknown photographer comes from the Archivo Manuel de Falla in Granada, his home from 1921."
+      tr: "Fotoğrafçısı bilinmeyen bu tarihsiz fotoğraf, 1921’den itibaren yaşadığı Granada’daki Archivo Manuel de Falla’dan."
+      de: "Das undatierte Foto eines unbekannten Fotografen stammt aus dem Archivo Manuel de Falla in Granada, wo er ab 1921 lebte."
+    links: [falla-nights-in-the-gardens-of-spain]
+    source: "app: content/composers.yaml (falla: bio, portrait)"
+
+  - id: portraits-q48
+    format: portrait
+    difficulty: medium
+    image: bartok
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "He collected folk songs with Kodály, even in Turkey in 1936, and wrote his Concerto for Orchestra in exile in America."
+      tr: "Kodály’yle halk şarkıları derledi, 1936’da Türkiye’de bile; Orkestra için Konçerto’yu Amerika’daki sürgün yıllarında yazdı."
+      de: "Er sammelte mit Kodály Volkslieder, 1936 sogar in der Türkei, und schrieb sein Konzert für Orchester im amerikanischen Exil."
+    options:
+      - { en: "Franz Liszt", tr: "Franz Liszt", de: "Franz Liszt" }
+      - { en: "Béla Bartók", tr: "Béla Bartók", de: "Béla Bartók" }
+      - { en: "Bedřich Smetana", tr: "Bedřich Smetana", de: "Bedřich Smetana" }
+      - { en: "Aram Khachaturian", tr: "Aram Haçaturyan", de: "Aram Chatschaturjan" }
+    answer: 1
+    fact:
+      en: "This 1922 photograph by an unknown photographer is kept in the League of Nations archives at the United Nations Library in Geneva."
+      tr: "Fotoğrafçısı bilinmeyen bu 1922 tarihli fotoğraf, Cenevre’deki Birleşmiş Milletler Kütüphanesi’nde, Milletler Cemiyeti arşivinde saklanıyor."
+      de: "Das Foto eines unbekannten Fotografen von 1922 liegt im Archiv des Völkerbunds in der Bibliothek der Vereinten Nationen in Genf."
+    links: [bartok-concerto-for-orchestra]
+    source: "app: content/composers.yaml (bartok: bio, portrait)"
+
+  - id: portraits-q49
+    format: portrait
+    difficulty: medium
+    image: erkin
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "He studied with Nadia Boulanger in Paris, taught at the Ankara State Conservatory for over forty years and wrote Köçekçe."
+      tr: "Paris’te Nadia Boulanger’la çalıştı, Ankara Devlet Konservatuvarı’nda kırk yılı aşkın ders verdi ve Köçekçe’yi yazdı."
+      de: "Er studierte in Paris bei Nadia Boulanger, unterrichtete über vierzig Jahre am Staatlichen Konservatorium Ankara und schrieb Köçekçe."
+    options:
+      - { en: "Ulvi Cemal Erkin", tr: "Ulvi Cemal Erkin", de: "Ulvi Cemal Erkin" }
+      - { en: "Béla Bartók", tr: "Béla Bartók", de: "Béla Bartók" }
+      - { en: "Aram Khachaturian", tr: "Aram Haçaturyan", de: "Aram Chatschaturjan" }
+      - { en: "Manuel de Falla", tr: "Manuel de Falla", de: "Manuel de Falla" }
+    answer: 0
+    fact:
+      en: "The photographer of this picture is unknown; in 1971, a year before his death, he was named a State Artist."
+      tr: "Bu fotoğrafın fotoğrafçısı bilinmiyor; besteci 1971’de, ölümünden bir yıl önce Devlet Sanatçısı unvanını aldı."
+      de: "Der Fotograf dieses Bildes ist unbekannt; 1971, ein Jahr vor seinem Tod, wurde er zum Staatskünstler ernannt."
+    links: [erkin-violin-concerto]
+    source: "app: content/composers.yaml (erkin: bio, portrait)"
+
+  - id: portraits-q50
+    format: portrait
+    difficulty: hard
+    image: boccherini
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "A cello virtuoso from Lucca, he served a Spanish prince and wrote more than a hundred quintets with two cellos."
+      tr: "Luccalı bir viyolonsel virtüözüydü; bir İspanyol prensinin hizmetine girdi ve iki viyolonselli yüzden fazla beşli yazdı."
+      de: "Der Cellovirtuose aus Lucca diente einem spanischen Prinzen und schrieb mehr als hundert Quintette mit zwei Celli."
+    options:
+      - { en: "Antonio Vivaldi", tr: "Antonio Vivaldi", de: "Antonio Vivaldi" }
+      - { en: "Antonio Salieri", tr: "Antonio Salieri", de: "Antonio Salieri" }
+      - { en: "Joseph Haydn", tr: "Joseph Haydn", de: "Joseph Haydn" }
+      - { en: "Luigi Boccherini", tr: "Luigi Boccherini", de: "Luigi Boccherini" }
+    answer: 3
+    fact:
+      en: "This portrait by an unknown Italian painter, from about 1764–67, shows him in his early twenties; it is in the National Gallery of Victoria, Melbourne."
+      tr: "Bilinmeyen bir İtalyan ressamın 1764–67 dolaylarında yaptığı bu portre onu yirmili yaşlarının başında gösteriyor; Melbourne’deki Victoria Ulusal Galerisi’nde."
+      de: "Das Bildnis eines unbekannten italienischen Malers, um 1764–1767, zeigt ihn Anfang zwanzig; es befindet sich in der National Gallery of Victoria in Melbourne."
+    links: [boccherini-musica-notturna]
+    source: "app: content/composers.yaml (boccherini: bio, portrait)"
+
+  - id: portraits-q51
+    format: portrait
+    difficulty: medium
+    image: salieri
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "Imperial Hofkapellmeister in Vienna, he taught Beethoven, Schubert and the young Liszt, most of them for nothing."
+      tr: "Viyana’da imparatorluk Hofkapellmeister’ıydı; Beethoven’a, Schubert’e ve genç Liszt’e, çoğunu ücretsiz olarak ders verdi."
+      de: "Der kaiserliche Hofkapellmeister in Wien unterrichtete Beethoven, Schubert und den jungen Liszt, die meisten unentgeltlich."
+    options:
+      - { en: "Joseph Haydn", tr: "Joseph Haydn", de: "Joseph Haydn" }
+      - { en: "Antonio Salieri", tr: "Antonio Salieri", de: "Antonio Salieri" }
+      - { en: "Wolfgang Amadeus Mozart", tr: "Wolfgang Amadeus Mozart", de: "Wolfgang Amadeus Mozart" }
+      - { en: "Luigi Boccherini", tr: "Luigi Boccherini", de: "Luigi Boccherini" }
+    answer: 1
+    fact:
+      en: "Joseph Willibrord Mähler painted him around 1815, the year of his La Folia variations; it is in the Gesellschaft der Musikfreunde, Vienna."
+      tr: "Joseph Willibrord Mähler onu 1815 dolaylarında, La Folia varyasyonlarının yılında resmetti; portre Viyana’daki Gesellschaft der Musikfreunde’de."
+      de: "Joseph Willibrord Mähler malte ihn um 1815, im Jahr seiner Variationen über La Folia; das Bild befindet sich in der Gesellschaft der Musikfreunde in Wien."
+    links: [salieri-requiem]
+    source: "app: content/composers.yaml (salieri: bio, portrait)"
+
+  - id: portraits-q52
+    format: portrait
+    difficulty: hard
+    image: albinoni
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "A Venetian paper merchant’s son who signed himself “dilettante”, he wrote some of the first oboe concertos ever printed."
+      tr: "Venedikli bir kâğıt tüccarının oğluydu, eserlerini “dilettante” diye imzaladı; basılan ilk obua konçertolarının bazılarını yazdı."
+      de: "Der Sohn eines venezianischen Papierhändlers unterschrieb als „Dilettante“ und schrieb einige der ersten gedruckten Oboenkonzerte."
+    options:
+      - { en: "Antonio Vivaldi", tr: "Antonio Vivaldi", de: "Antonio Vivaldi" }
+      - { en: "Arcangelo Corelli", tr: "Arcangelo Corelli", de: "Arcangelo Corelli" }
+      - { en: "Tomaso Albinoni", tr: "Tomaso Albinoni", de: "Tomaso Albinoni" }
+      - { en: "Giovanni Battista Pergolesi", tr: "Giovanni Battista Pergolesi", de: "Giovanni Battista Pergolesi" }
+    answer: 2
+    fact:
+      en: "This 18th-century portrait by an unknown painter is only traditionally identified as him."
+      tr: "Bilinmeyen bir ressamın bu 18. yüzyıl portresinin onu gösterdiği yalnızca geleneksel olarak kabul ediliyor."
+      de: "Dass dieses Bildnis eines unbekannten Malers aus dem 18. Jahrhundert ihn zeigt, beruht nur auf der Überlieferung."
+    links: [albinoni-concerto-op-7-3]
+    source: "app: content/composers.yaml (albinoni: bio, portrait)"
+
+  - id: portraits-q53
+    format: portrait
+    difficulty: hard
+    image: lalo
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "Born in Lille with a surname of Spanish origin, he found success late through the violinist Pablo de Sarasate."
+      tr: "Lille’de doğdu, soyadı İspanyol kökenliydi; başarıya geç, kemancı Pablo de Sarasate sayesinde ulaştı."
+      de: "In Lille geboren, mit einem Nachnamen spanischer Herkunft, kam er spät zum Erfolg, durch den Geiger Pablo de Sarasate."
+    options:
+      - { en: "Georges Bizet", tr: "Georges Bizet", de: "Georges Bizet" }
+      - { en: "Camille Saint-Saëns", tr: "Camille Saint-Saëns", de: "Camille Saint-Saëns" }
+      - { en: "César Franck", tr: "César Franck", de: "César Franck" }
+      - { en: "Édouard Lalo", tr: "Édouard Lalo", de: "Édouard Lalo" }
+    answer: 3
+    fact:
+      en: "Pierre Petit’s portrait dates from about 1865, the year he married the contralto Julie Besnier de Maligny."
+      tr: "Pierre Petit’nin portresi 1865 dolaylarına ait; besteci o yıl kontralto Julie Besnier de Maligny ile evlenmişti."
+      de: "Das Bildnis von Pierre Petit stammt von etwa 1865, dem Jahr seiner Heirat mit der Altistin Julie Besnier de Maligny."
+    links: [lalo-symphonie-espagnole]
+    source: "app: content/composers.yaml (lalo: bio, portrait)"
+
+  - id: portraits-q54
+    format: portrait
+    difficulty: medium
+    image: schoenberg
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "He taught Berg and Webern, devised the twelve-tone method, and settled in Los Angeles in 1934."
+      tr: "Berg ve Webern’e hocalık etti, on iki ton yöntemini geliştirdi ve 1934’te Los Angeles’a yerleşti."
+      de: "Er unterrichtete Berg und Webern, entwickelte die Zwölftonmethode und ließ sich 1934 in Los Angeles nieder."
+    options:
+      - { en: "Gustav Mahler", tr: "Gustav Mahler", de: "Gustav Mahler" }
+      - { en: "Arnold Schoenberg", tr: "Arnold Schönberg", de: "Arnold Schönberg" }
+      - { en: "Igor Stravinsky", tr: "İgor Stravinski", de: "Igor Strawinsky" }
+      - { en: "Béla Bartók", tr: "Béla Bartók", de: "Béla Bartók" }
+    answer: 1
+    fact:
+      en: "Agence Rol’s picture dates from 1925, a year before he began teaching composition at the Prussian Academy of Arts in Berlin."
+      tr: "Agence Rol’ün bu kaydı 1925 tarihli, Berlin’deki Prusya Sanat Akademisi’nde kompozisyon öğretmeye başlamasından bir yıl önce."
+      de: "Das Bild der Agence Rol stammt von 1925, ein Jahr bevor er an der Preußischen Akademie der Künste in Berlin Komposition zu unterrichten begann."
+    links: [schoenberg-verklarte-nacht]
+    source: "app: content/composers.yaml (schoenberg: bio, portrait)"
+
+  - id: portraits-q55
+    format: portrait
+    difficulty: medium
+    image: khachaturian
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "He grew up in Tiflis with no formal training, wrote the ballet Gayane with its “Sabre Dance”, and is buried in Yerevan."
+      tr: "Tiflis’te hiçbir müzik eğitimi almadan büyüdü; “Kılıç Dansı”nı içeren Gayane balesini yazdı ve Erivan’da gömülü."
+      de: "Er wuchs ohne jede Ausbildung in Tiflis auf, schrieb das Ballett Gajaneh mit dem „Säbeltanz“ und ist in Jerewan begraben."
+    options:
+      - { en: "Dmitri Shostakovich", tr: "Dmitri Şostakoviç", de: "Dmitri Schostakowitsch" }
+      - { en: "Sergei Prokofiev", tr: "Sergey Prokofyev", de: "Sergei Prokofjew" }
+      - { en: "Aram Khachaturian", tr: "Aram Haçaturyan", de: "Aram Chatschaturjan" }
+      - { en: "Alexander Borodin", tr: "Aleksandr Borodin", de: "Alexander Borodin" }
+    answer: 2
+    fact:
+      en: "Rob Mieremet photographed him at Schiphol Airport in 1971; the picture is in the Nationaal Archief in The Hague."
+      tr: "Rob Mieremet onu 1971’de Schiphol Havalimanı’nda fotoğrafladı; fotoğraf Lahey’deki Hollanda Ulusal Arşivi’nde."
+      de: "Rob Mieremet fotografierte ihn 1971 auf dem Flughafen Schiphol; das Foto liegt im Nationaal Archief in Den Haag."
+    links: [khachaturian-masquerade-suite]
+    source: "app: content/composers.yaml (khachaturian: bio, portrait)"
+
+  - id: portraits-q56
+    format: portrait
+    difficulty: hard
+    image: pergolesi
+    prompt: { en: "Name the composer.", tr: "Besteciyi bul.", de: "Wer ist es?" }
+    clue:
+      en: "He studied in Naples, wrote the intermezzo La serva padrona, and died at 26 in a monastery at Pozzuoli."
+      tr: "Napoli’de okudu, La serva padrona intermezzosunu yazdı ve 26 yaşında Pozzuoli’deki bir manastırda öldü."
+      de: "Er studierte in Neapel, schrieb das Intermezzo La serva padrona und starb mit 26 in einem Kloster in Pozzuoli."
+    options:
+      - { en: "Giovanni Battista Pergolesi", tr: "Giovanni Battista Pergolesi", de: "Giovanni Battista Pergolesi" }
+      - { en: "Antonio Vivaldi", tr: "Antonio Vivaldi", de: "Antonio Vivaldi" }
+      - { en: "Gregorio Allegri", tr: "Gregorio Allegri", de: "Gregorio Allegri" }
+      - { en: "Gioachino Rossini", tr: "Gioachino Rossini", de: "Gioachino Rossini" }
+    answer: 0
+    fact:
+      en: "This portrait, attributed to Domenico Antonio Vaccaro, is in the Conservatorio di San Pietro a Majella in Naples, the city where he studied."
+      tr: "Domenico Antonio Vaccaro’ya atfedilen bu portre, okuduğu kent Napoli’deki San Pietro a Majella Konservatuvarı’nda."
+      de: "Das Domenico Antonio Vaccaro zugeschriebene Bildnis befindet sich im Conservatorio di San Pietro a Majella in Neapel, der Stadt seines Studiums."
+    links: [pergolesi-stabat-mater]
+    source: "app: content/composers.yaml (pergolesi: bio, portrait)"

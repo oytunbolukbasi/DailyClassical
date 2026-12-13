@@ -1,0 +1,120 @@
+piece: bach-mass-in-b-minor
+questions:
+  - id: bach-mass-in-b-minor-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Bach gave his Mass in B minor no single title. What did his son Carl Philipp Emanuel call it after his death?"
+      tr: "Bach, Si minör Missa’ya tek bir başlık vermedi. Ölümünden sonra oğlu Carl Philipp Emanuel ona ne dedi?"
+      de: "Bach gab seiner Messe h-Moll keinen einheitlichen Titel. Wie nannte sein Sohn Carl Philipp Emanuel sie nach seinem Tod?"
+    options:
+      - { en: "The great Catholic Mass", tr: "Büyük Katolik missa", de: "Die große catholische Messe" }
+      - { en: "The Leipzig Mass", tr: "Leipzig Missası", de: "Die Leipziger Messe" }
+      - { en: "The Mass of Peace", tr: "Barış Missası", de: "Die Friedensmesse" }
+      - { en: "The Saxon Mass", tr: "Saksonya Missası", de: "Die Sächsische Messe" }
+    answer: 0
+    fact:
+      en: "Bach was a Lutheran, cantor of St Thomas’s in Leipzig, where the Latin Kyrie and Gloria were still sung on high feasts."
+      tr: "Bach bir Lutherciydi; Leipzig’deki Thomaskirche’nin kantoruydu ve orada büyük bayramlarda Latince Kyrie ile Gloria hâlâ söyleniyordu."
+      de: "Bach war Lutheraner, Thomaskantor in Leipzig, wo an hohen Festtagen noch das lateinische Kyrie und Gloria gesungen wurden."
+    links: [bach-mass-in-b-minor]
+    source: "app: content/en/pieces/bach-mass-in-b-minor.md (The big picture); DE wording as in content/de/pieces/bach-mass-in-b-minor.md"
+
+  - id: bach-mass-in-b-minor-q2
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Bach heard his Mass in B minor performed complete in Leipzig."
+      tr: "Efsane mi, gerçek mi? Bach, Si minör Missa’nın tamamının Leipzig’de seslendirildiğini duydu."
+      de: "Mythos oder Wahrheit? Bach erlebte in Leipzig eine vollständige Aufführung seiner Messe h-Moll."
+    answer: myth
+    verdict:
+      en: "Myth. There is no record of a complete performance in his lifetime."
+      tr: "Efsane. Bach’ın sağlığında eserin tamamının seslendirildiğine dair bir kayıt yok."
+      de: "Mythos. Eine vollständige Aufführung zu seinen Lebzeiten ist nirgends belegt."
+    fact:
+      en: "In 1818 the Swiss publisher Hans Georg Nägeli announced it as “the greatest musical work of all times and all peoples”."
+      tr: "1818’de İsviçreli yayıncı Hans Georg Nägeli eseri “bütün zamanların ve bütün halkların en büyük müzik eseri” diye duyurdu."
+      de: "1818 warb der Schweizer Verleger Hans Georg Nägeli mit einer „Ankündigung des grössten musikalischen Kunstwerks aller Zeiten und Völker“."
+    links: [bach-mass-in-b-minor]
+    source: "app: content/en/pieces/bach-mass-in-b-minor.md (The big picture); content/research/bach-mass-in-b-minor.md"
+
+  - id: bach-mass-in-b-minor-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the Gloria of the Mass in B minor, which instruments enter for the first time?"
+      tr: "Si minör Missa’nın Gloria’sında ilk kez hangi çalgılar giriyor?"
+      de: "Welche Instrumente setzen im Gloria der Messe h-Moll zum ersten Mal ein?"
+    options:
+      - { en: "Trumpets and drums", tr: "Trompetler ve timpani", de: "Trompeten und Pauken" }
+      - { en: "Trombones", tr: "Trombonlar", de: "Posaunen" }
+      - { en: "Recorders", tr: "Blokflütler", de: "Blockflöten" }
+      - { en: "Harp and lute", tr: "Arp ve lavta", de: "Harfe und Laute" }
+    answer: 0
+    fact:
+      en: "“Glory to God in the highest” is the angels’ song to the shepherds, set in D major in a quick, dancing triple time."
+      tr: "“Göklerde Tanrı’ya yücelik” çobanlara meleklerin şarkısı; Bach onu Re majörde, hızlı ve dans eden üç zamanlı bir ölçüde yazdı."
+      de: "„Ehre sei Gott in der Höhe“ ist der Gesang der Engel an die Hirten, vertont in D-Dur im raschen, tänzerischen Dreiertakt."
+    links: [bach-mass-in-b-minor]
+    source: "app: content/en/pieces/bach-mass-in-b-minor.md (IV. Gloria in excelsis)"
+
+  - id: bach-mass-in-b-minor-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In 1733 Bach sent the Kyrie and Gloria to a new ruler, with a request for a court title. Who was he?"
+      tr: "Bach 1733’te Kyrie ve Gloria’yı, bir saray unvanı isteğiyle birlikte yeni bir hükümdara gönderdi. Kimdi o?"
+      de: "1733 schickte Bach Kyrie und Gloria an einen neuen Herrscher, zusammen mit der Bitte um einen Hoftitel. An wen?"
+    options:
+      - { en: "The Elector of Saxony", tr: "Saksonya Prens Seçicisi", de: "Den Kurfürsten von Sachsen" }
+      - { en: "The King of Prussia", tr: "Prusya Kralı", de: "Den König von Preußen" }
+      - { en: "The Margrave of Brandenburg", tr: "Brandenburg Uç Beyi", de: "Den Markgrafen von Brandenburg" }
+      - { en: "The Holy Roman Emperor", tr: "Kutsal Roma İmparatoru", de: "Den Kaiser in Wien" }
+    answer: 0
+    fact:
+      en: "Friedrich August II became King of Poland later that year as Augustus III; Bach got his title in 1736."
+      tr: "II. Friedrich August aynı yıl III. August adıyla Polonya kralı oldu; Bach unvanını 1736’da aldı."
+      de: "Friedrich August II. wurde noch im selben Jahr als August III. König von Polen; Bach erhielt seinen Titel 1736."
+    links: [bach-mass-in-b-minor]
+    source: "app: content/en/pieces/bach-mass-in-b-minor.md (The big picture)"
+
+  - id: bach-mass-in-b-minor-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Most of the Mass reuses choruses and arias from Bach’s earlier cantatas, fitted to new words. What is this practice called?"
+      tr: "Missa’nın büyük bölümü, Bach’ın eski kantatlarındaki koro ve aryaların yeni sözlere uyarlanmasıyla oluşuyor. Bu yönteme ne denir?"
+      de: "Ein Großteil der Messe verwendet Chöre und Arien aus früheren Kantaten Bachs, unterlegt mit neuem Text. Wie heißt dieses Verfahren?"
+    options:
+      - { en: "Parody", tr: "Parodi", de: "Parodie" }
+      - { en: "Pastiche", tr: "Pastiş", de: "Pasticcio" }
+      - { en: "Variation", tr: "Varyasyon", de: "Variation" }
+      - { en: "Cantus firmus", tr: "Cantus firmus", de: "Cantus firmus" }
+    answer: 0
+    fact:
+      en: "The oldest music in the Mass is the Crucifixus, from a Weimar cantata of 1714, “Weinen, Klagen, Sorgen, Zagen”."
+      tr: "Missa’daki en eski müzik Crucifixus; 1714 tarihli bir Weimar kantatından, “Weinen, Klagen, Sorgen, Zagen”den geliyor."
+      de: "Die älteste Musik der Messe ist das Crucifixus, aus einer Weimarer Kantate von 1714, „Weinen, Klagen, Sorgen, Zagen“."
+    links: [bach-mass-in-b-minor]
+    source: "app: content/en/pieces/bach-mass-in-b-minor.md (The big picture; XVII. Crucifixus)"
+
+  - id: bach-mass-in-b-minor-q6
+    format: four
+    difficulty: hard
+    prompt:
+      en: "In the Quoniam, a bass aria with hunting horn and two bassoons moves in the rhythm of a dance, perhaps a salute to the Polish king. Which dance?"
+      tr: "Quoniam’da av kornosu ve iki fagotla eşlenen bas aryası, belki Polonya kralına bir selam olarak, bir dansın ritmiyle ilerliyor. Hangi dans?"
+      de: "Im Quoniam folgt eine Bassarie mit Jagdhorn und zwei Fagotten dem Rhythmus eines Tanzes, vielleicht ein Gruß an den polnischen König. Welcher?"
+    options:
+      - { en: "Polonaise", tr: "Polonez", de: "Polonaise" }
+      - { en: "Mazurka", tr: "Mazurka", de: "Mazurka" }
+      - { en: "Minuet", tr: "Menuet", de: "Menuett" }
+      - { en: "Gigue", tr: "Gigue", de: "Gigue" }
+    answer: 0
+    fact:
+      en: "It is the only movement in the whole Mass with a horn, the most unusual accompaniment in the work."
+      tr: "Bütün Missa’da kornonun çaldığı tek bölüm bu; eserin en sıra dışı eşliği."
+      de: "Es ist der einzige Satz der ganzen Messe mit Horn, die ungewöhnlichste Begleitung im Werk."
+    links: [bach-mass-in-b-minor]
+    source: "app: content/en/pieces/bach-mass-in-b-minor.md (XI. Quoniam tu solus sanctus; The big picture: horn in a single movement)"

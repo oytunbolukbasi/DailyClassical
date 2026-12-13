@@ -1,0 +1,100 @@
+piece: albinoni-concerto-op-7-3
+questions:
+  - id: albinoni-concerto-op-7-3-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Albinoni’s Concerto Op. 7 No. 3 is heard on the trumpet in DailyClassical’s recording. Which instrument did he write it for?"
+      tr: "Albinoni’nin Op. 7 No. 3 Konçertosu DailyClassical’daki kayıtta trompetle çalınıyor. Albinoni onu hangi çalgı için yazmıştı?"
+      de: "Albinonis Konzert op. 7 Nr. 3 erklingt in der Aufnahme in DailyClassical auf der Trompete. Für welches Instrument schrieb er es?"
+    options:
+      - { en: "Oboe", tr: "Obua", de: "Oboe" }
+      - { en: "Flute", tr: "Flüt", de: "Flöte" }
+      - { en: "Violin", tr: "Keman", de: "Violine" }
+      - { en: "Recorder", tr: "Blokflüt", de: "Blockflöte" }
+    answer: 0
+    fact:
+      en: "Albinoni is the first Italian known to give the oboe a solo role in a concerto; his Op. 7 is among the first oboe concertos ever printed."
+      tr: "Albinoni, obuaya bir konçertoda solo rol verdiği bilinen ilk İtalyan; Op. 7 de basılan ilk obua konçertoları arasında."
+      de: "Albinoni ist der erste Italiener, von dem man weiß, dass er der Oboe in einem Konzert eine Solorolle gab; sein op. 7 gehört zu den ersten gedruckten Oboenkonzerten."
+    links: [albinoni-concerto-op-7-3]
+    source: "app: content/en/pieces/albinoni-concerto-op-7-3.md (The big picture); content/research/albinoni-concerto-op-7-3.md §4"
+
+  - id: albinoni-concerto-op-7-3-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Albinoni shaped these concertos on a model from the theatre: the soloist waits for the orchestra’s introduction, then enters. What model?"
+      tr: "Albinoni bu konçertoları tiyatrodan bir modele göre kurdu: Solist orkestranın girişini bekliyor, sonra giriyor. Hangi model?"
+      de: "Albinoni baute diese Konzerte nach einem Vorbild aus dem Theater: Das Solo wartet die Einleitung des Orchesters ab und setzt dann ein. Welches Vorbild?"
+    options:
+      - { en: "The opera aria", tr: "Opera aryası", de: "Die Opernarie" }
+      - { en: "The church motet", tr: "Kilise moteti", de: "Die Motette" }
+      - { en: "The French dance suite", tr: "Fransız dans süiti", de: "Die französische Tanzsuite" }
+      - { en: "The madrigal", tr: "Madrigal", de: "Das Madrigal" }
+    answer: 0
+    fact:
+      en: "Albinoni was famous above all for his operas, which were staged across Italy."
+      tr: "Albinoni en çok operalarıyla ünlüydü; operaları İtalya’nın dört bir yanında sahnelendi."
+      de: "Berühmt war Albinoni vor allem für seine Opern, die in ganz Italien auf die Bühne kamen."
+    links: [albinoni-concerto-op-7-3]
+    source: "app: content/en/pieces/albinoni-concerto-op-7-3.md (The big picture, Threads); content/research/albinoni-concerto-op-7-3.md §4 (Brilliant Classics notes)"
+
+  - id: albinoni-concerto-op-7-3-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? The famous Adagio in G minor that carries Albinoni’s name was composed by Albinoni."
+      tr: "Efsane mi, gerçek mi? Albinoni’nin adını taşıyan ünlü Sol minör Adagio’yu Albinoni bestelemiştir."
+      de: "Mythos oder Wahrheit? Das berühmte Adagio g-Moll, das Albinonis Namen trägt, hat Albinoni komponiert."
+    answer: myth
+    verdict:
+      en: "Myth. It was largely composed in the 20th century by Remo Giazotto."
+      tr: "Efsane. Eserin büyük kısmını 20. yüzyılda Remo Giazotto besteledi."
+      de: "Mythos. Es stammt größtenteils von Remo Giazotto, aus dem 20. Jahrhundert."
+    fact:
+      en: "The real Albinoni was admired in his own time: Bach knew his music and wrote keyboard fugues on his themes."
+      tr: "Gerçek Albinoni kendi döneminde de takdir görüyordu: Bach onun müziğini tanıyordu ve temaları üzerine klavye fügleri yazdı."
+      de: "Der echte Albinoni wurde schon zu Lebzeiten geschätzt: Bach kannte seine Musik und schrieb Fugen für Tasteninstrument über seine Themen."
+    links: [albinoni-concerto-op-7-3]
+    source: "app: content/en/pieces/albinoni-concerto-op-7-3.md (Threads); content/research/albinoni-concerto-op-7-3.md §4 (Wikipedia: Tomaso Albinoni)"
+
+  - id: albinoni-concerto-op-7-3-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Around 1715 Albinoni’s Op. 7 was printed by Estienne Roger, far from Venice. In which city?"
+      tr: "Albinoni’nin Op. 7’si 1715 dolaylarında, Venedik’ten çok uzakta, Estienne Roger tarafından basıldı. Hangi şehirde?"
+      de: "Um 1715 druckte Estienne Roger Albinonis op. 7, weit weg von Venedig. In welcher Stadt?"
+    options:
+      - { en: "Amsterdam", tr: "Amsterdam", de: "Amsterdam" }
+      - { en: "Paris", tr: "Paris", de: "Paris" }
+      - { en: "London", tr: "Londra", de: "London" }
+      - { en: "Leipzig", tr: "Leipzig", de: "Leipzig" }
+    answer: 0
+    fact:
+      en: "Op. 7 holds twelve concertos: four with one oboe, four with two, and No. 3 is one of those for a single oboe."
+      tr: "Op. 7’de on iki konçerto var: Dördü tek obua, dördü iki obua için; No. 3 tek obualı olanlardan biri."
+      de: "Op. 7 umfasst zwölf Konzerte: vier mit einer Oboe, vier mit zwei; Nr. 3 ist eines der Konzerte für eine einzelne Oboe."
+    links: [albinoni-concerto-op-7-3]
+    source: "app: content/en/pieces/albinoni-concerto-op-7-3.md (The big picture); content/research/albinoni-concerto-op-7-3.md §4"
+
+  - id: albinoni-concerto-op-7-3-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "For years Albinoni signed his music “dilettante”: a gentleman who did not live from music. What was his wealthy father’s trade?"
+      tr: "Albinoni yıllarca müziğini “dilettante” diye imzaladı: müzikten geçinmeyen bir beyefendi. Varlıklı babasının işi neydi?"
+      de: "Jahrelang unterschrieb Albinoni mit „dilettante“: ein Herr, der nicht von der Musik lebte. Womit handelte sein wohlhabender Vater?"
+    options:
+      - { en: "Paper", tr: "Kâğıt", de: "Papier" }
+      - { en: "Glass", tr: "Cam", de: "Glas" }
+      - { en: "Silk", tr: "İpek", de: "Seide" }
+      - { en: "Spices", tr: "Baharat", de: "Gewürze" }
+    answer: 0
+    fact:
+      en: "Tomaso was the eldest son, the one expected to take over the family business."
+      tr: "Tomaso en büyük oğuldu; aile işini devralması beklenen oydu."
+      de: "Tomaso war der älteste Sohn, von dem man erwartete, dass er das Familiengeschäft übernahm."
+    links: [albinoni-concerto-op-7-3]
+    source: "app: content/en/pieces/albinoni-concerto-op-7-3.md (The big picture); content/research/albinoni-concerto-op-7-3.md §4 (Brilliant Classics notes: firstborn sons took over the father’s business)"

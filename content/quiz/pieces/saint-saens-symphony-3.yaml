@@ -1,0 +1,100 @@
+piece: saint-saens-symphony-3
+questions:
+  - id: saint-saens-symphony-3-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Saint-Saëns’s “Organ” Symphony was published “to the memory of” a friend and supporter who died in 1886. Who?"
+      tr: "Saint-Saëns’ın “Org” Senfonisi, 1886’da ölen bir dostunun ve destekçisinin “anısına” yayımlandı. Kim?"
+      de: "Saint-Saëns’ „Orgelsinfonie“ erschien „dem Andenken“ eines Freundes und Förderers, der 1886 starb. Wessen?"
+    options:
+      - { en: Franz Liszt, tr: Franz Liszt, de: Franz Liszt }
+      - { en: Richard Wagner, tr: Richard Wagner, de: Richard Wagner }
+      - { en: Hector Berlioz, tr: Hector Berlioz, de: Hector Berlioz }
+      - { en: Georges Bizet, tr: Georges Bizet, de: Georges Bizet }
+    answer: 0
+    fact:
+      en: "One theme runs through the whole symphony and keeps changing character, a method Saint-Saëns learned from Liszt."
+      tr: "Tek bir tema bütün senfoni boyunca dolaşıyor ve karakter değiştirip duruyor; Saint-Saëns bu yöntemi Liszt’ten öğrenmişti."
+      de: "Ein einziges Thema zieht sich durch die ganze Sinfonie und wechselt ständig seinen Charakter, ein Verfahren, das Saint-Saëns von Liszt gelernt hatte."
+    links: [saint-saens-symphony-3]
+    source: "app: content/en/pieces/saint-saens-symphony-3.md (The big picture; Threads)"
+
+  - id: saint-saens-symphony-3-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "A Philharmonic Society asked Saint-Saëns for a new work, and he conducted the premiere of the “Organ” Symphony there in 1886. In which city?"
+      tr: "Bir Filarmoni Derneği Saint-Saëns’tan yeni bir eser istedi; o da “Org” Senfonisi’nin prömiyerini 1886’da orada yönetti. Hangi şehirde?"
+      de: "Eine Philharmonic Society bat Saint-Saëns um ein neues Werk, und er dirigierte dort 1886 die Uraufführung der „Orgelsinfonie“. In welcher Stadt?"
+    options:
+      - { en: London, tr: Londra, de: London }
+      - { en: Paris, tr: Paris, de: Paris }
+      - { en: Vienna, tr: Viyana, de: Wien }
+      - { en: Leipzig, tr: Leipzig, de: Leipzig }
+    answer: 0
+    fact:
+      en: "In the first half of the same concert, Saint-Saëns played the solo in Beethoven’s Fourth Piano Concerto."
+      tr: "Aynı konserin ilk yarısında Saint-Saëns, Beethoven’ın 4. Piyano Konçertosu’nda solist olarak çaldı."
+      de: "In der ersten Hälfte desselben Konzerts spielte Saint-Saëns den Solopart in Beethovens 4. Klavierkonzert."
+    links: [saint-saens-symphony-3]
+    source: "app: content/en/pieces/saint-saens-symphony-3.md (The big picture); content/research/saint-saens-symphony-3.md §4"
+
+  - id: saint-saens-symphony-3-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? In Saint-Saëns’s “Organ” Symphony, the organ plays from the first bar to the last."
+      tr: "Efsane mi, gerçek mi? Saint-Saëns’ın “Org” Senfonisi’nde org ilk ölçüden son ölçüye kadar çalıyor."
+      de: "Mythos oder Wahrheit? In Saint-Saëns’ „Orgelsinfonie“ spielt die Orgel vom ersten bis zum letzten Takt."
+    answer: myth
+    verdict:
+      en: "Myth. The organ plays in only two of the four parts; it is silent for almost ten minutes and enters on a single soft note."
+      tr: "Efsane. Org dört kısmın yalnızca ikisinde çalıyor; neredeyse on dakika susuyor ve tek, yumuşak bir notayla giriyor."
+      de: "Mythos. Die Orgel spielt nur in zwei der vier Teile; fast zehn Minuten schweigt sie und setzt dann mit einem einzigen leisen Ton ein."
+    fact:
+      en: "There is a piano too, sometimes played by two pianists at once, adding glittering scales to the scherzo."
+      tr: "Bir de piyano var; kimi yerde iki piyanist birlikte çalıyor ve scherzoya parıldayan dizeler ekliyor."
+      de: "Auch ein Klavier ist dabei, zeitweise von zwei Pianisten zugleich gespielt, und es fügt dem Scherzo glitzernde Läufe hinzu."
+    links: [saint-saens-symphony-3]
+    source: "app: content/en/pieces/saint-saens-symphony-3.md (The big picture; II. Poco adagio; III. Allegro moderato – Presto; Threads)"
+
+  - id: saint-saens-symphony-3-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "While writing the “Organ” Symphony in early 1886, Saint-Saëns was also working on a comic piece. Which?"
+      tr: "Saint-Saëns 1886’nın başında “Org” Senfonisi’ni yazarken komik bir eser üzerinde de çalışıyordu. Hangisi?"
+      de: "Während Saint-Saëns Anfang 1886 die „Orgelsinfonie“ schrieb, arbeitete er auch an einem humorvollen Werk. An welchem?"
+    options:
+      - { en: The Carnival of the Animals, tr: Hayvanlar Karnavalı, de: Der Karneval der Tiere }
+      - { en: Danse macabre, tr: Danse macabre, de: Danse macabre }
+      - { en: Samson and Delilah, tr: Samson ve Dalila, de: Samson und Dalila }
+      - { en: Introduction and Rondo capriccioso, tr: Introduction ve Rondo capriccioso, de: Introduction et Rondo capriccioso }
+    answer: 0
+    fact:
+      en: "Of the symphony he said: “I gave everything to it I was able to give.” He never wrote another symphony."
+      tr: "Senfoni için “Verebileceğim her şeyi ona verdim” dedi. Bir daha senfoni yazmadı."
+      de: "Über die Sinfonie sagte er: „Ich habe diesem Werk alles gegeben, was ich geben konnte.“ Danach schrieb er keine Sinfonie mehr."
+    links: [saint-saens-symphony-3]
+    source: "app: content/en/pieces/saint-saens-symphony-3.md (The big picture)"
+
+  - id: saint-saens-symphony-3-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The “Organ” Symphony moves from C minor to a blazing C major, the same path as which famous symphony?"
+      tr: "“Org” Senfonisi Do minörden parlak bir Do majöre ilerliyor; hangi ünlü senfoninin izlediği yolla aynı?"
+      de: "Die „Orgelsinfonie“ führt von c-Moll in ein strahlendes C-Dur, auf demselben Weg wie welche berühmte Sinfonie?"
+    options:
+      - { en: Beethoven’s Fifth, tr: Beethoven’ın 5. Senfonisi, de: Beethovens Fünfte }
+      - { en: Mozart’s Symphony No. 40, tr: Mozart’ın 40. Senfonisi, de: Mozarts Sinfonie Nr. 40 }
+      - { en: Schubert’s “Unfinished”, tr: Schubert’in “Bitmemiş”i, de: Schuberts „Unvollendete“ }
+      - { en: Haydn’s “Surprise”, tr: Haydn’ın “Sürpriz”i, de: Haydns „Paukenschlag“ }
+    answer: 0
+    fact:
+      en: "The finale opens with a huge C major chord on the full organ, and the restless theme of the first movement returns as a hymn."
+      tr: "Final, tam orgda dev bir Do majör akorla açılıyor; birinci bölümün huzursuz teması bir ilahi olarak geri dönüyor."
+      de: "Das Finale beginnt mit einem gewaltigen C-Dur-Akkord der vollen Orgel, und das unruhige Thema des ersten Satzes kehrt als Hymnus wieder."
+    links: [saint-saens-symphony-3]
+    source: "app: content/en/pieces/saint-saens-symphony-3.md (Threads; IV. Maestoso – Allegro)"

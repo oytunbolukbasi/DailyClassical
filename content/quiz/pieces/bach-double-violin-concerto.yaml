@@ -1,0 +1,101 @@
+piece: bach-double-violin-concerto
+questions:
+  - id: bach-double-violin-concerto-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Bach wrote his Concerto for Two Violins for a Leipzig society of students and professionals. Where did they give their free concerts?"
+      tr: "Bach, İki Keman için Konçerto’yu öğrencilerden ve profesyonellerden oluşan bir Leipzig topluluğu için yazdı. Ücretsiz konserlerini nerede verirlerdi?"
+      de: "Bach schrieb sein Konzert für zwei Violinen für eine Leipziger Vereinigung von Studenten und Berufsmusikern. Wo gaben sie ihre freien Konzerte?"
+    options:
+      - { en: "In a coffee house", tr: "Bir kahvehanede", de: "In einem Kaffeehaus" }
+      - { en: "In St Thomas Church", tr: "Thomaskirche’de", de: "In der Thomaskirche" }
+      - { en: "At the university hall", tr: "Üniversitenin salonunda", de: "In der Aula der Universität" }
+      - { en: "In the town hall", tr: "Belediye binasında", de: "Im Rathaus" }
+    answer: 0
+    fact:
+      en: "At Gottfried Zimmermann’s coffee house the audience paid only for its coffee."
+      tr: "Gottfried Zimmermann’ın kahvehanesinde dinleyiciler yalnızca kahvelerinin parasını öderdi."
+      de: "In Gottfried Zimmermanns Kaffeehaus bezahlte das Publikum nur seinen Kaffee."
+    links: [bach-double-violin-concerto]
+    source: "app: content/en/pieces/bach-double-violin-concerto.md (The big picture)"
+
+  - id: bach-double-violin-concerto-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "How do the two solo violins treat each other in this concerto?"
+      tr: "Bu konçertoda iki solo keman birbirine nasıl davranıyor?"
+      de: "Wie verhalten sich die beiden Soloviolinen in diesem Konzert zueinander?"
+    options:
+      - { en: "As equal partners", tr: "Eşit ortaklar gibi", de: "Als gleichberechtigte Partner" }
+      - { en: "As rivals in a duel", tr: "Düelloda iki rakip gibi", de: "Als Rivalen im Duell" }
+      - { en: "One leads, one accompanies", tr: "Biri önde, öbürü eşlikte", de: "Eine führt, eine begleitet" }
+      - { en: "They never play together", tr: "Hiç birlikte çalmıyorlar", de: "Sie spielen nie zusammen" }
+    answer: 0
+    fact:
+      en: "The finale opens with a close canon: the second violin plays the same tune only one beat behind the first."
+      tr: "Final yakın bir kanonla açılıyor: İkinci keman aynı ezgiyi birinciden yalnızca bir vuruş geride çalıyor."
+      de: "Das Finale beginnt mit einem engen Kanon: Die zweite Violine spielt dieselbe Melodie nur einen Schlag nach der ersten."
+    links: [bach-double-violin-concerto]
+    source: "app: content/en/pieces/bach-double-violin-concerto.md (The big picture; III. Allegro; Threads)"
+
+  - id: bach-double-violin-concerto-q3
+    format: four
+    difficulty: medium
+    prompt:
+      en: "A few years later Bach arranged the whole Concerto for Two Violins for other instruments. Which?"
+      tr: "Bach birkaç yıl sonra İki Keman için Konçerto’nun tamamını başka çalgılar için düzenledi. Hangileri?"
+      de: "Einige Jahre später bearbeitete Bach das ganze Konzert für zwei Violinen für andere Instrumente. Für welche?"
+    options:
+      - { en: "Two harpsichords", tr: "İki klavsen", de: "Zwei Cembali" }
+      - { en: "Two flutes", tr: "İki flüt", de: "Zwei Flöten" }
+      - { en: "Two oboes", tr: "İki obua", de: "Zwei Oboen" }
+      - { en: "Organ alone", tr: "Yalnız org", de: "Orgel allein" }
+    answer: 0
+    fact:
+      en: "The arrangement (BWV 1062) is a tone lower, in C minor; today the violin version is by far the better known."
+      tr: "Düzenleme (BWV 1062) bir ton aşağıda, Do minörde; bugün keman versiyonu çok daha iyi biliniyor."
+      de: "Die Bearbeitung (BWV 1062) steht einen Ganzton tiefer in c-Moll; heute ist die Fassung für Violinen weit bekannter."
+    links: [bach-double-violin-concerto]
+    source: "app: content/en/pieces/bach-double-violin-concerto.md (The big picture)"
+
+  - id: bach-double-violin-concerto-q4
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the 20th century a choreographer made a ballet of this concerto, in which two ballerinas follow the two violins. Who?"
+      tr: "20. yüzyılda bir koreograf bu konçertodan bir bale yaptı; iki balerin iki kemanı izliyor. Kim?"
+      de: "Im 20. Jahrhundert machte ein Choreograf aus diesem Konzert ein Ballett, in dem zwei Ballerinen den beiden Violinen folgen. Wer?"
+    options:
+      - { en: "George Balanchine", tr: "George Balanchine", de: "George Balanchine" }
+      - { en: "Rudolf Nureyev", tr: "Rudolf Nureyev", de: "Rudolf Nurejew" }
+      - { en: "Marius Petipa", tr: "Marius Petipa", de: "Marius Petipa" }
+      - { en: "Vaslav Nijinsky", tr: "Vaslav Nijinski", de: "Vaslav Nijinsky" }
+    answer: 0
+    fact:
+      en: "The ballet is called Concerto Barocco; Bach’s own handwritten parts for the two soloists still survive."
+      tr: "Balenin adı Concerto Barocco; Bach’ın iki solist için kendi eliyle yazdığı partiler de günümüze ulaştı."
+      de: "Das Ballett heißt Concerto Barocco; Bachs eigenhändige Stimmen für die beiden Solisten sind bis heute erhalten."
+    links: [bach-double-violin-concerto]
+    source: "app: content/en/pieces/bach-double-violin-concerto.md (The big picture, Threads)"
+
+  - id: bach-double-violin-concerto-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "The slow movement of the Concerto for Two Violins sways in the lilting rhythm of which dance?"
+      tr: "İki Keman için Konçerto’nun ağır bölümü hangi dansın salınan ritmiyle ilerliyor?"
+      de: "Der langsame Satz des Konzerts für zwei Violinen wiegt sich im Rhythmus welches Tanzes?"
+    options:
+      - { en: "Siciliano", tr: "Sicilyana", de: "Siciliano" }
+      - { en: "Minuet", tr: "Menuet", de: "Menuett" }
+      - { en: "Gavotte", tr: "Gavot", de: "Gavotte" }
+      - { en: "Bourrée", tr: "Burre", de: "Bourrée" }
+    answer: 0
+    fact:
+      en: "It is in F major: one soloist starts a melody, the other enters with the same melody a few bars later, and their lines wind around each other."
+      tr: "Bölüm Fa majörde: Solistlerden biri bir ezgiye başlıyor, öbürü birkaç ölçü sonra aynı ezgiyle giriyor ve çizgileri birbirine sarılıyor."
+      de: "Der Satz steht in F-Dur: Eine Solovioline beginnt eine Melodie, die andere setzt einige Takte später mit derselben ein, und die Linien umranken sich."
+    links: [bach-double-violin-concerto]
+    source: "app: content/en/pieces/bach-double-violin-concerto.md (II. Largo ma non tanto)"

@@ -1,0 +1,136 @@
+# Generated from content/drafts/seruven/faure.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: faure
+moments:
+- id: faure-b
+  letter: B
+  free: false
+  year: 1877
+  title:
+    en: Engaged for four months
+    tr: Dört aylık nişan
+    de: Vier Monate verlobt
+  place:
+    en: Paris · July 1877
+    tr: Paris · Temmuz 1877
+    de: Paris · Juli 1877
+  hook_image: faure-B
+  cards:
+  - kind: hook
+    text:
+      en: After years of courtship, the young organist Gabriel Fauré is engaged to the woman he loves. He is thirty-two.
+      tr: Yıllar süren bir kur döneminin ardından genç orgcu Gabriel Fauré, sevdiği kadınla nişanlanıyor. Otuz iki yaşında.
+      de: Nach Jahren des Werbens verlobt sich der junge Organist Gabriel Fauré mit der Frau, die er liebt. Er ist zweiunddreißig.
+    status: D
+  - kind: text
+    text:
+      en: Through his teacher and friend Camille Saint-Saëns, Fauré had been welcomed into the salon of Pauline Viardot, one of the most celebrated singers of the age. There he fell in love with her daughter Marianne.
+      tr: Hocası ve dostu Camille Saint-Saëns sayesinde Fauré, dönemin en ünlü şarkıcılarından Pauline Viardot’nun salonuna kabul edilmişti. Orada Viardot’nun kızı Marianne’a âşık oldu.
+      de: Durch seinen Lehrer und Freund Camille Saint-Saëns hatte Fauré Zugang zum Salon von Pauline Viardot gefunden, einer der gefeiertsten Sängerinnen ihrer Zeit. Dort verliebte er sich in ihre Tochter Marianne.
+    status: P
+  - kind: text
+    text:
+      en: The year 1877 began well for him. In January his first violin sonata was a great success at the Société nationale, a turning point at thirty-one. In the spring he took over as choirmaster of the Madeleine, one of the grandest churches in Paris.
+      tr: 1877 yılı onun için iyi başladı. Ocakta 1. Keman Sonatı Société nationale’de büyük başarı kazandı; otuz bir yaşında bir dönüm noktasıydı bu. Baharda da Paris’in en görkemli kiliselerinden Madeleine’in koro şefliğini devraldı.
+      de: Das Jahr 1877 begann gut für ihn. Im Januar wurde seine 1. Violinsonate bei der Société nationale ein großer Erfolg, mit einunddreißig ein Wendepunkt. Im Frühjahr übernahm er das Amt des Chorleiters an der Madeleine, einer der prächtigsten Kirchen von Paris.
+    status: P
+  - kind: text
+    text:
+      en: In July, at last, Marianne said yes. Her father, Louis Viardot, announced the marriage in a letter that month. Fauré, deeply in love, had been courting her for four or five years, depending on the account.
+      tr: Temmuzda Marianne sonunda evet dedi. Babası Louis Viardot, evliliği aynı ay bir mektupla duyurdu. Marianne’a derinden âşık olan Fauré, anlatıma göre dört ya da beş yıldır ona kur yapıyordu.
+      de: Im Juli sagte Marianne endlich Ja. Ihr Vater, Louis Viardot, kündigte die Heirat noch im selben Monat in einem Brief an. Fauré, tief verliebt, hatte je nach Darstellung vier oder fünf Jahre um sie geworben.
+    status: P
+  - kind: text
+    text:
+      en: The engagement lasted less than four months. That autumn Marianne broke it off, for reasons that have never been made clear. Sources disagree even on the month, October or November. Fauré was left in great distress.
+      tr: 'Nişan dört aydan kısa sürdü. O sonbahar Marianne nişanı bozdu; nedeni hiçbir zaman tam olarak anlaşılmadı. Kaynaklar ay konusunda bile ayrılıyor: Ekim mi, kasım mı? Fauré derin bir acı içinde kaldı.'
+      de: Die Verlobung hielt keine vier Monate. In jenem Herbst löste Marianne sie, aus Gründen, die nie ganz geklärt wurden. Selbst beim Monat sind sich die Quellen uneins, Oktober oder November. Fauré blieb tief getroffen zurück.
+    status: D
+  - kind: text
+    text:
+      en: Saint-Saëns tried to take his mind off it. He took Fauré to Weimar and introduced him to Franz Liszt. The journey gave Fauré a taste for travel abroad, which he kept for the rest of his life.
+      tr: 'Saint-Saëns onun aklını dağıtmaya çalıştı: Fauré’yi Weimar’a götürüp Franz Liszt’le tanıştırdı. Bu yolculuk Fauré’de ömür boyu sürecek bir yurt dışı gezisi merakı uyandırdı.'
+      de: Saint-Saëns versuchte, ihn abzulenken. Er nahm Fauré mit nach Weimar und stellte ihn Franz Liszt vor. Die Reise weckte in Fauré eine Lust am Reisen, die ihn sein Leben lang nicht mehr verließ.
+    status: D
+  - kind: text
+    text:
+      en: He had begun his first piano quartet the summer before, while still courting Marianne. Some writers hear the sadness of 1877 in its slow movement. In 1883 he married Marie Fremiet, daughter of the sculptor Emmanuel Fremiet.
+      tr: İlk piyanolu dörtlüsüne bir önceki yaz, Marianne’a hâlâ kur yaparken başlamıştı. Bazı yazarlar eserin yavaş bölümünde 1877’nin hüznünü duyar. Fauré 1883’te heykeltıraş Emmanuel Fremiet’nin kızı Marie Fremiet’yle evlendi.
+      de: Sein erstes Klavierquartett hatte er im Sommer zuvor begonnen, als er noch um Marianne warb. Manche Fachleute hören im langsamen Satz die Traurigkeit des Jahres 1877. 1883 heiratete er Marie Fremiet, die Tochter des Bildhauers Emmanuel Fremiet.
+    status: P
+  - kind: listen
+    piece: faure-requiem
+    text:
+      en: In that same year, 1877, Fauré wrote a Libera me. Years later it found its place in his Requiem.
+      tr: Fauré aynı yıl, 1877’de, bir Libera me yazdı. Yıllar sonra bu parça Requiem’inde yerini buldu.
+      de: Im selben Jahr 1877 schrieb Fauré ein Libera me. Jahre später fand es seinen Platz in seinem Requiem.
+    status: D
+  - kind: sources
+    items:
+    - 'Jean-Michel Nectoux, *Gabriel Fauré: A Musical Life* (1991)'
+- id: faure-a
+  letter: A
+  free: true
+  year: 1922
+  title:
+    en: The composer who could not hear his own concert
+    tr: Kendi konserini duyamayan besteci
+    de: Der Komponist, der sein eigenes Konzert nicht hören konnte
+  place:
+    en: Paris, the Sorbonne · 20 June 1922
+    tr: Paris, Sorbonne · 20 Haziran 1922
+    de: Paris, Sorbonne · 20. Juni 1922
+  hook_image: faure-A
+  cards:
+  - kind: hook
+    text:
+      en: The President of France leads a national tribute to a composer of seventy-seven. The hall is full of his music. He cannot hear a note of it.
+      tr: Fransa Cumhurbaşkanı, yetmiş yedi yaşındaki bir besteci için düzenlenen ulusal bir anma törenine başkanlık ediyor. Salon onun müziğiyle dolu. Kendisi tek bir notasını bile duyamıyor.
+      de: Der Präsident Frankreichs leitet eine nationale Ehrung für einen siebenundsiebzigjährigen Komponisten. Der Saal ist voll von seiner Musik. Er selbst hört keinen Ton davon.
+    status: D
+  - kind: text
+    text:
+      en: 'Gabriel Fauré’s hearing had begun to fail some twenty years earlier. Worse than the loss was the distortion: what he still heard came out wrong, with high and low notes sounding painfully out of tune.'
+      tr: 'Gabriel Fauré’nin işitmesi yaklaşık yirmi yıl önce zayıflamaya başlamıştı. Kayıptan da kötüsü bozulmaydı: Hâlâ duyabildiği sesler yanlış geliyordu; tiz ve pes notalar acı verecek kadar akortsuz çınlıyordu.'
+      de: 'Gabriel Faurés Gehör hatte schon rund zwanzig Jahre zuvor nachzulassen begonnen. Schlimmer als der Verlust war die Verzerrung: Was er noch hörte, kam falsch an, hohe und tiefe Töne klangen quälend verstimmt.'
+    status: P
+  - kind: text
+    text:
+      en: In 1905 he became director of the Paris Conservatoire. He modernised it so firmly that the old guard called him “Robespierre”. He told few people about his ears; most colleagues did not know until he had to retire.
+      tr: 1905’te Paris Konservatuvarı’nın müdürü oldu. Okulu öyle kararlılıkla yeniledi ki eski kuşak ona “Robespierre” adını taktı. Kulaklarındaki sorunu pek az kişiye anlattı; meslektaşlarının çoğu, emekli olmak zorunda kalana kadar bundan habersizdi.
+      de: 1905 wurde er Direktor des Pariser Conservatoire. Er modernisierte es so entschlossen, dass die alte Garde ihn „Robespierre“ nannte. Von seinen Ohren erzählte er kaum jemandem; die meisten Kollegen erfuhren es erst, als er in den Ruhestand gehen musste.
+    status: P
+  - kind: text
+    text:
+      en: The singer Claire Croiza called him “a living metronome”. When he could no longer hear, she said, he simply went his own way at the piano, even when the singer beside him slowed down.
+      tr: Şarkıcı Claire Croiza ona “yaşayan bir metronom” diyordu. Croiza’ya göre artık duyamaz olduğunda piyanoda kendi yolundan gidiyor, yanındaki şarkıcı yavaşlasa bile temposunu bozmuyordu.
+      de: Die Sängerin Claire Croiza nannte ihn „ein lebendes Metronom“. Als er nicht mehr hörte, erzählte sie, ging er am Klavier einfach seinen Weg weiter, auch wenn die Stimme neben ihm langsamer wurde.
+    status: P
+  - kind: text
+    text:
+      en: 'In 1920, at seventy-five, deafness and frailty forced him to retire. Yet these years brought some of his finest chamber music: a second Piano Quintet, a Piano Trio and, at last, a String Quartet, finished in September 1924.'
+      tr: '1920’de, yetmiş beş yaşında, sağırlık ve zayıf düşen sağlığı onu emekliye ayrılmaya zorladı. Yine de en güzel oda müziği eserlerinden bazıları bu yıllarda doğdu: İkinci bir piyanolu beşli, bir piyano üçlüsü ve sonunda, Eylül 1924’te bitirdiği bir yaylı çalgılar dörtlüsü.'
+      de: '1920 zwangen ihn Taubheit und Gebrechlichkeit, mit fünfundsiebzig in den Ruhestand zu gehen. Und doch entstanden in diesen Jahren einige seiner schönsten Kammermusikwerke: ein zweites Klavierquintett, ein Klaviertrio und schließlich ein Streichquartett, im September 1924 vollendet.'
+    status: D
+  - kind: text
+    text:
+      en: 'Friends offered to play the quartet for him in private. He declined: by then musical sounds reached him horribly distorted. Less than two months later, on 4 November 1924, he died of pneumonia in Paris.'
+      tr: 'Dostları dörtlüyü ona özel olarak çalmayı önerdi. Kabul etmedi: Müzik sesleri artık kulağına korkunç biçimde bozulmuş olarak ulaşıyordu. İki aydan kısa bir süre sonra, 4 Kasım 1924’te Paris’te zatürreden öldü.'
+      de: 'Freunde boten an, ihm das Quartett im kleinen Kreis vorzuspielen. Er lehnte ab: Musik kam inzwischen nur noch grässlich verzerrt bei ihm an. Keine zwei Monate später, am 4. November 1924, starb er in Paris an einer Lungenentzündung.'
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:8-11-24,_obs%C3%A8ques_de_Gabriel_Faur%C3%A9_(%C3%A0_l%27%C3%A9glise_de_la_Madeleine)_-_btv1b531396714.jpg
+      credit: Agence Rol, Fauré’s state funeral at the Madeleine, 8 November 1924 (BnF)
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: listen
+    piece: faure-requiem
+    text:
+      en: At his state funeral in the Madeleine, where he had once been choirmaster, his own Requiem was sung.
+      tr: Bir zamanlar koro şefliği yaptığı Madeleine Kilisesi’ndeki devlet cenaze töreninde kendi Requiem’i söylendi.
+      de: Bei seinem Staatsbegräbnis in der Madeleine, wo er einst Chorleiter gewesen war, erklang sein eigenes Requiem.
+    status: D
+  - kind: sources
+    items:
+    - 'Jean-Michel Nectoux, *Gabriel Fauré: A Musical Life* (1991)'
+    - Paul Landormy, “Gabriel Fauré”, *The Musical Quarterly* (1931)
+    - Jessica Duchen, *Gabriel Fauré* (2000)

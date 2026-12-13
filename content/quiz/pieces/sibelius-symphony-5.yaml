@@ -1,0 +1,96 @@
+piece: sibelius-symphony-5
+questions:
+  - id: sibelius-symphony-5-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In April 1915 Sibelius saw something that inspired the finale of his Fifth Symphony. What?"
+      tr: "Sibelius Nisan 1915’te 5. Senfonisi’nin finaline ilham veren bir şey gördü. Neydi?"
+      de: "Im April 1915 sah Sibelius etwas, das das Finale seiner Fünften anregte. Was?"
+    options:
+      - { en: "Sixteen swans in flight", tr: "Uçan on altı kuğu", de: "Sechzehn fliegende Schwäne" }
+      - { en: "The northern lights", tr: "Kuzey ışıkları", de: "Das Nordlicht" }
+      - { en: "A storm over a lake", tr: "Bir göl üstünde fırtına", de: "Ein Gewitter über einem See" }
+      - { en: "Ice breaking up in spring", tr: "Baharda çözülen buzlar", de: "Eisgang im Frühling" }
+    answer: 0
+    fact:
+      en: "He called it one of the great experiences of his life; the finale’s swinging horn theme grew from that moment."
+      tr: "Bunu hayatının en büyük deneyimlerinden biri olarak andı; finalin salınan korno teması o andan doğdu."
+      de: "Er nannte es eines der großen Erlebnisse seines Lebens; das schwingende Hornthema des Finales wuchs aus diesem Moment."
+    links: [sibelius-symphony-5]
+    source: "app: content/en/pieces/sibelius-symphony-5.md (The big picture, Threads); content/research/sibelius-symphony-5.md"
+  - id: sibelius-symphony-5-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Sibelius’s Fifth Symphony was first performed on 8 December 1915, a day Finland marked as a national holiday. Why?"
+      tr: "Sibelius’un 5. Senfonisi ilk kez 8 Aralık 1915’te, Finlandiya’nın ulusal bayram ilan ettiği bir günde çalındı. Neden?"
+      de: "Sibelius’ Fünfte wurde am 8. Dezember 1915 uraufgeführt, einem Tag, den Finnland zum Nationalfeiertag machte. Warum?"
+    options:
+      - { en: "It was Sibelius’s 50th birthday", tr: "Sibelius’un 50. doğum günüydü", de: "Es war Sibelius’ 50. Geburtstag" }
+      - { en: "Finland declared independence", tr: "Finlandiya bağımsızlığını ilan etti", de: "Finnland erklärte die Unabhängigkeit" }
+      - { en: "The Kalevala turned 100", tr: "Kalevala’nın 100. yılıydı", de: "Das Kalevala wurde 100 Jahre alt" }
+      - { en: "A new concert hall opened", tr: "Yeni bir konser salonu açıldı", de: "Ein neuer Konzertsaal wurde eröffnet" }
+    answer: 0
+    fact:
+      en: "Sibelius conducted the first performance himself that evening in Helsinki."
+      tr: "İlk seslendirmeyi o akşam Helsinki’de Sibelius kendisi yönetti."
+      de: "Sibelius dirigierte die Uraufführung an jenem Abend in Helsinki selbst."
+    links: [sibelius-symphony-5]
+    source: "app: content/en/pieces/sibelius-symphony-5.md (The big picture); content/research/sibelius-symphony-5.md"
+  - id: sibelius-symphony-5-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? The version of Sibelius’s Fifth played today is the one heard at its 1915 premiere."
+      tr: "Efsane mi, gerçek mi? Sibelius’un 5. Senfonisi’nin bugün çalınan versiyonu, 1915’teki ilk seslendirmede duyulanla aynı."
+      de: "Mythos oder Wahrheit? Die heute gespielte Fassung von Sibelius’ Fünfter ist die der Uraufführung von 1915."
+    answer: myth
+    verdict:
+      en: "Myth. He revised it twice; the final version was first played on 24 November 1919."
+      tr: "Efsane. Eseri iki kez gözden geçirdi; son versiyon ilk kez 24 Kasım 1919’da çalındı."
+      de: "Mythos. Er überarbeitete sie zweimal; die endgültige Fassung erklang erstmals am 24. November 1919."
+    fact:
+      en: "In revising it, Sibelius joined the first two of its four movements into one."
+      tr: "Sibelius gözden geçirirken eserin dört bölümünden ilk ikisini tek bölümde birleştirdi."
+      de: "Bei der Überarbeitung fasste Sibelius die ersten beiden der vier Sätze zu einem zusammen."
+    links: [sibelius-symphony-5]
+    source: "app: content/en/pieces/sibelius-symphony-5.md (The big picture); content/research/sibelius-symphony-5.md"
+  - id: sibelius-symphony-5-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "How does Sibelius’s Fifth Symphony end?"
+      tr: "Sibelius’un 5. Senfonisi nasıl bitiyor?"
+      de: "Wie endet Sibelius’ Fünfte?"
+    options:
+      - { en: "With a long, quiet fade", tr: "Uzun, sessiz bir sönüşle", de: "Mit langem, leisem Verklingen" }
+      - { en: "With six chords separated by silence", tr: "Sessizlikle ayrılmış altı akorla", de: "Mit sechs Akkorden und Pausen dazwischen" }
+      - { en: "With a solo horn call", tr: "Solo bir korno çağrısıyla", de: "Mit einem Solo-Hornruf" }
+      - { en: "With a timpani roll", tr: "Bir timpani gürlemesiyle", de: "Mit einem Paukenwirbel" }
+    answer: 1
+    fact:
+      en: "Those six chords were not in the original version; they came with the revision."
+      tr: "Bu altı akor ilk versiyonda yoktu; gözden geçirilmiş hâlle geldi."
+      de: "Diese sechs Akkorde gab es in der ersten Fassung noch nicht; sie kamen mit der Überarbeitung."
+    links: [sibelius-symphony-5]
+    source: "app: content/en/pieces/sibelius-symphony-5.md (III. Summary); content/research/sibelius-symphony-5.md (not in the original version)"
+  - id: sibelius-symphony-5-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Of Sibelius’s symphonies in several movements, what is unique about the Fifth?"
+      tr: "Sibelius’un birden çok bölümlü senfonileri arasında 5. Senfoni’yi benzersiz kılan ne?"
+      de: "Was ist an der Fünften unter Sibelius’ mehrsätzigen Sinfonien einzigartig?"
+    options:
+      - { en: "Every movement is in a major key", tr: "Bütün bölümleri majör tonda", de: "Alle Sätze stehen in Dur" }
+      - { en: "It includes a choir", tr: "Bir koro içeriyor", de: "Sie hat einen Chor" }
+      - { en: "It has six movements", tr: "Altı bölümü var", de: "Sie hat sechs Sätze" }
+      - { en: "It has a part for organ", tr: "Org için bir partisi var", de: "Sie hat eine Orgelstimme" }
+    answer: 0
+    fact:
+      en: "Sibelius wrote in his diary that working on it felt like God throwing down pieces of a mosaic for him to fit together."
+      tr: "Sibelius günlüğüne, bu senfoni üzerinde çalışmanın, Tanrı’nın ona yerleştirmesi için mozaik parçaları atması gibi olduğunu yazdı."
+      de: "Sibelius notierte im Tagebuch, die Arbeit daran fühle sich an, als werfe Gott ihm Mosaiksteine hin, die er zusammenfügen müsse."
+    links: [sibelius-symphony-5]
+    source: "app: content/en/pieces/sibelius-symphony-5.md (The big picture, Threads); content/research/sibelius-symphony-5.md"

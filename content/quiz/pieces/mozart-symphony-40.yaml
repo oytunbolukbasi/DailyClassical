@@ -1,0 +1,101 @@
+piece: mozart-symphony-40
+questions:
+  - id: mozart-symphony-40-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Mozart wrote only two symphonies in a minor key. No. 40 is one of them. Which key are both in?"
+      tr: "Mozart minör tonda yalnızca iki senfoni yazdı; 40. Senfoni bunlardan biri. İkisi de hangi tonda?"
+      de: "Mozart schrieb nur zwei Sinfonien in Moll, eine davon ist Nr. 40. In welcher Tonart stehen beide?"
+    options:
+      - { en: G minor, tr: Sol minör, de: g-Moll }
+      - { en: D minor, tr: Re minör, de: d-Moll }
+      - { en: C minor, tr: Do minör, de: c-Moll }
+      - { en: A minor, tr: La minör, de: a-Moll }
+    answer: 0
+    fact:
+      en: "Three of its four movements are in G minor, and the finale stays in the minor to the last bar."
+      tr: "Dört bölümünden üçü Sol minörde; final de son ölçüye kadar minörde kalır."
+      de: "Drei der vier Sätze stehen in g-Moll, und das Finale bleibt bis zum letzten Takt in Moll."
+    links: [mozart-symphony-40]
+    source: "app: content/en/pieces/mozart-symphony-40.md (The big picture; Threads)"
+
+  - id: mozart-symphony-40-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Mozart wrote No. 40 in the summer of 1788, within about six weeks, alongside two other symphonies. Which?"
+      tr: "Mozart 40. Senfoni’yi 1788 yazında, yaklaşık altı hafta içinde, iki başka senfoniyle birlikte yazdı. Hangileri?"
+      de: "Mozart schrieb Nr. 40 im Sommer 1788 innerhalb von etwa sechs Wochen, zusammen mit zwei anderen Sinfonien. Mit welchen?"
+    options:
+      - { en: Nos. 39 and 41, tr: 39 ve 41, de: Nr. 39 und Nr. 41 }
+      - { en: Nos. 35 and 36, tr: 35 ve 36, de: Nr. 35 und Nr. 36 }
+      - { en: Nos. 38 and 39, tr: 38 ve 39, de: Nr. 38 und Nr. 39 }
+      - { en: Nos. 25 and 29, tr: 25 ve 29, de: Nr. 25 und Nr. 29 }
+    answer: 0
+    fact:
+      en: "They turned out to be his last three symphonies."
+      tr: "Bunlar Mozart’ın son üç senfonisi oldu."
+      de: "Es wurden seine letzten drei Sinfonien."
+    links: [mozart-symphony-40, mozart-symphony-41]
+    source: "app: content/en/pieces/mozart-symphony-40.md (The big picture)"
+
+  - id: mozart-symphony-40-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Mozart’s Symphony No. 40 has no trumpets and no drums."
+      tr: "Efsane mi, gerçek mi? Mozart’ın 40. Senfonisi’nde trompet de davul da yok."
+      de: "Mythos oder Wahrheit? Mozarts Sinfonie Nr. 40 hat weder Trompeten noch Pauken."
+    answer: fact
+    verdict:
+      en: "Fact. All the drama comes from strings and woodwinds."
+      tr: "Gerçek. Bütün dram yaylılardan ve tahta üflemelilerden gelir."
+      de: "Wahrheit. Die ganze Dramatik kommt aus den Streichern und Holzbläsern."
+    fact:
+      en: "The famous opening tune grows from a sighing three-note figure, short-short-long, over restless violas."
+      tr: "Ünlü açılış ezgisi, huzursuz viyolaların üzerinde iç çeken üç notalık bir figürden doğar: kısa, kısa, uzun."
+      de: "Die berühmte Anfangsmelodie wächst aus einer seufzenden Drei-Ton-Figur, kurz-kurz-lang, über unruhigen Bratschen."
+    links: [mozart-symphony-40]
+    source: "app: content/en/pieces/mozart-symphony-40.md (The big picture; I. Molto allegro)"
+
+  - id: mozart-symphony-40-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Mozart later added one instrument to the score of No. 40, a sign it was performed in his lifetime. Which?"
+      tr: "Mozart sonradan 40. Senfoni’nin partisyonuna bir çalgı ekledi; eserin onun sağlığında çalındığının bir işareti. Hangisi?"
+      de: "Mozart fügte der Partitur von Nr. 40 später ein Instrument hinzu, ein Zeichen, dass sie zu seinen Lebzeiten erklang. Welches?"
+    options:
+      - { en: Clarinets, tr: Klarnet, de: Klarinetten }
+      - { en: Trumpets, tr: Trompet, de: Trompeten }
+      - { en: Timpani, tr: Timpani, de: Pauken }
+      - { en: Trombones, tr: Trombon, de: Posaunen }
+    answer: 0
+    fact:
+      en: "The minuet is a minuet in name only: stern, angular and full of clashing lines, nobody could dance to it."
+      tr: "Menuet yalnızca adıyla menuet: sert, köşeli ve çatışan çizgilerle dolu; kimse onunla dans edemez."
+      de: "Das Menuett ist nur dem Namen nach eines: streng, kantig und voller sich reibender Linien, tanzen kann dazu niemand."
+    links: [mozart-symphony-40]
+    source: "app: content/en/pieces/mozart-symphony-40.md (The big picture; III. Menuetto)"
+
+  - id: mozart-symphony-40-q5
+    format: painting
+    difficulty: medium
+    image: mozart-symphony-40
+    prompt:
+      en: "Vernet’s “A Shipwreck in Stormy Seas” (1773) holds storm inside a perfectly balanced frame. Which Mozart work does it go with in DailyClassical?"
+      tr: "Vernet’nin “Fırtınalı Denizde Bir Gemi Kazası” (1773) fırtınayı kusursuz dengeli bir çerçeve içinde tutar. DailyClassical’da hangi Mozart eserine eşlik ediyor?"
+      de: "Vernets „Schiffbruch auf stürmischer See“ (1773) fasst den Sturm in einen vollkommen ausgewogenen Rahmen. Zu welchem Mozart-Werk gehört es in DailyClassical?"
+    options:
+      - { piece: mozart-symphony-40, en: Symphony No. 40, tr: 40. Senfoni, de: Sinfonie Nr. 40 }
+      - { piece: mozart-symphony-41, en: Symphony No. 41 “Jupiter”, tr: 41. Senfoni “Jüpiter”, de: Sinfonie Nr. 41 „Jupiter“ }
+      - { piece: mozart-symphony-38, en: Symphony No. 38 “Prague”, tr: 38. Senfoni “Prag”, de: Sinfonie Nr. 38 „Prager“ }
+      - { piece: mozart-eine-kleine-nachtmusik, en: Eine kleine Nachtmusik, tr: Eine kleine Nachtmusik, de: Eine kleine Nachtmusik }
+    answer: 0
+    fact:
+      en: "Its hook in DailyClassical: Classical elegance with a racing pulse underneath."
+      tr: "DailyClassical’daki tanıtım cümlesi: altında hızla atan bir nabız olan Klasik zarafet."
+      de: "DailyClassical fasst sie so: klassische Eleganz mit rasendem Puls darunter."
+    links: [mozart-symphony-40]
+    source: "app: content/en/pieces/mozart-symphony-40.md (painting, pairing_note; hook)"

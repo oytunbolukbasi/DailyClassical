@@ -1,0 +1,101 @@
+piece: mozart-ave-verum-corpus
+questions:
+  - id: mozart-ave-verum-corpus-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Mozart’s Ave verum corpus is famously short. How many bars long is it?"
+      tr: "Mozart’ın Ave verum corpus’u kısalığıyla ünlüdür. Kaç ölçüdür?"
+      de: "Mozarts Ave verum corpus ist berühmt für seine Kürze. Wie viele Takte hat es?"
+    options:
+      - { en: "16", tr: "16", de: "16" }
+      - { en: "46", tr: "46", de: "46" }
+      - { en: "146", tr: "146", de: "146" }
+      - { en: "460", tr: "460", de: "460" }
+    answer: 1
+    fact:
+      en: "It is written for four-part choir, strings and organ, simple enough for a small-town church choir."
+      tr: "Dört sesli koro, yaylılar ve org için yazılmıştır; küçük bir kasaba kilisesi korosunun söyleyebileceği kadar sadedir."
+      de: "Geschrieben ist es für vierstimmigen Chor, Streicher und Orgel, so schlicht, dass ein Kleinstadtchor es singen konnte."
+    links: [mozart-ave-verum-corpus]
+    source: "app: content/en/pieces/mozart-ave-verum-corpus.md (The big picture)"
+
+  - id: mozart-ave-verum-corpus-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Mozart wrote Ave verum corpus in June 1791, in the middle of work on which opera?"
+      tr: "Mozart Ave verum corpus’u Haziran 1791’de, hangi opera üzerinde çalışırken yazdı?"
+      de: "Mozart schrieb das Ave verum corpus im Juni 1791, mitten in der Arbeit an welcher Oper?"
+    options:
+      - { en: The Magic Flute, tr: Sihirli Flüt, de: Die Zauberflöte }
+      - { en: Don Giovanni, tr: Don Giovanni, de: Don Giovanni }
+      - { en: The Marriage of Figaro, tr: Figaro’nun Düğünü, de: Die Hochzeit des Figaro }
+      - { en: The Abduction from the Seraglio, tr: Saraydan Kız Kaçırma, de: Die Entführung aus dem Serail }
+    answer: 0
+    fact:
+      en: "He died less than six months later, leaving his Requiem unfinished."
+      tr: "Altı ay bile geçmeden öldü ve Requiem’ini yarım bıraktı."
+      de: "Keine sechs Monate später starb er; sein Requiem blieb unvollendet."
+    links: [mozart-ave-verum-corpus, mozart-requiem]
+    source: "app: content/en/pieces/mozart-ave-verum-corpus.md (The big picture; Threads)"
+
+  - id: mozart-ave-verum-corpus-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Mozart wrote the motet for a friend, the choirmaster of the parish church in Baden, a spa town near Vienna. Who was he?"
+      tr: "Mozart moteti bir dostu için yazdı: Viyana yakınlarındaki kaplıca kasabası Baden’in kilise koro şefi. Kimdi?"
+      de: "Mozart schrieb die Motette für einen Freund, den Chorleiter der Pfarrkirche in Baden, einem Kurort bei Wien. Wer war es?"
+    options:
+      - { en: Anton Stoll, tr: Anton Stoll, de: Anton Stoll }
+      - { en: Antonio Salieri, tr: Antonio Salieri, de: Antonio Salieri }
+      - { en: Joseph Haydn, tr: Joseph Haydn, de: Joseph Haydn }
+      - { en: Lorenzo Da Ponte, tr: Lorenzo Da Ponte, de: Lorenzo Da Ponte }
+    answer: 0
+    fact:
+      en: "Mozart’s wife Constanze was staying in Baden at the time, expecting their sixth child."
+      tr: "Mozart’ın eşi Constanze o sırada altıncı çocuklarına hamile olarak Baden’de kalıyordu."
+      de: "Mozarts Frau Constanze hielt sich damals in Baden auf und erwartete ihr sechstes Kind."
+    links: [mozart-ave-verum-corpus]
+    source: "app: content/en/pieces/mozart-ave-verum-corpus.md (The big picture)"
+
+  - id: mozart-ave-verum-corpus-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Ave verum corpus was meant for a church feast that celebrates the Eucharist. Which one?"
+      tr: "Ave verum corpus, Efkaristiya’yı kutlayan bir kilise bayramı için yazıldı. Hangisi?"
+      de: "Das Ave verum corpus war für ein Kirchenfest bestimmt, das die Eucharistie feiert. Für welches?"
+    options:
+      - { en: Corpus Christi, tr: Corpus Christi, de: Fronleichnam }
+      - { en: Christmas, tr: Noel, de: Weihnachten }
+      - { en: Easter, tr: Paskalya, de: Ostern }
+      - { en: All Saints’ Day, tr: Azizler Günü, de: Allerheiligen }
+    answer: 0
+    fact:
+      en: "The text is a medieval Latin hymn greeting the “true body” of Christ; Mozart set four couplets and left out the last lines."
+      tr: "Metin, İsa’nın “gerçek bedeni”ni selamlayan Orta Çağ’dan kalma Latince bir ilahidir; Mozart dört beyti besteledi, son dizeleri dışarıda bıraktı."
+      de: "Der Text ist ein mittelalterlicher lateinischer Hymnus auf den „wahren Leib“ Christi; Mozart vertonte vier Verspaare und ließ die letzten Zeilen weg."
+    links: [mozart-ave-verum-corpus]
+    source: "app: content/en/pieces/mozart-ave-verum-corpus.md (The big picture)"
+
+  - id: mozart-ave-verum-corpus-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "At the start of the score Mozart wrote “sotto voce”. What does it ask the singers for?"
+      tr: "Mozart partisyonun başına “sotto voce” yazdı. Şarkıcılardan ne istiyor?"
+      de: "Über den Anfang schrieb Mozart „sotto voce“. Was verlangt er damit von den Singenden?"
+    options:
+      - { en: A hushed voice, tr: "Alçak, kısık bir ses", de: Gedämpfte Stimme }
+      - { en: Full voice, tr: Gür bir ses, de: Volle Stimme }
+      - { en: Solo voices only, tr: Yalnızca solistler, de: Nur Solostimmen }
+      - { en: Humming without words, tr: Sözsüz mırıldanma, de: Summen ohne Worte }
+    answer: 0
+    fact:
+      en: "The only real shadow comes in the third couplet, “whose side was pierced”, where the harmony slips away from the home key."
+      tr: "Tek gerçek gölge, üçüncü beyitte, “yanı delinmiş” sözlerinde gelir: armoni ana tondan kayıp gider."
+      de: "Der einzige echte Schatten fällt im dritten Verspaar, „dessen Seite durchbohrt wurde“: Dort entgleitet die Harmonie der Grundtonart."
+    links: [mozart-ave-verum-corpus]
+    source: "app: content/en/pieces/mozart-ave-verum-corpus.md (The big picture; Main ideas; Things to notice)"

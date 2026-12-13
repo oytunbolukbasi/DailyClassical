@@ -1,0 +1,100 @@
+piece: dvorak-piano-quintet-2
+questions:
+  - id: dvorak-piano-quintet-2-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "A month after the premiere, a famous visitor heard the quintet at a soirée in Prague and wrote in his diary that he “very much liked” it. Who?"
+      tr: "İlk seslendirmeden bir ay sonra ünlü bir konuk beşliyi Prag’da bir akşam toplantısında dinledi ve günlüğüne onu “çok beğendiğini” yazdı. Kimdi?"
+      de: "Einen Monat nach der Uraufführung hörte ein berühmter Gast das Quintett bei einer Soirée in Prag und notierte im Tagebuch, es habe ihm „sehr gefallen“. Wer war es?"
+    options:
+      - { en: "Nikolai Rimsky-Korsakov", tr: "Nikolay Rimski-Korsakov", de: "Nikolai Rimski-Korsakow" }
+      - { en: "Alexander Borodin", tr: "Aleksandr Borodin", de: "Alexander Borodin" }
+      - { en: "Pyotr Ilyich Tchaikovsky", tr: "Pyotr İlyiç Çaykovski", de: "Pjotr Iljitsch Tschaikowsky" }
+      - { en: "Mily Balakirev", tr: "Mili Balakirev", de: "Mili Balakirew" }
+    answer: 2
+    fact:
+      en: "The quintet had been first played in Prague on 6 January 1888, at the Rudolfinum; the soirée was held in Tchaikovsky’s honour."
+      tr: "Beşli ilk kez 6 Ocak 1888’de Prag’da, Rudolfinum’da çalınmıştı; o akşam toplantısı Çaykovski’nin onuruna verilmişti."
+      de: "Uraufgeführt worden war das Quintett am 6. Januar 1888 im Prager Rudolfinum; die Soirée fand zu Tschaikowskys Ehren statt."
+    links: [dvorak-piano-quintet-2]
+    source: "app: content/en/pieces/dvorak-piano-quintet-2.md (The big picture); content/research/dvorak-piano-quintet-2.md §4"
+
+  - id: dvorak-piano-quintet-2-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Which instrument sings the long, warm melody that opens the quintet, over a softly rippling piano?"
+      tr: "Beşliyi açan uzun, sıcak melodiyi, yumuşakça dalgalanan piyanonun üzerinde hangi çalgı söyler?"
+      de: "Welches Instrument singt die lange, warme Melodie, mit der das Quintett über sanft perlendem Klavier beginnt?"
+    options:
+      - { en: "Cello", tr: "Çello", de: "Violoncello" }
+      - { en: "Viola", tr: "Viyola", de: "Bratsche" }
+      - { en: "First violin", tr: "Birinci keman", de: "Erste Violine" }
+      - { en: "Second violin", tr: "İkinci keman", de: "Zweite Violine" }
+    answer: 0
+    fact:
+      en: "The piano is no star here: the viola brings the second theme and the second violin starts the fugue in the finale."
+      tr: "Burada piyano yıldız değil: ikinci temayı viyola getirir, finaldeki fügü de ikinci keman başlatır."
+      de: "Das Klavier ist hier kein Star: Die Bratsche bringt das zweite Thema, und die zweite Violine beginnt im Finale die Fuge."
+    links: [dvorak-piano-quintet-2]
+    source: "app: content/en/pieces/dvorak-piano-quintet-2.md (The big picture; I; IV; Threads); content/research/dvorak-piano-quintet-2.md §4"
+
+  - id: dvorak-piano-quintet-2-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? The quintet’s dumka and furiant are built on real Czech folk songs that Dvořák collected."
+      tr: "Efsane mi, gerçek mi? Beşlideki dumka ve furiant, Dvořák’ın derlediği gerçek Çek halk şarkıları üzerine kurulu."
+      de: "Mythos oder Wahrheit? Dumka und Furiant des Quintetts beruhen auf echten tschechischen Volksliedern, die Dvořák gesammelt hatte."
+    answer: myth
+    verdict:
+      en: "Myth. The forms are Slavic, but every tune is Dvořák’s own, written in folk style."
+      tr: "Efsane. Biçimler Slav, ama her ezgi Dvořák’ın kendisine ait; halk üslubunda yazılmış."
+      de: "Mythos. Die Formen sind slawisch, doch jede Melodie stammt von Dvořák selbst, im Volkston erfunden."
+    fact:
+      en: "His furiant even skips the dance’s trademark stumble between two and three beats; it keeps a steady, driving three."
+      tr: "Furiant’ı, bu dansın simgesi olan iki ile üç vuruş arasındaki tökezlemeyi bile kullanmaz; dengeli, itici bir üçlüde kalır."
+      de: "Sein Furiant verzichtet sogar auf das typische Stolpern zwischen zwei und drei Schlägen; er bleibt in einem gleichmäßigen, treibenden Dreier."
+    links: [dvorak-piano-quintet-2]
+    source: "app: content/en/pieces/dvorak-piano-quintet-2.md (The big picture; III. Things to notice; Threads); content/research/dvorak-piano-quintet-2.md §4"
+
+  - id: dvorak-piano-quintet-2-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The second movement is a dumka. What is a dumka?"
+      tr: "İkinci bölüm bir dumka. Dumka nedir?"
+      de: "Der zweite Satz ist eine Dumka. Was ist eine Dumka?"
+    options:
+      - { en: "A fiery Czech dance", tr: "Ateşli bir Çek dansı", de: "Ein feuriger tschechischer Tanz" }
+      - { en: "A Russian wedding song", tr: "Bir Rus düğün şarkısı", de: "Ein russisches Hochzeitslied" }
+      - { en: "A slow Bohemian hymn", tr: "Ağır bir Bohemya ilahisi", de: "Ein langsamer böhmischer Choral" }
+      - { en: "A lament with bursts of joy", tr: "Neşeyle bölünen bir ağıt", de: "Eine Klage mit Freudenausbrüchen" }
+    answer: 3
+    fact:
+      en: "Dvořák’s dumka is a kind of rondo, A–B–A–C–A–B–A, and its fast middle episode is the lament itself turned into a whirling dance."
+      tr: "Dvořák’ın dumkası bir tür rondo, A–B–A–C–A–B–A; ortadaki hızlı kısım da ağıtın kendisinin dönen bir dansa dönüşmüş hâli."
+      de: "Dvořáks Dumka ist eine Art Rondo, A–B–A–C–A–B–A, und ihre schnelle Mittelepisode ist die Klage selbst, verwandelt in einen wirbelnden Tanz."
+    links: [dvorak-piano-quintet-2]
+    source: "app: content/en/pieces/dvorak-piano-quintet-2.md (The big picture; II. Dumka); content/research/dvorak-piano-quintet-2.md §4"
+
+  - id: dvorak-piano-quintet-2-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Just before writing this quintet, Dvořák had been revising an earlier work in the same key, written fifteen years before. Which?"
+      tr: "Dvořák bu beşliyi yazmadan hemen önce, on beş yıl önce aynı tonda yazdığı eski bir eserini elden geçiriyordu. Hangisini?"
+      de: "Kurz bevor er dieses Quintett schrieb, hatte Dvořák ein fünfzehn Jahre älteres Werk in derselben Tonart überarbeitet. Welches?"
+    options:
+      - { en: "His first symphony", tr: "İlk senfonisini", de: "Seine 1. Sinfonie" }
+      - { en: "His first piano quintet", tr: "İlk piyanolu beşlisini", de: "Sein 1. Klavierquintett" }
+      - { en: "His first string quartet", tr: "İlk yaylı dörtlüsünü", de: "Sein 1. Streichquartett" }
+      - { en: "His first piano trio", tr: "İlk piyanolu üçlüsünü", de: "Sein 1. Klaviertrio" }
+    answer: 1
+    fact:
+      en: "Instead of patching up the old piece, he wrote a new one, mostly at his summer house at Vysoká, in about seven weeks of 1887."
+      tr: "Eski parçayı yamamak yerine yeni bir eser yazdı; büyük kısmını yazlık evi Vysoká’da, 1887’de yaklaşık yedi haftada."
+      de: "Statt das alte Werk auszubessern, schrieb er 1887 in rund sieben Wochen ein neues, großenteils in seinem Sommerhaus in Vysoká."
+    links: [dvorak-piano-quintet-2]
+    source: "app: content/en/pieces/dvorak-piano-quintet-2.md (The big picture: 18 August – 3 October 1887); content/research/dvorak-piano-quintet-2.md §4"

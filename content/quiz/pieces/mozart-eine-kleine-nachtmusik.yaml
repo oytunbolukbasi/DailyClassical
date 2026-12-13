@@ -1,0 +1,100 @@
+piece: mozart-eine-kleine-nachtmusik
+questions:
+  - id: mozart-eine-kleine-nachtmusik-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Mozart finished Eine kleine Nachtmusik in August 1787, in the middle of writing an opera. Which one?"
+      tr: "Mozart Eine kleine Nachtmusik’i Ağustos 1787’de, bir opera yazmanın ortasında bitirdi. Hangi opera?"
+      de: "Mozart vollendete Eine kleine Nachtmusik im August 1787, mitten in der Arbeit an einer Oper. An welcher?"
+    options:
+      - { en: Don Giovanni, tr: Don Giovanni, de: Don Giovanni }
+      - { en: The Magic Flute, tr: Sihirli Flüt, de: Die Zauberflöte }
+      - { en: Così fan tutte, tr: Così fan tutte, de: Così fan tutte }
+      - { en: Idomeneo, tr: Idomeneo, de: Idomeneo }
+    answer: 0
+    fact:
+      en: "Nobody knows why Mozart wrote it, who asked for it, or whether it was ever played in his lifetime."
+      tr: "Mozart’ın onu neden yazdığını, kimin istediğini ya da sağlığında çalınıp çalınmadığını kimse bilmiyor."
+      de: "Niemand weiß, warum Mozart sie schrieb, wer sie bestellte und ob sie zu seinen Lebzeiten je erklang."
+    links: [mozart-eine-kleine-nachtmusik]
+    source: "app: content/en/pieces/mozart-eine-kleine-nachtmusik.md (The big picture)"
+
+  - id: mozart-eine-kleine-nachtmusik-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Where does the famous name “Eine kleine Nachtmusik” come from?"
+      tr: "“Eine kleine Nachtmusik” adı nereden geliyor?"
+      de: "Woher stammt der berühmte Name „Eine kleine Nachtmusik“?"
+    options:
+      - { en: Mozart’s own catalogue entry, tr: Mozart’ın kendi katalog kaydından, de: Aus Mozarts eigenem Werkverzeichnis }
+      - { en: The publisher of 1827, tr: 1827’deki yayıncıdan, de: Vom Verleger von 1827 }
+      - { en: A Viennese critic, tr: Viyanalı bir eleştirmenden, de: Von einem Wiener Kritiker }
+      - { en: Constanze Mozart, tr: Constanze Mozart’tan, de: Von Constanze Mozart }
+    answer: 0
+    fact:
+      en: "The entry begins “Eine kleine Nacht-Musick”, but Mozart was probably just noting “a little serenade”, not giving a title."
+      tr: "Kayıt “Eine kleine Nacht-Musick” diye başlıyor; ama Mozart büyük olasılıkla bir ad koymuyor, yalnızca “küçük bir serenat” bitirdiğini not ediyordu."
+      de: "Der Eintrag beginnt mit „Eine kleine Nacht-Musick“, doch Mozart notierte wohl nur „eine kleine Serenade“, keinen Titel."
+    links: [mozart-eine-kleine-nachtmusik]
+    source: "app: content/en/pieces/mozart-eine-kleine-nachtmusik.md (The big picture)"
+
+  - id: mozart-eine-kleine-nachtmusik-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Mozart’s catalogue lists five movements, but we know only four. What happened to the fifth?"
+      tr: "Mozart’ın kataloğu beş bölüm sayıyor ama biz yalnızca dördünü biliyoruz. Beşincisine ne oldu?"
+      de: "Mozarts Verzeichnis nennt fünf Sätze, wir kennen aber nur vier. Was geschah mit dem fünften?"
+    options:
+      - { en: A minuet and trio is lost, tr: Bir menuet ve trio kayıp, de: Ein Menuett mit Trio ist verloren }
+      - { en: He never wrote the finale, tr: Finali hiç yazmadı, de: Das Finale schrieb er nie }
+      - { en: It became an aria in an opera, tr: Bir operada aryaya dönüştü, de: Er wurde zu einer Opernarie }
+      - { en: It was moved to another serenade, tr: Başka bir serenata taşındı, de: Er kam in eine andere Serenade }
+    answer: 0
+    fact:
+      en: "No one knows who removed it; without it, the serenade has the four-movement shape of a small symphony."
+      tr: "Onu kimin çıkardığı bilinmiyor; bu bölüm olmadan serenat küçük bir senfoninin dört bölümlü biçimine bürünüyor."
+      de: "Wer ihn entfernte, weiß niemand; ohne ihn hat die Serenade die viersätzige Gestalt einer kleinen Sinfonie."
+    links: [mozart-eine-kleine-nachtmusik]
+    source: "app: content/en/pieces/mozart-eine-kleine-nachtmusik.md (The big picture; Threads)"
+
+  - id: mozart-eine-kleine-nachtmusik-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The serenade is written for five string players: two violins, a viola, a cello and what else?"
+      tr: "Serenat beş yaylı çalgıcı için yazılmış: iki keman, bir viyola, bir çello ve bir de ne?"
+      de: "Die Serenade ist für fünf Streicher geschrieben: zwei Violinen, Bratsche, Cello und was noch?"
+    options:
+      - { en: Double bass, tr: Kontrbas, de: Kontrabass }
+      - { en: A third violin, tr: Üçüncü bir keman, de: Eine dritte Violine }
+      - { en: A second viola, tr: İkinci bir viyola, de: Eine zweite Bratsche }
+      - { en: A second cello, tr: İkinci bir çello, de: Ein zweites Cello }
+    answer: 0
+    fact:
+      en: "Today it is usually played by a whole string orchestra, as in Karajan’s recording with the Berlin Philharmonic."
+      tr: "Bugün genellikle bütün bir yaylı çalgılar orkestrasıyla çalınıyor; Karajan’ın Berlin Filarmoni’yle kaydında olduğu gibi."
+      de: "Heute spielt sie meist ein ganzes Streichorchester, wie in Karajans Aufnahme mit den Berliner Philharmonikern."
+    links: [mozart-eine-kleine-nachtmusik]
+    source: "app: content/en/pieces/mozart-eine-kleine-nachtmusik.md (The big picture; I, In this recording)"
+
+  - id: mozart-eine-kleine-nachtmusik-q5
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Eine kleine Nachtmusik was published in Mozart’s lifetime."
+      tr: "Efsane mi, gerçek mi? Eine kleine Nachtmusik, Mozart hayattayken yayımlandı."
+      de: "Mythos oder Wahrheit? Eine kleine Nachtmusik erschien noch zu Mozarts Lebzeiten im Druck."
+    answer: myth
+    verdict:
+      en: "Myth. It appeared only around 1827, long after his death."
+      tr: "Efsane. Ancak 1827 dolaylarında, ölümünden çok sonra yayımlandı."
+      de: "Mythos. Sie erschien erst um 1827, lange nach seinem Tod."
+    fact:
+      en: "His widow Constanze had sold it to a publisher in 1799, with a bundle of his manuscripts."
+      tr: "Dul eşi Constanze onu 1799’da, bir yığın el yazmasıyla birlikte bir yayıncıya satmıştı."
+      de: "Seine Witwe Constanze hatte sie 1799 zusammen mit einem Bündel seiner Handschriften an einen Verleger verkauft."
+    links: [mozart-eine-kleine-nachtmusik]
+    source: "app: content/en/pieces/mozart-eine-kleine-nachtmusik.md (The big picture)"

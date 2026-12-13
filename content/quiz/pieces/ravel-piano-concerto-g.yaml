@@ -1,0 +1,100 @@
+piece: ravel-piano-concerto-g
+questions:
+  - id: ravel-piano-concerto-g-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "What sound opens Ravel’s Piano Concerto in G, before a piccolo whistles a perky tune?"
+      tr: "Ravel’in Sol majör Piyano Konçertosu, bir pikolo neşeli bir ezgi çalmadan önce hangi sesle açılıyor?"
+      de: "Mit welchem Klang beginnt Ravels Klavierkonzert G-Dur, bevor eine Piccoloflöte eine kecke Melodie pfeift?"
+    options:
+      - { en: The crack of a whip, tr: Bir kırbaç şaklaması, de: Ein Peitschenknall }
+      - { en: A cymbal crash, tr: Bir zil çarpması, de: Ein Beckenschlag }
+      - { en: A stroke on the gong, tr: Bir gong vuruşu, de: Ein Gongschlag }
+      - { en: A roll on the timpani, tr: Timpanide bir tremolo, de: Ein Paukenwirbel }
+    answer: 0
+    fact:
+      en: "The orchestra is small, almost a chamber orchestra, with one each of most wind instruments, so every colour stands out."
+      tr: "Orkestra küçük, neredeyse bir oda orkestrası; üflemelilerin çoğundan birer tane var, bu yüzden her renk öne çıkıyor."
+      de: "Das Orchester ist klein, fast ein Kammerorchester; die meisten Bläser sind einfach besetzt, so tritt jede Farbe hervor."
+    links: [ravel-piano-concerto-g]
+    source: "app: content/en/pieces/ravel-piano-concerto-g.md (I. Allegramente; The big picture; Threads)"
+
+  - id: ravel-piano-concerto-g-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Poor health stopped Ravel from playing the premiere of his Concerto in G himself. Which pianist did, in 1932?"
+      tr: "Sağlığı elvermediği için Ravel, Sol majör Konçerto’nun prömiyerinde kendisi çalamadı. 1932’de hangi piyanist çaldı?"
+      de: "Wegen seiner Gesundheit konnte Ravel die Uraufführung seines G-Dur-Konzerts nicht selbst spielen. Wer spielte sie 1932?"
+    options:
+      - { en: Marguerite Long, tr: Marguerite Long, de: Marguerite Long }
+      - { en: Paul Wittgenstein, tr: Paul Wittgenstein, de: Paul Wittgenstein }
+      - { en: Alfred Cortot, tr: Alfred Cortot, de: Alfred Cortot }
+      - { en: Nadia Boulanger, tr: Nadia Boulanger, de: Nadia Boulanger }
+    answer: 0
+    fact:
+      en: "Ravel conducted the premiere in Paris, and within days he and Marguerite Long set off on a tour of sixteen European cities."
+      tr: "Prömiyeri Paris’te Ravel yönetti; birkaç gün sonra o ve Marguerite Long on altı Avrupa kentini dolaşan bir turneye çıktı."
+      de: "Ravel dirigierte die Uraufführung in Paris, und wenige Tage später brachen er und Marguerite Long zu einer Tournee durch sechzehn europäische Städte auf."
+    links: [ravel-piano-concerto-g]
+    source: "app: content/en/pieces/ravel-piano-concerto-g.md (The big picture)"
+
+  - id: ravel-piano-concerto-g-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? In the slow movement of Ravel’s Concerto in G, the piano plays alone for about three minutes before the orchestra enters."
+      tr: "Efsane mi, gerçek mi? Ravel’in Sol majör Konçertosu’nun ağır bölümünde piyano, orkestra girmeden önce yaklaşık üç dakika tek başına çalıyor."
+      de: "Mythos oder Wahrheit? Im langsamen Satz von Ravels G-Dur-Konzert spielt das Klavier etwa drei Minuten allein, bevor das Orchester einsetzt."
+    answer: fact
+    verdict:
+      en: "Fact. It is one long, calm melody that never repeats itself; Ravel said it nearly killed him."
+      tr: "Gerçek. Kendini hiç tekrarlamayan uzun, sakin bir melodi; Ravel onun kendisini neredeyse öldürdüğünü söyledi."
+      de: "Wahrheit. Es ist eine einzige lange, ruhige Melodie, die sich nie wiederholt; Ravel sagte, sie habe ihn fast umgebracht."
+    fact:
+      en: "Later the cor anglais brings the melody back, and the piano no longer sings but decorates it, high and light."
+      tr: "Sonra melodiyi İngiliz kornosu geri getiriyor; piyano artık şarkıyı söylemiyor, onu tizde hafifçe süslüyor."
+      de: "Später bringt das Englischhorn die Melodie zurück, und das Klavier singt nicht mehr, sondern umspielt sie, hoch und leicht."
+    links: [ravel-piano-concerto-g]
+    source: "app: content/en/pieces/ravel-piano-concerto-g.md (II. Adagio assai); content/research/ravel-piano-concerto-g.md §4"
+
+  - id: ravel-piano-concerto-g-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Ravel named two composers as models for his Concerto in G. One was Saint-Saëns. Who was the other?"
+      tr: "Ravel Sol majör Konçerto için iki besteciyi örnek aldığını söyledi. Biri Saint-Saëns’tı. Diğeri kimdi?"
+      de: "Ravel nannte zwei Komponisten als Vorbilder für sein G-Dur-Konzert. Einer war Saint-Saëns. Wer war der andere?"
+    options:
+      - { en: Mozart, tr: Mozart, de: Mozart }
+      - { en: Liszt, tr: Liszt, de: Liszt }
+      - { en: Chopin, tr: Chopin, de: Chopin }
+      - { en: Rachmaninoff, tr: Rahmaninov, de: Rachmaninow }
+    answer: 0
+    fact:
+      en: "For the slow movement he took as his model the slow movement of Mozart’s Clarinet Quintet."
+      tr: "Ağır bölüm için Mozart’ın Klarnet Beşlisi’nin ağır bölümünü örnek aldı."
+      de: "Für den langsamen Satz nahm er sich den langsamen Satz von Mozarts Klarinettenquintett zum Vorbild."
+    links: [ravel-piano-concerto-g]
+    source: "app: content/en/pieces/ravel-piano-concerto-g.md (The big picture; II. Adagio assai)"
+
+  - id: ravel-piano-concerto-g-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "The Concerto in G has a Basque flavour, from Ravel’s mother’s country. In which Basque town on the French coast was Ravel born?"
+      tr: "Sol majör Konçerto’da Ravel’in annesinin memleketi Bask ülkesinin tadı var. Ravel, Fransa kıyısındaki hangi Bask kasabasında doğdu?"
+      de: "Das G-Dur-Konzert hat einen baskischen Einschlag, aus der Heimat von Ravels Mutter. In welchem baskischen Städtchen an der französischen Küste wurde Ravel geboren?"
+    options:
+      - { en: Ciboure, tr: Ciboure, de: Ciboure }
+      - { en: Biarritz, tr: Biarritz, de: Biarritz }
+      - { en: Bayonne, tr: Bayonne, de: Bayonne }
+      - { en: Hendaye, tr: Hendaye, de: Hendaye }
+    answer: 0
+    fact:
+      en: "Jazz is the other flavour: Ravel enjoyed it in Paris and on his American tour of 1928, and the first movement has a blues theme."
+      tr: "Öteki tat caz: Ravel cazı Paris’te ve 1928’deki Amerika turnesinde sevdi; birinci bölümde bir blues teması var."
+      de: "Der andere Einschlag ist der Jazz: Ravel lernte ihn in Paris und auf seiner Amerikatournee 1928 schätzen; der erste Satz hat ein Blues-Thema."
+    links: [ravel-piano-concerto-g]
+    source: "app: content/en/pieces/ravel-piano-concerto-g.md (The big picture; I. Allegramente)"

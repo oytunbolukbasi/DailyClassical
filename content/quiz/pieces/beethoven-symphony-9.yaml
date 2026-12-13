@@ -1,0 +1,100 @@
+piece: beethoven-symphony-9
+questions:
+  - id: beethoven-symphony-9-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The finale of Beethoven’s Ninth sets the poem “Ode to Joy”. Who wrote it?"
+      tr: "Beethoven’ın Dokuzuncu’sunun finali “Neşeye Övgü” şiirini besteler. Şiiri kim yazdı?"
+      de: "Das Finale von Beethovens Neunter vertont das Gedicht „An die Freude“. Wer hat es geschrieben?"
+    options:
+      - { en: Friedrich Schiller, tr: Friedrich Schiller, de: Friedrich Schiller }
+      - { en: Johann Wolfgang von Goethe, tr: Johann Wolfgang von Goethe, de: Johann Wolfgang von Goethe }
+      - { en: Heinrich Heine, tr: Heinrich Heine, de: Heinrich Heine }
+      - { en: Friedrich Hölderlin, tr: Friedrich Hölderlin, de: Friedrich Hölderlin }
+    answer: 0
+    fact:
+      en: "The first words are sung by a solo baritone, “O friends, not these sounds!”: the first words in any Beethoven symphony."
+      tr: "İlk sözleri solo bir bariton söyler, “Ey dostlar, bu sesler değil!”: herhangi bir Beethoven senfonisinde duyulan ilk sözler."
+      de: "Die ersten Worte singt der Solobariton, „O Freunde, nicht diese Töne!“: die ersten Worte in einer Sinfonie Beethovens."
+    links: [beethoven-symphony-9]
+    source: "app: content/en/pieces/beethoven-symphony-9.md (The big picture; IV. Finale, stop ≈ 6:20)"
+
+  - id: beethoven-symphony-9-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The Ninth swaps the usual order of its middle movements. What comes second?"
+      tr: "Dokuzuncu, ortadaki bölümlerin alışılmış sırasını tersine çevirir. İkinci sırada ne gelir?"
+      de: "Die Neunte vertauscht die übliche Reihenfolge der Mittelsätze. Was steht an zweiter Stelle?"
+    options:
+      - { en: The fast scherzo, tr: Hızlı scherzo, de: Das schnelle Scherzo }
+      - { en: The slow movement, tr: Yavaş bölüm, de: Der langsame Satz }
+      - { en: A minuet, tr: Bir menuet, de: Ein Menuett }
+      - { en: A march for chorus, tr: Koro için bir marş, de: Ein Marsch für Chor }
+    answer: 0
+    fact:
+      en: "In the scherzo Beethoven treats the timpani almost as a soloist: they keep interrupting, loudly, on their own."
+      tr: "Beethoven scherzoda timpaniyi neredeyse bir solist gibi kullanır: timpani durmadan, gürültüyle ve tek başına araya girer."
+      de: "Im Scherzo behandelt Beethoven die Pauken fast wie ein Soloinstrument: Immer wieder fallen sie laut und allein ins Wort."
+    links: [beethoven-symphony-9]
+    source: "app: content/en/pieces/beethoven-symphony-9.md (The big picture; II. Molto vivace – Presto)"
+
+  - id: beethoven-symphony-9-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? At the first performance of the Ninth, Beethoven could not hear the applause."
+      tr: "Efsane mi, gerçek mi? Dokuzuncu’nun ilk seslendirmesinde Beethoven alkışları duyamadı."
+      de: "Mythos oder Wahrheit? Bei der Uraufführung der Neunten konnte Beethoven den Beifall nicht hören."
+    answer: fact
+    verdict:
+      en: "Fact. He was deaf by then; someone turned him to see it, though eyewitnesses differ on who and when."
+      tr: "Gerçek. O sırada artık sağırdı; biri onu alkışları görsün diye çevirdi, ama tanıklar bunun kim tarafından ve ne zaman yapıldığında ayrışıyor."
+      de: "Wahrheit. Er war damals schon taub; jemand drehte ihn zum Publikum um, doch die Augenzeugen berichten unterschiedlich, wer und wann."
+    fact:
+      en: "The premiere took place in Vienna on 7 May 1824."
+      tr: "İlk seslendirme 7 Mayıs 1824’te Viyana’da yapıldı."
+      de: "Die Uraufführung fand am 7. Mai 1824 in Wien statt."
+    links: [beethoven-symphony-9]
+    source: "app: content/en/pieces/beethoven-symphony-9.md (The big picture)"
+
+  - id: beethoven-symphony-9-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Before the joy theme is found, what does the finale do with the three earlier movements?"
+      tr: "Neşe teması bulunmadan önce final, önceki üç bölümle ne yapar?"
+      de: "Was macht das Finale mit den drei vorangegangenen Sätzen, bevor das Freudenthema gefunden ist?"
+    options:
+      - { en: Quotes each one and rejects it, tr: Her birini alıntılayıp reddeder, de: Zitiert und verwirft jeden }
+      - { en: Repeats them in full, tr: Hepsini baştan sona yineler, de: Wiederholt sie vollständig }
+      - { en: Combines them in a fugue, tr: Hepsini bir fügde birleştirir, de: Verbindet sie in einer Fuge }
+      - { en: Plays them backwards, tr: Hepsini tersten çalar, de: Spielt sie rückwärts }
+    answer: 0
+    fact:
+      en: "Cellos and basses cut off each quotation, speaking like a singer without words: an instrumental recitative."
+      tr: "Her alıntıyı çellolar ve kontrbaslar keser; sözsüz konuşan bir şarkıcı gibidirler: çalgısal bir resitatif."
+      de: "Celli und Bässe schneiden jedes Zitat ab und sprechen dabei wie eine Singstimme ohne Worte: ein instrumentales Rezitativ."
+    links: [beethoven-symphony-9]
+    source: "app: content/en/pieces/beethoven-symphony-9.md (The big picture; IV. Finale, stops ≈ 0:10 and ≈ 1:00–2:40)"
+
+  - id: beethoven-symphony-9-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In the finale the joy theme turns into a “Turkish” march. Which instruments give it that colour?"
+      tr: "Finalde neşe teması bir “Türk” marşına dönüşür. Ona bu rengi hangi çalgılar verir?"
+      de: "Im Finale wird das Freudenthema zu einem „türkischen“ Marsch. Welche Instrumente geben ihm diese Farbe?"
+    options:
+      - { en: "Bass drum, triangle, cymbals", tr: "Büyük davul, üçgen, ziller", de: "Große Trommel, Triangel, Becken" }
+      - { en: Harp and bells, tr: Arp ve çanlar, de: Harfe und Glocken }
+      - { en: Organ and trombones, tr: Org ve trombonlar, de: Orgel und Posaunen }
+      - { en: Guitar and mandolin, tr: Gitar ve mandolin, de: Gitarre und Mandoline }
+    answer: 0
+    fact:
+      en: "A solo tenor sings over this military band; then the orchestra alone races into a tangled fugue."
+      tr: "Bu askerî bandonun üzerinde solo bir tenor söyler; ardından orkestra tek başına karmaşık bir füge dalar."
+      de: "Über dieser Militärkapelle singt der Solotenor; danach stürzt sich das Orchester allein in eine verschlungene Fuge."
+    links: [beethoven-symphony-9]
+    source: "app: content/en/pieces/beethoven-symphony-9.md (IV. Finale, stops ≈ 10:00 and ≈ 11:40)"

@@ -55,7 +55,7 @@ painting:
 
 ### Genel bakış
 
-- İlk kez 7 Mayıs 1824'te Viyana'da seslendirildi. O sırada artık sağır olan Beethoven'ın alkışları görebilmesi için onu seyirciye doğru çevirmek gerekti.
+- İlk kez 7 Mayıs 1824'te Viyana'da seslendirildi. O sırada artık sağır olan Beethoven alkışları duyamadı; biri onu alkışları görsün diye seyirciye çevirdi, ama tanıkların anlatımları bunu kimin ve ne zaman yaptığı konusunda ayrışıyor.
 - Şarkıcılara yer veren ilk büyük senfoni. Final, Friedrich Schiller'in "Neşeye Övgü" şiirini besteler.
 - Ortadaki bölümlerin sırası tersine çevrilmiştir: hızlı [[scherzo|scherzo]] ikinci, yavaş bölüm üçüncü sırada gelir.
 - Final, neşe teması bulunmadan önce, önceki bölümlerin her birini alıntılayıp reddederek başlar.

@@ -1,0 +1,100 @@
+piece: vivaldi-four-seasons-spring
+questions:
+  - id: vivaldi-four-seasons-spring-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the slow movement of Vivaldi’s Spring, a goatherd sleeps while his dog barks. Which instruments play the dog?"
+      tr: "Vivaldi’nin İlkbahar’ının yavaş bölümünde bir keçi çobanı uyurken köpeği havlar. Köpeği hangi çalgılar çalar?"
+      de: "Im langsamen Satz von Vivaldis Frühling schläft ein Ziegenhirte, während sein Hund bellt. Welche Instrumente spielen den Hund?"
+    options:
+      - { en: "The violas", tr: "Violalar", de: "Die Bratschen" }
+      - { en: "The cellos", tr: "Çellolar", de: "Die Celli" }
+      - { en: "The harpsichord", tr: "Klavsen", de: "Das Cembalo" }
+      - { en: "The solo violin", tr: "Solo keman", de: "Die Solovioline" }
+    answer: 0
+    fact:
+      en: "Vivaldi left the cellos and basses out of this movement entirely, so the music seems to float."
+      tr: "Vivaldi bu bölümde çelloları ve basları tamamen dışarıda bıraktı; bu yüzden müzik havada süzülüyormuş gibi duyulur."
+      de: "Celli und Bässe ließ Vivaldi in diesem Satz ganz weg, sodass die Musik zu schweben scheint."
+    links: [vivaldi-four-seasons-spring]
+    source: "app: content/en/pieces/vivaldi-four-seasons-spring.md (II. Largo e pianissimo sempre)"
+
+  - id: vivaldi-four-seasons-spring-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Each concerto of The Four Seasons came with a text whose lines Vivaldi printed next to the music. What kind of text?"
+      tr: "Dört Mevsim’in her konçertosuna, dizelerini Vivaldi’nin müziğin yanına bastırdığı bir metin eşlik eder. Ne tür bir metin?"
+      de: "Zu jedem Konzert der Vier Jahreszeiten gehört ein Text, dessen Zeilen Vivaldi neben die Musik drucken ließ. Was für ein Text?"
+    options:
+      - { en: "A sonnet", tr: "Bir sone", de: "Ein Sonett" }
+      - { en: "A psalm", tr: "Bir mezmur", de: "Ein Psalm" }
+      - { en: "A fairy tale", tr: "Bir masal", de: "Ein Märchen" }
+      - { en: "A letter to his patron", tr: "Hamisine bir mektup", de: "Ein Brief an seinen Gönner" }
+    answer: 0
+    fact:
+      en: "The sonnets were possibly written by Vivaldi himself; he even marked the viola part “the barking dog”."
+      tr: "Soneleri belki Vivaldi’nin kendisi yazdı; viola partisinin üstüne “havlayan köpek” bile yazmıştı."
+      de: "Die Sonette stammen vielleicht von Vivaldi selbst; über die Bratschenstimme schrieb er sogar „der bellende Hund“."
+    links: [vivaldi-four-seasons-spring]
+    source: "app: content/en/pieces/vivaldi-four-seasons-spring.md (The big picture; II)"
+
+  - id: vivaldi-four-seasons-spring-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the country dance that ends Spring, the low strings hold long notes that barely move. Which instrument are they imitating?"
+      tr: "İlkbahar’ı bitiren köy dansında pes yaylılar neredeyse hiç kıpırdamayan uzun notalar tutar. Hangi çalgıyı taklit ederler?"
+      de: "Im ländlichen Tanz am Ende des Frühlings halten die tiefen Streicher lange, kaum bewegte Töne. Welches Instrument ahmen sie nach?"
+    options:
+      - { en: "A bagpipe", tr: "Gayda", de: "Einen Dudelsack" }
+      - { en: "A church organ", tr: "Kilise orgu", de: "Eine Kirchenorgel" }
+      - { en: "A hunting horn", tr: "Av borusu", de: "Ein Jagdhorn" }
+      - { en: "A lute", tr: "Lavta", de: "Eine Laute" }
+    answer: 0
+    fact:
+      en: "DailyClassical pairs Spring with Watteau’s Fêtes vénitiennes, in which a musician plays the musette, a small bagpipe."
+      tr: "DailyClassical İlkbahar’ı, bir müzisyenin küçük bir gayda olan musette’i çaldığı Watteau’nun Venedik Şenlikleri tablosuyla eşleştirir."
+      de: "DailyClassical kombiniert den Frühling mit Watteaus Venezianischen Festen, auf denen ein Musiker die Musette spielt, einen kleinen Dudelsack."
+    links: [vivaldi-four-seasons-spring]
+    source: "app: content/en/pieces/vivaldi-four-seasons-spring.md (III. Danza pastorale; painting pairing_note)"
+
+  - id: vivaldi-four-seasons-spring-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In 1725 Vivaldi published The Four Seasons as the first four concertos of his Op. 8. In which city?"
+      tr: "Vivaldi Dört Mevsim’i 1725’te Op. 8’inin ilk dört konçertosu olarak yayımladı. Hangi şehirde?"
+      de: "1725 veröffentlichte Vivaldi Die vier Jahreszeiten als die ersten vier Konzerte seines op. 8. In welcher Stadt?"
+    options:
+      - { en: "Amsterdam", tr: "Amsterdam", de: "Amsterdam" }
+      - { en: "Venice", tr: "Venedik", de: "Venedig" }
+      - { en: "Mantua", tr: "Mantova", de: "Mantua" }
+      - { en: "Vienna", tr: "Viyana", de: "Wien" }
+    answer: 0
+    fact:
+      en: "Op. 8 has twelve concertos under the title Il cimento dell’armonia e dell’inventione, “The contest between harmony and invention”."
+      tr: "Op. 8, Il cimento dell’armonia e dell’inventione (“Armoni ile buluşun yarışması”) başlığı altında on iki konçerto içerir."
+      de: "Op. 8 umfasst zwölf Konzerte unter dem Titel Il cimento dell’armonia e dell’inventione, „Der Wettstreit zwischen Harmonie und Erfindung“."
+    links: [vivaldi-four-seasons-spring]
+    source: "app: content/en/pieces/vivaldi-four-seasons-spring.md (The big picture)"
+
+  - id: vivaldi-four-seasons-spring-q5
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? The Four Seasons is one of the earliest detailed examples of what was later called programme music."
+      tr: "Efsane mi, gerçek mi? Dört Mevsim, sonradan programlı müzik denecek türün en erken ayrıntılı örneklerinden biridir."
+      de: "Mythos oder Wahrheit? Die vier Jahreszeiten gehören zu den frühesten ausführlichen Beispielen für das, was man später Programmmusik nannte."
+    answer: fact
+    verdict:
+      en: "Fact. Instrumental music that tells a story was rare in 1725."
+      tr: "Gerçek. 1725’te bir öykü anlatan çalgı müziği pek görülmezdi."
+      de: "Wahrheit. Instrumentalmusik, die eine Geschichte erzählt, war 1725 selten."
+    fact:
+      en: "Vivaldi probably wrote the concertos between about 1718 and 1723, partly while music director at the court of Mantua."
+      tr: "Vivaldi konçertoları büyük olasılıkla 1718–1723 dolaylarında, bir kısmını Mantova sarayında müzik yönetmeniyken yazdı."
+      de: "Vivaldi schrieb die Konzerte vermutlich zwischen etwa 1718 und 1723, zum Teil als Kapellmeister am Hof von Mantua."
+    links: [vivaldi-four-seasons-spring]
+    source: "app: content/en/pieces/vivaldi-four-seasons-spring.md (The big picture); content/research/vivaldi-four-seasons-spring.md (facts table)"

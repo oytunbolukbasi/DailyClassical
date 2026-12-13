@@ -1,0 +1,142 @@
+# Generated from content/drafts/seruven/borodin.md by content/seruven/tools/convert.rb.
+# Schema: project-knowledge/1.7-coding-plan.md (Serüven YAML schema).
+composer: borodin
+moments:
+- id: borodin-b
+  letter: B
+  free: false
+  year: 1861
+  title:
+    en: Schumann at the boarding house
+    tr: Pansiyonda Schumann
+    de: Schumann in der Pension
+  place:
+    en: Heidelberg · May 1861
+    tr: Heidelberg · Mayıs 1861
+    de: Heidelberg · Mai 1861
+  hook_image: borodin-B
+  cards:
+  - kind: hook
+    text:
+      en: A young Russian chemist listens to a pianist play Chopin and Schumann. He hardly knows Schumann. He is twenty-seven.
+      tr: Genç bir Rus kimyacı, bir piyanistin Chopin ve Schumann çalışını dinliyor. Schumann’ı neredeyse hiç tanımıyor. Yirmi yedi yaşında.
+      de: Ein junger russischer Chemiker hört einer Pianistin zu, die Chopin und Schumann spielt. Schumann kennt er kaum. Er ist siebenundzwanzig.
+    status: P
+  - kind: text
+    text:
+      en: Alexander Borodin had come to Heidelberg in 1859 to work in a university laboratory. He lodged in a boarding house full of young Russians, and in his spare time he played chamber music on the cello.
+      tr: Aleksandr Borodin 1859’da bir üniversite laboratuvarında çalışmak için Heidelberg’e gelmişti. Genç Ruslarla dolu bir pansiyonda kalıyor, boş vakitlerinde viyolonselle oda müziği çalıyordu.
+      de: Alexander Borodin war 1859 nach Heidelberg gekommen, um in einem Universitätslabor zu arbeiten. Er wohnte in einer Pension voller junger Russen und spielte in seiner freien Zeit Kammermusik auf dem Cello.
+    status: D
+    image:
+      url: https://commons.wikimedia.org/wiki/File:Borodin.jpg
+      credit: Photograph of Borodin, 1865
+      license_url: https://creativecommons.org/publicdomain/mark/1.0/
+  - kind: text
+    text:
+      en: In May 1861 a young Russian pianist, Ekaterina Protopopova, arrived to be treated for a lung disease. A few of the lodgers, Borodin among them, called on her and asked her to play. She chose Chopin’s Fantasy in F minor and a Schumann lullaby.
+      tr: Mayıs 1861’de genç bir Rus piyanist, Yekaterina Protopopova, bir akciğer hastalığının tedavisi için şehre geldi. Pansiyondakilerden birkaçı, aralarında Borodin de vardı, onu ziyaret edip çalmasını rica etti. Chopin’in Fa minör Fantezi’sini ve Schumann’ın bir ninnisini seçti.
+      de: Im Mai 1861 kam eine junge russische Pianistin, Jekaterina Protopopowa, zur Behandlung eines Lungenleidens in die Stadt. Einige Pensionsgäste, Borodin unter ihnen, besuchten sie und baten sie zu spielen. Sie wählte Chopins Fantasie f-Moll und Schumanns „Schlummerlied“.
+    status: P
+  - kind: text
+    text:
+      en: Borodin, she remembered, stood by the piano and was “all ears”. At that time he hardly knew Schumann. Soon the two of them were walking in the hills by day and making music together in the evenings.
+      tr: Hatırladığına göre Borodin piyanonun yanında durmuş, “kulak kesilmişti”. O sıralar Schumann’ı pek tanımıyordu. Çok geçmeden ikisi gündüzleri tepelerde yürüyor, akşamları birlikte müzik yapıyordu.
+      de: Borodin, so erinnerte sie sich, stand am Klavier und war „ganz Ohr“. Schumann kannte er damals kaum. Bald wanderten die beiden tagsüber in den Bergen und musizierten abends zusammen.
+    status: P
+  - kind: quote
+    text:
+      en: "“You and your Schumann won’t let me sleep.”"
+      tr: "“Siz ve Schumann’ınız yüzünden uyuyamıyorum.”"
+      de: "„Sie mit Ihrem Schumann lassen mich nicht schlafen.“"
+    original: "«ведь вы мне с вашим Шуманом спать не даете»"
+    attribution:
+      en: Borodin to Ekaterina Protopopova, as she remembered it
+      tr: Borodin’in Yekaterina Protopopova’ya sözü, onun hatırladığı biçimiyle
+      de: Borodin zu Jekaterina Protopopowa, nach ihrer Erinnerung (übersetzt)
+    status: P
+  - kind: text
+    text:
+      en: In the autumn her lungs grew much worse. A Heidelberg professor told her she would not live a month unless she left at once for a warm climate. She went to Pisa, and Borodin went with her.
+      tr: Sonbaharda akciğerleri çok kötüleşti. Heidelberg’li bir profesör, hemen sıcak bir iklime gitmezse bir ay bile yaşamayacağını söyledi. Pisa’ya gitti; Borodin de onunla gitti.
+      de: Im Herbst verschlimmerte sich ihr Lungenleiden sehr. Ein Heidelberger Professor sagte ihr, sie werde keinen Monat überleben, wenn sie nicht sofort in ein warmes Klima reise. Sie fuhr nach Pisa, und Borodin begleitete sie.
+    status: P
+  - kind: text
+    text:
+      en: He meant to go back, but two chemists in Pisa gave him a laboratory, so he stayed the winter. He learned Italian quickly and played the cello in the orchestra of the town’s theatre. In April 1863, in St Petersburg, they married.
+      tr: Geri dönmeyi düşünüyordu ama Pisa’da iki kimyacı ona bir laboratuvar verince kışı orada geçirdi. Çabucak İtalyanca öğrendi ve şehrin tiyatro orkestrasında viyolonsel çaldı. Nisan 1863’te St. Petersburg’da evlendiler.
+      de: Eigentlich wollte er zurück, doch zwei Chemiker in Pisa stellten ihm ein Labor zur Verfügung, und so blieb er den Winter über. Er lernte schnell Italienisch und spielte Cello im Orchester des Stadttheaters. Im April 1863 heirateten die beiden in Sankt Petersburg.
+    status: P
+  - kind: listen
+    piece: borodin-string-quartet-2
+    text:
+      en: Twenty years after Heidelberg, Borodin dedicated a string quartet to Ekaterina. His biographer Serge Dianin thought it remembers their first meeting. Borodin left no programme.
+      tr: Heidelberg’den yirmi yıl sonra Borodin bir yaylı çalgılar dörtlüsünü Yekaterina’ya ithaf etti. Biyografi yazarı Serge Dianin, eserin ilk karşılaşmalarını andığını düşünüyordu. Borodin bir program bırakmadı.
+      de: Zwanzig Jahre nach Heidelberg widmete Borodin Jekaterina ein Streichquartett. Sein Biograph Serge Dianin meinte, es erinnere an ihre erste Begegnung. Ein Programm hinterließ Borodin nicht.
+    status: D
+  - kind: sources
+    items:
+    - Vladimir Stasov, *Alexander Porfiryevich Borodin* (1887), with Ekaterina Borodina’s recollections
+    - Serge Dianin, *Borodin* (1963)
+- id: borodin-a
+  letter: A
+  free: true
+  year: 1887
+  title:
+    en: The last evening of carnival
+    tr: Karnavalın son akşamı
+    de: Der letzte Abend des Karnevals
+  place:
+    en: St Petersburg · 27 February 1887
+    tr: Sankt Petersburg · 27 Şubat 1887
+    de: Sankt Petersburg · 27. Februar 1887
+  hook_image: borodin-A
+  cards:
+  - kind: hook
+    text:
+      en: A professor of chemistry is celebrating the last evening of carnival with colleagues and friends. He is fifty-three.
+      tr: Bir kimya profesörü, karnaval haftasının son akşamını meslektaşları ve dostlarıyla kutluyor. Elli üç yaşında.
+      de: Ein Professor für Chemie feiert mit Kollegen und Freunden den letzten Abend der Fastnachtswoche. Er ist dreiundfünfzig.
+    status: D
+  - kind: text
+    text:
+      en: Alexander Borodin was a chemist first. He taught at the Medical-Surgical Academy in St Petersburg, lived in a flat in its buildings, and in 1872 helped to found medical courses for women. Music had to wait for his free hours.
+      tr: Aleksandr Borodin her şeyden önce bir kimyacıydı. Sankt Petersburg’daki Tıp-Cerrahi Akademisi’nde ders veriyor, akademinin binalarındaki bir dairede oturuyordu; 1872’de kadınlar için tıp kurslarının kurulmasına yardım etti. Müzik boş saatlerini beklemek zorundaydı.
+      de: Alexander Borodin war in erster Linie Chemiker. Er lehrte an der Medizinisch-Chirurgischen Akademie in Sankt Petersburg, wohnte in einer Dienstwohnung auf ihrem Gelände und half 1872, medizinische Kurse für Frauen zu gründen. Die Musik musste auf seine freien Stunden warten.
+    status: D
+  - kind: text
+    text:
+      en: For eighteen years, on and off, he had been writing an opera, *Prince Igor*. Much of it existed only in sketches, or in his head. Friends, Rimsky-Korsakov above all, kept pressing him to finish it.
+      tr: 'On sekiz yıldır, ara vere vere bir opera yazıyordu: *Knyaz İgor*. Operanın büyük bölümü yalnızca taslaklarda ya da onun kafasında duruyordu. Başta Rimski-Korsakov olmak üzere dostları onu bitirmesi için sıkıştırıp duruyordu.'
+      de: 'Achtzehn Jahre lang hatte er, mit Unterbrechungen, an einer Oper geschrieben: *Fürst Igor*. Vieles davon gab es nur in Skizzen oder in seinem Kopf. Freunde, allen voran Rimski-Korsakow, drängten ihn immer wieder, sie fertigzustellen.'
+    status: P
+  - kind: text
+    text:
+      en: On 15 February, the last day of carnival by the Russian calendar, there was a fancy-dress evening at the Academy. Later accounts say Borodin came in Russian peasant dress, a red woollen shirt and high boots, in the best of spirits.
+      tr: Rus takvimine göre karnavalın son günü olan 15 Şubat’ta akademide kostümlü bir eğlence vardı. Sonraki anlatımlara göre Borodin kırmızı yün bir gömlek ve uzun çizmelerle, bir Rus köylüsü kılığında ve keyfi yerinde gelmişti.
+      de: Am 15. Februar, dem letzten Tag der Fastnachtswoche nach julianischem Kalender, gab es an der Akademie einen Kostümabend. Spätere Berichte erzählen, Borodin sei als russischer Bauer gekommen, im roten Wollhemd und in hohen Stiefeln, bester Laune.
+    status: P
+  - kind: text
+    text:
+      en: In the middle of a conversation he suddenly fell. Doctors from the Academy tried for almost an hour to revive him. His friend Vladimir Stasov wrote that he died at once, “without a groan or a cry”.
+      tr: Bir sohbetin ortasında birden yere yığıldı. Akademinin doktorları onu hayata döndürmek için bir saate yakın uğraştı. Dostu Vladimir Stasov, hemen öldüğünü, “ne bir inilti ne bir çığlık” çıkarmadan gittiğini yazdı.
+      de: Mitten im Gespräch brach er zusammen. Ärzte der Akademie versuchten fast eine Stunde lang, ihn wiederzubeleben. Sein Freund Wladimir Stassow schrieb, er sei sofort gestorben, „ohne Stöhnen und ohne Schrei“.
+    status: D
+  - kind: text
+    text:
+      en: "*Prince Igor* lay unfinished. Rimsky-Korsakov and the young Alexander Glazunov sorted his papers and completed it. Glazunov had heard Borodin play the overture at the piano and wrote it down from memory. The opera reached the stage in 1890."
+      tr: "*Knyaz İgor* yarım kalmıştı. Rimski-Korsakov ve genç Aleksandr Glazunov, Borodin’in kâğıtlarını düzenleyip operayı tamamladı. Glazunov uvertürü Borodin’in piyanoda çaldığını duymuştu; onu belleğinden yazıya geçirdi. Opera 1890’da sahnelendi."
+      de: "*Fürst Igor* blieb unvollendet. Rimski-Korsakow und der junge Alexander Glasunow ordneten Borodins Papiere und vollendeten die Oper. Glasunow hatte Borodin die Ouvertüre am Klavier spielen hören und schrieb sie aus dem Gedächtnis nieder. 1890 kam die Oper auf die Bühne."
+    status: P
+  - kind: listen
+    piece: borodin-polovtsian-dances
+    text:
+      en: Borodin did hear some of his opera. The dances in the Khan’s camp were played in concert in 1879, eight years before that last evening.
+      tr: Borodin operasının bir kısmını duyabildi. Han’ın ordugâhındaki danslar, o son akşamdan sekiz yıl önce, 1879’da bir konserde çalınmıştı.
+      de: Einiges aus seiner Oper hat Borodin noch gehört. Die Tänze im Lager des Khans erklangen 1879 im Konzert, acht Jahre vor jenem letzten Abend.
+    status: D
+  - kind: sources
+    items:
+    - Vladimir Stasov, *Alexander Porfiryevich Borodin* (1887)
+    - M. V. Dobroslavina, recollections, in *A. P. Borodin in the Memoirs of Contemporaries* (1985)
+    - Serge Dianin, *Borodin* (1963)

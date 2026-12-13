@@ -1,0 +1,100 @@
+piece: chopin-piano-concerto-2
+questions:
+  - id: chopin-piano-concerto-2-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Chopin wrote that he composed the concerto’s slow movement in memory of his “ideal”. His biographers agree she was a young singer. Who?"
+      tr: "Chopin, konçertonun ağır bölümünü “ideali”nin anısına bestelediğini yazdı. Biyografi yazarları onun genç bir şarkıcı olduğunda birleşir. Kim?"
+      de: "Chopin schrieb, er habe den langsamen Satz zum Andenken an sein „Ideal“ komponiert. Laut den Biografen war es eine junge Sängerin. Wer?"
+    options:
+      - { en: "Jenny Lind", tr: "Jenny Lind", de: "Jenny Lind" }
+      - { en: "Pauline Viardot", tr: "Pauline Viardot", de: "Pauline Viardot" }
+      - { en: "Henriette Sontag", tr: "Henriette Sontag", de: "Henriette Sontag" }
+      - { en: "Konstancja Gładkowska", tr: "Konstancja Gładkowska", de: "Konstancja Gładkowska" }
+    answer: 3
+    fact:
+      en: "Yet the published concerto is dedicated to someone else: Countess Delfina Potocka."
+      tr: "Yine de yayımlanan konçerto başka birine ithaf edilmiştir: Kontes Delfina Potocka’ya."
+      de: "Gewidmet ist das gedruckte Konzert jedoch einer anderen: der Gräfin Delfina Potocka."
+    links: [chopin-piano-concerto-2]
+    source: "app: content/en/pieces/chopin-piano-concerto-2.md (The big picture); content/research/chopin-piano-concerto-2.md §4"
+
+  - id: chopin-piano-concerto-2-q2
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Chopin’s Piano Concerto No. 2 in F minor was actually the first of his two piano concertos."
+      tr: "Efsane mi, gerçek mi? Chopin’in Fa minör 2. Piyano Konçertosu aslında iki piyano konçertosunun ilkiydi."
+      de: "Mythos oder Wahrheit? Chopins Klavierkonzert Nr. 2 f-Moll war eigentlich das erste seiner beiden Klavierkonzerte."
+    answer: fact
+    verdict:
+      en: "Fact. He wrote it first; it is called No. 2 only because it was published second."
+      tr: "Gerçek. Önce bunu yazdı; 2 numarayı yalnızca ikinci olarak yayımlandığı için taşır."
+      de: "Wahrheit. Er schrieb es zuerst; Nr. 2 heißt es nur, weil es als zweites gedruckt wurde."
+    fact:
+      en: "He was nineteen and had just finished his studies when he wrote it in Warsaw, between the autumn of 1829 and the early spring of 1830."
+      tr: "Konçertoyu Varşova’da, 1829 sonbaharıyla 1830 ilkbaharının başı arasında yazdığında on dokuz yaşındaydı ve öğrenimini yeni bitirmişti."
+      de: "Er war neunzehn und hatte gerade sein Studium beendet, als er es zwischen Herbst 1829 und dem frühen Frühjahr 1830 in Warschau schrieb."
+    links: [chopin-piano-concerto-2]
+    source: "app: content/en/pieces/chopin-piano-concerto-2.md (The big picture); content/research/chopin-piano-concerto-2.md §4"
+
+  - id: chopin-piano-concerto-2-q3
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In one episode of the finale, under a robust village tune in the piano, the string players make a dry, clicking sound. How?"
+      tr: "Finalin bir ara bölümünde, piyanodaki gürbüz köy ezgisinin altında yaylı çalgıcılar kuru, tıkırdayan bir ses çıkarır. Nasıl?"
+      de: "In einer Episode des Finales erzeugen die Streicher unter einer kräftigen Dorfweise im Klavier trockene, klickende Klänge. Wie?"
+    options:
+      - { en: "Tapping their feet on the floor", tr: "Ayaklarıyla yere vurarak", de: "Sie klopfen mit den Füßen" }
+      - { en: "Striking the strings with the bow’s wood", tr: "Tellere yayın tahtasıyla vurarak", de: "Sie schlagen mit dem Bogenholz" }
+      - { en: "Knocking on the body of the instrument", tr: "Çalgının gövdesine vurarak", de: "Sie klopfen auf den Korpus" }
+      - { en: "Snapping the strings against the board", tr: "Telleri sapa çarptırarak", de: "Sie lassen die Saiten schnalzen" }
+    answer: 1
+    fact:
+      en: "Near the end, a horn call opens the coda and turns the music from F minor, the concerto’s home key, to a bright F major."
+      tr: "Sona doğru bir korno çağrısı kodayı açar ve müziği konçertonun ana tonu Fa minörden parlak bir Fa majöre çevirir."
+      de: "Gegen Ende eröffnet ein Hornruf die Coda und wendet die Musik von f-Moll, der Grundtonart des Konzerts, in ein helles F-Dur."
+    links: [chopin-piano-concerto-2]
+    source: "app: content/en/pieces/chopin-piano-concerto-2.md (III. Allegro vivace); content/research/chopin-piano-concerto-2.md §4"
+
+  - id: chopin-piano-concerto-2-q4
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The proud, sorrowful first theme of Chopin’s F minor concerto has the lilt of a Polish dance. Which one?"
+      tr: "Chopin’in Fa minör konçertosunun gururlu, hüzünlü ilk teması bir Polonya dansının salınımını taşır. Hangisinin?"
+      de: "Das stolze, schmerzliche erste Thema von Chopins f-Moll-Konzert hat den wiegenden Gang eines polnischen Tanzes. Welches?"
+    options:
+      - { en: "Mazurka", tr: "Mazurka", de: "Mazurka" }
+      - { en: "Polonaise", tr: "Polonez", de: "Polonaise" }
+      - { en: "Krakowiak", tr: "Krakowiak", de: "Krakowiak" }
+      - { en: "Oberek", tr: "Oberek", de: "Oberek" }
+    answer: 0
+    fact:
+      en: "The finale turns to another Polish dance in three, the kujawiak, and its main tune keeps returning like a refrain."
+      tr: "Final üç vuruşlu bir başka Polonya dansına, kujawiak’a döner; ana ezgisi de bir nakarat gibi durmadan geri gelir."
+      de: "Das Finale wendet sich einem anderen polnischen Tanz im Dreiertakt zu, dem Kujawiak, und sein Hauptthema kehrt wie ein Refrain immer wieder."
+    links: [chopin-piano-concerto-2]
+    source: "app: content/en/pieces/chopin-piano-concerto-2.md (The big picture; I. Maestoso; III. Allegro vivace); content/research/chopin-piano-concerto-2.md §4"
+
+  - id: chopin-piano-concerto-2-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In the middle of the Larghetto, the piano stops singing and declaims in bare octaves over trembling strings, as in an opera. What is this style?"
+      tr: "Larghetto’nun ortasında piyano şarkı söylemeyi bırakır; titreyen yaylıların üzerinde, bir operadaki gibi çıplak oktavlarla okur. Bu üslubun adı ne?"
+      de: "In der Mitte des Larghettos hört das Klavier auf zu singen und deklamiert in nackten Oktaven über bebenden Streichern, wie in der Oper. Wie heißt das?"
+    options:
+      - { en: "Cadenza", tr: "Kadans", de: "Kadenz" }
+      - { en: "Chorale", tr: "Koral", de: "Choral" }
+      - { en: "Recitative", tr: "Resitatif", de: "Rezitativ" }
+      - { en: "Fugato", tr: "Fugato", de: "Fugato" }
+    answer: 2
+    fact:
+      en: "Around it, the Larghetto’s long melody comes back twice, each time more richly ornamented, like an aria decorated by a singer."
+      tr: "Bunun çevresinde Larghetto’nun uzun ezgisi iki kez geri döner; her seferinde, bir şarkıcının süslediği bir arya gibi daha zengin bezenmiştir."
+      de: "Um diesen Mittelteil herum kehrt die lange Melodie des Larghettos zweimal wieder, jedes Mal reicher verziert, wie eine Arie, die eine Sängerin ausschmückt."
+    links: [chopin-piano-concerto-2]
+    source: "app: content/en/pieces/chopin-piano-concerto-2.md (II. Larghetto); content/research/chopin-piano-concerto-2.md §4"

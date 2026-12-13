@@ -1,0 +1,101 @@
+piece: bruckner-symphony-9
+questions:
+  - id: bruckner-symphony-9-q1
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Bruckner finished all four movements of his Ninth Symphony before he died."
+      tr: "Efsane mi, gerçek mi? Bruckner, 9. Senfoni’nin dört bölümünün hepsini ölmeden önce bitirdi."
+      de: "Mythos oder Wahrheit? Bruckner vollendete vor seinem Tod alle vier Sätze seiner 9. Sinfonie."
+    answer: myth
+    verdict:
+      en: "Myth. Three movements were finished by November 1894; the finale was left as a mass of sketches when he died in 1896."
+      tr: "Efsane. Üç bölüm Kasım 1894’e kadar tamamlandı; 1896’da öldüğünde final bir yığın taslak olarak kaldı."
+      de: "Mythos. Drei Sätze waren im November 1894 fertig; vom Finale blieb bei seinem Tod 1896 eine Fülle von Skizzen."
+    fact:
+      en: "According to his early biographers, he dedicated his last work “to the beloved God” and hoped God would give him time to complete it."
+      tr: "İlk biyografi yazarlarına göre son eserini “sevgili Tanrı’ya” adadı ve Tanrı’nın ona eseri bitirecek kadar zaman vermesini diledi."
+      de: "Nach dem Zeugnis seiner frühen Biografen widmete er sein letztes Werk „dem lieben Gott“ und hoffte, Gott werde ihm Zeit zur Vollendung lassen."
+    links: [bruckner-symphony-9]
+    source: "app: content/en/pieces/bruckner-symphony-9.md (The big picture); content/research/bruckner-symphony-9.md §4"
+
+  - id: bruckner-symphony-9-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Near its start, the Adagio of Bruckner’s Ninth has a slow, sinking chorale for horns and Wagner tubas. What did Bruckner call it?"
+      tr: "Bruckner’in 9. Senfonisi’nin Adagio’sunda, başa yakın, kornolar ve Wagner tubaları için ağır, alçalan bir koral var. Bruckner ona ne ad verdi?"
+      de: "Im Adagio von Bruckners 9. Sinfonie erklingt früh ein langsamer, sinkender Choral für Hörner und Wagnertuben. Wie nannte Bruckner ihn?"
+    options:
+      - { en: "His “song of the night”", tr: "“Gecenin şarkısı”", de: "Sein „Lied der Nacht“" }
+      - { en: "His “prayer at dawn”", tr: "“Şafak duası”", de: "Sein „Gebet im Morgengrauen“" }
+      - { en: "His “farewell to life”", tr: "“Hayata veda”", de: "Sein „Abschied vom Leben“" }
+      - { en: "His “last confession”", tr: "“Son itiraf”", de: "Seine „letzte Beichte“" }
+    answer: 2
+    fact:
+      en: "The orchestra has eight horns, and four of them switch to Wagner tubas for the Adagio."
+      tr: "Orkestrada sekiz korno vardır; bunların dördü Adagio için Wagner tubasına geçer."
+      de: "Das Orchester hat acht Hörner; vier davon wechseln für das Adagio zu Wagnertuben."
+    links: [bruckner-symphony-9]
+    source: "app: content/en/pieces/bruckner-symphony-9.md (The big picture; III. Adagio); content/research/bruckner-symphony-9.md §4"
+
+  - id: bruckner-symphony-9-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Bruckner’s Ninth is in D minor and puts its scherzo second. In both ways it follows another famous symphony. Which?"
+      tr: "Bruckner’in 9. Senfonisi Re minördedir ve scherzoyu ikinci sıraya koyar. Bu iki yönden de ünlü bir başka senfoniyi izler. Hangisini?"
+      de: "Bruckners 9. Sinfonie steht in d-Moll und bringt das Scherzo an zweiter Stelle. Darin folgt sie einer anderen berühmten Sinfonie. Welcher?"
+    options:
+      - { en: "Beethoven’s Ninth", tr: "Beethoven’ın Dokuzuncusu", de: "Beethovens Neunte" }
+      - { en: "Schubert’s “Unfinished”", tr: "Schubert’in “Bitmemiş”i", de: "Schuberts „Unvollendete“" }
+      - { en: "Brahms’s First", tr: "Brahms’ın Birincisi", de: "Brahms’ Erste" }
+      - { en: "Mozart’s “Jupiter”", tr: "Mozart’ın “Jüpiter”i", de: "Mozarts „Jupiter“" }
+    answer: 0
+    fact:
+      en: "Bruckner began it in August 1887 and kept breaking off to revise his earlier symphonies."
+      tr: "Bruckner esere Ağustos 1887’de başladı ve önceki senfonilerini elden geçirmek için sık sık ara verdi."
+      de: "Bruckner begann sie im August 1887 und unterbrach die Arbeit immer wieder, um frühere Sinfonien zu überarbeiten."
+    links: [bruckner-symphony-9]
+    source: "app: content/en/pieces/bruckner-symphony-9.md (The big picture); content/research/bruckner-symphony-9.md §4"
+
+  - id: bruckner-symphony-9-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The Ninth’s first performance, in Vienna in 1903, used a heavily altered version of the score. Whose?"
+      tr: "9. Senfoni’nin 1903’te Viyana’daki ilk seslendirmesinde partisyonun büyük ölçüde değiştirilmiş bir versiyonu kullanıldı. Kimin?"
+      de: "Die Uraufführung der 9. Sinfonie 1903 in Wien verwendete eine stark bearbeitete Fassung der Partitur. Wessen?"
+    options:
+      - { en: "Hans Richter", tr: "Hans Richter", de: "Hans Richter" }
+      - { en: "Arthur Nikisch", tr: "Arthur Nikisch", de: "Arthur Nikisch" }
+      - { en: "Leopold Nowak", tr: "Leopold Nowak", de: "Leopold Nowak" }
+      - { en: "Ferdinand Löwe", tr: "Ferdinand Löwe", de: "Ferdinand Löwe" }
+    answer: 3
+    fact:
+      en: "Bruckner’s own score was not heard until 1932, in Munich, 36 years after his death."
+      tr: "Bruckner’in kendi partisyonu ancak 1932’de, ölümünden 36 yıl sonra Münih’te duyuldu."
+      de: "Bruckners eigene Partitur erklang erst 1932 in München, 36 Jahre nach seinem Tod."
+    links: [bruckner-symphony-9]
+    source: "app: content/en/pieces/bruckner-symphony-9.md (The big picture); content/research/bruckner-symphony-9.md §4"
+
+  - id: bruckner-symphony-9-q5
+    format: painting
+    difficulty: medium
+    image: bruckner-symphony-9
+    prompt:
+      en: "Two farm workers stop to pray at the evening bell. In DailyClassical, this painting goes with a composer’s last symphony. Which one?"
+      tr: "İki tarım işçisi akşam çanında durup dua ediyor. DailyClassical’da bu tablo bir bestecinin son senfonisine eşlik ediyor. Hangisine?"
+      de: "Zwei Landarbeiter halten beim Abendläuten inne und beten. In DailyClassical gehört das Bild zur letzten Sinfonie eines Komponisten. Zu welcher?"
+    options:
+      - { en: "Mahler – Symphony No. 9", tr: "Mahler – 9. Senfoni", de: "Mahler – Sinfonie Nr. 9", piece: mahler-symphony-9 }
+      - { en: "Bruckner – Symphony No. 9 in D minor", tr: "Bruckner – Re minör 9. Senfoni", de: "Bruckner – Sinfonie Nr. 9 d-Moll", piece: bruckner-symphony-9 }
+      - { en: "Brahms – Symphony No. 4 in E minor", tr: "Brahms – Mi minör 4. Senfoni", de: "Brahms – Sinfonie Nr. 4 e-Moll", piece: brahms-symphony-4 }
+      - { en: "Schumann – Symphony No. 4 in D minor", tr: "Schumann – Re minör 4. Senfoni", de: "Schumann – Sinfonie Nr. 4 d-Moll", piece: schumann-symphony-4 }
+    answer: 1
+    fact:
+      en: "Jean-François Millet painted *The Angelus* in 1857–59; its plain country faith was Bruckner’s own, the son of a village schoolmaster."
+      tr: "Jean-François Millet *Angelus*’u 1857–59’da yaptı; tablodaki yalın köy inancı, bir köy öğretmeninin oğlu olan Bruckner’in de inancıydı."
+      de: "Jean-François Millet malte *Das Angelusläuten* 1857–59; dieser schlichte ländliche Glaube war auch der Bruckners, des Sohnes eines Dorfschullehrers."
+    links: [bruckner-symphony-9]
+    source: "app: content/en/pieces/bruckner-symphony-9.md (painting, pairing_note); content/paintings.yaml (bruckner-symphony-9)"

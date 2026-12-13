@@ -1,0 +1,102 @@
+piece: berlioz-symphonie-fantastique
+questions:
+  - id: berlioz-symphonie-fantastique-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the Symphonie fantastique, one melody stands for the beloved and returns in every movement. What is it called?"
+      tr: "Fantastik Senfoni’de sevgiliyi tek bir melodi temsil eder ve her bölümde geri döner. Bu melodinin adı ne?"
+      de: "In der Symphonie fantastique steht eine Melodie für die Geliebte und kehrt in jedem Satz wieder. Wie heißt sie?"
+    options:
+      - { en: The idée fixe, tr: İdée fixe, de: Idée fixe }
+      - { en: The Dies irae, tr: Dies irae, de: Dies irae }
+      - { en: The cantus firmus, tr: Cantus firmus, de: Cantus firmus }
+      - { en: The ritornello, tr: Ritornello, de: Ritornell }
+    answer: 0
+    fact:
+      en: "In the finale it returns as a squealing, jerky jig on a small clarinet: the beloved has become a witch."
+      tr: "Finalde küçük bir klarnette cırlak, kesik kesik bir oyun havası olarak döner: sevgili artık bir cadıdır."
+      de: "Im Finale kehrt sie als quiekender, ruckartiger Tanz auf einer kleinen Klarinette wieder: Die Geliebte ist zur Hexe geworden."
+    links: [berlioz-symphonie-fantastique]
+    source: "app: content/en/pieces/berlioz-symphonie-fantastique.md (The big picture; V, stop ≈ 1:30)"
+
+  - id: berlioz-symphonie-fantastique-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Berlioz’s symphony grew out of his own obsession with a real woman. Who was she?"
+      tr: "Berlioz’un senfonisi, gerçek bir kadına duyduğu kendi saplantısından doğdu. Kimdi?"
+      de: "Berlioz’ Sinfonie entsprang seiner eigenen Besessenheit von einer realen Frau. Wer war sie?"
+    options:
+      - { en: The actress Harriet Smithson, tr: Aktris Harriet Smithson, de: Die Schauspielerin Harriet Smithson }
+      - { en: The dancer Marie Taglioni, tr: Dansçı Marie Taglioni, de: Die Tänzerin Marie Taglioni }
+      - { en: The writer George Sand, tr: Yazar George Sand, de: Die Schriftstellerin George Sand }
+      - { en: The singer Jenny Lind, tr: Şarkıcı Jenny Lind, de: Die Sängerin Jenny Lind }
+    answer: 0
+    fact:
+      en: "Berlioz later married her; at the 1830 premiere he was 26, and Beethoven had died only three years before."
+      tr: "Berlioz sonradan onunla evlendi; 1830’daki ilk seslendirmede 26 yaşındaydı ve Beethoven öleli yalnızca üç yıl olmuştu."
+      de: "Berlioz heiratete sie später; bei der Uraufführung 1830 war er 26, und Beethoven war erst drei Jahre zuvor gestorben."
+    links: [berlioz-symphonie-fantastique]
+    source: "app: content/en/pieces/berlioz-symphonie-fantastique.md (The big picture)"
+
+  - id: berlioz-symphonie-fantastique-q3
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Near the end of the finale the violins play col legno. What do the players do?"
+      tr: "Finalin sonuna doğru kemanlar col legno çalar. Çalgıcılar ne yapar?"
+      de: "Gegen Ende des Finales spielen die Violinen col legno. Was tun die Spielerinnen und Spieler?"
+    options:
+      - { en: Tap the strings with the bow’s wood, tr: Tellere yayın tahtasıyla vurur, de: Mit dem Bogenholz die Saiten schlagen }
+      - { en: Pluck the strings with a finger, tr: Telleri parmakla çeker, de: Die Saiten mit dem Finger zupfen }
+      - { en: Put mutes on the bridge, tr: Köprüye surdin takar, de: Dämpfer auf den Steg setzen }
+      - { en: Play very high harmonics, tr: Çok tiz flajoletler çalar, de: Sehr hohe Flageoletts spielen }
+    answer: 0
+    fact:
+      en: "In the story the dry clatter sounds like rattling bones at the witches’ sabbath."
+      tr: "Öyküde bu kuru tıkırtı, cadılar sabbatında takırdayan kemikler gibi duyulur."
+      de: "In der Geschichte klingt das trockene Klappern wie rasselnde Knochen beim Hexensabbat."
+    links: [berlioz-symphonie-fantastique]
+    source: "app: content/en/pieces/berlioz-symphonie-fantastique.md (V, stop ≈ 8:40)"
+
+  - id: berlioz-symphonie-fantastique-q4
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the witches’ sabbath, tubas and bassoons intone a medieval chant for the dead. Which one?"
+      tr: "Cadılar sabbatında tubalar ve fagotlar ölüler için Orta Çağ’dan kalma bir ilahi okur. Hangisi?"
+      de: "Beim Hexensabbat stimmen Tuben und Fagotte einen mittelalterlichen Gesang für die Toten an. Welchen?"
+    options:
+      - { en: Dies irae, tr: Dies irae, de: Dies irae }
+      - { en: Te Deum, tr: Te Deum, de: Te Deum }
+      - { en: Ave Maria, tr: Ave Maria, de: Ave Maria }
+      - { en: Veni Creator Spiritus, tr: Veni Creator Spiritus, de: Veni Creator Spiritus }
+    answer: 0
+    fact:
+      en: "Later the witches’ round dance and the chant are heard at the same time, the dance in the strings and the chant in the brass."
+      tr: "Daha sonra cadıların halka dansı ile ilahi aynı anda duyulur: dans yaylılarda, ilahi bakırlarda."
+      de: "Später erklingen der Rundtanz der Hexen und der Gesang gleichzeitig: der Tanz in den Streichern, der Gesang im Blech."
+    links: [berlioz-symphonie-fantastique]
+    source: "app: content/en/pieces/berlioz-symphonie-fantastique.md (V, stops ≈ 3:25, ≈ 5:10, ≈ 8:00)"
+
+  - id: berlioz-symphonie-fantastique-q5
+    format: painting
+    difficulty: medium
+    image: berlioz-symphonie-fantastique
+    prompt:
+      en: "This painting goes with one of DailyClassical’s pieces. Which one?"
+      tr: "Bu tablo DailyClassical’daki eserlerden birine eşlik ediyor. Hangisine?"
+      de: "Dieses Gemälde gehört in DailyClassical zu einem der Werke. Zu welchem?"
+    options:
+      - { en: "Berlioz: Symphonie fantastique", tr: "Berlioz: Fantastik Senfoni", de: "Berlioz: Symphonie fantastique" }
+      - { en: "Mozart: Symphony No. 40", tr: "Mozart: 40. Senfoni", de: "Mozart: Sinfonie Nr. 40" }
+      - { en: "Smetana: Vltava", tr: "Smetana: Vltava", de: "Smetana: Die Moldau" }
+      - { en: "Beethoven: Symphony No. 6", tr: "Beethoven: 6. Senfoni", de: "Beethoven: Sinfonie Nr. 6" }
+    answer: 0
+    fact:
+      en: "Goya painted his Witches’ Sabbath in 1820–1823, within a decade of the symphony; it hangs in the Prado, Madrid."
+      tr: "Goya Cadılar Sabbatı’nı 1820–1823’te, senfoniden en fazla on yıl önce yaptı; tablo Madrid’deki Prado’da."
+      de: "Goya malte seinen Hexensabbat 1820–1823, keine zehn Jahre vor der Sinfonie; das Bild hängt im Prado in Madrid."
+    links: [berlioz-symphonie-fantastique]
+    source: "app: content/en/pieces/berlioz-symphonie-fantastique.md (painting, pairing_note); content/paintings.yaml"

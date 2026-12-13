@@ -1,0 +1,98 @@
+piece: schubert-piano-quintet-trout
+questions:
+  - id: schubert-piano-quintet-trout-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The “Trout” Quintet uses piano, violin, viola and cello, plus one instrument you rarely meet in chamber music. Which one?"
+      tr: "“Alabalık” Beşlisi’nde piyano, keman, viyola ve viyolonselin yanında oda müziğinde nadir görülen bir çalgı daha var. Hangisi?"
+      de: "Im „Forellenquintett“ spielen Klavier, Violine, Bratsche und Cello, dazu ein Instrument, das in der Kammermusik selten ist. Welches?"
+    options:
+      - { en: Double bass, tr: Kontrbas, de: Kontrabass }
+      - { en: Clarinet, tr: Klarnet, de: Klarinette }
+      - { en: Horn, tr: Korno, de: Horn }
+      - { en: Harp, tr: Arp, de: Harfe }
+    answer: 0
+    fact:
+      en: "With the double bass on the lowest notes, the cello is free to sing and the piano can play high and light, often in octaves."
+      tr: "En pes sesleri kontrbas üstlendiği için viyolonsel şarkı söyleyebiliyor, piyano da çoğu zaman oktavlarla tizde ve hafif çalabiliyor."
+      de: "Weil der Kontrabass die tiefsten Töne übernimmt, kann das Cello singen und das Klavier hoch und leicht spielen, oft in Oktaven."
+    links: [schubert-piano-quintet-trout]
+    source: "app: content/en/pieces/schubert-piano-quintet-trout.md (The big picture, Threads)"
+  - id: schubert-piano-quintet-trout-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The quintet’s nickname comes from variations on Schubert’s song “Die Forelle”. Which movement are they?"
+      tr: "Beşlinin takma adı, Schubert’in “Die Forelle” şarkısı üzerine yazılmış varyasyonlardan geliyor. Bunlar hangi bölüm?"
+      de: "Seinen Namen hat das Quintett von Variationen über Schuberts Lied „Die Forelle“. Welcher Satz ist das?"
+    options:
+      - { en: The first, tr: Birinci bölüm, de: Der erste }
+      - { en: The second, tr: İkinci bölüm, de: Der zweite }
+      - { en: The fourth, tr: Dördüncü bölüm, de: Der vierte }
+      - { en: The fifth, tr: Beşinci bölüm, de: Der fünfte }
+    answer: 2
+    fact:
+      en: "The quintet has five movements rather than four, and in the last variation the piano plays the song’s own rippling accompaniment."
+      tr: "Beşli alışılmış dört yerine beş bölümden oluşuyor; son varyasyonda piyano, şarkının kendi dalgalanan eşliğini çalıyor."
+      de: "Das Quintett hat fünf statt vier Sätze, und in der letzten Variation spielt das Klavier die plätschernde Begleitung des Liedes selbst."
+    links: [schubert-piano-quintet-trout]
+    source: "app: content/en/pieces/schubert-piano-quintet-trout.md (The big picture, IV)"
+  - id: schubert-piano-quintet-trout-q3
+    format: painting
+    difficulty: friendly
+    image: schubert-piano-quintet-trout
+    prompt:
+      en: "Which Schubert piece does this painting go with in DailyClassical?"
+      tr: "DailyClassical’da bu tablo Schubert’in hangi eseriyle eşleşiyor?"
+      de: "Zu welchem Werk von Schubert gehört dieses Gemälde in DailyClassical?"
+    options:
+      - { piece: schubert-piano-quintet-trout, en: "“Trout” Quintet", tr: "“Alabalık” Beşlisi", de: "„Forellenquintett“" }
+      - { piece: schubert-arpeggione-sonata, en: "“Arpeggione” Sonata", tr: "“Arpeggione” Sonatı", de: "„Arpeggione“-Sonate" }
+      - { piece: schubert-piano-sonata-21, en: Piano Sonata No. 21, tr: 21. Piyano Sonatı, de: Klaviersonate Nr. 21 }
+      - { piece: schubert-piano-trio-2, en: Piano Trio No. 2, tr: 2. Piyano Üçlüsü, de: Klaviertrio Nr. 2 }
+    answer: 0
+    fact:
+      en: "Carl Spitzweg’s “The Angler” (c. 1875) shows a fish being jerked out of a woodland brook, the scene of Schubert’s trout song."
+      tr: "Carl Spitzweg’in “Olta Balıkçısı” (y. 1875) tablosunda bir orman deresinden çekilen balık, Schubert’in alabalık şarkısındaki sahneyi anlatıyor."
+      de: "Carl Spitzwegs „Der Angler“ (um 1875) zeigt, wie ein Fisch aus einem Waldbach gezogen wird: die Szene aus Schuberts Forellenlied."
+    links: [schubert-piano-quintet-trout]
+    source: "app: content/en/pieces/schubert-piano-quintet-trout.md (painting, pairing_note); content/paintings.yaml"
+  - id: schubert-piano-quintet-trout-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In the town of Steyr, a wealthy music lover and amateur cellist asked Schubert for the quintet. Who was he?"
+      tr: "Steyr kasabasında varlıklı bir müziksever ve amatör çellist, Schubert’ten bu beşliyi istedi. Kimdi?"
+      de: "In der Kleinstadt Steyr wünschte sich ein wohlhabender Musikliebhaber und Amateurcellist das Quintett. Wer war es?"
+    options:
+      - { en: Sylvester Paumgartner, tr: Sylvester Paumgartner, de: Sylvester Paumgartner }
+      - { en: Johann Michael Vogl, tr: Johann Michael Vogl, de: Johann Michael Vogl }
+      - { en: Anton Diabelli, tr: Anton Diabelli, de: Anton Diabelli }
+      - { en: Leopold Kupelwieser, tr: Leopold Kupelwieser, de: Leopold Kupelwieser }
+    answer: 0
+    fact:
+      en: "Schubert was 22 and had spent the summer of 1819 walking and making music in Upper Austria with the singer Vogl."
+      tr: "Schubert 22 yaşındaydı; 1819 yazını şarkıcı Vogl’la Yukarı Avusturya’da yürüyüş yapıp müzikle geçirmişti."
+      de: "Schubert war 22 und hatte den Sommer 1819 mit dem Sänger Vogl wandernd und musizierend in Oberösterreich verbracht."
+    links: [schubert-piano-quintet-trout]
+    source: "app: content/en/pieces/schubert-piano-quintet-trout.md (The big picture); content/research/schubert-piano-quintet-trout.md"
+  - id: schubert-piano-quintet-trout-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "Schubert probably took the quintet’s line-up from music by another composer, arranged for the same five instruments. Whose?"
+      tr: "Schubert beşlinin kadrosunu büyük olasılıkla başka bir bestecinin aynı beş çalgı için düzenlenmiş eserlerinden aldı. Kimin?"
+      de: "Die Besetzung übernahm Schubert wohl von Werken eines anderen Komponisten, bearbeitet für dieselben fünf Instrumente. Von wem?"
+    options:
+      - { en: Johann Nepomuk Hummel, tr: Johann Nepomuk Hummel, de: Johann Nepomuk Hummel }
+      - { en: Joseph Haydn, tr: Joseph Haydn, de: Joseph Haydn }
+      - { en: Antonio Salieri, tr: Antonio Salieri, de: Antonio Salieri }
+      - { en: Luigi Boccherini, tr: Luigi Boccherini, de: Luigi Boccherini }
+    answer: 0
+    fact:
+      en: "The quintet was published only in 1829, a year after Schubert’s death."
+      tr: "Beşli ancak 1829’da, Schubert’in ölümünden bir yıl sonra yayımlandı."
+      de: "Das Quintett erschien erst 1829 im Druck, ein Jahr nach Schuberts Tod."
+    links: [schubert-piano-quintet-trout]
+    source: "app: content/en/pieces/schubert-piano-quintet-trout.md (The big picture); content/research/schubert-piano-quintet-trout.md (Hummel, cautious wording)"

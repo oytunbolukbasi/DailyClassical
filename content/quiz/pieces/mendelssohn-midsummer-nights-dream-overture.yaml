@@ -1,0 +1,101 @@
+piece: mendelssohn-midsummer-nights-dream-overture
+questions:
+  - id: mendelssohn-midsummer-nights-dream-overture-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Mendelssohn finished his A Midsummer Night’s Dream overture in August 1826. How old was he?"
+      tr: "Mendelssohn, Bir Yaz Gecesi Rüyası uvertürünü Ağustos 1826’da bitirdi. Kaç yaşındaydı?"
+      de: "Mendelssohn vollendete seine Ouvertüre zum Sommernachtstraum im August 1826. Wie alt war er?"
+    options:
+      - { en: "12", tr: "12", de: "12" }
+      - { en: "17", tr: "17", de: "17" }
+      - { en: "24", tr: "24", de: "24" }
+      - { en: "31", tr: "31", de: "31" }
+    answer: 1
+    fact:
+      en: "He had read the play at home in Berlin, in August Wilhelm Schlegel’s German translation, made with help from Ludwig Tieck."
+      tr: "Oyunu Berlin’deki evinde, August Wilhelm Schlegel’in Ludwig Tieck’in yardımıyla yaptığı Almanca çeviriden okumuştu."
+      de: "Er hatte das Stück im Berliner Elternhaus gelesen, in der Übersetzung von August Wilhelm Schlegel, die unter Mitwirkung von Ludwig Tieck entstand."
+    links: [mendelssohn-midsummer-nights-dream-overture]
+    source: "app: content/en/pieces/mendelssohn-midsummer-nights-dream-overture.md (The big picture)"
+
+  - id: mendelssohn-midsummer-nights-dream-overture-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "What opens the overture, and returns to close it like the door of a dream?"
+      tr: "Uvertürü ne açar ve bir rüyanın kapısı gibi en sonda yine ne kapatır?"
+      de: "Was eröffnet die Ouvertüre und schließt sie am Ende wieder wie die Tür eines Traums?"
+    options:
+      - { en: Four soft woodwind chords, tr: Dört yumuşak tahta üflemeli akoru, de: Vier leise Holzbläserakkorde }
+      - { en: A trumpet fanfare, tr: Bir trompet fanfarı, de: Eine Trompetenfanfare }
+      - { en: A timpani roll, tr: Bir timpani tremolosu, de: Ein Paukenwirbel }
+      - { en: A solo harp, tr: Solo bir arp, de: Eine Soloharfe }
+    answer: 0
+    fact:
+      en: "Right after the chords the fairies arrive: the violins, divided into many parts, scurry very fast and almost in a whisper."
+      tr: "Akorların hemen ardından periler gelir: birçok partiye bölünmüş kemanlar çok hızlı ve neredeyse fısıltıyla koşuşturur."
+      de: "Gleich nach den Akkorden kommen die Elfen: Die in viele Stimmen geteilten Violinen huschen sehr schnell und fast im Flüsterton."
+    links: [mendelssohn-midsummer-nights-dream-overture]
+    source: "app: content/en/pieces/mendelssohn-midsummer-nights-dream-overture.md (Main ideas; stops; Things to notice)"
+
+  - id: mendelssohn-midsummer-nights-dream-overture-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "With big leaps downwards, the strings imitate an animal from Shakespeare’s play. Which one?"
+      tr: "Yaylılar büyük aşağı sıçrayışlarla Shakespeare’in oyunundaki bir hayvanı taklit ediyor. Hangisini?"
+      de: "Mit großen Sprüngen abwärts ahmen die Streicher ein Tier aus Shakespeares Stück nach. Welches?"
+    options:
+      - { en: A donkey, tr: Eşek, de: Einen Esel }
+      - { en: A lion, tr: Aslan, de: Einen Löwen }
+      - { en: A dog, tr: Köpek, de: Einen Hund }
+      - { en: An owl, tr: Baykuş, de: Eine Eule }
+    answer: 0
+    fact:
+      en: "Sixteen years later Mendelssohn reused the bray for the workmen’s dance in his full music for the play."
+      tr: "On altı yıl sonra Mendelssohn, oyun için yazdığı müziğin tamamında bu anırmayı zanaatkârların dansında yeniden kullandı."
+      de: "Sechzehn Jahre später griff Mendelssohn das Schreien des Esels für den Tanz der Handwerker in seiner Schauspielmusik wieder auf."
+    links: [mendelssohn-midsummer-nights-dream-overture]
+    source: "app: content/en/pieces/mendelssohn-midsummer-nights-dream-overture.md (Main ideas; stops; Threads)"
+
+  - id: mendelssohn-midsummer-nights-dream-overture-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In 1843 the overture became the first number of Mendelssohn’s music for a staging of the play. Which famous piece is also part of it?"
+      tr: "Uvertür 1843’te Mendelssohn’un oyunun bir sahnelemesi için yazdığı müziğin ilk parçası oldu. Hangi ünlü parça da bu müziğe dahil?"
+      de: "1843 wurde die Ouvertüre die erste Nummer von Mendelssohns Musik zu einer Inszenierung des Stücks. Welches berühmte Stück gehört ebenfalls dazu?"
+    options:
+      - { en: Wedding March, tr: Düğün Marşı, de: Hochzeitsmarsch }
+      - { en: Radetzky March, tr: Radetzky Marşı, de: Radetzky-Marsch }
+      - { en: Turkish March, tr: Türk Marşı, de: Türkischer Marsch }
+      - { en: Funeral March, tr: Cenaze Marşı, de: Trauermarsch }
+    answer: 0
+    fact:
+      en: "The music was commissioned by King Frederick William IV of Prussia and first heard at Potsdam."
+      tr: "Bu müziği Prusya Kralı IV. Friedrich Wilhelm ısmarladı; ilk kez Potsdam’da duyuldu."
+      de: "In Auftrag gegeben hatte die Musik König Friedrich Wilhelm IV. von Preußen; sie erklang zuerst in Potsdam."
+    links: [mendelssohn-midsummer-nights-dream-overture]
+    source: "app: content/en/pieces/mendelssohn-midsummer-nights-dream-overture.md (The big picture)"
+
+  - id: mendelssohn-midsummer-nights-dream-overture-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "The score calls for a deep brass instrument with keys, often replaced by a tuba today. Which one?"
+      tr: "Partisyon, bugün çoğu zaman yerine tuba çalınan, klapeli, derin sesli bir bakır çalgı istiyor. Hangisi?"
+      de: "Die Partitur verlangt ein tiefes Blechblasinstrument mit Klappen, das heute oft durch eine Tuba ersetzt wird. Welches?"
+    options:
+      - { en: Ophicleide, tr: Ofiklayd, de: Ophikleide }
+      - { en: Cimbasso, tr: Cimbasso, de: Cimbasso }
+      - { en: Wagner tuba, tr: Wagner tubası, de: Wagnertuba }
+      - { en: Flugelhorn, tr: Flügelhorn, de: Flügelhorn }
+    answer: 0
+    fact:
+      en: "The overture was first played in Stettin, today Szczecin in Poland, in February 1827, conducted by Carl Loewe."
+      tr: "Uvertür ilk kez Şubat 1827’de Stettin’de (bugün Polonya’daki Szczecin) Carl Loewe yönetiminde çalındı."
+      de: "Die erste Aufführung fand im Februar 1827 in Stettin (heute Szczecin, Polen) statt, unter der Leitung von Carl Loewe."
+    links: [mendelssohn-midsummer-nights-dream-overture]
+    source: "app: content/en/pieces/mendelssohn-midsummer-nights-dream-overture.md (Main ideas; The big picture)"

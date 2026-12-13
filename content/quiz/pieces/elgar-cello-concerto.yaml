@@ -1,0 +1,102 @@
+piece: elgar-cello-concerto
+questions:
+  - id: elgar-cello-concerto-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Elgar’s Cello Concerto became famous only in the 1960s, through a recording by a cellist then aged 20. Who was she?"
+      tr: "Elgar’ın Viyolonsel Konçertosu ancak 1960’larda, o sırada 20 yaşında olan bir viyolonselcinin kaydıyla ünlendi. Kimdi?"
+      de: "Elgars Cellokonzert wurde erst in den 1960er-Jahren berühmt, durch die Aufnahme einer damals 20-jährigen Cellistin. Wer war es?"
+    options:
+      - { en: Guilhermina Suggia, tr: Guilhermina Suggia, de: Guilhermina Suggia }
+      - { en: Jacqueline du Pré, tr: Jacqueline du Pré, de: Jacqueline du Pré }
+      - { en: Raya Garbousova, tr: Raya Garbousova, de: Raya Garbousova }
+      - { en: Zara Nelsova, tr: Zara Nelsova, de: Zara Nelsova }
+    answer: 1
+    fact:
+      en: "She recorded it with John Barbirolli and the London Symphony Orchestra at Kingsway Hall, London, on 19 August 1965."
+      tr: "Kaydı 19 Ağustos 1965’te Londra’daki Kingsway Hall’da, John Barbirolli ve Londra Senfoni Orkestrası’yla yaptı."
+      de: "Sie nahm es am 19. August 1965 in der Londoner Kingsway Hall mit John Barbirolli und dem London Symphony Orchestra auf."
+    links: [elgar-cello-concerto]
+    source: "app: content/en/pieces/elgar-cello-concerto.md (The big picture; I. In this recording); content/research/elgar-cello-concerto.md §1, §4"
+
+  - id: elgar-cello-concerto-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the first movement, the soloist does not play the sad, swaying main theme first. Which section of the orchestra introduces it?"
+      tr: "Birinci bölümde hüzünlü, salınan ana temayı ilk çalan solist değil. Onu orkestranın hangi grubu tanıtıyor?"
+      de: "Im ersten Satz spielt nicht das Solocello das traurige, wiegende Hauptthema zuerst. Welche Orchestergruppe stellt es vor?"
+    options:
+      - { en: First violins, tr: Birinci kemanlar, de: Erste Violinen }
+      - { en: Clarinets, tr: Klarnetler, de: Klarinetten }
+      - { en: Violas, tr: Viyolalar, de: Bratschen }
+      - { en: Horns, tr: Kornolar, de: Hörner }
+    answer: 2
+    fact:
+      en: "Before that, the cello opens the concerto alone with loud, proud chords like a speech, marked *nobilmente*, “nobly”; they return just before the end."
+      tr: "Bundan önce konçertoyu viyolonsel tek başına, bir konuşma gibi gür, gururlu akorlarla açar; *nobilmente*, yani “soylu” işaretli bu akorlar sona az kala geri döner."
+      de: "Zuvor eröffnet das Cello das Konzert allein mit lauten, stolzen Akkorden wie eine Rede, bezeichnet *nobilmente*, „edel“; kurz vor dem Schluss sind sie wieder da."
+    links: [elgar-cello-concerto]
+    source: "app: content/en/pieces/elgar-cello-concerto.md (I. Summary, Main ideas, Things to notice; Threads); content/research/elgar-cello-concerto.md §4"
+
+  - id: elgar-cello-concerto-q3
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The first performance of Elgar’s Cello Concerto, in October 1919, was a disaster. Why?"
+      tr: "Elgar’ın Viyolonsel Konçertosu’nun Ekim 1919’daki ilk seslendirmesi bir felaketti. Neden?"
+      de: "Die Uraufführung von Elgars Cellokonzert im Oktober 1919 geriet zum Fiasko. Warum?"
+    options:
+      - { en: The soloist fell ill that day, tr: Solist o gün hastalandı, de: Der Solist erkrankte an dem Tag }
+      - { en: The orchestral parts arrived late, tr: Orkestra partileri geç geldi, de: Die Orchesterstimmen kamen zu spät }
+      - { en: The cello was damaged in transit, tr: Viyolonsel yolda hasar gördü, de: Das Cello war beim Transport beschädigt }
+      - { en: Another conductor used up the rehearsal, tr: Başka bir şef prova süresini tüketti, de: Ein anderer Dirigent probte zu lange }
+    answer: 3
+    fact:
+      en: "The soloist was Felix Salmond; the critic Ernest Newman still called the music “lovely stuff, very simple”."
+      tr: "Solist Felix Salmond’du; eleştirmen Ernest Newman yine de müziği “çok güzel, çok yalın” buldu."
+      de: "Solist war Felix Salmond; der Kritiker Ernest Newman nannte die Musik trotzdem „herrlich, ganz schlicht“."
+    links: [elgar-cello-concerto]
+    source: "app: content/en/pieces/elgar-cello-concerto.md (The big picture); content/research/elgar-cello-concerto.md §4"
+
+  - id: elgar-cello-concerto-q4
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Elgar finished the Cello Concerto in 1919, after writing three chamber works in the same place. Where was he?"
+      tr: "Elgar Viyolonsel Konçertosu’nu 1919’da, aynı yerde üç oda müziği eseri yazdıktan sonra bitirdi. Neredeydi?"
+      de: "Elgar vollendete das Cellokonzert 1919, nachdem er am selben Ort drei Kammermusikwerke geschrieben hatte. Wo war er?"
+    options:
+      - { en: A cottage in the Sussex woods, tr: Sussex ormanlarında bir kulübe, de: Ein Häuschen in den Wäldern von Sussex }
+      - { en: A villa on Lake Como, tr: Como Gölü kıyısında bir villa, de: Eine Villa am Comer See }
+      - { en: A seaside hotel in Cornwall, tr: Cornwall’da bir sahil oteli, de: Ein Hotel an der Küste Cornwalls }
+      - { en: A flat in central London, tr: Londra’nın merkezinde bir daire, de: Eine Wohnung mitten in London }
+    answer: 0
+    fact:
+      en: "The cottage was Brinkwells, and the three works written there were his Violin Sonata, String Quartet and Piano Quintet."
+      tr: "Kulübenin adı Brinkwells’ti; orada yazılan üç eser Keman Sonatı, Yaylı Çalgılar Dörtlüsü ve Piyanolu Beşli’ydi."
+      de: "Das Häuschen hieß Brinkwells; dort entstanden die Violinsonate, das Streichquartett und das Klavierquintett."
+    links: [elgar-cello-concerto]
+    source: "app: content/en/pieces/elgar-cello-concerto.md (The big picture); content/research/elgar-cello-concerto.md §4 (Brinkwells; the three chamber works named there)"
+
+  - id: elgar-cello-concerto-q5
+    format: painting
+    difficulty: medium
+    image: elgar-cello-concerto
+    prompt:
+      en: "This pale sun over a shattered wood on the Western Front, painted in 1918, goes with a concerto in DailyClassical. Which one?"
+      tr: "Batı Cephesi’nde parçalanmış bir ormanın üstündeki bu solgun güneş 1918’de resmedildi ve DailyClassical’da bir konçertoya eşlik ediyor. Hangisine?"
+      de: "Diese fahle Sonne über einem zerschossenen Wald an der Westfront, gemalt 1918, gehört in DailyClassical zu einem Konzert. Zu welchem?"
+    options:
+      - { en: "Dvořák – Cello Concerto in B minor", tr: "Dvořák – Si minör Viyolonsel Konçertosu", de: "Dvořák – Cellokonzert h-Moll", piece: dvorak-cello-concerto }
+      - { en: "Elgar – Violin Concerto in B minor", tr: "Elgar – Si minör Keman Konçertosu", de: "Elgar – Violinkonzert h-Moll", piece: elgar-violin-concerto }
+      - { en: "Elgar – Cello Concerto in E minor", tr: "Elgar – Mi minör Viyolonsel Konçertosu", de: "Elgar – Cellokonzert e-Moll", piece: elgar-cello-concerto }
+      - { en: "Sibelius – Violin Concerto in D minor", tr: "Sibelius – Re minör Keman Konçertosu", de: "Sibelius – Violinkonzert d-Moll", piece: sibelius-violin-concerto }
+    answer: 2
+    fact:
+      en: "Paul Nash, a soldier-artist, called it *We Are Making a New World*; Elgar’s concerto mourns a lost world in a much quieter voice."
+      tr: "Asker-ressam Paul Nash tabloya *Yeni Bir Dünya Kuruyoruz* adını verdi; Elgar’ın konçertosu kaybolmuş bir dünyanın yasını çok daha alçak bir sesle tutar."
+      de: "Der Maler Paul Nash, selbst Soldat, nannte das Bild *Wir schaffen eine neue Welt*; Elgars Konzert betrauert eine verlorene Welt mit viel leiserer Stimme."
+    links: [elgar-cello-concerto]
+    source: "app: content/en/pieces/elgar-cello-concerto.md (painting, pairing_note); content/research/elgar-cello-concerto.md §3"

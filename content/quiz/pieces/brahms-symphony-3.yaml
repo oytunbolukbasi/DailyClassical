@@ -1,0 +1,101 @@
+piece: brahms-symphony-3
+questions:
+  - id: brahms-symphony-3-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The Third opens with F–A-flat–F, usually read as Brahms’s motto “frei aber froh”, “free but happy”. It answers whose motto?"
+      tr: "Üçüncü Senfoni Fa–La bemol–Fa ile açılır; bu notalar genellikle Brahms’ın “frei aber froh”, “özgür ama mutlu” mottosu olarak okunur. Kimin mottosuna yanıt?"
+      de: "Die Dritte beginnt mit F–As–F, meist gedeutet als Brahms’ Wahlspruch „frei aber froh“. Auf wessen Motto antwortet er?"
+    options:
+      - { en: Joseph Joachim, tr: Joseph Joachim, de: Joseph Joachim }
+      - { en: Robert Schumann, tr: Robert Schumann, de: Robert Schumann }
+      - { en: Clara Schumann, tr: Clara Schumann, de: Clara Schumann }
+      - { en: Hans von Bülow, tr: Hans von Bülow, de: Hans von Bülow }
+    answer: 0
+    fact:
+      en: "Joachim’s motto was “frei aber einsam”, “free but lonely”; Brahms himself never explained the three notes."
+      tr: "Joachim’in mottosu “frei aber einsam”, yani “özgür ama yalnız” idi; Brahms bu üç notayı hiç açıklamadı."
+      de: "Joachims Motto lautete „frei aber einsam“; Brahms selbst hat die drei Töne nie erklärt."
+    links: [brahms-symphony-3]
+    source: "app: content/en/pieces/brahms-symphony-3.md (The big picture); content/research/brahms-symphony-3.md"
+
+  - id: brahms-symphony-3-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "What is unusual about how all four movements of Brahms’s Third Symphony end?"
+      tr: "Brahms’ın 3. Senfonisi’nin dört bölümünün de bitişinde alışılmadık olan ne?"
+      de: "Was ist ungewöhnlich daran, wie alle vier Sätze von Brahms’ 3. Sinfonie enden?"
+    options:
+      - { en: "They all end quietly", tr: "Hepsi sessizce biter", de: "Alle enden leise" }
+      - { en: "They all end with a drum roll", tr: "Hepsi bir timpani tremolosuyla biter", de: "Alle enden mit einem Paukenwirbel" }
+      - { en: "They all end with a solo violin", tr: "Hepsi solo bir kemanla biter", de: "Alle enden mit einer Solovioline" }
+      - { en: "They all end in a minor key", tr: "Hepsi minör bir tonda biter", de: "Alle enden in Moll" }
+    answer: 0
+    fact:
+      en: "It is also the shortest of Brahms’s four symphonies."
+      tr: "Aynı zamanda Brahms’ın dört senfonisinin en kısasıdır."
+      de: "Die Dritte ist außerdem die kürzeste der vier Sinfonien von Brahms."
+    links: [brahms-symphony-3]
+    source: "app: content/en/pieces/brahms-symphony-3.md (The big picture); content/research/brahms-symphony-3.md"
+
+  - id: brahms-symphony-3-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Brahms wrote his Third Symphony in the summer of 1883, aged 50. Where?"
+      tr: "Brahms 3. Senfonisi’ni 1883 yazında, 50 yaşındayken yazdı. Nerede?"
+      de: "Brahms schrieb seine 3. Sinfonie im Sommer 1883, mit 50 Jahren. Wo?"
+    options:
+      - { en: "Wiesbaden, on the Rhine", tr: "Ren kıyısında, Wiesbaden", de: "Wiesbaden am Rhein" }
+      - { en: "Pörtschach, on the Wörthersee", tr: "Wörthersee kıyısında, Pörtschach", de: "Pörtschach am Wörthersee" }
+      - { en: "Karlsruhe", tr: "Karlsruhe", de: "Karlsruhe" }
+      - { en: "Meiningen", tr: "Meiningen", de: "Meiningen" }
+    answer: 0
+    fact:
+      en: "The Vienna Philharmonic under Hans Richter gave the first performance in Vienna on 2 December 1883."
+      tr: "İlk seslendirmeyi 2 Aralık 1883’te Viyana’da, Hans Richter yönetimindeki Viyana Filarmoni Orkestrası yaptı."
+      de: "Die Uraufführung spielten die Wiener Philharmoniker unter Hans Richter am 2. Dezember 1883 in Wien."
+    links: [brahms-symphony-3]
+    source: "app: content/en/pieces/brahms-symphony-3.md (The big picture); content/research/brahms-symphony-3.md"
+
+  - id: brahms-symphony-3-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Hans Richter, who conducted the premiere, compared Brahms’s Third with a Beethoven symphony. What did he call it?"
+      tr: "İlk seslendirmeyi yöneten Hans Richter, Brahms’ın Üçüncüsünü bir Beethoven senfonisine benzetti. Ona ne dedi?"
+      de: "Hans Richter, der die Uraufführung dirigierte, verglich Brahms’ Dritte mit einer Sinfonie Beethovens. Wie nannte er sie?"
+    options:
+      - { en: "Brahms’s “Eroica”", tr: "Brahms’ın “Eroica”sı", de: "Brahms’ „Eroica“" }
+      - { en: "Brahms’s “Pastoral”", tr: "Brahms’ın “Pastoral”i", de: "Brahms’ „Pastorale“" }
+      - { en: "Brahms’s “Choral”", tr: "Brahms’ın “Koral”i", de: "Brahms’ „Chorsinfonie“" }
+      - { en: "Brahms’s “Fate”", tr: "Brahms’ın “Kader”i", de: "Brahms’ „Schicksalssinfonie“" }
+    answer: 0
+    fact:
+      en: "The critic Eduard Hanslick thought it “artistically the most nearly perfect” of Brahms’s symphonies so far."
+      tr: "Eleştirmen Eduard Hanslick onu Brahms’ın o güne kadarki senfonilerinin “sanatsal olarak en kusursuzu” saydı."
+      de: "Für den Kritiker Eduard Hanslick war sie von Brahms’ bisherigen Sinfonien die „künstlerisch vollkommenste“."
+    links: [brahms-symphony-3]
+    source: "app: content/en/pieces/brahms-symphony-3.md (The big picture); content/research/brahms-symphony-3.md"
+
+  - id: brahms-symphony-3-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "What returns softly in the very last bars of Brahms’s Third Symphony?"
+      tr: "Brahms’ın 3. Senfonisi’nin son ölçülerinde yumuşakça geri dönen ne?"
+      de: "Was kehrt in den letzten Takten von Brahms’ 3. Sinfonie leise wieder?"
+    options:
+      - { en: "The first movement’s main theme", tr: "İlk bölümün ana teması", de: "Das Hauptthema des ersten Satzes" }
+      - { en: "A Bach chorale", tr: "Bir Bach korali", de: "Ein Choral von Bach" }
+      - { en: "The horn call of his First", tr: "1. Senfoni’nin korno çağrısı", de: "Der Hornruf seiner 1. Sinfonie" }
+      - { en: "A Hungarian dance tune", tr: "Bir Macar dansı ezgisi", de: "Eine ungarische Tanzweise" }
+    answer: 0
+    fact:
+      en: "The finale also brings back the solemn chorale of the second movement, now in the trombones."
+      tr: "Final, ikinci bölümün ağırbaşlı koralini de geri getirir; bu kez trombonlarda."
+      de: "Das Finale bringt auch den feierlichen Choral des zweiten Satzes zurück, jetzt in den Posaunen."
+    links: [brahms-symphony-3]
+    source: "app: content/en/pieces/brahms-symphony-3.md (IV; Threads); content/research/brahms-symphony-3.md"

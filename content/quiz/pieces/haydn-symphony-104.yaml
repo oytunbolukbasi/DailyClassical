@@ -1,0 +1,96 @@
+piece: haydn-symphony-104
+questions:
+  - id: haydn-symphony-104-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "What is special about Haydn’s Symphony No. 104, the “London”, among all his symphonies?"
+      tr: "Haydn’ın 104. Senfonisi “Londra”yı onun bütün senfonileri arasında özel kılan ne?"
+      de: "Was ist an Haydns Sinfonie Nr. 104, der „Londoner“, unter all seinen Sinfonien besonders?"
+    options:
+      - { en: "It is his last symphony", tr: "Son senfonisi", de: "Sie ist seine letzte Sinfonie" }
+      - { en: "It is his first London symphony", tr: "İlk Londra senfonisi", de: "Sie ist seine erste Londoner Sinfonie" }
+      - { en: "It is his only minor-key symphony", tr: "Minör tondaki tek senfonisi", de: "Sie ist seine einzige Moll-Sinfonie" }
+      - { en: "It has a part for choir", tr: "Koro partisi var", de: "Sie hat einen Chorpart" }
+    answer: 0
+    fact:
+      en: "Haydn wrote twelve symphonies for London audiences, invited there by the violinist and impresario Johann Peter Salomon."
+      tr: "Haydn, kemancı ve konser girişimcisi Johann Peter Salomon’un davetiyle gittiği Londra’nın dinleyicileri için on iki senfoni yazdı."
+      de: "Haydn schrieb zwölf Sinfonien für das Londoner Publikum, eingeladen vom Geiger und Impresario Johann Peter Salomon."
+    links: [haydn-symphony-104]
+    source: "app: content/en/pieces/haydn-symphony-104.md"
+  - id: haydn-symphony-104-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The finale opens with a sound from the countryside under a lively, folk-like tune. What is it?"
+      tr: "Final, canlı ve halk ezgisi tadında bir melodinin altında kırlardan gelen bir sesle açılır. Nedir bu ses?"
+      de: "Das Finale beginnt unter einer lebhaften, volkstümlichen Melodie mit einem Klang vom Land. Mit welchem?"
+    options:
+      - { en: "A bagpipe-like drone", tr: "Gayda gibi bir dem sesi", de: "Ein Bordun wie beim Dudelsack" }
+      - { en: "Cowbells", tr: "İnek çanları", de: "Kuhglocken" }
+      - { en: "Birdsong in the flutes", tr: "Flütlerde kuş sesleri", de: "Vogelrufe in den Flöten" }
+      - { en: "A hunting-horn call", tr: "Bir av borusu çağrısı", de: "Ein Jagdhornsignal" }
+    answer: 0
+    fact:
+      en: "The tune is often said to come from a Croatian folk song, but that claim is disputed."
+      tr: "Ezginin bir Hırvat halk şarkısından geldiği sık sık söylenir ama bu iddia tartışmalıdır."
+      de: "Oft heißt es, die Melodie stamme aus einem kroatischen Volkslied, doch das ist umstritten."
+    links: [haydn-symphony-104]
+    source: "app: content/en/pieces/haydn-symphony-104.md; content/research/haydn-symphony-104.md"
+  - id: haydn-symphony-104-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the first movement’s Allegro, what does Haydn do where a second theme would normally appear?"
+      tr: "Birinci bölümün Allegro’sunda, normalde ikinci temanın geleceği yerde Haydn ne yapar?"
+      de: "Was tut Haydn im Allegro des ersten Satzes an der Stelle, wo normalerweise ein zweites Thema käme?"
+    options:
+      - { en: "Brings back the first tune", tr: "İlk ezgiyi geri getirir", de: "Er bringt die erste Melodie zurück" }
+      - { en: "Quotes an English song", tr: "Bir İngiliz şarkısından alıntı yapar", de: "Er zitiert ein englisches Lied" }
+      - { en: "Gives the timpani a solo", tr: "Timpaniye solo verir", de: "Er gibt den Pauken ein Solo" }
+      - { en: "Returns to the slow opening", tr: "Ağır girişe geri döner", de: "Er kehrt zur langsamen Einleitung zurück" }
+    answer: 0
+    fact:
+      en: "The symphony opens with the whole orchestra on two bare notes, D and A, which leave it open whether the music is major or minor."
+      tr: "Senfoni bütün orkestranın çaldığı iki çıplak notayla, Re ve La ile açılır; bu iki nota müziğin majör mü minör mü olduğunu açık bırakır."
+      de: "Die Sinfonie beginnt mit dem ganzen Orchester auf zwei leeren Tönen, D und A, die offenlassen, ob die Musik Dur oder Moll ist."
+    links: [haydn-symphony-104]
+    source: "app: content/en/pieces/haydn-symphony-104.md"
+  - id: haydn-symphony-104-q4
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Haydn noted in his diary that a single evening’s concert in London in 1795 earned him 4,000 gulden."
+      tr: "Efsane mi, gerçek mi? Haydn günlüğüne, 1795’te Londra’daki tek bir akşamlık konserden 4.000 gulden kazandığını yazdı."
+      de: "Mythos oder Wahrheit? Haydn notierte, dass ihm ein einziger Konzertabend in London 1795 4.000 Gulden einbrachte."
+    answer: fact
+    verdict:
+      en: "Fact. He wrote that the audience was delighted and added: “such a thing is possible only in England.”"
+      tr: "Gerçek. Dinleyicilerin çok memnun kaldığını yazdı ve ekledi: “Böyle bir şey ancak İngiltere’de mümkün.”"
+      de: "Wahrheit. Er notierte, das Publikum sei äußerst zufrieden gewesen, und fügte hinzu, so etwas sei nur in England möglich."
+    fact:
+      en: "The concert, of Haydn’s own music, took place at the King’s Theatre on 4 May 1795."
+      tr: "Haydn’ın kendi eserlerinden oluşan konser 4 Mayıs 1795’te King’s Theatre’da yapıldı."
+      de: "Das Konzert mit Haydns eigener Musik fand am 4. Mai 1795 im King’s Theatre statt."
+    links: [haydn-symphony-104]
+    source: "app: content/en/pieces/haydn-symphony-104.md; content/research/haydn-symphony-104.md"
+  - id: haydn-symphony-104-q5
+    format: four
+    difficulty: hard
+    prompt:
+      en: "All twelve of Haydn’s London symphonies were written for London. In Germany, No. 104 is often named after someone instead. Who?"
+      tr: "Haydn’ın on iki Londra senfonisinin hepsi Londra için yazıldı. Almanya’da 104. Senfoni çoğu zaman bir kişinin adıyla anılır. Kimin?"
+      de: "Alle zwölf Londoner Sinfonien Haydns entstanden für London. In Deutschland ist Nr. 104 deshalb oft nach einer Person benannt. Nach wem?"
+    options:
+      - { en: "Johann Peter Salomon", tr: "Johann Peter Salomon", de: "Johann Peter Salomon" }
+      - { en: "King George III", tr: "Kral III. George", de: "König Georg III." }
+      - { en: "Prince Esterházy", tr: "Prens Esterházy", de: "Fürst Esterházy" }
+      - { en: "Wolfgang Amadeus Mozart", tr: "Wolfgang Amadeus Mozart", de: "Wolfgang Amadeus Mozart" }
+    answer: 0
+    fact:
+      en: "Salomon, a violinist and impresario, invited Haydn to London twice, in 1791–92 and 1794–95."
+      tr: "Kemancı ve konser girişimcisi Salomon, Haydn’ı iki kez Londra’ya davet etti: 1791–92’de ve 1794–95’te."
+      de: "Salomon, Geiger und Impresario, holte Haydn zweimal nach London, 1791–1792 und 1794–1795."
+    links: [haydn-symphony-104]
+    source: "app: content/en/pieces/haydn-symphony-104.md"
