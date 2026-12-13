@@ -97,7 +97,8 @@ import kotlin.math.abs
 @Composable
 fun PieceScreen(
     id: String, content: ContentRepository,
-    onBack: () -> Unit, onOpenComposer: (String) -> Unit, onOpenArtwork: (Piece) -> Unit,
+    onBack: () -> Unit, onOpenComposer: (String, String) -> Unit, onOpenArtwork: (Piece) -> Unit,
+    onOpenGlossary: (co.dailyclassical.app.data.PieceDocument) -> Unit,
 ) {
     var piece by remember(id) { mutableStateOf(content.cached(id)) }
     var error by remember(id) { mutableStateOf<ApiError?>(null) }
@@ -108,7 +109,7 @@ fun PieceScreen(
     val p = DC.palette
     Box(Modifier.fillMaxSize().background(p.background)) {
         when {
-            piece != null -> PieceContent(piece!!, onBack, onOpenComposer, onOpenArtwork)
+            piece != null -> PieceContent(piece!!, onBack, onOpenComposer, onOpenArtwork, onOpenGlossary)
             error != null -> PieceFailed(error!!, onBack) { attempt++ }
             else -> PieceSkeleton()
         }
@@ -126,7 +127,10 @@ private data class Span(val top: Float, val bottom: Float) {
 }
 
 @Composable
-private fun PieceContent(piece: Piece, onBack: () -> Unit, onOpenComposer: (String) -> Unit, onOpenArtwork: (Piece) -> Unit) {
+private fun PieceContent(
+    piece: Piece, onBack: () -> Unit, onOpenComposer: (String, String) -> Unit, onOpenArtwork: (Piece) -> Unit,
+    onOpenGlossary: (co.dailyclassical.app.data.PieceDocument) -> Unit,
+) {
     val p = DC.palette
     val density = LocalDensity.current
     val context = LocalContext.current
@@ -155,6 +159,9 @@ private fun PieceContent(piece: Piece, onBack: () -> Unit, onOpenComposer: (Stri
             val h = anchors[Anchor.Header(1)] ?: return@derivedStateOf false
             h.top - scroll.value <= barBottom
         } }
+        // Past the painting the page runs under the circles: they get the soft top fade (iOS scroll-edge effect).
+        val heroPx = with(density) { heroHeight.toPx() } + statusTop
+        val overText by remember { derivedStateOf { scroll.value > heroPx - barBottom } }
         val readingLine by remember { derivedStateOf { scroll.value + (barBottom + viewport) / 2 } }
         val trackedMovement by remember { derivedStateOf {
             movements.lastOrNull { m -> (anchors[Anchor.Header(m.index)]?.top ?: Float.MAX_VALUE) - scroll.value <= barBottom + 1 }?.index ?: 1
@@ -176,7 +183,7 @@ private fun PieceContent(piece: Piece, onBack: () -> Unit, onOpenComposer: (Stri
             scope.launch { scroll.animateScrollTo((top - barBottom).toInt().coerceAtLeast(0)) }
         }
         val current = jumpTarget ?: trackedMovement
-        co.dailyclassical.app.ui.SystemBarIcons(darkIcons = docked)
+        co.dailyclassical.app.ui.SystemBarIcons(darkIcons = overText)
 
         Column(Modifier.fillMaxSize().verticalScroll(scroll)) {
             PieceHeader(piece, heroHeight, onOpenComposer, onOpenArtwork)
@@ -225,7 +232,7 @@ private fun PieceContent(piece: Piece, onBack: () -> Unit, onOpenComposer: (Stri
         }
 
         // Top: a soft fade once reading (E3), then the circles' row.
-        val fade by animateFloatAsState(if (docked) 1f else 0f, tween(200), label = "fade")
+        val fade by animateFloatAsState(if (overText) 1f else 0f, tween(200), label = "fade")
         Box(
             Modifier.fillMaxWidth().height(with(density) { (barBottom + 24.dp.toPx()).toDp() }).alpha(fade)
                 .background(Brush.verticalGradient(0f to p.background, 0.75f to p.background, 1f to p.background.copy(alpha = 0f)))
@@ -248,7 +255,7 @@ private fun PieceContent(piece: Piece, onBack: () -> Unit, onOpenComposer: (Stri
                     CircleButton(R.drawable.ic_expand, stringResource(R.string.piece_view_artwork), iconSize = 20.dp) { onOpenArtwork(piece) }
                 }
             } else {
-                CircleButton(R.drawable.ic_glossary_book, stringResource(R.string.piece_glossary), iconSize = 20.dp, onClick = {})
+                CircleButton(R.drawable.ic_glossary_book, stringResource(R.string.piece_glossary), iconSize = 20.dp) { onOpenGlossary(piece.document) }
             }
         }
 
@@ -304,7 +311,7 @@ private fun MovementSwitcher(movements: List<Movement>, current: Int, modifier: 
 }
 
 @Composable
-private fun PieceHeader(piece: Piece, heroHeight: Dp, onOpenComposer: (String) -> Unit, onOpenArtwork: (Piece) -> Unit) {
+private fun PieceHeader(piece: Piece, heroHeight: Dp, onOpenComposer: (String, String) -> Unit, onOpenArtwork: (Piece) -> Unit) {
     val p = DC.palette
     Column {
         PaintingImage(
@@ -315,7 +322,7 @@ private fun PieceHeader(piece: Piece, heroHeight: Dp, onOpenComposer: (String) -
         )
         piece.painting?.let { Box(Modifier.gutter().padding(top = 14.dp)) { PaintingCaption(it) } }
         Column(Modifier.gutter().padding(top = 26.dp), verticalArrangement = Arrangement.spacedBy(10.dp)) {
-            ComposerLink(piece.composer.name) { onOpenComposer(piece.composer.id) }
+            ComposerLink(piece.composer.name) { onOpenComposer(piece.composer.id, piece.composer.name) }
             Text(piece.headerTitle, style = Typography.titleXL, color = p.ink, modifier = Modifier.semantics { heading() })
             Text(
                 stringResource(R.string.piece_meta, piece.year.toString(), pluralStringResource(R.plurals.minutes, piece.durationMin, piece.durationMin)),

@@ -57,6 +57,11 @@ import androidx.compose.animation.slideInHorizontally
 import androidx.compose.animation.slideOutHorizontally
 import androidx.compose.animation.togetherWith
 import androidx.compose.runtime.mutableStateListOf
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.CompositionLocalProvider
+import co.dailyclassical.app.ui.components.LocalGlossaryTap
+import co.dailyclassical.app.ui.sheets.Sheet
+import co.dailyclassical.app.ui.sheets.SheetHost
 import androidx.compose.runtime.saveable.rememberSaveableStateHolder
 import co.dailyclassical.app.ui.theme.DC
 import co.dailyclassical.app.ui.theme.Spacing
@@ -90,6 +95,8 @@ fun RootScreen(content: ContentRepository) {
         Unit
     }
     BackHandler(enabled = stack.isNotEmpty()) { pop() }
+    var sheet by remember { mutableStateOf<Sheet?>(null) }
+    val openComposer = { id: String, name: String -> sheet = Sheet.ComposerPage(id, name) }
     // Today's painting runs under the status bar: light icons there; screens over images set their own.
     if (stack.isEmpty()) SystemBarIcons(darkIcons = tab != 0)
 
@@ -105,10 +112,15 @@ fun RootScreen(content: ContentRepository) {
                 label = "stack",
             ) { (route, depth) ->
                 saveable.SaveableStateProvider("$tab/$depth") { when (route) {
-                    is Route.Piece -> PieceScreen(route.id, content, onBack = pop, onOpenComposer = {}, onOpenArtwork = { push(Route.Artwork(it)) })
+                    is Route.Piece -> CompositionLocalProvider(LocalGlossaryTap provides { sheet = Sheet.Term(it) }) {
+                        PieceScreen(
+                            route.id, content, onBack = pop, onOpenComposer = openComposer,
+                            onOpenArtwork = { push(Route.Artwork(it)) }, onOpenGlossary = { sheet = Sheet.PieceGlossary(it) },
+                        )
+                    }
                     is Route.Artwork -> ArtworkViewer(route.piece, onClose = pop)
                     null -> when (Tab.entries[tab]) {
-                        Tab.Today -> TodayScreen(content, onOpenPiece = { push(Route.Piece(it)) }, onOpenComposer = {})
+                        Tab.Today -> TodayScreen(content, onOpenPiece = { push(Route.Piece(it)) }, onOpenComposer = openComposer)
                         else -> Placeholder(stringResource(Tab.entries[tab].label))
                     }
                 } }
@@ -117,6 +129,7 @@ fun RootScreen(content: ContentRepository) {
         // Hidden on pushed screens, as on iOS (the piece is a reading page).
         if (stack.isEmpty()) BottomBar(selected = tab, onSelect = { if (it == tab) stack.clear() else tab = it })
     }
+    SheetHost(sheet, content, onDismiss = { sheet = null }, onPresent = { sheet = it }, onOpenPiece = { push(Route.Piece(it)) })
 }
 
 /** Status-bar icon colour for the screen on top (light icons over paintings). */

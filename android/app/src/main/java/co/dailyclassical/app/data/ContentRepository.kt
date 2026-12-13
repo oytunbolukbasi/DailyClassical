@@ -1,6 +1,7 @@
 package co.dailyclassical.app.data
 
 import kotlinx.coroutines.flow.MutableStateFlow
+import kotlinx.coroutines.launch
 import kotlinx.coroutines.flow.StateFlow
 import java.time.LocalDate
 import java.util.Locale
@@ -39,6 +40,22 @@ class ContentRepository(private val api: ApiClient) {
             return
         }
         try { _days.value = api.schedule(todayDay, language) } catch (_: ApiError) {}
+        loadCatalog()
+    }
+
+    private val _library = MutableStateFlow<Load<List<PieceSummary>>>(Load.Loading)
+    /** Published pieces, newest first (the Library). */
+    val library: StateFlow<Load<List<PieceSummary>>> = _library
+    private val _composers = MutableStateFlow<Map<String, Composer>>(emptyMap())
+    val composers: StateFlow<Map<String, Composer>> = _composers
+    private val _glossary = MutableStateFlow<Map<String, GlossaryTerm>>(emptyMap())
+    val glossary: StateFlow<Map<String, GlossaryTerm>> = _glossary
+
+    /** Library, composers and glossary: loaded once after Today, refreshed by [loadCatalog]. */
+    suspend fun loadCatalog() = kotlinx.coroutines.coroutineScope {
+        launch { try { _library.value = Load.Loaded(api.pieces(language)) } catch (e: ApiError) { if (_library.value !is Load.Loaded) _library.value = Load.Failed(e) } }
+        launch { try { _composers.value = api.composers(language).associateBy { it.id } } catch (_: ApiError) {} }
+        launch { try { _glossary.value = api.glossary(language).associateBy { it.id } } catch (_: ApiError) {} }
     }
 
     fun cached(id: String): Piece? = pieces[id]

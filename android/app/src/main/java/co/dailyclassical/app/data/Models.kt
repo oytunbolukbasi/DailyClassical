@@ -164,3 +164,66 @@ data class ScheduledDay(val day: String, val pieceId: String)
 
 @Serializable
 data class ScheduleResponse(val days: List<ScheduledDay> = emptyList())
+
+@Serializable
+data class PieceSummary(
+    val id: String,
+    val contentLocale: String,
+    val composer: ComposerRef,
+    val title: String,
+    val catalogue: String? = null,
+    val keyLabel: String? = null,
+    val year: Int,
+    val era: String,
+    val form: String? = null,
+    val durationMin: Int,
+    val movementCount: Int,
+    val hook: String,
+    val painting: Painting? = null,
+    val publishDate: String? = null,
+)
+
+@Serializable
+data class PiecesResponse(val pieces: List<PieceSummary> = emptyList())
+
+@Serializable
+data class Composer(
+    val id: String,
+    val name: String,
+    val shortName: String,
+    val birthYear: Int? = null,
+    val deathYear: Int? = null,
+    val era: String? = null,
+    val nationality: String? = null,
+    val facts: List<Fact> = emptyList(),
+    val bio: String? = null,
+    val birthday: String? = null,
+    val portrait: Portrait? = null,
+) {
+    @Serializable
+    data class Fact(val label: String, val value: String)
+
+    @Serializable
+    data class Portrait(
+        val imageUrl: String? = null,
+        val thumbUrl: String? = null,
+        val fullUrl: String? = null,
+        val placeholderColor: String? = null,
+        val creditLine: String? = null,
+        val focalY: Double? = null,
+        val artist: String = "",
+        val title: String = "",
+        val year: String? = null,
+        val collection: String? = null,
+        val license: String? = null,
+    )
+}
+
+@Serializable
+data class ComposersResponse(val composers: List<Composer> = emptyList())
+
+@Serializable
+data class GlossaryTerm(val id: String, val term: String, val short: String? = null, val definition: String)
+
+@Serializable
+data class GlossaryResponse(val terms: List<GlossaryTerm> = emptyList())

@@ -40,6 +40,15 @@ class ApiClient(context: Context) {
     suspend fun piece(id: String, language: String): Piece =
         get("v1/pieces/$id", emptyMap(), language, "piece-$id")
 
+    suspend fun pieces(language: String): List<PieceSummary> =
+        get<PiecesResponse>("v1/pieces", emptyMap(), language, "pieces").pieces
+
+    suspend fun composers(language: String): List<Composer> =
+        get<ComposersResponse>("v1/composers", emptyMap(), language, "composers").composers
+
+    suspend fun glossary(language: String): List<GlossaryTerm> =
+        get<GlossaryResponse>("v1/glossary", emptyMap(), language, "glossary").terms
+
     suspend fun schedule(until: String, language: String): List<ScheduledDay> =
         get<ScheduleResponse>("v1/schedule", mapOf("until" to until), language, "schedule").days
 

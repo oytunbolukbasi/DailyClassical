@@ -72,7 +72,7 @@ import java.util.Locale
  * lower edge. Swiping right pages back through earlier published days; today is the last page.
  */
 @Composable
-fun TodayScreen(content: ContentRepository, onOpenPiece: (String) -> Unit, onOpenComposer: (String) -> Unit) {
+fun TodayScreen(content: ContentRepository, onOpenPiece: (String) -> Unit, onOpenComposer: (String, String) -> Unit) {
     val today by content.today.collectAsState()
     val scope = rememberCoroutineScope()
     LaunchedEffect(Unit) { if (today !is Load.Loaded) content.reload() }
@@ -90,7 +90,7 @@ fun TodayScreen(content: ContentRepository, onOpenPiece: (String) -> Unit, onOpe
 @Composable
 private fun TodayPager(
     days: List<ScheduledDay>, todayPiece: Piece, content: ContentRepository,
-    onOpenPiece: (String) -> Unit, onOpenComposer: (String) -> Unit,
+    onOpenPiece: (String) -> Unit, onOpenComposer: (String, String) -> Unit,
 ) {
     val pager = rememberPagerState(initialPage = days.lastIndex) { days.size }
     // Opens on today when the schedule arrives or grows; coming back from a piece keeps the page.
@@ -122,7 +122,7 @@ private fun TodayPager(
 @Composable
 private fun TodayContent(
     piece: Piece, date: LocalDate, isToday: Boolean,
-    onOpenPiece: (String) -> Unit, onOpenComposer: (String) -> Unit,
+    onOpenPiece: (String) -> Unit, onOpenComposer: (String, String) -> Unit,
 ) {
     val p = DC.palette
     val density = LocalDensity.current
@@ -161,7 +161,7 @@ private fun TodayContent(
                 verticalArrangement = Arrangement.spacedBy(8.dp),
             ) {
                 piece.painting?.let { Box(Modifier.padding(bottom = 6.dp)) { PaintingCaption(it, withDash = true) } }
-                ComposerLink(piece.composer.name, Typography.composerLink.copy(fontSize = Typography.body15.fontSize)) { onOpenComposer(piece.composer.id) }
+                ComposerLink(piece.composer.name, Typography.composerLink.copy(fontSize = Typography.body15.fontSize)) { onOpenComposer(piece.composer.id, piece.composer.name) }
                 Text(piece.headerTitle, style = Typography.titleXL, color = p.ink, modifier = Modifier.semantics { heading() })
                 Text(piece.hook, style = Typography.hookM, color = p.ink2)
                 Text(
