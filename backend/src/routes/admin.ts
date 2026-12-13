@@ -510,7 +510,7 @@ async function dashboardView(email: string, linkFilter: LinkFilter, t: Timings =
     ${headerView(email, "panel")}
 
     ${fold("users", "Kullanıcılar", html`
-      <div class="tiles">
+      <div class="tiles kpi">
         ${tile("Toplam okunma", kpi.opens, `eser sayfası açılışı · son 7 günde ${fmt.format(kpi.opens_7d)}`)}
         ${tile("DAU", kpi.dau, `günlük aktif · dün ${fmt.format(kpi.dau_yesterday)}`)}
         ${tile("WAU", kpi.wau, "haftalık aktif · son 7 gün")}
@@ -819,7 +819,9 @@ body.navigating .skel{display:block;margin-top:28px}
 .tile .k{font-size:12px;color:var(--ink2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .tile .v{font:500 28px/1.2 Literata,Georgia,serif;font-variant-numeric:tabular-nums;margin:3px 0 2px}
 .tile .m{font-size:12px;line-height:1.35}
-.tile.split{display:grid;grid-template-columns:1fr 1fr;column-gap:0;grid-column:span 2}
+.tile.split{display:grid;grid-template-columns:1fr 1fr;column-gap:0}
+.tiles.kpi{grid-template-columns:repeat(4,minmax(0,1fr))}
+@media (max-width:640px){.tiles.kpi{grid-template-columns:repeat(2,minmax(0,1fr))}.tiles.kpi>.tile:nth-child(7),.tiles.kpi .split{grid-column:span 2}}
 .tile.split>div:nth-child(2){border-left:.5px solid var(--rule);padding-left:12px;margin-left:12px}
 .tile.split>.m{grid-column:1/-1}
 .card{margin-top:12px}
