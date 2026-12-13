@@ -36,11 +36,11 @@ also_recommended:
     year: 1980
     spotify_url: https://open.spotify.com/album/2YDAyWyQh1BTeMTSi8pIYv
 painting:
-  artist: Marie-Denise Villers
-  title: Marie Joséphine Charlotte du Val d'Ognes (Young Woman Drawing)
-  year: 1801
-  collection: The Metropolitan Museum of Art, New York
-  pairing_note: A young woman drawing by a bright window in Paris in 1801; stillness, concentration and clear light, like the violin's long singing line.
+  artist: Jakob Alt
+  title: A Seated Man Contemplating a Sunlit Mountain Valley
+  year: c. 1825
+  collection: National Gallery of Art, Washington
+  pairing_note: A lone walker resting before a wide, sunlit valley, by a Viennese painter of Beethoven's time; one quiet voice against a broad landscape, as the violin sings against the orchestra.
 ```
 
 ### The big picture

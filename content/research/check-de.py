@@ -59,7 +59,10 @@ def check(pid, keys):
     de_path = os.path.join(C, "drafts", "de", f"{pid}.md")
     if not os.path.exists(de_path):
         de_path = os.path.join(C, "de", "pieces", f"{pid}.md")
-    de, en = read(de_path), read(os.path.join(C, "en", "pieces", f"{pid}.md"))
+    en_path = os.path.join(C, "en", "pieces", f"{pid}.md")
+    if not os.path.exists(en_path):  # a new piece: its English is still a draft
+        en_path = os.path.join(C, "drafts", "en", f"{pid}.md")
+    de, en = read(de_path), read(en_path)
     sde, sen = sections(de), sections(en)
     if len(sde) != len(sen):
         problems.append(f"{len(sde)} ### sections, English has {len(sen)}")

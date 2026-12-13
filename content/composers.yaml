@@ -3642,3 +3642,202 @@
     thumb: { width: 300, height: 385, bytes: 22456 }
     full: { width: 1106, height: 1420, bytes: 275690 }
     placeholder_color: "#3e300c"
+
+- id: richard-strauss
+  match: Richard Strauss
+  sort_name: Strauss, Richard
+  born: 1864
+  birthday: "06-11"
+  birthday_basis: null
+  birthday_note:
+    en: "Strauss’s father, principal horn of the Munich court orchestra, distrusted Wagner’s music, yet he played in the first performance of *Parsifal* at Bayreuth in 1882. His son went to hear it."
+    tr: "Strauss’un babası, Münih saray orkestrasının başkornocusu, Wagner’in müziğine güvenmezdi; yine de 1882’de Bayreuth’ta *Parsifal*’in ilk seslendirilişinde çaldı. Oğlu da onu dinlemeye gitti."
+    de: "Strauss’ Vater, Solohornist des Münchner Hoforchesters, misstraute Wagners Musik und spielte doch 1882 in Bayreuth bei der Uraufführung des *Parsifal*. Sein Sohn reiste hin, um ihn zu hören."
+  birthday_line:
+    en: "Born on this day in 1864, in Munich."
+    tr: "1864’te bugün Münih’te doğdu."
+    de: "An diesem Tag im Jahr 1864 in München geboren."
+  died: 1949
+  era: late_romantic
+  names:
+    en: { name: Richard Strauss, short: Strauss }
+    tr: { name: Richard Strauss, short: Strauss, short_genitive: Strauss’un }
+    de: { name: Richard Strauss, short: Strauss, short_genitive: Strauss’ }
+  nationality: { en: German, tr: Alman, de: deutsch }
+  facts:
+    born: { en: "11 June 1864, Munich", tr: "11 Haziran 1864, Münih", de: "11. Juni 1864, München" }
+    died: { en: "8 September 1949, Garmisch-Partenkirchen", tr: "8 Eylül 1949, Garmisch-Partenkirchen", de: "8. September 1949, Garmisch-Partenkirchen" }
+    symphonies: { en: "Two early symphonies; also *Sinfonia domestica* and *An Alpine Symphony*", tr: "İki erken senfoni; ayrıca *Sinfonia domestica* ve *Alp Senfonisi*", de: "Zwei frühe Sinfonien; dazu *Sinfonia domestica* und *Eine Alpensinfonie*" }
+    best_known_for: { en: "*Also sprach Zarathustra*, *Don Juan*, *Salome*, *Der Rosenkavalier*, *Four Last Songs*", tr: "*Also sprach Zarathustra*, *Don Juan*, *Salome*, *Der Rosenkavalier*, *Dört Son Şarkı*", de: "*Also sprach Zarathustra*, *Don Juan*, *Salome*, *Der Rosenkavalier*, *Vier letzte Lieder*" }
+  bio:
+    en: |-
+      Strauss was born in Munich in 1864. His father, Franz Strauss, was principal horn of the Munich court orchestra; his mother, Josephine Pschorr, came from a wealthy family of brewers. He began the piano at four and wrote his first piece at six. His father, a conservative musician, brought him up on Haydn, Mozart and Beethoven and distrusted Wagner, and the boy's early works, among them two symphonies, a violin concerto and the First Horn Concerto, follow Mendelssohn, Schumann and then Brahms. In 1885 the conductor Hans von Bülow made him his assistant at the court orchestra in Meiningen. There the violinist Alexander Ritter won him over to the "music of the future" of Wagner and Liszt.
+
+      The tone poem *Don Juan*, first played in Weimar in 1889, made his name, and within ten years he wrote *Death and Transfiguration*, *Till Eulenspiegel*, *Also sprach Zarathustra*, *Don Quixote* and *Ein Heldenleben*, each a [[symphonic poem]] built on a story, a character or an idea. In 1894 he married the soprano Pauline de Ahna, with whose voice in mind he wrote many of his songs; their only child, Franz, was born in 1897, and the family became the subject of the *Sinfonia domestica*. From 1898 he conducted at the Court Opera in Berlin. *Salome* (1905) and *Elektra* (1909) made him the leading opera composer of his day, and with the poet Hugo von Hofmannsthal he went on to *Der Rosenkavalier* (1911), *Ariadne auf Naxos* and *Die Frau ohne Schatten*. He co-directed the Vienna State Opera from 1919 to 1924 and in 1920 helped to found the Salzburg Festival.
+
+      In 1933 Strauss became president of the Reichsmusikkammer, the Nazi state's chamber of music, hoping to protect his family and to help composers: his son had married Alice von Grab-Hermannswörth, the daughter of a Jewish industrialist. He was dismissed in 1935 after the Gestapo intercepted a letter to his Jewish librettist Stefan Zweig. During the war he shielded Alice and his two grandsons, but he could not save her grandmother and 25 other relatives, who were murdered. In old age, at his villa in Garmisch, he wrote *Metamorphosen* for 23 solo strings (1945) and the *Four Last Songs* (1948). A denazification tribunal cleared him in 1948. He died in Garmisch-Partenkirchen on 8 September 1949, aged 85.
+    tr: |-
+      Strauss 1864’te Münih’te doğdu. Babası Franz Strauss, Münih saray orkestrasının başkornocusuydu; annesi Josephine Pschorr ise varlıklı bir bira üreticisi ailesinden geliyordu. Dört yaşında piyanoya başladı, altı yaşında ilk parçasını yazdı. Tutucu bir müzisyen olan babası onu Haydn, Mozart ve Beethoven’la yetiştirdi, Wagner’e ise güvenmezdi; çocuğun iki senfoni, bir keman konçertosu ve Birinci Korno Konçertosu gibi ilk eserleri önce Mendelssohn ile Schumann’ın, sonra Brahms’ın izinden gider. 1885’te şef Hans von Bülow onu Meiningen saray orkestrasında yardımcısı yaptı. Orada kemancı Alexander Ritter onu Wagner ile Liszt’in “geleceğin müziği”ne kazandırdı.
+
+      1889’da Weimar’da ilk kez çalınan *Don Juan* senfonik şiiri adını duyurdu; on yıl içinde *Tod und Verklärung*, *Till Eulenspiegel*, *Also sprach Zarathustra*, *Don Kişot* ve *Ein Heldenleben*’i yazdı; her biri bir öyküye, bir karaktere ya da bir fikre dayanan birer [[symphonic poem|senfonik şiir]]dir. 1894’te soprano Pauline de Ahna ile evlendi; şarkılarının çoğunu onun sesini düşünerek yazdı. Tek çocukları Franz 1897’de doğdu ve aile *Sinfonia domestica*’nın konusu oldu. 1898’den itibaren Berlin Saray Operası’nda şeflik yaptı. *Salome* (1905) ve *Elektra* (1909) onu döneminin önde gelen opera bestecisi yaptı; şair Hugo von Hofmannsthal ile birlikte *Der Rosenkavalier* (1911), *Ariadne auf Naxos* ve *Die Frau ohne Schatten*’i yazdı. 1919–1924 arasında Viyana Devlet Operası’nı ortak müdür olarak yönetti ve 1920’de Salzburg Festivali’nin kurulmasına katkıda bulundu.
+
+      1933’te Nazi devletinin müzik odası Reichsmusikkammer’in başkanı oldu; ailesini korumayı ve bestecilere yardım etmeyi umuyordu: oğlu, Yahudi bir sanayicinin kızı Alice von Grab-Hermannswörth ile evliydi. 1935’te Gestapo’nun Yahudi librettisti Stefan Zweig’a yazdığı bir mektubu ele geçirmesi üzerine görevden alındı. Savaş sırasında Alice’i ve iki torununu korudu, ama Alice’in büyükannesini ve 25 akrabasını kurtaramadı; hepsi öldürüldü. Yaşlılığında Garmisch’teki villasında 23 solo yaylı için *Metamorphosen*’i (1945) ve *Dört Son Şarkı*’yı (1948) yazdı. Bir Nazilikten arındırma mahkemesi 1948’de onu akladı. 8 Eylül 1949’da, 85 yaşında Garmisch-Partenkirchen’de öldü.
+    de: |-
+      Strauss wurde 1864 in München geboren. Sein Vater Franz Strauss war Solohornist des Münchner Hoforchesters, seine Mutter Josephine Pschorr stammte aus einer wohlhabenden Brauerfamilie. Mit vier Jahren begann er Klavier zu spielen, mit sechs schrieb er sein erstes Stück. Der Vater, ein konservativer Musiker, erzog ihn mit Haydn, Mozart und Beethoven und misstraute Wagner, und die frühen Werke des Jungen, darunter zwei Sinfonien, ein Violinkonzert und das 1. Hornkonzert, folgen Mendelssohn, Schumann und dann Brahms. 1885 machte ihn der Dirigent Hans von Bülow zu seinem Assistenten an der Hofkapelle in Meiningen. Dort gewann ihn der Geiger Alexander Ritter für die „Zukunftsmusik“ von Wagner und Liszt.
+
+      Die Tondichtung *Don Juan*, 1889 in Weimar uraufgeführt, machte ihn bekannt, und innerhalb von zehn Jahren schrieb er *Tod und Verklärung*, *Till Eulenspiegels lustige Streiche*, *Also sprach Zarathustra*, *Don Quixote* und *Ein Heldenleben*, jedes eine [[symphonic poem|sinfonische Dichtung]], die auf einer Geschichte, einer Gestalt oder einer Idee beruht. 1894 heiratete er die Sopranistin Pauline de Ahna; viele seiner Lieder schrieb er mit ihrer Stimme im Ohr. Ihr einziges Kind, Franz, kam 1897 zur Welt, und die Familie wurde zum Gegenstand der *Sinfonia domestica*. Ab 1898 dirigierte er an der Berliner Hofoper. *Salome* (1905) und *Elektra* (1909) machten ihn zum führenden Opernkomponisten seiner Zeit, und mit dem Dichter Hugo von Hofmannsthal schuf er danach den *Rosenkavalier* (1911), *Ariadne auf Naxos* und *Die Frau ohne Schatten*. Von 1919 bis 1924 war er einer der beiden Direktoren der Wiener Staatsoper, und 1920 gehörte er zu den Gründern der Salzburger Festspiele.
+
+      1933 wurde Strauss Präsident der Reichsmusikkammer des NS-Staates, in der Hoffnung, seine Familie zu schützen und den Komponisten zu helfen: Sein Sohn hatte Alice von Grab-Hermannswörth geheiratet, die Tochter eines jüdischen Industriellen. 1935 wurde er entlassen, nachdem die Gestapo einen Brief an seinen jüdischen Librettisten Stefan Zweig abgefangen hatte. Im Krieg gelang es ihm, Alice und seine beiden Enkel zu schützen, doch ihre Großmutter und 25 weitere Angehörige konnte er nicht retten; sie wurden ermordet. Im Alter schrieb er in seiner Villa in Garmisch die *Metamorphosen* für 23 Solostreicher (1945) und die *Vier letzten Lieder* (1948). Eine Spruchkammer sprach ihn 1948 frei. Er starb am 8. September 1949 in Garmisch-Partenkirchen, mit 85 Jahren.
+  # Joseph Gaylord Gessford (1866–1942), studio portrait, New York, 1904, taken during Strauss's first American tour
+  # (the tour of the Sinfonia domestica premiere). Published with "Copyright 1904 Gessford N.Y." on the print:
+  # {{PD-US}} (published before 1931); Gessford died 17 April 1942 (Wikidata Q62423042), so also PD in the EU
+  # (70 years p.m.a., since 2013). The cropped Commons version removes the printed caption below the photo;
+  # the small copyright blind stamp at lower right remains (crop it if wanted). Source given on Commons: Schott Music gallery.
+  portrait:
+    artist: { en: Joseph G. Gessford, tr: Joseph G. Gessford, de: "Joseph G. Gessford" }
+    title: { en: Richard Strauss in New York, tr: Richard Strauss New York’ta, de: "Richard Strauss in New York" }
+    year: "1904"
+    collection: null
+    image_url: https://commons.wikimedia.org/wiki/Special:FilePath/1904_Richard_Strauss_(cropped).jpg
+    source_url: https://commons.wikimedia.org/wiki/File:1904_Richard_Strauss_(cropped).jpg
+    width: 937
+    height: 1339
+    license: Public domain (PD-US, published 1904; photographer died 1942)
+    focal_y: 0.15
+    hero: { width: 937, height: 1339, bytes: 75035 }
+    thumb: { width: 300, height: 429, bytes: 15138 }
+    full: { width: 937, height: 1339, bytes: 82282 }
+    placeholder_color: "#313131"
+
+- id: say
+  match: Fazıl Say
+  sort_name: Say, Fazıl
+  born: 1970
+  birthday: null # "01-14": restore when say-istanbul-symphony is scheduled (birthday trap)
+  birthday_basis: null
+  birthday_note:
+    en: "In 1986 the German composer Aribert Reimann heard the 16-year-old Say play in Ankara and told the pianist David Levine that the boy played “like a devil”. The next year Say went to study with Levine in Düsseldorf."
+    tr: "1986’da Alman besteci Aribert Reimann, 16 yaşındaki Say’ı Ankara’da dinledi ve piyanist David Levine’e bu çocuğun “şeytan gibi” çaldığını söyledi. Ertesi yıl Say, Levine’in öğrencisi olmak için Düsseldorf’a gitti."
+    de: "1986 hörte der Komponist Aribert Reimann den 16-jährigen Say in Ankara und erzählte dem Pianisten David Levine, der Junge spiele wie der Teufel. Im Jahr darauf ging Say zum Studium bei Levine nach Düsseldorf."
+  birthday_line:
+    en: "Born on this day in 1970, in Ankara."
+    tr: "1970’te bugün Ankara’da doğdu."
+    de: "An diesem Tag im Jahr 1970 in Ankara geboren."
+  # Living composer: no death year and no `facts.died` (the seed and fixtures accept both as missing; the app
+  # then shows no lifespan line, only "born").
+  died: null
+  era: modern
+  names:
+    en: { name: Fazıl Say, short: Say }
+    tr: { name: Fazıl Say, short: Say, short_genitive: Say’ın }
+    de: { name: Fazıl Say, short: Say, short_genitive: Says }
+  nationality: { en: Turkish, tr: Türk, de: türkisch }
+  facts:
+    born: { en: "14 January 1970, Ankara", tr: "14 Ocak 1970, Ankara", de: "14. Januar 1970, Ankara" }
+    symphonies: { en: "Six (to 2025)", tr: "Altı (2025’e kadar)", de: "Sechs (bis 2025)" }
+    best_known_for: { en: "*Black Earth*, *Alla Turca Jazz*, the Istanbul Symphony, the oratorio *Nazım*", tr: "*Kara Toprak*, *Alla Turca Jazz*, İstanbul Senfonisi, *Nâzım* oratoryosu", de: "*Black Earth*, *Alla Turca Jazz*, die Istanbul-Sinfonie, das Oratorium *Nazım*" }
+  bio:
+    en: |-
+      Say was born in Ankara in 1970, the son of the writer and musicologist Ahmet Say. His first piano teacher, Mithat Fenmen, who had studied with Alfred Cortot in Paris, had the boy improvise every day on themes from everyday life before he practised his technique, and improvisation has stayed at the heart of his playing and composing. He studied at the Ankara State Conservatory, in a special programme for gifted children, and completed its piano and composition courses in 1987. That year, after the German composer Aribert Reimann had heard him in Ankara, he went to study with the pianist David Levine at the Robert Schumann Conservatory in Düsseldorf, and later in Berlin, where he also began to teach.
+
+      In 1994 he won the Young Concert Artists International Auditions in New York, the start of an international career as a soloist. He has played on five continents, in chamber music with partners such as the violinist Patricia Kopatchinskaja, and recorded Bach, Mozart, Gershwin and all of Beethoven's piano sonatas. He has been artist or composer in residence at the Konzerthaus Dortmund (2005–2010), the Konzerthaus Berlin, the Hessischer Rundfunk in Frankfurt and the Wiener Konzerthaus, among others. He speaks his mind on politics and religion: in 2013 a Turkish court gave him a suspended prison sentence for posts on Twitter judged insulting to religious values, and after an appeal he was acquitted in 2016. That year he received the International Beethoven Prize.
+
+      As a composer Say joins Western forms with the [[makam]]s and uneven rhythms of Turkish music and with jazz. His early *Alla Turca Jazz* (1993) turns Mozart's Turkish rondo into jazz; in *Black Earth* (*Kara Toprak*, 1997), on a song by the folk poet Âşık Veysel, he damps and plucks the piano's strings by hand to imitate the sound of a Turkish lute. He has written the oratorio *Nazım* (2001), on the poet Nazım Hikmet, piano and violin concertos, a concerto for the ney (*Hezarfen*, 2011) and six symphonies, the first of them the Istanbul Symphony (2009), which brings the ney, the kanun and Turkish drums into the orchestra.
+    tr: |-
+      Say 1970’te Ankara’da, yazar ve müzik bilimci Ahmet Say’ın oğlu olarak doğdu. Paris’te Alfred Cortot’nun öğrencisi olmuş ilk piyano öğretmeni Mithat Fenmen, ona teknik çalışmaya geçmeden önce her gün gündelik hayattan temalar üzerine doğaçlama yaptırırdı; doğaçlama o günden beri çalışının ve besteciliğinin merkezinde kaldı. Ankara Devlet Konservatuvarı’nda üstün yetenekli çocuklar için özel statüde okudu ve 1987’de piyano ve kompozisyon bölümlerini tamamladı. Alman besteci Aribert Reimann’ın onu Ankara’da dinlemesinin ardından aynı yıl Düsseldorf’taki Robert Schumann Konservatuvarı’na, piyanist David Levine’in yanına gitti; sonra Levine ile Berlin’de çalışmayı sürdürdü ve orada ders vermeye de başladı.
+
+      1994’te New York’ta Young Concert Artists Uluslararası Seçmeleri’ni kazandı; uluslararası solist kariyeri böyle başladı. Beş kıtada çaldı, kemancı Patricia Kopatchinskaja gibi ortaklarla oda müziği yaptı; Bach, Mozart, Gershwin ve Beethoven’ın bütün piyano sonatlarını kaydetti. Aralarında Dortmund Konzerthaus (2005–2010), Berlin Konzerthaus, Frankfurt’ta Hessen Radyosu ve Viyana Konzerthaus’un bulunduğu pek çok kurumda yerleşik sanatçı ya da besteci oldu. Siyaset ve din üzerine düşündüğünü açıkça söyler: 2013’te bir Türk mahkemesi, dinî değerleri aşağıladığı kabul edilen Twitter paylaşımları nedeniyle ona ertelenmiş hapis cezası verdi; temyizin ardından 2016’da beraat etti. Aynı yıl Uluslararası Beethoven Ödülü’nü aldı.
+
+      Besteci olarak Say, Batı’nın biçimlerini Türk müziğinin [[makam|makamları]] ve aksak ritimleriyle, bir de cazla buluşturur. İlk eserlerinden *Alla Turca Jazz* (1993), Mozart’ın Türk rondosunu caza çevirir; halk ozanı Âşık Veysel’in bir türküsüne dayanan *Kara Toprak*’ta (1997) piyanonun tellerini eliyle susturup çekerek bağlamanın sesini taklit eder. *Nâzım* oratoryosunu (2001) şair Nâzım Hikmet üzerine yazdı; piyano ve keman konçertoları, bir ney konçertosu (*Hezarfen*, 2011) ve altı senfoni besteledi. Bunların ilki, neyi, kanunu ve Türk vurmalılarını orkestraya katan İstanbul Senfonisi’dir (2009).
+    de: |-
+      Say wurde 1970 in Ankara geboren, als Sohn des Schriftstellers und Musikwissenschaftlers Ahmet Say. Sein erster Klavierlehrer, Mithat Fenmen, ein Schüler Alfred Cortots in Paris, ließ den Jungen jeden Tag über Themen aus dem Alltag improvisieren, bevor er Technik übte, und das Improvisieren ist bis heute das Herz seines Spiels und seines Komponierens. Er studierte am Staatlichen Konservatorium Ankara in einem Sonderprogramm für Hochbegabte und schloss 1987 die Fächer Klavier und Komposition ab. Im selben Jahr, nachdem der Komponist Aribert Reimann ihn in Ankara gehört hatte, ging er zu dem Pianisten David Levine an die Robert Schumann Hochschule in Düsseldorf und später nach Berlin, wo er auch zu unterrichten begann.
+
+      1994 gewann er die Young Concert Artists International Auditions in New York, der Beginn einer internationalen Laufbahn als Solist. Er spielte auf fünf Kontinenten, Kammermusik mit Partnerinnen und Partnern wie der Geigerin Patricia Kopatchinskaja, und nahm Bach, Mozart, Gershwin und sämtliche Klaviersonaten Beethovens auf. Artist oder Composer in Residence war er unter anderem am Konzerthaus Dortmund (2005–2010), am Konzerthaus Berlin, beim Hessischen Rundfunk in Frankfurt und am Wiener Konzerthaus. Zu Politik und Religion äußert er sich offen: 2013 verurteilte ihn ein türkisches Gericht wegen Beiträgen auf Twitter, die als Herabwürdigung religiöser Werte galten, zu einer Haftstrafe auf Bewährung; nach einer Berufung wurde er 2016 freigesprochen. Im selben Jahr erhielt er den Internationalen Beethovenpreis.
+
+      Als Komponist verbindet Say westliche Formen mit den [[makam|Makams]] und ungleichmäßigen Rhythmen der türkischen Musik und mit Jazz. Sein frühes *Alla Turca Jazz* (1993) macht aus Mozarts türkischem Rondo Jazz; in *Black Earth* (*Kara Toprak*, 1997), nach einem Lied des Volksdichters Âşık Veysel, dämpft und zupft er die Saiten des Klaviers mit der Hand und ahmt so den Klang einer türkischen Laute nach. Er schrieb das Oratorium *Nazım* (2001) über den Dichter Nazım Hikmet, Klavier- und Violinkonzerte, ein Konzert für die Ney (*Hezarfen*, 2011) und sechs Sinfonien; die erste ist die Istanbul-Sinfonie (2009), die Ney, Kanun und türkische Trommeln ins Orchester holt.
+  # Voice of America photograph (Arzu Çakır, VOA Turkish service), Paris, 26 October 2015, at the Prix International
+  # de la Laïcité; a crop of File:Fazıl Say & Patrick Kessler.jpg. Commons licence {{voa}} (US government work,
+  # public domain). Credit given as courtesy. The VOA article's byline could not be opened (certificate error), so
+  # Çakır's VOA status rests on the Commons record. Fallback, if that is not accepted: Gudrun Meyer,
+  # File:Fazil_Say_after_a_concert_in_Elmshorn.JPG (2011, 1869 × 3411, CC BY-SA 3.0, own work).
+  portrait:
+    artist: { en: Arzu Çakır, tr: Arzu Çakır, de: "Arzu Çakır" }
+    title: { en: Fazıl Say in Paris, tr: Fazıl Say Paris’te, de: "Fazıl Say in Paris" }
+    year: "2015"
+    collection: null
+    image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Faz%C4%B1l_Say_(cropped).jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Faz%C4%B1l_Say_(cropped).jpg
+    width: 1846
+    height: 1992
+    license: Public domain (Voice of America, US government work)
+    credit_line: { en: "Photo: Arzu Çakır / Voice of America, public domain", tr: "Fotoğraf: Arzu Çakır / Amerika’nın Sesi, kamu malı", de: "Foto: Arzu Çakır / Voice of America, gemeinfrei" }
+    focal_y: 0.2
+    hero: { width: 1800, height: 1942, bytes: 224601 }
+    thumb: { width: 300, height: 324, bytes: 11968 }
+    full: { width: 1846, height: 1992, bytes: 273780 }
+    placeholder_color: "#684f43"
+
+- id: schmidt
+  match: Franz Schmidt
+  sort_name: Schmidt, Franz
+  born: 1874
+  birthday: null # "12-22": restore when schmidt-symphony-4 is scheduled (birthday trap)
+  birthday_basis: null
+  birthday_note:
+    en: "For years Schmidt played the cello in the Vienna Court Opera orchestra. Mahler, its director, admired his playing so much that he liked to give him the cello solos, although Schmidt was not the principal cellist."
+    tr: "Schmidt yıllarca Viyana Saray Operası orkestrasında çello çaldı. Operanın yöneticisi Mahler onun çalışına öyle hayrandı ki, grubun başçellisi olmadığı hâlde çello sololarını ona vermeyi severdi."
+    de: "Jahrelang spielte Schmidt Cello im Orchester der Wiener Hofoper. Mahler, der Direktor des Hauses, schätzte sein Spiel so sehr, dass er ihm gern die Cellosoli übertrug, obwohl Schmidt nicht Solocellist war."
+  birthday_line:
+    en: "Born on this day in 1874, in Pressburg (now Bratislava)."
+    tr: "1874’te bugün Pressburg’da (bugünkü Bratislava) doğdu."
+    de: "An diesem Tag im Jahr 1874 in Pressburg (heute Bratislava) geboren."
+  died: 1939
+  era: late_romantic
+  names:
+    en: { name: Franz Schmidt, short: Schmidt }
+    tr: { name: Franz Schmidt, short: Schmidt, short_genitive: Schmidt’in }
+    de: { name: Franz Schmidt, short: Schmidt, short_genitive: Schmidts }
+  nationality: { en: Austrian, tr: Avusturyalı, de: österreichisch }
+  facts:
+    born: { en: "22 December 1874, Pressburg (now Bratislava)", tr: "22 Aralık 1874, Pressburg (bugünkü Bratislava)", de: "22. Dezember 1874, Pressburg (heute Bratislava)" }
+    died: { en: "11 February 1939, Perchtoldsdorf, near Vienna", tr: "11 Şubat 1939, Perchtoldsdorf, Viyana yakınları", de: "11. Februar 1939, Perchtoldsdorf bei Wien" }
+    symphonies: { en: "Four", tr: "Dört", de: "Vier" }
+    best_known_for: { en: "Symphony No. 4, *The Book with Seven Seals*, the Intermezzo from *Notre Dame*", tr: "4. Senfoni, *Yedi Mühürlü Kitap*, *Notre Dame*’dan Intermezzo", de: "Sinfonie Nr. 4, *Das Buch mit sieben Siegeln*, das Intermezzo aus *Notre Dame*" }
+  bio:
+    en: |-
+      Schmidt was born in 1874 in Pressburg, today Bratislava, then a city of the Hungarian half of the Habsburg empire. His mother, Mária Ravasz, a fine pianist, was his first teacher, and the Franciscan organist Felizian Moczik taught him the organ and theory. In 1888 the family moved to Vienna. After a brief, unhappy spell as a piano pupil of Theodor Leschetizky, he studied at the Conservatory of the Gesellschaft der Musikfreunde, the cello with Ferdinand Hellmesberger and composition with Robert Fuchs, and he graduated with distinction in 1896.
+
+      That year he joined the cellos of the Vienna Court Opera orchestra, and with them the Vienna Philharmonic. He played there until 1913, for ten years under Gustav Mahler, who admired him and liked to give him the cello solos. His First Symphony won the Beethoven Prize in 1899, and his opera *Notre Dame* reached the Court Opera in 1914; its Intermezzo became his most popular piece. From 1914 he taught at the Vienna Academy of Music, the piano above all, and he led it as director from 1925 and as rector until 1931. His first wife, Karoline Perssin, fell mentally ill and was committed to the Steinhof asylum in 1919; in 1923 he married his piano pupil Margarethe Jirasek.
+
+      In 1932 his only daughter, Emma, died soon after giving birth, and he wrote his Fourth Symphony as "a requiem for my daughter". His last great work, the oratorio *The Book with Seven Seals* (1935–37), sets the Book of Revelation, and he also wrote a series of works for the one-armed pianist Paul Wittgenstein. After the Anschluss of 1938 he accepted a commission for a cantata celebrating the annexation, *Deutsche Auferstehung*, which he left unfinished; it clouded his name for decades after the war. He died in Perchtoldsdorf, near Vienna, on 11 February 1939. Karoline was murdered a few years later in the Nazi killings of psychiatric patients.
+    tr: |-
+      Schmidt 1874’te, o zamanlar Habsburg İmparatorluğu’nun Macar yarısında bir şehir olan Pressburg’da, bugünkü Bratislava’da doğdu. İyi bir piyanist olan annesi Mária Ravasz ilk öğretmeni oldu; Fransisken orgcu Felizian Moczik ona org ve teori öğretti. Aile 1888’de Viyana’ya taşındı. Theodor Leschetizky’nin piyano öğrencisi olarak geçirdiği kısa ve mutsuz bir dönemden sonra Gesellschaft der Musikfreunde Konservatuvarı’nda Ferdinand Hellmesberger’den çello, Robert Fuchs’tan kompozisyon okudu ve 1896’da üstün başarıyla mezun oldu.
+
+      Aynı yıl Viyana Saray Operası orkestrasının çello grubuna, onunla birlikte de Viyana Filarmoni’ye girdi. Orada 1913’e kadar çaldı; bunun on yılı, ona hayran olan ve çello sololarını ona vermeyi seven Gustav Mahler’in yönetiminde geçti. Birinci Senfonisi 1899’da Beethoven Ödülü’nü kazandı; operası *Notre Dame* 1914’te Saray Operası’nda sahnelendi ve operanın Intermezzo’su en sevilen eseri oldu. 1914’ten itibaren Viyana Müzik Akademisi’nde, en çok da piyano dersi verdi; akademiyi 1925’ten itibaren müdür, 1931’e kadar da rektör olarak yönetti. İlk eşi Karoline Perssin akıl hastalığına yakalandı ve 1919’da Steinhof akıl hastanesine yatırıldı; Schmidt 1923’te piyano öğrencisi Margarethe Jirasek ile evlendi.
+
+      1932’de tek kızı Emma doğumdan kısa süre sonra öldü; Schmidt 4. Senfonisi’ni “kızım için bir ağıt” olarak yazdı. Son büyük eseri olan *Yedi Mühürlü Kitap* oratoryosu (1935–37) Vahiy Kitabı’nı müziğe döker; tek kollu piyanist Paul Wittgenstein için de bir dizi eser yazdı. 1938’deki Anschluss’tan sonra, Avusturya’nın ilhakını kutlayan bir kantat siparişini, *Deutsche Auferstehung*’u kabul etti ve onu bitiremedi; bu kantat savaştan sonra onlarca yıl adının üzerine gölge düşürdü. 11 Şubat 1939’da Viyana yakınlarındaki Perchtoldsdorf’ta öldü. Karoline birkaç yıl sonra Nazilerin psikiyatri hastalarını öldürdüğü kampanyada katledildi.
+    de: |-
+      Schmidt wurde 1874 in Pressburg geboren, dem heutigen Bratislava, damals eine Stadt in der ungarischen Hälfte des Habsburgerreichs. Seine Mutter Mária Ravasz, eine gute Pianistin, war seine erste Lehrerin, und der Franziskaner-Organist Felizian Moczik unterrichtete ihn in Orgel und Theorie. 1888 zog die Familie nach Wien. Nach einer kurzen, unglücklichen Zeit als Klavierschüler Theodor Leschetizkys studierte er am Konservatorium der Gesellschaft der Musikfreunde Cello bei Ferdinand Hellmesberger und Komposition bei Robert Fuchs und schloss 1896 mit Auszeichnung ab.
+
+      Im selben Jahr wurde er Cellist im Orchester der Wiener Hofoper und damit auch bei den Wiener Philharmonikern. Er spielte dort bis 1913, zehn Jahre davon unter Gustav Mahler, der ihn schätzte und ihm gern die Cellosoli übertrug. Seine 1. Sinfonie gewann 1899 den Beethoven-Preis, und seine Oper *Notre Dame* kam 1914 an der Hofoper heraus; ihr Intermezzo wurde sein beliebtestes Stück. Ab 1914 unterrichtete er an der Wiener Musikakademie, vor allem Klavier, und leitete sie ab 1925 als Direktor und bis 1931 als Rektor. Seine erste Frau Karoline Perssin erkrankte psychisch und wurde 1919 in die Anstalt Am Steinhof eingewiesen; 1923 heiratete er seine Klavierschülerin Margarethe Jirasek.
+
+      1932 starb seine einzige Tochter Emma kurz nach einer Geburt, und er schrieb seine 4. Sinfonie als „Requiem für meine Tochter“. Sein letztes großes Werk, das Oratorium *Das Buch mit sieben Siegeln* (1935–1937), vertont die Offenbarung des Johannes; außerdem schrieb er eine Reihe von Werken für den einarmigen Pianisten Paul Wittgenstein. Nach dem „Anschluss“ 1938 nahm er den Auftrag für eine Kantate an, die die Annexion feiern sollte, *Deutsche Auferstehung*; er ließ sie unvollendet, doch sie überschattete seinen Namen noch Jahrzehnte nach dem Krieg. Er starb am 11. Februar 1939 in Perchtoldsdorf bei Wien. Karoline wurde wenige Jahre später im Zuge der nationalsozialistischen Krankenmorde getötet.
+  # Photograph by Hermann Clemens Kosel (1867–1945), published in Rhein und Düssel, no. 21, 23 May 1914, p. 165.
+  # PD: photographer died 1945 (EU 70 years p.m.a. expired 2016); published 1914 (US: before 1931). Small file:
+  # the only other PD portrait on Commons, Georg Fayer's 1927 photo for the ÖNB (File:Rektor_Hofrat_Prof._Franz_Schmidt.jpg,
+  # 533 × 800, PD-old-70-expired, ÖNB Pb 580.555-F 215), is smaller still. focal_y is an estimate: check after `npm run images`.
+  portrait:
+    artist: Hermann Clemens Kosel
+    title: { en: Franz Schmidt, tr: Franz Schmidt, de: "Franz Schmidt" }
+    year: "1914"
+    collection: null
+    image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Schmidt-franz-1914-05-23-rhein-und-duessel-nr21-s165.jpg
+    source_url: https://commons.wikimedia.org/wiki/File:Schmidt-franz-1914-05-23-rhein-und-duessel-nr21-s165.jpg
+    width: 696
+    height: 976
+    license: Public domain (photograph published 1914; photographer d. 1945; PD-old-70, PD-US-expired)
+    focal_y: 0.25
+    hero: { width: 696, height: 976, bytes: 151668 }
+    thumb: { width: 300, height: 421, bytes: 33907 }
+    full: { width: 696, height: 976, bytes: 158963 }
+    placeholder_color: "#717171"

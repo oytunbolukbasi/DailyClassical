@@ -37,11 +37,11 @@ also_recommended:
     year: 1980
     spotify_url: https://open.spotify.com/album/2YDAyWyQh1BTeMTSi8pIYv
 painting:
-  artist: Marie-Denise Villers
-  title: Marie Joséphine Charlotte du Val d’Ognes (Junge Frau beim Zeichnen)
-  year: 1801
-  collection: The Metropolitan Museum of Art, New York
-  pairing_note: Eine junge Frau zeichnet 1801 in Paris an einem hellen Fenster; Stille, Sammlung und klares Licht, wie in der langen, singenden Linie der Violine.
+  artist: Jakob Alt
+  title: Sitzender Mann vor einem sonnigen Gebirgstal
+  year: um 1825
+  collection: National Gallery of Art, Washington
+  pairing_note: Ein einsamer Wanderer rastet vor einem weiten, sonnigen Tal, gemalt von einem Wiener Zeitgenossen Beethovens; eine ruhige Stimme vor einer weiten Landschaft, wie die Violine, die sich über dem Orchester entfaltet.
 ```
 
 ### Überblick

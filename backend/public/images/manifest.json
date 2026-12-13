@@ -1020,6 +1020,31 @@
         "hash": "3107f39398"
       }
     },
+    "composers/richard-strauss": {
+      "source": "https://commons.wikimedia.org/wiki/Special:FilePath/1904_Richard_Strauss_(cropped).jpg",
+      "color": "#313131",
+      "hero": {
+        "path": "composers/richard-strauss-hero.heic",
+        "width": 937,
+        "height": 1339,
+        "bytes": 75035,
+        "hash": "d27a9e54d9"
+      },
+      "thumb": {
+        "path": "composers/richard-strauss-thumb.heic",
+        "width": 300,
+        "height": 429,
+        "bytes": 15138,
+        "hash": "1f6e83dbe0"
+      },
+      "full": {
+        "path": "composers/richard-strauss-full.heic",
+        "width": 937,
+        "height": 1339,
+        "bytes": 82282,
+        "hash": "eed1c5d54e"
+      }
+    },
     "composers/rimsky-korsakov": {
       "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Walentin_Alexandrowitsch_Serow_004.jpg",
       "color": "#5a5042",
@@ -1118,6 +1143,61 @@
         "height": 3543,
         "bytes": 1580181,
         "hash": "7f70ff6ad9"
+      }
+    },
+    "composers/say": {
+      "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Faz%C4%B1l_Say_(cropped).jpg",
+      "color": "#684f43",
+      "credit": {
+        "en": "Photo: Arzu Çakır / Voice of America, public domain",
+        "tr": "Fotoğraf: Arzu Çakır / Amerika’nın Sesi, kamu malı",
+        "de": "Foto: Arzu Çakır / Voice of America, gemeinfrei"
+      },
+      "hero": {
+        "path": "composers/say-hero.heic",
+        "width": 1800,
+        "height": 1942,
+        "bytes": 224601,
+        "hash": "940dd34159"
+      },
+      "thumb": {
+        "path": "composers/say-thumb.heic",
+        "width": 300,
+        "height": 324,
+        "bytes": 11968,
+        "hash": "6d7aba6558"
+      },
+      "full": {
+        "path": "composers/say-full.heic",
+        "width": 1846,
+        "height": 1992,
+        "bytes": 273780,
+        "hash": "30bd932e3e"
+      }
+    },
+    "composers/schmidt": {
+      "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Schmidt-franz-1914-05-23-rhein-und-duessel-nr21-s165.jpg",
+      "color": "#717171",
+      "hero": {
+        "path": "composers/schmidt-hero.heic",
+        "width": 696,
+        "height": 976,
+        "bytes": 151668,
+        "hash": "a7378356aa"
+      },
+      "thumb": {
+        "path": "composers/schmidt-thumb.heic",
+        "width": 300,
+        "height": 421,
+        "bytes": 33907,
+        "hash": "a132346037"
+      },
+      "full": {
+        "path": "composers/schmidt-full.heic",
+        "width": 696,
+        "height": 976,
+        "bytes": 158963,
+        "hash": "ea8f3b2f82"
       }
     },
     "composers/schoenberg": {
@@ -2394,28 +2474,28 @@
       }
     },
     "paintings/beethoven-violin-concerto": {
-      "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Charlotte_du_Val_d%27Ognes,_attributed_to_Marie-Denise_Villers.jpg",
-      "color": "#433c32",
+      "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Jakob_Alt,_A_Seated_Man_Contemplating_a_Sunlit_Mountain_Valley,_c._1825,_NGA_158360.jpg",
+      "color": "#c1bba7",
       "hero": {
         "path": "paintings/beethoven-violin-concerto-hero.heic",
-        "width": 1800,
-        "height": 2250,
-        "bytes": 447895,
-        "hash": "491c6e227b"
+        "width": 2872,
+        "height": 1800,
+        "bytes": 906940,
+        "hash": "777e5e17e8"
       },
       "thumb": {
         "path": "paintings/beethoven-violin-concerto-thumb.heic",
-        "width": 300,
-        "height": 375,
-        "bytes": 13853,
-        "hash": "bd65d28416"
+        "width": 479,
+        "height": 300,
+        "bytes": 27572,
+        "hash": "eacc45e4c8"
       },
       "full": {
         "path": "paintings/beethoven-violin-concerto-full.heic",
-        "width": 3200,
-        "height": 4000,
-        "bytes": 1751695,
-        "hash": "373a3255f4"
+        "width": 4000,
+        "height": 2507,
+        "bytes": 1772868,
+        "hash": "bc810f7abb"
       }
     },
     "paintings/beethoven-violin-sonata-5": {
@@ -3491,6 +3571,31 @@
         "height": 3200,
         "bytes": 2235322,
         "hash": "66d57ffeb1"
+      }
+    },
+    "paintings/erkin-symphony-2": {
+      "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Osman_Hamdi_Bey_-_Two_Musician_Girls_-_Google_Art_Project.jpg",
+      "color": "#615e4b",
+      "hero": {
+        "path": "paintings/erkin-symphony-2-hero.heic",
+        "width": 1800,
+        "height": 2624,
+        "bytes": 1399762,
+        "hash": "a8e6a9853c"
+      },
+      "thumb": {
+        "path": "paintings/erkin-symphony-2-thumb.heic",
+        "width": 300,
+        "height": 437,
+        "bytes": 39552,
+        "hash": "6011f055e6"
+      },
+      "full": {
+        "path": "paintings/erkin-symphony-2-full.heic",
+        "width": 2419,
+        "height": 3527,
+        "bytes": 2517238,
+        "hash": "65d1598ddc"
       }
     },
     "paintings/erkin-violin-concerto": {
@@ -5393,6 +5498,56 @@
         "hash": "93811cb268"
       }
     },
+    "paintings/richard-strauss-piano-quartet": {
+      "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl-spitzweg-spanisches-staendchen.jpg",
+      "color": "#322f20",
+      "hero": {
+        "path": "paintings/richard-strauss-piano-quartet-hero.heic",
+        "width": 1800,
+        "height": 2303,
+        "bytes": 454105,
+        "hash": "5e5403a8cb"
+      },
+      "thumb": {
+        "path": "paintings/richard-strauss-piano-quartet-thumb.heic",
+        "width": 300,
+        "height": 384,
+        "bytes": 14214,
+        "hash": "98af0461a2"
+      },
+      "full": {
+        "path": "paintings/richard-strauss-piano-quartet-full.heic",
+        "width": 3126,
+        "height": 4000,
+        "bytes": 1726422,
+        "hash": "6237509c19"
+      }
+    },
+    "paintings/richard-strauss-sinfonia-domestica": {
+      "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Breakfast_under_the_Big_Birch._From_A_Home_(26_watercolours)_(Carl_Larsson)_-_Nationalmuseum_-_24220.tif",
+      "color": "#a39370",
+      "hero": {
+        "path": "paintings/richard-strauss-sinfonia-domestica-hero.heic",
+        "width": 2637,
+        "height": 1800,
+        "bytes": 1258345,
+        "hash": "c93b1a2501"
+      },
+      "thumb": {
+        "path": "paintings/richard-strauss-sinfonia-domestica-thumb.heic",
+        "width": 439,
+        "height": 300,
+        "bytes": 45000,
+        "hash": "1eb3685735"
+      },
+      "full": {
+        "path": "paintings/richard-strauss-sinfonia-domestica-full.heic",
+        "width": 3536,
+        "height": 2414,
+        "bytes": 2351382,
+        "hash": "0874099b6b"
+      }
+    },
     "paintings/rimsky-korsakov-capriccio-espagnol": {
       "source": "https://commons.wikimedia.org/wiki/Special:FilePath/El_baile_a_orillas_del_Manzanares.jpg",
       "color": "#8e836a",
@@ -5568,6 +5723,31 @@
         "hash": "f0578fedd2"
       }
     },
+    "paintings/saint-saens-piano-concerto-2": {
+      "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Charlotte_du_Val_d%27Ognes,_attributed_to_Marie-Denise_Villers.jpg",
+      "color": "#433c32",
+      "hero": {
+        "path": "paintings/saint-saens-piano-concerto-2-hero.heic",
+        "width": 1800,
+        "height": 2250,
+        "bytes": 447895,
+        "hash": "491c6e227b"
+      },
+      "thumb": {
+        "path": "paintings/saint-saens-piano-concerto-2-thumb.heic",
+        "width": 300,
+        "height": 375,
+        "bytes": 13853,
+        "hash": "bd65d28416"
+      },
+      "full": {
+        "path": "paintings/saint-saens-piano-concerto-2-full.heic",
+        "width": 3200,
+        "height": 4000,
+        "bytes": 1751695,
+        "hash": "373a3255f4"
+      }
+    },
     "paintings/saint-saens-symphony-3": {
       "source": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Organ_Rehearsal_MET_DP160223.jpg",
       "color": "#685948",
@@ -5616,6 +5796,56 @@
         "height": 4000,
         "bytes": 1216596,
         "hash": "f19ff96a39"
+      }
+    },
+    "paintings/say-istanbul-symphony": {
+      "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Fausto_Zonaro_-_Amusement_on_the_Caique_-_Google_Art_Project.jpg",
+      "color": "#99a19c",
+      "hero": {
+        "path": "paintings/say-istanbul-symphony-hero.heic",
+        "width": 2895,
+        "height": 1800,
+        "bytes": 1111301,
+        "hash": "536cd37f2b"
+      },
+      "thumb": {
+        "path": "paintings/say-istanbul-symphony-thumb.heic",
+        "width": 483,
+        "height": 300,
+        "bytes": 30921,
+        "hash": "ea7208b5cd"
+      },
+      "full": {
+        "path": "paintings/say-istanbul-symphony-full.heic",
+        "width": 4000,
+        "height": 2487,
+        "bytes": 2548091,
+        "hash": "590cf90df2"
+      }
+    },
+    "paintings/schmidt-symphony-4": {
+      "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Friedrich,_Caspar_David_-_M%C3%B6nch_am_Meer_-_Alte_Nationalgalerie_in_Berlin.jpg",
+      "color": "#727d8e",
+      "hero": {
+        "path": "paintings/schmidt-symphony-4-hero.heic",
+        "width": 2800,
+        "height": 1800,
+        "bytes": 1873214,
+        "hash": "e77a607e3d"
+      },
+      "thumb": {
+        "path": "paintings/schmidt-symphony-4-thumb.heic",
+        "width": 467,
+        "height": 300,
+        "bytes": 14221,
+        "hash": "7f12434160"
+      },
+      "full": {
+        "path": "paintings/schmidt-symphony-4-full.heic",
+        "width": 3531,
+        "height": 2270,
+        "bytes": 3711226,
+        "hash": "91f553c237"
       }
     },
     "paintings/schoenberg-verklarte-nacht": {

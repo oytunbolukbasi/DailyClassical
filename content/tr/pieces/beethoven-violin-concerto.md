@@ -37,11 +37,11 @@ also_recommended:
     year: 1980
     spotify_url: https://open.spotify.com/album/2YDAyWyQh1BTeMTSi8pIYv
 painting:
-  artist: Marie-Denise Villers
-  title: Marie Joséphine Charlotte du Val d'Ognes (Resim Yapan Genç Kadın)
-  year: 1801
-  collection: Metropolitan Sanat Müzesi, New York
-  pairing_note: 1801'de Paris'te, aydınlık bir pencerenin önünde resim yapan genç bir kadın; kemanın uzun, şarkı söyler gibi çizgisindeki dinginlik, yoğunlaşma ve berrak ışık.
+  artist: Jakob Alt
+  title: Güneşli Bir Dağ Vadisini Seyreden Oturan Adam
+  year: c. 1825
+  collection: Ulusal Sanat Galerisi, Washington
+  pairing_note: Beethoven'ın çağdaşı Viyanalı bir ressamdan, geniş ve güneşli bir vadinin önünde dinlenen yalnız bir yürüyüşçü; kemanın orkestraya karşı şarkı söylemesi gibi, geniş bir manzaraya karşı tek ve dingin bir ses.
 ```
 
 ### Genel bakış

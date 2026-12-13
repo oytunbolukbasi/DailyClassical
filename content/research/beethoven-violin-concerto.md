@@ -52,6 +52,8 @@ Considered and not used: Isabelle Faust / Orchestra Mozart / Abbado (harmonia mu
 
 ## 3. Painting: Jean-Auguste-Dominique Ingres, *Mademoiselle Caroline Rivière*, 1805
 
+> **13 Dec 2026: painting switched** to Jakob Alt (1789–1872), *A Seated Man Contemplating a Sunlit Mountain Valley*, c. 1825, watercolour over graphite, National Gallery of Art, Washington (2012.60.1), NGA Open Access CC0, Commons file 4000 × 2507 (https://commons.wikimedia.org/wiki/File:Jakob_Alt,_A_Seated_Man_Contemplating_a_Sunlit_Mountain_Valley,_c._1825,_NGA_158360.jpg). It was alternative B in the October batch. The Villers portrait went to `saint-saens-piano-concerto-2` at the product owner's request. Rejected on the way: Gérard's *Juliette Récamier* (already used for Beethoven 4); Benoist's *Portrait of Madeleine* and the NGA *Young Woman in White* (nudity or a sheer dress, unsuitable for a 4+ app).
+
 | Field | Value | Source URL | Status |
 | --- | --- | --- | --- |
 | Artist | Jean-Auguste-Dominique Ingres (1780–1867) | Louvre record | OK |

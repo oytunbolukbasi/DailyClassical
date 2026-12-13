@@ -409,21 +409,21 @@ beethoven-piano-concerto-5:
   placeholder_color: "#504232"
 
 beethoven-violin-concerto:
-  # Switched at merge (11 Oct 2026) from Ingres, *Mademoiselle Caroline Rivière*: Ingres is used for allegri-miserere.
-  # Was alternative A. The Met gives the artist as Marie Denise Villers (Commons/Wikidata: "attributed to").
-  image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Charlotte_du_Val_d%27Ognes,_attributed_to_Marie-Denise_Villers.jpg
-  source_url: https://www.metmuseum.org/art/collection/search/437903
-  commons_page: https://commons.wikimedia.org/wiki/File:Portrait_of_Charlotte_du_Val_d%27Ognes,_attributed_to_Marie-Denise_Villers.jpg
-  width: 5000
-  height: 6250
-  medium: Oil on canvas
-  license: Public domain (CC0, The Met Open Access)
-  credit_line: Marie-Denise Villers, Marie Joséphine Charlotte du Val d'Ognes, 1801. The Metropolitan Museum of Art, New York, Bequest of Isaac D. Fletcher, 1917 (17.120.204). Image via Wikimedia Commons, public domain.
+  # Switched 13 Dec 2026: the Villers portrait moved to saint-saens-piano-concerto-2 (product owner's choice).
+  # Was alternative B in the October batch. A watercolour over graphite (sheet 16.5 × 26.3 cm), NGA Open Access CC0.
+  image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Jakob_Alt,_A_Seated_Man_Contemplating_a_Sunlit_Mountain_Valley,_c._1825,_NGA_158360.jpg
+  source_url: https://www.nga.gov/collection/art-object-page.158360.html
+  commons_page: https://commons.wikimedia.org/wiki/File:Jakob_Alt,_A_Seated_Man_Contemplating_a_Sunlit_Mountain_Valley,_c._1825,_NGA_158360.jpg
+  width: 4000
+  height: 2507
+  medium: Watercolour over graphite on wove paper
+  license: Public domain (CC0, National Gallery of Art Open Access)
+  credit_line: Jakob Alt, A Seated Man Contemplating a Sunlit Mountain Valley, c. 1825. National Gallery of Art, Washington (2012.60.1). Image via National Gallery of Art Open Access, public domain.
   rights_status: public_domain
-  hero: { width: 1800, height: 2250, bytes: 447895 }
-  thumb: { width: 300, height: 375, bytes: 13853 }
-  full: { width: 3200, height: 4000, bytes: 1751695 }
-  placeholder_color: "#433c32"
+  hero: { width: 2872, height: 1800, bytes: 906940 }
+  thumb: { width: 479, height: 300, bytes: 27572 }
+  full: { width: 4000, height: 2507, bytes: 1772868 }
+  placeholder_color: "#c1bba7"
 
 brahms-violin-concerto:
   # Google Art Project file, very large (16975 × 13387, 85.9 MB): the pipeline downscales it.
@@ -3683,3 +3683,112 @@ beethoven-missa-solemnis:
   thumb: { width: 300, height: 387, bytes: 16618 }
   full: { width: 2088, height: 2692, bytes: 991772 }
   placeholder_color: "#50453a"
+
+richard-strauss-piano-quartet:
+  # Bayerische Staatsgemäldesammlungen, Sammlung Schack, inv. 11560 (acquired by Schack in 1864), oil on canvas,
+  # 67.8 × 53.3 cm. Commons file from bavarikon (BSG-OBJ-0000000000000277); the museum's own web image is CC BY-SA,
+  # this faithful reproduction of a PD painting is public domain (as for the Schwind entry from the same museum).
+  image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Carl-spitzweg-spanisches-staendchen.jpg
+  source_url: https://www.sammlung.pinakothek.de/de/artwork/ZKGPQPd4gA/carl-spitzweg-1808/spanisches-staendchen-11560
+  commons_page: https://commons.wikimedia.org/wiki/File:Carl-spitzweg-spanisches-staendchen.jpg
+  width: 4487
+  height: 5742
+  medium: Oil on canvas
+  license: Public domain (PD-old-auto-expired)
+  credit_line: Carl Spitzweg, Spanish Serenade (Spanisches Ständchen), c. 1856. Bayerische Staatsgemäldesammlungen, Sammlung Schack, Munich (11560). Image via Wikimedia Commons, public domain.
+  rights_status: public_domain
+  hero: { width: 1800, height: 2303, bytes: 454105 }
+  thumb: { width: 300, height: 384, bytes: 14214 }
+  full: { width: 3126, height: 4000, bytes: 1726422 }
+  placeholder_color: "#322f20"
+
+richard-strauss-sinfonia-domestica:
+  # Nationalmuseum Stockholm NMB 279, watercolour (glazed), 32 × 43 cm, one of the 26 watercolours of Ett hem
+  # (A Home). Date 1896 from Wikidata Q18587186 (Commons: unknown). Photo Erik Cornelius / Nationalmuseum,
+  # released by the museum (PD-Nationalmuseum_Stockholm). TIF on Commons; Special:FilePath serves it, the pipeline
+  # should request a JPEG thumbnail (e.g. ?width=3000) if it does not convert TIF itself.
+  image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Breakfast_under_the_Big_Birch._From_A_Home_(26_watercolours)_(Carl_Larsson)_-_Nationalmuseum_-_24220.tif
+  source_url: https://collection.nationalmuseum.se/eMP/eMuseumPlus?service=ExternalInterface&module=collection&objectId=24220&viewType=detailView
+  commons_page: https://commons.wikimedia.org/wiki/File:Breakfast_under_the_Big_Birch._From_A_Home_(26_watercolours)_(Carl_Larsson)_-_Nationalmuseum_-_24220.tif
+  width: 3536
+  height: 2414
+  medium: Watercolour on paper
+  license: Public domain (PD-Art, PD-Nationalmuseum Stockholm)
+  credit_line: Carl Larsson, Breakfast under the Big Birch (Frukost under stora björken), from A Home (Ett hem), 1896. Nationalmuseum, Stockholm (NMB 279). Photo Erik Cornelius / Nationalmuseum, via Wikimedia Commons, public domain.
+  rights_status: public_domain
+  hero: { width: 2637, height: 1800, bytes: 1258345 }
+  thumb: { width: 439, height: 300, bytes: 45000 }
+  full: { width: 3536, height: 2414, bytes: 2351382 }
+  placeholder_color: "#a39370"
+
+say-istanbul-symphony:
+  # Google Art Project file supplied by the Pera Museum (Suna and İnan Kıraç Foundation, Orientalist Paintings
+  # Collection). GAP dates it only "Late 19th Century – Early 20th Century" (earliest 1891, latest 1910): Zonaro's
+  # Istanbul years. Landscape format (≈ 1.6:1): the women and the oarsman sit in the lower middle, the skyline on the right.
+  image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Fausto_Zonaro_-_Amusement_on_the_Caique_-_Google_Art_Project.jpg
+  source_url: https://artsandculture.google.com/asset/FwF1BJ1MzIzcnA
+  commons_page: https://commons.wikimedia.org/wiki/File:Fausto_Zonaro_-_Amusement_on_the_Caique_-_Google_Art_Project.jpg
+  width: 5869
+  height: 3649
+  medium: Oil on canvas
+  license: Public domain (PD-Art)
+  credit_line: Fausto Zonaro, Amusement on the Caique, c. 1891–1910. Pera Museum, Istanbul (Suna and İnan Kıraç Foundation). Image via Wikimedia Commons (Google Art Project), public domain.
+  rights_status: public_domain
+  hero: { width: 2895, height: 1800, bytes: 1111301 }
+  thumb: { width: 483, height: 300, bytes: 30921 }
+  full: { width: 4000, height: 2487, bytes: 2548091 }
+  placeholder_color: "#99a19c"
+
+erkin-symphony-2:
+  # Google Art Project file supplied by the Pera Museum (Suna and İnan Kıraç Foundation, Orientalist Paintings
+  # Collection, PM_GAP_PC.029). Signed and dated "Hamdy Bey 1880" lower right. Portrait format (≈ 0.69:1): the
+  # standing lute player fills the upper left, the kneeling girl with the tambourine the lower middle.
+  image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Osman_Hamdi_Bey_-_Two_Musician_Girls_-_Google_Art_Project.jpg
+  source_url: https://artsandculture.google.com/asset/SwEhRGp3ripP_w
+  commons_page: https://commons.wikimedia.org/wiki/File:Osman_Hamdi_Bey_-_Two_Musician_Girls_-_Google_Art_Project.jpg
+  width: 2419
+  height: 3527
+  medium: Oil on canvas
+  license: Public domain (PD-Art)
+  credit_line: Osman Hamdi Bey, Two Musician Girls (İki Müzisyen Kız), 1880. Pera Museum, Istanbul (Suna and İnan Kıraç Foundation). Image via Wikimedia Commons (Google Art Project), public domain.
+  rights_status: public_domain
+  hero: { width: 1800, height: 2624, bytes: 1399762 }
+  thumb: { width: 300, height: 437, bytes: 39552 }
+  full: { width: 2419, height: 3527, bytes: 2517238 }
+  placeholder_color: "#615e4b"
+
+schmidt-symphony-4:
+  # SMB photo (Andres Kilger), Public Domain Mark 1.0 at SMB (unlike the CC BY-NC-SA photo of the pendant,
+  # Abtei im Eichwald, used for schubert-symphony-8). Fallback: File:Caspar_David_Friedrich_-_Der_Mönch_am_Meer_-_Google_Art_Project.jpg
+  # (3543 × 2254, PD-Art), which shows the painting before its 2016 restoration.
+  image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Friedrich,_Caspar_David_-_M%C3%B6nch_am_Meer_-_Alte_Nationalgalerie_in_Berlin.jpg
+  source_url: https://id.smb.museum/object/965511
+  commons_page: https://commons.wikimedia.org/wiki/File:Friedrich,_Caspar_David_-_M%C3%B6nch_am_Meer_-_Alte_Nationalgalerie_in_Berlin.jpg
+  width: 3531
+  height: 2270
+  medium: Oil on canvas
+  license: Public domain (PD-Art; Public Domain Mark 1.0 at SMB)
+  credit_line: Caspar David Friedrich, The Monk by the Sea (Der Mönch am Meer), 1808–1810. Alte Nationalgalerie, Staatliche Museen zu Berlin (NG 9/85). Image via Wikimedia Commons, public domain.
+  rights_status: public_domain
+  hero: { width: 2800, height: 1800, bytes: 1873214 }
+  thumb: { width: 467, height: 300, bytes: 14221 }
+  full: { width: 3531, height: 2270, bytes: 3711226 }
+  placeholder_color: "#727d8e"
+
+saint-saens-piano-concerto-2:
+  # Product owner's choice (13 Dec 2026). SAME IMAGE as beethoven-violin-concerto: decide at merge.
+  # The Met gives the artist as Marie Denise Villers (Commons/Wikidata: "attributed to").
+  # The guide's prose deliberately names neither the painter nor the concerto's dedicatee (product owner).
+  image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Charlotte_du_Val_d%27Ognes,_attributed_to_Marie-Denise_Villers.jpg
+  source_url: https://www.metmuseum.org/art/collection/search/437903
+  commons_page: https://commons.wikimedia.org/wiki/File:Portrait_of_Charlotte_du_Val_d%27Ognes,_attributed_to_Marie-Denise_Villers.jpg
+  width: 5000
+  height: 6250
+  medium: Oil on canvas
+  license: Public domain (CC0, The Met Open Access)
+  credit_line: Marie-Denise Villers, Marie Joséphine Charlotte du Val d'Ognes, 1801. The Metropolitan Museum of Art, New York, Bequest of Isaac D. Fletcher, 1917 (17.120.204). Image via Wikimedia Commons, public domain.
+  rights_status: public_domain
+  hero: { width: 1800, height: 2250, bytes: 447895 }
+  thumb: { width: 300, height: 375, bytes: 13853 }
+  full: { width: 3200, height: 4000, bytes: 1751695 }
+  placeholder_color: "#433c32"

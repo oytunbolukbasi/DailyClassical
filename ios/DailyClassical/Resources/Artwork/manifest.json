@@ -281,8 +281,7 @@
       "color": "#2b261b",
       "credit": {
         "en": "Photo: Birgit and Peter Kainz, Wien Museum, CC BY 4.0",
-        "tr": "Fotoğraf: Birgit ve Peter Kainz, Wien Museum, CC BY 4.0",
-        "de": "Foto: Birgit und Peter Kainz, Wien Museum, CC BY 4.0"
+        "tr": "Fotoğraf: Birgit ve Peter Kainz, Wien Museum, CC BY 4.0"
       },
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "hero": {
@@ -353,8 +352,8 @@
         "path": "composers/corelli-full.heic",
         "width": 3034,
         "height": 4000,
-        "bytes": 5037168,
-        "hash": "d3a0dacbee"
+        "bytes": 5040651,
+        "hash": "4ffe15676c"
       }
     },
     "composers/debussy": {
@@ -378,8 +377,8 @@
         "path": "composers/debussy-full.heic",
         "width": 3373,
         "height": 4000,
-        "bytes": 1956587,
-        "hash": "6b9f342efb"
+        "bytes": 1942408,
+        "hash": "ae706407b8"
       }
     },
     "composers/dukas": {
@@ -462,8 +461,7 @@
       "color": "#444b48",
       "credit": {
         "en": "Photo: ulvicemalerkin.com",
-        "tr": "Fotoğraf: ulvicemalerkin.com",
-        "de": "Foto: ulvicemalerkin.com"
+        "tr": "Fotoğraf: ulvicemalerkin.com"
       },
       "hero": {
         "path": "composers/erkin-hero.heic",
@@ -533,8 +531,8 @@
         "path": "composers/faure-full.heic",
         "width": 3481,
         "height": 4000,
-        "bytes": 2719056,
-        "hash": "cafad5ef2c"
+        "bytes": 2718095,
+        "hash": "a0afb742a2"
       }
     },
     "composers/franck": {
@@ -592,8 +590,7 @@
       "color": "#1e1d15",
       "credit": {
         "en": "Photo: Nasjonalmuseet, Oslo, CC BY 4.0",
-        "tr": "Fotoğraf: Nasjonalmuseet, Oslo, CC BY 4.0",
-        "de": "Foto: Nasjonalmuseet, Oslo, CC BY 4.0"
+        "tr": "Fotoğraf: Nasjonalmuseet, Oslo, CC BY 4.0"
       },
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "hero": {
@@ -698,8 +695,7 @@
       "color": "#5a5a5a",
       "credit": {
         "en": "Photo: Rob Mieremet / Anefo, Nationaal Archief, CC0",
-        "tr": "Fotoğraf: Rob Mieremet / Anefo, Hollanda Ulusal Arşivi, CC0",
-        "de": "Foto: Rob Mieremet / Anefo, Nationaal Archief, CC0"
+        "tr": "Fotoğraf: Rob Mieremet / Anefo, Hollanda Ulusal Arşivi, CC0"
       },
       "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/",
       "hero": {
@@ -770,8 +766,8 @@
         "path": "composers/liszt-full.heic",
         "width": 3043,
         "height": 4000,
-        "bytes": 1276392,
-        "hash": "5889626967"
+        "bytes": 1280842,
+        "hash": "2d6cc75bcd"
       }
     },
     "composers/mahler": {
@@ -820,8 +816,8 @@
         "path": "composers/mendelssohn-full.heic",
         "width": 3241,
         "height": 4000,
-        "bytes": 1826842,
-        "hash": "ac57b11dc6"
+        "bytes": 1838797,
+        "hash": "4cd470fd6b"
       }
     },
     "composers/mozart": {
@@ -1020,8 +1016,33 @@
         "path": "composers/respighi-full.heic",
         "width": 3000,
         "height": 4000,
-        "bytes": 2617864,
-        "hash": "ab2d27e653"
+        "bytes": 2617547,
+        "hash": "3107f39398"
+      }
+    },
+    "composers/richard-strauss": {
+      "source": "https://commons.wikimedia.org/wiki/Special:FilePath/1904_Richard_Strauss_(cropped).jpg",
+      "color": "#313131",
+      "hero": {
+        "path": "composers/richard-strauss-hero.heic",
+        "width": 937,
+        "height": 1339,
+        "bytes": 75035,
+        "hash": "d27a9e54d9"
+      },
+      "thumb": {
+        "path": "composers/richard-strauss-thumb.heic",
+        "width": 300,
+        "height": 429,
+        "bytes": 15138,
+        "hash": "1f6e83dbe0"
+      },
+      "full": {
+        "path": "composers/richard-strauss-full.heic",
+        "width": 937,
+        "height": 1339,
+        "bytes": 82282,
+        "hash": "eed1c5d54e"
       }
     },
     "composers/rimsky-korsakov": {
@@ -1124,6 +1145,61 @@
         "hash": "7f70ff6ad9"
       }
     },
+    "composers/say": {
+      "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Faz%C4%B1l_Say_(cropped).jpg",
+      "color": "#684f43",
+      "credit": {
+        "en": "Photo: Arzu Çakır / Voice of America, public domain",
+        "tr": "Fotoğraf: Arzu Çakır / Amerika’nın Sesi, kamu malı",
+        "de": "Foto: Arzu Çakır / Voice of America, gemeinfrei"
+      },
+      "hero": {
+        "path": "composers/say-hero.heic",
+        "width": 1800,
+        "height": 1942,
+        "bytes": 224601,
+        "hash": "940dd34159"
+      },
+      "thumb": {
+        "path": "composers/say-thumb.heic",
+        "width": 300,
+        "height": 324,
+        "bytes": 11968,
+        "hash": "6d7aba6558"
+      },
+      "full": {
+        "path": "composers/say-full.heic",
+        "width": 1846,
+        "height": 1992,
+        "bytes": 273780,
+        "hash": "30bd932e3e"
+      }
+    },
+    "composers/schmidt": {
+      "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Schmidt-franz-1914-05-23-rhein-und-duessel-nr21-s165.jpg",
+      "color": "#717171",
+      "hero": {
+        "path": "composers/schmidt-hero.heic",
+        "width": 696,
+        "height": 976,
+        "bytes": 151668,
+        "hash": "a7378356aa"
+      },
+      "thumb": {
+        "path": "composers/schmidt-thumb.heic",
+        "width": 300,
+        "height": 421,
+        "bytes": 33907,
+        "hash": "a132346037"
+      },
+      "full": {
+        "path": "composers/schmidt-full.heic",
+        "width": 696,
+        "height": 976,
+        "bytes": 158963,
+        "hash": "ea8f3b2f82"
+      }
+    },
     "composers/schoenberg": {
       "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Arnold_Schonberg_(i.e._Schoenberg),_compositeur_autrichien_(CN)_-_btv1b53141950j.jpg",
       "color": "#575757",
@@ -1204,8 +1280,7 @@
       "color": "#747474",
       "credit": {
         "en": "Photo: Leonid Dorensky / Moscow Main Archive (mos.ru), CC BY 4.0",
-        "tr": "Fotoğraf: Leonid Dorenski / Moskova Ana Arşivi (mos.ru), CC BY 4.0",
-        "de": "Foto: Leonid Dorenski / Moskauer Hauptarchiv (mos.ru), CC BY 4.0"
+        "tr": "Fotoğraf: Leonid Dorenski / Moskova Ana Arşivi (mos.ru), CC BY 4.0"
       },
       "licenseUrl": "https://creativecommons.org/licenses/by/4.0/",
       "hero": {
@@ -2399,28 +2474,28 @@
       }
     },
     "paintings/beethoven-violin-concerto": {
-      "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Charlotte_du_Val_d%27Ognes,_attributed_to_Marie-Denise_Villers.jpg",
-      "color": "#433c32",
+      "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Jakob_Alt,_A_Seated_Man_Contemplating_a_Sunlit_Mountain_Valley,_c._1825,_NGA_158360.jpg",
+      "color": "#c1bba7",
       "hero": {
         "path": "paintings/beethoven-violin-concerto-hero.heic",
-        "width": 1800,
-        "height": 2250,
-        "bytes": 447895,
-        "hash": "491c6e227b"
+        "width": 2872,
+        "height": 1800,
+        "bytes": 906940,
+        "hash": "777e5e17e8"
       },
       "thumb": {
         "path": "paintings/beethoven-violin-concerto-thumb.heic",
-        "width": 300,
-        "height": 375,
-        "bytes": 13853,
-        "hash": "bd65d28416"
+        "width": 479,
+        "height": 300,
+        "bytes": 27572,
+        "hash": "eacc45e4c8"
       },
       "full": {
         "path": "paintings/beethoven-violin-concerto-full.heic",
-        "width": 3200,
-        "height": 4000,
-        "bytes": 1751695,
-        "hash": "373a3255f4"
+        "width": 4000,
+        "height": 2507,
+        "bytes": 1772868,
+        "hash": "bc810f7abb"
       }
     },
     "paintings/beethoven-violin-sonata-5": {
@@ -2844,8 +2919,8 @@
         "path": "paintings/brahms-symphony-4-full.heic",
         "width": 4000,
         "height": 2131,
-        "bytes": 1173046,
-        "hash": "d40a80ecbb"
+        "bytes": 1173877,
+        "hash": "4ed7b58502"
       }
     },
     "paintings/brahms-violin-concerto": {
@@ -2919,8 +2994,8 @@
         "path": "paintings/bruckner-symphony-4-full.heic",
         "width": 4000,
         "height": 2625,
-        "bytes": 1601792,
-        "hash": "0c0513b9dd"
+        "bytes": 1600385,
+        "hash": "627d07051f"
       }
     },
     "paintings/bruckner-symphony-7": {
@@ -3169,8 +3244,8 @@
         "path": "paintings/debussy-prelude-faune-full.heic",
         "width": 4000,
         "height": 2986,
-        "bytes": 2297484,
-        "hash": "6d4bed6700"
+        "bytes": 2297867,
+        "hash": "621490d23a"
       }
     },
     "paintings/debussy-string-quartet": {
@@ -3496,6 +3571,31 @@
         "height": 3200,
         "bytes": 2235322,
         "hash": "66d57ffeb1"
+      }
+    },
+    "paintings/erkin-symphony-2": {
+      "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Osman_Hamdi_Bey_-_Two_Musician_Girls_-_Google_Art_Project.jpg",
+      "color": "#615e4b",
+      "hero": {
+        "path": "paintings/erkin-symphony-2-hero.heic",
+        "width": 1800,
+        "height": 2624,
+        "bytes": 1399762,
+        "hash": "a8e6a9853c"
+      },
+      "thumb": {
+        "path": "paintings/erkin-symphony-2-thumb.heic",
+        "width": 300,
+        "height": 437,
+        "bytes": 39552,
+        "hash": "6011f055e6"
+      },
+      "full": {
+        "path": "paintings/erkin-symphony-2-full.heic",
+        "width": 2419,
+        "height": 3527,
+        "bytes": 2517238,
+        "hash": "65d1598ddc"
       }
     },
     "paintings/erkin-violin-concerto": {
@@ -3894,8 +3994,8 @@
         "path": "paintings/haydn-symphony-104-full.heic",
         "width": 4000,
         "height": 3008,
-        "bytes": 1029767,
-        "hash": "18b18a5c40"
+        "bytes": 1030780,
+        "hash": "fb021e9494"
       }
     },
     "paintings/haydn-symphony-45": {
@@ -4744,8 +4844,8 @@
         "path": "paintings/mozart-piano-concerto-23-full.heic",
         "width": 3062,
         "height": 4000,
-        "bytes": 2103823,
-        "hash": "d02cedf52e"
+        "bytes": 2100086,
+        "hash": "09e025b169"
       }
     },
     "paintings/mozart-piano-concerto-24": {
@@ -5344,8 +5444,8 @@
         "path": "paintings/ravel-piano-concerto-g-full.heic",
         "width": 4000,
         "height": 2901,
-        "bytes": 3672354,
-        "hash": "85a5335678"
+        "bytes": 3672593,
+        "hash": "41a249a0ea"
       }
     },
     "paintings/ravel-string-quartet": {
@@ -5369,8 +5469,8 @@
         "path": "paintings/ravel-string-quartet-full.heic",
         "width": 4000,
         "height": 2819,
-        "bytes": 3972551,
-        "hash": "eb0d9b1b16"
+        "bytes": 3973748,
+        "hash": "d72ff8f197"
       }
     },
     "paintings/respighi-pines-of-rome": {
@@ -5394,8 +5494,58 @@
         "path": "paintings/respighi-pines-of-rome-full.heic",
         "width": 4000,
         "height": 2893,
-        "bytes": 2701205,
-        "hash": "5c1c5dba35"
+        "bytes": 2705422,
+        "hash": "93811cb268"
+      }
+    },
+    "paintings/richard-strauss-piano-quartet": {
+      "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Carl-spitzweg-spanisches-staendchen.jpg",
+      "color": "#322f20",
+      "hero": {
+        "path": "paintings/richard-strauss-piano-quartet-hero.heic",
+        "width": 1800,
+        "height": 2303,
+        "bytes": 454105,
+        "hash": "5e5403a8cb"
+      },
+      "thumb": {
+        "path": "paintings/richard-strauss-piano-quartet-thumb.heic",
+        "width": 300,
+        "height": 384,
+        "bytes": 14214,
+        "hash": "98af0461a2"
+      },
+      "full": {
+        "path": "paintings/richard-strauss-piano-quartet-full.heic",
+        "width": 3126,
+        "height": 4000,
+        "bytes": 1726422,
+        "hash": "6237509c19"
+      }
+    },
+    "paintings/richard-strauss-sinfonia-domestica": {
+      "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Breakfast_under_the_Big_Birch._From_A_Home_(26_watercolours)_(Carl_Larsson)_-_Nationalmuseum_-_24220.tif",
+      "color": "#a39370",
+      "hero": {
+        "path": "paintings/richard-strauss-sinfonia-domestica-hero.heic",
+        "width": 2637,
+        "height": 1800,
+        "bytes": 1258345,
+        "hash": "c93b1a2501"
+      },
+      "thumb": {
+        "path": "paintings/richard-strauss-sinfonia-domestica-thumb.heic",
+        "width": 439,
+        "height": 300,
+        "bytes": 45000,
+        "hash": "1eb3685735"
+      },
+      "full": {
+        "path": "paintings/richard-strauss-sinfonia-domestica-full.heic",
+        "width": 3536,
+        "height": 2414,
+        "bytes": 2351382,
+        "hash": "0874099b6b"
       }
     },
     "paintings/rimsky-korsakov-capriccio-espagnol": {
@@ -5573,6 +5723,31 @@
         "hash": "f0578fedd2"
       }
     },
+    "paintings/saint-saens-piano-concerto-2": {
+      "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Portrait_of_Charlotte_du_Val_d%27Ognes,_attributed_to_Marie-Denise_Villers.jpg",
+      "color": "#433c32",
+      "hero": {
+        "path": "paintings/saint-saens-piano-concerto-2-hero.heic",
+        "width": 1800,
+        "height": 2250,
+        "bytes": 447895,
+        "hash": "491c6e227b"
+      },
+      "thumb": {
+        "path": "paintings/saint-saens-piano-concerto-2-thumb.heic",
+        "width": 300,
+        "height": 375,
+        "bytes": 13853,
+        "hash": "bd65d28416"
+      },
+      "full": {
+        "path": "paintings/saint-saens-piano-concerto-2-full.heic",
+        "width": 3200,
+        "height": 4000,
+        "bytes": 1751695,
+        "hash": "373a3255f4"
+      }
+    },
     "paintings/saint-saens-symphony-3": {
       "source": "https://commons.wikimedia.org/wiki/Special:FilePath/The_Organ_Rehearsal_MET_DP160223.jpg",
       "color": "#685948",
@@ -5621,6 +5796,56 @@
         "height": 4000,
         "bytes": 1216596,
         "hash": "f19ff96a39"
+      }
+    },
+    "paintings/say-istanbul-symphony": {
+      "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Fausto_Zonaro_-_Amusement_on_the_Caique_-_Google_Art_Project.jpg",
+      "color": "#99a19c",
+      "hero": {
+        "path": "paintings/say-istanbul-symphony-hero.heic",
+        "width": 2895,
+        "height": 1800,
+        "bytes": 1111301,
+        "hash": "536cd37f2b"
+      },
+      "thumb": {
+        "path": "paintings/say-istanbul-symphony-thumb.heic",
+        "width": 483,
+        "height": 300,
+        "bytes": 30921,
+        "hash": "ea7208b5cd"
+      },
+      "full": {
+        "path": "paintings/say-istanbul-symphony-full.heic",
+        "width": 4000,
+        "height": 2487,
+        "bytes": 2548091,
+        "hash": "590cf90df2"
+      }
+    },
+    "paintings/schmidt-symphony-4": {
+      "source": "https://commons.wikimedia.org/wiki/Special:FilePath/Friedrich,_Caspar_David_-_M%C3%B6nch_am_Meer_-_Alte_Nationalgalerie_in_Berlin.jpg",
+      "color": "#727d8e",
+      "hero": {
+        "path": "paintings/schmidt-symphony-4-hero.heic",
+        "width": 2800,
+        "height": 1800,
+        "bytes": 1873214,
+        "hash": "e77a607e3d"
+      },
+      "thumb": {
+        "path": "paintings/schmidt-symphony-4-thumb.heic",
+        "width": 467,
+        "height": 300,
+        "bytes": 14221,
+        "hash": "7f12434160"
+      },
+      "full": {
+        "path": "paintings/schmidt-symphony-4-full.heic",
+        "width": 3531,
+        "height": 2270,
+        "bytes": 3711226,
+        "hash": "91f553c237"
       }
     },
     "paintings/schoenberg-verklarte-nacht": {
@@ -5994,8 +6219,8 @@
         "path": "paintings/schumann-symphony-3-full.heic",
         "width": 3134,
         "height": 4000,
-        "bytes": 2054296,
-        "hash": "490a29eeb0"
+        "bytes": 2052429,
+        "hash": "b35a184906"
       }
     },
     "paintings/schumann-symphony-4": {
