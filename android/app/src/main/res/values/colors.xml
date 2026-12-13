@@ -1,5 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
     <color name="paper">#F5F2EC</color>
+    <!-- The app icon stays paper in dark theme (S2-Icon). -->
+    <color name="icon_paper">#F5F2EC</color>
+    <color name="ink">#1E1B17</color>
     <color name="accent">#6B4A2B</color>
 </resources>
