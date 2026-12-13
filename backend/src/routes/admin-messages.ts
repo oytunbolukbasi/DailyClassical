@@ -5,7 +5,7 @@ import { apnsConfigured, apnsEnvironments } from "../lib/apns.js";
 import { sendTestDeviceInviteEmail } from "../lib/email.js";
 import { sendCampaign } from "../lib/push-sender.js";
 import { generateResetToken, hashResetToken } from "../lib/reset-token.js";
-import { headerView, page, sessionEmail, TZ } from "./admin.js";
+import { fold, FOLD_JS, headerView, page, sessionEmail, TZ } from "./admin.js";
 
 /**
  * /admin/messages: push notifications and in-app messages (no third party; routes/push.ts,
@@ -495,8 +495,7 @@ async function messagesView(email: string, ok?: string, err?: string, lq: ListQu
     <style>${raw(CSS)}</style>
     ${ok || err ? html`<div class="flash ${err ? "bad" : "ok"}" role="status" aria-live="polite">${err ?? ok}<button type="button" class="x" aria-label="Kapat">×</button></div>` : ""}
 
-    <section>
-      <h2>Bildirim alan cihazlar</h2>
+    ${fold("devices", "Bildirim alan cihazlar", html`
       <div class="tiles">
         ${tile("Ulaşılabilir", devices!.reachable, "test cihazları hariç")}
         ${tile("Türkçe", devices!.tr)}
@@ -506,10 +505,9 @@ async function messagesView(email: string, ok?: string, err?: string, lq: ListQu
         ${tile("Test cihazı", devices!.test, "davetle doğrulanmış")}
       </div>
       ${!apnsConfigured() ? html`<p class="note">APNs anahtarı sunucuda tanımlı değil (APNS_KEY_ID, APNS_PRIVATE_KEY): push'lar kaydedilir ama gönderilmez.</p>` : ""}
-    </section>
+    `)}
 
-    <section id="versions">
-      <h2>Sürümler <span class="m">son 30 günde açılan kurulumlar, en son açıldığı sürüme göre (tahmini)</span></h2>
+    ${fold("versions", html`Sürümler <span class="m">son 30 günde açılan kurulumlar, en son açıldığı sürüme göre (tahmini)</span>`, html`
       ${versions.length === 0 ? html`<p class="m">Henüz veri yok.</p>` : html`
       <div class="scroll"><table>
         <thead><tr><th>Sürüm</th><th class="n">Son 7 gün</th><th class="n">Son 30 gün</th><th class="n">Pay</th><th class="n">Bildirim alan</th></tr></thead>
@@ -520,10 +518,29 @@ async function messagesView(email: string, ok?: string, err?: string, lq: ListQu
           <td class="n">${pct(v.d30, versions.reduce((a, x) => a + x.d30, 0))}</td>
           <td class="n">${fmt.format(v.push)}</td>
         </tr>`)}</tbody></table></div>`}
-    </section>
+    `)}
 
-    <section id="push">
-      <h2>Yeni push</h2>
+    ${fold("test-devices", "Test cihazları", html`
+      <form class="card compose invite" method="post" action="/admin/messages/test-devices">
+        <div class="row">
+          <label class="grow">E-posta <input type="email" name="email" required placeholder="ad@ornek.com"></label>
+          <button class="primary">Davet gönder</button>
+        </div>
+      </form>
+      ${testDevices.length === 0 ? "" : html`
+      <div class="scroll" style="margin-top:12px"><table>
+        <thead><tr><th>E-posta</th><th>Durum</th><th>Cihaz</th><th>Bildirim</th><th></th></tr></thead>
+        <tbody>${testDevices.map((t) => html`<tr>
+          <td>${t.email}<div class="m small">davet ${when(t.invited_at)}</div></td>
+          <td>${t.verified_at ? html`Doğrulandı<div class="m small">${when(t.verified_at)}</div>`
+            : new Date(t.expires_at) < new Date() ? "Süresi doldu" : html`Bekliyor<div class="m small">${when(t.expires_at)}'e kadar</div>`}</td>
+          <td>${t.device ?? "—"}${t.app_version ? html`<div class="m small">${t.app_version}</div>` : ""}</td>
+          <td>${t.verified_at ? (t.has_token ? "İzin var" : "İzin yok") : "—"}</td>
+          <td><form method="post" action="/admin/messages/test-devices/${t.id}/remove"><button class="link danger" data-confirm="${`${t.email} test cihazlarından kaldırılsın mı? Bu cihaza artık test gönderimi gitmez; yeniden eklemek için yeni davet gerekir.`}" data-ok="Kaldır">Kaldır</button></form></td>
+        </tr>`)}</tbody></table></div>`}
+    `)}
+
+    ${fold("push", "Yeni push", html`
       <form class="card compose" method="post" action="/admin/messages/push">
         <div class="cols">
           <fieldset>
@@ -565,10 +582,9 @@ async function messagesView(email: string, ok?: string, err?: string, lq: ListQu
           <button class="primary end" data-confirm="Bu push seçilen kitledeki gerçek kullanıcılara gidecek. Emin misiniz?" data-ok="Gönder">Kullanıcılara gönder</button>
         </div>
       </form>
-    </section>
+    `)}
 
-    <section id="history">
-      <h2>Push'lar</h2>
+    ${fold("history", "Push'lar", html`
       ${listTools("push", pushTotal, archived!.push, "history", "Push")}
       ${campaigns.length === 0 ? html`<p class="m">${lq.push.q ? "Aramaya uyan push yok." : lq.push.archived ? "Arşiv boş." : "Henüz push yok."}</p>` : html`
       <div class="scroll"><table>
@@ -589,31 +605,9 @@ async function messagesView(email: string, ok?: string, err?: string, lq: ListQu
             : html`<form method="post" action="/admin/messages/push/${x.id}/archive">${backHere("push", "history")}<button class="link" data-confirm="Bu push arşive taşınsın mı? İstatistikleri korunur, Arşiv'den geri alabilirsiniz." data-ok="Arşivle">Arşivle</button></form>`}</td>
         </tr>`)}</tbody></table></div>
       ${pager("push", pushTotal, "history")}`}
-    </section>
+    `)}
 
-    <section id="test-devices">
-      <h2>Test cihazları</h2>
-      <form class="card compose invite" method="post" action="/admin/messages/test-devices">
-        <div class="row">
-          <label class="grow">E-posta <input type="email" name="email" required placeholder="ad@ornek.com"></label>
-          <button class="primary">Davet gönder</button>
-        </div>
-      </form>
-      ${testDevices.length === 0 ? "" : html`
-      <div class="scroll" style="margin-top:12px"><table>
-        <thead><tr><th>E-posta</th><th>Durum</th><th>Cihaz</th><th>Bildirim</th><th></th></tr></thead>
-        <tbody>${testDevices.map((t) => html`<tr>
-          <td>${t.email}<div class="m small">davet ${when(t.invited_at)}</div></td>
-          <td>${t.verified_at ? html`Doğrulandı<div class="m small">${when(t.verified_at)}</div>`
-            : new Date(t.expires_at) < new Date() ? "Süresi doldu" : html`Bekliyor<div class="m small">${when(t.expires_at)}'e kadar</div>`}</td>
-          <td>${t.device ?? "—"}${t.app_version ? html`<div class="m small">${t.app_version}</div>` : ""}</td>
-          <td>${t.verified_at ? (t.has_token ? "İzin var" : "İzin yok") : "—"}</td>
-          <td><form method="post" action="/admin/messages/test-devices/${t.id}/remove"><button class="link danger" data-confirm="${`${t.email} test cihazlarından kaldırılsın mı? Bu cihaza artık test gönderimi gitmez; yeniden eklemek için yeni davet gerekir.`}" data-ok="Kaldır">Kaldır</button></form></td>
-        </tr>`)}</tbody></table></div>`}
-    </section>
-
-    <section id="inapp">
-      <h2>Yeni uygulama içi mesaj</h2>
+    ${fold("inapp", "Yeni uygulama içi mesaj", html`
       <form class="card compose" method="post" action="/admin/messages/inapp">
         <div class="cols">
           <fieldset>
@@ -660,10 +654,9 @@ async function messagesView(email: string, ok?: string, err?: string, lq: ListQu
           <button class="primary end" data-confirm="Bu kart seçilen kitledeki gerçek kullanıcılara gösterilecek. Emin misiniz?" data-ok="Yayınla">Kullanıcılar için yayınla</button>
         </div>
       </form>
-    </section>
+    `)}
 
-    <section id="inapp-list">
-      <h2>Uygulama içi mesajlar</h2>
+    ${fold("inapp-list", "Uygulama içi mesajlar", html`
       ${listTools("inapp", inappTotal, archived!.inapp, "inapp-list", "Mesaj")}
       ${messages.length === 0 ? html`<p class="m">${lq.inapp.q ? "Aramaya uyan mesaj yok." : lq.inapp.archived ? "Arşiv boş." : "Henüz mesaj yok."}</p>` : html`
       <div class="scroll"><table>
@@ -687,7 +680,8 @@ async function messagesView(email: string, ok?: string, err?: string, lq: ListQu
         </tr>`;
         })}</tbody></table></div>
       ${pager("inapp", inappTotal, "inapp-list")}`}
-    </section>
+    `)}
+    <script>${raw(FOLD_JS)}</script>
     <script>${raw(JS)}</script>`;
 }
 

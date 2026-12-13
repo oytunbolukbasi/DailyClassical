@@ -405,7 +405,7 @@ const num = (n: number) => html`<td class="n">${n ? fmt.format(n) : html`<span c
 const tagCell = (v: string | null) => html`<td>${v ?? html`<span class="m">—</span>`}</td>`;
 
 /** A section that folds open and shut from its title, like the calendar; FOLD_JS remembers the state. */
-const fold = (id: string, title: unknown, body: unknown) =>
+export const fold = (id: string, title: unknown, body: unknown) =>
   html`<details class="fold" id="${id}" open><summary><h2>${title}</h2></summary>${body}</details>`;
 /**
  * Two related sections side by side that fold as one. Their rows (tiles, chart, table, notes) line up
@@ -887,13 +887,19 @@ button{font:inherit;cursor:pointer}
 /** Sign-out: an open door with an arrow leaving it. */
 const DOOR_ICON = `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4H6.5A1.5 1.5 0 0 0 5 5.5v13A1.5 1.5 0 0 0 6.5 20H14"/><path d="M10 12h10"/><path d="M17 8.5 20.5 12 17 15.5"/></svg>`;
 
-/** Remembers which sections were folded shut, per browser. */
-const FOLD_JS = `
+/**
+ * Remembers which sections were folded shut, per browser. A link or redirect to #id inside a folded
+ * section (e.g. back to #test-devices after a form) opens that section and scrolls to it.
+ */
+export const FOLD_JS = `
 document.querySelectorAll("details.fold[id]").forEach((d) => {
-  const key = "fold:" + d.id;
+  const key = "fold:" + location.pathname + ":" + d.id;
   try { if (localStorage.getItem(key) === "0") d.open = false; } catch {}
   d.addEventListener("toggle", () => { try { localStorage.setItem(key, d.open ? "1" : "0"); } catch {} });
 });
+const target = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
+const folded = target && target.closest("details.fold");
+if (folded && !folded.open) { folded.open = true; target.scrollIntoView(); }
 `;
 
 const ADMIN_JS = `
