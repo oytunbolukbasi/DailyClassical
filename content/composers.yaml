@@ -3713,7 +3713,7 @@
   match: Fazıl Say
   sort_name: Say, Fazıl
   born: 1970
-  birthday: null # "01-14": restore when say-istanbul-symphony is scheduled (birthday trap)
+  birthday: "01-14"
   birthday_basis: null
   birthday_note:
     en: "In 1986 the German composer Aribert Reimann heard the 16-year-old Say play in Ankara and told the pianist David Levine that the boy played “like a devil”. The next year Say went to study with Levine in Düsseldorf."
