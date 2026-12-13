@@ -13,7 +13,7 @@ sealed interface Load<out T> {
 }
 
 /** Today's piece and the published days (iOS: Core/Networking/ContentStore.swift). */
-class ContentRepository(private val api: ApiClient) {
+class ContentRepository(val api: ApiClient) {
     private val _today = MutableStateFlow<Load<Piece>>(Load.Loading)
     val today: StateFlow<Load<Piece>> = _today
     private val _days = MutableStateFlow<List<ScheduledDay>>(emptyList())

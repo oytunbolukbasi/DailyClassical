@@ -54,6 +54,10 @@ class ApiClient(context: Context) {
     suspend fun schedule(until: String, language: String): List<ScheduledDay> =
         get<ScheduleResponse>("v1/schedule", mapOf("until" to until), language, "schedule").days
 
+    /** Raw JSON for feature modules (Quiz, Serüven) that decode their own types; same cache/offline rules. */
+    suspend fun getText(path: String, query: Map<String, String>, language: String, cacheKey: String): String =
+        get<kotlinx.serialization.json.JsonElement>(path, query, language, cacheKey).toString()
+
     /** Account calls: JSON body, optional bearer token, error code from `{"error": "..."}`. Never cached. */
     internal suspend fun send(path: String, method: String, body: Map<String, String>? = null, language: String = "en", token: String? = null): String =
         withContext(Dispatchers.IO) {
