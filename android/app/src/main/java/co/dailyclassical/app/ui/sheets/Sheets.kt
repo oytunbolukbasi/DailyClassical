@@ -77,7 +77,7 @@ sealed interface Sheet {
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
-private fun DCSheet(onDismiss: () -> Unit, fullHeight: Boolean, showHandle: Boolean = true, content: @Composable () -> Unit) {
+internal fun DCSheet(onDismiss: () -> Unit, fullHeight: Boolean, showHandle: Boolean = true, content: @Composable () -> Unit) {
     val p = DC.palette
     ModalBottomSheet(
         onDismissRequest = onDismiss,

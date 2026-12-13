@@ -79,7 +79,6 @@ object DailyReminder {
 
 class ReminderReceiver : BroadcastReceiver() {
     override fun onReceive(context: Context, intent: Intent) {
-        android.util.Log.i("DailyReminder", "received ${intent.action}")
         if (DailyReminder.isFire(intent)) DailyReminder.show(context)
         DailyReminder.schedule(context)
     }

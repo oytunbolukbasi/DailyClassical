@@ -66,10 +66,11 @@ import co.dailyclassical.app.ui.theme.DC
 import co.dailyclassical.app.ui.theme.Spacing
 import co.dailyclassical.app.ui.theme.Typography
 import java.util.Locale
+import kotlinx.coroutines.launch
 
 /** Grouped settings list on paper with surface rows (iOS Features/Settings). */
 @Composable
-fun SettingsScreen(prefs: Prefs, onSignIn: () -> Unit, onOpen: (SettingsPage) -> Unit) {
+fun SettingsScreen(prefs: Prefs, email: String?, onSignIn: () -> Unit, onOpen: (SettingsPage) -> Unit) {
     val p = DC.palette
     val context = LocalContext.current
     Column(Modifier.fillMaxSize().background(p.background).verticalScroll(rememberScrollState()).statusBarsPadding()) {
@@ -78,7 +79,8 @@ fun SettingsScreen(prefs: Prefs, onSignIn: () -> Unit, onOpen: (SettingsPage) ->
             modifier = Modifier.padding(horizontal = Spacing.pageGutter).padding(top = 24.dp, bottom = 8.dp).semantics { heading() },
         )
         Group(stringResource(R.string.settings_section_account)) {
-            Row_(stringResource(R.string.settings_sign_in), accent = true, onClick = onSignIn)
+            if (email != null) Row_(email) { onOpen(SettingsPage.Account) }
+            else Row_(stringResource(R.string.settings_sign_in), accent = true, onClick = onSignIn)
         }
         Group(stringResource(R.string.settings_section_reading)) {
             Row_(stringResource(R.string.settings_reminders), value = prefs.reminderMinutes?.let(::hhmm) ?: stringResource(R.string.settings_reminder_off)) { onOpen(SettingsPage.Reminders) }
@@ -108,7 +110,7 @@ fun SettingsScreen(prefs: Prefs, onSignIn: () -> Unit, onOpen: (SettingsPage) ->
     }
 }
 
-enum class SettingsPage { Reminders, Theme, Language, About, Sources }
+enum class SettingsPage { Account, Reminders, Theme, Language, About, Sources }
 
 private fun hhmm(minutes: Int) = "%02d:%02d".format(minutes / 60, minutes % 60)
 
@@ -126,7 +128,7 @@ private fun currentAppLanguage(context: android.content.Context): String? =
     if (Build.VERSION.SDK_INT >= 33) context.getSystemService(LocaleManager::class.java).applicationLocales.get(0)?.language else null
 
 @Composable
-private fun Group(title: String, content: @Composable () -> Unit) {
+internal fun Group(title: String, content: @Composable () -> Unit) {
     val p = DC.palette
     Column(Modifier.padding(horizontal = 16.dp).padding(top = 22.dp)) {
         if (title.isNotEmpty()) SectionLabel(title, Modifier.padding(start = 16.dp, bottom = 6.dp))
@@ -135,14 +137,14 @@ private fun Group(title: String, content: @Composable () -> Unit) {
 }
 
 @Composable
-private fun Row_(title: String, value: String? = null, accent: Boolean = false, divider: Boolean = false, onClick: () -> Unit) {
+internal fun Row_(title: String, value: String? = null, accent: Boolean = false, divider: Boolean = false, color: Color? = null, onClick: () -> Unit) {
     val p = DC.palette
     Row(
         Modifier.fillMaxWidth().then(if (divider) Modifier.padding(start = 16.dp).hairlineTop() else Modifier.padding(start = 16.dp))
             .clickable(onClick = onClick).heightIn(min = 52.dp).padding(end = 16.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
-        Text(title, style = Typography.body17, color = if (accent) p.accent else p.ink, modifier = Modifier.weight(1f).padding(vertical = 14.dp))
+        Text(title, style = Typography.body17, color = color ?: if (accent) p.accent else p.ink, modifier = Modifier.weight(1f).padding(vertical = 14.dp))
         value?.let { Text(it, style = Typography.body17, color = p.ink2, modifier = Modifier.padding(start = 8.dp)) }
         if (!accent) Icon(painterResource(R.drawable.ic_chevron_forward_small), null, Modifier.padding(start = 10.dp).size(7.dp, 12.dp), tint = p.ink3)
     }
@@ -166,7 +168,7 @@ fun SettingsPageFrame(title: String, onBack: () -> Unit, content: @Composable ()
 }
 
 @Composable
-private fun Footer(text: String) {
+internal fun Footer(text: String) {
     Text(text, style = Typography.meta13, color = DC.palette.ink3, modifier = Modifier.padding(horizontal = 32.dp).padding(top = 8.dp))
 }
 
@@ -311,3 +313,69 @@ fun SourcesPage(content: ContentRepository, onBack: () -> Unit) = SettingsPageFr
     Spacer(Modifier.padding(8.dp))
     Footer(stringResource(R.string.sources_footer))
 }
+
+/** Settings › Account (iOS AccountScreen): email, password link, sign out, delete. */
+@Composable
+fun AccountPage(session: co.dailyclassical.app.data.Session, language: String, onBack: () -> Unit) =
+    SettingsPageFrame(stringResource(R.string.account_title), onBack) {
+        val p = DC.palette
+        val user by session.user.collectAsState()
+        val scope = androidx.compose.runtime.rememberCoroutineScope()
+        var passwordDialog by remember { mutableStateOf(false) }
+        var passwordSent by remember { mutableStateOf(false) }
+        var confirmDelete by remember { mutableStateOf(false) }
+        var deleteError by remember { mutableStateOf<Int?>(null) }
+        val email = user?.email ?: run { androidx.compose.runtime.LaunchedEffect(Unit) { onBack() }; return@SettingsPageFrame }
+        Group("") {
+            Row(Modifier.fillMaxWidth().heightIn(min = 52.dp).padding(horizontal = 16.dp), verticalAlignment = Alignment.CenterVertically) {
+                Text(stringResource(R.string.account_email), style = Typography.body17, color = p.ink, modifier = Modifier.padding(end = 12.dp))
+                Text(email, style = Typography.body17, color = p.ink2, maxLines = 1, overflow = androidx.compose.ui.text.style.TextOverflow.MiddleEllipsis,
+                    modifier = Modifier.weight(1f), textAlign = androidx.compose.ui.text.style.TextAlign.End)
+            }
+            if (user?.password != false) Row_(stringResource(R.string.account_changePassword), divider = true) { passwordSent = false; passwordDialog = true }
+        }
+        Group("") { Row_(stringResource(R.string.account_signOut), accent = true) { session.signOut() } }
+        Footer(stringResource(R.string.account_signOut_footer))
+        Group("") { Row_(stringResource(R.string.account_delete), color = p.danger) { confirmDelete = true } }
+        Footer(stringResource(R.string.account_delete_footer))
+
+        if (passwordDialog) AlertDialog(
+            onDismissRequest = { passwordDialog = false }, containerColor = p.chromeHigh,
+            title = { Text(stringResource(if (passwordSent) R.string.auth_checkEmail_title else R.string.account_changePassword_title), style = Typography.titleS, color = p.ink) },
+            text = {
+                Text(if (passwordSent) stringResource(R.string.auth_checkEmail_body, email) else stringResource(R.string.account_changePassword_body, email),
+                    style = Typography.body15, color = p.ink2)
+            },
+            confirmButton = {
+                if (passwordSent) TextButton({ passwordDialog = false }) { Text(stringResource(R.string.common_ok), color = p.accent) }
+                else TextButton({ scope.launch { runCatching { session.requestPasswordReset(email, language) }.onSuccess { passwordSent = true } } }) {
+                    Text(stringResource(R.string.auth_reset_cta), color = p.accent)
+                }
+            },
+            dismissButton = { if (!passwordSent) TextButton({ passwordDialog = false }) { Text(stringResource(R.string.common_cancel), color = p.ink2) } },
+        )
+        if (confirmDelete) AlertDialog(
+            onDismissRequest = { confirmDelete = false }, containerColor = p.chromeHigh,
+            title = { Text(stringResource(R.string.account_delete_alert_title), style = Typography.titleS, color = p.ink) },
+            text = { Text(stringResource(R.string.account_delete_alert_message), style = Typography.body15, color = p.ink2) },
+            confirmButton = {
+                TextButton({
+                    confirmDelete = false
+                    scope.launch {
+                        try { session.deleteAccount() } catch (e: co.dailyclassical.app.data.ApiError) {
+                            deleteError = if (e is co.dailyclassical.app.data.ApiError.Offline) R.string.account_delete_error_offline else R.string.account_delete_error_generic
+                        }
+                    }
+                }) { Text(stringResource(R.string.account_delete_alert_confirm), color = p.danger) }
+            },
+            dismissButton = { TextButton({ confirmDelete = false }) { Text(stringResource(R.string.account_delete_alert_cancel), color = p.ink2) } },
+        )
+        deleteError?.let { msg ->
+            AlertDialog(
+                onDismissRequest = { deleteError = null }, containerColor = p.chromeHigh,
+                title = { Text(stringResource(R.string.account_delete_error_title), style = Typography.titleS, color = p.ink) },
+                text = { Text(stringResource(msg), style = Typography.body15, color = p.ink2) },
+                confirmButton = { TextButton({ deleteError = null }) { Text(stringResource(R.string.account_delete_error_ok), color = p.accent) } },
+            )
+        }
+    }

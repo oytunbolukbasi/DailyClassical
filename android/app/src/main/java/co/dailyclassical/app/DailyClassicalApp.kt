@@ -13,10 +13,14 @@ class DailyClassicalApp : Application(), SingletonImageLoader.Factory {
         private set
     lateinit var prefs: co.dailyclassical.app.data.Prefs
         private set
+    lateinit var session: co.dailyclassical.app.data.Session
+        private set
 
     override fun onCreate() {
         super.onCreate()
-        content = ContentRepository(ApiClient(this))
+        val api = ApiClient(this)
+        content = ContentRepository(api)
+        session = co.dailyclassical.app.data.Session(this, api)
         prefs = co.dailyclassical.app.data.Prefs(this)
         co.dailyclassical.app.reminder.DailyReminder.schedule(this)
     }

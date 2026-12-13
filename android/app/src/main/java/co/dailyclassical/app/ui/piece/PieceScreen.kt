@@ -99,6 +99,7 @@ fun PieceScreen(
     id: String, content: ContentRepository,
     onBack: () -> Unit, onOpenComposer: (String, String) -> Unit, onOpenArtwork: (Piece) -> Unit,
     onOpenGlossary: (co.dailyclassical.app.data.PieceDocument) -> Unit,
+    isFavourite: Boolean = false, onToggleFavourite: () -> Unit = {},
 ) {
     var piece by remember(id) { mutableStateOf(content.cached(id)) }
     var error by remember(id) { mutableStateOf<ApiError?>(null) }
@@ -109,7 +110,7 @@ fun PieceScreen(
     val p = DC.palette
     Box(Modifier.fillMaxSize().background(p.background)) {
         when {
-            piece != null -> PieceContent(piece!!, onBack, onOpenComposer, onOpenArtwork, onOpenGlossary)
+            piece != null -> PieceContent(piece!!, onBack, onOpenComposer, onOpenArtwork, onOpenGlossary, isFavourite, onToggleFavourite)
             error != null -> PieceFailed(error!!, onBack) { attempt++ }
             else -> PieceSkeleton()
         }
@@ -130,6 +131,7 @@ private data class Span(val top: Float, val bottom: Float) {
 private fun PieceContent(
     piece: Piece, onBack: () -> Unit, onOpenComposer: (String, String) -> Unit, onOpenArtwork: (Piece) -> Unit,
     onOpenGlossary: (co.dailyclassical.app.data.PieceDocument) -> Unit,
+    isFavourite: Boolean = false, onToggleFavourite: () -> Unit = {},
 ) {
     val p = DC.palette
     val density = LocalDensity.current
@@ -248,8 +250,11 @@ private fun PieceContent(
                 }
             }
             if (!docked) {
-                // Favourites need an account (phase 1, step 8); the heart shows the place for now.
-                CircleButton(R.drawable.ic_heart, stringResource(R.string.piece_favourite), onClick = {})
+                CircleButton(
+                    if (isFavourite) R.drawable.ic_heart_fill else R.drawable.ic_heart,
+                    stringResource(if (isFavourite) R.string.favourites_remove else R.string.piece_favourite),
+                    tint = if (isFavourite) DC.palette.accent else DC.palette.ink, onClick = onToggleFavourite,
+                )
                 if (piece.painting != null) {
                     Spacer(Modifier.width(8.dp))
                     CircleButton(R.drawable.ic_expand, stringResource(R.string.piece_view_artwork), iconSize = 20.dp) { onOpenArtwork(piece) }
@@ -278,10 +283,10 @@ private fun PieceContent(
 }
 
 @Composable
-private fun CircleButton(icon: Int, label: String, iconSize: Dp = 22.dp, onClick: () -> Unit) {
+private fun CircleButton(icon: Int, label: String, iconSize: Dp = 22.dp, tint: androidx.compose.ui.graphics.Color = DC.palette.ink, onClick: () -> Unit) {
     co.dailyclassical.app.ui.components.ChromeSurface(Modifier.size(44.dp), onClick = onClick) {
         Box(Modifier.fillMaxSize().semantics { contentDescription = label }, contentAlignment = Alignment.Center) {
-            Icon(painterResource(icon), null, Modifier.size(iconSize), tint = DC.palette.ink)
+            Icon(painterResource(icon), null, Modifier.size(iconSize), tint = tint)
         }
     }
 }

@@ -20,7 +20,7 @@ class MainActivity : ComponentActivity() {
                 "dark" -> true
                 else -> androidx.compose.foundation.isSystemInDarkTheme()
             }
-            DailyClassicalTheme(dark) { RootScreen(app.content, app.prefs) }
+            DailyClassicalTheme(dark) { RootScreen(app.content, app.prefs, app.session) }
         }
     }
 }

@@ -62,6 +62,13 @@ import androidx.compose.runtime.CompositionLocalProvider
 import co.dailyclassical.app.ui.components.LocalGlossaryTap
 import co.dailyclassical.app.ui.sheets.Sheet
 import co.dailyclassical.app.ui.settings.*
+import co.dailyclassical.app.ui.account.AuthSheet
+import co.dailyclassical.app.ui.account.AuthStart
+import co.dailyclassical.app.ui.account.FavouritePrompt
+import co.dailyclassical.app.ui.sheets.DCSheet
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.rememberCoroutineScope
+import kotlinx.coroutines.launch
 import co.dailyclassical.app.ui.discover.DiscoverScreen
 import co.dailyclassical.app.ui.discover.GlossaryListScreen
 import co.dailyclassical.app.ui.library.LibraryFilters
@@ -89,7 +96,7 @@ sealed interface Route {
 
 /** The four-tab frame from the Android design canvas (N1-Nav); each tab keeps its own stack. */
 @Composable
-fun RootScreen(content: ContentRepository, prefs: co.dailyclassical.app.data.Prefs) {
+fun RootScreen(content: ContentRepository, prefs: co.dailyclassical.app.data.Prefs, session: co.dailyclassical.app.data.Session) {
     val p = DC.palette
     var tab by rememberSaveable { mutableIntStateOf(0) }
     val stacks = remember { Tab.entries.map { mutableStateListOf<Route>() } }
@@ -105,6 +112,22 @@ fun RootScreen(content: ContentRepository, prefs: co.dailyclassical.app.data.Pre
     var sheet by remember { mutableStateOf<Sheet?>(null) }
     val libraryFilters = remember { LibraryFilters() }
     androidx.compose.runtime.LaunchedEffect(Unit) { content.ensureLanguage() }
+    androidx.compose.runtime.LaunchedEffect(Unit) { session.refresh() }
+    val user by session.user.collectAsState()
+    val favourites by session.favourites.collectAsState()
+    val scope = rememberCoroutineScope()
+    var accountSheet by remember { mutableStateOf<AccountSheet?>(null) }
+    var pendingFavourite by remember { mutableStateOf<String?>(null) }
+    var toast by remember { mutableStateOf<Int?>(null) }
+    androidx.compose.runtime.LaunchedEffect(toast) { if (toast != null) { kotlinx.coroutines.delay(2200); toast = null } }
+    val toggleFavourite = { id: String ->
+        if (user == null) { pendingFavourite = id; accountSheet = AccountSheet.Prompt }
+        else {
+            val on = id !in favourites
+            scope.launch { session.setFavourite(id, on) }
+            toast = if (on) R.string.favourites_toast_saved else R.string.favourites_toast_removed
+        }
+    }
     val openComposer = { id: String, name: String -> sheet = Sheet.ComposerPage(id, name) }
     // Today's painting runs under the status bar: light icons there; screens over images set their own.
     if (stack.isEmpty() || stack.last() is Route.Settings || stack.last() is Route.Glossary) SystemBarIcons(darkIcons = tab != 0 || stack.isNotEmpty())
@@ -125,11 +148,13 @@ fun RootScreen(content: ContentRepository, prefs: co.dailyclassical.app.data.Pre
                         PieceScreen(
                             route.id, content, onBack = pop, onOpenComposer = openComposer,
                             onOpenArtwork = { push(Route.Artwork(it)) }, onOpenGlossary = { sheet = Sheet.PieceGlossary(it) },
+                            isFavourite = route.id in favourites, onToggleFavourite = { toggleFavourite(route.id) },
                         )
                     }
                     is Route.Artwork -> ArtworkViewer(route.piece, onClose = pop)
                     is Route.Glossary -> GlossaryListScreen(content, onBack = pop, onOpenTerm = { sheet = Sheet.Term(it) })
                     is Route.Settings -> when (route.page) {
+                        SettingsPage.Account -> AccountPage(session, content.language, pop)
                         SettingsPage.Reminders -> RemindersPage(prefs, pop)
                         SettingsPage.Theme -> ThemePage(prefs, pop)
                         SettingsPage.Language -> LanguagePage(pop)
@@ -141,8 +166,11 @@ fun RootScreen(content: ContentRepository, prefs: co.dailyclassical.app.data.Pre
                         Tab.Library -> LibraryScreen(
                             content, libraryFilters, onOpenPiece = { push(Route.Piece(it)) }, onOpenComposer = openComposer,
                             onOpenGlossary = { push(Route.Glossary) },
+                            favourites = if (user == null) null else favourites,
+                            onSignIn = { accountSheet = AccountSheet.Auth(AuthStart.SignIn) },
+                            onRemoveFavourite = { toggleFavourite(it) },
                         )
-                        Tab.Settings -> SettingsScreen(prefs, onSignIn = {}, onOpen = { push(Route.Settings(it)) })
+                        Tab.Settings -> SettingsScreen(prefs, user?.email, onSignIn = { accountSheet = AccountSheet.Auth(AuthStart.SignIn) }, onOpen = { push(Route.Settings(it)) })
                         Tab.Discover -> DiscoverScreen(
                             content, onOpenPiece = { push(Route.Piece(it)) }, onOpenComposer = openComposer,
                             onOpenTerm = { sheet = Sheet.Term(it) }, onOpenGlossaryList = { push(Route.Glossary) },
@@ -160,13 +188,53 @@ fun RootScreen(content: ContentRepository, prefs: co.dailyclassical.app.data.Pre
         if (stack.isEmpty()) BottomBar(selected = tab, onSelect = { if (it == tab) stack.clear() else tab = it })
     }
     SheetHost(sheet, content, onDismiss = { sheet = null }, onPresent = { sheet = it }, onOpenPiece = { push(Route.Piece(it)) })
+    when (val a = accountSheet) {
+        null -> Unit
+        AccountSheet.Prompt -> DCSheet({ accountSheet = null; pendingFavourite = null }, fullHeight = false) {
+            FavouritePrompt(
+                onCreate = { accountSheet = AccountSheet.Auth(AuthStart.CreateAccount) },
+                onSignIn = { accountSheet = AccountSheet.Auth(AuthStart.SignIn) },
+                onNotNow = { accountSheet = null; pendingFavourite = null },
+            )
+        }
+        is AccountSheet.Auth -> DCSheet({ accountSheet = null; pendingFavourite = null }, fullHeight = true) {
+            AuthSheet(a.start, session, content.language, onClose = { accountSheet = null; pendingFavourite = null }) {
+                accountSheet = null
+                pendingFavourite?.let { id ->
+                    pendingFavourite = null
+                    scope.launch { session.setFavourite(id, true) }
+                    toast = R.string.favourites_toast_saved
+                }
+            }
+        }
+    }
+    toast?.let { Toast(stringResource(it)) }
+}
+
+private sealed interface AccountSheet {
+    data object Prompt : AccountSheet
+    data class Auth(val start: AuthStart) : AccountSheet
+}
+
+/** TOKENS: toast, chrome capsule 40 dp, e2, above the bottom bar. */
+@Composable
+private fun Toast(text: String) {
+    val p = DC.palette
+    Box(Modifier.fillMaxSize().navigationBarsPadding().padding(bottom = 96.dp), contentAlignment = Alignment.BottomCenter) {
+        androidx.compose.material3.Surface(
+            shape = androidx.compose.foundation.shape.CircleShape, color = p.chrome, shadowElevation = 8.dp,
+            border = androidx.compose.foundation.BorderStroke(1.dp, p.chromeLine),
+        ) {
+            Text(text, style = Typography.chip, color = p.ink, modifier = Modifier.padding(horizontal = 18.dp, vertical = 11.dp))
+        }
+    }
 }
 
 /** Status-bar icon colour for the screen on top (light icons over paintings). */
 @Composable
 fun SystemBarIcons(darkIcons: Boolean) {
     val view = LocalView.current
-    val dark = isSystemInDarkTheme()
+    val dark = DC.palette === co.dailyclassical.app.ui.theme.Palette.Dark
     SideEffect {
         val window = (view.context as? Activity)?.window ?: return@SideEffect
         WindowCompat.getInsetsController(window, view).isAppearanceLightStatusBars = darkIcons && !dark

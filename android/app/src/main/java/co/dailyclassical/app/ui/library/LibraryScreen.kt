@@ -106,6 +106,7 @@ private val PieceSummary.kind: String get() = form?.takeIf { it in FORMS } ?: if
 fun LibraryScreen(
     content: ContentRepository, filters: LibraryFilters,
     onOpenPiece: (String) -> Unit, onOpenComposer: (String, String) -> Unit, onOpenGlossary: () -> Unit,
+    favourites: Map<String, String>? = null, onSignIn: () -> Unit = {}, onRemoveFavourite: (String) -> Unit = {},
 ) {
     val p = DC.palette
     val library by content.library.collectAsState()
@@ -170,8 +171,23 @@ fun LibraryScreen(
             }
         }
         if (filters.favourites) {
-            // Favourites need an account (phase 1, step 8).
-            item { FavouritesEmpty() }
+            val saved = favourites?.keys?.mapNotNull { id -> all.firstOrNull { it.id == id } }.orEmpty()
+            when {
+                favourites == null -> item { FavouritesEmpty(guest = true, onSignIn) }
+                favourites.isEmpty() -> item { FavouritesEmpty(guest = false, onSignIn) }
+                library is Load.Loading -> items(3) { SkeletonRow() }
+                else -> {
+                    items(saved, key = { "fav-" + it.id }) { piece ->
+                        SwipeToRemove(onRemove = { onRemoveFavourite(piece.id) }) {
+                            LibraryRow(piece, isToday = piece.id == todayId) { onOpenPiece(piece.id) }
+                        }
+                    }
+                    item {
+                        Text(stringResource(R.string.favourites_footer), style = Typography.meta13, color = p.ink3,
+                            modifier = Modifier.padding(horizontal = Spacing.pageGutter).padding(top = 14.dp))
+                    }
+                }
+            }
         } else when (val l = library) {
             is Load.Loading -> items(6) { SkeletonRow() }
             is Load.Failed -> item {
@@ -291,16 +307,40 @@ private fun SkeletonRow() {
     }
 }
 
+@OptIn(androidx.compose.material3.ExperimentalMaterial3Api::class)
 @Composable
-private fun FavouritesEmpty() {
+private fun SwipeToRemove(onRemove: () -> Unit, content: @Composable () -> Unit) {
+    val p = DC.palette
+    val state = androidx.compose.material3.rememberSwipeToDismissBoxState()
+    androidx.compose.runtime.LaunchedEffect(state.currentValue) {
+        if (state.currentValue == androidx.compose.material3.SwipeToDismissBoxValue.EndToStart) { onRemove(); state.snapTo(androidx.compose.material3.SwipeToDismissBoxValue.Settled) }
+    }
+    androidx.compose.material3.SwipeToDismissBox(
+        state, enableDismissFromStartToEnd = false,
+        backgroundContent = {
+            Box(Modifier.fillMaxSize().background(p.danger).padding(end = 24.dp), contentAlignment = Alignment.CenterEnd) {
+                Text(stringResource(R.string.favourites_remove), style = Typography.buttonS, color = androidx.compose.ui.graphics.Color.White)
+            }
+        },
+    ) { Box(Modifier.background(p.background)) { content() } }
+}
+
+@Composable
+private fun FavouritesEmpty(guest: Boolean, onSignIn: () -> Unit) {
     val p = DC.palette
     Column(
         Modifier.fillMaxWidth().padding(horizontal = 32.dp).padding(top = 72.dp),
         horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(10.dp),
     ) {
         Icon(painterResource(R.drawable.ic_heart), null, Modifier.size(32.dp), tint = p.ink3)
-        Text(stringResource(R.string.favourites_empty_title), style = Typography.titleM, color = p.ink)
-        Text(stringResource(R.string.favourites_empty_body_guest), style = Typography.body15, color = p.ink2,
+        Text(stringResource(R.string.favourites_empty_title), style = Typography.titleM, color = p.ink,
             textAlign = androidx.compose.ui.text.style.TextAlign.Center)
+        Text(stringResource(if (guest) R.string.favourites_empty_body_guest else R.string.favourites_empty_body), style = Typography.body15, color = p.ink2,
+            textAlign = androidx.compose.ui.text.style.TextAlign.Center)
+        if (guest) Surface(onClick = onSignIn, shape = CircleShape, color = p.fill, modifier = Modifier.padding(top = 6.dp).height(40.dp)) {
+            Box(Modifier.padding(horizontal = 18.dp), contentAlignment = Alignment.Center) {
+                Text(stringResource(R.string.favourites_empty_guest_cta), style = Typography.chip, color = p.accent)
+            }
+        }
     }
 }
