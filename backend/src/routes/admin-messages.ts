@@ -496,7 +496,7 @@ async function messagesView(email: string, ok?: string, err?: string, lq: ListQu
     ${ok || err ? html`<div class="flash ${err ? "bad" : "ok"}" role="status" aria-live="polite">${err ?? ok}<button type="button" class="x" aria-label="Kapat">×</button></div>` : ""}
 
     <section>
-      <h2>Bildirim alan cihazlar <span class="m">bildirime izin vermiş, 1.4 ve sonrası</span></h2>
+      <h2>Bildirim alan cihazlar</h2>
       <div class="tiles">
         ${tile("Ulaşılabilir", devices!.reachable, "test cihazları hariç")}
         ${tile("Türkçe", devices!.tr)}
@@ -506,7 +506,6 @@ async function messagesView(email: string, ok?: string, err?: string, lq: ListQu
         ${tile("Test cihazı", devices!.test, "davetle doğrulanmış")}
       </div>
       ${!apnsConfigured() ? html`<p class="note">APNs anahtarı sunucuda tanımlı değil (APNS_KEY_ID, APNS_PRIVATE_KEY): push'lar kaydedilir ama gönderilmez.</p>` : ""}
-      ${devices!.sandbox ? html`<p class="small m">${fmt.format(devices!.sandbox)} cihaz Xcode build'i (sandbox); anahtarımız yalnız Production olduğu için bunlara push gitmez.</p>` : ""}
     </section>
 
     <section id="versions">

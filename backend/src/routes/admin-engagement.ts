@@ -121,7 +121,11 @@ type Helpers = {
   num: (n: number) => unknown;
 };
 
-export function engagementView(e: Engagement, h: Helpers) {
+/** One side of a paired section (admin.ts foldPair): a title and its rows, top to bottom. */
+export type Side = { title: string; rows: unknown[] };
+
+/** The quiz and Serüven sides; rows: tiles, daily chart, table, notes. */
+export function engagementSides(e: Engagement, h: Helpers): [Side, Side] {
   const { fmt, dayLabel, tile, chart, num } = h;
   const pct = (a: number, b: number) => (b ? `%${Math.round((a / b) * 100)}` : "—");
   const score = (s: number | null) => (s === null ? "—" : fmt.format(Math.round(s * 10) / 10));
@@ -131,71 +135,66 @@ export function engagementView(e: Engagement, h: Helpers) {
     const info = storyInfo(r.story_id);
     if (info?.free) freeDone += r.completes; else premiumDone += r.completes;
   }
-  const quizChart = e.quizDaily.some((d) => d.n > 0);
-  const storyChart = e.storyDaily.some((d) => d.n > 0);
-  return html`<div class="pair">
-    <section id="quiz">
-      <h2>Günün Quiz'i <span class="m">1.7'den itibaren</span></h2>
-      <div class="tiles">
-        ${tile("Bugün", q.completes_today, `${fmt.format(q.starts_today)} başlama`)}
-        ${tile("Son 7 gün", q.completes_7d, `${fmt.format(q.solvers_7d)} kişi`)}
-        ${tile("Son 30 gün", q.completes_30d, `${fmt.format(q.solvers_30d)} kişi · ${pct(q.completes_30d, q.starts_30d)} bitirme`)}
-        <div class="tile"><div class="k">Ort. puan</div><div class="v">${score(q.avg_score_30d)}<span class="m"> / 5</span></div><div class="m">son 30 gün</div></div>
-        ${tile("Hızlı quiz", q.quick_completes_30d, `Premium · ${fmt.format(q.quick_solvers_30d)} kişi`)}
-      </div>
-      ${quizChart ? html`<div class="card" style="margin-top:10px"><div class="ct">Günlük çözülen quiz, son ${CHART_DAYS} gün</div>${chart(e.quizDaily, "çözülen quiz", "Günlük çözülen quiz")}</div>` : ""}
-      ${e.quizzes.length === 0
-        ? html`<p class="m small">Henüz çözülen quiz yok.</p>`
-        : html`<div class="scroll" style="margin-top:12px"><table>
-        <thead><tr><th>Quiz</th><th>Gün</th><th class="n">Başlama</th><th class="n">Bitirme</th><th class="n">Kişi</th><th class="n">Ort. puan</th></tr></thead>
-        <tbody>${e.quizzes.map((r) => html`<tr>
-          <td>#${r.quiz_number}</td><td class="day">${dayLabel(quizDay(r.quiz_number))}</td>
-          ${num(r.starts)}${num(r.completes)}${num(r.solvers)}
-          <td class="n">${score(r.avg_score)}</td>
-        </tr>`)}</tbody>
-      </table></div>`}
-      <details class="note">
-        <summary>Bu sayılar nasıl okunur?</summary>
-        <ul>
-          <li>Kutulardaki büyük sayı <b>çözülen</b> quiz: beş sorunun sonuna gelinen; <b>başlama</b>: ilk sorunun açılması. Aynı kişi aynı quiz'i birden çok açarsa her biri sayılır; "kişi" ise bir kez.</li>
-          <li><b>Ort. puan</b>: günlük quiz'de, son 30 günde her kişinin o quiz'deki en iyi puanının ortalaması (0–5).</li>
-          <li>Tablo son ${QUIZ_TABLE_DAYS} quiz'i gösterir. Geçmiş bir günün quiz'ini sonradan (arşivden) çözenler de o quiz'in satırına eklenir; son 30 günde ${fmt.format(q.archive_completes_30d)} kez. Kutulardaki sayılar yalnızca kendi gününde çözülenler.</li>
-          <li><b>Hızlı quiz</b> Premium'da; numarası yok, tabloda görünmez.</li>
-          <li>Gün, kullanıcının kendi tarihine göre. Quiz #1, Railway'deki QUIZ_LAUNCH_DATE günü.</li>
-        </ul>
-      </details>
-    </section>
-
-    <section id="seruven">
-      <h2>Bestecinin Serüveni <span class="m">1.7'den itibaren</span></h2>
-      <div class="tiles">
-        ${tile("Son 7 gün", s.completes_7d, `${fmt.format(s.readers_7d)} kişi · ${fmt.format(s.opens_7d)} açılış`)}
-        ${tile("Son 30 gün", s.completes_30d, `${pct(s.completes_30d, s.opens_30d)} bitirme`)}
-        ${tile("Okuyan", s.readers_30d, `${fmt.format(s.finishers_30d)} kişi bitirdi`)}
-        <div class="tile"><div class="k">Ücretsiz / Premium</div><div class="v">${fmt.format(freeDone)}<span class="m"> / ${fmt.format(premiumDone)}</span></div><div class="m">biten hikâye</div></div>
-      </div>
-      ${storyChart ? html`<div class="card" style="margin-top:10px"><div class="ct">Günlük biten hikâye, son ${CHART_DAYS} gün</div>${chart(e.storyDaily, "biten hikâye", "Günlük biten hikâye")}</div>` : ""}
-      ${e.stories.length === 0
-        ? html`<p class="m small">Henüz okunan hikâye yok.</p>`
-        : html`<div class="scroll" style="margin-top:12px"><table>
-        <thead><tr><th>En çok bitirilen 10 hikâye</th><th></th><th class="n">Bitirme</th><th class="n">Açılış</th><th class="n">Kişi</th></tr></thead>
-        <tbody>${e.stories.map((r) => {
-          const info = storyInfo(r.story_id);
-          return html`<tr>
-            <td><div class="t">${info?.title ?? r.story_id}</div><div class="m">${info?.who ?? ""}</div></td>
-            <td class="m">${info ? (info.free ? "ücretsiz" : "Premium") : ""}</td>
-            ${num(r.completes)}${num(r.opens)}${num(r.readers)}
-          </tr>`;
-        })}</tbody>
-      </table></div>`}
-      <details class="note">
-        <summary>Bu sayılar nasıl okunur?</summary>
-        <ul>
-          <li>Kutulardaki büyük sayı <b>biten</b> hikâye: son karta gelinen. <b>Açılış</b>: ilk kartın açılması. "Okuyan" ve "Ücretsiz / Premium" son 30 gün. Aynı kişi aynı hikâyeyi birden çok açarsa her biri sayılır.</li>
-          <li>Efsaneler de hikâye sayılır ("Efsane" diye işaretli).</li>
-          <li>Ücretsiz / Premium ayrımı hikâyenin kendisine göre, okuyanın Premium olup olmadığına göre değil.</li>
-        </ul>
-      </details>
-    </section>
-  </div>`;
+  const quiz: Side = { title: "Günün Quiz'i", rows: [
+    html`<div class="tiles">
+      ${tile("Bugün", q.completes_today, `${fmt.format(q.starts_today)} başlama`)}
+      ${tile("Son 7 gün", q.completes_7d, `${fmt.format(q.solvers_7d)} kişi`)}
+      ${tile("Son 30 gün", q.completes_30d, `${fmt.format(q.solvers_30d)} kişi · ${pct(q.completes_30d, q.starts_30d)} bitirme`)}
+      <div class="tile"><div class="k">Ort. puan</div><div class="v">${score(q.avg_score_30d)}<span class="m"> / 5</span></div><div class="m">son 30 gün</div></div>
+      ${tile("Hızlı quiz", q.quick_completes_30d, `Premium · ${fmt.format(q.quick_solvers_30d)} kişi`)}
+    </div>`,
+    e.quizDaily.some((d) => d.n > 0)
+      ? html`<div class="card"><div class="ct">Günlük çözülen quiz, son ${CHART_DAYS} gün</div>${chart(e.quizDaily, "çözülen quiz", "Günlük çözülen quiz")}</div>` : "",
+    e.quizzes.length === 0
+      ? html`<p class="m small">Henüz çözülen quiz yok.</p>`
+      : html`<div class="scroll"><table>
+      <thead><tr><th>Quiz</th><th>Gün</th><th class="n">Başlama</th><th class="n">Bitirme</th><th class="n">Kişi</th><th class="n">Ort. puan</th></tr></thead>
+      <tbody>${e.quizzes.map((r) => html`<tr>
+        <td>#${r.quiz_number}</td><td class="day">${dayLabel(quizDay(r.quiz_number))}</td>
+        ${num(r.starts)}${num(r.completes)}${num(r.solvers)}
+        <td class="n">${score(r.avg_score)}</td>
+      </tr>`)}</tbody>
+    </table></div>`,
+    html`<details class="note">
+      <summary>Bu sayılar nasıl okunur?</summary>
+      <ul>
+        <li>Büyük sayı <b>çözülen</b> quiz (beş sorunun sonuna gelinen); <b>başlama</b> ilk sorunun açılması. "Kişi" her kullanıcıyı bir kez sayar.</li>
+        <li><b>Ort. puan</b>: son 30 günde, her kişinin en iyi puanının ortalaması (0–5).</li>
+        <li>Tablo son ${QUIZ_TABLE_DAYS} quiz'i gösterir; geçmiş bir quiz'i sonradan çözenler de o quiz'in satırına eklenir (son 30 günde ${fmt.format(q.archive_completes_30d)} kez).</li>
+        <li><b>Hızlı quiz</b> Premium'da; numarası yok, tabloda görünmez.</li>
+      </ul>
+    </details>`,
+  ] };
+  const story: Side = { title: "Bestecinin Serüveni", rows: [
+    html`<div class="tiles">
+      ${tile("Son 7 gün", s.completes_7d, `${fmt.format(s.readers_7d)} kişi · ${fmt.format(s.opens_7d)} açılış`)}
+      ${tile("Son 30 gün", s.completes_30d, `${pct(s.completes_30d, s.opens_30d)} bitirme`)}
+      ${tile("Okuyan", s.readers_30d, `${fmt.format(s.finishers_30d)} kişi bitirdi`)}
+      ${tile("Premium", premiumDone, `${fmt.format(freeDone)} ücretsiz`)}
+    </div>`,
+    e.storyDaily.some((d) => d.n > 0)
+      ? html`<div class="card"><div class="ct">Günlük biten hikâye, son ${CHART_DAYS} gün</div>${chart(e.storyDaily, "biten hikâye", "Günlük biten hikâye")}</div>` : "",
+    e.stories.length === 0
+      ? html`<p class="m small">Henüz okunan hikâye yok.</p>`
+      : html`<div class="scroll"><table>
+      <thead><tr><th>En çok bitirilen 10 hikâye</th><th></th><th class="n">Bitirme</th><th class="n">Açılış</th><th class="n">Kişi</th></tr></thead>
+      <tbody>${e.stories.map((r) => {
+        const info = storyInfo(r.story_id);
+        return html`<tr>
+          <td><div class="t">${info?.title ?? r.story_id}</div><div class="m">${info?.who ?? ""}</div></td>
+          <td class="m">${info ? (info.free ? "ücretsiz" : "Premium") : ""}</td>
+          ${num(r.completes)}${num(r.opens)}${num(r.readers)}
+        </tr>`;
+      })}</tbody>
+    </table></div>`,
+    html`<details class="note">
+      <summary>Bu sayılar nasıl okunur?</summary>
+      <ul>
+        <li>Büyük sayı <b>biten</b> hikâye (son karta gelinen); <b>açılış</b> ilk kartın açılması. Okuyan ve Premium son 30 gün.</li>
+        <li><b>Premium</b>: Premium hikâyelerin bitirilme sayısı; altında ücretsizlerinki. Ayrım hikâyeye göre, okuyana göre değil.</li>
+        <li>Efsaneler de hikâye sayılır ("Efsane" diye işaretli).</li>
+      </ul>
+    </details>`,
+  ] };
+  return [quiz, story];
 }

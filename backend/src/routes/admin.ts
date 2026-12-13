@@ -4,7 +4,7 @@ import { html, raw } from "hono/html";
 import type { HtmlEscapedString } from "hono/utils/html";
 import { jwtVerify, SignJWT } from "jose";
 import { sql } from "../db/client.js";
-import { engagementView, loadEngagement } from "./admin-engagement.js";
+import { engagementSides, loadEngagement, type Side } from "./admin-engagement.js";
 import { env } from "../env.js";
 import { AD_NETWORKS } from "../lib/ad-postback.js";
 import { sendAdminCodeEmail } from "../lib/email.js";
@@ -404,6 +404,22 @@ function thumbCell(r: PieceRow) {
 const num = (n: number) => html`<td class="n">${n ? fmt.format(n) : html`<span class="m">0</span>`}</td>`;
 const tagCell = (v: string | null) => html`<td>${v ?? html`<span class="m">—</span>`}</td>`;
 
+/** A section that folds open and shut from its title, like the calendar; FOLD_JS remembers the state. */
+const fold = (id: string, title: unknown, body: unknown) =>
+  html`<details class="fold" id="${id}" open><summary><h2>${title}</h2></summary>${body}</details>`;
+/**
+ * Two related sections side by side that fold as one. Their rows (tiles, chart, table, notes) line up
+ * across; rows empty on both sides are dropped. Below 900 px they stack, each under its own title.
+ */
+function foldPair(id: string, l: Side, r: Side) {
+  const n = Math.max(l.rows.length, r.rows.length);
+  const rows = Array.from({ length: n }, (_, i) => [l.rows[i] ?? "", r.rows[i] ?? ""] as const).filter(([a, b]) => a !== "" || b !== "");
+  return html`<details class="fold" id="${id}" open>
+    <summary class="pairhead"><h2>${l.title}</h2><h2>${r.title}</h2></summary>
+    <div class="pair">${rows.map(([a, b], i) => html`<div class="l">${a}</div><div class="r">${i === 0 ? html`<h2 class="colh">${r.title}</h2>` : ""}${b}</div>`)}</div>
+  </details>`;
+}
+
 /** GET form for the link section: period and one menu per UTM tag; a change reloads at #links. */
 function linkFilterForm(f: LinkFilter, options: LinkOption[]) {
   const names: Record<LinkTag, string> = { source: "utm_source", medium: "utm_medium", campaign: "utm_campaign", content: "utm_content" };
@@ -472,8 +488,7 @@ async function dashboardView(email: string, linkFilter: LinkFilter, t: Timings =
   return html`
     ${headerView(email, "panel")}
 
-    <section>
-      <h2>Kullanıcılar</h2>
+    ${fold("users", "Kullanıcılar", html`
       <div class="tiles">
         ${tile("Toplam okunma", kpi.opens, `eser sayfası açılışı · son 7 günde ${fmt.format(kpi.opens_7d)}`)}
         ${tile("DAU", kpi.dau, `günlük aktif · dün ${fmt.format(kpi.dau_yesterday)}`)}
@@ -488,20 +503,17 @@ async function dashboardView(email: string, linkFilter: LinkFilter, t: Timings =
         <div class="ct">Günlük aktif kullanıcı, son 30 gün</div>
         ${chart(series)}
       </div>
-      <p class="m small">Kullanıcı = uygulamanın bir kurulumu (anonim). Xcode ve TestFlight build'leri sayılmaz. Gün, kullanıcının kendi tarihine göre. Toplam okunma: tüm kitaplıkta eser sayfalarının kaç kez açıldığı (aynı kişi birden çok sayılır). Stickiness: son 30 günün (yayından bu yana geçen günlerin) ortalama DAU'sunun MAU'ya oranı; aylık kullanıcıların ortalama bir günde ne kadarının uygulamayı açtığı. Premium: bütün App Store satışları (RevenueCat; sandbox hariç), altında son bildirimin zamanı; ayrıntı RevenueCat'te.</p>
-    </section>
+      <p class="m small">Kullanıcı: uygulamanın bir kurulumu; test build'leri sayılmaz. Toplam okunma: eser sayfalarının kaç kez açıldığı. Stickiness: ortalama DAU / MAU. Premium: bütün App Store satışları (RevenueCat).</p>
+    `)}
 
-    ${engagementView(engagement, { fmt, dayLabel, tile, chart, num })}
+    ${foldPair("quiz", ...engagementSides(engagement, { fmt, dayLabel, tile, chart, num }))}
 
-    <div class="pair">
-    <section>
-      <h2>Değerlendirme istemi <span class="m">1.0.1'den itibaren</span></h2>
-      <div class="tiles">
+    ${foldPair("prompts",
+      { title: "Değerlendirme istemi", rows: [html`<div class="tiles">
         ${tile("Gösterilen", rateShown.installs, `${fmt.format(rateShown.times)} kez`)}
         ${tile("Evet", rateYes.installs, share(rateYes.installs))}
         ${tile("Sonra", rateLater.installs, share(rateLater.installs))}
-      </div>
-      <details class="note">
+      </div>`, html`<details class="note">
         <summary>Ne zaman gösteriliyor?</summary>
         <ul>
           <li>Kullanıcı en az <b>3 farklı günde</b> bir eser sayfası açmış olmalı. Aynı gün içinde birkaç eser açmak tek gün sayılır.</li>
@@ -509,20 +521,15 @@ async function dashboardView(email: string, linkFilter: LinkFilter, t: Timings =
           <li>Her uygulama sürümünde <b>en fazla 1 kez</b>, son 365 günde <b>en fazla 3 kez</b> gösterilir.</li>
           <li><b>Evet</b>: kart kapanır ve iOS'un kendi değerlendirme penceresi açılır. iOS bu pencereyi 365 günde en fazla 3 kez gösterir ve kendi kararıyla atlayabilir. Kullanıcının puan verip vermediğini Apple bildirmez; puanlar App Store Connect › Ratings and Reviews'da.</li>
           <li><b>Sonra</b>: kart kapanır. Kurallar tutarsa sonraki sürümde yeniden çıkabilir.</li>
-          <li>Kullanıcılar kurulum başına sayılır; aynı kişi iki sürümde iki kez görürse "Gösterilen"de bir kişi, iki kez olarak görünür. 1.0.0 kartı gösterir ama saymaz.</li>
+          <li>Kullanıcılar kurulum başına sayılır; aynı kişi iki sürümde iki kez görürse "Gösterilen"de bir kişi, iki kez olarak görünür.</li>
           <li>Widget tanıtımıyla aynı gün çıkmaz.</li>
         </ul>
-      </details>
-    </section>
-
-    <section>
-      <h2>Widget tanıtımı <span class="m">1.0.1'den itibaren</span></h2>
-      <div class="tiles">
+      </details>`] },
+      { title: "Widget tanıtımı", rows: [html`<div class="tiles">
         ${tile("Gösterilen", widgetShown.installs, `${fmt.format(widgetShown.times)} kez`)}
         ${tile("Anladım", widgetYes.installs, widgetShare(widgetYes.installs))}
         ${tile("Sonra", widgetLater.installs, widgetShare(widgetLater.installs))}
-      </div>
-      <details class="note">
+      </div>`, html`<details class="note">
         <summary>Ne zaman gösteriliyor?</summary>
         <ul>
           <li>Uygulama en az <b>2 farklı günde</b> açılmış olmalı; ikinci günden itibaren, Bugün ekranında, açılıştan yaklaşık 1,5 saniye sonra çıkar.</li>
@@ -531,12 +538,9 @@ async function dashboardView(email: string, linkFilter: LinkFilter, t: Timings =
           <li>Ayarlar › Okuma › Ana ekran widget'ı aynı kartı her zaman açar; oradan açılanlar sayılmaz.</li>
           <li>Kartta adımlar: ana ekranda boş bir yere basılı tut, Düzenle › Widget Ekle, DailyClassical'ı ara ve boyut seç.</li>
         </ul>
-      </details>
-    </section>
-    </div>
+      </details>`] })}
 
-    <section>
-      <h2>Reklamdan gelen indirmeler <span class="m">SKAdNetwork ve AdAttributionKit, son 90 gün</span></h2>
+    ${fold("ads", html`Reklamdan gelen indirmeler <span class="m">SKAdNetwork ve AdAttributionKit, son 90 gün</span>`, html`
       <div class="tiles">
         ${tile("İndirme", adTotal("installs"), "reklamla gelen yeni kurulum")}
         ${tile("Eser açan", adTotal("read"), "ilk 2 günde")}
@@ -563,10 +567,9 @@ async function dashboardView(email: string, linkFilter: LinkFilter, t: Timings =
           <li>Bağlantıyla gelen trafik (Instagram profil bağlantısı, hikâye bağlantısı, trafik kampanyaları) ayrıca App Store Connect › Analytics › Acquisition › Campaigns'te, bağlantıdaki kampanya etiketine (ct) göre görünür.</li>
         </ul>
       </details>
-    </section>
+    `)}
 
-    <section id="links">
-      <h2>Bağlantı tıklamaları <span class="m">dailyclassical.co/app</span></h2>
+    ${fold("links", html`Bağlantı tıklamaları <span class="m">dailyclassical.co/app</span>`, html`
       ${linkFilterForm(linkFilter, links.options)}
       <div class="tiles">
         ${tile("Tıklama", linkTotal("clicks"), filtered ? "seçili etiketlerle" : "bağlantı önizlemeleri hariç")}
@@ -594,10 +597,9 @@ async function dashboardView(email: string, linkFilter: LinkFilter, t: Timings =
           <li>Tıklayanların kaçının indirdiği bilinmez: App Store araya girdiği için Apple bunu kişi bazında vermez.</li>
         </ul>
       </details>
-    </section>
+    `)}
 
-    <section>
-      <h2>Çökmeler ve donmalar <span class="m">MetricKit, 1.0.1'den itibaren</span></h2>
+    ${fold("diag", html`Çökmeler ve donmalar <span class="m">MetricKit</span>`, html`
       <div class="tiles">
         ${tile("Çökme", diagCount("crash"), "son 30 gün")}
         ${tile("Donma", diagCount("hang"), "son 30 gün")}
@@ -626,9 +628,9 @@ async function dashboardView(email: string, linkFilter: LinkFilter, t: Timings =
           <li>Test build'lerinden gelenler "(test)" diye işaretlenir ve kutulardaki sayılara girmez. Raporlar 180 gün saklanır.</li>
         </ul>
       </details>
-    </section>
+    `)}
 
-    <details class="calbox" open>
+    <details class="fold calbox" id="calendar" open>
       <summary><h2>Takvim <span class="m">hangi gün hangi eser; esere tıklayınca sayılar</span></h2></summary>
       <div class="calnav">
         <button type="button" class="navbtn" id="cal-prev" aria-label="Önceki ay">‹</button>
@@ -642,8 +644,7 @@ async function dashboardView(email: string, linkFilter: LinkFilter, t: Timings =
     <dialog id="dlg" class="dlg"><form method="dialog"><button class="close" aria-label="Kapat">×</button></form><div id="dlg-body"></div></dialog>
     <script type="application/json" id="cal-data">${raw(calendarJson(today, schedule, catalogue))}</script>
 
-    <section>
-      <h2>Katalog <span class="m"><span id="cat-count">${fmt.format(catalogue.length)}</span> eser</span></h2>
+    ${fold("catalogue", html`Katalog <span class="m"><span id="cat-count">${fmt.format(catalogue.length)}</span> eser</span>`, html`
       <input id="cat-q" class="search" type="search" placeholder="Eser, besteci, ressam, tablo ya da kayıt ara" aria-label="Katalogda ara" autocomplete="off">
       <div class="scroll"><table>
         <thead><tr><th class="n">#</th><th></th><th>Eser</th><th>Tür</th><th>Tablo</th><th>Referans kayıt</th><th>Takvim</th><th class="n">Okuyan</th><th class="n">Açılış</th><th class="n">Spotify</th></tr></thead>
@@ -653,7 +654,8 @@ async function dashboardView(email: string, linkFilter: LinkFilter, t: Timings =
           ${num(r.readers)}${num(r.opens)}${num(r.taps)}</tr>`)}
         </tbody></table></div>
       <p class="m small">Okuyan, açılış ve Spotify tüm zamanların toplamı. Küçük görsele tıklayınca tablonun Wikimedia sayfası açılır.</p>
-    </section>
+    `)}
+    <script>${raw(FOLD_JS)}</script>
     <script>${raw(ADMIN_JS)}</script>`;
 }
 
@@ -771,10 +773,16 @@ a{color:var(--accent)}
 .top{display:flex;justify-content:space-between;align-items:center;gap:16px}.wordmark{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font:500 18px Literata,Georgia,serif;letter-spacing:-.01em}.wordmark .icon{width:28px;height:28px;border-radius:6.16px;background:#F5F2EC;box-shadow:inset 0 0 0 1px rgba(30,27,23,.12);display:flex;align-items:center;justify-content:center;font:500 22px/1 Literata,Georgia,serif;color:#1E1B17;padding-bottom:2px;flex:none}button.out{display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;border:0;background:transparent;color:var(--ink2);cursor:pointer}button.out:hover{background:var(--surface);color:var(--ink);box-shadow:0 0 0 .5px var(--rule)}
 .tabs{display:flex;gap:4px;margin-right:auto;margin-left:12px;background:var(--surface);border-radius:20px;padding:3px;box-shadow:0 0 0 .5px var(--rule)}.tabs a{padding:6px 14px;border-radius:17px;text-decoration:none;color:var(--ink2);font-size:14px;font-weight:500}.tabs a.on{background:var(--accent);color:var(--onaccent)}.tabs a:not(.on):hover{color:var(--ink)}@media (max-width:560px){.top{flex-wrap:wrap}.tabs{order:3;flex:1 0 100%;margin:4px 0 0}.tabs a{flex:1;text-align:center}}
 .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(132px,1fr));gap:10px}
-/* Two related sections side by side (quiz and Serüven, the two prompts); stacked on narrow screens. */
-.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px;align-items:start}
-.pair .tiles{grid-template-columns:repeat(auto-fit,minmax(104px,1fr))}
-@media (max-width:900px){.pair{grid-template-columns:minmax(0,1fr)}}
+/* Paired sections (foldPair): rows line up across two columns; stacked below 900 px. */
+.pairhead,.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));column-gap:28px}
+.pair{row-gap:12px}
+.pair>div{min-width:0;display:flex;flex-direction:column}
+.pair>div>.tiles{flex:1;grid-template-columns:none;grid-auto-flow:column;grid-auto-columns:minmax(0,1fr);gap:8px}
+.pair .tile{padding:12px 11px}
+.pair .tile .v{font-size:25px}
+.pair>div>.card,.pair>div>.note,.pair>div>.scroll,.pair>div>p{margin-top:0;margin-bottom:0}
+.pair .colh{display:none}
+@media (max-width:900px){.pairhead,.pair{display:flex;flex-direction:column}.pairhead h2+h2{display:none}.pair>.r{order:1}.pair .colh{display:flex}}
 .skel{display:none}
 body.navigating>:not(header.top):not(.skel){display:none!important}
 body.navigating .skel{display:block;margin-top:28px}
@@ -824,10 +832,12 @@ td:has(.t){min-width:170px}
 .thumb img{width:100%;height:100%;object-fit:cover;display:block}
 .search{width:100%;margin:0 0 12px;font-size:16px}
 .calbox{margin-top:8px}
-.calbox summary{list-style:none;cursor:pointer}
-.calbox summary::-webkit-details-marker{display:none}
-.calbox summary h2::before{content:"▾";font-size:16px;color:var(--ink2);margin-right:4px;display:inline-block;transition:transform .15s}
-.calbox:not([open]) summary h2::before{transform:rotate(-90deg)}
+/* Folding sections (fold, foldPair): the title row opens and shuts the section. */
+.fold>summary{list-style:none;cursor:pointer}
+.fold>summary::-webkit-details-marker{display:none}
+.fold>summary h2::before{content:"▾";font-size:16px;color:var(--ink2);margin-right:4px;display:inline-block;transition:transform .15s}
+.fold:not([open])>summary h2::before{transform:rotate(-90deg)}
+.fold:not([open])>summary h2{margin-bottom:0}
 .calnav{display:flex;align-items:center;gap:8px;margin-bottom:10px}
 .caltitle{font:500 20px Literata,Georgia,serif;min-width:170px;text-align:center}
 .navbtn{width:36px;height:36px;border-radius:18px;border:0;background:var(--surface);box-shadow:0 0 0 .5px var(--rule);color:var(--ink);font-size:20px;line-height:1}
@@ -876,6 +886,15 @@ button{font:inherit;cursor:pointer}
  *  with textContent only, never innerHTML with data. */
 /** Sign-out: an open door with an arrow leaving it. */
 const DOOR_ICON = `<svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M14 4H6.5A1.5 1.5 0 0 0 5 5.5v13A1.5 1.5 0 0 0 6.5 20H14"/><path d="M10 12h10"/><path d="M17 8.5 20.5 12 17 15.5"/></svg>`;
+
+/** Remembers which sections were folded shut, per browser. */
+const FOLD_JS = `
+document.querySelectorAll("details.fold[id]").forEach((d) => {
+  const key = "fold:" + d.id;
+  try { if (localStorage.getItem(key) === "0") d.open = false; } catch {}
+  d.addEventListener("toggle", () => { try { localStorage.setItem(key, d.open ? "1" : "0"); } catch {} });
+});
+`;
 
 const ADMIN_JS = `
 (() => {
