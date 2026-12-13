@@ -90,10 +90,10 @@
     height: 1784
     license: Public domain (PD-Art, PD-old-100)
     focal_y: 0.3
-    hero: { width: 1447, height: 1784, bytes: 227877 }
+    hero: { width: 1446, height: 1784, bytes: 210119 }
     thumb: { width: 300, height: 370, bytes: 10398 }
     placeholder_color: "#5d3f28"
-    full: { width: 1447, height: 1784, bytes: 256015 }
+    full: { width: 1446, height: 1784, bytes: 235709 }
 
 - id: beethoven
   match: Ludwig van Beethoven
@@ -152,7 +152,7 @@
     license: Public domain (PD-Art, PD-old-100)
     focal_y: 0.2
     hero: { width: 1800, height: 2240, bytes: 1012971 }
-    thumb: { width: 300, height: 373, bytes: 18213 }
+    thumb: { width: 300, height: 372, bytes: 17861 }
     placeholder_color: "#2d2821"
     full: { width: 3214, height: 4000, bytes: 4006572 }
 
@@ -212,10 +212,10 @@
     height: 710
     license: Public domain (PD-Art, PD-old-100)
     focal_y: 0.15
-    hero: { width: 583, height: 710, bytes: 39724 }
-    thumb: { width: 300, height: 365, bytes: 13724 }
+    hero: { width: 582, height: 710, bytes: 37416 }
+    thumb: { width: 300, height: 364, bytes: 13504 }
     placeholder_color: "#5e4137"
-    full: { width: 583, height: 710, bytes: 44582 }
+    full: { width: 582, height: 710, bytes: 41798 }
 
 - id: berlioz
   match: Hector Berlioz
@@ -274,7 +274,7 @@
     license: Public domain (PD-Art, PD-old-100)
     focal_y: 0.3
     hero: { width: 1000, height: 1238, bytes: 234294 }
-    thumb: { width: 300, height: 371, bytes: 24750 }
+    thumb: { width: 300, height: 370, bytes: 24624 }
     placeholder_color: "#22241f"
     full: { width: 1000, height: 1238, bytes: 246368 }
 
@@ -335,8 +335,8 @@
     license: Public domain (photograph published before 1931; PD-old-70)
     focal_y: 0.2
     hero: { width: 1462, height: 1914, bytes: 405120 }
-    thumb: { width: 300, height: 393, bytes: 16039 }
-    placeholder_color: "#777877"
+    thumb: { width: 300, height: 392, bytes: 15914 }
+    placeholder_color: "#787877"
     full: { width: 1462, height: 1914, bytes: 444884 }
 
 - id: tchaikovsky
@@ -396,8 +396,8 @@
     license: Public domain (PD-Art, PD-old-95, PD-US-expired)
     focal_y: 0.18
     hero: { width: 1800, height: 2312, bytes: 285355 }
-    thumb: { width: 300, height: 385, bytes: 15344 }
-    placeholder_color: "#252623"
+    thumb: { width: 300, height: 384, bytes: 15017 }
+    placeholder_color: "#252622"
     full: { width: 1920, height: 2466, bytes: 341197 }
 
 - id: dvorak
@@ -456,8 +456,8 @@
     height: 2600
     license: Public domain (anonymous photograph, 1882; PD-old-70, PD-US-expired)
     focal_y: 0.2
-    hero: { width: 1800, height: 2229, bytes: 782813 }
-    thumb: { width: 300, height: 371, bytes: 20884 }
+    hero: { width: 1800, height: 2228, bytes: 784165 }
+    thumb: { width: 300, height: 370, bytes: 20663 }
     placeholder_color: "#b5b5b5"
     full: { width: 2100, height: 2600, bytes: 1189301 }
 
@@ -518,8 +518,8 @@
     license: Public domain (PD-Art, PD-old-80)
     focal_y: 0.45
     hero: { width: 1312, height: 2000, bytes: 609386 }
-    thumb: { width: 300, height: 457, bytes: 33324 }
-    placeholder_color: "#74503a"
+    thumb: { width: 300, height: 456, bytes: 32902 }
+    placeholder_color: "#744f3a"
     full: { width: 1312, height: 2000, bytes: 654796 }
 
 - id: rachmaninoff
@@ -645,10 +645,10 @@
     license_url: https://creativecommons.org/licenses/by/4.0/
     credit_line: { en: "Photo: Leonid Dorensky / Moscow Main Archive (mos.ru), CC BY 4.0", tr: "Fotoğraf: Leonid Dorenski / Moskova Ana Arşivi (mos.ru), CC BY 4.0", de: "Foto: Leonid Dorenski / Moskauer Hauptarchiv (mos.ru), CC BY 4.0" }
     focal_y: 0.3
-    hero: { width: 1600, height: 1045, bytes: 264090 }
-    thumb: { width: 459, height: 300, bytes: 27217 }
+    hero: { width: 1600, height: 1044, bytes: 252786 }
+    thumb: { width: 458, height: 300, bytes: 27128 }
     placeholder_color: "#747474"
-    full: { width: 1600, height: 1045, bytes: 281356 }
+    full: { width: 1600, height: 1044, bytes: 271703 }
 
 - id: bruckner
   match: Anton Bruckner
@@ -709,8 +709,8 @@
     credit_line: { en: "Photo: Birgit and Peter Kainz, Wien Museum, CC BY 4.0", tr: "Fotoğraf: Birgit ve Peter Kainz, Wien Museum, CC BY 4.0", de: "Foto: Birgit und Peter Kainz, Wien Museum, CC BY 4.0" }
     focal_y: 0.3
     hero: { width: 1800, height: 1948, bytes: 738331 }
-    thumb: { width: 300, height: 325, bytes: 11343 }
-    full: { width: 2329, height: 2521, bytes: 1465312 }
+    thumb: { width: 300, height: 324, bytes: 11093 }
+    full: { width: 2328, height: 2520, bytes: 1202467 }
     placeholder_color: "#2b261b"
 
 - id: haydn
@@ -770,9 +770,9 @@
     license: Public domain (PD-Art, PD-old-auto-expired)
     focal_y: 0.25
     hero: { width: 976, height: 1200, bytes: 85504 }
-    thumb: { width: 300, height: 369, bytes: 12216 }
+    thumb: { width: 300, height: 368, bytes: 11609 }
     full: { width: 976, height: 1200, bytes: 90982 }
-    placeholder_color: "#33231b"
+    placeholder_color: "#33221b"
 
 - id: allegri
   match: Gregorio Allegri
@@ -823,7 +823,7 @@
     license: Public domain (PD-Art, PD-old-100)
     focal_y: 0.3
     hero: { width: 1800, height: 2500, bytes: 1368412 }
-    thumb: { width: 300, height: 417, bytes: 52469 }
+    thumb: { width: 300, height: 416, bytes: 51773 }
     full: { width: 1800, height: 2500, bytes: 1450554 }
     placeholder_color: "#9c9c9c"
 
@@ -948,7 +948,7 @@
     focal_y: 0.3
     hero: { width: 1800, height: 2222, bytes: 535220 }
     thumb: { width: 300, height: 370, bytes: 9318 }
-    full: { width: 3241, height: 4000, bytes: 1838797 }
+    full: { width: 3240, height: 4000, bytes: 1793152 }
     placeholder_color: "#302d1e"
 
 - id: chopin
@@ -1070,7 +1070,7 @@
     focal_y: 0.15
     hero: { width: 1800, height: 2366, bytes: 466887 }
     thumb: { width: 300, height: 394, bytes: 10623 }
-    full: { width: 3043, height: 4000, bytes: 1280842 }
+    full: { width: 3042, height: 4000, bytes: 1270182 }
     placeholder_color: "#272120"
 
 - id: grieg
@@ -1194,7 +1194,7 @@
     focal_y: 0.25
     hero: { width: 1800, height: 1946, bytes: 563674 }
     thumb: { width: 300, height: 324, bytes: 26797 }
-    full: { width: 2147, height: 2321, bytes: 795502 }
+    full: { width: 2146, height: 2320, bytes: 733326 }
     placeholder_color: "#b2b2b2"
 
 - id: sibelius
@@ -1318,8 +1318,8 @@
     license: Public domain (PD-Bain; Library of Congress, no known restrictions on publication)
     focal_y: 0.15
     hero: { width: 1800, height: 2468, bytes: 846756 }
-    thumb: { width: 300, height: 411, bytes: 24653 }
-    full: { width: 2917, height: 4000, bytes: 1852938 }
+    thumb: { width: 300, height: 410, bytes: 24889 }
+    full: { width: 2916, height: 4000, bytes: 1851575 }
     placeholder_color: "#5e5e5e"
 
 - id: vivaldi
@@ -1380,9 +1380,9 @@
     height: 1793
     license: Public domain (engraving of 1725; Rijksmuseum image CC0)
     focal_y: 0.2
-    hero: { width: 1359, height: 1793, bytes: 790906 }
+    hero: { width: 1358, height: 1792, bytes: 628531 }
     thumb: { width: 300, height: 396, bytes: 26472 }
-    full: { width: 1359, height: 1793, bytes: 855802 }
+    full: { width: 1358, height: 1792, bytes: 682337 }
     placeholder_color: "#897b6c"
 
 - id: bach
@@ -1505,9 +1505,9 @@
     height: 3412
     license: Public domain (artist d. 1914; Paris Musées image CC0)
     focal_y: 0.2
-    hero: { width: 1800, height: 2433, bytes: 1082285 }
+    hero: { width: 1800, height: 2432, bytes: 1074817 }
     thumb: { width: 300, height: 406, bytes: 26698 }
-    full: { width: 2524, height: 3412, bytes: 2402150 }
+    full: { width: 2524, height: 3412, bytes: 2381709 }
     placeholder_color: "#6c5233"
 
 - id: tallis
@@ -1623,7 +1623,7 @@
     height: 4123
     license: Public domain (PD-Bain, PD-old-70; Library of Congress, no known restrictions)
     focal_y: 0.2
-    hero: { width: 1800, height: 2339, bytes: 527727 }
+    hero: { width: 1800, height: 2338, bytes: 526937 }
     thumb: { width: 300, height: 390, bytes: 14094 }
     full: { width: 3078, height: 4000, bytes: 1375854 }
     placeholder_color: "#777777"
@@ -1684,9 +1684,9 @@
     height: 6547
     license: Public domain (PD-Art, PD-old-auto-expired; painter d. 1941)
     focal_y: 0.3
-    hero: { width: 1800, height: 2135, bytes: 543033 }
+    hero: { width: 1800, height: 2134, bytes: 541995 }
     thumb: { width: 300, height: 356, bytes: 13621 }
-    full: { width: 3373, height: 4000, bytes: 1942408 }
+    full: { width: 3372, height: 4000, bytes: 1946784 }
     placeholder_color: "#3e3a33"
 
 - id: ravel
@@ -1807,8 +1807,8 @@
     license: Public domain (PD-Art, PD-old-100; painter d. 1911)
     focal_y: 0.2
     hero: { width: 2188, height: 1800, bytes: 767368 }
-    thumb: { width: 365, height: 300, bytes: 21463 }
-    full: { width: 3840, height: 3159, bytes: 2280894 }
+    thumb: { width: 364, height: 300, bytes: 21231 }
+    full: { width: 3840, height: 3158, bytes: 2113327 }
     placeholder_color: "#5a5042"
 
 - id: wagner
@@ -1867,9 +1867,9 @@
     height: 2695
     license: Public domain (PD-Art, PD-old-100; Yorck Project)
     focal_y: 0.3
-    hero: { width: 1800, height: 2397, bytes: 514326 }
-    thumb: { width: 300, height: 399, bytes: 25394 }
-    full: { width: 2024, height: 2695, bytes: 643590 }
+    hero: { width: 1800, height: 2396, bytes: 508757 }
+    thumb: { width: 300, height: 398, bytes: 24769 }
+    full: { width: 2024, height: 2694, bytes: 645634 }
     placeholder_color: "#6a614c"
 
 - id: pachelbel
@@ -1969,7 +1969,7 @@
     license: Public domain (PD-France, PD-US-expired)
     focal_y: 0.3
     hero: { width: 1420, height: 2040, bytes: 616860 }
-    thumb: { width: 300, height: 431, bytes: 19984 }
+    thumb: { width: 300, height: 430, bytes: 20107 }
     full: { width: 1420, height: 2040, bytes: 680844 }
     placeholder_color: "#967072"
 
@@ -2031,7 +2031,7 @@
     license: Public domain (photographer W. G. Whittaker d. 1944; PD-Art / PD-old-auto-expired)
     focal_y: 0.3
     hero: { width: 1010, height: 1660, bytes: 112123 }
-    thumb: { width: 300, height: 493, bytes: 24577 }
+    thumb: { width: 300, height: 492, bytes: 24519 }
     full: { width: 1010, height: 1660, bytes: 123636 }
     placeholder_color: "#6e675e"
 
@@ -2094,7 +2094,7 @@
     focal_y: 0.2
     hero: { width: 1800, height: 2218, bytes: 513087 }
     thumb: { width: 300, height: 370, bytes: 14886 }
-    full: { width: 2116, height: 2607, bytes: 662837 }
+    full: { width: 2116, height: 2606, bytes: 687611 }
     placeholder_color: "#707170"
 
 - id: barber
@@ -2329,9 +2329,9 @@
     height: 1536
     license: Public domain (PD-Bain, PD-US-no notice; Library of Congress, no known restrictions)
     focal_y: 0.15
-    hero: { width: 1177, height: 1536, bytes: 75811 }
+    hero: { width: 1176, height: 1536, bytes: 71430 }
     thumb: { width: 300, height: 392, bytes: 8473 }
-    full: { width: 1177, height: 1536, bytes: 87748 }
+    full: { width: 1176, height: 1536, bytes: 81743 }
     placeholder_color: "#929292"
 
 - id: handel
@@ -2390,8 +2390,8 @@
     height: 3030
     license: Public domain (PD-Art, PD-old-100)
     focal_y: 0.2
-    hero: { width: 1800, height: 2273, bytes: 513722 }
-    thumb: { width: 300, height: 379, bytes: 11879 }
+    hero: { width: 1800, height: 2272, bytes: 512880 }
+    thumb: { width: 300, height: 378, bytes: 11743 }
     full: { width: 2400, height: 3030, bytes: 774340 }
     placeholder_color: "#251714"
 
@@ -2453,7 +2453,7 @@
     focal_y: 0.3
     hero: { width: 1800, height: 2246, bytes: 501413 }
     thumb: { width: 300, height: 374, bytes: 16734 }
-    full: { width: 3205, height: 4000, bytes: 1303836 }
+    full: { width: 3204, height: 4000, bytes: 1317878 }
     placeholder_color: "#786b53"
 
 - id: palestrina
@@ -2505,9 +2505,9 @@
     height: 4800
     license: Public domain (PD-France; PD-old-auto-expired, model's artist d. 1825)
     focal_y: 0.3
-    hero: { width: 1800, height: 2389, bytes: 657248 }
+    hero: { width: 1800, height: 2388, bytes: 651642 }
     thumb: { width: 300, height: 398, bytes: 13927 }
-    full: { width: 3013, height: 4000, bytes: 1872058 }
+    full: { width: 3012, height: 4000, bytes: 1870899 }
     placeholder_color: "#d2cbc2"
 
 - id: respighi
@@ -2631,7 +2631,7 @@
     license: Public domain (PD-Art, PD-old-auto-expired; painter died 1845)
     focal_y: 0.25
     hero: { width: 1628, height: 2048, bytes: 649652 }
-    thumb: { width: 300, height: 377, bytes: 16006 }
+    thumb: { width: 300, height: 376, bytes: 15662 }
     full: { width: 1628, height: 2048, bytes: 700493 }
     placeholder_color: "#231f1f"
 
@@ -2694,8 +2694,8 @@
     height: 5410
     license: Public domain (PD-Bain; Library of Congress, no known restrictions)
     focal_y: 0.2
-    hero: { width: 1800, height: 2175, bytes: 495663 }
-    thumb: { width: 300, height: 363, bytes: 11274 }
+    hero: { width: 1800, height: 2174, bytes: 494878 }
+    thumb: { width: 300, height: 362, bytes: 11263 }
     full: { width: 3310, height: 4000, bytes: 2078261 }
     placeholder_color: "#5c5d5c"
 
@@ -2807,9 +2807,9 @@
     height: 5588
     license: Public domain (18th-century engraving; Rijksmuseum image CC0)
     focal_y: 0.2
-    hero: { width: 1800, height: 2373, bytes: 1663962 }
+    hero: { width: 1800, height: 2372, bytes: 1661462 }
     thumb: { width: 300, height: 396, bytes: 32777 }
-    full: { width: 3034, height: 4000, bytes: 5040651 }
+    full: { width: 3034, height: 4000, bytes: 5037168 }
     placeholder_color: "#78766c"
 
 - id: faure
@@ -2869,8 +2869,8 @@
     license: Public domain (PD-Art; painter d. 1925)
     focal_y: 0.3
     hero: { width: 1800, height: 2068, bytes: 798763 }
-    thumb: { width: 300, height: 345, bytes: 15596 }
-    full: { width: 3481, height: 4000, bytes: 2718095 }
+    thumb: { width: 300, height: 344, bytes: 15398 }
+    full: { width: 3480, height: 4000, bytes: 2719809 }
     placeholder_color: "#64554d"
 
 - id: dukas
@@ -2932,7 +2932,7 @@
     license: Public domain (anonymous photograph, BnF Est.DukasP.035; PD-France)
     focal_y: 0.25
     hero: { width: 1800, height: 2872, bytes: 568286 }
-    thumb: { width: 300, height: 479, bytes: 17906 }
+    thumb: { width: 300, height: 478, bytes: 17767 }
     full: { width: 2176, height: 3472, bytes: 826728 }
     placeholder_color: "#816a54"
 
@@ -2995,9 +2995,9 @@
     height: 1025
     license: Public domain (photographer Herbert Lambert d. 1936; PD-old-auto)
     focal_y: 0.3
-    hero: { width: 731, height: 1025, bytes: 53197 }
-    thumb: { width: 300, height: 421, bytes: 13746 }
-    full: { width: 731, height: 1025, bytes: 58043 }
+    hero: { width: 730, height: 1024, bytes: 49536 }
+    thumb: { width: 300, height: 420, bytes: 13703 }
+    full: { width: 730, height: 1024, bytes: 54244 }
     placeholder_color: "#525252"
 
 - id: falla
@@ -3059,9 +3059,9 @@
     height: 1549
     license: Public domain (released by the Archivo Manuel de Falla; PD-author, VRT ticket 2013012510007831)
     focal_y: 0.2
-    hero: { width: 1161, height: 1549, bytes: 182636 }
+    hero: { width: 1160, height: 1548, bytes: 173393 }
     thumb: { width: 300, height: 400, bytes: 17250 }
-    full: { width: 1161, height: 1549, bytes: 194737 }
+    full: { width: 1160, height: 1548, bytes: 188644 }
     placeholder_color: "#414141"
 
 - id: bartok
@@ -3120,9 +3120,9 @@
     height: 1383
     license: Public domain (anonymous photograph, 1922; PD-old-70; via the World Digital Library)
     focal_y: 0.3
-    hero: { width: 1024, height: 1383, bytes: 554081 }
-    thumb: { width: 300, height: 405, bytes: 33932 }
-    full: { width: 1024, height: 1383, bytes: 596209 }
+    hero: { width: 1024, height: 1382, bytes: 492561 }
+    thumb: { width: 300, height: 404, bytes: 32519 }
+    full: { width: 1024, height: 1382, bytes: 533815 }
     placeholder_color: "#877f64"
 
 - id: erkin
@@ -3185,9 +3185,9 @@
     license: Press photograph, official Ulvi Cemal Erkin website (ulvicemalerkin.com)
     credit_line: { en: "Photo: ulvicemalerkin.com", tr: "Fotoğraf: ulvicemalerkin.com", de: "Foto: ulvicemalerkin.com" }
     focal_y: 0.25
-    hero: { width: 1417, height: 2125, bytes: 314993 }
+    hero: { width: 1416, height: 2124, bytes: 278638 }
     thumb: { width: 300, height: 450, bytes: 13554 }
-    full: { width: 1417, height: 2125, bytes: 370485 }
+    full: { width: 1416, height: 2124, bytes: 318452 }
     placeholder_color: "#444b48"
 
 - id: boccherini
@@ -3251,9 +3251,9 @@
     height: 1280
     license: Public domain (PD-Art; painting c. 1764–67)
     focal_y: 0.05
-    hero: { width: 863, height: 1280, bytes: 108260 }
-    thumb: { width: 300, height: 445, bytes: 22566 }
-    full: { width: 863, height: 1280, bytes: 115179 }
+    hero: { width: 862, height: 1280, bytes: 112141 }
+    thumb: { width: 300, height: 444, bytes: 22258 }
+    full: { width: 862, height: 1280, bytes: 121210 }
     placeholder_color: "#6c5c49"
 
 - id: salieri
@@ -3314,7 +3314,7 @@
     focal_y: 0.3
     hero: { width: 1800, height: 2330, bytes: 456867 }
     thumb: { width: 300, height: 388, bytes: 12100 }
-    full: { width: 2737, height: 3543, bytes: 1580181 }
+    full: { width: 2736, height: 3542, bytes: 1226262 }
     placeholder_color: "#36271e"
 
 - id: albinoni
@@ -3378,7 +3378,7 @@
     license: Public domain (PD-Art; 18th-century painting)
     focal_y: 0.2
     hero: { width: 804, height: 936, bytes: 96753 }
-    thumb: { width: 300, height: 349, bytes: 16968 }
+    thumb: { width: 300, height: 348, bytes: 16711 }
     full: { width: 804, height: 936, bytes: 106339 }
     placeholder_color: "#746457"
 
@@ -3440,7 +3440,7 @@
     height: 3380
     license: Public domain (photograph c. 1865; Pierre Petit d. 1909)
     focal_y: 0.25
-    hero: { width: 1800, height: 2483, bytes: 531874 }
+    hero: { width: 1800, height: 2482, bytes: 528458 }
     thumb: { width: 300, height: 414, bytes: 19387 }
     full: { width: 2450, height: 3380, bytes: 986583 }
     placeholder_color: "#a08a66"
@@ -3508,7 +3508,7 @@
     focal_y: 0.25
     hero: { width: 1800, height: 2654, bytes: 460202 }
     thumb: { width: 300, height: 442, bytes: 15416 }
-    full: { width: 2713, height: 4000, bytes: 910021 }
+    full: { width: 2712, height: 4000, bytes: 909056 }
     placeholder_color: "#575757"
 
 - id: khachaturian
@@ -3639,7 +3639,7 @@
     license: Public domain (PD-Art, PD-old-100)
     focal_y: 0.15
     hero: { width: 1106, height: 1420, bytes: 250592 }
-    thumb: { width: 300, height: 385, bytes: 22456 }
+    thumb: { width: 300, height: 384, bytes: 21852 }
     full: { width: 1106, height: 1420, bytes: 275690 }
     placeholder_color: "#3e300c"
 
@@ -3704,9 +3704,9 @@
     height: 1339
     license: Public domain (PD-US, published 1904; photographer died 1942)
     focal_y: 0.15
-    hero: { width: 937, height: 1339, bytes: 75035 }
-    thumb: { width: 300, height: 429, bytes: 15138 }
-    full: { width: 937, height: 1339, bytes: 82282 }
+    hero: { width: 936, height: 1338, bytes: 71236 }
+    thumb: { width: 300, height: 428, bytes: 15050 }
+    full: { width: 936, height: 1338, bytes: 78163 }
     placeholder_color: "#313131"
 
 - id: say
@@ -3838,6 +3838,6 @@
     license: Public domain (photograph published 1914; photographer d. 1945; PD-old-70, PD-US-expired)
     focal_y: 0.25
     hero: { width: 696, height: 976, bytes: 151668 }
-    thumb: { width: 300, height: 421, bytes: 33907 }
+    thumb: { width: 300, height: 420, bytes: 33725 }
     full: { width: 696, height: 976, bytes: 158963 }
     placeholder_color: "#717171"

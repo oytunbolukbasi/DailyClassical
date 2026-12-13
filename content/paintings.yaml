@@ -33,7 +33,7 @@ mozart-symphony-40:
   license: Public domain (PD-Art)
   credit_line: Claude-Joseph Vernet, A Shipwreck in Stormy Seas, 1773. National Gallery, London (NG6601). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 2579, height: 1800, bytes: 804011 }
+  hero: { width: 2578, height: 1800, bytes: 797556 }
   thumb: { width: 430, height: 300, bytes: 21078 }
   placeholder_color: "#2e2a22"
   full: { width: 4000, height: 2792, bytes: 2664083 }
@@ -53,8 +53,8 @@ beethoven-symphony-5:
   license: Public domain (photograph of a public-domain painting)
   credit_line: J. M. W. Turner, Snow Storm - Hannibal and his Army Crossing the Alps, exhibited 1812. Tate, London (N00490). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 2955, height: 1800, bytes: 816457 }
-  thumb: { width: 493, height: 300, bytes: 17126 }
+  hero: { width: 2954, height: 1800, bytes: 815920 }
+  thumb: { width: 492, height: 300, bytes: 16912 }
   placeholder_color: "#7e7a69"
   full: { width: 4000, height: 2436, bytes: 1537532 }
 
@@ -70,10 +70,10 @@ beethoven-symphony-9:
   license: Public domain
   credit_line: Philipp Otto Runge, Der Morgen (erste Fassung), 1808. Hamburger Kunsthalle (HK-1016). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 1800, height: 2275, bytes: 505060 }
-  thumb: { width: 300, height: 379, bytes: 25070 }
+  hero: { width: 1800, height: 2274, bytes: 495793 }
+  thumb: { width: 300, height: 378, bytes: 24195 }
   placeholder_color: "#81736c"
-  full: { width: 3165, height: 4000, bytes: 1566970 }
+  full: { width: 3164, height: 4000, bytes: 1549572 }
 
 schubert-symphony-8:
   # The SMB museum photo is CC BY-NC-SA, so it is not used. A CC0 5138 × 3499 alternative exists:
@@ -87,10 +87,10 @@ schubert-symphony-8:
   license: Public domain (PD-Art, Google Art Project)
   credit_line: Caspar David Friedrich, Abtei im Eichwald (The Abbey in the Oakwood), 1809–1810. Alte Nationalgalerie, Staatliche Museen zu Berlin (NG 8/85). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 2809, height: 1800, bytes: 896342 }
+  hero: { width: 2808, height: 1800, bytes: 895550 }
   thumb: { width: 468, height: 300, bytes: 17497 }
   placeholder_color: "#5e5449"
-  full: { width: 4000, height: 2563, bytes: 1547975 }
+  full: { width: 4000, height: 2562, bytes: 1676238 }
 
 berlioz-symphonie-fantastique:
   # Very wide (≈ 3.1:1): plan the crop. Larger Yorck scan 5120 × 1600: File:Witches%27_Sabbath_by_Goya.jpg
@@ -103,10 +103,10 @@ berlioz-symphonie-fantastique:
   license: Public domain
   credit_line: Francisco de Goya, Witches' Sabbath, or the Great He-Goat, 1820–1823. Museo Nacional del Prado, Madrid (P000761). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 3051, height: 966, bytes: 593626 }
+  hero: { width: 3050, height: 966, bytes: 527089 }
   thumb: { width: 720, height: 228, bytes: 34835 }
   placeholder_color: "#413421"
-  full: { width: 3051, height: 966, bytes: 667178 }
+  full: { width: 3050, height: 966, bytes: 583694 }
 
 brahms-symphony-4:
   image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Arnold_B%C3%B6cklin_-_Die_Toteninsel_III_(Alte_Nationalgalerie,_Berlin).jpg
@@ -118,10 +118,10 @@ brahms-symphony-4:
   license: Public domain (PD-Art; Public Domain Mark 1.0 at SMB)
   credit_line: Arnold Böcklin, Die Toteninsel (third version), 1883. Alte Nationalgalerie, Staatliche Museen zu Berlin (NG 2/80). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 3379, height: 1800, bytes: 798952 }
-  thumb: { width: 563, height: 300, bytes: 25376 }
+  hero: { width: 3378, height: 1800, bytes: 796104 }
+  thumb: { width: 562, height: 300, bytes: 25062 }
   placeholder_color: "#655e5e"
-  full: { width: 4000, height: 2131, bytes: 1173877 }
+  full: { width: 4000, height: 2130, bytes: 1169109 }
 
 tchaikovsky-symphony-6:
   # The Tretyakov states no open licence. Smaller alternative 2000 × 1434: File:Levitan_nad_vech_pok28.jpg
@@ -137,7 +137,7 @@ tchaikovsky-symphony-6:
   hero: { width: 2460, height: 1800, bytes: 721382 }
   thumb: { width: 410, height: 300, bytes: 18539 }
   placeholder_color: "#797d62"
-  full: { width: 2707, height: 1981, bytes: 811217 }
+  full: { width: 2706, height: 1980, bytes: 853564 }
 
 dvorak-symphony-9:
   # SAAM record is reported as Smithsonian Open Access CC0 (seen in a search snippet only; si.edu returned 403).
@@ -150,10 +150,10 @@ dvorak-symphony-9:
   license: Public domain (PD-Art, Google Art Project); museum record Smithsonian Open Access CC0
   credit_line: Albert Bierstadt, Among the Sierra Nevada, California, 1868. Smithsonian American Art Museum, Bequest of Helen Huntington Hull (1977.107.1). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 3011, height: 1800, bytes: 963450 }
+  hero: { width: 3010, height: 1800, bytes: 958426 }
   thumb: { width: 502, height: 300, bytes: 25914 }
   placeholder_color: "#766559"
-  full: { width: 3993, height: 2387, bytes: 1519636 }
+  full: { width: 3992, height: 2386, bytes: 1571357 }
 
 mahler-symphony-5:
   image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Gustav_Klimt_-_Death_and_Life_-_Google_Art_Project.jpg
@@ -166,9 +166,9 @@ mahler-symphony-5:
   credit_line: Gustav Klimt, Death and Life, 1910/11, reworked 1912/13 and 1915/16. Leopold Museum, Vienna (Inv. 630). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
   hero: { width: 2068, height: 1800, bytes: 857464 }
-  thumb: { width: 345, height: 300, bytes: 32263 }
-  placeholder_color: "#605c57"
-  full: { width: 4000, height: 3482, bytes: 3275004 }
+  thumb: { width: 344, height: 300, bytes: 30724 }
+  placeholder_color: "#5f5c57"
+  full: { width: 4000, height: 3482, bytes: 3274737 }
 
 shostakovich-symphony-5:
   # Replaced Malevich (Torso in a Yellow Shirt, c. 1932): its US status was unverified (first publication
@@ -182,9 +182,9 @@ shostakovich-symphony-5:
   license: Public domain (PD-Art, PD-old; artist d. 1930)
   credit_line: Ilya Repin, Barge Haulers on the Volga, 1870–73. State Russian Museum, St Petersburg. Image via Wikimedia Commons (Google Art Project), public domain.
   rights_status: public_domain
-  hero: { width: 3600, height: 1685, bytes: 1368712 }
-  thumb: { width: 641, height: 300, bytes: 35576 }
-  full: { width: 4000, height: 1872, bytes: 1821185 }
+  hero: { width: 3600, height: 1684, bytes: 1363779 }
+  thumb: { width: 640, height: 300, bytes: 34595 }
+  full: { width: 4000, height: 1872, bytes: 1821538 }
   placeholder_color: "#af9d83"
 
 mozart-piano-concerto-23:
@@ -199,7 +199,7 @@ mozart-piano-concerto-23:
   license: Public domain (PD-Art, PD-old-100-1923)
   credit_line: Thomas Gainsborough, Mr and Mrs William Hallett ('The Morning Walk'), 1785. National Gallery, London (NG6209). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 1800, height: 2351, bytes: 733139 }
+  hero: { width: 1800, height: 2350, bytes: 728311 }
   thumb: { width: 300, height: 392, bytes: 18088 }
   full: { width: 3062, height: 4000, bytes: 2100086 }
   placeholder_color: "#575451"
@@ -217,9 +217,9 @@ beethoven-piano-concerto-3:
   license: Public domain (PD-Art, PD-old-auto-1923); photograph also CC BY-SA 4.0 (Belvedere)
   credit_line: Martin von Molitor, Landscape with Hammer Mill (Landschaft mit Hammerwerk), c. 1800. Belvedere, Vienna (Inv. 9694). Image via Wikimedia Commons, public domain (photo Belvedere, CC BY-SA 4.0).
   rights_status: public_domain
-  hero: { width: 2357, height: 1800, bytes: 1560812 }
-  thumb: { width: 393, height: 300, bytes: 20936 }
-  full: { width: 3508, height: 2679, bytes: 3868356 }
+  hero: { width: 2356, height: 1800, bytes: 1473778 }
+  thumb: { width: 392, height: 300, bytes: 20420 }
+  full: { width: 3508, height: 2678, bytes: 3184568 }
   placeholder_color: "#696856"
 
 beethoven-piano-sonata-8:
@@ -235,9 +235,9 @@ beethoven-piano-sonata-8:
   credit_line: Jacques-Louis David, The Death of Socrates, 1787. The Metropolitan Museum of Art, New York, Catharine Lorillard Wolfe Collection, Wolfe Fund, 1931 (31.45). Image via The Met Open Access, public domain.
   rights_status: public_domain
   hero: { width: 2704, height: 1800, bytes: 397050 }
-  thumb: { width: 451, height: 300, bytes: 16873 }
-  full: { width: 4000, height: 2663, bytes: 1037515 }
-  placeholder_color: "#2f2519"
+  thumb: { width: 450, height: 300, bytes: 16514 }
+  full: { width: 4000, height: 2662, bytes: 969229 }
+  placeholder_color: "#2f251a"
 
 rachmaninoff-piano-concerto-2:
   # The Met's own Open Access photograph (CC0), mirrored on Commons at the same size. Replaced
@@ -257,7 +257,7 @@ rachmaninoff-piano-concerto-2:
   rights_status: public_domain
   hero: { width: 2546, height: 1800, bytes: 370149 }
   thumb: { width: 424, height: 300, bytes: 8139 }
-  full: { width: 3675, height: 2598, bytes: 966863 }
+  full: { width: 3674, height: 2598, bytes: 899762 }
   placeholder_color: "#6f340b"
 
 beethoven-piano-sonata-14:
@@ -292,9 +292,9 @@ beethoven-piano-sonata-23:
   license: Public domain (CC0, The Met Open Access)
   credit_line: Johan Christian Dahl, An Eruption of Vesuvius, 1824. The Metropolitan Museum of Art, New York, Gift of Christen Sveaas, in celebration of the Museum's 150th Anniversary, 2019 (2019.167.1). Image via The Met Open Access, public domain.
   rights_status: public_domain
-  hero: { width: 2675, height: 1800, bytes: 698557 }
+  hero: { width: 2674, height: 1800, bytes: 694094 }
   thumb: { width: 446, height: 300, bytes: 19894 }
-  full: { width: 3907, height: 2629, bytes: 1653447 }
+  full: { width: 3906, height: 2628, bytes: 1457465 }
   placeholder_color: "#5d5046"
 
 beethoven-string-quartet-15:
@@ -309,9 +309,9 @@ beethoven-string-quartet-15:
   license: Public domain (PD-Art, PD-old-100-expired)
   credit_line: John Constable, Salisbury Cathedral from the Bishop's Garden, 1826. The Frick Collection, New York (1908.1.23). Image via Wikimedia Commons (Google Art Project), public domain.
   rights_status: public_domain
-  hero: { width: 2279, height: 1800, bytes: 1366875 }
+  hero: { width: 2278, height: 1800, bytes: 1360860 }
   thumb: { width: 380, height: 300, bytes: 34474 }
-  full: { width: 4000, height: 3159, bytes: 3970763 }
+  full: { width: 4000, height: 3158, bytes: 3962373 }
   placeholder_color: "#5f5544"
 
 mozart-piano-sonata-11:
@@ -326,9 +326,9 @@ mozart-piano-sonata-11:
   license: Public domain (CC0, Rijksmuseum)
   credit_line: Jean Baptiste Vanmour, Cornelis Calkoen on his Way to his Audience with Sultan Ahmed III, c. 1727–30. Rijksmuseum, Amsterdam (SK-A-4076). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 2501, height: 1800, bytes: 785366 }
-  thumb: { width: 417, height: 300, bytes: 18887 }
-  full: { width: 4000, height: 2879, bytes: 2542919 }
+  hero: { width: 2500, height: 1800, bytes: 781741 }
+  thumb: { width: 416, height: 300, bytes: 18570 }
+  full: { width: 4000, height: 2878, bytes: 2536229 }
   placeholder_color: "#3e3523"
 
 beethoven-symphony-3:
@@ -348,7 +348,7 @@ beethoven-symphony-3:
   rights_status: public_domain
   hero: { width: 1800, height: 2210, bytes: 608906 }
   thumb: { width: 300, height: 368, bytes: 17135 }
-  full: { width: 3120, height: 3831, bytes: 1950806 }
+  full: { width: 3120, height: 3830, bytes: 1812008 }
   placeholder_color: "#523926"
 
 beethoven-symphony-6:
@@ -367,7 +367,7 @@ beethoven-symphony-6:
   credit_line: Joseph Anton Koch, Heroic Landscape with Rainbow, 1824. The Metropolitan Museum of Art, New York, Purchase, Anne Cox Chambers Gift, Gift of Alfred and Katrin Romney, by exchange, and Nineteenth-Century, Modern, and Contemporary Art Funds, 2008 (2008.420). Image via The Met Open Access, public domain.
   rights_status: public_domain
   hero: { width: 1800, height: 2024, bytes: 520685 }
-  thumb: { width: 300, height: 337, bytes: 19942 }
+  thumb: { width: 300, height: 336, bytes: 19580 }
   full: { width: 3260, height: 3666, bytes: 1732278 }
   placeholder_color: "#534c3f"
 
@@ -403,7 +403,7 @@ beethoven-piano-concerto-5:
   license: Public domain (PD-Art, PD-old-auto-expired)
   credit_line: Jacques-Louis David, The Emperor Napoleon in His Study at the Tuileries, 1812. National Gallery of Art, Washington, Samuel H. Kress Collection (1961.9.15). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 1800, height: 2951, bytes: 594511 }
+  hero: { width: 1800, height: 2950, bytes: 584818 }
   thumb: { width: 300, height: 492, bytes: 27102 }
   full: { width: 2440, height: 4000, bytes: 1346122 }
   placeholder_color: "#504232"
@@ -421,8 +421,8 @@ beethoven-violin-concerto:
   credit_line: Jakob Alt, A Seated Man Contemplating a Sunlit Mountain Valley, c. 1825. National Gallery of Art, Washington (2012.60.1). Image via National Gallery of Art Open Access, public domain.
   rights_status: public_domain
   hero: { width: 2872, height: 1800, bytes: 906940 }
-  thumb: { width: 479, height: 300, bytes: 27572 }
-  full: { width: 4000, height: 2507, bytes: 1772868 }
+  thumb: { width: 478, height: 300, bytes: 27001 }
+  full: { width: 4000, height: 2506, bytes: 1670403 }
   placeholder_color: "#c1bba7"
 
 brahms-violin-concerto:
@@ -438,7 +438,7 @@ brahms-violin-concerto:
   rights_status: public_domain
   hero: { width: 2282, height: 1800, bytes: 857290 }
   thumb: { width: 380, height: 300, bytes: 25819 }
-  full: { width: 4000, height: 3155, bytes: 2684182 }
+  full: { width: 4000, height: 3154, bytes: 2643053 }
   placeholder_color: "#575931"
 
 brahms-clarinet-quintet:
@@ -452,10 +452,10 @@ brahms-clarinet-quintet:
   license: Public domain (PD-Art; artist d. 1916)
   credit_line: Vilhelm Hammershøi, Interior with Young Woman Seen from the Back, 1903–04. Randers Kunstmuseum, Denmark. Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 1800, height: 2153, bytes: 475722 }
-  thumb: { width: 300, height: 359, bytes: 11647 }
-  full: { width: 2470, height: 2955, bytes: 919419 }
-  placeholder_color: "#4a4649"
+  hero: { width: 1800, height: 2152, bytes: 473874 }
+  thumb: { width: 300, height: 358, bytes: 11568 }
+  full: { width: 2470, height: 2954, bytes: 858134 }
+  placeholder_color: "#4b4649"
 
 schubert-symphony-9:
   # Book scan on Commons ("repro from artbook"); the Wien Museum Online Sammlung may have its own CC0 file: check first.
@@ -468,9 +468,9 @@ schubert-symphony-9:
   license: Public domain (PD-old-100; artist d. 1865)
   credit_line: Ferdinand Georg Waldmüller, View of the Dachstein with the Hallstätter See from the Hütteneckalm near Ischl, 1838. Wien Museum, Vienna. Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 2323, height: 1800, bytes: 839181 }
-  thumb: { width: 387, height: 300, bytes: 20754 }
-  full: { width: 4000, height: 3099, bytes: 3774123 }
+  hero: { width: 2322, height: 1800, bytes: 820291 }
+  thumb: { width: 386, height: 300, bytes: 20349 }
+  full: { width: 4000, height: 3098, bytes: 3586499 }
   placeholder_color: "#9c8b84"
 
 schubert-piano-sonata-21:
@@ -484,7 +484,7 @@ schubert-piano-sonata-21:
   license: Public domain (PD-Art; artist d. 1857)
   credit_line: Johan Christian Dahl, View of Dresden by Moonlight, 1838. Nasjonalmuseet, Oslo. Image via Wikimedia Commons (Google Art Project), public domain.
   rights_status: public_domain
-  hero: { width: 3405, height: 1800, bytes: 1229206 }
+  hero: { width: 3404, height: 1800, bytes: 1224896 }
   thumb: { width: 568, height: 300, bytes: 24409 }
   full: { width: 4000, height: 2114, bytes: 1973652 }
   placeholder_color: "#3c3533"
@@ -501,9 +501,9 @@ schubert-string-quartet-14:
   license: Public domain (PD-Art, PD-old-auto-1923; artist d. 1918)
   credit_line: Egon Schiele, Death and the Maiden (Tod und Mädchen), 1915. Belvedere, Vienna (Inv. 3171). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 2139, height: 1800, bytes: 1253963 }
-  thumb: { width: 357, height: 300, bytes: 41771 }
-  full: { width: 4000, height: 3365, bytes: 4123849 }
+  hero: { width: 2138, height: 1800, bytes: 1243743 }
+  thumb: { width: 356, height: 300, bytes: 40421 }
+  full: { width: 4000, height: 3364, bytes: 4097923 }
   placeholder_color: "#7e715b"
 
 mahler-symphony-2:
@@ -524,7 +524,7 @@ mahler-symphony-2:
   rights_status: public_domain
   hero: { width: 1800, height: 2974, bytes: 1271423 }
   thumb: { width: 300, height: 496, bytes: 30334 }
-  full: { width: 2421, height: 4000, bytes: 2145861 }
+  full: { width: 2420, height: 4000, bytes: 2140874 }
   placeholder_color: "#574236"
 
 mahler-symphony-3:
@@ -541,10 +541,10 @@ mahler-symphony-3:
   license: Public domain (CC0, Getty Open Content)
   credit_line: Giovanni Segantini, Spring in the Alps, 1897. The J. Paul Getty Museum, Los Angeles (2019.3). Image via the Getty's Open Content Program, public domain.
   rights_status: public_domain
-  hero: { width: 3451, height: 1800, bytes: 3102985 }
-  thumb: { width: 575, height: 300, bytes: 67802 }
+  hero: { width: 3450, height: 1800, bytes: 3012701 }
+  thumb: { width: 574, height: 300, bytes: 65696 }
   full: { width: 4000, height: 2086, bytes: 4543142 }
-  placeholder_color: "#647265"
+  placeholder_color: "#647266"
 
 mahler-symphony-9:
   # Google Art Project scan supplied by the Leopold Museum. Portrait format (3886 × 4901, ≈ 0.8:1):
@@ -592,9 +592,9 @@ brahms-symphony-1:
   license: Public domain (PD-Art; artist d. 1864)
   credit_line: Alexandre Calame, The Lake of Thun, 1854. The National Gallery, London (NG1786). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 2397, height: 1800, bytes: 524072 }
+  hero: { width: 2396, height: 1800, bytes: 519692 }
   thumb: { width: 400, height: 300, bytes: 17657 }
-  full: { width: 4000, height: 3003, bytes: 2581482 }
+  full: { width: 4000, height: 3002, bytes: 2571286 }
   placeholder_color: "#706a5b"
 
 mozart-symphony-41:
@@ -610,7 +610,7 @@ mozart-symphony-41:
   license: Public domain (PD-Art; Art Institute of Chicago open access, CC0)
   credit_line: Hubert Robert, The Obelisk, 1787. Art Institute of Chicago, Gift of Clarence Buckingham (1900.383). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 1800, height: 2075, bytes: 452849 }
+  hero: { width: 1800, height: 2074, bytes: 450504 }
   thumb: { width: 300, height: 346, bytes: 14779 }
   full: { width: 1952, height: 2250, bytes: 594418 }
   placeholder_color: "#4e3c2d"
@@ -627,8 +627,8 @@ mozart-clarinet-concerto:
   license: Public domain (PD-Art, PD-old-auto-1923)
   credit_line: Joseph Wright of Derby, Italian Landscape with Mountains and a River, c. 1790. Museum of Fine Arts, Houston, Sarah Campbell Blaffer Foundation (BF.1985.1). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 2551, height: 1800, bytes: 605658 }
-  thumb: { width: 425, height: 300, bytes: 19902 }
+  hero: { width: 2550, height: 1800, bytes: 599602 }
+  thumb: { width: 424, height: 300, bytes: 19326 }
   full: { width: 3200, height: 2258, bytes: 1089740 }
   placeholder_color: "#7f8369"
 
@@ -644,7 +644,7 @@ haydn-symphony-94:
   license: Public domain (PD-Art; Yale Center for British Art open access, CC0)
   credit_line: Thomas Rowlandson, Vauxhall Gardens, c. 1784. Yale Center for British Art, Paul Mellon Collection (B1975.4.1844). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 2569, height: 1800, bytes: 898293 }
+  hero: { width: 2568, height: 1800, bytes: 896811 }
   thumb: { width: 428, height: 300, bytes: 36818 }
   full: { width: 4000, height: 2802, bytes: 2425477 }
   placeholder_color: "#a2927e"
@@ -664,8 +664,8 @@ haydn-string-quartet-op-76-3:
   credit_line: Johann Christian Brand, Laxenburg from the Münkendorf Pavilion, looking south-west (Laxenburg vom Münkendorfer Lusthaus gegen Südwest), 1758. Belvedere, Vienna (Inv. 2575). Image via Wikimedia Commons, public domain (photo Belvedere, CC BY-SA 4.0).
   rights_status: public_domain
   hero: { width: 2636, height: 1800, bytes: 1048499 }
-  thumb: { width: 439, height: 300, bytes: 19433 }
-  full: { width: 3508, height: 2395, bytes: 2319953 }
+  thumb: { width: 438, height: 300, bytes: 18856 }
+  full: { width: 3508, height: 2394, bytes: 2007438 }
   placeholder_color: "#989989"
 
 allegri-miserere:
@@ -680,7 +680,7 @@ allegri-miserere:
   credit_line: Jean-Auguste-Dominique Ingres, Pope Pius VII in the Sistine Chapel, 1814. National Gallery of Art, Washington, Samuel H. Kress Collection (1952.2.23). Image via National Gallery of Art Open Access, CC0.
   rights_status: public_domain
   hero: { width: 2240, height: 1800, bytes: 808048 }
-  thumb: { width: 373, height: 300, bytes: 25000 }
+  thumb: { width: 372, height: 300, bytes: 24091 }
   full: { width: 4000, height: 3214, bytes: 3283089 }
   placeholder_color: "#4e3a21"
 
@@ -712,9 +712,9 @@ schumann-piano-concerto:
   credit_line: Carl Gustav Carus, Barge Trip on the Elbe near Dresden (Die Kahnfahrt auf der Elbe bei Dresden), c. 1827. Museum Kunstpalast, Düsseldorf (M 130). Image via Wikimedia Commons (Google Art Project), public domain.
   rights_status: public_domain
   hero: { width: 1800, height: 2444, bytes: 1507119 }
-  thumb: { width: 300, height: 407, bytes: 31948 }
-  full: { width: 2946, height: 4000, bytes: 4781107 }
-  placeholder_color: "#46524b"
+  thumb: { width: 300, height: 406, bytes: 30706 }
+  full: { width: 2946, height: 4000, bytes: 4778740 }
+  placeholder_color: "#47524b"
 
 mendelssohn-violin-concerto:
   image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Adolph_Menzel_-_Das_Balkonzimmer_-_Google_Art_Project.jpg
@@ -726,7 +726,7 @@ mendelssohn-violin-concerto:
   license: Public domain (PD-Art, PD-old-100-expired; artist d. 1905)
   credit_line: Adolph Menzel, The Balcony Room (Das Balkonzimmer), 1845. Alte Nationalgalerie, Staatliche Museen zu Berlin (A I 744). Image via Wikimedia Commons (Google Art Project), public domain.
   rights_status: public_domain
-  hero: { width: 1800, height: 2181, bytes: 871382 }
+  hero: { width: 1800, height: 2180, bytes: 867211 }
   thumb: { width: 300, height: 364, bytes: 19430 }
   full: { width: 2908, height: 3524, bytes: 2258919 }
   placeholder_color: "#928764"
@@ -745,9 +745,9 @@ chopin-piano-concerto-1:
   license: Public domain (PD-Art, PD-old-auto-expired; artist d. 1849)
   credit_line: Wincenty Kasprzycki, View of Morysinek (Widok Morysinka), 1834. National Museum in Warsaw. Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 2581, height: 1800, bytes: 742508 }
+  hero: { width: 2580, height: 1800, bytes: 741582 }
   thumb: { width: 430, height: 300, bytes: 24510 }
-  full: { width: 4000, height: 2789, bytes: 1644063 }
+  full: { width: 4000, height: 2788, bytes: 1641666 }
   placeholder_color: "#5f6057"
 
 chopin-piano-sonata-2:
@@ -761,9 +761,9 @@ chopin-piano-sonata-2:
   license: Public domain (PD-Art; artist d. 1877)
   credit_line: Gustave Courbet, A Burial at Ornans (Un enterrement à Ornans), 1849–50. Musée d'Orsay, Paris (RF 325). Image via Wikimedia Commons (Google Art Project), public domain.
   rights_status: public_domain
-  hero: { width: 3600, height: 1655, bytes: 1831913 }
-  thumb: { width: 653, height: 300, bytes: 34381 }
-  full: { width: 4000, height: 1839, bytes: 2353283 }
+  hero: { width: 3600, height: 1654, bytes: 1828876 }
+  thumb: { width: 652, height: 300, bytes: 33980 }
+  full: { width: 4000, height: 1838, bytes: 2355741 }
   placeholder_color: "#4f4b40"
 
 liszt-piano-sonata:
@@ -780,7 +780,7 @@ liszt-piano-sonata:
   license: Public domain (CC0, The Met Open Access)
   credit_line: Eugène Delacroix, Christ Asleep during the Tempest, ca. 1853. The Metropolitan Museum of Art, New York, H. O. Havemeyer Collection, Bequest of Mrs. H. O. Havemeyer, 1929 (29.100.131). Image via The Met Open Access, public domain.
   rights_status: public_domain
-  hero: { width: 2209, height: 1800, bytes: 588929 }
+  hero: { width: 2208, height: 1800, bytes: 587383 }
   thumb: { width: 368, height: 300, bytes: 15117 }
   full: { width: 3800, height: 3096, bytes: 2043925 }
   placeholder_color: "#2f3026"
@@ -797,9 +797,9 @@ grieg-piano-concerto:
   license: Public domain (PD-Art, PD-old)
   credit_line: Hans Gude and Adolph Tidemand, Bridal Procession on the Hardangerfjord, 1848. Nasjonalmuseet, Oslo (NG.M.00467). Image via Wikimedia Commons (Google Art Project), public domain.
   rights_status: public_domain
-  hero: { width: 2517, height: 1800, bytes: 563710 }
+  hero: { width: 2516, height: 1800, bytes: 558351 }
   thumb: { width: 420, height: 300, bytes: 19233 }
-  full: { width: 4000, height: 2860, bytes: 1927707 }
+  full: { width: 4000, height: 2860, bytes: 1926654 }
   placeholder_color: "#576360"
 
 tchaikovsky-piano-concerto-1:
@@ -815,9 +815,9 @@ tchaikovsky-piano-concerto-1:
   license: Public domain (PD-Art, PD-old)
   credit_line: Alexei Savrasov, The Rooks Have Returned, 1871. State Tretyakov Gallery, Moscow (inv. 828). Image via Wikimedia Commons (Google Art Project), public domain.
   rights_status: public_domain
-  hero: { width: 1800, height: 2357, bytes: 1004644 }
-  thumb: { width: 300, height: 393, bytes: 35205 }
-  full: { width: 3055, height: 4000, bytes: 2463691 }
+  hero: { width: 1800, height: 2356, bytes: 991908 }
+  thumb: { width: 300, height: 392, bytes: 34326 }
+  full: { width: 3054, height: 4000, bytes: 2409074 }
   placeholder_color: "#8e8266"
 
 tchaikovsky-violin-concerto:
@@ -832,9 +832,9 @@ tchaikovsky-violin-concerto:
   license: Public domain (CC0, Cleveland Museum of Art Open Access)
   credit_line: Gustave Courbet, Panoramic View of the Alps, Les Dents du Midi, 1877. The Cleveland Museum of Art, John L. Severance Fund and various donors by exchange (1964.420). Image via Cleveland Museum of Art Open Access, public domain.
   rights_status: public_domain
-  hero: { width: 2521, height: 1800, bytes: 749675 }
+  hero: { width: 2520, height: 1800, bytes: 745861 }
   thumb: { width: 420, height: 300, bytes: 21263 }
-  full: { width: 4000, height: 2856, bytes: 2361476 }
+  full: { width: 4000, height: 2856, bytes: 2361784 }
   placeholder_color: "#707972"
 
 bruch-violin-concerto-1:
@@ -850,9 +850,9 @@ bruch-violin-concerto-1:
   license: Public domain (PD-Art, PD-old)
   credit_line: Anselm Feuerbach, Iphigenie (first version), 1862. Hessisches Landesmuseum Darmstadt (inv. 488). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 1800, height: 2591, bytes: 1054228 }
+  hero: { width: 1800, height: 2590, bytes: 1046742 }
   thumb: { width: 300, height: 432, bytes: 27816 }
-  full: { width: 2779, height: 4000, bytes: 2294179 }
+  full: { width: 2778, height: 4000, bytes: 2280205 }
   placeholder_color: "#6a685f"
 
 sibelius-symphony-5:
@@ -868,7 +868,7 @@ sibelius-symphony-5:
   rights_status: public_domain
   hero: { width: 2606, height: 1800, bytes: 360569 }
   thumb: { width: 434, height: 300, bytes: 14082 }
-  full: { width: 4000, height: 2763, bytes: 1164712 }
+  full: { width: 4000, height: 2762, bytes: 1158466 }
   placeholder_color: "#91949b"
 
 sibelius-violin-concerto:
@@ -881,8 +881,8 @@ sibelius-violin-concerto:
   license: Public domain (PD-Art, PD-old-auto-1923; artist d. 1931)
   credit_line: Akseli Gallen-Kallela, Lake Keitele, 1905. The National Gallery, London (NG6574). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 2309, height: 1800, bytes: 1477942 }
-  thumb: { width: 385, height: 300, bytes: 22836 }
+  hero: { width: 2308, height: 1800, bytes: 1445758 }
+  thumb: { width: 384, height: 300, bytes: 22362 }
   full: { width: 4000, height: 3118, bytes: 4315353 }
   placeholder_color: "#8e969d"
 
@@ -897,9 +897,9 @@ dvorak-cello-concerto:
   license: Public domain (PD-Art, PD-old-auto-expired; artist d. 1910)
   credit_line: Antonín Slavíček, Birch Mood (Břízová nálada), 1897. National Gallery Prague (O 9148). Image via Wikimedia Commons (photo anagoria), public domain.
   rights_status: public_domain
-  hero: { width: 2435, height: 1800, bytes: 810063 }
+  hero: { width: 2434, height: 1800, bytes: 807688 }
   thumb: { width: 406, height: 300, bytes: 49529 }
-  full: { width: 4000, height: 2957, bytes: 1581941 }
+  full: { width: 4000, height: 2956, bytes: 1580494 }
   placeholder_color: "#807265"
 
 dvorak-string-quartet-12:
@@ -912,9 +912,9 @@ dvorak-string-quartet-12:
   license: Public domain (PD-Art, PD-old-auto-1923; artist d. 1896)
   credit_line: Theodore Robinson, Canal Scene, 1893. Terra Foundation for American Art, Daniel J. Terra Collection (1992.131). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 2425, height: 1800, bytes: 1150744 }
+  hero: { width: 2424, height: 1800, bytes: 1097356 }
   thumb: { width: 404, height: 300, bytes: 34051 }
-  full: { width: 3200, height: 2375, bytes: 2313624 }
+  full: { width: 3200, height: 2374, bytes: 1964757 }
   placeholder_color: "#867a55"
 
 elgar-cello-concerto:
@@ -929,8 +929,8 @@ elgar-cello-concerto:
   license: Public domain (PD-old-auto-1923; artist d. 1946)
   credit_line: Paul Nash, We are Making a New World, 1918. Imperial War Museums, London (Art.IWM ART 1146). Image via Wikimedia Commons (Google Art Project), public domain.
   rights_status: public_domain
-  hero: { width: 2299, height: 1800, bytes: 688633 }
-  thumb: { width: 383, height: 300, bytes: 25331 }
+  hero: { width: 2298, height: 1800, bytes: 686015 }
+  thumb: { width: 382, height: 300, bytes: 24825 }
   full: { width: 4000, height: 3132, bytes: 2037349 }
   placeholder_color: "#564a36"
 
@@ -945,8 +945,8 @@ vivaldi-four-seasons-spring:
   credit_line: Jean-Antoine Watteau, Fêtes vénitiennes, c. 1718–19. Scottish National Gallery, Edinburgh (NG 439). Image via Wikimedia Commons (Google Art Project), public domain.
   rights_status: public_domain
   hero: { width: 1800, height: 2224, bytes: 671741 }
-  thumb: { width: 300, height: 371, bytes: 21618 }
-  full: { width: 3237, height: 4000, bytes: 1796709 }
+  thumb: { width: 300, height: 370, bytes: 21358 }
+  full: { width: 3236, height: 4000, bytes: 1809431 }
   placeholder_color: "#494230"
 
 bach-brandenburg-concerto-5:
@@ -959,10 +959,10 @@ bach-brandenburg-concerto-5:
   license: Public domain (PD-Art, PD-old; Google Art Project)
   credit_line: Adolph Menzel, The Flute Concert of Frederick the Great at Sanssouci, 1850–52. Alte Nationalgalerie, Staatliche Museen zu Berlin (A I 206). Image via Wikimedia Commons (Google Art Project), public domain.
   rights_status: public_domain
-  hero: { width: 2621, height: 1800, bytes: 1957226 }
-  thumb: { width: 437, height: 300, bytes: 34623 }
-  full: { width: 3543, height: 2433, bytes: 3033850 }
-  placeholder_color: "#5c4b3e"
+  hero: { width: 2620, height: 1800, bytes: 1949689 }
+  thumb: { width: 436, height: 300, bytes: 33700 }
+  full: { width: 3542, height: 2432, bytes: 2996568 }
+  placeholder_color: "#5b4b3e"
 
 franck-violin-sonata:
   image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Khnopff,_Listening_to_Schumann.jpg
@@ -975,9 +975,9 @@ franck-violin-sonata:
   credit_line: Fernand Khnopff, Listening to Schumann, 1883. Royal Museums of Fine Arts of Belgium, Brussels (inv. 6366). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
   hero: { width: 2070, height: 1800, bytes: 616815 }
-  thumb: { width: 345, height: 300, bytes: 20066 }
+  thumb: { width: 344, height: 300, bytes: 19571 }
   full: { width: 3782, height: 3288, bytes: 2016656 }
-  placeholder_color: "#5f5760"
+  placeholder_color: "#605861"
 
 tallis-spem-in-alium:
   image_url: https://commons.wikimedia.org/wiki/Special:FilePath/F0427_Louvre_Le_Tintoret_Le_Paradis_INV570_rwk.jpg
@@ -989,7 +989,7 @@ tallis-spem-in-alium:
   license: Public domain (PD-Art, PD-old-100); photograph also CC BY-SA 4.0 (Mbzt)
   credit_line: Jacopo Tintoretto, The Coronation of the Virgin, known as Paradise, c. 1579. Musée du Louvre, Paris (INV 570). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 3600, height: 1391, bytes: 1258370 }
+  hero: { width: 3600, height: 1390, bytes: 1244016 }
   thumb: { width: 720, height: 278, bytes: 73451 }
   full: { width: 4000, height: 1546, bytes: 1572872 }
   placeholder_color: "#817f78"
@@ -1022,8 +1022,8 @@ mozart-piano-concerto-21:
   credit_line: Jean-Honoré Fragonard, The Swing, 1767–68. The Wallace Collection, London (P430). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
   hero: { width: 1800, height: 2260, bytes: 798527 }
-  thumb: { width: 300, height: 377, bytes: 32276 }
-  full: { width: 3186, height: 4000, bytes: 2330637 }
+  thumb: { width: 300, height: 376, bytes: 31559 }
+  full: { width: 3186, height: 4000, bytes: 2335627 }
   placeholder_color: "#46483f"
 
 debussy-la-mer:
@@ -1041,7 +1041,7 @@ debussy-la-mer:
   rights_status: public_domain
   hero: { width: 2678, height: 1800, bytes: 1234937 }
   thumb: { width: 446, height: 300, bytes: 42631 }
-  full: { width: 3859, height: 2594, bytes: 2324468 }
+  full: { width: 3858, height: 2594, bytes: 2332500 }
   placeholder_color: "#c1c2b7"
 
 ravel-bolero:
@@ -1056,7 +1056,7 @@ ravel-bolero:
   license: Public domain (PD-Art, PD-old-auto-expired; US copyright registered 1925, expired)
   credit_line: John Singer Sargent, El Jaleo, 1882. Isabella Stewart Gardner Museum, Boston (P7s1). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 2663, height: 1800, bytes: 857296 }
+  hero: { width: 2662, height: 1800, bytes: 846566 }
   thumb: { width: 444, height: 300, bytes: 23381 }
   full: { width: 3000, height: 2028, bytes: 1447912 }
   placeholder_color: "#474238"
@@ -1072,7 +1072,7 @@ rimsky-korsakov-scheherazade:
   license: Public domain (PD-Art, PD-old-100; artist d. 1900)
   credit_line: Ivan Aivazovsky, The Ninth Wave, 1850. State Russian Museum, St Petersburg (Ж-2202). Image via Wikimedia Commons (Google Art Project), public domain.
   rights_status: public_domain
-  hero: { width: 2679, height: 1800, bytes: 370126 }
+  hero: { width: 2678, height: 1800, bytes: 367310 }
   thumb: { width: 446, height: 300, bytes: 13190 }
   full: { width: 4000, height: 2688, bytes: 846306 }
   placeholder_color: "#896d55"
@@ -1088,9 +1088,9 @@ wagner-tristan-prelude-and-liebestod:
   license: Public domain (PD-Art, PD-old-auto-1923; artist d. 1915)
   credit_line: Rogelio de Egusquiza, Tristan and Isolde (Death), 1910. Museo de Bellas Artes de Bilbao (00/9). Image via Wikimedia Commons (Google Art Project), public domain.
   rights_status: public_domain
-  hero: { width: 2697, height: 1800, bytes: 780444 }
+  hero: { width: 2696, height: 1800, bytes: 778230 }
   thumb: { width: 450, height: 300, bytes: 21920 }
-  full: { width: 3763, height: 2511, bytes: 1489307 }
+  full: { width: 3762, height: 2510, bytes: 1574098 }
   placeholder_color: "#806f67"
 
 shostakovich-string-quartet-8:
@@ -1105,9 +1105,9 @@ shostakovich-string-quartet-8:
   license: Public domain (PD-Art, PD-old-100-expired; artist d. 1780)
   credit_line: Bernardo Bellotto, The Ruins of the Old Kreuzkirche in Dresden, 1765. Kunsthaus Zürich. Image via Wikimedia Commons (Google Art Project), public domain.
   rights_status: public_domain
-  hero: { width: 2285, height: 1800, bytes: 965988 }
-  thumb: { width: 381, height: 300, bytes: 31351 }
-  full: { width: 3173, height: 2500, bytes: 1683611 }
+  hero: { width: 2284, height: 1800, bytes: 957920 }
+  thumb: { width: 380, height: 300, bytes: 30846 }
+  full: { width: 3172, height: 2500, bytes: 1649503 }
   placeholder_color: "#8f896f"
 
 bach-cello-suite-1:
@@ -1120,10 +1120,10 @@ bach-cello-suite-1:
   license: Public domain (PD-Art, PD-old-100-expired)
   credit_line: Giacomo Ceruti, Portrait of a Cello Player, c. 1740. Kunsthistorisches Museum, Vienna (GG 9690). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 1800, height: 2259, bytes: 1195858 }
-  thumb: { width: 300, height: 377, bytes: 22435 }
-  full: { width: 2539, height: 3187, bytes: 2449148 }
-  placeholder_color: "#564c3e"
+  hero: { width: 1800, height: 2258, bytes: 1186555 }
+  thumb: { width: 300, height: 376, bytes: 22156 }
+  full: { width: 2538, height: 3186, bytes: 2081232 }
+  placeholder_color: "#564c3d"
 
 bach-violin-partita-2:
   image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Pieter_Claesz._-_Still_Life_with_a_Self-portrait.jpg
@@ -1137,7 +1137,7 @@ bach-violin-partita-2:
   rights_status: public_domain
   hero: { width: 3022, height: 1800, bytes: 983828 }
   thumb: { width: 504, height: 300, bytes: 25765 }
-  full: { width: 4000, height: 2383, bytes: 1912742 }
+  full: { width: 4000, height: 2382, bytes: 1889342 }
   placeholder_color: "#453315"
 
 bach-brandenburg-concerto-3:
@@ -1151,10 +1151,10 @@ bach-brandenburg-concerto-3:
   license: Public domain (painting); photograph by Didier Descouens, CC BY-SA 4.0
   credit_line: Pietro Longhi, The Little Concert (Il concertino), 1741. Gallerie dell'Accademia, Venice. Image via Wikimedia Commons, public domain (photo Didier Descouens, CC BY-SA 4.0).
   rights_status: public_domain
-  hero: { width: 1800, height: 2169, bytes: 929717 }
-  thumb: { width: 300, height: 361, bytes: 33395 }
-  full: { width: 3320, height: 4000, bytes: 2822899 }
-  placeholder_color: "#604330"
+  hero: { width: 1800, height: 2168, bytes: 918043 }
+  thumb: { width: 300, height: 360, bytes: 32870 }
+  full: { width: 3320, height: 4000, bytes: 2820827 }
+  placeholder_color: "#5f432f"
 
 bach-keyboard-concerto-1:
   # No SKD object page checked; Wikidata item instead.
@@ -1168,9 +1168,9 @@ bach-keyboard-concerto-1:
   credit_line: Bernardo Bellotto, Dresden from the Right Bank of the Elbe below the Augustus Bridge, 1748. Gemäldegalerie Alte Meister, Staatliche Kunstsammlungen Dresden (Gal.-Nr. 606). Image via Wikimedia Commons (Google Art Project), public domain.
   rights_status: public_domain
   hero: { width: 3188, height: 1800, bytes: 581006 }
-  thumb: { width: 531, height: 300, bytes: 23451 }
+  thumb: { width: 530, height: 300, bytes: 22996 }
   full: { width: 4000, height: 2258, bytes: 926778 }
-  placeholder_color: "#8f9da1"
+  placeholder_color: "#8f9da2"
 
 vivaldi-four-seasons-winter:
   image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Avercamp,_Hendrick_-_Winterlandschap_met_schaatsers_-_SK-A-1718.jpg
@@ -1183,8 +1183,8 @@ vivaldi-four-seasons-winter:
   credit_line: Hendrick Avercamp, Winter Landscape with Ice Skaters, c. 1608. Rijksmuseum, Amsterdam (SK-A-1718). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
   hero: { width: 3116, height: 1800, bytes: 1300855 }
-  thumb: { width: 519, height: 300, bytes: 41110 }
-  full: { width: 4000, height: 2310, bytes: 2313903 }
+  thumb: { width: 518, height: 300, bytes: 40346 }
+  full: { width: 4000, height: 2310, bytes: 2314146 }
   placeholder_color: "#a2987b"
 
 pachelbel-canon:
@@ -1201,7 +1201,7 @@ pachelbel-canon:
   rights_status: public_domain
   hero: { width: 1800, height: 2292, bytes: 1012997 }
   thumb: { width: 300, height: 382, bytes: 19807 }
-  full: { width: 3141, height: 4000, bytes: 3660893 }
+  full: { width: 3140, height: 4000, bytes: 3298869 }
   placeholder_color: "#483715"
 
 bach-orchestral-suite-3:
@@ -1217,7 +1217,7 @@ bach-orchestral-suite-3:
   rights_status: public_domain
   hero: { width: 2520, height: 1800, bytes: 1122124 }
   thumb: { width: 420, height: 300, bytes: 23369 }
-  full: { width: 4000, height: 2857, bytes: 3036716 }
+  full: { width: 4000, height: 2856, bytes: 2752605 }
   placeholder_color: "#534f3a"
 
 haydn-symphony-104:
@@ -1233,8 +1233,8 @@ haydn-symphony-104:
   credit_line: Canaletto, Westminster Bridge, with the Lord Mayor's Procession on the Thames, 1747. Yale Center for British Art, Paul Mellon Collection (B1976.7.94). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
   hero: { width: 2394, height: 1800, bytes: 420791 }
-  thumb: { width: 399, height: 300, bytes: 19660 }
-  full: { width: 4000, height: 3008, bytes: 1030780 }
+  thumb: { width: 398, height: 300, bytes: 19027 }
+  full: { width: 4000, height: 3008, bytes: 1029767 }
   placeholder_color: "#86887d"
 
 haydn-cello-concerto-1:
@@ -1250,8 +1250,8 @@ haydn-cello-concerto-1:
   credit_line: Johann Zoffany, The Gore Family with George, third Earl Cowper, c. 1775. Yale Center for British Art, Paul Mellon Collection (B1977.14.87). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
   hero: { width: 2284, height: 1800, bytes: 636890 }
-  thumb: { width: 381, height: 300, bytes: 27776 }
-  full: { width: 4000, height: 3153, bytes: 2101725 }
+  thumb: { width: 380, height: 300, bytes: 26886 }
+  full: { width: 4000, height: 3152, bytes: 2088755 }
   placeholder_color: "#7a634f"
 
 haydn-trumpet-concerto:
@@ -1265,9 +1265,9 @@ haydn-trumpet-concerto:
   license: Public domain (PD-Art)
   credit_line: Jan Brueghel the Elder and Peter Paul Rubens, Hearing, 1617–18. Museo del Prado, Madrid. Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 2991, height: 1800, bytes: 1541248 }
-  thumb: { width: 499, height: 300, bytes: 42797 }
-  full: { width: 3051, height: 1836, bytes: 2008840 }
+  hero: { width: 2990, height: 1800, bytes: 1512458 }
+  thumb: { width: 498, height: 300, bytes: 42090 }
+  full: { width: 3050, height: 1836, bytes: 1808107 }
   placeholder_color: "#5a4131"
 
 mozart-eine-kleine-nachtmusik:
@@ -1282,8 +1282,8 @@ mozart-eine-kleine-nachtmusik:
   credit_line: Jean-Antoine Watteau, Mezzetin, ca. 1718–20. The Metropolitan Museum of Art, New York, Munsey Fund, 1934 (34.138). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
   hero: { width: 1800, height: 2312, bytes: 513240 }
-  thumb: { width: 300, height: 385, bytes: 30402 }
-  full: { width: 2261, height: 2904, bytes: 1053373 }
+  thumb: { width: 300, height: 384, bytes: 29548 }
+  full: { width: 2260, height: 2904, bytes: 919279 }
   placeholder_color: "#4b4a32"
 
 mozart-piano-concerto-20:
@@ -1299,7 +1299,7 @@ mozart-piano-concerto-20:
   rights_status: public_domain
   hero: { width: 2242, height: 1800, bytes: 846134 }
   thumb: { width: 374, height: 300, bytes: 14485 }
-  full: { width: 4000, height: 3211, bytes: 3270755 }
+  full: { width: 4000, height: 3210, bytes: 3164162 }
   placeholder_color: "#47322c"
 
 beethoven-violin-sonata-9:
@@ -1315,7 +1315,7 @@ beethoven-violin-sonata-9:
   rights_status: public_domain
   hero: { width: 1800, height: 2304, bytes: 608988 }
   thumb: { width: 300, height: 384, bytes: 11626 }
-  full: { width: 2983, height: 3818, bytes: 1741385 }
+  full: { width: 2982, height: 3818, bytes: 1638983 }
   placeholder_color: "#3c3728"
 
 beethoven-piano-trio-7:
@@ -1330,10 +1330,10 @@ beethoven-piano-trio-7:
   license: Public domain (PD-Art)
   credit_line: Georg Friedrich Kersting, Caspar David Friedrich in His Studio, 1811. Hamburger Kunsthalle (HK-1285). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 1800, height: 2213, bytes: 576666 }
-  thumb: { width: 300, height: 369, bytes: 18360 }
-  full: { width: 3062, height: 3765, bytes: 1524540 }
-  placeholder_color: "#6a6040"
+  hero: { width: 1800, height: 2212, bytes: 572262 }
+  thumb: { width: 300, height: 368, bytes: 17836 }
+  full: { width: 3062, height: 3764, bytes: 1457453 }
+  placeholder_color: "#695f3f"
 
 beethoven-piano-sonata-21:
   # National Gallery NG479, Turner Bequest 1856; NG gives "Date made: Before 1807". Yorck Project scan, 5729 × 4226.
@@ -1347,8 +1347,8 @@ beethoven-piano-sonata-21:
   credit_line: J. M. W. Turner, Sun Rising through Vapour, before 1807. The National Gallery, London (NG479). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
   hero: { width: 2440, height: 1800, bytes: 484474 }
-  thumb: { width: 407, height: 300, bytes: 14813 }
-  full: { width: 4000, height: 2951, bytes: 1685347 }
+  thumb: { width: 406, height: 300, bytes: 14520 }
+  full: { width: 4000, height: 2950, bytes: 1641090 }
   placeholder_color: "#675d48"
 
 schubert-string-quintet:
@@ -1381,8 +1381,8 @@ schubert-symphony-5:
   credit_line: "Philipp Otto Runge, The Hülsenbeck Children, 1805–06. Hamburger Kunsthalle. Photo: anagoria, via Wikimedia Commons, public domain."
   rights_status: public_domain
   hero: { width: 1820, height: 1800, bytes: 499936 }
-  thumb: { width: 303, height: 300, bytes: 29213 }
-  full: { width: 4000, height: 3955, bytes: 1962152 }
+  thumb: { width: 302, height: 300, bytes: 28053 }
+  full: { width: 4000, height: 3954, bytes: 1943436 }
   placeholder_color: "#7f6148"
 
 mendelssohn-symphony-4:
@@ -1397,9 +1397,9 @@ mendelssohn-symphony-4:
   credit_line: Léopold Robert, The Arrival of the Harvesters in the Pontine Marshes, 1830. Musée du Louvre, Paris (INV 7663). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
   hero: { width: 2742, height: 1800, bytes: 649636 }
-  thumb: { width: 457, height: 300, bytes: 29376 }
-  full: { width: 3861, height: 2535, bytes: 1330204 }
-  placeholder_color: "#816e61"
+  thumb: { width: 456, height: 300, bytes: 28674 }
+  full: { width: 3860, height: 2534, bytes: 1144767 }
+  placeholder_color: "#816e60"
 
 mendelssohn-octet:
   # National Gallery scan (6000 × 3387, ≈ 1.77:1). Small oil sketch on paper (25.5 × 44.6 cm).
@@ -1412,9 +1412,9 @@ mendelssohn-octet:
   license: Public domain (PD-Art, PD-old-auto-expired)
   credit_line: Eduard Gaertner, The Friedrichsgracht, Berlin, probably 1830s. The National Gallery, London (NG6524). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 3189, height: 1800, bytes: 1242314 }
-  thumb: { width: 531, height: 300, bytes: 31622 }
-  full: { width: 4000, height: 2258, bytes: 2177481 }
+  hero: { width: 3188, height: 1800, bytes: 1233797 }
+  thumb: { width: 530, height: 300, bytes: 31286 }
+  full: { width: 4000, height: 2258, bytes: 2178731 }
   placeholder_color: "#9c938b"
 
 schumann-symphony-3:
@@ -1431,8 +1431,8 @@ schumann-symphony-3:
   license: Public domain (PD-Art, PD-old-100-expired)
   credit_line: Carl Hasenpflug, Ideal View of Cologne Cathedral from the South-West, 1834–36. Kölnisches Stadtmuseum, Cologne (KSM 1962/73). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 1800, height: 2297, bytes: 562763 }
-  thumb: { width: 300, height: 383, bytes: 21148 }
+  hero: { width: 1800, height: 2296, bytes: 553965 }
+  thumb: { width: 300, height: 382, bytes: 20707 }
   full: { width: 3134, height: 4000, bytes: 2052429 }
   placeholder_color: "#998b88"
 
@@ -1447,7 +1447,7 @@ schumann-piano-quintet:
   license: Public domain (PD-Art)
   credit_line: Moritz von Schwind, A Symphony, 1852. Bayerische Staatsgemäldesammlungen, Munich (WAF 1017). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 1800, height: 2699, bytes: 1116336 }
+  hero: { width: 1800, height: 2698, bytes: 1083492 }
   thumb: { width: 300, height: 450, bytes: 39985 }
   full: { width: 2668, height: 4000, bytes: 2862034 }
   placeholder_color: "#876f47"
@@ -1464,9 +1464,9 @@ chopin-piano-concerto-2:
   license: Public domain (PD-Art, PD-old-auto-expired)
   credit_line: Marcin Zaleski, View of the Kazimierz Palace from Powiśle, 1830s. National Museum in Warsaw (MP 2288 MNW). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 2500, height: 1679, bytes: 797568 }
-  thumb: { width: 447, height: 300, bytes: 26134 }
-  full: { width: 2500, height: 1679, bytes: 846593 }
+  hero: { width: 2500, height: 1678, bytes: 781159 }
+  thumb: { width: 446, height: 300, bytes: 25848 }
+  full: { width: 2500, height: 1678, bytes: 841701 }
   placeholder_color: "#90826d"
 
 brahms-symphony-2:
@@ -1480,7 +1480,7 @@ brahms-symphony-2:
   credit_line: Markus Pernhart, View of the Wörthersee with Maria Loretto and Freyenthurn Castle, 1850. Private collection, Austria. Image via Wikimedia Commons (Dorotheum), public domain.
   rights_status: public_domain
   hero: { width: 2248, height: 1800, bytes: 866029 }
-  thumb: { width: 375, height: 300, bytes: 13496 }
+  thumb: { width: 374, height: 300, bytes: 13275 }
   full: { width: 4000, height: 3202, bytes: 2801449 }
   placeholder_color: "#a2947f"
 
@@ -1495,9 +1495,9 @@ brahms-piano-concerto-2:
   license: Public domain (PD-Art; Belvedere)
   credit_line: "Emil Jakob Schindler, March Mood: Early Spring in the Vienna Woods, 1884. Österreichische Galerie Belvedere, Vienna (4013). Image via Wikimedia Commons, public domain."
   rights_status: public_domain
-  hero: { width: 1800, height: 2411, bytes: 2113632 }
+  hero: { width: 1800, height: 2410, bytes: 2039371 }
   thumb: { width: 300, height: 402, bytes: 26857 }
-  full: { width: 2619, height: 3508, bytes: 4046977 }
+  full: { width: 2618, height: 3508, bytes: 3623770 }
   placeholder_color: "#8e806e"
 
 tchaikovsky-symphony-4:
@@ -1528,9 +1528,9 @@ tchaikovsky-symphony-5:
   license: Public domain (PD-Art, PD-old-100-expired)
   credit_line: Ivan Shishkin and Konstantin Savitsky, Morning in a Pine Forest, 1889. State Tretyakov Gallery, Moscow (inv. 841). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 2657, height: 1800, bytes: 1526734 }
-  thumb: { width: 443, height: 300, bytes: 45446 }
-  full: { width: 4000, height: 2710, bytes: 3409645 }
+  hero: { width: 2656, height: 1800, bytes: 1474175 }
+  thumb: { width: 442, height: 300, bytes: 44047 }
+  full: { width: 4000, height: 2710, bytes: 3407072 }
   placeholder_color: "#615f48"
 
 tchaikovsky-serenade-for-strings:
@@ -1544,7 +1544,7 @@ tchaikovsky-serenade-for-strings:
   license: Public domain (PD-Art, PD-old-auto-expired; artist d. 1927)
   credit_line: Vasily Polenov, Moscow Courtyard, 1878. State Tretyakov Gallery, Moscow (inv. 2670). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 2183, height: 1800, bytes: 1072274 }
+  hero: { width: 2182, height: 1800, bytes: 1063709 }
   thumb: { width: 364, height: 300, bytes: 27897 }
   full: { width: 4000, height: 3298, bytes: 3155466 }
   placeholder_color: "#969271"
@@ -1579,8 +1579,8 @@ rachmaninoff-piano-concerto-3:
   credit_line: George Bellows, Blue Morning, 1909. National Gallery of Art, Washington, Chester Dale Collection (1963.10.82). Image via National Gallery of Art Open Access, public domain.
   rights_status: public_domain
   hero: { width: 2310, height: 1800, bytes: 1186482 }
-  thumb: { width: 385, height: 300, bytes: 26028 }
-  full: { width: 4000, height: 3117, bytes: 4331612 }
+  thumb: { width: 384, height: 300, bytes: 25248 }
+  full: { width: 4000, height: 3116, bytes: 3701074 }
   placeholder_color: "#707b7a"
 
 dvorak-symphony-8:
@@ -1613,7 +1613,7 @@ dvorak-piano-quintet-2:
   credit_line: Vojtěch Hynais, Company in the Country (Společnost na venkově), 1889. National Gallery Prague (DO 2007). Image via Wikimedia Commons (photo anagoria), public domain.
   rights_status: public_domain
   hero: { width: 2744, height: 1800, bytes: 937293 }
-  thumb: { width: 457, height: 300, bytes: 50726 }
+  thumb: { width: 456, height: 300, bytes: 50137 }
   full: { width: 4000, height: 2624, bytes: 1747699 }
   placeholder_color: "#585c57"
 
@@ -1630,7 +1630,7 @@ grieg-peer-gynt-suite-1:
   credit_line: Theodor Kittelsen, Soria Moria Palace (Der laa Soria Moria Slot), 1900. Nasjonalmuseet, Oslo (NG.M.00551). Image via Wikimedia Commons, public domain (photo Nasjonalmuseet / Børre Høstland, CC BY 4.0).
   rights_status: public_domain
   hero: { width: 2728, height: 1800, bytes: 909794 }
-  thumb: { width: 455, height: 300, bytes: 16041 }
+  thumb: { width: 454, height: 300, bytes: 15713 }
   full: { width: 4000, height: 2640, bytes: 2648743 }
   placeholder_color: "#969d95"
 
@@ -1648,8 +1648,8 @@ mahler-symphony-1:
   credit_line: Tina Blau, Spring in the Prater (Frühling im Prater), 1882. Belvedere, Vienna (Inv. 2233). Image via Wikimedia Commons, public domain (photo Belvedere, CC BY-SA 4.0).
   rights_status: public_domain
   hero: { width: 2420, height: 1800, bytes: 1462984 }
-  thumb: { width: 403, height: 300, bytes: 34881 }
-  full: { width: 3508, height: 2609, bytes: 3223505 }
+  thumb: { width: 402, height: 300, bytes: 33849 }
+  full: { width: 3508, height: 2608, bytes: 2809802 }
   placeholder_color: "#878271"
 
 mahler-symphony-4:
@@ -1666,7 +1666,7 @@ mahler-symphony-4:
   rights_status: public_domain
   hero: { width: 1800, height: 2230, bytes: 1098130 }
   thumb: { width: 300, height: 372, bytes: 20974 }
-  full: { width: 3229, height: 4000, bytes: 2730957 }
+  full: { width: 3228, height: 4000, bytes: 2723038 }
   placeholder_color: "#312e24"
 
 bruckner-symphony-4:
@@ -1681,9 +1681,9 @@ bruckner-symphony-4:
   license: Public domain (PD-Art, PD-old-100-expired; artist d. 1841)
   credit_line: Karl Friedrich Schinkel, Medieval City on a River (Mittelalterliche Stadt an einem Fluss), 1815. Alte Nationalgalerie, Staatliche Museen zu Berlin (NG 6a/91). Image via Wikimedia Commons (photo anagoria), public domain.
   rights_status: public_domain
-  hero: { width: 2743, height: 1800, bytes: 692458 }
-  thumb: { width: 457, height: 300, bytes: 25071 }
-  full: { width: 4000, height: 2625, bytes: 1600385 }
+  hero: { width: 2742, height: 1800, bytes: 680219 }
+  thumb: { width: 456, height: 300, bytes: 24370 }
+  full: { width: 4000, height: 2624, bytes: 1584012 }
   placeholder_color: "#6b6960"
 
 sibelius-symphony-2:
@@ -1698,7 +1698,7 @@ sibelius-symphony-2:
   credit_line: Eero Järnefelt, Study from Koli, 1895. Finnish National Gallery, Ateneum Art Museum, Helsinki (A III 2640). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
   hero: { width: 2324, height: 1800, bytes: 733091 }
-  thumb: { width: 387, height: 300, bytes: 25424 }
+  thumb: { width: 386, height: 300, bytes: 24766 }
   full: { width: 4000, height: 3098, bytes: 1598753 }
   placeholder_color: "#7c7262"
 
@@ -1716,7 +1716,7 @@ elgar-violin-concerto:
   rights_status: public_domain
   hero: { width: 1800, height: 1812, bytes: 1179969 }
   thumb: { width: 300, height: 302, bytes: 25885 }
-  full: { width: 3179, height: 3200, bytes: 2235322 }
+  full: { width: 3178, height: 3200, bytes: 2565667 }
   placeholder_color: "#7f7462"
 
 debussy-prelude-faune:
@@ -1730,9 +1730,9 @@ debussy-prelude-faune:
   license: Public domain (PD-Art; Google Art Project)
   credit_line: Camille Corot, A Morning. The Dance of the Nymphs, c. 1850. Musée d'Orsay, Paris. Image via Wikimedia Commons (Google Art Project), public domain.
   rights_status: public_domain
-  hero: { width: 2411, height: 1800, bytes: 812469 }
+  hero: { width: 2410, height: 1800, bytes: 811352 }
   thumb: { width: 402, height: 300, bytes: 26995 }
-  full: { width: 4000, height: 2986, bytes: 2297867 }
+  full: { width: 4000, height: 2986, bytes: 2297484 }
   placeholder_color: "#5a5a4e"
 
 ravel-piano-concerto-g:
@@ -1748,7 +1748,7 @@ ravel-piano-concerto-g:
   rights_status: public_domain
   hero: { width: 2482, height: 1800, bytes: 1480573 }
   thumb: { width: 414, height: 300, bytes: 32593 }
-  full: { width: 4000, height: 2901, bytes: 3672593 }
+  full: { width: 4000, height: 2900, bytes: 3610047 }
   placeholder_color: "#787c71"
 
 ravel-string-quartet:
@@ -1763,7 +1763,7 @@ ravel-string-quartet:
   rights_status: public_domain
   hero: { width: 2554, height: 1800, bytes: 1527186 }
   thumb: { width: 426, height: 300, bytes: 62450 }
-  full: { width: 4000, height: 2819, bytes: 3973748 }
+  full: { width: 4000, height: 2818, bytes: 3899406 }
   placeholder_color: "#a09585"
 
 vaughan-williams-lark-ascending:
@@ -1791,9 +1791,9 @@ prokofiev-symphony-1:
   license: Public domain (PD-Art, PD-old-auto-expired)
   credit_line: Konstantin Somov, Lady in Blue (Portrait of Yelizaveta Martynova), 1897–1900. State Tretyakov Gallery, Moscow. Image via Wikimedia Commons (Google Art Project), public domain.
   rights_status: public_domain
-  hero: { width: 1800, height: 1833, bytes: 382913 }
-  thumb: { width: 300, height: 305, bytes: 17399 }
-  full: { width: 3929, height: 4000, bytes: 1504352 }
+  hero: { width: 1800, height: 1832, bytes: 380608 }
+  thumb: { width: 300, height: 304, bytes: 16906 }
+  full: { width: 3928, height: 4000, bytes: 1535357 }
   placeholder_color: "#35332b"
 
 shostakovich-piano-concerto-2:
@@ -1809,7 +1809,7 @@ shostakovich-piano-concerto-2:
   rights_status: public_domain
   hero: { width: 1800, height: 2292, bytes: 802494 }
   thumb: { width: 300, height: 382, bytes: 25527 }
-  full: { width: 2923, height: 3722, bytes: 2409801 }
+  full: { width: 2922, height: 3722, bytes: 2296388 }
   placeholder_color: "#78705c"
 
 barber-adagio-for-strings:
@@ -1838,9 +1838,9 @@ mozart-sinfonia-concertante-k364:
   license: Public domain (PD-Art, PD-old-expired; artist d. 1819)
   credit_line: Attributed to Johann Nepomuk della Croce, The Mozart Family, 1780–81. International Mozarteum Foundation, Mozart Residence, Salzburg (F 000.291). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 2409, height: 1800, bytes: 744493 }
-  thumb: { width: 401, height: 300, bytes: 22265 }
-  full: { width: 4000, height: 2989, bytes: 2743806 }
+  hero: { width: 2408, height: 1800, bytes: 742045 }
+  thumb: { width: 400, height: 300, bytes: 21822 }
+  full: { width: 4000, height: 2988, bytes: 2726465 }
   placeholder_color: "#644a34"
 
 mozart-ave-verum-corpus:
@@ -1854,9 +1854,9 @@ mozart-ave-verum-corpus:
   license: Public domain (PD-Art, PD-old-auto-expired; artist d. 1579)
   credit_line: Juan de Juanes, The Last Supper, c. 1562. Museo Nacional del Prado, Madrid (P000846). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 2843, height: 1800, bytes: 659881 }
+  hero: { width: 2842, height: 1800, bytes: 658109 }
   thumb: { width: 474, height: 300, bytes: 29892 }
-  full: { width: 2952, height: 1869, bytes: 725974 }
+  full: { width: 2952, height: 1868, bytes: 731311 }
   placeholder_color: "#675a45"
 
 mozart-flute-and-harp-concerto:
@@ -1886,8 +1886,8 @@ liszt-piano-concerto-1:
   license: Public domain (PD-Art, PD-old-100-expired; museum photograph Public Domain Mark 1.0)
   credit_line: Josef Danhauser, Liszt at the Piano (Franz Liszt am Flügel phantasierend), 1840. Alte Nationalgalerie, Staatliche Museen zu Berlin (on loan from the Federal Republic of Germany, F.V. 42). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 2397, height: 1800, bytes: 671221 }
-  thumb: { width: 399, height: 300, bytes: 25979 }
+  hero: { width: 2396, height: 1800, bytes: 666766 }
+  thumb: { width: 398, height: 300, bytes: 25286 }
   full: { width: 4000, height: 3004, bytes: 1713911 }
   placeholder_color: "#37291f"
 
@@ -1903,7 +1903,7 @@ saint-saens-symphony-3:
   rights_status: public_domain
   hero: { width: 2690, height: 1800, bytes: 475828 }
   thumb: { width: 448, height: 300, bytes: 15214 }
-  full: { width: 3919, height: 2622, bytes: 1244745 }
+  full: { width: 3918, height: 2622, bytes: 1165463 }
   placeholder_color: "#685948"
 
 saint-saens-cello-concerto-1:
@@ -1917,9 +1917,9 @@ saint-saens-cello-concerto-1:
   license: Public domain (PD-old-auto-1996; photograph of a public-domain painting)
   credit_line: Claude Monet, Impression, Sunrise (Impression, soleil levant), 1872. Musée Marmottan Monet, Paris (inv. 4014). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 2321, height: 1800, bytes: 751011 }
-  thumb: { width: 387, height: 300, bytes: 17431 }
-  full: { width: 4000, height: 3103, bytes: 2452366 }
+  hero: { width: 2320, height: 1800, bytes: 750019 }
+  thumb: { width: 386, height: 300, bytes: 16986 }
+  full: { width: 4000, height: 3102, bytes: 2444886 }
   placeholder_color: "#818375"
 
 bach-double-violin-concerto:
@@ -1935,9 +1935,9 @@ bach-double-violin-concerto:
   credit_line: Philippe Mercier, The Sense of Hearing, c. 1744–47. Yale Center for British Art, Paul Mellon Collection (B1974.3.19). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
   hero: { width: 2120, height: 1800, bytes: 421417 }
-  thumb: { width: 353, height: 300, bytes: 20204 }
-  full: { width: 4000, height: 3397, bytes: 1505991 }
-  placeholder_color: "#584939"
+  thumb: { width: 352, height: 300, bytes: 19573 }
+  full: { width: 4000, height: 3396, bytes: 1495354 }
+  placeholder_color: "#574839"
 
 barber-violin-concerto:
   image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Ferdinand_Hodler_-_Der_Genfersee_von_Chexbres_aus.jpg
@@ -1950,7 +1950,7 @@ barber-violin-concerto:
   credit_line: Ferdinand Hodler, Lake Geneva Seen from Chexbres, 1905. Kunstmuseum Basel. Image via Wikimedia Commons, public domain.
   rights_status: public_domain
   hero: { width: 2274, height: 1800, bytes: 666708 }
-  thumb: { width: 379, height: 300, bytes: 27488 }
+  thumb: { width: 378, height: 300, bytes: 26561 }
   full: { width: 4000, height: 3166, bytes: 2177220 }
   placeholder_color: "#96aaaa"
 
@@ -1982,9 +1982,9 @@ beethoven-piano-sonata-17:
   license: Public domain (PD-Art)
   credit_line: John William Waterhouse, Miranda - The Tempest, 1916. Private collection. Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 2395, height: 1800, bytes: 1252849 }
-  thumb: { width: 399, height: 300, bytes: 33936 }
-  full: { width: 3000, height: 2255, bytes: 2167411 }
+  hero: { width: 2394, height: 1800, bytes: 1196722 }
+  thumb: { width: 398, height: 300, bytes: 33131 }
+  full: { width: 3000, height: 2254, bytes: 1873041 }
   placeholder_color: "#7c6f6c"
 
 beethoven-piano-sonata-32:
@@ -2001,7 +2001,7 @@ beethoven-piano-sonata-32:
   rights_status: public_domain
   hero: { width: 2676, height: 1800, bytes: 495036 }
   thumb: { width: 446, height: 300, bytes: 11617 }
-  full: { width: 4000, height: 2691, bytes: 1502588 }
+  full: { width: 4000, height: 2690, bytes: 1492197 }
   placeholder_color: "#5f493a"
 
 beethoven-string-quartet-14:
@@ -2015,8 +2015,8 @@ beethoven-string-quartet-14:
   license: Public domain (PD-Art)
   credit_line: Rembrandt van Rijn, Self-Portrait with Two Circles, c. 1665–69. Kenwood House, London (English Heritage, Iveagh Bequest, 88028836). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 1800, height: 2177, bytes: 610860 }
-  thumb: { width: 300, height: 363, bytes: 11728 }
+  hero: { width: 1800, height: 2176, bytes: 606612 }
+  thumb: { width: 300, height: 362, bytes: 11532 }
   full: { width: 3308, height: 4000, bytes: 3058786 }
   placeholder_color: "#493c2b"
 
@@ -2031,7 +2031,7 @@ beethoven-string-quartet-16:
   license: Public domain (PD-Art; artist d. 1905)
   credit_line: Rudolf von Alt, Stein an der Donau, 1842. Private collection (Dorotheum, Vienna). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 3455, height: 1800, bytes: 964071 }
+  hero: { width: 3454, height: 1800, bytes: 963121 }
   thumb: { width: 576, height: 300, bytes: 25410 }
   full: { width: 4000, height: 2084, bytes: 1299891 }
   placeholder_color: "#ded1b5"
@@ -2047,7 +2047,7 @@ bizet-carmen-suite-1:
   credit_line: Édouard Manet, Spanish Ballet, 1862. The Phillips Collection, Washington, D.C., acquired 1928 (1250). Image via Wikimedia Commons (Google Art Project), public domain.
   rights_status: public_domain
   hero: { width: 2670, height: 1800, bytes: 646247 }
-  thumb: { width: 445, height: 300, bytes: 25647 }
+  thumb: { width: 444, height: 300, bytes: 24854 }
   full: { width: 4000, height: 2696, bytes: 1108969 }
   placeholder_color: "#4b4235"
 
@@ -2063,7 +2063,7 @@ brahms-double-concerto:
   credit_line: Ferdinand Hodler, Lake Thun with Symmetrical Reflection (Thunersee mit symmetrischer Spiegelung), 1905. Musée d'art et d'histoire, Geneva. Image via Wikimedia Commons, public domain.
   rights_status: public_domain
   hero: { width: 2250, height: 1800, bytes: 1041152 }
-  thumb: { width: 375, height: 300, bytes: 22110 }
+  thumb: { width: 374, height: 300, bytes: 21782 }
   full: { width: 4000, height: 3200, bytes: 2952055 }
   placeholder_color: "#9cadb2"
 
@@ -2081,7 +2081,7 @@ brahms-piano-concerto-1:
   rights_status: public_domain
   hero: { width: 2078, height: 1800, bytes: 932549 }
   thumb: { width: 346, height: 300, bytes: 16678 }
-  full: { width: 4000, height: 3465, bytes: 3065207 }
+  full: { width: 4000, height: 3464, bytes: 3260735 }
   placeholder_color: "#635538"
 
 brahms-symphony-3:
@@ -2096,8 +2096,8 @@ brahms-symphony-3:
   credit_line: Barend Cornelis Koekkoek, Sunset on the Rhine, 1853. The Metropolitan Museum of Art, New York, Catharine Lorillard Wolfe Collection, Bequest of Catharine Lorillard Wolfe, 1887 (87.15.45). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
   hero: { width: 2356, height: 1800, bytes: 1110116 }
-  thumb: { width: 393, height: 300, bytes: 21847 }
-  full: { width: 3810, height: 2911, bytes: 3106218 }
+  thumb: { width: 392, height: 300, bytes: 21442 }
+  full: { width: 3810, height: 2910, bytes: 2974377 }
   placeholder_color: "#735e45"
 
 bruckner-symphony-9:
@@ -2111,8 +2111,8 @@ bruckner-symphony-9:
   license: Public domain (PD-Art; artist d. 1875)
   credit_line: Jean-François Millet, The Angelus (L'Angélus), 1857–59. Musée d'Orsay, Paris (RF 1877). Image via Wikimedia Commons (Google Art Project), public domain.
   rights_status: public_domain
-  hero: { width: 2165, height: 1800, bytes: 574612 }
-  thumb: { width: 361, height: 300, bytes: 14683 }
+  hero: { width: 2164, height: 1800, bytes: 573392 }
+  thumb: { width: 360, height: 300, bytes: 14409 }
   full: { width: 4000, height: 3326, bytes: 2375569 }
   placeholder_color: "#4d4532"
 
@@ -2130,7 +2130,7 @@ chopin-piano-sonata-3:
   credit_line: Eugène Delacroix, George Sand's Garden at Nohant, ca. 1842–43. The Metropolitan Museum of Art, New York, Purchase, Dikran G. Kelekian Gift, 1922 (22.27.4). Image via The Met Open Access, public domain.
   rights_status: public_domain
   hero: { width: 2180, height: 1800, bytes: 866442 }
-  thumb: { width: 363, height: 300, bytes: 18110 }
+  thumb: { width: 362, height: 300, bytes: 17817 }
   full: { width: 3958, height: 3268, bytes: 3155156 }
   placeholder_color: "#2a2a12"
 
@@ -2146,9 +2146,9 @@ debussy-string-quartet:
   license: Public domain (NGA open access, CC0; PD-Art)
   credit_line: Claude Monet, Rouen Cathedral, West Façade, Sunlight, 1894. National Gallery of Art, Washington, Chester Dale Collection (1963.10.179). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 1800, height: 2747, bytes: 1538249 }
+  hero: { width: 1800, height: 2746, bytes: 1513399 }
   thumb: { width: 300, height: 458, bytes: 41697 }
-  full: { width: 2621, height: 4000, bytes: 3116296 }
+  full: { width: 2620, height: 4000, bytes: 3084554 }
   placeholder_color: "#c0bbaa"
 
 dvorak-serenade-for-strings:
@@ -2163,9 +2163,9 @@ dvorak-serenade-for-strings:
   license: Public domain (PD-Art; artist d. 1919)
   credit_line: Pierre-Auguste Renoir, Lovers (Milenci), 1875. National Gallery Prague (O 3201). Image via Wikimedia Commons (photo anagoria), public domain.
   rights_status: public_domain
-  hero: { width: 1800, height: 2437, bytes: 504178 }
+  hero: { width: 1800, height: 2436, bytes: 502584 }
   thumb: { width: 300, height: 406, bytes: 26265 }
-  full: { width: 2955, height: 4000, bytes: 1087832 }
+  full: { width: 2954, height: 4000, bytes: 1084932 }
   placeholder_color: "#767061"
 
 dvorak-symphony-7:
@@ -2196,9 +2196,9 @@ elgar-serenade-for-strings:
   license: Public domain (PD-Art; museum photograph CC0)
   credit_line: Arthur Hughes, The Long Engagement, 1859. Birmingham Museum and Art Gallery (1902P13). Photo by Birmingham Museums Trust, CC0, via Wikimedia Commons.
   rights_status: public_domain
-  hero: { width: 1763, height: 3600, bytes: 1218843 }
-  thumb: { width: 300, height: 613, bytes: 51540 }
-  full: { width: 1959, height: 4000, bytes: 1585007 }
+  hero: { width: 1762, height: 3600, bytes: 1211569 }
+  thumb: { width: 300, height: 612, bytes: 50716 }
+  full: { width: 1958, height: 4000, bytes: 1575555 }
   placeholder_color: "#534f3a"
 
 gershwin-rhapsody-in-blue:
@@ -2211,10 +2211,10 @@ gershwin-rhapsody-in-blue:
   license: Public domain (PD-Art)
   credit_line: "James McNeill Whistler, Nocturne in Black and Gold: The Falling Rocket, 1875. Detroit Institute of Arts (46.309), Gift of Dexter M. Ferry, Jr. Image via Wikimedia Commons, public domain."
   rights_status: public_domain
-  hero: { width: 1800, height: 2391, bytes: 868296 }
-  thumb: { width: 300, height: 399, bytes: 24791 }
-  full: { width: 3011, height: 4000, bytes: 2993762 }
-  placeholder_color: "#213a28"
+  hero: { width: 1800, height: 2390, bytes: 861060 }
+  thumb: { width: 300, height: 398, bytes: 24390 }
+  full: { width: 3010, height: 4000, bytes: 2964909 }
+  placeholder_color: "#213928"
 
 grieg-holberg-suite:
   # SMK open image (Public Domain Mark), same size as the Commons copy. Landscape 4:3: check the portrait hero crop.
@@ -2227,9 +2227,9 @@ grieg-holberg-suite:
   license: Public domain (SMK, Public Domain Mark 1.0; artist d. 1873)
   credit_line: Wilhelm Marstrand, Scene from Ludvig Holberg's The Lying-in Room (Barselstuen), 1845. Statens Museum for Kunst, Copenhagen (KMS506). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 2387, height: 1800, bytes: 815322 }
+  hero: { width: 2386, height: 1800, bytes: 808469 }
   thumb: { width: 398, height: 300, bytes: 26463 }
-  full: { width: 4000, height: 3017, bytes: 2327946 }
+  full: { width: 4000, height: 3016, bytes: 2306801 }
   placeholder_color: "#665344"
 
 handel-music-for-the-royal-fireworks:
@@ -2245,9 +2245,9 @@ handel-music-for-the-royal-fireworks:
   license: Public domain (PD-Art)
   credit_line: Joseph Wright of Derby, The Annual Girandola at the Castel Sant'Angelo, Rome, 1775–76. Walker Art Gallery, National Museums Liverpool (WAG 1428). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 2245, height: 1800, bytes: 728459 }
+  hero: { width: 2244, height: 1800, bytes: 725901 }
   thumb: { width: 374, height: 300, bytes: 15621 }
-  full: { width: 2767, height: 2219, bytes: 1024491 }
+  full: { width: 2766, height: 2218, bytes: 1054841 }
   placeholder_color: "#45301e"
 
 haydn-string-quartet-op-76-4:
@@ -2262,7 +2262,7 @@ haydn-string-quartet-op-76-4:
   credit_line: Thomas Cole, Sunrise in the Catskills, 1826. National Gallery of Art, Washington, Gift of Mrs. John D. Rockefeller 3rd, in Honor of the 50th Anniversary of the National Gallery of Art (1989.24.1). Image via Wikimedia Commons, public domain (CC0).
   rights_status: public_domain
   hero: { width: 2516, height: 1800, bytes: 1066301 }
-  thumb: { width: 419, height: 300, bytes: 18299 }
+  thumb: { width: 418, height: 300, bytes: 17932 }
   full: { width: 4000, height: 2862, bytes: 3552626 }
   placeholder_color: "#686052"
 
@@ -2278,7 +2278,7 @@ haydn-symphony-45:
   license: Public domain (PD-Art)
   credit_line: Georges de La Tour, The Magdalen with the Smoking Flame, c. 1635–37. Los Angeles County Museum of Art, Gift of The Ahmanson Foundation (M.77.73). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 1800, height: 2295, bytes: 445794 }
+  hero: { width: 1800, height: 2294, bytes: 445054 }
   thumb: { width: 300, height: 382, bytes: 12302 }
   full: { width: 3138, height: 4000, bytes: 1398712 }
   placeholder_color: "#301f15"
@@ -2294,9 +2294,9 @@ liszt-les-preludes:
   license: Public domain (CC0, National Gallery of Art Open Access)
   credit_line: "Thomas Cole, The Voyage of Life: Manhood, 1842. National Gallery of Art, Washington, Ailsa Mellon Bruce Fund (1971.16.3). Image via Wikimedia Commons (NGA Open Access), public domain."
   rights_status: public_domain
-  hero: { width: 2737, height: 1800, bytes: 773326 }
+  hero: { width: 2736, height: 1800, bytes: 767543 }
   thumb: { width: 456, height: 300, bytes: 18428 }
-  full: { width: 4000, height: 2631, bytes: 2044687 }
+  full: { width: 4000, height: 2630, bytes: 1840994 }
   placeholder_color: "#4b3d2d"
 
 mendelssohn-hebrides-overture:
@@ -2327,7 +2327,7 @@ mendelssohn-symphony-3:
   credit_line: Louis Daguerre, The Ruins of Holyrood Chapel, c. 1824. Walker Art Gallery, Liverpool (WAG 3034). Image via Wikimedia Commons (Google Art Project), public domain.
   rights_status: public_domain
   hero: { width: 2204, height: 1800, bytes: 1030853 }
-  thumb: { width: 367, height: 300, bytes: 15164 }
+  thumb: { width: 366, height: 300, bytes: 14933 }
   full: { width: 3482, height: 2844, bytes: 2480505 }
   placeholder_color: "#515057"
 
@@ -2345,7 +2345,7 @@ mozart-clarinet-quintet:
   license: Public domain (PD-Art; photograph of a public-domain painting)
   credit_line: Élisabeth Vigée Le Brun, Madame Vigée Le Brun and her Daughter, Julie (Madame Vigée-Le Brun et sa fille, Jeanne-Lucie-Louise, dite Julie), 1789. Musée du Louvre, Paris (INV 3068). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 1800, height: 2391, bytes: 438678 }
+  hero: { width: 1800, height: 2390, bytes: 438055 }
   thumb: { width: 300, height: 398, bytes: 16494 }
   full: { width: 2682, height: 3562, bytes: 1017691 }
   placeholder_color: "#61584d"
@@ -2364,9 +2364,9 @@ mozart-piano-concerto-24:
   credit_line: Francisco de Goya, The Snowstorm, or Winter (La nevada o El invierno), 1786–87. Museo Nacional del Prado, Madrid (P000798). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
   hero: { width: 1920, height: 1772, bytes: 458085 }
-  thumb: { width: 325, height: 300, bytes: 15145 }
+  thumb: { width: 324, height: 300, bytes: 14879 }
   full: { width: 1920, height: 1772, bytes: 528060 }
-  placeholder_color: "#7b7265"
+  placeholder_color: "#7b7365"
 
 mozart-symphony-38:
   # Commons licence: {{Licensed-PD-Art|PD-old-auto-1923|cc-by-sa-4.0|deathyear=1883}} (painting PD; Belvedere photo
@@ -2382,7 +2382,7 @@ mozart-symphony-38:
   rights_status: public_domain
   hero: { width: 2448, height: 1800, bytes: 532685 }
   thumb: { width: 408, height: 300, bytes: 21306 }
-  full: { width: 3508, height: 2579, bytes: 1095844 }
+  full: { width: 3508, height: 2578, bytes: 1037458 }
   placeholder_color: "#715f3d"
 
 mozart-violin-concerto-5:
@@ -2398,10 +2398,10 @@ mozart-violin-concerto-5:
   license: Public domain (PD-Art)
   credit_line: Jean-Étienne Liotard, Portrait of Marie-Adélaïde of France in Turkish Dress, 1753. Gallerie degli Uffizi, Florence. Image via Wikimedia Commons (Google Art Project), public domain.
   rights_status: public_domain
-  hero: { width: 2073, height: 1800, bytes: 664813 }
-  thumb: { width: 345, height: 300, bytes: 19870 }
-  full: { width: 3083, height: 2677, bytes: 1286531 }
-  placeholder_color: "#838a76"
+  hero: { width: 2072, height: 1800, bytes: 660400 }
+  thumb: { width: 344, height: 300, bytes: 19583 }
+  full: { width: 3082, height: 2676, bytes: 1262900 }
+  placeholder_color: "#838975"
 
 mussorgsky-night-on-bald-mountain:
   # Round painting (tondo) on a black square; the crop should keep the cauldron and the flying skeleton.
@@ -2414,9 +2414,9 @@ mussorgsky-night-on-bald-mountain:
   license: Public domain (CC0, Cleveland Museum of Art Open Access)
   credit_line: "Salvator Rosa, Scenes of Witchcraft: Evening, c. 1645–49. The Cleveland Museum of Art (1977.37.3). Image via Wikimedia Commons, public domain (CC0)."
   rights_status: public_domain
-  hero: { width: 1809, height: 1800, bytes: 321613 }
+  hero: { width: 1808, height: 1800, bytes: 320062 }
   thumb: { width: 302, height: 300, bytes: 9625 }
-  full: { width: 3400, height: 3383, bytes: 1282810 }
+  full: { width: 3400, height: 3382, bytes: 1191722 }
   placeholder_color: "#150d0a"
 
 palestrina-missa-papae-marcelli:
@@ -2433,8 +2433,8 @@ palestrina-missa-papae-marcelli:
   credit_line: Raphael, The Ecstasy of Saint Cecilia, c. 1516–17. Pinacoteca Nazionale, Bologna (inv. 577). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
   hero: { width: 1800, height: 2888, bytes: 1483215 }
-  thumb: { width: 300, height: 481, bytes: 45523 }
-  full: { width: 2493, height: 4000, bytes: 3963997 }
+  thumb: { width: 300, height: 480, bytes: 44233 }
+  full: { width: 2492, height: 4000, bytes: 3906167 }
   placeholder_color: "#756d57"
 
 prokofiev-piano-concerto-3:
@@ -2447,9 +2447,9 @@ prokofiev-piano-concerto-3:
   license: Public domain (CC0, National Gallery of Art Open Access)
   credit_line: "Paul Gauguin, Breton Girls Dancing, Pont-Aven, 1888. National Gallery of Art, Washington, Collection of Mr. and Mrs. Paul Mellon (1983.1.19). Image via Wikimedia Commons, public domain (CC0)."
   rights_status: public_domain
-  hero: { width: 2297, height: 1800, bytes: 1144986 }
-  thumb: { width: 383, height: 300, bytes: 23493 }
-  full: { width: 4000, height: 3135, bytes: 4286190 }
+  hero: { width: 2296, height: 1800, bytes: 1107613 }
+  thumb: { width: 382, height: 300, bytes: 22807 }
+  full: { width: 4000, height: 3134, bytes: 3602841 }
   placeholder_color: "#7e7a5f"
 
 rachmaninoff-symphony-2:
@@ -2480,9 +2480,9 @@ ravel-daphnis-et-chloe-suite-2:
   license: Public domain (PD-old; Houghton Library claims no rights in the reproduction)
   credit_line: Léon Bakst, set design for Daphnis et Chloé, Act I, 1912. Harvard Theatre Collection, Houghton Library, Harvard University (MS Thr 414.4 (9)). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 2529, height: 1800, bytes: 885084 }
-  thumb: { width: 421, height: 300, bytes: 37473 }
-  full: { width: 4000, height: 2847, bytes: 2768359 }
+  hero: { width: 2528, height: 1800, bytes: 880059 }
+  thumb: { width: 420, height: 300, bytes: 37238 }
+  full: { width: 4000, height: 2846, bytes: 2754736 }
   placeholder_color: "#777c65"
 
 respighi-pines-of-rome:
@@ -2495,9 +2495,9 @@ respighi-pines-of-rome:
   license: Public domain (Rijksmuseum, CC0)
   credit_line: Hendrik Voogd, Italian Landscape with Umbrella Pines, 1807. Rijksmuseum, Amsterdam (SK-A-4688). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 2489, height: 1800, bytes: 909931 }
-  thumb: { width: 415, height: 300, bytes: 30698 }
-  full: { width: 4000, height: 2893, bytes: 2705422 }
+  hero: { width: 2488, height: 1800, bytes: 901942 }
+  thumb: { width: 414, height: 300, bytes: 30371 }
+  full: { width: 4000, height: 2892, bytes: 2692376 }
   placeholder_color: "#75715b"
 
 rossini-william-tell-overture:
@@ -2513,8 +2513,8 @@ rossini-william-tell-overture:
   credit_line: François Diday, Storm on Lake Geneva (Orage sur le Léman), 1839. Musée des beaux-arts, La Chaux-de-Fonds (inv. 273). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
   hero: { width: 2442, height: 1800, bytes: 659551 }
-  thumb: { width: 407, height: 300, bytes: 20270 }
-  full: { width: 2945, height: 2171, bytes: 1150795 }
+  thumb: { width: 406, height: 300, bytes: 19772 }
+  full: { width: 2944, height: 2170, bytes: 976485 }
   placeholder_color: "#64675b"
 
 saint-saens-danse-macabre:
@@ -2529,9 +2529,9 @@ saint-saens-danse-macabre:
   license: Public domain (PD-Art, PD-old-auto-expired)
   credit_line: Bernt Notke, Danse Macabre, late 15th century. Art Museum of Estonia, Niguliste Museum, Tallinn (EKM j 18761 M 5174). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 3600, height: 829, bytes: 873208 }
+  hero: { width: 3600, height: 828, bytes: 865798 }
   thumb: { width: 720, height: 166, bytes: 42092 }
-  full: { width: 4000, height: 921, bytes: 1118140 }
+  full: { width: 4000, height: 920, bytes: 1108117 }
   placeholder_color: "#736443"
 
 schubert-arpeggione-sonata:
@@ -2564,9 +2564,9 @@ schubert-piano-trio-2:
   license: Public domain (photograph of a public-domain painting)
   credit_line: Carl Johan Fahlcrantz, A Town at Sunset, 1833. Nasjonalmuseet, Oslo (NG.M.03491). Image via Wikimedia Commons, public domain (photo Sailko, CC BY-SA 4.0).
   rights_status: public_domain
-  hero: { width: 2447, height: 1800, bytes: 302339 }
+  hero: { width: 2446, height: 1800, bytes: 301727 }
   thumb: { width: 408, height: 300, bytes: 13707 }
-  full: { width: 3443, height: 2533, bytes: 568060 }
+  full: { width: 3442, height: 2532, bytes: 535511 }
   placeholder_color: "#643e34"
 
 schumann-cello-concerto:
@@ -2580,7 +2580,7 @@ schumann-cello-concerto:
   license: Public domain (PD-Art)
   credit_line: Hans Gude, By the Mill Pond (En mølledam), 1850. National Museum of Art, Architecture and Design, Oslo (NG.M.00636-008). Image via Wikimedia Commons (Google Art Project), public domain.
   rights_status: public_domain
-  hero: { width: 2509, height: 1800, bytes: 1532312 }
+  hero: { width: 2508, height: 1800, bytes: 1523306 }
   thumb: { width: 418, height: 300, bytes: 30796 }
   full: { width: 4000, height: 2870, bytes: 3639625 }
   placeholder_color: "#514a32"
@@ -2598,10 +2598,10 @@ schumann-symphony-1:
   license: Public domain (photograph of a public-domain painting)
   credit_line: Ludwig Richter, Bridal Procession in a Spring Landscape (Der Brautzug im Frühling), 1847. Galerie Neue Meister, Staatliche Kunstsammlungen Dresden (Gal.-Nr. 2230). Image via Wikimedia Commons (photo Dguendel), public domain.
   rights_status: public_domain
-  hero: { width: 2851, height: 1800, bytes: 779848 }
-  thumb: { width: 475, height: 300, bytes: 29320 }
-  full: { width: 4000, height: 2525, bytes: 1539396 }
-  placeholder_color: "#817967"
+  hero: { width: 2850, height: 1800, bytes: 775061 }
+  thumb: { width: 474, height: 300, bytes: 28812 }
+  full: { width: 4000, height: 2524, bytes: 1529297 }
+  placeholder_color: "#817968"
 
 shostakovich-symphony-10:
   image_url: https://commons.wikimedia.org/wiki/Special:FilePath/Vasily_Surikov_-_%D0%A3%D1%82%D1%80%D0%BE_%D1%81%D1%82%D1%80%D0%B5%D0%BB%D0%B5%D1%86%D0%BA%D0%BE%D0%B9_%D0%BA%D0%B0%D0%B7%D0%BD%D0%B8_-_Google_Art_Project.jpg
@@ -2613,9 +2613,9 @@ shostakovich-symphony-10:
   license: Public domain (PD-Art)
   credit_line: "Vasily Surikov, Morning of the Streltsy Execution, 1881. State Tretyakov Gallery, Moscow. Image via Wikimedia Commons (Google Art Project), public domain."
   rights_status: public_domain
-  hero: { width: 3129, height: 1800, bytes: 815231 }
+  hero: { width: 3128, height: 1800, bytes: 806380 }
   thumb: { width: 522, height: 300, bytes: 45862 }
-  full: { width: 4000, height: 2301, bytes: 1302036 }
+  full: { width: 4000, height: 2300, bytes: 1285243 }
   placeholder_color: "#60584a"
 
 shostakovich-symphony-7:
@@ -2629,10 +2629,10 @@ shostakovich-symphony-7:
   license: Public domain (PD-Art; artist d. 1824)
   credit_line: Fyodor Alekseyev, View of the Peter and Paul Fortress and the Palace Embankment, 1799. State Russian Museum, St Petersburg (Ж-5048). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 2811, height: 1800, bytes: 629334 }
-  thumb: { width: 469, height: 300, bytes: 22298 }
-  full: { width: 4000, height: 2561, bytes: 1157098 }
-  placeholder_color: "#897f66"
+  hero: { width: 2810, height: 1800, bytes: 624603 }
+  thumb: { width: 468, height: 300, bytes: 21720 }
+  full: { width: 4000, height: 2560, bytes: 1149394 }
+  placeholder_color: "#897f67"
 
 shostakovich-symphony-8:
   # Google Art Project scan of the State Tretyakov Gallery painting (inv. 183). No museum object page found; source_url is the Wikidata item.
@@ -2645,9 +2645,9 @@ shostakovich-symphony-8:
   license: Public domain (PD-Art; artist d. 1904)
   credit_line: Vasily Vereshchagin, The Apotheosis of War, 1871. State Tretyakov Gallery, Moscow (inv. 183). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 2867, height: 1800, bytes: 1442564 }
+  hero: { width: 2866, height: 1800, bytes: 1425938 }
   thumb: { width: 478, height: 300, bytes: 42845 }
-  full: { width: 4000, height: 2511, bytes: 2637852 }
+  full: { width: 4000, height: 2510, bytes: 2564253 }
   placeholder_color: "#958769"
 
 sibelius-finlandia:
@@ -2662,8 +2662,8 @@ sibelius-finlandia:
   license: Public domain (PD-Art; artist d. 1933)
   credit_line: Pekka Halonen, Washing on the Ice, 1900. Finnish National Gallery, Ateneum Art Museum, Helsinki (A II 782:11). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 2539, height: 1800, bytes: 741801 }
-  thumb: { width: 423, height: 300, bytes: 16936 }
+  hero: { width: 2538, height: 1800, bytes: 739722 }
+  thumb: { width: 422, height: 300, bytes: 16699 }
   full: { width: 4000, height: 2836, bytes: 1552754 }
   placeholder_color: "#c5bdac"
 
@@ -2695,8 +2695,8 @@ stravinsky-firebird-suite:
   credit_line: Viktor Vasnetsov, Ivan Tsarevich on the Grey Wolf, 1889. State Tretyakov Gallery, Moscow. Image via Wikimedia Commons (photo Pierre André Leclercq), public domain.
   rights_status: public_domain
   hero: { width: 1800, height: 2368, bytes: 765833 }
-  thumb: { width: 300, height: 395, bytes: 30421 }
-  full: { width: 2099, height: 2761, bytes: 1149247 }
+  thumb: { width: 300, height: 394, bytes: 29966 }
+  full: { width: 2098, height: 2760, bytes: 993717 }
   placeholder_color: "#585d5b"
 
 tchaikovsky-romeo-and-juliet:
@@ -2713,7 +2713,7 @@ tchaikovsky-romeo-and-juliet:
   rights_status: public_domain
   hero: { width: 1800, height: 2556, bytes: 560470 }
   thumb: { width: 300, height: 426, bytes: 26708 }
-  full: { width: 1968, height: 2795, bytes: 754876 }
+  full: { width: 1968, height: 2794, bytes: 705671 }
   placeholder_color: "#624136"
 
 vivaldi-four-seasons-autumn:
@@ -2731,9 +2731,9 @@ vivaldi-four-seasons-autumn:
   license: Public domain (PD-Art)
   credit_line: Peter Paul Rubens, An Autumn Landscape with a View of Het Steen in the Early Morning, probably 1636. The National Gallery, London (NG66). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 3081, height: 1800, bytes: 1037493 }
-  thumb: { width: 513, height: 300, bytes: 38596 }
-  full: { width: 4000, height: 2337, bytes: 1958438 }
+  hero: { width: 3080, height: 1800, bytes: 1008998 }
+  thumb: { width: 512, height: 300, bytes: 37363 }
+  full: { width: 4000, height: 2336, bytes: 1898500 }
   placeholder_color: "#5d594f"
 
 vivaldi-four-seasons-summer:
@@ -2748,9 +2748,9 @@ vivaldi-four-seasons-summer:
   license: Public domain (PD-Art)
   credit_line: Giorgione, The Tempest, c. 1506–08. Gallerie dell'Accademia, Venice (Cat. 915). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 1800, height: 2013, bytes: 874796 }
-  thumb: { width: 300, height: 335, bytes: 23952 }
-  full: { width: 3241, height: 3624, bytes: 2688442 }
+  hero: { width: 1800, height: 2012, bytes: 853864 }
+  thumb: { width: 300, height: 334, bytes: 23320 }
+  full: { width: 3240, height: 3624, bytes: 2420380 }
   placeholder_color: "#514b32"
 
 wagner-siegfried-idyll:
@@ -2781,10 +2781,10 @@ rodrigo-concierto-de-aranjuez:
   license: Public domain (PD-Art)
   credit_line: Santiago Rusiñol, The Old Faun (Faune vell), 1911. Museo Nacional Centro de Arte Reina Sofía, Madrid (AS12047). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 2433, height: 1800, bytes: 675469 }
-  thumb: { width: 405, height: 300, bytes: 31355 }
-  full: { width: 4000, height: 2960, bytes: 1574956 }
-  placeholder_color: "#503d2d"
+  hero: { width: 2432, height: 1800, bytes: 670545 }
+  thumb: { width: 404, height: 300, bytes: 30321 }
+  full: { width: 4000, height: 2960, bytes: 1574994 }
+  placeholder_color: "#503c2c"
 
 bach-keyboard-concerto-5:
   # Google Art Project file (10100 × 11371). The National Gallery's own title is "A Young Woman seated at a Virginal".
@@ -2797,9 +2797,9 @@ bach-keyboard-concerto-5:
   license: Public domain (PD-Art)
   credit_line: Johannes Vermeer, A Young Woman seated at a Virginal, about 1670–72. The National Gallery, London (NG2568). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 1800, height: 2027, bytes: 398133 }
+  hero: { width: 1800, height: 2026, bytes: 394017 }
   thumb: { width: 300, height: 338, bytes: 13756 }
-  full: { width: 3553, height: 4000, bytes: 1900483 }
+  full: { width: 3552, height: 4000, bytes: 1886536 }
   placeholder_color: "#353025"
 
 bach-orchestral-suite-2:
@@ -2812,9 +2812,9 @@ bach-orchestral-suite-2:
   license: Public domain (Met Open Access, CC0)
   credit_line: Jean-Baptiste Pater, Concert Champêtre, ca. 1734. The Metropolitan Museum of Art, New York, Purchase, Joseph Pulitzer Bequest, 1937 (37.27). Image via Wikimedia Commons, CC0.
   rights_status: public_domain
-  hero: { width: 2309, height: 1800, bytes: 646943 }
-  thumb: { width: 385, height: 300, bytes: 17982 }
-  full: { width: 3917, height: 3054, bytes: 2087030 }
+  hero: { width: 2308, height: 1800, bytes: 645658 }
+  thumb: { width: 384, height: 300, bytes: 17633 }
+  full: { width: 3916, height: 3054, bytes: 1947823 }
   placeholder_color: "#4a3d2f"
 
 bach-violin-concerto-1:
@@ -2828,7 +2828,7 @@ bach-violin-concerto-1:
   license: Public domain (PD-Art)
   credit_line: Luca Carlevarijs, Regatta on the Grand Canal in Honor of Frederick IV, King of Denmark, 1711. The J. Paul Getty Museum, Los Angeles (86.PA.599). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 3337, height: 1800, bytes: 986401 }
+  hero: { width: 3336, height: 1800, bytes: 969503 }
   thumb: { width: 556, height: 300, bytes: 31736 }
   full: { width: 4000, height: 2158, bytes: 1579890 }
   placeholder_color: "#605645"
@@ -2844,10 +2844,10 @@ corelli-concerto-grosso-op-6-8:
   license: Public domain (PD-Art)
   credit_line: Correggio, The Holy Night (Adoration of the Shepherds), c. 1528–30. Gemäldegalerie Alte Meister, Staatliche Kunstsammlungen Dresden (Gal.-Nr. 152). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 1800, height: 2453, bytes: 287715 }
-  thumb: { width: 300, height: 409, bytes: 21330 }
-  full: { width: 2935, height: 4000, bytes: 618059 }
-  placeholder_color: "#341e13"
+  hero: { width: 1800, height: 2452, bytes: 286005 }
+  thumb: { width: 300, height: 408, bytes: 20818 }
+  full: { width: 2934, height: 4000, bytes: 613853 }
+  placeholder_color: "#341f13"
 
 haydn-symphony-101:
   # Master in the originals cache is CROPPED (the TIFF shows dark strips at the canvas edges: haydn-symphony-101.source.tiff cropped to 6590 × 3769 at offset 137,78, with scratchpad cropjpg). Do not pass --refresh for this id.
@@ -2862,8 +2862,8 @@ haydn-symphony-101:
   license: Public domain (PD-Art)
   credit_line: Robert Dodd, Greenwich from the Isle of Dogs, 1792. National Maritime Museum, Greenwich, London (BHC3867). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 3147, height: 1800, bytes: 806665 }
-  thumb: { width: 525, height: 300, bytes: 19149 }
+  hero: { width: 3146, height: 1800, bytes: 804684 }
+  thumb: { width: 524, height: 300, bytes: 18899 }
   full: { width: 4000, height: 2288, bytes: 1705473 }
   placeholder_color: "#8c8b7f"
 
@@ -2881,9 +2881,9 @@ mozart-requiem:
   license: Public domain (PD-Art)
   credit_line: Hans Memling, The Last Judgment, c. 1467–71. National Museum in Gdańsk. Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 2703, height: 1800, bytes: 1526385 }
-  thumb: { width: 451, height: 300, bytes: 54113 }
-  full: { width: 3543, height: 2359, bytes: 3042647 }
+  hero: { width: 2702, height: 1800, bytes: 1465483 }
+  thumb: { width: 450, height: 300, bytes: 52577 }
+  full: { width: 3542, height: 2358, bytes: 2391783 }
   placeholder_color: "#8a6942"
 
 haydn-string-quartet-op-33-2:
@@ -2899,9 +2899,9 @@ haydn-string-quartet-op-33-2:
   license: Public domain (CC0, National Gallery of Art open access)
   credit_line: Jean Siméon Chardin, Soap Bubbles, probably 1733–34. National Gallery of Art, Washington, Gift of Mrs. John W. Simpson (1942.5.1). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 1800, height: 2223, bytes: 687494 }
+  hero: { width: 1800, height: 2222, bytes: 677147 }
   thumb: { width: 300, height: 370, bytes: 13244 }
-  full: { width: 3239, height: 4000, bytes: 2902023 }
+  full: { width: 3238, height: 4000, bytes: 2515383 }
   placeholder_color: "#5b503d"
 
 mozart-horn-concerto-4:
@@ -2918,7 +2918,7 @@ mozart-horn-concerto-4:
   rights_status: public_domain
   hero: { width: 2774, height: 1800, bytes: 897124 }
   thumb: { width: 462, height: 300, bytes: 16489 }
-  full: { width: 4000, height: 2595, bytes: 2379539 }
+  full: { width: 4000, height: 2594, bytes: 2367056 }
   placeholder_color: "#615e48"
 
 beethoven-symphony-4:
@@ -2934,9 +2934,9 @@ beethoven-symphony-4:
   license: Public domain (CC0, Paris Musées)
   credit_line: François Gérard, Portrait of Juliette Récamier, c. 1802–05. Musée Carnavalet, Paris (P1581). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 1800, height: 2625, bytes: 665139 }
+  hero: { width: 1800, height: 2624, bytes: 658416 }
   thumb: { width: 300, height: 438, bytes: 24214 }
-  full: { width: 2743, height: 4000, bytes: 1457841 }
+  full: { width: 2742, height: 4000, bytes: 1447267 }
   placeholder_color: "#694e30"
 
 beethoven-violin-sonata-5:
@@ -2970,7 +2970,7 @@ beethoven-egmont-overture:
   credit_line: Louis Gallait, The Last Moments of Count Egmont, 1848. State Hermitage Museum, St Petersburg. Image via Wikimedia Commons, public domain.
   rights_status: public_domain
   hero: { width: 1920, height: 1586, bytes: 435959 }
-  thumb: { width: 363, height: 300, bytes: 16072 }
+  thumb: { width: 362, height: 300, bytes: 15870 }
   full: { width: 1920, height: 1586, bytes: 485549 }
   placeholder_color: "#34241e"
 
@@ -2987,9 +2987,9 @@ mendelssohn-piano-trio-1:
   license: Public domain (PD-Art)
   credit_line: Felix Mendelssohn Bartholdy, View from Reichels Garten over Leipzig in Winter, 1836. Archive of the Mendelssohn-Haus, Leipzig. Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 2230, height: 1605, bytes: 909084 }
-  thumb: { width: 417, height: 300, bytes: 43414 }
-  full: { width: 2230, height: 1605, bytes: 1006305 }
+  hero: { width: 2230, height: 1604, bytes: 813666 }
+  thumb: { width: 416, height: 300, bytes: 41916 }
+  full: { width: 2230, height: 1604, bytes: 894367 }
   placeholder_color: "#d2c5a8"
 
 mendelssohn-midsummer-nights-dream-overture:
@@ -3006,7 +3006,7 @@ mendelssohn-midsummer-nights-dream-overture:
   rights_status: public_domain
   hero: { width: 2770, height: 1800, bytes: 670945 }
   thumb: { width: 462, height: 300, bytes: 32350 }
-  full: { width: 4000, height: 2599, bytes: 1189630 }
+  full: { width: 4000, height: 2598, bytes: 1192663 }
   placeholder_color: "#53432e"
 
 schumann-symphony-4:
@@ -3020,7 +3020,7 @@ schumann-symphony-4:
   license: Public domain (PD-Art, PD-old)
   credit_line: Hans Gude and Adolph Tidemand, Fishing by Torchlight on the Krøderen, 1851. Nasjonalmuseet, Oslo (NG.M.04309). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 2505, height: 1800, bytes: 436298 }
+  hero: { width: 2504, height: 1800, bytes: 432450 }
   thumb: { width: 418, height: 300, bytes: 13819 }
   full: { width: 4000, height: 2874, bytes: 1517247 }
   placeholder_color: "#323226"
@@ -3039,7 +3039,7 @@ brahms-ein-deutsches-requiem:
   rights_status: public_domain
   hero: { width: 2338, height: 1800, bytes: 949257 }
   thumb: { width: 390, height: 300, bytes: 33979 }
-  full: { width: 2700, height: 2079, bytes: 1130885 }
+  full: { width: 2700, height: 2078, bytes: 1187776 }
   placeholder_color: "#43443c"
 
 tchaikovsky-swan-lake:
@@ -3054,7 +3054,7 @@ tchaikovsky-swan-lake:
   license: Public domain (PD-Art)
   credit_line: Edgar Degas, The Ballet Class (La Classe de danse), 1871–74. Musée d'Orsay, Paris (RF 1976). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 1800, height: 2067, bytes: 887938 }
+  hero: { width: 1800, height: 2066, bytes: 885152 }
   thumb: { width: 300, height: 344, bytes: 20265 }
   full: { width: 3484, height: 4000, bytes: 3380174 }
   placeholder_color: "#746d5a"
@@ -3072,7 +3072,7 @@ tchaikovsky-1812-overture:
   credit_line: Peter von Hess, Crossing the Berezina River on 17 (29) November 1812, 1844. State Hermitage Museum, St Petersburg. Image via Wikimedia Commons, public domain.
   rights_status: public_domain
   hero: { width: 2718, height: 1800, bytes: 761387 }
-  thumb: { width: 453, height: 300, bytes: 29082 }
+  thumb: { width: 452, height: 300, bytes: 28043 }
   full: { width: 3748, height: 2482, bytes: 1301160 }
   placeholder_color: "#594e48"
 
@@ -3089,7 +3089,7 @@ borodin-polovtsian-dances:
   credit_line: Viktor Vasnetsov, After Prince Igor's Battle with the Polovtsy, 1880. State Tretyakov Gallery, Moscow. Image via Wikimedia Commons, public domain.
   rights_status: public_domain
   hero: { width: 3308, height: 1776, bytes: 955561 }
-  thumb: { width: 559, height: 300, bytes: 33042 }
+  thumb: { width: 558, height: 300, bytes: 31946 }
   full: { width: 3308, height: 1776, bytes: 1055055 }
   placeholder_color: "#6b6c6e"
 
@@ -3106,7 +3106,7 @@ rimsky-korsakov-capriccio-espagnol:
   credit_line: Francisco de Goya, The Dance on the Banks of the Manzanares (El baile de San Antonio de la Florida), 1777. Museo Nacional del Prado, Madrid (P000769). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
   hero: { width: 1948, height: 1800, bytes: 539619 }
-  thumb: { width: 325, height: 300, bytes: 20176 }
+  thumb: { width: 324, height: 300, bytes: 19789 }
   full: { width: 2556, height: 2362, bytes: 856540 }
   placeholder_color: "#8e836a"
 
@@ -3121,9 +3121,9 @@ rachmaninoff-symphonic-dances:
   credit_line: Edvard Munch, The Dance of Life (Livets dans), 1899–1900. Nasjonalmuseet, Oslo (NG.M.00941). Image via Wikimedia Commons, public domain (photo Nasjonalmuseet / Børre Høstland, CC BY 4.0).
   rights_status: public_domain
   hero: { width: 2764, height: 1800, bytes: 914990 }
-  thumb: { width: 461, height: 300, bytes: 23882 }
-  full: { width: 4000, height: 2605, bytes: 2528579 }
-  placeholder_color: "#655f52"
+  thumb: { width: 460, height: 300, bytes: 23067 }
+  full: { width: 4000, height: 2604, bytes: 2501099 }
+  placeholder_color: "#655e52"
 
 faure-requiem:
   # Master in the originals cache is CROPPED (the Clark's TIFF carries a colour target, caption strip and black surround (the Clark asks for it to be cropped): faure-requiem.source.tiff cropped to 7000 × 9760 at offset 200,175, with scratchpad cropjpg). Do not pass --refresh for this id.
@@ -3142,7 +3142,7 @@ faure-requiem:
   rights_status: public_domain
   hero: { width: 1800, height: 2510, bytes: 675992 }
   thumb: { width: 300, height: 418, bytes: 26623 }
-  full: { width: 2869, height: 4000, bytes: 1822654 }
+  full: { width: 2868, height: 4000, bytes: 1812179 }
   placeholder_color: "#636951"
 
 saint-saens-introduction-and-rondo-capriccioso:
@@ -3157,7 +3157,7 @@ saint-saens-introduction-and-rondo-capriccioso:
   credit_line: Edgar Degas, Lorenzo Pagans and Auguste De Gas, c. 1871–72. Musée d'Orsay, Paris (RF 3736). Image via Wikimedia Commons (Google Art Project), public domain.
   rights_status: public_domain
   hero: { width: 1800, height: 2500, bytes: 1016081 }
-  thumb: { width: 300, height: 417, bytes: 18862 }
+  thumb: { width: 300, height: 416, bytes: 18595 }
   full: { width: 2880, height: 4000, bytes: 2641124 }
   placeholder_color: "#342416"
 
@@ -3174,7 +3174,7 @@ debussy-nocturnes:
   credit_line: James McNeill Whistler, Nocturne in Blue and Silver, c. 1871–72. Harvard Art Museums/Fogg Museum, Cambridge, Massachusetts, Bequest of Grenville L. Winthrop (1943.176). Image via Wikimedia Commons (Google Art Project), public domain.
   rights_status: public_domain
   hero: { width: 2478, height: 1800, bytes: 600331 }
-  thumb: { width: 413, height: 300, bytes: 12083 }
+  thumb: { width: 412, height: 300, bytes: 11875 }
   full: { width: 4000, height: 2906, bytes: 2027770 }
   placeholder_color: "#82a0a6"
 
@@ -3192,8 +3192,8 @@ ravel-le-tombeau-de-couperin:
   credit_line: Jean-Antoine Watteau, Fêtes vénitiennes, 1718–19. Scottish National Gallery, Edinburgh (NG 439). Image via Wikimedia Commons (Google Art Project), public domain.
   rights_status: public_domain
   hero: { width: 1800, height: 2224, bytes: 671741 }
-  thumb: { width: 300, height: 371, bytes: 21618 }
-  full: { width: 3237, height: 4000, bytes: 1796709 }
+  thumb: { width: 300, height: 370, bytes: 21358 }
+  full: { width: 3236, height: 4000, bytes: 1809431 }
   placeholder_color: "#494230"
 
 brahms-academic-festival-overture:
@@ -3228,10 +3228,10 @@ dukas-the-sorcerers-apprentice:
   license: Public domain (PD-Art, PD-old-100; Public Domain Mark 1.0, Science History Institute)
   credit_line: Hendrick Heerschop, The Alchemist's Experiment Takes Fire, 1687. Science History Institute, Philadelphia (Fisher Collection). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 1800, height: 2217, bytes: 639890 }
-  thumb: { width: 300, height: 369, bytes: 16383 }
+  hero: { width: 1800, height: 2216, bytes: 636919 }
+  thumb: { width: 300, height: 368, bytes: 16202 }
   full: { width: 3248, height: 4000, bytes: 2149119 }
-  placeholder_color: "#443520"
+  placeholder_color: "#44351f"
 
 holst-the-planets:
   # Vatican Museums' own image (IIIF, retrieved with Dezoomify), cropped and white-balanced by User:Avelludo.
@@ -3248,7 +3248,7 @@ holst-the-planets:
   license: Public domain (PD-Art, PD-old-auto-expired; artist d. 1749)
   credit_line: "Donato Creti, Astronomical Observations: Jupiter, 1711. Pinacoteca Vaticana, Vatican City (MV.40437.0.0). Image via Wikimedia Commons, public domain."
   rights_status: public_domain
-  hero: { width: 1800, height: 2651, bytes: 1178155 }
+  hero: { width: 1800, height: 2650, bytes: 1174706 }
   thumb: { width: 300, height: 442, bytes: 26067 }
   full: { width: 2716, height: 4000, bytes: 2367673 }
   placeholder_color: "#354156"
@@ -3269,9 +3269,9 @@ vaughan-williams-tallis-fantasia:
   license: Public domain (photograph of a public-domain painting)
   credit_line: Samuel Palmer, Coming from Evening Church, 1830. Tate, London (N03697). Image via Wikimedia Commons, public domain (photo Sailko, CC BY 3.0).
   rights_status: public_domain
-  hero: { width: 1800, height: 2839, bytes: 596537 }
-  thumb: { width: 300, height: 473, bytes: 49529 }
-  full: { width: 2083, height: 3285, bytes: 808930 }
+  hero: { width: 1800, height: 2838, bytes: 593049 }
+  thumb: { width: 300, height: 472, bytes: 48530 }
+  full: { width: 2082, height: 3284, bytes: 748081 }
   placeholder_color: "#604a23"
 
 falla-nights-in-the-gardens-of-spain:
@@ -3290,7 +3290,7 @@ falla-nights-in-the-gardens-of-spain:
   credit_line: Santiago Rusiñol, Gardens of the Generalife (Jardí del Generalife), 1909. Museu Nacional d'Art de Catalunya, Barcelona (004047-000). Image via Wikimedia Commons (Google Art Project), public domain.
   rights_status: public_domain
   hero: { width: 1800, height: 2260, bytes: 1119102 }
-  thumb: { width: 300, height: 377, bytes: 32995 }
+  thumb: { width: 300, height: 376, bytes: 31671 }
   full: { width: 3186, height: 4000, bytes: 2936161 }
   placeholder_color: "#525541"
 
@@ -3312,8 +3312,8 @@ mahler-das-lied-von-der-erde:
   credit_line: Liang Kai, Li Bai Strolling, 13th century. Tokyo National Museum (TA-164), Important Cultural Property. Image via Wikimedia Commons, public domain.
   rights_status: public_domain
   hero: { width: 1306, height: 3600, bytes: 687942 }
-  thumb: { width: 261, height: 720, bytes: 21160 }
-  full: { width: 1452, height: 4000, bytes: 1005045 }
+  thumb: { width: 260, height: 720, bytes: 20960 }
+  full: { width: 1452, height: 4000, bytes: 1006175 }
   placeholder_color: "#b4a889"
 
 bartok-concerto-for-orchestra:
@@ -3329,8 +3329,8 @@ bartok-concerto-for-orchestra:
   credit_line: Tivadar Csontváry Kosztka, The Solitary Cedar (Magányos cédrus), 1907. Csontváry Museum, Pécs. Image via Wikimedia Commons, public domain.
   rights_status: public_domain
   hero: { width: 2240, height: 1800, bytes: 707532 }
-  thumb: { width: 373, height: 300, bytes: 31660 }
-  full: { width: 3404, height: 2735, bytes: 1353596 }
+  thumb: { width: 372, height: 300, bytes: 30503 }
+  full: { width: 3404, height: 2734, bytes: 1305419 }
   placeholder_color: "#8d9397"
 
 prokofiev-symphony-5:
@@ -3345,9 +3345,9 @@ prokofiev-symphony-5:
   license: Public domain (PD-Art)
   credit_line: Arkady Rylov, In the Blue Expanse (V golubom prostore), 1918. State Tretyakov Gallery, Moscow. Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 1923, height: 1400, bytes: 270229 }
+  hero: { width: 1922, height: 1400, bytes: 275000 }
   thumb: { width: 412, height: 300, bytes: 20219 }
-  full: { width: 1923, height: 1400, bytes: 287199 }
+  full: { width: 1922, height: 1400, bytes: 297612 }
   placeholder_color: "#6d7b87"
 
 sibelius-symphony-7:
@@ -3363,9 +3363,9 @@ sibelius-symphony-7:
   license: Public domain (PD-Art)
   credit_line: Albert Edelfelt, Kaukola Ridge at Sunset, 1889–90. Finnish National Gallery, Ateneum Art Museum, Helsinki. Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 1800, height: 2525, bytes: 694626 }
-  thumb: { width: 300, height: 421, bytes: 22068 }
-  full: { width: 2851, height: 4000, bytes: 1775518 }
+  hero: { width: 1800, height: 2524, bytes: 690274 }
+  thumb: { width: 300, height: 420, bytes: 21735 }
+  full: { width: 2850, height: 4000, bytes: 1766554 }
   placeholder_color: "#948665"
 
 erkin-violin-concerto:
@@ -3380,9 +3380,9 @@ erkin-violin-concerto:
   license: Public domain (PD-Art)
   credit_line: Hoca Ali Rıza, Istanbul (İstanbul), 1922. Sakıp Sabancı Museum, Istanbul (200-0010-HAR). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 2547, height: 1800, bytes: 1123988 }
+  hero: { width: 2546, height: 1800, bytes: 1121085 }
   thumb: { width: 424, height: 300, bytes: 21703 }
-  full: { width: 4000, height: 2827, bytes: 2673073 }
+  full: { width: 4000, height: 2826, bytes: 2668327 }
   placeholder_color: "#909684"
 
 mahler-symphony-6:
@@ -3399,9 +3399,9 @@ mahler-symphony-6:
   license: Public domain (PD-Art)
   credit_line: Ferdinand Hodler, The Woodcutter (Le Bûcheron), 1910. Musée d'Orsay, Paris (RF 2005 5). Image via Wikimedia Commons (Google Art Project), public domain.
   rights_status: public_domain
-  hero: { width: 1800, height: 2347, bytes: 728646 }
-  thumb: { width: 300, height: 391, bytes: 23328 }
-  full: { width: 3067, height: 4000, bytes: 1811107 }
+  hero: { width: 1800, height: 2346, bytes: 726629 }
+  thumb: { width: 300, height: 390, bytes: 22824 }
+  full: { width: 3066, height: 4000, bytes: 1808128 }
   placeholder_color: "#b6b1a5"
 
 mozart-oboe-concerto:
@@ -3418,7 +3418,7 @@ mozart-oboe-concerto:
   rights_status: public_domain
   hero: { width: 2424, height: 1800, bytes: 639543 }
   thumb: { width: 404, height: 300, bytes: 31013 }
-  full: { width: 2853, height: 2119, bytes: 969550 }
+  full: { width: 2852, height: 2118, bytes: 844301 }
   placeholder_color: "#514a44"
 
 rachmaninoff-piano-concerto-4:
@@ -3435,7 +3435,7 @@ rachmaninoff-piano-concerto-4:
   rights_status: public_domain
   hero: { width: 1800, height: 1990, bytes: 733296 }
   thumb: { width: 300, height: 332, bytes: 23690 }
-  full: { width: 2713, height: 3000, bytes: 2103542 }
+  full: { width: 2712, height: 3000, bytes: 1787932 }
   placeholder_color: "#515658"
 
 tchaikovsky-piano-concerto-2:
@@ -3451,7 +3451,7 @@ tchaikovsky-piano-concerto-2:
   credit_line: Gustave Caillebotte, Young Man Playing the Piano, 1876. Artizon Museum, Ishibashi Foundation, Tokyo. Image via Wikimedia Commons, public domain.
   rights_status: public_domain
   hero: { width: 2162, height: 1446, bytes: 508982 }
-  thumb: { width: 449, height: 300, bytes: 27522 }
+  thumb: { width: 448, height: 300, bytes: 26870 }
   full: { width: 2162, height: 1446, bytes: 539175 }
   placeholder_color: "#686765"
 
@@ -3487,7 +3487,7 @@ handel-dixit-dominus:
   rights_status: public_domain
   hero: { width: 3576, height: 1800, bytes: 1809457 }
   thumb: { width: 596, height: 300, bytes: 27844 }
-  full: { width: 4000, height: 2013, bytes: 2378807 }
+  full: { width: 4000, height: 2012, bytes: 2372676 }
   placeholder_color: "#948d82"
 
 bach-keyboard-partita-6:
@@ -3520,9 +3520,9 @@ boccherini-musica-notturna:
   license: Public domain (PD-Art)
   credit_line: Francisco de Goya, The Blind Guitarist (El ciego de la guitarra), 1778. Museo Nacional del Prado, Madrid (P000778). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 2157, height: 1800, bytes: 1370258 }
+  hero: { width: 2156, height: 1800, bytes: 1263739 }
   thumb: { width: 360, height: 300, bytes: 20497 }
-  full: { width: 3051, height: 2546, bytes: 3744271 }
+  full: { width: 3050, height: 2546, bytes: 2908057 }
   placeholder_color: "#716e56"
 
 salieri-requiem:
@@ -3539,9 +3539,9 @@ salieri-requiem:
   license: Public domain (PD-Art; artist d. 1840)
   credit_line: Caspar David Friedrich, The Cemetery Entrance (Der Friedhof), c. 1825. Galerie Neue Meister, Staatliche Kunstsammlungen Dresden (Gal.-Nr. 2197 B). Image via Wikimedia Commons (Google Art Project), public domain.
   rights_status: public_domain
-  hero: { width: 1800, height: 2369, bytes: 474454 }
-  thumb: { width: 300, height: 395, bytes: 17541 }
-  full: { width: 3040, height: 4000, bytes: 1216596 }
+  hero: { width: 1800, height: 2368, bytes: 468998 }
+  thumb: { width: 300, height: 394, bytes: 17184 }
+  full: { width: 3040, height: 4000, bytes: 1215998 }
   placeholder_color: "#4a4447"
 
 tchaikovsky-souvenir-dun-lieu-cher:
@@ -3556,9 +3556,9 @@ tchaikovsky-souvenir-dun-lieu-cher:
   license: Public domain (PD-Art)
   credit_line: Mikhail Vrubel, Lilac, 1900. State Tretyakov Gallery, Moscow. Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 1981, height: 1800, bytes: 619197 }
+  hero: { width: 1980, height: 1800, bytes: 612852 }
   thumb: { width: 330, height: 300, bytes: 36533 }
-  full: { width: 2229, height: 2025, bytes: 803136 }
+  full: { width: 2228, height: 2024, bytes: 732665 }
   placeholder_color: "#665c61"
 
 albinoni-concerto-op-7-3:
@@ -3572,9 +3572,9 @@ albinoni-concerto-op-7-3:
   license: Public domain (PD-Art; YCBA CC0)
   credit_line: Marco Ricci, Rehearsal of an Opera, ca. 1709. Yale Center for British Art, Paul Mellon Collection (B1981.25.523). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 2169, height: 1800, bytes: 450868 }
+  hero: { width: 2168, height: 1800, bytes: 448296 }
   thumb: { width: 362, height: 300, bytes: 13143 }
-  full: { width: 4000, height: 3319, bytes: 2047242 }
+  full: { width: 4000, height: 3318, bytes: 2043094 }
   placeholder_color: "#5a422f"
 
 lalo-symphonie-espagnole:
@@ -3588,9 +3588,9 @@ lalo-symphonie-espagnole:
   license: Public domain (PD-Art)
   credit_line: Marià Fortuny, The Spanish Wedding (La Vicaría), 1870. Museu Nacional d'Art de Catalunya, Barcelona (010698-000). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 2973, height: 1800, bytes: 902427 }
+  hero: { width: 2972, height: 1800, bytes: 900200 }
   thumb: { width: 496, height: 300, bytes: 29794 }
-  full: { width: 4000, height: 2422, bytes: 1553559 }
+  full: { width: 4000, height: 2422, bytes: 1554460 }
   placeholder_color: "#433b33"
 
 schoenberg-verklarte-nacht:
@@ -3605,9 +3605,9 @@ schoenberg-verklarte-nacht:
   license: Public domain (PD-Art, PD-old-auto-1923; artist d. 1944)
   credit_line: Edvard Munch, Summer Night. The Voice (Sommernatt. Stemmen), 1896. Munch Museum (MUNCH), Oslo (MM.M.00044). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 2383, height: 1800, bytes: 1181618 }
-  thumb: { width: 397, height: 300, bytes: 27360 }
-  full: { width: 4000, height: 3022, bytes: 2863140 }
+  hero: { width: 2382, height: 1800, bytes: 1169167 }
+  thumb: { width: 396, height: 300, bytes: 26288 }
+  full: { width: 4000, height: 3022, bytes: 2861946 }
   placeholder_color: "#445f64"
 
 khachaturian-masquerade-suite:
@@ -3623,9 +3623,9 @@ khachaturian-masquerade-suite:
   license: Public domain (PD-Art; artist d. 1904)
   credit_line: Jean-Léon Gérôme, The Duel After the Masquerade, 1857–59. The Walters Art Museum, Baltimore (37.51). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 2625, height: 1800, bytes: 604114 }
+  hero: { width: 2624, height: 1800, bytes: 599331 }
   thumb: { width: 438, height: 300, bytes: 17520 }
-  full: { width: 4000, height: 2743, bytes: 1619804 }
+  full: { width: 4000, height: 2742, bytes: 1604038 }
   placeholder_color: "#967f60"
 
 pergolesi-stabat-mater:
@@ -3640,10 +3640,10 @@ pergolesi-stabat-mater:
   license: Public domain (PD-Art, PD-old-auto-expired; artist d. 1685)
   credit_line: Sassoferrato (Giovanni Battista Salvi), The Virgin in Prayer, 1640–50. The National Gallery, London (NG200). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 1800, height: 2263, bytes: 737411 }
-  thumb: { width: 300, height: 377, bytes: 16906 }
-  full: { width: 3181, height: 4000, bytes: 2506366 }
-  placeholder_color: "#3e3946"
+  hero: { width: 1800, height: 2262, bytes: 704022 }
+  thumb: { width: 300, height: 376, bytes: 16147 }
+  full: { width: 3180, height: 4000, bytes: 2417365 }
+  placeholder_color: "#3e3845"
 
 bach-mass-in-b-minor:
   # Straight-on photo of the central panel only, by Wolfgang Sauber (2016), tagged CC BY-SA 4.0 on Commons;
@@ -3660,10 +3660,10 @@ bach-mass-in-b-minor:
   license: Public domain (painting); photograph by Wolfgang Sauber, CC BY-SA 4.0
   credit_line: Lucas Cranach the Younger, The Weimar Altarpiece (central panel), The Crucifixion, 1555. Stadtkirche St. Peter und Paul (Herderkirche), Weimar. Image via Wikimedia Commons, public domain (photo Wolfgang Sauber, CC BY-SA 4.0).
   rights_status: public_domain
-  hero: { width: 1800, height: 2117, bytes: 562469 }
-  thumb: { width: 300, height: 353, bytes: 28985 }
+  hero: { width: 1800, height: 2116, bytes: 559399 }
+  thumb: { width: 300, height: 352, bytes: 28176 }
   full: { width: 2646, height: 3112, bytes: 1176943 }
-  placeholder_color: "#736b6a"
+  placeholder_color: "#736c6a"
 
 beethoven-missa-solemnis:
   # Commons licence: {{PD-Art|PD-old-100-1923}} (Oehme d. 1855). A Commons user's own photo (Canon PowerShot SX110 IS),
@@ -3679,8 +3679,8 @@ beethoven-missa-solemnis:
   license: Public domain (PD-Art)
   credit_line: Ernst Ferdinand Oehme, Cathedral in Winter (Dom im Winter), 1821. Galerie Neue Meister, Staatliche Kunstsammlungen Dresden (Gal.-Nr. 2219 B). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 1800, height: 2321, bytes: 702048 }
-  thumb: { width: 300, height: 387, bytes: 16618 }
+  hero: { width: 1800, height: 2320, bytes: 694172 }
+  thumb: { width: 300, height: 386, bytes: 16299 }
   full: { width: 2088, height: 2692, bytes: 991772 }
   placeholder_color: "#50453a"
 
@@ -3697,7 +3697,7 @@ richard-strauss-piano-quartet:
   license: Public domain (PD-old-auto-expired)
   credit_line: Carl Spitzweg, Spanish Serenade (Spanisches Ständchen), c. 1856. Bayerische Staatsgemäldesammlungen, Sammlung Schack, Munich (11560). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 1800, height: 2303, bytes: 454105 }
+  hero: { width: 1800, height: 2302, bytes: 450125 }
   thumb: { width: 300, height: 384, bytes: 14214 }
   full: { width: 3126, height: 4000, bytes: 1726422 }
   placeholder_color: "#322f20"
@@ -3716,8 +3716,8 @@ richard-strauss-sinfonia-domestica:
   license: Public domain (PD-Art, PD-Nationalmuseum Stockholm)
   credit_line: Carl Larsson, Breakfast under the Big Birch (Frukost under stora björken), from A Home (Ett hem), 1896. Nationalmuseum, Stockholm (NMB 279). Photo Erik Cornelius / Nationalmuseum, via Wikimedia Commons, public domain.
   rights_status: public_domain
-  hero: { width: 2637, height: 1800, bytes: 1258345 }
-  thumb: { width: 439, height: 300, bytes: 45000 }
+  hero: { width: 2636, height: 1800, bytes: 1238719 }
+  thumb: { width: 438, height: 300, bytes: 43738 }
   full: { width: 3536, height: 2414, bytes: 2351382 }
   placeholder_color: "#a39370"
 
@@ -3734,9 +3734,9 @@ say-istanbul-symphony:
   license: Public domain (PD-Art)
   credit_line: Fausto Zonaro, Amusement on the Caique, c. 1891–1910. Pera Museum, Istanbul (Suna and İnan Kıraç Foundation). Image via Wikimedia Commons (Google Art Project), public domain.
   rights_status: public_domain
-  hero: { width: 2895, height: 1800, bytes: 1111301 }
-  thumb: { width: 483, height: 300, bytes: 30921 }
-  full: { width: 4000, height: 2487, bytes: 2548091 }
+  hero: { width: 2894, height: 1800, bytes: 1102478 }
+  thumb: { width: 482, height: 300, bytes: 30079 }
+  full: { width: 4000, height: 2486, bytes: 2533825 }
   placeholder_color: "#99a19c"
 
 erkin-symphony-2:
@@ -3753,9 +3753,9 @@ erkin-symphony-2:
   credit_line: Osman Hamdi Bey, Two Musician Girls (İki Müzisyen Kız), 1880. Pera Museum, Istanbul (Suna and İnan Kıraç Foundation). Image via Wikimedia Commons (Google Art Project), public domain.
   rights_status: public_domain
   hero: { width: 1800, height: 2624, bytes: 1399762 }
-  thumb: { width: 300, height: 437, bytes: 39552 }
-  full: { width: 2419, height: 3527, bytes: 2517238 }
-  placeholder_color: "#615e4b"
+  thumb: { width: 300, height: 436, bytes: 38222 }
+  full: { width: 2418, height: 3526, bytes: 2268934 }
+  placeholder_color: "#615d4a"
 
 schmidt-symphony-4:
   # SMB photo (Andres Kilger), Public Domain Mark 1.0 at SMB (unlike the CC BY-NC-SA photo of the pendant,
@@ -3771,8 +3771,8 @@ schmidt-symphony-4:
   credit_line: Caspar David Friedrich, The Monk by the Sea (Der Mönch am Meer), 1808–1810. Alte Nationalgalerie, Staatliche Museen zu Berlin (NG 9/85). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
   hero: { width: 2800, height: 1800, bytes: 1873214 }
-  thumb: { width: 467, height: 300, bytes: 14221 }
-  full: { width: 3531, height: 2270, bytes: 3711226 }
+  thumb: { width: 466, height: 300, bytes: 14063 }
+  full: { width: 3530, height: 2270, bytes: 2949943 }
   placeholder_color: "#727d8e"
 
 saint-saens-piano-concerto-2:
@@ -3789,6 +3789,6 @@ saint-saens-piano-concerto-2:
   credit_line: Marie-Denise Villers, Marie Joséphine Charlotte du Val d'Ognes, 1801. The Metropolitan Museum of Art, New York, Bequest of Isaac D. Fletcher, 1917 (17.120.204). Image via Wikimedia Commons, public domain.
   rights_status: public_domain
   hero: { width: 1800, height: 2250, bytes: 447895 }
-  thumb: { width: 300, height: 375, bytes: 13853 }
+  thumb: { width: 300, height: 374, bytes: 13669 }
   full: { width: 3200, height: 4000, bytes: 1751695 }
   placeholder_color: "#433c32"

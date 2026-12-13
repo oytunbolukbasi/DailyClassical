@@ -6,6 +6,7 @@
 // <long> px (0 = no limit on that side; never upscaling), converts to sRGB, and writes a metadata-free
 // HEIC (or JPEG, by the output's extension) at <quality> (0–1). Prints one JSON line: {"width","height","color","outputs":[{"width","height","bytes"}]}
 // where width/height are the original's pixel size and color is the image's average colour (#rrggbb).
+// even dimensions: Android's HEIF decoder rejects odd sizes (each side rounded down to even, min 2; scaled, not cropped).
 import CoreGraphics
 import Foundation
 import ImageIO
@@ -60,7 +61,8 @@ for spec in args.dropFirst() {
     guard parts.count == 4, let short = Double(parts[1]), let long = Double(parts[2]), let quality = Double(parts[3])
     else { fail("bad spec \(spec)") }
     let scale = min(1, short > 0 ? short / min(w, h) : 1, long > 0 ? long / max(w, h) : 1)
-    let tw = max(1, Int((w * scale).rounded())), th = max(1, Int((h * scale).rounded()))
+    // Even dimensions (see header): round each side down to an even number, at least 2.
+    let tw = max(2, Int((w * scale).rounded()) & ~1), th = max(2, Int((h * scale).rounded()) & ~1)
     let scaled = render(upright, width: tw, height: th)
     if tw * th < smallest.width * smallest.height { smallest = scaled }
 
