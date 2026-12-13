@@ -1,0 +1,40 @@
+{
+  "id": "myth-h",
+  "title": "Albinoni’nin Adagio’su",
+  "year": 1950,
+  "hook": null,
+  "free": true,
+  "cardCount": 4,
+  "piece": "albinoni-concerto-op-7-3",
+  "composer": "albinoni",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "Ünlü Sol minör Adagio’yu Albinoni yazdı.",
+      "status": "L"
+    },
+    {
+      "kind": "verdict",
+      "text": "Adagio 1958’de, Albinoni üzerine bir kitap yazmış İtalyan müzikolog Remo Giazotto tarafından yayımlandı. Giazotto onu Dresden devlet kütüphanesinden aldığı bir parçaya, bir bas partisiyle birkaç ölçülük bir ezgiye dayandırdığını söyledi.",
+      "status": "D",
+      "verdict": "myth",
+      "label": "Büyük ölçüde efsane"
+    },
+    {
+      "kind": "listen",
+      "text": "Giazotto parçayı hiç göstermedi ve kütüphanede ondan bir iz bulunamadı. 1958’deki başlığı bile Albinoni’ye yalnızca iki tema ve bir şifreli bas atfediyordu. Gerçek Albinoni için 1715 tarihli bir obua konçertosunu deneyin; burada trompetle çalınıyor.",
+      "status": "D",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "R. Giazotto, *Adagio in sol minore* (Ricordi, 1958)",
+        "W. D. Lugert and V. Schütz, article in *Praxis des Musikunterrichts* (1998), with the library’s letter of 1990"
+      ]
+    }
+  ]
+}

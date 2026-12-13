@@ -1,0 +1,41 @@
+{
+  "id": "myth-k",
+  "title": "Mozart korrigierte nie eine Note",
+  "year": 1780,
+  "hook": null,
+  "free": true,
+  "cardCount": 4,
+  "piece": "mozart-requiem",
+  "composer": "mozart",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "Mozart hörte ganze Werke im Kopf und schrieb sie ohne eine einzige Korrektur nieder.",
+      "status": "L"
+    },
+    {
+      "kind": "verdict",
+      "text": "Die bekannteste Quelle ist ein Brief, den der Herausgeber Friedrich Rochlitz 1815 druckte und der heute als Fälschung gilt. Rund 320 Skizzen und Entwürfe Mozarts sind erhalten, und seine Witwe Constanze vernichtete noch viele weitere.",
+      "status": "D",
+      "verdict": "myth",
+      "label": "Größtenteils ein Mythos"
+    },
+    {
+      "kind": "listen",
+      "text": "Ein Körnchen Wahrheit steckt darin. Vieles arbeitete er tatsächlich im Kopf aus: 1780 schrieb er über eine Oper, komponiert sei schon alles, nur noch nicht geschrieben. Dann folgten Skizzen, eine Entwurfspartitur aus Melodie und Bass und die vollständige Partitur. Sein *Requiem* blieb im Entwurf stehen.",
+      "status": "D",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "Mozart to his father, 30 December 1780",
+        "U. Konrad, studies of the sketches (1992)",
+        "M. Solomon on the Rochlitz anecdotes (1991)"
+      ]
+    }
+  ]
+}

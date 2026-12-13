@@ -1,0 +1,40 @@
+{
+  "id": "myth-j",
+  "title": "Mozart’ın “Twinkle, Twinkle”ı",
+  "year": 1780,
+  "hook": null,
+  "free": true,
+  "cardCount": 4,
+  "piece": "mozart-piano-sonata-11",
+  "composer": "mozart",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "“Twinkle, Twinkle, Little Star” şarkısının ezgisini Mozart yazdı.",
+      "status": "L"
+    },
+    {
+      "kind": "verdict",
+      "text": "Ezgi Fransız; Mozart beş yaşındayken, 1761’de “Ah! vous dirai-je, maman” adıyla basılmıştı. Mozart 1781–82 dolaylarında, Viyana’da, onun üzerine on iki piyano çeşitlemesi yazdı; bunlar 1785’te yayımlandı. Karışıklık oradan geliyor.",
+      "status": "D",
+      "verdict": "myth",
+      "label": "Efsane"
+    },
+    {
+      "kind": "listen",
+      "text": "İngilizce sözler Jane Taylor’ın “The Star” şiirinden; şiir 1806’da basıldı, ezgiyle ilk kez 1838’de, Mozart’ın ölümünden çok sonra buluştu. Almanlar onu “Morgen kommt der Weihnachtsmann” diye söylüyor. Mozart’ın kendi çeşitleme sanatı için altı çeşitlemeyle açılan bir sonat:",
+      "status": "P",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "Mozart, Twelve Variations, K. 265 (Torricella, Vienna, 1785)",
+        "A. and J. Taylor, *Rhymes for the Nursery* (1806)"
+      ]
+    }
+  ]
+}

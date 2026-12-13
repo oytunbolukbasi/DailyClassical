@@ -1,0 +1,41 @@
+{
+  "id": "myth-m",
+  "title": "Mozart etkisi",
+  "year": 1990,
+  "hook": null,
+  "free": true,
+  "cardCount": 4,
+  "piece": "mozart-eine-kleine-nachtmusik",
+  "composer": "mozart",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "Mozart dinlemek bebekleri daha zeki yapar.",
+      "status": "L"
+    },
+    {
+      "kind": "verdict",
+      "text": "Bu inancın dayandığı 1993 araştırması bebeklerle değil, 36 üniversite öğrencisiyle yapıldı. Mozart’ın iki piyano için sonatını yaklaşık on dakika dinledikten sonra öğrenciler, tek bir uzamsal görevde on beş dakika kadar biraz daha başarılı oldu. Genel zekâ hiç ölçülmedi.",
+      "status": "P",
+      "verdict": "myth",
+      "label": "Efsane"
+    },
+    {
+      "kind": "listen",
+      "text": "Basın bunu “Mozart insanı zeki yapar”a çevirdi; 1998’de Georgia valisi her yeni doğana bir klasik müzik CD’si verilmesini önerdi. 39 araştırmayı inceleyen 2010 tarihli bir değerlendirme pek kanıt bulamadı. Başka bir deneyde, Stephen King öyküsünü tercih eden dinleyiciler öyküden sonra daha başarılıydı.",
+      "status": "D",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "F. Rauscher, G. Shaw and K. Ky, *Nature* (1993)",
+        "K. Nantais and E. G. Schellenberg, *Psychological Science* (1999)",
+        "J. Pietschnig, M. Voracek and A. Formann, *Intelligence* (2010)"
+      ]
+    }
+  ]
+}

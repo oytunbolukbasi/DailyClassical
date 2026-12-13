@@ -1,0 +1,40 @@
+{
+  "id": "myth-r",
+  "title": "*1812*’nin topları",
+  "year": 1882,
+  "hook": null,
+  "free": true,
+  "cardCount": 4,
+  "piece": "tchaikovsky-1812-overture",
+  "composer": "tchaikovsky",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "Çaykovski’nin *1812* Uvertürü’nün prömiyerinde gerçek toplar ateşlendi.",
+      "status": "L"
+    },
+    {
+      "kind": "verdict",
+      "text": "Prömiyer 20 Ağustos 1882’de Moskova’da, henüz bitmemiş Kurtarıcı İsa Katedrali’nin yakınındaki bir çadırda yapıldı. Topların elektrikli bir panodan ateşleneceği görkemli bir açık hava gösterisi planlanmıştı, ama hiç gerçekleşmedi.",
+      "status": "D",
+      "verdict": "myth",
+      "label": "Büyük olasılıkla efsane"
+    },
+    {
+      "kind": "listen",
+      "text": "Çaykovski’nin partisyondaki notuna göre “top”, tiyatrolarda top atışını taklit eden çalgı, yani büyük bir davul. Gerçek toplar sonradan gelen bir alışkanlık; uygulamadaki 1979 kaydı da onları kullanıyor. Çaykovski eserin “çok gürültülü ve patırtılı” olacağını, sevgi duymadan yazıldığını söylemişti.",
+      "status": "D",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "Tchaikovsky to Nadezhda von Meck, 1880",
+        "score of *1812* (Jurgenson, 1882)"
+      ]
+    }
+  ]
+}

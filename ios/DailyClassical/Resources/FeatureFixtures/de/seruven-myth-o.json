@@ -1,0 +1,40 @@
+{
+  "id": "myth-o",
+  "title": "Beethovens Hörrohr",
+  "year": 1810,
+  "hook": null,
+  "free": true,
+  "cardCount": 4,
+  "piece": "beethoven-piano-sonata-32",
+  "composer": "beethoven",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "Beethoven komponierte mit einem Hörrohr.",
+      "status": "P"
+    },
+    {
+      "kind": "verdict",
+      "text": "Er besaß tatsächlich Hörrohre, um 1813 angefertigt von Johann Nepomuk Mälzel, dem Mann hinter dem Metronom. Mehrere sind erhalten, die meisten im Beethoven-Haus Bonn. Doch sie dienten dem Gespräch, und sie halfen immer weniger.",
+      "status": "P",
+      "verdict": "half",
+      "label": "Halb wahr"
+    },
+    {
+      "kind": "listen",
+      "text": "Er komponierte am Schreibtisch, in Skizzenbüchern, und hörte die Musik im Kopf. Ab 1818 schrieben Besucherinnen und Besucher ihren Teil des Gesprächs in Hefte. Oft erwähnt wird auch ein Holzstab zwischen den Zähnen, der das Klavier berührte: denkbar, aber schlecht belegt.",
+      "status": "L",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "ear trumpets by J. N. Mälzel (Beethoven-Haus Bonn)",
+        "Beethoven’s sketchbooks and conversation books (Staatsbibliothek zu Berlin)"
+      ]
+    }
+  ]
+}

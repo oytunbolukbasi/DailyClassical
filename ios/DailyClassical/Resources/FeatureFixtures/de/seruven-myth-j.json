@@ -1,0 +1,40 @@
+{
+  "id": "myth-j",
+  "title": "Mozarts „Twinkle, Twinkle“",
+  "year": 1780,
+  "hook": null,
+  "free": true,
+  "cardCount": 4,
+  "piece": "mozart-piano-sonata-11",
+  "composer": "mozart",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "Mozart hat die Melodie von „Morgen kommt der Weihnachtsmann“ komponiert, im Englischen „Twinkle, Twinkle, Little Star“.",
+      "status": "L"
+    },
+    {
+      "kind": "verdict",
+      "text": "Die Melodie ist französisch und erschien 1761 als „Ah! vous dirai-je, maman“ im Druck, als Mozart fünf Jahre alt war. Um 1781–1782 schrieb er in Wien zwölf Klaviervariationen darüber, gedruckt 1785. Daher rührt die Verwechslung.",
+      "status": "D",
+      "verdict": "myth",
+      "label": "Mythos"
+    },
+    {
+      "kind": "listen",
+      "text": "Der englische Text ist Jane Taylors Gedicht „The Star“, gedruckt 1806 und erst 1838, lange nach Mozarts Tod, mit der Melodie veröffentlicht. Im Deutschen singt man auf sie „Morgen kommt der Weihnachtsmann“ (Hoffmann von Fallersleben). Mozarts eigene Kunst der Variation zeigt eine Sonate, die mit sechs Variationen beginnt:",
+      "status": "P",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "Mozart, Twelve Variations, K. 265 (Torricella, Vienna, 1785)",
+        "A. and J. Taylor, *Rhymes for the Nursery* (1806)"
+      ]
+    }
+  ]
+}

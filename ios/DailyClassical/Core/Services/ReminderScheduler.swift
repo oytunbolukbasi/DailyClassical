@@ -38,7 +38,7 @@ enum ReminderScheduler {
     @discardableResult
     static func schedule(at time: DateComponents, language: String) async -> Bool {
         let center = UNUserNotificationCenter.current()
-        guard (try? await center.requestAuthorization(options: [.alert, .sound])) == true else { return false }
+        guard (try? await center.requestAuthorization(options: [.alert, .sound, .providesAppNotificationSettings])) == true else { return false }
         PushNotifications.shared.permissionGranted()
         UserDefaults.standard.set(time.hour, forKey: "reminderHour")
         UserDefaults.standard.set(time.minute, forKey: "reminderMinute")
@@ -217,7 +217,7 @@ enum ReminderScheduler {
     /// The pieces of the next `namedDays` days by "YYYY-MM-DD": from the API (or its offline
     /// cache), or the bundled plan in builds that read fixtures. Empty if neither is available,
     /// so every day gets the generic text rather than a guess.
-    private static func upcoming(from start: Date, language: String) async -> [String: UpcomingDay] {
+    static func upcoming(from start: Date, language: String) async -> [String: UpcomingDay] {
         let first = APIClient.day(start)
         var days: [UpcomingDay] = []
         if ContentSource.isAPI {
@@ -236,7 +236,7 @@ enum ReminderScheduler {
     }
 
     /// All composers (birthdays): the API (or its offline cache), else the bundled list.
-    private static func composerList(language: String) async -> [Composer] {
+    static func composerList(language: String) async -> [Composer] {
         if ContentSource.isAPI, let list = try? await APIClient.shared.composers(language: language) { return list }
         return (try? Fixtures.load([Composer].self, "composers", language)) ?? []
     }

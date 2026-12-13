@@ -1,0 +1,40 @@
+{
+  "id": "myth-p",
+  "title": "Paganini ve şeytan",
+  "year": 1820,
+  "hook": null,
+  "free": true,
+  "cardCount": 4,
+  "piece": "saint-saens-danse-macabre",
+  "composer": "saint",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "Paganini, kemanı böyle çalabilmek için ruhunu şeytana sattı.",
+      "status": "L"
+    },
+    {
+      "kind": "verdict",
+      "text": "Viyana’da bir dinleyici, yayını şeytanın yönettiğini gördüğünü iddia etti. Paganini buna Paris’teki *Revue musicale*’de basılan bir mektupla karşılık verdi; insan bir anne babası olduğunu göstermek için annesinden gelen bir mektubu bile yayımladı.",
+      "status": "P",
+      "verdict": "myth",
+      "label": "Bir efsane, ve Paganini’nin her zaman karşı çıkmadığı bir efsane"
+    },
+    {
+      "kind": "listen",
+      "text": "Efsane ondan uzun yaşadı. 1840’ta Nice’te son ayinler yapılmadan öldü; piskopos kutsanmış toprağa gömülmesine izin vermedi ve cesedi yıllarca bir mezar bekledi. Müzikte şeytanın kemancısı yaşamaya devam ediyor: Saint-Saëns’ın eserinde Ölüm, kemanını “müzikteki şeytan” aralığına akort ediyor.",
+      "status": "D",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "Paganini to F.-J. Fétis, *Revue musicale*",
+        "G. Grove (ed.), *A Dictionary of Music and Musicians* (1900)"
+      ]
+    }
+  ]
+}

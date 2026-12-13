@@ -1,0 +1,41 @@
+{
+  "id": "myth-e",
+  "title": "Allegri’s high C",
+  "year": 1630,
+  "hook": null,
+  "free": true,
+  "cardCount": 4,
+  "piece": "allegri-miserere",
+  "composer": "allegri",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "The famous high C that a solo soprano sings in Allegri’s *Miserere* was written by Allegri.",
+      "status": "L"
+    },
+    {
+      "kind": "verdict",
+      "text": "Allegri wrote the *Miserere* for the Sistine Chapel in the 1630s, and his solo verses never climb that high. The high C comes from a 19th-century copying error that moved part of a verse up a fourth.",
+      "status": "P",
+      "verdict": "myth",
+      "label": "Myth"
+    },
+    {
+      "kind": "listen",
+      "text": "The error was printed in Grove’s *Dictionary of Music and Musicians* in 1880. An English edition of 1951 and a 1963 recording by King’s College, Cambridge, with the treble Roy Goodman, made it famous. The app’s recording keeps it: listen for it five times.",
+      "status": "D",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "W. S. Rockstro, “Miserere”, in G. Grove (ed.), *A Dictionary of Music and Musicians* (1880)",
+        "I. Atkins, English edition (1951)",
+        "King’s College, Cambridge, recording (1963)"
+      ]
+    }
+  ]
+}

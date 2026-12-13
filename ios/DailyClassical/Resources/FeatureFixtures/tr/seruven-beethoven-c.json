@@ -1,0 +1,100 @@
+{
+  "id": "beethoven-c",
+  "title": "9. Senfoni’nin prömiyeri",
+  "place": "Kärntnertor Tiyatrosu, Viyana · 7 Mayıs 1824",
+  "year": 1824,
+  "free": false,
+  "hook": {
+    "url": "fixture:hooks/beethoven-c.jpg",
+    "thumbUrl": "fixture:hooks/beethoven-c.jpg",
+    "width": 720,
+    "height": 1280,
+    "placeholderColor": null
+  },
+  "cardCount": 9,
+  "piece": "beethoven-symphony-9",
+  "letter": "C",
+  "myth": false,
+  "composer": "beethoven",
+  "composerName": "Ludwig van Beethoven",
+  "cards": [
+    {
+      "kind": "hook",
+      "text": "Beethoven yeni senfonisi için sahnede. Ama ondan neredeyse tek bir nota bile duyamıyor.",
+      "status": "D"
+    },
+    {
+      "kind": "text",
+      "text": "On yıldır ilk kez bir konser sahnesine çıkıyordu. Tiyatronun müzik direktörü Michael Umlauf orkestrayı yönetti. Beethoven onun yanında durup her bölümün temposunu verdi, partisyonuna bakarak tempo tuttu.",
+      "status": "D",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph_Karl_Stieler%27s_Beethoven_mit_dem_Manuskript_der_Missa_solemnis.jpg?width=900",
+        "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph_Karl_Stieler%27s_Beethoven_mit_dem_Manuskript_der_Missa_solemnis.jpg?width=900",
+        "width": null,
+        "height": null,
+        "placeholderColor": null,
+        "credit": "Joseph Karl Stieler, Beethoven with the Manuscript of the Missa solemnis, 1820",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    },
+    {
+      "kind": "text",
+      "text": "Orkestra her zamankinin neredeyse iki katıydı ve yalnızca iki tam prova yapılabilmişti. Genç solistleri Beethoven kendisi seçmişti; aralarında 18 yaşındaki soprano Henriette Sontag ve 20 yaşındaki kontralto Caroline Unger vardı.",
+      "status": "D",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Karoline_Unger.-Sabathier_Litho.JPG?width=900",
+        "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Karoline_Unger.-Sabathier_Litho.JPG?width=900",
+        "width": null,
+        "height": null,
+        "placeholderColor": null,
+        "credit": "Josef Kriehuber, lithograph portrait of Caroline Unger, 1839, Albertina, Vienna (Wurzbach No. 2301)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "“Ey dostlar, bu sesler değil!”",
+      "status": "D",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ninth_Symphony_original.png?width=900",
+        "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ninth_Symphony_original.png?width=900",
+        "width": null,
+        "height": null,
+        "placeholderColor": null,
+        "credit": "Page 12 of the autograph score, Staatsbibliothek zu Berlin",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      "original": "„O Freunde, nicht diese Töne!“",
+      "attribution": "Finalde şarkıyı başlatan sözler; Beethoven’ın kendi kaleminden"
+    },
+    {
+      "kind": "text",
+      "text": "Müzik susunca salon alkışlarla inledi. Hâlâ orkestraya dönük duran Beethoven’ın bundan haberi yoktu. Biri onu salona doğru çevirdi; havada sallanan şapkaları ve mendilleri gördü.",
+      "status": "P"
+    },
+    {
+      "kind": "text",
+      "text": "Onu kim, ne zaman çevirdi? Tanıklar farklı anlatıyor. Kimine göre bu an senfoninin ortasında, scherzodan sonraydı; kimine göre en sonda. Caroline Unger, 1869’da yazar George Grove’a bunun finalde olduğunu ve onu kendisinin çevirdiğini anlattı.",
+      "status": "P"
+    },
+    {
+      "kind": "text",
+      "text": "Geri kalanında anlatılar birleşiyor. Dinleyiciler defalarca coşkuyla alkışladı ve alkışı duyamayan adam hiç değilse görebilsin diye ellerini, şapkalarını salladı.",
+      "status": "D"
+    },
+    {
+      "kind": "listen",
+      "text": "O gece dinleyicilerin duyduğunu, Beethoven’ın ise duyamadığını dinleyin.",
+      "piece": "beethoven-symphony-9"
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "report in the Vienna *Theater-Zeitung*, 1824",
+        "George Grove, *Beethoven’s Ninth Symphony* (1882), after Caroline Unger",
+        "A. W. Thayer, *Life of Beethoven*",
+        "Beethoven’s score (Staatsbibliothek zu Berlin)"
+      ]
+    }
+  ]
+}

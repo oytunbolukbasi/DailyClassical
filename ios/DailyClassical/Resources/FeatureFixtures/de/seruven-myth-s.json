@@ -1,0 +1,40 @@
+{
+  "id": "myth-s",
+  "title": "Der Skandal um *Le sacre du printemps*",
+  "year": 1913,
+  "hook": null,
+  "free": true,
+  "cardCount": 4,
+  "piece": "stravinsky-firebird-suite",
+  "composer": "stravinsky",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "Die Uraufführung von Strawinskys *Le Sacre du printemps* endete in einer regelrechten Saalschlacht.",
+      "status": "P"
+    },
+    {
+      "kind": "verdict",
+      "text": "Am 29. Mai 1913 gab es in Paris einen Tumult: Gelächter, Pfiffe, lautstarke Wortgefechte, Lärm, der das Orchester zeitweise übertönte. Doch die Vorstellung lief bis zum Ende weiter, mit mehreren Vorhängen. Das Wort „Krawall“ setzte sich erst rund zehn Jahre später durch.",
+      "status": "D",
+      "verdict": "half",
+      "label": "Halb wahr"
+    },
+    {
+      "kind": "listen",
+      "text": "Manche berühmte Einzelheit ist zweifelhaft: die vierzig Leute, die hinausgeworfen worden sein sollen, die Polizei, Saint-Saëns, der den Saal verlassen habe (laut Strawinsky war er gar nicht da). Viele störten sich mehr am Tanz als an der Musik. Ein Jahr später triumphierte die Musik allein im Konzert.",
+      "status": "P",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "reviews in *Le Figaro* and other Paris papers, May 1913",
+        "R. Taruskin, *Stravinsky and the Russian Traditions* (1996)"
+      ]
+    }
+  ]
+}

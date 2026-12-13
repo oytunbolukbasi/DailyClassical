@@ -1,0 +1,75 @@
+{
+  "id": "beethoven-h",
+  "title": "Die Konversationshefte",
+  "place": "Wien · 1818",
+  "year": 1820,
+  "free": false,
+  "hook": {
+    "url": "fixture:hooks/beethoven-h.jpg",
+    "thumbUrl": "fixture:hooks/beethoven-h.jpg",
+    "width": 720,
+    "height": 1280,
+    "placeholderColor": null
+  },
+  "cardCount": 8,
+  "piece": "beethoven-string-quartet-15",
+  "letter": "H",
+  "myth": false,
+  "composer": "beethoven",
+  "composerName": "Ludwig van Beethoven",
+  "cards": [
+    {
+      "kind": "hook",
+      "text": "Beethoven, 47 Jahre alt, kann einem Gespräch nicht mehr folgen. Von nun an schreiben seine Gesprächspartner.",
+      "status": "D"
+    },
+    {
+      "kind": "text",
+      "text": "Seit zwanzig Jahren ließ sein Gehör nach. Nun schrieben Freunde, Familie und Besucher ihren Teil des Gesprächs in kleine Hefte, die er bei sich trug, und er antwortete meist mündlich. Die meisten Seiten enthalten darum nur ein halbes Gespräch: Fragen ohne Antworten.",
+      "status": "D"
+    },
+    {
+      "kind": "text",
+      "text": "Alles landete darin: Einkaufszettel und Besorgungen, abgeschriebene Zeitungsanzeigen, musikalische Einfälle, der Streit um seinen Neffen Karl. Karl selbst, dreizehn Jahre alt, verkündet in einem Gasthaus, er sei heute sehr hungrig.",
+      "status": "D",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ludwig_van_Beethoven_%C3%BCber_Julie_Guicciardi_sp%C3%A4tere_Gallenberg.jpg?width=900",
+        "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ludwig_van_Beethoven_%C3%BCber_Julie_Guicciardi_sp%C3%A4tere_Gallenberg.jpg?width=900",
+        "width": null,
+        "height": null,
+        "placeholderColor": null,
+        "credit": "Conversation-book entry of February 1823 in Beethoven’s own hand (about Giulietta Guicciardi and her husband), reproduced in R. Bory, Ludwig van Beethoven (1960)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    },
+    {
+      "kind": "text",
+      "text": "Im April 1825 erkrankte er schwer. Sein Arzt Anton Braunhofer schrieb ihm die Anordnungen in ein Heft: kein Wein, kein Kaffee, keinerlei Gewürze. Im Mai fragte Beethoven bei ihm an, ob er nicht Weißwein trinken dürfe, mit Wasser verdünnt.",
+      "status": "D"
+    },
+    {
+      "kind": "text",
+      "text": "Nach seinem Tod gelangten die meisten Hefte an seinen Sekretär Anton Schindler, der 1845 136 davon an die Königliche Bibliothek in Berlin verkaufte. Andere sind verloren, vielleicht von Schindler vernichtet. 1977 kam ans Licht, dass er auch Einträge gefälscht hatte.",
+      "status": "P"
+    },
+    {
+      "kind": "text",
+      "text": "Rund 140 Hefte sind erhalten, die meisten in der Staatsbibliothek zu Berlin. Eine Gesamtausgabe erscheint seit 1968. Durch sie belauschen wir die letzten zehn Jahre seines Lebens, genauer: die Hälfte davon, die Hälfte, die man zu ihm sprach.",
+      "status": "D"
+    },
+    {
+      "kind": "listen",
+      "text": "Aus dieser Krankheit ging der langsame Dankgesang im Zentrum seines Streichquartetts a-Moll hervor.",
+      "status": "D",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "Beethoven’s conversation books (Staatsbibliothek zu Berlin), English edition by T. Albrecht (2018–)",
+        "A. W. Thayer, *Life of Beethoven*, ed. E. Forbes (1964)",
+        "P. Stadlen, “Schindler’s Beethoven Forgeries”, *The Musical Times*, 1977"
+      ]
+    }
+  ]
+}

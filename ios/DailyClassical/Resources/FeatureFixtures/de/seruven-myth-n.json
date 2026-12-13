@@ -1,0 +1,42 @@
+{
+  "id": "myth-n",
+  "title": "„Für Elise“ war für Therese",
+  "year": 1810,
+  "hook": null,
+  "free": true,
+  "cardCount": 4,
+  "piece": "beethoven-egmont-overture",
+  "composer": "beethoven",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "„Für Elise“ wurde eigentlich für Therese Malfatti geschrieben.",
+      "status": "P"
+    },
+    {
+      "kind": "verdict",
+      "text": "Die Handschrift ist verloren. Einzige Quelle ist Ludwig Nohl, der sie 1865 abschrieb und 1867 veröffentlichte, datiert auf den 27. April 1810, „Für Elise“. Der Musikforscher Max Unger vermutete später, Nohl habe „Therese“ falsch gelesen.",
+      "status": "D",
+      "verdict": "unknown",
+      "label": "Das weiß niemand"
+    },
+    {
+      "kind": "listen",
+      "text": "Für Therese spricht: Sie war Beethovens Schülerin, und die verlorene Handschrift ging offenbar durch ihren Nachlass. Dagegen stehen zwei weitere Namen. Klaus Martin Kopitz sprach sich für die Sängerin Elisabeth Röckel aus, die Elise genannt wurde (2010), Rita Steblin vorsichtig für die junge Elise Barensfeld (2014). Aus demselben Jahr 1810:",
+      "status": "D",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "L. Nohl, *Neue Briefe Beethovens* (1867)",
+        "M. Lorenz on Babette Bredl (2011)",
+        "K. M. Kopitz (2010)",
+        "R. Steblin (2014)"
+      ]
+    }
+  ]
+}

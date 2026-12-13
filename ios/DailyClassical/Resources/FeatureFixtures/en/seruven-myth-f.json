@@ -1,0 +1,41 @@
+{
+  "id": "myth-f",
+  "title": "Pachelbel’s Canon, a hit in its day",
+  "year": 1690,
+  "hook": null,
+  "free": true,
+  "cardCount": 4,
+  "piece": "pachelbel-canon",
+  "composer": "pachelbel",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "Pachelbel’s Canon was a hit in his own lifetime.",
+      "status": "L"
+    },
+    {
+      "kind": "verdict",
+      "text": "Pachelbel was famous, but for his organ music. No copy of the Canon from his own time survives: the only source is a copy made around 1840, now in Berlin. Nobody knows when he wrote it.",
+      "status": "D",
+      "verdict": "myth",
+      "label": "Myth, as far as we can tell"
+    },
+    {
+      "kind": "listen",
+      "text": "It was first printed in 1919 and first recorded in 1938. Fame came with a slow, lush recording by Jean-François Paillard’s chamber orchestra in 1968. By the late 1970s it was everywhere, from weddings to advertisements.",
+      "status": "D",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "Berlin State Library, Mus.ms. 16481/8",
+        "G. Beckmann’s edition (1919)",
+        "Jean-François Paillard Chamber Orchestra, recording (Erato, 1968)"
+      ]
+    }
+  ]
+}

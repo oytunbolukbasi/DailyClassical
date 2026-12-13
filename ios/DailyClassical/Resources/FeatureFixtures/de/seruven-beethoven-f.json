@@ -1,0 +1,89 @@
+{
+  "id": "beethoven-f",
+  "title": "Dreimal Fidelio",
+  "place": "Theater an der Wien, Wien · 20. November 1805",
+  "year": 1805,
+  "free": false,
+  "hook": {
+    "url": "fixture:hooks/beethoven-f.jpg",
+    "thumbUrl": "fixture:hooks/beethoven-f.jpg",
+    "width": 720,
+    "height": 1280,
+    "placeholderColor": null
+  },
+  "cardCount": 9,
+  "piece": "beethoven-egmont-overture",
+  "letter": "F",
+  "myth": false,
+  "composer": "beethoven",
+  "composerName": "Ludwig van Beethoven",
+  "cards": [
+    {
+      "kind": "hook",
+      "text": "Eine Woche nach dem Einmarsch der Truppen Napoleons hat Beethovens einzige Oper Premiere. Viele im Saal sind französische Offiziere.",
+      "status": "D"
+    },
+    {
+      "kind": "text",
+      "text": "Die Oper erzählt von Leonore, die sich als junger Mann namens Fidelio verkleidet, um ihren Mann aus einem politischen Gefängnis zu befreien. Beethoven wollte sie *Leonore* nennen; das Theater kündigte sie als *Fidelio* an.",
+      "status": "D",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/M%C3%A4hler_-_Ludwig_van_Beethoven,_um_1804-1805.png?width=900",
+        "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/M%C3%A4hler_-_Ludwig_van_Beethoven,_um_1804-1805.png?width=900",
+        "width": null,
+        "height": null,
+        "placeholderColor": null,
+        "credit": "Joseph Willibrord Mähler, Ludwig van Beethoven, c. 1804–05, Wien Museum",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    },
+    {
+      "kind": "text",
+      "text": "Ungünstiger hätte der Zeitpunkt kaum sein können. Ein großer Teil des Wiener Adels hatte die Stadt verlassen, und die Offiziere interessierten sich wenig für eine deutsche Oper. Nach drei Abenden wurde das Werk abgesetzt.",
+      "status": "P"
+    },
+    {
+      "kind": "text",
+      "text": "Freunde drängten ihn zu kürzen. Sein alter Bonner Freund Stephan von Breuning überarbeitete den Text, und eine kürzere, zweiaktige Fassung lief am 29. März und 10. April 1806 mit mehr Erfolg. Dann überwarf sich Beethoven mit der Theaterleitung, und die Aufführungen endeten.",
+      "status": "D"
+    },
+    {
+      "kind": "text",
+      "text": "Acht Jahre später wollte die Hofoper das Werk wieder spielen. Der Dichter Georg Friedrich Treitschke überarbeitete das Libretto, und Beethoven schrieb einen großen Teil der Musik neu. Die Oper, klagte er Treitschke, werde ihm die Märtyrerkrone einbringen.",
+      "status": "P"
+    },
+    {
+      "kind": "text",
+      "text": "Am 23. Mai 1814 hatte der endgültige *Fidelio* im Kärntnertortheater Erfolg und hat sich seitdem auf der Bühne gehalten. Im Publikum saß, so wird erzählt, der 17-jährige Franz Schubert, der seine Schulbücher verkauft hatte, um eine Karte zu kaufen.",
+      "status": "L",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fidelio18140523.jpg?width=900",
+        "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fidelio18140523.jpg?width=900",
+        "width": null,
+        "height": null,
+        "placeholderColor": null,
+        "credit": "Playbill of the first performance of the final version, 23 May 1814, printed by the Vienna court theatre press",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    },
+    {
+      "kind": "text",
+      "text": "Für diese eine Oper schrieb Beethoven vier Ouvertüren, heute bekannt als *Leonoren-Ouvertüre* Nr. 1, 2 und 3 und als *Fidelio*-Ouvertüre. Kein anderes Werk kostete ihn so viel Mühe, und eine weitere Oper vollendete er nie.",
+      "status": "D"
+    },
+    {
+      "kind": "listen",
+      "text": "Zwischen den Fassungen, 1810, schrieb er Musik zu einem anderen Drama von Freiheit und Tyrannei: Goethes *Egmont*.",
+      "status": "D",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "playbill of the Kärntnertortheater, 23 May 1814",
+        "Beethoven’s letters to G. F. Treitschke, 1814",
+        "A. W. Thayer, *The Life of Ludwig van Beethoven*"
+      ]
+    }
+  ]
+}

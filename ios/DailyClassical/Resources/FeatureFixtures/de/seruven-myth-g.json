@@ -1,0 +1,41 @@
+{
+  "id": "myth-g",
+  "title": "Vivaldis eines Konzert",
+  "year": 1720,
+  "hook": null,
+  "free": true,
+  "cardCount": 4,
+  "piece": "vivaldi-four-seasons-spring",
+  "composer": "vivaldi",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "Vivaldi hat 500-mal dasselbe Konzert geschrieben.",
+      "status": "L"
+    },
+    {
+      "kind": "verdict",
+      "text": "Vivaldi schrieb tatsächlich mehr als 500 Konzerte. Der Spruch wird Strawinsky oder dem italienischen Komponisten Luigi Dallapiccola zugeschrieben, und die Zahl wechselt mit jeder Erzählung. Gedruckt äußerte sich Strawinsky milder: Vivaldi werde überschätzt und wiederhole dieselbe Form zu oft.",
+      "status": "P",
+      "verdict": "myth",
+      "label": "Ein guter Witz, aber keine Tatsache"
+    },
+    {
+      "kind": "listen",
+      "text": "Etwa 230 der Konzerte sind für Violine; andere für Fagott, Violoncello, Oboe, Flöte, Blockflöte, Laute oder Mandoline. In den *Vier Jahreszeiten* folgt jede Szene einer Zeile eines Sonetts. Vieles davon war unbekannt, bis 1926 in einem Kloster im Piemont Bände mit seinen Handschriften auftauchten.",
+      "status": "D",
+      "piece": "vivaldi-four-seasons-spring"
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "M. Talbot, *Vivaldi* (Master Musicians)",
+        "the Turin manuscripts (Biblioteca Nazionale Universitaria, Turin)",
+        "I. Stravinsky and R. Craft, *Conversations with Igor Stravinsky*"
+      ]
+    }
+  ]
+}

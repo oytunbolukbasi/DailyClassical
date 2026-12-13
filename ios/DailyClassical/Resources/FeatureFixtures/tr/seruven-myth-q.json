@@ -1,0 +1,39 @@
+{
+  "id": "myth-q",
+  "title": "Dakika Valsi",
+  "year": 1840,
+  "hook": null,
+  "free": true,
+  "cardCount": 4,
+  "piece": "chopin-piano-sonata-3",
+  "composer": "chopin",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "Chopin’in “Dakika Valsi” bir dakika sürsün diye yazıldı.",
+      "status": "L"
+    },
+    {
+      "kind": "verdict",
+      "text": "Buradaki “minute” sözcüğü İngilizcede “minik” anlamında. Takma ad Chopin’in değil; Chopin valsi 1847’de yazdı, Op. 64 ile yayımlanan üç valsin ilki oldu ve Kontes Delfina Potocka’ya ithaf etti. İyi çalındığında bir buçuk ile iki buçuk dakika arası sürer.",
+      "status": "P",
+      "verdict": "myth",
+      "label": "Efsane"
+    },
+    {
+      "kind": "listen",
+      "text": "Fransızcada adı “küçük köpeğin valsi”: Anlatıya göre Chopin, George Sand’ın köpeğinin kendi kuyruğunu kovalayışını izlemişti. Bu da kanıtlanmış değil. Sand’ın Nohant’taki evinde geçen aynı yıllardan 3. Sonat:",
+      "status": "L",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "F. Chopin, *Trois Valses*, Op. 64 (Breitkopf & Härtel, 1847)"
+      ]
+    }
+  ]
+}

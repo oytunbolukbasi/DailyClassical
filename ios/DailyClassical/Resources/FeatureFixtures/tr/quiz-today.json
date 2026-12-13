@@ -1,0 +1,171 @@
+{
+  "number": 42,
+  "date": "2026-12-16",
+  "questions": [
+    {
+      "id": "bach-brandenburg-concerto-5-q1",
+      "format": "four",
+      "difficulty": "friendly",
+      "prompt": "5. Brandenburg Konçertosu’nda bir çalgı arka planda başlıyor ve sonunda dakikalarca tek başına çalıyor. Hangisi?",
+      "options": [
+        {
+          "text": "Flüt"
+        },
+        {
+          "text": "Keman"
+        },
+        {
+          "text": "Klavsen"
+        },
+        {
+          "text": "Viyolonsel"
+        }
+      ],
+      "answer": 2,
+      "fact": "Daha önce hiçbir konçertoda bir klavyeli çalgıya bu kadar uzun bir solo verilmemişti; araştırmacılar klavye konçertosunun başlangıcını bu eserde görüyor.",
+      "links": [
+        "bach-brandenburg-concerto-5"
+      ],
+      "piece": "bach-brandenburg-concerto-5"
+    },
+    {
+      "id": "portraits-q3",
+      "format": "portrait",
+      "difficulty": "friendly",
+      "prompt": "Besteciyi bul.",
+      "options": [
+        {
+          "text": "Felix Mendelssohn"
+        },
+        {
+          "text": "Robert Schumann"
+        },
+        {
+          "text": "Franz Schubert"
+        },
+        {
+          "text": "Frédéric Chopin"
+        }
+      ],
+      "answer": 2,
+      "fact": "Wilhelm August Rieder’in portresi 1875 tarihli, yani ölümünden neredeyse yarım yüzyıl sonra yapıldı; Viyana’daki Wien Museum’da.",
+      "clue": "Viyanalı bir okul öğretmeninin oğluydu; 600’den fazla şarkı yazdı ve 1828’de, henüz 31 yaşında öldü.",
+      "image": "https://api.dailyclassical.co/images/composers/schubert-hero.heic",
+      "links": [
+        "schubert-symphony-8",
+        "schubert-piano-quintet-trout"
+      ]
+    },
+    {
+      "id": "timelines-q1",
+      "format": "timeline",
+      "difficulty": "friendly",
+      "prompt": "Beethoven’ın bu eserlerini yazılış sırasına koy, en eskisi başta.",
+      "options": [
+        {
+          "text": "8. Piyano Sonatı, “Patetik”",
+          "year": 1798,
+          "piece": "beethoven-piano-sonata-8"
+        },
+        {
+          "text": "3. Senfoni, “Eroica”",
+          "year": 1804,
+          "piece": "beethoven-symphony-3"
+        },
+        {
+          "text": "7. Senfoni",
+          "year": 1812,
+          "piece": "beethoven-symphony-7"
+        },
+        {
+          "text": "9. Senfoni, “Koral”",
+          "year": 1824,
+          "piece": "beethoven-symphony-9"
+        }
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fact": "İlk ikisinin arasında 1802’nin Heiligenstadt Vasiyeti var: Beethoven’ın artan sağırlığıyla yüzleştiği, kardeşlerine yazdığı mektup.",
+      "links": [
+        "beethoven-piano-sonata-8",
+        "beethoven-symphony-3",
+        "beethoven-symphony-7",
+        "beethoven-symphony-9"
+      ]
+    },
+    {
+      "id": "myths-q1",
+      "format": "myth",
+      "difficulty": "medium",
+      "prompt": "Efsane mi, gerçek mi? Beethoven 5. Senfoni’nin girişini göstererek “Kader kapıyı işte böyle çalar!” dedi.",
+      "options": [],
+      "answer": "myth",
+      "verdict": "Efsane. Büyük olasılıkla: Tek kaynak, Beethoven’ı yıllar sonra tanıyan ve konuşma defterlerine sahte notlar eklediği bilinen Anton Schindler.",
+      "fact": "Beethoven’ın öğrencisi Carl Czerny daha sakin bir hikâye anlattı: Ritim bir sarı kiraz kuşunun ötüşünden geliyordu. Bu da kanıtlanmış değil.",
+      "links": [
+        "beethoven-symphony-5"
+      ]
+    },
+    {
+      "id": "paintings-q1",
+      "format": "painting",
+      "difficulty": "friendly",
+      "prompt": "Çıplak dalların altında iki kişi durmuş ayı seyrediyor; tablo Caspar David Friedrich’in. Uygulamada hangi esere eşlik ediyor?",
+      "options": [
+        {
+          "text": "Beethoven: “Ay Işığı” Sonatı",
+          "piece": "beethoven-piano-sonata-14"
+        },
+        {
+          "text": "Beethoven: “Patetik” Sonatı",
+          "piece": "beethoven-piano-sonata-8"
+        },
+        {
+          "text": "Mozart: 40. Senfoni",
+          "piece": "mozart-symphony-40"
+        },
+        {
+          "text": "Schubert: “Bitmemiş” Senfoni",
+          "piece": "schubert-symphony-8"
+        }
+      ],
+      "answer": 0,
+      "fact": "Friedrich’in bu tabloyu yaptığı 1820’lerde bir eleştirmen, sonatın ağır girişinde ilk kez ay ışığını duydu.",
+      "image": "https://api.dailyclassical.co/images/paintings/beethoven-piano-sonata-14-hero.heic",
+      "links": [
+        "beethoven-piano-sonata-14"
+      ]
+    },
+    {
+      "id": "letters-q1",
+      "format": "letter",
+      "difficulty": "friendly",
+      "prompt": "Ekim 1802’de, kardeşlerine yazıp hiç göndermediği bir mektupta bu satırı kim yazdı?",
+      "options": [
+        {
+          "text": "Wolfgang Amadeus Mozart"
+        },
+        {
+          "text": "Ludwig van Beethoven"
+        },
+        {
+          "text": "Franz Schubert"
+        },
+        {
+          "text": "Joseph Haydn"
+        }
+      ],
+      "answer": 1,
+      "fact": "Bugün Heiligenstadt Vasiyeti diye bilinen mektupta, işitmesi zayıflarken canına kıymayı düşündüğünü itiraf etti.",
+      "quote": "“Beni yalnızca o, sanat alıkoydu.”",
+      "links": [
+        "beethoven-piano-concerto-3",
+        "beethoven-symphony-3"
+      ]
+    }
+  ]
+}

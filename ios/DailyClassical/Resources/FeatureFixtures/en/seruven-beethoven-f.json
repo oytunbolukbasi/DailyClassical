@@ -1,0 +1,89 @@
+{
+  "id": "beethoven-f",
+  "title": "Fidelio, three times",
+  "place": "Theater an der Wien, Vienna · 20 November 1805",
+  "year": 1805,
+  "free": false,
+  "hook": {
+    "url": "fixture:hooks/beethoven-f.jpg",
+    "thumbUrl": "fixture:hooks/beethoven-f.jpg",
+    "width": 720,
+    "height": 1280,
+    "placeholderColor": null
+  },
+  "cardCount": 9,
+  "piece": "beethoven-egmont-overture",
+  "letter": "F",
+  "myth": false,
+  "composer": "beethoven",
+  "composerName": "Ludwig van Beethoven",
+  "cards": [
+    {
+      "kind": "hook",
+      "text": "A week after Napoleon’s troops marched into the city, Beethoven’s only opera opens. Many in the hall are French officers.",
+      "status": "D"
+    },
+    {
+      "kind": "text",
+      "text": "The opera tells of Leonore, who disguises herself as a young man called Fidelio to rescue her husband from a political prison. Beethoven wanted it called *Leonore*; the theatre billed it as *Fidelio*.",
+      "status": "D",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/M%C3%A4hler_-_Ludwig_van_Beethoven,_um_1804-1805.png?width=900",
+        "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/M%C3%A4hler_-_Ludwig_van_Beethoven,_um_1804-1805.png?width=900",
+        "width": null,
+        "height": null,
+        "placeholderColor": null,
+        "credit": "Joseph Willibrord Mähler, Ludwig van Beethoven, c. 1804–05, Wien Museum",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    },
+    {
+      "kind": "text",
+      "text": "The timing could hardly have been worse. Much of Vienna’s nobility had left the city, and the officers had little interest in a German opera. After three nights it was taken off.",
+      "status": "P"
+    },
+    {
+      "kind": "text",
+      "text": "Friends urged him to cut it. His old Bonn friend Stephan von Breuning reworked the text, and a shorter, two-act version ran on 29 March and 10 April 1806, with more success. Then Beethoven fell out with the theatre, and the run ended.",
+      "status": "D"
+    },
+    {
+      "kind": "text",
+      "text": "Eight years later the court opera wanted it again. The poet Georg Friedrich Treitschke reworked the libretto, and Beethoven rewrote much of the music. The opera, he grumbled to Treitschke, would earn him a martyr’s crown.",
+      "status": "P"
+    },
+    {
+      "kind": "text",
+      "text": "On 23 May 1814, at the Kärntnertortheater, the final *Fidelio* was a success, and it has held the stage ever since. In the audience, it is said, sat the 17-year-old Franz Schubert, who had sold his schoolbooks to buy a ticket.",
+      "status": "L",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fidelio18140523.jpg?width=900",
+        "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fidelio18140523.jpg?width=900",
+        "width": null,
+        "height": null,
+        "placeholderColor": null,
+        "credit": "Playbill of the first performance of the final version, 23 May 1814, printed by the Vienna court theatre press",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    },
+    {
+      "kind": "text",
+      "text": "For this one opera Beethoven wrote four overtures, known today as *Leonore* Nos. 1, 2 and 3 and the *Fidelio* overture. No other work cost him so much trouble, and he never completed another opera.",
+      "status": "D"
+    },
+    {
+      "kind": "listen",
+      "text": "Between the versions, in 1810, he wrote music for another drama of freedom against tyranny: Goethe’s *Egmont*.",
+      "status": "D",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "playbill of the Kärntnertortheater, 23 May 1814",
+        "Beethoven’s letters to G. F. Treitschke, 1814",
+        "A. W. Thayer, *The Life of Ludwig van Beethoven*"
+      ]
+    }
+  ]
+}

@@ -24,7 +24,19 @@ struct SearchScreen: View {
                     case .era(let era): BrowseEraPage(era: era)
                     case .forms: BrowseFormsPage()
                     case .form(let form): BrowseFormPage(form: form)
+                    case .seruven: SeruvenHomeScreen()
+                    case .seruvenComposer(let id): SeruvenComposerScreen(composerID: id)
+                    case .seruvenMyths: SeruvenMythsScreen()
                     }
+                }
+                .navigationDestination(for: QuizRoute.self) { route in
+                    Group {
+                        switch route {
+                        case .done: QuizDoneScreen()
+                        case .stats: QuizStatsScreen()
+                        }
+                    }
+                    .environment(\.quizSystemBack, true)
                 }
                 .navigationDestination(for: PieceRoute.self) { PieceScreen(id: $0.id) }
         }

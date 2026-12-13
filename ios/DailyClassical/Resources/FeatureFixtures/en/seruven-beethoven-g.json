@@ -1,0 +1,101 @@
+{
+  "id": "beethoven-g",
+  "title": "The letter to the “Immortal Beloved”",
+  "place": "Teplitz, Bohemia · 6 July 1812",
+  "year": 1812,
+  "free": false,
+  "hook": {
+    "url": "fixture:hooks/beethoven-g.jpg",
+    "thumbUrl": "fixture:hooks/beethoven-g.jpg",
+    "width": 720,
+    "height": 1280,
+    "placeholderColor": null
+  },
+  "cardCount": 9,
+  "piece": "beethoven-symphony-7",
+  "letter": "G",
+  "myth": false,
+  "composer": "beethoven",
+  "composerName": "Ludwig van Beethoven",
+  "cards": [
+    {
+      "kind": "hook",
+      "text": "Beethoven, aged 41, writes a love letter in pencil. He never names the woman, and the letter is never sent.",
+      "status": "D"
+    },
+    {
+      "kind": "text",
+      "text": "He had arrived at four in the morning the day before. The journey had been terrible, he wrote: there were not enough horses, and on a bottomless country road the coach broke down. He was writing in pencil, he told her, with hers.",
+      "status": "D"
+    },
+    {
+      "kind": "text",
+      "text": "The letter grew over two days, in three parts: Monday morning, Monday evening, Tuesday morning. He wrote of a love that could last only through sacrifice, and of being apart. Only once, near the end, does he call her his “immortal beloved”.",
+      "status": "D"
+    },
+    {
+      "kind": "text",
+      "text": "There is no envelope and no address. After his death the letter was found among his papers; it is now in the Staatsbibliothek zu Berlin. It has no year either: “Monday, 6 July” fits 1795, 1801, 1807, 1812 and 1818.",
+      "status": "D",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/An_die_Unsterbliche_Geliebte_01.png?width=900",
+        "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/An_die_Unsterbliche_Geliebte_01.png?width=900",
+        "width": null,
+        "height": null,
+        "placeholderColor": null,
+        "credit": "First page of the letter (facsimile reproduced in Harry Goldschmidt, Um die Unsterbliche Geliebte, 1977)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    },
+    {
+      "kind": "text",
+      "text": "In 1840 Beethoven’s secretary, Anton Schindler, named Countess Giulietta Guicciardi, and Lady Wallace’s English edition of 1866 dated the letter 1800. Only in the 1950s did a study of the paper’s watermark settle the year: 1812.",
+      "status": "D"
+    },
+    {
+      "kind": "text",
+      "text": "And the woman? Two names lead. Antonie Brentano, a Frankfurt merchant’s wife and a friend from Vienna, was in Prague on 3 July 1812, as was Beethoven. Others argue for Josephine Brunsvik, whom he had loved years before. Scholars still disagree.",
+      "status": "D",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Antonie_Brentano3.jpg?width=900",
+        "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Antonie_Brentano3.jpg?width=900",
+        "width": null,
+        "height": null,
+        "placeholderColor": null,
+        "credit": "Joseph Karl Stieler, Antonie Brentano, 1808",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "“Ever thine. Ever mine. Ever each other’s.”",
+      "status": "D",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/An_die_Unsterbliche_Geliebte_10.png?width=900",
+        "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/An_die_Unsterbliche_Geliebte_10.png?width=900",
+        "width": null,
+        "height": null,
+        "placeholderColor": null,
+        "credit": "Last page of the letter to the Immortal Beloved, Beethoven’s autograph",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      "original": "„ewig dein / ewig mein / ewig uns“",
+      "attribution": "Beethoven, Teplitz, 7 July 1812 (translated by Lady Wallace, 1866)"
+    },
+    {
+      "kind": "listen",
+      "text": "Part of his Seventh Symphony was written at the same spa, a summer earlier.",
+      "status": "D",
+      "piece": "beethoven-symphony-7"
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "Beethoven’s letter of 6–7 July 1812 (Staatsbibliothek zu Berlin)",
+        "Beethoven, *Briefwechsel*, ed. S. Brandenburg, No. 582",
+        "*Beethoven’s Letters*, trans. Lady Wallace (1866)",
+        "M. Solomon, *Beethoven* (1977)"
+      ]
+    }
+  ]
+}

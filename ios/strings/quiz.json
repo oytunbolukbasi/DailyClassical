@@ -1,0 +1,578 @@
+{
+  "quiz.name": {
+    "en": "Daily Quiz",
+    "tr": "Günün Quiz’i",
+    "de": "Tagesquiz"
+  },
+  "quiz.intro.meta": {
+    "en": "5 questions · about a minute",
+    "tr": "5 soru · yaklaşık 1 dakika",
+    "de": "5 Fragen · etwa eine Minute"
+  },
+  "quiz.intro.questions": {
+    "en": "5 questions",
+    "tr": "5 soru",
+    "de": "5 Fragen"
+  },
+  "quiz.intro.start": {
+    "en": "Start",
+    "tr": "Başla",
+    "de": "Los geht’s"
+  },
+  "quiz.label.numberDate %lld %@": {
+    "en": "Quiz #%1$lld · %2$@",
+    "tr": "Quiz #%1$lld · %2$@",
+    "de": "Quiz Nr. %1$lld · %2$@"
+  },
+  "quiz.label.question %lld %lld": {
+    "en": "Question %1$lld / %2$lld",
+    "tr": "Soru %1$lld / %2$lld",
+    "de": "Frage %1$lld / %2$lld"
+  },
+  "quiz.label.todaysPiece": {
+    "en": "From today’s piece",
+    "tr": "Bugünün eserinden",
+    "de": "Aus dem Werk des Tages"
+  },
+  "quiz.label.portrait": {
+    "en": "Portrait",
+    "tr": "Portre",
+    "de": "Porträt"
+  },
+  "quiz.label.timeline": {
+    "en": "Timeline",
+    "tr": "Zaman çizgisi",
+    "de": "Zeitleiste"
+  },
+  "quiz.label.letter": {
+    "en": "Who wrote these lines?",
+    "tr": "Bu satırları kim yazdı?",
+    "de": "Wer schrieb diese Zeilen?"
+  },
+  "quiz.label.myth": {
+    "en": "Myth or fact?",
+    "tr": "Efsane mi, gerçek mi?",
+    "de": "Mythos oder Wahrheit?"
+  },
+  "quiz.label.painting": {
+    "en": "Painting",
+    "tr": "Tablo",
+    "de": "Gemälde"
+  },
+  "quiz.progress.accessibilityLabel %lld %lld": {
+    "en": "Question %1$lld of %2$lld",
+    "tr": "Soru %1$lld / %2$lld",
+    "de": "Frage %1$lld von %2$lld"
+  },
+  "quiz.score.accessibilityLabel %lld %lld": {
+    "en": "%1$lld of %2$lld right",
+    "tr": "%2$lld sorudan %1$lld doğru",
+    "de": "%1$lld von %2$lld richtig"
+  },
+  "quiz.answer.tag.right": {
+    "en": "Right",
+    "tr": "Doğru",
+    "de": "Richtig"
+  },
+  "quiz.answer.tag.correct": {
+    "en": "Right answer",
+    "tr": "Doğru cevap",
+    "de": "Richtige Antwort"
+  },
+  "quiz.answer.tag.yours": {
+    "en": "Your answer",
+    "tr": "Senin cevabın",
+    "de": "Deine Antwort"
+  },
+  "quiz.answer.tag.answer": {
+    "en": "Answer",
+    "tr": "Cevap",
+    "de": "Antwort"
+  },
+  "quiz.answer.openPiece %@": {
+    "en": "%@ · Open piece ›",
+    "tr": "%@ · Eseri aç ›",
+    "de": "%@ · Werk öffnen ›"
+  },
+  "quiz.answer.story %@": {
+    "en": "The whole story: %@ ›",
+    "tr": "Hikâyenin tamamı: %@ ›",
+    "de": "Die ganze Geschichte: %@ ›"
+  },
+  "quiz.verdict.right": {
+    "en": "You got it.",
+    "tr": "Doğru bildin.",
+    "de": "Richtig."
+  },
+  "quiz.verdict.answer %@": {
+    "en": "Answer: %@",
+    "tr": "Cevap: %@",
+    "de": "Antwort: %@"
+  },
+  "quiz.verdict.myth": {
+    "en": "Most likely a myth.",
+    "tr": "Büyük olasılıkla efsane.",
+    "de": "Wohl ein Mythos."
+  },
+  "quiz.verdict.fact": {
+    "en": "Fact.",
+    "tr": "Gerçek.",
+    "de": "Wahr."
+  },
+  "quiz.verdict.orderRight": {
+    "en": "You got the order right.",
+    "tr": "Sırayı doğru kurdun.",
+    "de": "Die Reihenfolge stimmt."
+  },
+  "quiz.verdict.orderWrong": {
+    "en": "This is the right order.",
+    "tr": "Doğru sıra bu.",
+    "de": "So ist die richtige Reihenfolge."
+  },
+  "quiz.myth.fact": {
+    "en": "Fact",
+    "tr": "Gerçek",
+    "de": "Wahr"
+  },
+  "quiz.myth.myth": {
+    "en": "Most likely a myth",
+    "tr": "Büyük olasılıkla efsane",
+    "de": "Wohl ein Mythos"
+  },
+  "quiz.next.question": {
+    "en": "Next question",
+    "tr": "Sonraki soru",
+    "de": "Nächste Frage"
+  },
+  "quiz.next.result": {
+    "en": "See result",
+    "tr": "Sonucu gör",
+    "de": "Ergebnis ansehen"
+  },
+  "quiz.review.done": {
+    "en": "Done",
+    "tr": "Bitti",
+    "de": "Fertig"
+  },
+  "quiz.portrait.clue %@": {
+    "en": "Clue: %@",
+    "tr": "İpucu: %@",
+    "de": "Hinweis: %@"
+  },
+  "quiz.portrait.guess1": {
+    "en": "First guess · you have 3 tries",
+    "tr": "İlk tahmin · 3 hakkın var",
+    "de": "Erster Tipp · du hast 3 Versuche"
+  },
+  "quiz.portrait.guess2": {
+    "en": "Second guess: the portrait is a little clearer",
+    "tr": "İkinci tahmin: portre biraz daha açıldı",
+    "de": "Zweiter Tipp: Das Porträt ist etwas klarer"
+  },
+  "quiz.portrait.guess3": {
+    "en": "Last guess: almost clear now",
+    "tr": "Son tahmin: portre neredeyse açık",
+    "de": "Letzter Tipp: fast ganz zu sehen"
+  },
+  "quiz.timeline.oldest": {
+    "en": "Earliest",
+    "tr": "En eski",
+    "de": "Am frühesten"
+  },
+  "quiz.timeline.newest": {
+    "en": "Latest",
+    "tr": "En yeni",
+    "de": "Am spätesten"
+  },
+  "quiz.timeline.hint": {
+    "en": "Drag, or use the arrows.",
+    "tr": "Sürükle ya da okları kullan.",
+    "de": "Zieh die Zeilen oder nimm die Pfeile."
+  },
+  "quiz.timeline.confirm": {
+    "en": "Confirm order",
+    "tr": "Sırayı onayla",
+    "de": "Reihenfolge bestätigen"
+  },
+  "quiz.timeline.up": {
+    "en": "Move up",
+    "tr": "Yukarı taşı",
+    "de": "Nach oben"
+  },
+  "quiz.timeline.down": {
+    "en": "Move down",
+    "tr": "Aşağı taşı",
+    "de": "Nach unten"
+  },
+  "quiz.timeline.inPlace": {
+    "en": "You had it here",
+    "tr": "Yerindeydi",
+    "de": "Stand richtig"
+  },
+  "quiz.timeline.notInPlace": {
+    "en": "You had it elsewhere",
+    "tr": "Başka yerdeydi",
+    "de": "Stand woanders"
+  },
+  "quiz.result.halfNote": {
+    "en": "Portrait found on the second or third guess; it still counts.",
+    "tr": "Portreyi ikinci ya da üçüncü tahminde buldun; doğru sayılır.",
+    "de": "Porträt im zweiten oder dritten Versuch erkannt; zählt trotzdem."
+  },
+  "quiz.result.hook": {
+    "en": "Tomorrow: a new piece and five new questions.",
+    "tr": "Yarın yeni bir eser ve beş yeni soru.",
+    "de": "Morgen: ein neues Werk und fünf neue Fragen."
+  },
+  "quiz.result.hookPerfect": {
+    "en": "All right. Tomorrow: a new piece and five new questions.",
+    "tr": "Hepsi doğru. Yarın yeni bir eser ve beş yeni soru.",
+    "de": "Alles richtig. Morgen: ein neues Werk und fünf neue Fragen."
+  },
+  "quiz.share": {
+    "en": "Share",
+    "tr": "Paylaş",
+    "de": "Teilen"
+  },
+  "quiz.share.title": {
+    "en": "Share your score",
+    "tr": "Sonucunu paylaş",
+    "de": "Ergebnis teilen"
+  },
+  "quiz.share.over %lld": {
+    "en": "Daily Quiz #%lld",
+    "tr": "Günün Quiz’i #%lld",
+    "de": "Tagesquiz Nr. %lld"
+  },
+  "quiz.share.text %lld %lld %lld": {
+    "en": "DailyClassical Quiz #%1$lld · %2$lld/%3$lld",
+    "tr": "DailyClassical Quiz #%1$lld · %2$lld/%3$lld",
+    "de": "DailyClassical Quiz Nr. %1$lld · %2$lld/%3$lld"
+  },
+  "quiz.rows.stats": {
+    "en": "Statistics",
+    "tr": "İstatistikler",
+    "de": "Statistik"
+  },
+  "quiz.rows.quick": {
+    "en": "Quick quiz",
+    "tr": "Hızlı quiz",
+    "de": "Schnellquiz"
+  },
+  "quiz.rows.archive": {
+    "en": "Archive",
+    "tr": "Arşiv",
+    "de": "Archiv"
+  },
+  "quiz.rows.answers": {
+    "en": "Review answers",
+    "tr": "Cevaplara bak",
+    "de": "Antworten ansehen"
+  },
+  "quiz.done.title": {
+    "en": "Today’s quiz is done.",
+    "tr": "Bugünkü quiz tamam.",
+    "de": "Das heutige Quiz ist gelöst."
+  },
+  "quiz.done.subtitle": {
+    "en": "Come back tomorrow.",
+    "tr": "Yarın yine gel.",
+    "de": "Komm morgen wieder."
+  },
+  "quiz.done.score %lld %lld": {
+    "en": "%1$lld / %2$lld",
+    "tr": "%1$lld / %2$lld",
+    "de": "%1$lld / %2$lld"
+  },
+  "quiz.tile.tomorrow": {
+    "en": "New quiz tomorrow",
+    "tr": "Yarın yeni quiz",
+    "de": "Morgen ein neues Quiz"
+  },
+  "quiz.tile.meta %lld": {
+    "en": "Quiz #%lld · 5 questions",
+    "tr": "Quiz #%lld · 5 soru",
+    "de": "Quiz Nr. %lld · 5 Fragen"
+  },
+  "quiz.tile.solved %lld %lld": {
+    "en": "%1$lld/%2$lld",
+    "tr": "%1$lld/%2$lld",
+    "de": "%1$lld/%2$lld"
+  },
+  "quiz.tile.done.accessibilityValue": {
+    "en": "Done",
+    "tr": "Tamamlandı",
+    "de": "Erledigt"
+  },
+  "quiz.quick.label": {
+    "en": "Premium · 5 questions",
+    "tr": "Premium · 5 soru",
+    "de": "Premium · 5 Fragen"
+  },
+  "quiz.quick.title": {
+    "en": "Quick quiz",
+    "tr": "Hızlı quiz",
+    "de": "Schnellquiz"
+  },
+  "quiz.archive.title": {
+    "en": "Archive",
+    "tr": "Arşiv",
+    "de": "Archiv"
+  },
+  "quiz.archive.number %lld": {
+    "en": "Quiz #%lld",
+    "tr": "Quiz #%lld",
+    "de": "Quiz Nr. %lld"
+  },
+  "quiz.error.title": {
+    "en": "The quiz didn’t load",
+    "tr": "Quiz yüklenemedi",
+    "de": "Das Quiz wurde nicht geladen"
+  },
+  "quiz.error.message": {
+    "en": "Check your connection and try again.",
+    "tr": "Bağlantını kontrol edip tekrar dene.",
+    "de": "Prüf deine Verbindung und versuch es noch einmal."
+  },
+  "quiz.lock.title": {
+    "en": "Quick quiz is in Premium",
+    "tr": "Hızlı quiz Premium’da",
+    "de": "Das Schnellquiz gehört zu Premium"
+  },
+  "quiz.lock.message": {
+    "en": "The Daily Quiz stays open to everyone. With Premium you can start a new five-question round any time, and solve past days’ quizzes from the archive.",
+    "tr": "Günün quiz’i herkese açık kalır. Premium ile istediğin zaman beş soruluk yeni bir tur açabilir, geçmiş günlerin quiz’lerini arşivden çözebilirsin.",
+    "de": "Das Tagesquiz bleibt für alle offen. Mit Premium startest du jederzeit eine neue Runde mit fünf Fragen und löst die Quizze vergangener Tage im Archiv."
+  },
+  "quiz.lock.seePremium": {
+    "en": "See Premium",
+    "tr": "Premium’u gör",
+    "de": "Premium ansehen"
+  },
+  "quiz.lock.notNow": {
+    "en": "Not now",
+    "tr": "Şimdi değil",
+    "de": "Nicht jetzt"
+  },
+  "quiz.stats.title": {
+    "en": "Statistics",
+    "tr": "İstatistikler",
+    "de": "Statistik"
+  },
+  "quiz.stats.played": {
+    "en": "Quizzes played",
+    "tr": "Oynanan quiz",
+    "de": "Gespielte Quizze"
+  },
+  "quiz.stats.rate": {
+    "en": "Correct",
+    "tr": "Doğru oranı",
+    "de": "Richtig"
+  },
+  "quiz.stats.current": {
+    "en": "Current streak",
+    "tr": "Şimdiki seri",
+    "de": "Aktuelle Serie"
+  },
+  "quiz.stats.longest": {
+    "en": "Longest streak",
+    "tr": "En uzun seri",
+    "de": "Längste Serie"
+  },
+  "quiz.stats.week": {
+    "en": "Last 7 days",
+    "tr": "Son 7 gün",
+    "de": "Letzte 7 Tage"
+  },
+  "quiz.stats.freeze": {
+    "en": "Streak freeze",
+    "tr": "Dondurma hakkı",
+    "de": "Serien-Joker"
+  },
+  "quiz.stats.footer": {
+    "en": "Your streak and statistics are only shown here.",
+    "tr": "Seri ve istatistikler yalnızca burada görünür.",
+    "de": "Serie und Statistik siehst nur du, hier."
+  },
+  "quiz.freeze.ready": {
+    "en": "Ready to use",
+    "tr": "Kullanıma hazır",
+    "de": "Bereit"
+  },
+  "quiz.freeze.notYet": {
+    "en": "Not earned yet",
+    "tr": "Henüz kazanılmadı",
+    "de": "Noch nicht verdient"
+  },
+  "quiz.freeze.used %@": {
+    "en": "Used on %@",
+    "tr": "%@ günü kullanıldı",
+    "de": "Am %@ eingesetzt"
+  },
+  "quiz.freeze.explainReady": {
+    "en": "Miss a day and your streak stays. The freeze comes back after a 7-day streak.",
+    "tr": "Bir günü kaçırırsan serin bozulmaz. Hak, yedi günlük seriden sonra yenilenir.",
+    "de": "Verpasst du einen Tag, bleibt deine Serie. Der Joker kommt nach 7 Tagen in Folge wieder."
+  },
+  "quiz.notification.title": {
+    "en": "Today’s quiz is ready",
+    "tr": "Bugünkü quiz hazır",
+    "de": "Das Tagesquiz ist da"
+  },
+  "quiz.notification.body %@": {
+    "en": "%@ has 5 questions for you. About a minute.",
+    "tr": "%@ 5 soruyla seni bekliyor. Yaklaşık 1 dakika.",
+    "de": "%@ wartet mit 5 Fragen auf dich. Etwa eine Minute."
+  },
+  "quiz.notification.bodyGeneric": {
+    "en": "5 questions are waiting for you. About a minute.",
+    "tr": "5 soru seni bekliyor. Yaklaşık 1 dakika.",
+    "de": "5 Fragen warten auf dich. Etwa eine Minute."
+  },
+  "quiz.notification.birthdayTitle %@": {
+    "en": "It’s %@ day",
+    "tr": "Bugün %@ günü",
+    "de": "Heute ist %@ Tag"
+  },
+  "quiz.notification.birthdayBody": {
+    "en": "Today’s quiz is his too: 5 questions are waiting for you.",
+    "tr": "Günün quiz’i de onun: 5 soru seni bekliyor.",
+    "de": "Auch das Tagesquiz gehört ihm: 5 Fragen warten auf dich."
+  },
+  "quiz.streak.days %lld": {
+    "en": "%#@days@-day streak",
+    "tr": "Seri %lld gün",
+    "de": "Serie: %#@days@",
+    "plurals": {
+      "days": {
+        "arg": 1,
+        "en": {
+          "one": "%arg",
+          "other": "%arg"
+        },
+        "de": {
+          "one": "%arg Tag",
+          "other": "%arg Tage"
+        }
+      }
+    }
+  },
+  "quiz.stats.days %lld": {
+    "en": "%#@days@",
+    "tr": "%lld gün",
+    "de": "%#@days@",
+    "plurals": {
+      "days": {
+        "arg": 1,
+        "en": {
+          "one": "%arg day",
+          "other": "%arg days"
+        },
+        "de": {
+          "one": "%arg Tag",
+          "other": "%arg Tage"
+        }
+      }
+    }
+  },
+  "quiz.done.scoreStreak %lld %lld %lld": {
+    "en": "%1$lld / %2$lld · %3$#@days@-day streak",
+    "tr": "%1$lld / %2$lld · Seri %3$lld gün",
+    "de": "%1$lld / %2$lld · Serie: %3$#@days@",
+    "plurals": {
+      "days": {
+        "arg": 3,
+        "en": {
+          "one": "%arg",
+          "other": "%arg"
+        },
+        "de": {
+          "one": "%arg Tag",
+          "other": "%arg Tage"
+        }
+      }
+    }
+  },
+  "quiz.tile.solvedStreak %lld %lld %lld": {
+    "en": "%1$lld/%2$lld · %3$#@days@-day streak",
+    "tr": "%1$lld/%2$lld · Seri %3$lld gün",
+    "de": "%1$lld/%2$lld · Serie: %3$#@days@",
+    "plurals": {
+      "days": {
+        "arg": 3,
+        "en": {
+          "one": "%arg",
+          "other": "%arg"
+        },
+        "de": {
+          "one": "%arg Tag",
+          "other": "%arg Tage"
+        }
+      }
+    }
+  },
+  "quiz.tile.streakWaits %lld": {
+    "en": "%#@days@-day streak · today’s quiz is ready",
+    "tr": "Seri %lld gün · bugünkü quiz hazır",
+    "de": "Serie: %#@days@ · das heutige Quiz wartet",
+    "plurals": {
+      "days": {
+        "arg": 1,
+        "en": {
+          "one": "%arg",
+          "other": "%arg"
+        },
+        "de": {
+          "one": "%arg Tag",
+          "other": "%arg Tage"
+        }
+      }
+    }
+  },
+  "quiz.freeze.explain %lld": {
+    "en": "Miss a day and your streak stays. The freeze comes back after a 7-day streak; the next one is ready in %#@days@.",
+    "tr": "Bir günü kaçırırsan serin bozulmaz. Hak, yedi günlük seriden sonra yenilenir; yenisi %lld gün sonra hazır.",
+    "de": "Verpasst du einen Tag, bleibt deine Serie. Der Joker kommt nach 7 Tagen in Folge wieder; der nächste ist in %#@days@ bereit.",
+    "plurals": {
+      "days": {
+        "arg": 1,
+        "en": {
+          "one": "%arg day",
+          "other": "%arg days"
+        },
+        "de": {
+          "one": "%arg Tag",
+          "other": "%arg Tagen"
+        }
+      }
+    }
+  },
+  "quiz.notification.bodyStreak %@ %lld": {
+    "en": "%1$@ has 5 new questions for you, and your %2$lld-day streak is still going.",
+    "tr": "%1$@ 5 yeni soruyla seni bekliyor; %2$lld günlük serin de sürüyor.",
+    "de": "%1$@ wartet mit 5 neuen Fragen auf dich, und deine Serie von %2$#@days@ läuft weiter.",
+    "plurals": {
+      "days": {
+        "arg": 2,
+        "de": {
+          "one": "%arg Tag",
+          "other": "%arg Tagen"
+        }
+      }
+    }
+  },
+  "quiz.notification.bodyGenericStreak %lld": {
+    "en": "5 new questions are waiting for you, and your %lld-day streak is still going.",
+    "tr": "5 yeni soru seni bekliyor; %lld günlük serin de sürüyor.",
+    "de": "5 neue Fragen warten auf dich, und deine Serie von %#@days@ läuft weiter.",
+    "plurals": {
+      "days": {
+        "arg": 1,
+        "de": {
+          "one": "%arg Tag",
+          "other": "%arg Tagen"
+        }
+      }
+    }
+  }
+}

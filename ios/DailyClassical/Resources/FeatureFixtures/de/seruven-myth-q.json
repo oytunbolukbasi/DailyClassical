@@ -1,0 +1,39 @@
+{
+  "id": "myth-q",
+  "title": "Der Minutenwalzer",
+  "year": 1840,
+  "hook": null,
+  "free": true,
+  "cardCount": 4,
+  "piece": "chopin-piano-sonata-3",
+  "composer": "chopin",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "Chopins „Minutenwalzer“ soll eine Minute dauern.",
+      "status": "L"
+    },
+    {
+      "kind": "verdict",
+      "text": "„Minute“ bedeutet im englischen Spitznamen „winzig“. Der Name stammt nicht von Chopin; er schrieb den Walzer 1847 als ersten von dreien, die als op. 64 erschienen, und widmete ihn der Gräfin Delfina Potocka. Gut gespielt dauert er anderthalb bis zweieinhalb Minuten.",
+      "status": "P",
+      "verdict": "myth",
+      "label": "Mythos"
+    },
+    {
+      "kind": "listen",
+      "text": "Im Französischen heißt er „Walzer des kleinen Hundes“: Chopin soll George Sands Hund zugesehen haben, wie er seinem Schwanz nachjagte. Auch das ist unbewiesen. Aus denselben Jahren in Sands Haus in Nohant stammt seine 3. Sonate.",
+      "status": "L",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "F. Chopin, *Trois Valses*, Op. 64 (Breitkopf & Härtel, 1847)"
+      ]
+    }
+  ]
+}

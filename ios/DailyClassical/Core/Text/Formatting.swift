@@ -71,3 +71,22 @@ extension String {
         replacingOccurrences(of: #"(?<=\p{L})-(?=\p{L})"#, with: "-\u{2060}", options: .regularExpression)
     }
 }
+
+/// Display caps for overlines. Turkish capitalises `i` as `İ`, which is right for Turkish words
+/// ("BUGÜNÜN ESERİNDEN") but wrong for foreign brand words and names ("PREMİUM", "QUİZ", "GRİEG"):
+/// those keep a plain `I`, while Turkish suffixes after them keep `İ` ("QUIZ’İ").
+/// `.textCase(.uppercase)` can't do this, so labels that may hold such words use this instead.
+enum DisplayCaps {
+    /// Brand and loan words shown in Turkish UI that are not Turkish.
+    nonisolated static let foreignWords = ["Premium", "Quiz", "DailyClassical"]
+
+    nonisolated static func upper(_ s: String, language: String, foreign extra: [String] = []) -> String {
+        let out = s.uppercased(with: Locale(identifier: language))
+        guard language == "tr" else { return out }
+        let tr = Locale(identifier: "tr"), en = Locale(identifier: "en")
+        return (foreignWords + extra).reduce(out) { text, word in
+            guard word.contains("i") else { return text }
+            return text.replacingOccurrences(of: word.uppercased(with: tr), with: word.uppercased(with: en))
+        }
+    }
+}

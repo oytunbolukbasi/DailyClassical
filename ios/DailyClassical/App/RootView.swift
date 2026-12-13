@@ -38,6 +38,18 @@ struct RootView: View {
         .fullScreenCover(isPresented: Binding(get: { router.sheet == .paywall }, set: { if !$0 { router.sheet = nil } })) {
             PaywallScreen()
         }
+        // The quiz and the story viewer cover everything, tab bar included. Attached to a background
+        // view so they never compete with the sheet and paywall presentations above.
+        .background {
+            Color.clear
+                .fullScreenCover(item: $router.quiz) { QuizFlowView(launch: $0) }
+            Color.clear
+                .fullScreenCover(item: Binding(get: { router.story.map(StoryID.init) }, set: { router.story = $0?.id })) {
+                    StoryViewer(id: $0.id)
+                        .presentationBackground(.clear)  // swipe-down shows the app behind the viewer
+                }
+        }
+        .onAppear { QuizNavigation.router = router }
         .toast($router.toast)
         .onGlossaryTap { router.present(.glossaryTerm($0)) }
         // dailyclassical:// links from the widget, pushes, in-app messages and test invites.
@@ -62,7 +74,7 @@ struct RootView: View {
     @Environment(\.openURL) private var openURL
 
     /// dailyclassical://piece/<id> (widget, pushes), ://premium, ://today, ://discover, ://composers,
-    /// ://eras, ://forms (Keşfet), ://test-device/<invite>;
+    /// ://eras, ://forms (Keşfet), ://quiz, ://seruven[/<id>], ://reminders, ://test-device/<invite>;
     /// https links from pushes and in-app messages open in Safari.
     private func open(_ url: URL) {
         if url.scheme == "https" { openURL(url); return }
@@ -89,6 +101,33 @@ struct RootView: View {
             }
             router.searchPath = path
             router.tab = .search
+        // Daily Quiz (1.7): the quiz notification and links open today's quiz, or its "done" page.
+        case "quiz":
+            router.sheet = nil
+            router.story = nil
+            router.searchQuery = ""
+            router.tab = .search
+            router.searchPath = NavigationPath()
+            if QuizStore.isDone(on: APIClient.day()) {
+                router.searchPath.append(QuizRoute.done)
+            } else {
+                router.quiz = .daily
+            }
+        // Bestecinin Serüveni: the home, or one moment (dailyclassical://seruven/<id>).
+        case "seruven":
+            router.sheet = nil
+            router.quiz = nil
+            router.searchQuery = ""
+            router.tab = .search
+            router.searchPath = NavigationPath([BrowseRoute.seruven])
+            if let arg { router.story = arg }
+        // iOS Settings › Notifications › "DailyClassical Notification Settings".
+        case "reminders":
+            router.sheet = nil
+            router.quiz = nil
+            router.story = nil
+            router.tab = .settings
+            router.settingsPath = NavigationPath([SettingsRoute.reminders])
         case "today":
             router.sheet = nil
             router.tab = .today
@@ -104,6 +143,9 @@ struct RootView: View {
         }
     }
 }
+
+/// The story viewer's cover item.
+private struct StoryID: Identifiable { let id: String }
 
 /// Resolves a router sheet into its screen with the right detents.
 private struct AppSheetView: View {

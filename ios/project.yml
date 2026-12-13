@@ -11,8 +11,8 @@ settings:
     SWIFT_STRICT_CONCURRENCY: complete
     SWIFT_DEFAULT_ACTOR_ISOLATION: MainActor
     SWIFT_APPROACHABLE_CONCURRENCY: YES
-    MARKETING_VERSION: "1.6"
-    CURRENT_PROJECT_VERSION: "16"
+    MARKETING_VERSION: "1.7"
+    CURRENT_PROJECT_VERSION: "17"
     DEVELOPMENT_TEAM: 3NX95JSKNY
     CODE_SIGN_STYLE: Automatic
     LOCALIZATION_PREFERS_STRING_CATALOGS: YES
@@ -41,9 +41,15 @@ targets:
       - path: DailyClassical
         excludes:
           - Resources/Fixtures
+          - Resources/FeatureFixtures
           - Resources/Artwork
       # Folder reference keeps Fixtures/<locale>/ subdirectories in the bundle.
       - path: DailyClassical/Resources/Fixtures
+        type: folder
+        buildPhase: resources
+      # Quiz and Serüven fixtures (1.7): the API contract's shape, for previews and builds that read
+      # fixtures. Kept apart from Fixtures/, which `npm run fixtures` rebuilds from scratch.
+      - path: DailyClassical/Resources/FeatureFixtures
         type: folder
         buildPhase: resources
       # Optimized painting/portrait JPEGs + manifest.json (`npm run images` in backend/), read by ImagePipeline.

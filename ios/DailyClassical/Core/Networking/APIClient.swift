@@ -117,7 +117,7 @@ nonisolated struct APIClient: Sendable {
 
     // MARK: Plumbing
 
-    private func get<T: Decodable>(
+    func get<T: Decodable>(
         _ path: String, query: [String: String] = [:], language: String, cacheKey: String, token: String? = nil,
         headers: [String: String] = [:]
     ) async throws -> T {

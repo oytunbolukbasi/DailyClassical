@@ -1,0 +1,40 @@
+{
+  "id": "myth-i",
+  "title": "Bach, vergessen bis Mendelssohn",
+  "year": 1780,
+  "hook": null,
+  "free": true,
+  "cardCount": 4,
+  "piece": "bach-keyboard-partita-6",
+  "composer": "bach",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "Nach seinem Tod 1750 geriet Bach in Vergessenheit, bis Mendelssohn ihn 1829 wiederentdeckte.",
+      "status": "L"
+    },
+    {
+      "kind": "verdict",
+      "text": "Seine großen Chorwerke erklangen jahrzehntelang kaum, und Mendelssohns *Matthäus-Passion* von 1829 löste tatsächlich eine Wiederentdeckung aus. Seine Klaviermusik aber vergaßen Musikerinnen und Musiker nie: Abschriften des *Wohltemperierten Klaviers* gingen von Hand zu Hand.",
+      "status": "D",
+      "verdict": "half",
+      "label": "Halb wahr"
+    },
+    {
+      "kind": "listen",
+      "text": "Baron van Swieten brachte Abschriften nach Wien, und Mozart bearbeitete für ihn Fugen daraus. Beethoven spielte es als Junge in Bonn. 1801 erschien es im Druck, und 1802 folgte Johann Nikolaus Forkels Bach-Biographie, 27 Jahre vor Mendelssohn.",
+      "status": "P",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "J. N. Forkel, *Über Johann Sebastian Bachs Leben, Kunst und Kunstwerke* (1802)",
+        "C. G. Neefe’s report on the young Beethoven, *Magazin der Musik* (1783)"
+      ]
+    }
+  ]
+}

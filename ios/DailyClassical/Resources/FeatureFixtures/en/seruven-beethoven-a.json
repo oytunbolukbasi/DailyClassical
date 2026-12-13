@@ -1,0 +1,91 @@
+{
+  "id": "beethoven-a",
+  "title": "The Heiligenstadt Testament",
+  "place": "Heiligenstadt, near Vienna · 6 October 1802",
+  "year": 1802,
+  "free": false,
+  "hook": {
+    "url": "fixture:hooks/beethoven-a.jpg",
+    "thumbUrl": "fixture:hooks/beethoven-a.jpg",
+    "width": 720,
+    "height": 1280,
+    "placeholderColor": null
+  },
+  "cardCount": 9,
+  "piece": "beethoven-piano-concerto-3",
+  "letter": "A",
+  "myth": false,
+  "composer": "beethoven",
+  "composerName": "Ludwig van Beethoven",
+  "cards": [
+    {
+      "kind": "hook",
+      "text": "Beethoven, aged 31, writes his brothers a letter he will never send.",
+      "status": "D"
+    },
+    {
+      "kind": "text",
+      "text": "For about four years his hearing had been failing, and he had confided it to only a few friends. In spring 1802 his doctor, Johann Adam Schmidt, sent him out of the city to rest, to Heiligenstadt, a village of vineyards.",
+      "status": "P",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beethoven_Hornemann.jpg?width=900",
+        "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Beethoven_Hornemann.jpg?width=900",
+        "width": null,
+        "height": null,
+        "placeholderColor": null,
+        "credit": "Christian Horneman, miniature portrait of Beethoven, 1803 (watercolour on ivory)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    },
+    {
+      "kind": "text",
+      "text": "He addressed the letter to his brothers: Carl by name, and a blank space where Johann’s name belonged. He wanted them to understand why he seemed cold and withdrawn. He could not bring himself to say: “Speak louder; shout! for I am deaf!”",
+      "status": "D",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beethoven_Heiligenstaedter_Testament.jpg?width=900",
+        "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Beethoven_Heiligenstaedter_Testament.jpg?width=900",
+        "width": null,
+        "height": null,
+        "placeholderColor": null,
+        "credit": "First page of the Testament",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    },
+    {
+      "kind": "text",
+      "text": "Worst were the walks in the country. Someone beside him would hear a flute in the distance, or a shepherd singing, and he heard nothing. Such moments, he wrote, brought him close to ending his own life.",
+      "status": "D"
+    },
+    {
+      "kind": "quote",
+      "text": "“Art! art alone, deterred me.”",
+      "status": "D",
+      "original": "„nur sie die Kunst, sie hielt mich zurück“",
+      "attribution": "Beethoven, Heiligenstadt, 6 October 1802 (translated by Lady Wallace, 1866)"
+    },
+    {
+      "kind": "text",
+      "text": "He could not leave the world, he went on, before he had brought out all the music he felt was in him. So he would take patience as his guide. Four days later he added a short farewell.",
+      "status": "D"
+    },
+    {
+      "kind": "text",
+      "text": "Then he put the pages away. No one read them until March 1827, when friends sorting his papers after his death found them. They were printed that October, a quarter of a century after he wrote them.",
+      "status": "D"
+    },
+    {
+      "kind": "listen",
+      "text": "Six months later, on 5 April 1803, he walked on stage in Vienna as the soloist in his Third Piano Concerto.",
+      "status": "D",
+      "piece": "beethoven-piano-concerto-3"
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "Beethoven’s letter to his brothers, 6 and 10 October 1802 (Staats- und Universitätsbibliothek Hamburg)",
+        "Beethoven, *Briefwechsel*, ed. S. Brandenburg (1996), No. 106",
+        "*Beethoven’s Letters*, trans. Lady Wallace (1866)"
+      ]
+    }
+  ]
+}

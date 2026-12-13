@@ -1,0 +1,100 @@
+{
+  "id": "beethoven-b",
+  "title": "The Eroica and Napoleon",
+  "place": "Vienna · May 1804",
+  "year": 1804,
+  "free": false,
+  "hook": {
+    "url": "fixture:hooks/beethoven-b.jpg",
+    "thumbUrl": "fixture:hooks/beethoven-b.jpg",
+    "width": 720,
+    "height": 1280,
+    "placeholderColor": null
+  },
+  "cardCount": 9,
+  "piece": "beethoven-symphony-3",
+  "letter": "B",
+  "myth": false,
+  "composer": "beethoven",
+  "composerName": "Ludwig van Beethoven",
+  "cards": [
+    {
+      "kind": "hook",
+      "text": "A new symphony is finished. On its title page: “Bonaparte”.",
+      "status": "D"
+    },
+    {
+      "kind": "text",
+      "text": "Beethoven had written his Third Symphony with Napoleon Bonaparte in mind: not an emperor, but the young general and First Consul of France, who to many people in Europe stood for the hopes of the Revolution.",
+      "status": "D",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Antoine-Jean_Gros_-_Bonaparte_au_pont_d%27Arcole(1796).jpg?width=900",
+        "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Antoine-Jean_Gros_-_Bonaparte_au_pont_d%27Arcole(1796).jpg?width=900",
+        "width": null,
+        "height": null,
+        "placeholderColor": null,
+        "credit": "Antoine-Jean Gros, Bonaparte at the Pont d’Arcole (study), c. 1796, Louvre",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    },
+    {
+      "kind": "text",
+      "text": "In May 1804 Napoleon had himself proclaimed emperor. Beethoven’s pupil Ferdinand Ries later wrote that he was the first to bring Beethoven the news, and that Beethoven flew into a rage.",
+      "status": "P",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ferdinand_Ries_(1821).jpg?width=900",
+        "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ferdinand_Ries_(1821).jpg?width=900",
+        "width": null,
+        "height": null,
+        "placeholderColor": null,
+        "credit": "Charles Picart, engraved portrait of Ferdinand Ries, 1821, Bibliothèque nationale de France (Gallica btv1b8424153b)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "“So he too is nothing more than an ordinary man!”",
+      "status": "P",
+      "original": "„Ist der auch nichts anders, wie ein gewöhnlicher Mensch!“",
+      "attribution": "Beethoven, as reported by Ferdinand Ries (1838)"
+    },
+    {
+      "kind": "text",
+      "text": "Then, Ries says, Beethoven seized the title page, tore it in two and threw it on the floor. That torn page, if it existed, is lost, and some scholars handle the story with care: Ries wrote it down decades later.",
+      "status": "L"
+    },
+    {
+      "kind": "text",
+      "text": "What does survive is a copyist’s score in the archive of the Gesellschaft der Musikfreunde in Vienna. On its title page the words “intitolata Bonaparte” have been scraped away so hard that the paper has a hole.",
+      "status": "D",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eroica_Beethoven_title.jpg?width=900",
+        "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eroica_Beethoven_title.jpg?width=900",
+        "width": null,
+        "height": null,
+        "placeholderColor": null,
+        "credit": "Title page of the copy",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    },
+    {
+      "kind": "text",
+      "text": "Even so, the break was not clean. In August 1804 Beethoven told his publisher the symphony was “really titled Bonaparte”. It appeared in 1806 as *Sinfonia eroica*, “to celebrate the memory of a great man”, dedicated to Prince Lobkowitz.",
+      "status": "D"
+    },
+    {
+      "kind": "listen",
+      "text": "Hear the symphony that kept its hero and lost his name.",
+      "piece": "beethoven-symphony-3"
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "Wegeler and Ries, *Biographische Notizen über Ludwig van Beethoven* (1838)",
+        "copy of the score, Gesellschaft der Musikfreunde, Vienna",
+        "Beethoven to Breitkopf & Härtel, 26 August 1804 (Beethoven-Haus Bonn)",
+        "first edition, 1806"
+      ]
+    }
+  ]
+}

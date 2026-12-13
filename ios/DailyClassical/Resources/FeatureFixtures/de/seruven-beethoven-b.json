@@ -1,0 +1,100 @@
+{
+  "id": "beethoven-b",
+  "title": "Die Eroica und Napoleon",
+  "place": "Wien · Mai 1804",
+  "year": 1804,
+  "free": false,
+  "hook": {
+    "url": "fixture:hooks/beethoven-b.jpg",
+    "thumbUrl": "fixture:hooks/beethoven-b.jpg",
+    "width": 720,
+    "height": 1280,
+    "placeholderColor": null
+  },
+  "cardCount": 9,
+  "piece": "beethoven-symphony-3",
+  "letter": "B",
+  "myth": false,
+  "composer": "beethoven",
+  "composerName": "Ludwig van Beethoven",
+  "cards": [
+    {
+      "kind": "hook",
+      "text": "Eine neue Sinfonie ist fertig. Auf dem Titelblatt steht: „Bonaparte“.",
+      "status": "D"
+    },
+    {
+      "kind": "text",
+      "text": "Beethoven hatte seine 3. Sinfonie im Gedanken an Napoleon Bonaparte geschrieben: nicht an einen Kaiser, sondern an den jungen General und Ersten Konsul Frankreichs, der für viele in Europa die Hoffnungen der Revolution verkörperte.",
+      "status": "D",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Antoine-Jean_Gros_-_Bonaparte_au_pont_d%27Arcole(1796).jpg?width=900",
+        "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Antoine-Jean_Gros_-_Bonaparte_au_pont_d%27Arcole(1796).jpg?width=900",
+        "width": null,
+        "height": null,
+        "placeholderColor": null,
+        "credit": "Antoine-Jean Gros, Bonaparte at the Pont d’Arcole (study), c. 1796, Louvre",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    },
+    {
+      "kind": "text",
+      "text": "Im Mai 1804 ließ sich Napoleon zum Kaiser ausrufen. Beethovens Schüler Ferdinand Ries schrieb später, er habe Beethoven als Erster die Nachricht überbracht, und Beethoven sei in Wut geraten.",
+      "status": "P",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ferdinand_Ries_(1821).jpg?width=900",
+        "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ferdinand_Ries_(1821).jpg?width=900",
+        "width": null,
+        "height": null,
+        "placeholderColor": null,
+        "credit": "Charles Picart, engraved portrait of Ferdinand Ries, 1821, Bibliothèque nationale de France (Gallica btv1b8424153b)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "„Ist der auch nichts anders, wie ein gewöhnlicher Mensch!“",
+      "status": "P",
+      "original": "„Ist der auch nichts anders, wie ein gewöhnlicher Mensch!“",
+      "attribution": "Beethoven, nach Ferdinand Ries (1838)"
+    },
+    {
+      "kind": "text",
+      "text": "Dann, so Ries, packte Beethoven das Titelblatt, riss es entzwei und warf es auf den Boden. Falls es dieses zerrissene Blatt gab, ist es verloren. Manche Fachleute begegnen der Geschichte mit Vorsicht: Ries schrieb sie Jahrzehnte später auf.",
+      "status": "L"
+    },
+    {
+      "kind": "text",
+      "text": "Erhalten ist dagegen eine Abschrift der Partitur im Archiv der Gesellschaft der Musikfreunde in Wien. Auf ihrem Titelblatt sind die Worte „intitolata Bonaparte“ so heftig ausradiert, dass ein Loch im Papier entstanden ist.",
+      "status": "D",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Eroica_Beethoven_title.jpg?width=900",
+        "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Eroica_Beethoven_title.jpg?width=900",
+        "width": null,
+        "height": null,
+        "placeholderColor": null,
+        "credit": "Title page of the copy",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    },
+    {
+      "kind": "text",
+      "text": "Ganz sauber war der Bruch trotzdem nicht. Im August 1804 schrieb Beethoven seinem Verlag, die Sinfonie sei „eigentlich betitelt Ponaparte“. 1806 erschien sie als *Sinfonia eroica*, komponiert, „um das Andenken eines großen Mannes zu feiern“, gewidmet dem Fürsten Lobkowitz.",
+      "status": "D"
+    },
+    {
+      "kind": "listen",
+      "text": "Hören Sie die Sinfonie, die ihren Helden behielt und seinen Namen verlor.",
+      "piece": "beethoven-symphony-3"
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "Wegeler and Ries, *Biographische Notizen über Ludwig van Beethoven* (1838)",
+        "copy of the score, Gesellschaft der Musikfreunde, Vienna",
+        "Beethoven to Breitkopf & Härtel, 26 August 1804 (Beethoven-Haus Bonn)",
+        "first edition, 1806"
+      ]
+    }
+  ]
+}

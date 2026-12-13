@@ -1,0 +1,40 @@
+{
+  "id": "myth-i",
+  "title": "Mendelssohn’a kadar unutulan Bach",
+  "year": 1780,
+  "hook": null,
+  "free": true,
+  "cardCount": 4,
+  "piece": "bach-keyboard-partita-6",
+  "composer": "bach",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "Bach 1750’deki ölümünden sonra unutuldu; onu 1829’da Mendelssohn yeniden canlandırana kadar.",
+      "status": "L"
+    },
+    {
+      "kind": "verdict",
+      "text": "Büyük koro eserleri on yıllarca neredeyse hiç seslendirilmedi ve Mendelssohn’un 1829’daki *Matta Pasyonu* gerçekten de bir canlanma başlattı. Ama müzisyenler klavye müziğini hiç unutmadı: *Eşit Düzenli Klavye*’nin kopyaları elden ele dolaştı.",
+      "status": "D",
+      "verdict": "half",
+      "label": "Yarı yarıya doğru"
+    },
+    {
+      "kind": "listen",
+      "text": "Baron van Swieten kopyaları Viyana’ya getirdi; Mozart onun için bu eserdeki fügleri düzenledi. Beethoven onu Bonn’da çocukken çalıyordu. Eser 1801’de basıldı; Johann Nikolaus Forkel’in Bach biyografisi 1802’de, Mendelssohn’dan 27 yıl önce geldi.",
+      "status": "P",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "J. N. Forkel, *Über Johann Sebastian Bachs Leben, Kunst und Kunstwerke* (1802)",
+        "C. G. Neefe’s report on the young Beethoven, *Magazin der Musik* (1783)"
+      ]
+    }
+  ]
+}

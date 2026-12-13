@@ -1,0 +1,40 @@
+{
+  "id": "myth-r",
+  "title": "Die Kanonen der *1812*",
+  "year": 1882,
+  "hook": null,
+  "free": true,
+  "cardCount": 4,
+  "piece": "tchaikovsky-1812-overture",
+  "composer": "tchaikovsky",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "Bei der Uraufführung von Tschaikowskys Ouvertüre *1812* wurden echte Kanonen abgefeuert.",
+      "status": "L"
+    },
+    {
+      "kind": "verdict",
+      "text": "Die Uraufführung fand am 20. August 1882 in Moskau in einem Zelt nahe der unvollendeten Christ-Erlöser-Kathedrale statt. Eine große Aufführung unter freiem Himmel, mit Kanonen, die von einer elektrischen Schalttafel aus gezündet werden sollten, war geplant, kam aber nie zustande.",
+      "status": "D",
+      "verdict": "myth",
+      "label": "Wohl ein Mythos"
+    },
+    {
+      "kind": "listen",
+      "text": "Laut Tschaikowskys Anmerkung in der Partitur ist die „Kanone“ das Instrument, mit dem man im Theater einen Kanonenschuss darstellt: eine große Trommel. Echte Geschütze kamen erst später; die Aufnahme von 1979 in der App setzt sie ein. Er selbst rechnete mit einem Stück, das „sehr laut und lärmend“ werde, ohne Liebe geschrieben.",
+      "status": "D",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "Tchaikovsky to Nadezhda von Meck, 1880",
+        "score of *1812* (Jurgenson, 1882)"
+      ]
+    }
+  ]
+}

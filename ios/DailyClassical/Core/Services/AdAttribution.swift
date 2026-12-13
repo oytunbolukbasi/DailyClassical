@@ -155,12 +155,26 @@ final class AppDelegate: NSObject, UIApplicationDelegate, UNUserNotificationCent
         return remote || notification.request.identifier.hasPrefix("test-") ? [.banner, .list, .sound] : []
     }
 
-    /// A tapped push opens its link (PushNotifications); a tapped reminder just opens the app.
+    /// A tapped push opens its link (PushNotifications); the quiz reminder opens today's quiz; the
+    /// daily reminder just opens the app.
     func userNotificationCenter(_ center: UNUserNotificationCenter, didReceive response: UNNotificationResponse) async {
         let content = response.notification.request.content
+        if response.notification.request.identifier.hasPrefix(QuizReminder.prefix),
+           response.actionIdentifier == UNNotificationDefaultActionIdentifier,
+           let url = URL(string: "dailyclassical://quiz") {
+            await MainActor.run { DeepLinks.shared.open(url) }
+            return
+        }
         guard response.notification.request.trigger is UNPushNotificationTrigger,
               response.actionIdentifier == UNNotificationDefaultActionIdentifier else { return }
         PushNotifications.shared.opened(userInfo: content.userInfo)
+    }
+
+    /// "DailyClassical Notification Settings" in iOS Settings › Notifications (the app asks with
+    /// `.providesAppNotificationSettings`): opens Settings › Reminders.
+    func userNotificationCenter(_ center: UNUserNotificationCenter, openSettingsFor notification: UNNotification?) {
+        guard let url = URL(string: "dailyclassical://reminders") else { return }
+        Task { @MainActor in DeepLinks.shared.open(url) }
     }
 
     func application(_ application: UIApplication, didRegisterForRemoteNotificationsWithDeviceToken deviceToken: Data) {

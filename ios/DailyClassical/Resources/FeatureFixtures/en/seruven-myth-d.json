@@ -1,0 +1,46 @@
+{
+  "id": "myth-d",
+  "title": "“Thus Fate knocks at the door”",
+  "year": 1800,
+  "hook": {
+    "url": "fixture:hooks/myth-d.jpg",
+    "thumbUrl": "fixture:hooks/myth-d.jpg",
+    "width": 720,
+    "height": 1280,
+    "placeholderColor": null
+  },
+  "free": true,
+  "cardCount": 4,
+  "piece": "beethoven-symphony-5",
+  "composer": "beethoven",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "Beethoven pointed to the opening of his Fifth Symphony and said: “Thus Fate knocks at the door!”",
+      "status": "L"
+    },
+    {
+      "kind": "verdict",
+      "text": "The only source is Anton Schindler, who knew Beethoven only from 1814, years after the symphony, and printed the line in his biography. In 1977 Peter Stadlen showed that Schindler had forged entries in Beethoven’s conversation books.",
+      "status": "D",
+      "verdict": "myth",
+      "label": "Probably a myth"
+    },
+    {
+      "kind": "listen",
+      "text": "Carl Czerny, Beethoven’s pupil, had a quieter story: the rhythm came from a yellowhammer’s song heard on a walk. That one is unproven too. The four notes do not need either.",
+      "status": "P",
+      "piece": "beethoven-symphony-5"
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "Schindler, *Biographie von Ludwig van Beethoven* (3rd ed., 1860)",
+        "P. Stadlen, “Schindler’s Beethoven Forgeries”, *The Musical Times*, 1977"
+      ]
+    }
+  ]
+}

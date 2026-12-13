@@ -1,0 +1,40 @@
+{
+  "id": "myth-i",
+  "title": "Bach, forgotten until Mendelssohn",
+  "year": 1780,
+  "hook": null,
+  "free": true,
+  "cardCount": 4,
+  "piece": "bach-keyboard-partita-6",
+  "composer": "bach",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "After his death in 1750, Bach was forgotten until Mendelssohn revived him in 1829.",
+      "status": "L"
+    },
+    {
+      "kind": "verdict",
+      "text": "His great choral works were hardly heard for decades, and Mendelssohn’s *St Matthew Passion* in 1829 did set off a revival. But musicians never forgot his keyboard music: copies of *The Well-Tempered Clavier* passed from hand to hand.",
+      "status": "D",
+      "verdict": "half",
+      "label": "Half true"
+    },
+    {
+      "kind": "listen",
+      "text": "Baron van Swieten brought copies to Vienna, and Mozart arranged fugues from it for him. Beethoven played it as a boy in Bonn. It was printed in 1801, and Johann Nikolaus Forkel’s Bach biography followed in 1802, 27 years before Mendelssohn.",
+      "status": "P",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "J. N. Forkel, *Über Johann Sebastian Bachs Leben, Kunst und Kunstwerke* (1802)",
+        "C. G. Neefe’s report on the young Beethoven, *Magazin der Musik* (1783)"
+      ]
+    }
+  ]
+}

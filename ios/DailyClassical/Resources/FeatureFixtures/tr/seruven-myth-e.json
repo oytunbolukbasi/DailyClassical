@@ -1,0 +1,41 @@
+{
+  "id": "myth-e",
+  "title": "Allegri’nin tiz do’su",
+  "year": 1630,
+  "hook": null,
+  "free": true,
+  "cardCount": 4,
+  "piece": "allegri-miserere",
+  "composer": "allegri",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "Allegri’nin *Miserere*’sinde solo sopranonun söylediği o ünlü tiz do’yu Allegri yazdı.",
+      "status": "L"
+    },
+    {
+      "kind": "verdict",
+      "text": "Allegri *Miserere*’yi 1630’larda Sistina Şapeli için yazdı; solo dizeleri hiçbir zaman o kadar yükselmez. Tiz do, 19. yüzyılda bir dizenin bir bölümünü dörtlü yukarı taşıyan bir kopya hatasından geliyor.",
+      "status": "P",
+      "verdict": "myth",
+      "label": "Efsane"
+    },
+    {
+      "kind": "listen",
+      "text": "Hata 1880’de Grove’un *Dictionary of Music and Musicians* sözlüğünde basıldı. 1951 tarihli İngilizce bir edisyon ve King’s College, Cambridge korosunun 1963’te çocuk solist Roy Goodman’la yaptığı kayıt onu ünlü yaptı. Uygulamadaki kayıt da onu koruyor: Beş kez dinleyin.",
+      "status": "D",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "W. S. Rockstro, “Miserere”, in G. Grove (ed.), *A Dictionary of Music and Musicians* (1880)",
+        "I. Atkins, English edition (1951)",
+        "King’s College, Cambridge, recording (1963)"
+      ]
+    }
+  ]
+}

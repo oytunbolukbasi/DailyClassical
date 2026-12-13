@@ -8,6 +8,8 @@ import SwiftUI
 /// on tap). Typing stays Premium.
 enum BrowseRoute: Hashable {
     case composers, eras, era(Era), forms, form(PieceForm)
+    /// Bestecinin Serüveni (1.7): the home (S1), one composer's moments (S2), all myths.
+    case seruven, seruvenComposer(String), seruvenMyths
 }
 
 /// The pictures: each a piece's own painting (bundled with the app, so unpublished pieces work too).
@@ -76,7 +78,10 @@ struct BrowseHome: View {
                 .tracking(-0.34)
                 .foregroundStyle(Palette.ink)
                 .accessibilityAddTraits(.isHeader)
-            VStack(spacing: 22) {
+            // Daily Quiz and Bestecinin Serüveni (1.7, board K1).
+            DiscoverTiles()
+                .padding(.top, 20)
+            VStack(spacing: 34) {
                 plate(BrowseArt.composersPlate.map { composerPortrait($0) },
                       title: "browse.composers", meta: Text("browse.composers.meta"), route: .composers)
                 plate(BrowseArt.erasPlate.map { (BrowseArt.painting($0), UnitPoint.center) },
@@ -84,7 +89,7 @@ struct BrowseHome: View {
                 plate(BrowseArt.formsPlate.map { (BrowseArt.painting($0), UnitPoint.center) },
                       title: "browse.forms", meta: Text("browse.forms.meta"), route: .forms)
             }
-            .padding(.top, 20)
+            .padding(.top, 34)
         }
         .frame(maxWidth: .infinity, alignment: .leading)
     }
@@ -110,7 +115,11 @@ struct BrowsePlate: View {
     let meta: Text
 
     var body: some View {
-        VStack(alignment: .leading, spacing: 10) {
+        // Tur 4 (13 Dec): the label hugs its own plate (6 pt) and plates sit 34 pt apart, so a
+        // title never reads as the caption of the plate below it.
+        // 2 pt in code: Literata's tall line box adds ~10 pt above the cap height, so this reads as
+        // the design's 6 px.
+        VStack(alignment: .leading, spacing: 2) {
             BrowseStrip(images: images, height: height)
             HStack(spacing: 12) {
                 VStack(alignment: .leading, spacing: 1) {
@@ -408,7 +417,7 @@ struct BrowseErasPage: View {
     var body: some View {
         BrowsePage(navTitle: Text("browse.eras")) {
             PageTitle(text: Text("browse.eras"))
-            VStack(spacing: 22) {
+            VStack(spacing: 34) {
                 ForEach(BrowseArt.eras, id: \.self) { era in
                     Button { router.searchPath.append(BrowseRoute.era(era)) } label: {
                         BrowsePlate(images: (BrowseArt.eraCollage[era] ?? []).map { (BrowseArt.painting($0), .center) },

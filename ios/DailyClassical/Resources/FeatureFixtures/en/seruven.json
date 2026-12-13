@@ -1,0 +1,298 @@
+{
+  "composers": [
+    {
+      "id": "beethoven",
+      "name": "Ludwig van Beethoven",
+      "shortName": "Beethoven",
+      "birthYear": 1770,
+      "deathYear": 1827,
+      "portrait": {
+        "url": "https://api.dailyclassical.co/images/composers/beethoven-hero.heic",
+        "thumbUrl": "https://api.dailyclassical.co/images/composers/beethoven-thumb.heic"
+      },
+      "moments": [
+        {
+          "id": "beethoven-e",
+          "title": "From Bonn to Haydn",
+          "place": "Bonn · 29 October 1792",
+          "year": 1792,
+          "free": true,
+          "hook": {
+            "url": "fixture:hooks/beethoven-e.jpg",
+            "thumbUrl": "fixture:hooks/beethoven-e.jpg",
+            "width": 720,
+            "height": 1280,
+            "placeholderColor": null
+          },
+          "cardCount": 9,
+          "piece": "beethoven-piano-sonata-8"
+        },
+        {
+          "id": "beethoven-a",
+          "title": "The Heiligenstadt Testament",
+          "place": "Heiligenstadt, near Vienna · 6 October 1802",
+          "year": 1802,
+          "free": false,
+          "hook": {
+            "url": "fixture:hooks/beethoven-a.jpg",
+            "thumbUrl": "fixture:hooks/beethoven-a.jpg",
+            "width": 720,
+            "height": 1280,
+            "placeholderColor": null
+          },
+          "cardCount": 9,
+          "piece": "beethoven-piano-concerto-3"
+        },
+        {
+          "id": "beethoven-b",
+          "title": "The Eroica and Napoleon",
+          "place": "Vienna · May 1804",
+          "year": 1804,
+          "free": false,
+          "hook": {
+            "url": "fixture:hooks/beethoven-b.jpg",
+            "thumbUrl": "fixture:hooks/beethoven-b.jpg",
+            "width": 720,
+            "height": 1280,
+            "placeholderColor": null
+          },
+          "cardCount": 9,
+          "piece": "beethoven-symphony-3"
+        },
+        {
+          "id": "beethoven-f",
+          "title": "Fidelio, three times",
+          "place": "Theater an der Wien, Vienna · 20 November 1805",
+          "year": 1805,
+          "free": false,
+          "hook": {
+            "url": "fixture:hooks/beethoven-f.jpg",
+            "thumbUrl": "fixture:hooks/beethoven-f.jpg",
+            "width": 720,
+            "height": 1280,
+            "placeholderColor": null
+          },
+          "cardCount": 9,
+          "piece": "beethoven-egmont-overture"
+        },
+        {
+          "id": "beethoven-g",
+          "title": "The letter to the “Immortal Beloved”",
+          "place": "Teplitz, Bohemia · 6 July 1812",
+          "year": 1812,
+          "free": false,
+          "hook": {
+            "url": "fixture:hooks/beethoven-g.jpg",
+            "thumbUrl": "fixture:hooks/beethoven-g.jpg",
+            "width": 720,
+            "height": 1280,
+            "placeholderColor": null
+          },
+          "cardCount": 9,
+          "piece": "beethoven-symphony-7"
+        },
+        {
+          "id": "beethoven-h",
+          "title": "The conversation books",
+          "place": "Vienna · 1818",
+          "year": 1820,
+          "free": false,
+          "hook": {
+            "url": "fixture:hooks/beethoven-h.jpg",
+            "thumbUrl": "fixture:hooks/beethoven-h.jpg",
+            "width": 720,
+            "height": 1280,
+            "placeholderColor": null
+          },
+          "cardCount": 8,
+          "piece": "beethoven-string-quartet-15"
+        },
+        {
+          "id": "beethoven-c",
+          "title": "The Ninth Symphony premiere",
+          "place": "Kärntnertortheater, Vienna · 7 May 1824",
+          "year": 1824,
+          "free": false,
+          "hook": {
+            "url": "fixture:hooks/beethoven-c.jpg",
+            "thumbUrl": "fixture:hooks/beethoven-c.jpg",
+            "width": 720,
+            "height": 1280,
+            "placeholderColor": null
+          },
+          "cardCount": 9,
+          "piece": "beethoven-symphony-9"
+        }
+      ]
+    }
+  ],
+  "myths": [
+    {
+      "id": "myth-d",
+      "title": "“Thus Fate knocks at the door”",
+      "year": 1800,
+      "hook": {
+        "url": "fixture:hooks/myth-d.jpg",
+        "thumbUrl": "fixture:hooks/myth-d.jpg",
+        "width": 720,
+        "height": 1280,
+        "placeholderColor": null
+      },
+      "free": true,
+      "cardCount": 4,
+      "piece": "beethoven-symphony-5",
+      "composer": "beethoven"
+    },
+    {
+      "id": "myth-e",
+      "title": "Allegri’s high C",
+      "year": 1630,
+      "hook": null,
+      "free": true,
+      "cardCount": 4,
+      "piece": "allegri-miserere",
+      "composer": "allegri"
+    },
+    {
+      "id": "myth-f",
+      "title": "Pachelbel’s Canon, a hit in its day",
+      "year": 1690,
+      "hook": null,
+      "free": true,
+      "cardCount": 4,
+      "piece": "pachelbel-canon",
+      "composer": "pachelbel"
+    },
+    {
+      "id": "myth-g",
+      "title": "Vivaldi’s one concerto",
+      "year": 1720,
+      "hook": null,
+      "free": true,
+      "cardCount": 4,
+      "piece": "vivaldi-four-seasons-spring",
+      "composer": "vivaldi"
+    },
+    {
+      "id": "myth-i",
+      "title": "Bach, forgotten until Mendelssohn",
+      "year": 1780,
+      "hook": null,
+      "free": true,
+      "cardCount": 4,
+      "piece": "bach-keyboard-partita-6",
+      "composer": "bach"
+    },
+    {
+      "id": "myth-j",
+      "title": "Mozart’s “Twinkle, Twinkle”",
+      "year": 1780,
+      "hook": null,
+      "free": true,
+      "cardCount": 4,
+      "piece": "mozart-piano-sonata-11",
+      "composer": "mozart"
+    },
+    {
+      "id": "myth-k",
+      "title": "Mozart never corrected a note",
+      "year": 1780,
+      "hook": null,
+      "free": true,
+      "cardCount": 4,
+      "piece": "mozart-requiem",
+      "composer": "mozart"
+    },
+    {
+      "id": "myth-l",
+      "title": "Salieri poisoned Mozart",
+      "year": 1790,
+      "hook": null,
+      "free": true,
+      "cardCount": 4,
+      "piece": "salieri-requiem",
+      "composer": "salieri"
+    },
+    {
+      "id": "myth-n",
+      "title": "“Für Elise” was for Therese",
+      "year": 1810,
+      "hook": null,
+      "free": true,
+      "cardCount": 4,
+      "piece": "beethoven-egmont-overture",
+      "composer": "beethoven"
+    },
+    {
+      "id": "myth-o",
+      "title": "Beethoven’s ear trumpet",
+      "year": 1810,
+      "hook": null,
+      "free": true,
+      "cardCount": 4,
+      "piece": "beethoven-piano-sonata-32",
+      "composer": "beethoven"
+    },
+    {
+      "id": "myth-p",
+      "title": "Paganini and the devil",
+      "year": 1820,
+      "hook": null,
+      "free": true,
+      "cardCount": 4,
+      "piece": "saint-saens-danse-macabre",
+      "composer": "saint"
+    },
+    {
+      "id": "myth-q",
+      "title": "The Minute Waltz",
+      "year": 1840,
+      "hook": null,
+      "free": true,
+      "cardCount": 4,
+      "piece": "chopin-piano-sonata-3",
+      "composer": "chopin"
+    },
+    {
+      "id": "myth-r",
+      "title": "The *1812* cannons",
+      "year": 1882,
+      "hook": null,
+      "free": true,
+      "cardCount": 4,
+      "piece": "tchaikovsky-1812-overture",
+      "composer": "tchaikovsky"
+    },
+    {
+      "id": "myth-s",
+      "title": "The *Rite of Spring* riot",
+      "year": 1913,
+      "hook": null,
+      "free": true,
+      "cardCount": 4,
+      "piece": "stravinsky-firebird-suite",
+      "composer": "stravinsky"
+    },
+    {
+      "id": "myth-h",
+      "title": "Albinoni’s Adagio",
+      "year": 1950,
+      "hook": null,
+      "free": true,
+      "cardCount": 4,
+      "piece": "albinoni-concerto-op-7-3",
+      "composer": "albinoni"
+    },
+    {
+      "id": "myth-m",
+      "title": "The Mozart effect",
+      "year": 1990,
+      "hook": null,
+      "free": true,
+      "cardCount": 4,
+      "piece": "mozart-eine-kleine-nachtmusik",
+      "composer": "mozart"
+    }
+  ],
+  "featured": "beethoven-a"
+}

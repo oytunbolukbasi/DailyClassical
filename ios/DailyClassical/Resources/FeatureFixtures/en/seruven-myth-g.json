@@ -1,0 +1,41 @@
+{
+  "id": "myth-g",
+  "title": "Vivaldi’s one concerto",
+  "year": 1720,
+  "hook": null,
+  "free": true,
+  "cardCount": 4,
+  "piece": "vivaldi-four-seasons-spring",
+  "composer": "vivaldi",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "Vivaldi wrote the same concerto 500 times.",
+      "status": "L"
+    },
+    {
+      "kind": "verdict",
+      "text": "Vivaldi did write more than 500 concertos. The line is pinned on Stravinsky or on the Italian composer Luigi Dallapiccola, and the number changes with each telling. What Stravinsky said in print was milder: overrated, and too fond of one form.",
+      "status": "P",
+      "verdict": "myth",
+      "label": "A good joke, not a fact"
+    },
+    {
+      "kind": "listen",
+      "text": "About 230 of the concertos are for violin; others are for bassoon, cello, oboe, flute, recorder, lute or mandolin. In *The Four Seasons* every scene follows a line of a sonnet. Much of this music lay unknown until 1926, when volumes of his manuscripts turned up in a Piedmont monastery.",
+      "status": "D",
+      "piece": "vivaldi-four-seasons-spring"
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "M. Talbot, *Vivaldi* (Master Musicians)",
+        "the Turin manuscripts (Biblioteca Nazionale Universitaria, Turin)",
+        "I. Stravinsky and R. Craft, *Conversations with Igor Stravinsky*"
+      ]
+    }
+  ]
+}

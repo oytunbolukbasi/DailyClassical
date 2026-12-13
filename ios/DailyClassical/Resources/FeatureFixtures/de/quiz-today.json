@@ -1,0 +1,171 @@
+{
+  "number": 42,
+  "date": "2026-12-16",
+  "questions": [
+    {
+      "id": "bach-brandenburg-concerto-5-q1",
+      "format": "four",
+      "difficulty": "friendly",
+      "prompt": "Im Brandenburgischen Konzert Nr. 5 beginnt ein Instrument im Hintergrund und spielt am Ende minutenlang allein. Welches?",
+      "options": [
+        {
+          "text": "Flöte"
+        },
+        {
+          "text": "Violine"
+        },
+        {
+          "text": "Cembalo"
+        },
+        {
+          "text": "Violoncello"
+        }
+      ],
+      "answer": 2,
+      "fact": "Nie zuvor hatte ein Tasteninstrument in einem Konzert ein so langes Solo bekommen; die Forschung sieht hier den Beginn des Cembalokonzerts.",
+      "links": [
+        "bach-brandenburg-concerto-5"
+      ],
+      "piece": "bach-brandenburg-concerto-5"
+    },
+    {
+      "id": "portraits-q3",
+      "format": "portrait",
+      "difficulty": "friendly",
+      "prompt": "Wer ist es?",
+      "options": [
+        {
+          "text": "Felix Mendelssohn Bartholdy"
+        },
+        {
+          "text": "Robert Schumann"
+        },
+        {
+          "text": "Franz Schubert"
+        },
+        {
+          "text": "Frédéric Chopin"
+        }
+      ],
+      "answer": 2,
+      "fact": "Wilhelm August Rieders Bildnis stammt von 1875, fast ein halbes Jahrhundert nach seinem Tod; es befindet sich im Wien Museum.",
+      "clue": "Der Sohn eines Wiener Schullehrers schrieb mehr als 600 Lieder und starb 1828 mit nur 31 Jahren.",
+      "image": "https://api.dailyclassical.co/images/composers/schubert-hero.heic",
+      "links": [
+        "schubert-symphony-8",
+        "schubert-piano-quintet-trout"
+      ]
+    },
+    {
+      "id": "timelines-q1",
+      "format": "timeline",
+      "difficulty": "friendly",
+      "prompt": "Bring diese Werke Beethovens in die Reihenfolge ihrer Entstehung, das früheste zuerst.",
+      "options": [
+        {
+          "text": "Klaviersonate Nr. 8 „Pathétique“",
+          "year": 1798,
+          "piece": "beethoven-piano-sonata-8"
+        },
+        {
+          "text": "Sinfonie Nr. 3 „Eroica“",
+          "year": 1804,
+          "piece": "beethoven-symphony-3"
+        },
+        {
+          "text": "Sinfonie Nr. 7",
+          "year": 1812,
+          "piece": "beethoven-symphony-7"
+        },
+        {
+          "text": "Sinfonie Nr. 9",
+          "year": 1824,
+          "piece": "beethoven-symphony-9"
+        }
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fact": "Zwischen den ersten beiden liegt das Heiligenstädter Testament von 1802, der Brief an seine Brüder, in dem sich Beethoven seiner zunehmenden Taubheit stellte.",
+      "links": [
+        "beethoven-piano-sonata-8",
+        "beethoven-symphony-3",
+        "beethoven-symphony-7",
+        "beethoven-symphony-9"
+      ]
+    },
+    {
+      "id": "myths-q1",
+      "format": "myth",
+      "difficulty": "medium",
+      "prompt": "Mythos oder Wahrheit? Beethoven zeigte auf den Beginn seiner 5. Sinfonie und sagte: „So pocht das Schicksal an die Pforte!“",
+      "options": [],
+      "answer": "myth",
+      "verdict": "Mythos. Wahrscheinlich: Einzige Quelle ist Anton Schindler, der Beethoven erst Jahre später kennenlernte und Konversationshefte nachweislich fälschte.",
+      "fact": "Beethovens Schüler Carl Czerny erzählte es leiser: Der Rhythmus stamme vom Ruf einer Goldammer. Auch das ist unbewiesen.",
+      "links": [
+        "beethoven-symphony-5"
+      ]
+    },
+    {
+      "id": "paintings-q1",
+      "format": "painting",
+      "difficulty": "friendly",
+      "prompt": "Zwei Gestalten stehen unter kahlen Ästen und betrachten den Mond, gemalt von Caspar David Friedrich. Zu welchem Werk gehört das Bild in der App?",
+      "options": [
+        {
+          "text": "Beethoven: „Mondscheinsonate“",
+          "piece": "beethoven-piano-sonata-14"
+        },
+        {
+          "text": "Beethoven: „Pathétique“",
+          "piece": "beethoven-piano-sonata-8"
+        },
+        {
+          "text": "Mozart: Sinfonie Nr. 40",
+          "piece": "mozart-symphony-40"
+        },
+        {
+          "text": "Schubert: „Unvollendete“",
+          "piece": "schubert-symphony-8"
+        }
+      ],
+      "answer": 0,
+      "fact": "In den 1820er-Jahren, als Friedrich dieses Bild malte, hörte ein Kritiker erstmals Mondschein im langsamen Beginn der Sonate.",
+      "image": "https://api.dailyclassical.co/images/paintings/beethoven-piano-sonata-14-hero.heic",
+      "links": [
+        "beethoven-piano-sonata-14"
+      ]
+    },
+    {
+      "id": "letters-q1",
+      "format": "letter",
+      "difficulty": "friendly",
+      "prompt": "Wer schrieb diese Zeile im Oktober 1802, in einem Brief an seine Brüder, den er nie abschickte?",
+      "options": [
+        {
+          "text": "Wolfgang Amadeus Mozart"
+        },
+        {
+          "text": "Ludwig van Beethoven"
+        },
+        {
+          "text": "Franz Schubert"
+        },
+        {
+          "text": "Joseph Haydn"
+        }
+      ],
+      "answer": 1,
+      "fact": "In dem Brief, heute Heiligenstädter Testament genannt, gestand er, dass er angesichts seines schwindenden Gehörs daran gedacht hatte, sich das Leben zu nehmen.",
+      "quote": "„nur sie die Kunst, sie hielt mich zurück“",
+      "links": [
+        "beethoven-piano-concerto-3",
+        "beethoven-symphony-3"
+      ]
+    }
+  ]
+}

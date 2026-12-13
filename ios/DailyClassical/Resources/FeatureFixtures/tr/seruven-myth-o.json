@@ -1,0 +1,40 @@
+{
+  "id": "myth-o",
+  "title": "Beethoven’ın kulak borusu",
+  "year": 1810,
+  "hook": null,
+  "free": true,
+  "cardCount": 4,
+  "piece": "beethoven-piano-sonata-32",
+  "composer": "beethoven",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "Beethoven bir kulak borusuyla beste yapardı.",
+      "status": "P"
+    },
+    {
+      "kind": "verdict",
+      "text": "Beethoven’ın gerçekten de kulak boruları vardı; onları 1813 dolaylarında, metronomun arkasındaki isim Johann Nepomuk Mälzel yapmıştı. Birkaçı bugüne kaldı, çoğu Bonn’daki Beethoven-Haus’ta. Ama sohbet içindi ve giderek daha az işe yaradılar.",
+      "status": "P",
+      "verdict": "half",
+      "label": "Yarı yarıya doğru"
+    },
+    {
+      "kind": "listen",
+      "text": "Masasında, eskiz defterlerinde, müziği kafasında duyarak beste yapıyordu. 1818’e gelindiğinde ziyaretçiler konuşmanın kendi payına düşen kısmını defterlere yazıyordu. Dişlerinin arasında tutup piyanoya değdirdiği tahta bir çubuktan da sık söz edilir: Akla yatkın, ama belgesi zayıf.",
+      "status": "L",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "ear trumpets by J. N. Mälzel (Beethoven-Haus Bonn)",
+        "Beethoven’s sketchbooks and conversation books (Staatsbibliothek zu Berlin)"
+      ]
+    }
+  ]
+}

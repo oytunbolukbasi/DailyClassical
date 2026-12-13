@@ -114,7 +114,11 @@ struct TodayWidgetView: View {
         // A composer's birthday replaces the date (A6): "Mozart’s birthday · 271" / "Mozart 271 yaşında" /
         // "Mozart · 271. Geburtstag".
         if let b = entry.birthday {
-            let name = entry.language == "en" ? "\(b.name)’s" : b.name
+            // Composer names are capitalised the non-Turkish way ("GRIEG", not "GRİEG"; uppercase I
+            // stays I under the Turkish textCase below). Turkish composers keep Turkish caps.
+            let turkish: Set<String> = ["Erkin"]
+            let caps = turkish.contains(b.name) ? b.name : b.name.uppercased(with: Locale(identifier: "en"))
+            let name = entry.language == "en" ? "\(caps)’s" : caps
             return Text("widget.birthday \(name) \(b.years)").modifier(Overline(color: Palette.accent))
         }
         return Text("widget.today \(entry.date.formatted(style))").modifier(Overline(color: Palette.ink3))

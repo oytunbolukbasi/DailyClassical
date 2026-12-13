@@ -1,0 +1,171 @@
+{
+  "number": 42,
+  "date": "2026-12-16",
+  "questions": [
+    {
+      "id": "bach-brandenburg-concerto-5-q1",
+      "format": "four",
+      "difficulty": "friendly",
+      "prompt": "In the Brandenburg Concerto No. 5, one instrument starts in the background and ends up playing alone for minutes. Which one?",
+      "options": [
+        {
+          "text": "Flute"
+        },
+        {
+          "text": "Violin"
+        },
+        {
+          "text": "Harpsichord"
+        },
+        {
+          "text": "Cello"
+        }
+      ],
+      "answer": 2,
+      "fact": "No keyboard had been given such a long solo in a concerto before; scholars see in this work the beginning of the keyboard concerto.",
+      "links": [
+        "bach-brandenburg-concerto-5"
+      ],
+      "piece": "bach-brandenburg-concerto-5"
+    },
+    {
+      "id": "portraits-q3",
+      "format": "portrait",
+      "difficulty": "friendly",
+      "prompt": "Name the composer.",
+      "options": [
+        {
+          "text": "Felix Mendelssohn"
+        },
+        {
+          "text": "Robert Schumann"
+        },
+        {
+          "text": "Franz Schubert"
+        },
+        {
+          "text": "Frédéric Chopin"
+        }
+      ],
+      "answer": 2,
+      "fact": "Wilhelm August Rieder’s portrait dates from 1875, almost half a century after his death; it is in the Wien Museum.",
+      "clue": "The son of a Viennese schoolmaster, he wrote more than 600 songs and died in 1828, aged just 31.",
+      "image": "https://api.dailyclassical.co/images/composers/schubert-hero.heic",
+      "links": [
+        "schubert-symphony-8",
+        "schubert-piano-quintet-trout"
+      ]
+    },
+    {
+      "id": "timelines-q1",
+      "format": "timeline",
+      "difficulty": "friendly",
+      "prompt": "Put these Beethoven works in the order he wrote them, earliest first.",
+      "options": [
+        {
+          "text": "Piano Sonata No. 8, “Pathétique”",
+          "year": 1798,
+          "piece": "beethoven-piano-sonata-8"
+        },
+        {
+          "text": "Symphony No. 3, “Eroica”",
+          "year": 1804,
+          "piece": "beethoven-symphony-3"
+        },
+        {
+          "text": "Symphony No. 7",
+          "year": 1812,
+          "piece": "beethoven-symphony-7"
+        },
+        {
+          "text": "Symphony No. 9, “Choral”",
+          "year": 1824,
+          "piece": "beethoven-symphony-9"
+        }
+      ],
+      "answer": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "fact": "Between the first two came the Heiligenstadt Testament of 1802, the letter to his brothers in which Beethoven faced his growing deafness.",
+      "links": [
+        "beethoven-piano-sonata-8",
+        "beethoven-symphony-3",
+        "beethoven-symphony-7",
+        "beethoven-symphony-9"
+      ]
+    },
+    {
+      "id": "myths-q1",
+      "format": "myth",
+      "difficulty": "medium",
+      "prompt": "Myth or fact? Beethoven pointed to the opening of his Fifth Symphony and said: “Thus Fate knocks at the door!”",
+      "options": [],
+      "answer": "myth",
+      "verdict": "Myth. Probably: the only source is Anton Schindler, who met Beethoven years later and is known to have forged notes in his conversation books.",
+      "fact": "Beethoven’s pupil Carl Czerny told a quieter story: the rhythm came from a yellowhammer’s song. That is unproven too.",
+      "links": [
+        "beethoven-symphony-5"
+      ]
+    },
+    {
+      "id": "paintings-q1",
+      "format": "painting",
+      "difficulty": "friendly",
+      "prompt": "Two figures stand under bare branches and watch the moon, painted by Caspar David Friedrich. Which piece does it go with in the app?",
+      "options": [
+        {
+          "text": "Beethoven: “Moonlight” Sonata",
+          "piece": "beethoven-piano-sonata-14"
+        },
+        {
+          "text": "Beethoven: “Pathétique” Sonata",
+          "piece": "beethoven-piano-sonata-8"
+        },
+        {
+          "text": "Mozart: Symphony No. 40",
+          "piece": "mozart-symphony-40"
+        },
+        {
+          "text": "Schubert: “Unfinished” Symphony",
+          "piece": "schubert-symphony-8"
+        }
+      ],
+      "answer": 0,
+      "fact": "It was in the 1820s, the decade Friedrich painted this, that a critic first heard moonlight in the sonata’s slow opening.",
+      "image": "https://api.dailyclassical.co/images/paintings/beethoven-piano-sonata-14-hero.heic",
+      "links": [
+        "beethoven-piano-sonata-14"
+      ]
+    },
+    {
+      "id": "letters-q1",
+      "format": "letter",
+      "difficulty": "friendly",
+      "prompt": "Who wrote this line in October 1802, in a letter to his brothers that he never sent?",
+      "options": [
+        {
+          "text": "Wolfgang Amadeus Mozart"
+        },
+        {
+          "text": "Ludwig van Beethoven"
+        },
+        {
+          "text": "Franz Schubert"
+        },
+        {
+          "text": "Joseph Haydn"
+        }
+      ],
+      "answer": 1,
+      "fact": "In the letter, now called the Heiligenstadt Testament, he admitted that he had thought of ending his life as his hearing failed.",
+      "quote": "“Art! art alone, deterred me.”",
+      "links": [
+        "beethoven-piano-concerto-3",
+        "beethoven-symphony-3"
+      ]
+    }
+  ]
+}

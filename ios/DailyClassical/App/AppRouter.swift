@@ -44,6 +44,11 @@ final class AppRouter {
         var composer: String? = nil
     }
     var sheet: Sheet?
+    /// The Daily Quiz cover (Features/Quiz), and the Serüven story viewer (Features/Seruven).
+    var quiz: QuizLaunch?
+    var story: String?
+    /// Settings › Reminders opened from iOS's notification settings or a link.
+    var settingsPath = NavigationPath()
     var toast: LocalizedStringResource?
     /// The App Store rating card (Features/Rating). Set by RatePromptPolicy, or Settings › Test.
     var showRatePrompt = false

@@ -1,0 +1,41 @@
+{
+  "id": "myth-f",
+  "title": "Pachelbel’in Kanon’u, kendi zamanının hiti",
+  "year": 1690,
+  "hook": null,
+  "free": true,
+  "cardCount": 4,
+  "piece": "pachelbel-canon",
+  "composer": "pachelbel",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "Pachelbel’in Kanon’u daha kendi zamanında sevilen bir eserdi.",
+      "status": "L"
+    },
+    {
+      "kind": "verdict",
+      "text": "Pachelbel ünlüydü, ama org müziğiyle. Kanon’un onun zamanından kalma tek bir kopyası bile yok: Tek kaynak, 1840 dolaylarında yapılmış ve bugün Berlin’de duran bir kopya. Ne zaman yazıldığını kimse bilmiyor.",
+      "status": "D",
+      "verdict": "myth",
+      "label": "Anlaşıldığı kadarıyla efsane"
+    },
+    {
+      "kind": "listen",
+      "text": "İlk kez 1919’da basıldı, ilk kaydı 1938’de yapıldı. Ün, Jean-François Paillard’ın oda orkestrasının 1968’deki ağır ve gösterişli kaydıyla geldi. 1970’lerin sonunda düğünlerden reklamlara kadar her yerdeydi.",
+      "status": "D",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "Berlin State Library, Mus.ms. 16481/8",
+        "G. Beckmann’s edition (1919)",
+        "Jean-François Paillard Chamber Orchestra, recording (Erato, 1968)"
+      ]
+    }
+  ]
+}

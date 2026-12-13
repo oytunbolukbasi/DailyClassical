@@ -1,0 +1,89 @@
+{
+  "id": "beethoven-f",
+  "title": "Üç kez Fidelio",
+  "place": "Theater an der Wien, Viyana · 20 Kasım 1805",
+  "year": 1805,
+  "free": false,
+  "hook": {
+    "url": "fixture:hooks/beethoven-f.jpg",
+    "thumbUrl": "fixture:hooks/beethoven-f.jpg",
+    "width": 720,
+    "height": 1280,
+    "placeholderColor": null
+  },
+  "cardCount": 9,
+  "piece": "beethoven-egmont-overture",
+  "letter": "F",
+  "myth": false,
+  "composer": "beethoven",
+  "composerName": "Ludwig van Beethoven",
+  "cards": [
+    {
+      "kind": "hook",
+      "text": "Napolyon’un askerleri şehre gireli bir hafta oldu. Beethoven’ın tek operası sahneleniyor; salondakilerin çoğu Fransız subayı.",
+      "status": "D"
+    },
+    {
+      "kind": "text",
+      "text": "Opera, siyasi bir zindandaki kocasını kurtarmak için Fidelio adında genç bir erkek kılığına giren Leonore’u anlatıyor. Beethoven esere *Leonore* adını vermek istemişti; tiyatro afişe *Fidelio* yazdı.",
+      "status": "D",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/M%C3%A4hler_-_Ludwig_van_Beethoven,_um_1804-1805.png?width=900",
+        "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/M%C3%A4hler_-_Ludwig_van_Beethoven,_um_1804-1805.png?width=900",
+        "width": null,
+        "height": null,
+        "placeholderColor": null,
+        "credit": "Joseph Willibrord Mähler, Ludwig van Beethoven, c. 1804–05, Wien Museum",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    },
+    {
+      "kind": "text",
+      "text": "Zamanlama bundan kötü olamazdı. Viyana soylularının çoğu şehri terk etmişti; subayların ise bir Alman operasına pek ilgisi yoktu. Üç geceden sonra eser kaldırıldı.",
+      "status": "P"
+    },
+    {
+      "kind": "text",
+      "text": "Dostları onu kısaltması için sıkıştırdı. Bonn’dan eski arkadaşı Stephan von Breuning metni yeniden düzenledi; daha kısa, iki perdelik sürüm 29 Mart ve 10 Nisan 1806’da daha büyük başarıyla sahnelendi. Ardından Beethoven tiyatroyla bozuştu ve temsiller sona erdi.",
+      "status": "D"
+    },
+    {
+      "kind": "text",
+      "text": "Sekiz yıl sonra saray operası eseri yeniden sahnelemek istedi. Şair Georg Friedrich Treitschke librettoyu elden geçirdi, Beethoven de müziğin büyük kısmını yeniden yazdı. Treitschke’ye yakınırken bu operanın ona bir şehitlik tacı kazandıracağını söyledi.",
+      "status": "P"
+    },
+    {
+      "kind": "text",
+      "text": "23 Mayıs 1814’te Kärntnertor Tiyatrosu’nda son *Fidelio* başarı kazandı ve o günden beri sahneden inmedi. Anlatılana göre salonda, bilet alabilmek için okul kitaplarını satmış 17 yaşındaki Franz Schubert de vardı.",
+      "status": "L",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Fidelio18140523.jpg?width=900",
+        "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Fidelio18140523.jpg?width=900",
+        "width": null,
+        "height": null,
+        "placeholderColor": null,
+        "credit": "Playbill of the first performance of the final version, 23 May 1814, printed by the Vienna court theatre press",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    },
+    {
+      "kind": "text",
+      "text": "Beethoven bu tek opera için dört uvertür yazdı: Bugün *Leonore* 1, 2 ve 3 ile *Fidelio* uvertürü olarak bilinenler. Hiçbir eseri ona bu kadar zahmet çektirmedi ve başka bir operayı hiç tamamlamadı.",
+      "status": "D"
+    },
+    {
+      "kind": "listen",
+      "text": "İki sürüm arasında, 1810’da, zorbalığa karşı özgürlüğü anlatan bir başka dram için müzik yazdı: Goethe’nin *Egmont*’u.",
+      "status": "D",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "playbill of the Kärntnertortheater, 23 May 1814",
+        "Beethoven’s letters to G. F. Treitschke, 1814",
+        "A. W. Thayer, *The Life of Ludwig van Beethoven*"
+      ]
+    }
+  ]
+}

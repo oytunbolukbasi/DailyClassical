@@ -1,0 +1,40 @@
+{
+  "id": "myth-p",
+  "title": "Paganini und der Teufel",
+  "year": 1820,
+  "hook": null,
+  "free": true,
+  "cardCount": 4,
+  "piece": "saint-saens-danse-macabre",
+  "composer": "saint",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "Paganini verkaufte seine Seele dem Teufel, um so Geige spielen zu können.",
+      "status": "L"
+    },
+    {
+      "kind": "verdict",
+      "text": "In Wien wollte ein Zuhörer den Teufel gesehen haben, der ihm den Bogen führte. Paganini antwortete in einem Brief, den die Pariser *Revue musicale* druckte, und veröffentlichte sogar einen Brief seiner Mutter, um zu zeigen, dass er menschliche Eltern hatte.",
+      "status": "P",
+      "verdict": "myth",
+      "label": "Eine Legende, und eine, der er nicht immer widersprach"
+    },
+    {
+      "kind": "listen",
+      "text": "Die Legende überlebte ihn. Er starb 1840 in Nizza ohne die Sterbesakramente, und der Bischof verweigerte ihm ein Begräbnis in geweihter Erde; jahrelang wartete sein Leichnam auf ein Grab. In der Musik lebt der Teufelsgeiger weiter: Bei Saint-Saëns stimmt der Tod seine Geige auf den „Teufel in der Musik“.",
+      "status": "D",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "Paganini to F.-J. Fétis, *Revue musicale*",
+        "G. Grove (ed.), *A Dictionary of Music and Musicians* (1900)"
+      ]
+    }
+  ]
+}

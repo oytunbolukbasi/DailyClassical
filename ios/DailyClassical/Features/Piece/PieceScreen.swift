@@ -307,7 +307,13 @@ struct PieceContent: View {
         case .threads: threads
         case .coda: ShareCoda(piece: piece) { shareSubject = .piece }
         case .recordings: recordingsCard
-        case .sources: sources
+        case .sources:
+            VStack(alignment: .leading, spacing: 0) {
+                sources
+                // Bestecinin Serüveni (1.7, board S4): the moment this piece belongs to, if any.
+                SeruvenPieceBridge(pieceID: piece.id).gutter()
+                Color.clear.frame(height: 44)
+            }
         }
     }
 
@@ -523,8 +529,8 @@ struct PieceContent: View {
         }
         .font(Typography.caption).lineHeight(1.5).foregroundStyle(Palette.ink3)
         .padding(.top, 24)
-        // "Open in Spotify" stays hidden once Movement I has docked, so nothing floats over the end.
-        .padding(.bottom, 44)
+        // "Open in Spotify" stays hidden once Movement I has docked, so nothing floats over the end
+        // (the 44 pt under the Serüven bridge, see `.sources`).
         .frame(maxWidth: .infinity, alignment: .leading)
         .hairlineTop()
         .padding(.top, 40)

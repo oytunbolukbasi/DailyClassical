@@ -1,0 +1,41 @@
+{
+  "id": "myth-k",
+  "title": "Mozart never corrected a note",
+  "year": 1780,
+  "hook": null,
+  "free": true,
+  "cardCount": 4,
+  "piece": "mozart-requiem",
+  "composer": "mozart",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "Mozart heard whole works in his head and wrote them down without a single correction.",
+      "status": "L"
+    },
+    {
+      "kind": "verdict",
+      "text": "Its best-known source is a letter printed in 1815 by the editor Friedrich Rochlitz, now considered a fake. About 320 of Mozart’s sketches and drafts survive, and his widow, Constanze, destroyed many others.",
+      "status": "D",
+      "verdict": "myth",
+      "label": "Mostly a myth"
+    },
+    {
+      "kind": "listen",
+      "text": "There is a grain of truth. He did work out a great deal in his head: in 1780 he wrote of an opera, “Everything is composed, but not yet written.” Then came sketches, a draft score of melody and bass, and the full score. His *Requiem* stopped at the draft.",
+      "status": "D",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "Mozart to his father, 30 December 1780",
+        "U. Konrad, studies of the sketches (1992)",
+        "M. Solomon on the Rochlitz anecdotes (1991)"
+      ]
+    }
+  ]
+}

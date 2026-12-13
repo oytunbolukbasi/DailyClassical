@@ -1,0 +1,101 @@
+{
+  "id": "beethoven-g",
+  "title": "Der Brief an die „Unsterbliche Geliebte“",
+  "place": "Teplitz, Böhmen · 6. Juli 1812",
+  "year": 1812,
+  "free": false,
+  "hook": {
+    "url": "fixture:hooks/beethoven-g.jpg",
+    "thumbUrl": "fixture:hooks/beethoven-g.jpg",
+    "width": 720,
+    "height": 1280,
+    "placeholderColor": null
+  },
+  "cardCount": 9,
+  "piece": "beethoven-symphony-7",
+  "letter": "G",
+  "myth": false,
+  "composer": "beethoven",
+  "composerName": "Ludwig van Beethoven",
+  "cards": [
+    {
+      "kind": "hook",
+      "text": "Beethoven, 41 Jahre alt, schreibt mit Bleistift einen Liebesbrief. Den Namen der Frau nennt er nie, und abgeschickt wird der Brief nie.",
+      "status": "D"
+    },
+    {
+      "kind": "text",
+      "text": "Er war am Tag zuvor um vier Uhr morgens angekommen. Die Reise sei schrecklich gewesen, schrieb er: Es fehlte an Pferden, und auf dem grundlosen Landweg brach der Wagen. Er schreibe mit Bleistift, fügte er hinzu, mit ihrem.",
+      "status": "D"
+    },
+    {
+      "kind": "text",
+      "text": "Der Brief entstand in drei Teilen über zwei Tage: Montagmorgen, Montagabend, Dienstagmorgen. Er schrieb von einer Liebe, die nur durch Opfer bestehen könne, und von der Trennung. Nur einmal, gegen Ende, nennt er sie seine „unsterbliche Geliebte“.",
+      "status": "D"
+    },
+    {
+      "kind": "text",
+      "text": "Es gibt weder Umschlag noch Adresse. Nach seinem Tod fand man den Brief in seinem Nachlass; heute liegt er in der Staatsbibliothek zu Berlin. Auch eine Jahreszahl fehlt: „Montags am 6ten Juli“ passt auf 1795, 1801, 1807, 1812 und 1818.",
+      "status": "D",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/An_die_Unsterbliche_Geliebte_01.png?width=900",
+        "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/An_die_Unsterbliche_Geliebte_01.png?width=900",
+        "width": null,
+        "height": null,
+        "placeholderColor": null,
+        "credit": "First page of the letter (facsimile reproduced in Harry Goldschmidt, Um die Unsterbliche Geliebte, 1977)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    },
+    {
+      "kind": "text",
+      "text": "1840 nannte Beethovens Sekretär Anton Schindler die Gräfin Giulietta Guicciardi, und Lady Wallaces englische Ausgabe von 1866 datierte den Brief auf 1800. Erst in den 1950er Jahren klärte eine Untersuchung des Wasserzeichens das Jahr: 1812.",
+      "status": "D"
+    },
+    {
+      "kind": "text",
+      "text": "Und die Frau? Zwei Namen stehen vorn. Antonie Brentano, Frau eines Frankfurter Kaufmanns und Beethovens Freundin aus Wien, war am 3. Juli 1812 in Prag, ebenso wie Beethoven. Andere sprechen sich für Josephine Brunsvik aus, die er Jahre zuvor geliebt hatte. Die Forschung ist bis heute uneins.",
+      "status": "D",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Antonie_Brentano3.jpg?width=900",
+        "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Antonie_Brentano3.jpg?width=900",
+        "width": null,
+        "height": null,
+        "placeholderColor": null,
+        "credit": "Joseph Karl Stieler, Antonie Brentano, 1808",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "„ewig dein / ewig mein / ewig uns“",
+      "status": "D",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/An_die_Unsterbliche_Geliebte_10.png?width=900",
+        "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/An_die_Unsterbliche_Geliebte_10.png?width=900",
+        "width": null,
+        "height": null,
+        "placeholderColor": null,
+        "credit": "Last page of the letter to the Immortal Beloved, Beethoven’s autograph",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      "original": "„ewig dein / ewig mein / ewig uns“",
+      "attribution": "Beethoven, Teplitz, 7. Juli 1812"
+    },
+    {
+      "kind": "listen",
+      "text": "Ein Teil seiner 7. Sinfonie entstand im selben Kurort, einen Sommer zuvor.",
+      "status": "D",
+      "piece": "beethoven-symphony-7"
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "Beethoven’s letter of 6–7 July 1812 (Staatsbibliothek zu Berlin)",
+        "Beethoven, *Briefwechsel*, ed. S. Brandenburg, No. 582",
+        "*Beethoven’s Letters*, trans. Lady Wallace (1866)",
+        "M. Solomon, *Beethoven* (1977)"
+      ]
+    }
+  ]
+}

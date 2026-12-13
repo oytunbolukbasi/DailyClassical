@@ -1,0 +1,46 @@
+{
+  "id": "myth-d",
+  "title": "“Kader kapıyı çalıyor”",
+  "year": 1800,
+  "hook": {
+    "url": "fixture:hooks/myth-d.jpg",
+    "thumbUrl": "fixture:hooks/myth-d.jpg",
+    "width": 720,
+    "height": 1280,
+    "placeholderColor": null
+  },
+  "free": true,
+  "cardCount": 4,
+  "piece": "beethoven-symphony-5",
+  "composer": "beethoven",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "Beethoven 5. Senfoni’nin girişini göstererek “Kader kapıyı işte böyle çalar!” dedi.",
+      "status": "L"
+    },
+    {
+      "kind": "verdict",
+      "text": "Tek kaynak, Beethoven’ı ancak 1814’te, senfoniden yıllar sonra tanıyan ve bu sözü yazdığı biyografide aktaran Anton Schindler. 1977’de Peter Stadlen, Schindler’in Beethoven’ın konuşma defterlerine sahte notlar eklediğini gösterdi.",
+      "status": "D",
+      "verdict": "myth",
+      "label": "Büyük olasılıkla efsane"
+    },
+    {
+      "kind": "listen",
+      "text": "Beethoven’ın öğrencisi Carl Czerny’nin daha sakin bir hikâyesi vardı: Ritim, bir yürüyüşte duyulan bir sarı kiraz kuşunun ötüşünden geliyordu. Bu da kanıtlanmış değil. Dört notanın ikisine de ihtiyacı yok.",
+      "status": "P",
+      "piece": "beethoven-symphony-5"
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "Schindler, *Biographie von Ludwig van Beethoven* (3rd ed., 1860)",
+        "P. Stadlen, “Schindler’s Beethoven Forgeries”, *The Musical Times*, 1977"
+      ]
+    }
+  ]
+}

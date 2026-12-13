@@ -1,0 +1,41 @@
+{
+  "id": "myth-l",
+  "title": "Salieri poisoned Mozart",
+  "year": 1790,
+  "hook": null,
+  "free": true,
+  "cardCount": 4,
+  "piece": "salieri-requiem",
+  "composer": "salieri",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "Salieri poisoned Mozart out of envy.",
+      "status": "L"
+    },
+    {
+      "kind": "verdict",
+      "text": "There is no evidence, and Mozart’s symptoms do not point to poison. The rumour spread decades later. In 1823 the old, confused Salieri was said to have accused himself; his former pupil Ignaz Moscheles recorded him denying it.",
+      "status": "P",
+      "verdict": "myth",
+      "label": "Myth"
+    },
+    {
+      "kind": "listen",
+      "text": "They competed for posts, but in 1785 they wrote a cantata together, rediscovered in 2016. In October 1791 Mozart took Salieri to *The Magic Flute*, and reported a “Bravo” for every number. Pushkin, Rimsky-Korsakov and *Amadeus* did the rest.",
+      "status": "D",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "Mozart to Constanze, 14 October 1791",
+        "Salieri and Mozart, *Per la ricuperata salute di Ofelia* (Artaria, 1785)",
+        "*Aus Moscheles’ Leben* (1872)"
+      ]
+    }
+  ]
+}

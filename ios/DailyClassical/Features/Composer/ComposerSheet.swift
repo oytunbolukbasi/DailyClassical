@@ -58,6 +58,10 @@ struct ComposerSheet: View {
                         .onGlossaryTap { glossaryTerm = GlossaryLink(id: $0) }
                     }
 
+                    // Bestecinin Serüveni (1.7, board S3): this composer's moments.
+                    SeruvenComposerSection(composerID: composer.id)
+                        .padding(.horizontal, -Spacing.pageGutter)
+
                     inDailyClassical
                         .padding(.top, 20)
                         .frame(maxWidth: .infinity, alignment: .leading)

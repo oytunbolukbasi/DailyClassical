@@ -1,0 +1,75 @@
+{
+  "id": "beethoven-h",
+  "title": "The conversation books",
+  "place": "Vienna · 1818",
+  "year": 1820,
+  "free": false,
+  "hook": {
+    "url": "fixture:hooks/beethoven-h.jpg",
+    "thumbUrl": "fixture:hooks/beethoven-h.jpg",
+    "width": 720,
+    "height": 1280,
+    "placeholderColor": null
+  },
+  "cardCount": 8,
+  "piece": "beethoven-string-quartet-15",
+  "letter": "H",
+  "myth": false,
+  "composer": "beethoven",
+  "composerName": "Ludwig van Beethoven",
+  "cards": [
+    {
+      "kind": "hook",
+      "text": "Beethoven, 47, can no longer follow a conversation. From now on, the people he talks to write.",
+      "status": "D"
+    },
+    {
+      "kind": "text",
+      "text": "His hearing had been failing for twenty years. Now friends, family and visitors wrote their side of the talk in small notebooks he carried with him, and he usually answered aloud. So most pages hold only half a conversation: questions without answers.",
+      "status": "D"
+    },
+    {
+      "kind": "text",
+      "text": "Everything went in: shopping lists and errands, newspaper advertisements he copied out, musical ideas, the fight over his nephew Karl. Karl himself, aged thirteen, announces in a restaurant that he is very hungry today.",
+      "status": "D",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ludwig_van_Beethoven_%C3%BCber_Julie_Guicciardi_sp%C3%A4tere_Gallenberg.jpg?width=900",
+        "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ludwig_van_Beethoven_%C3%BCber_Julie_Guicciardi_sp%C3%A4tere_Gallenberg.jpg?width=900",
+        "width": null,
+        "height": null,
+        "placeholderColor": null,
+        "credit": "Conversation-book entry of February 1823 in Beethoven’s own hand (about Giulietta Guicciardi and her husband), reproduced in R. Bory, Ludwig van Beethoven (1960)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    },
+    {
+      "kind": "text",
+      "text": "In April 1825 he fell seriously ill. His doctor, Anton Braunhofer, wrote the orders into a book: no wine, no coffee, no spices of any kind. By May Beethoven was asking him whether he might have white wine, mixed with water.",
+      "status": "D"
+    },
+    {
+      "kind": "text",
+      "text": "After his death most of the books passed to his secretary, Anton Schindler, who sold 136 of them to the Royal Library in Berlin in 1845. Others are lost, perhaps destroyed by Schindler. In 1977 it emerged that he had also forged entries.",
+      "status": "P"
+    },
+    {
+      "kind": "text",
+      "text": "About 140 books survive, most in the Staatsbibliothek zu Berlin. A complete edition began to appear in 1968. Through them we overhear the last ten years of Beethoven’s life, or rather half of them: the half spoken to him.",
+      "status": "D"
+    },
+    {
+      "kind": "listen",
+      "text": "Out of that illness came the slow hymn of thanks at the heart of his String Quartet in A minor.",
+      "status": "D",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "Beethoven’s conversation books (Staatsbibliothek zu Berlin), English edition by T. Albrecht (2018–)",
+        "A. W. Thayer, *Life of Beethoven*, ed. E. Forbes (1964)",
+        "P. Stadlen, “Schindler’s Beethoven Forgeries”, *The Musical Times*, 1977"
+      ]
+    }
+  ]
+}

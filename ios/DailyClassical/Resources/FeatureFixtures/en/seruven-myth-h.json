@@ -1,0 +1,40 @@
+{
+  "id": "myth-h",
+  "title": "Albinoni’s Adagio",
+  "year": 1950,
+  "hook": null,
+  "free": true,
+  "cardCount": 4,
+  "piece": "albinoni-concerto-op-7-3",
+  "composer": "albinoni",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "The famous Adagio in G minor is by Albinoni.",
+      "status": "L"
+    },
+    {
+      "kind": "verdict",
+      "text": "The Adagio was published in 1958 by Remo Giazotto, an Italian musicologist who had written a book on Albinoni. He said he had built it on a fragment, a bass line and a few bars of melody, from the Dresden state library.",
+      "status": "D",
+      "verdict": "myth",
+      "label": "Mostly a myth"
+    },
+    {
+      "kind": "listen",
+      "text": "Giazotto never showed the fragment, and no record of it has been found in the library. Even his 1958 title claimed only two themes and a figured bass by Albinoni. For the real Albinoni, try an oboe concerto from 1715, played here on trumpet.",
+      "status": "D",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "R. Giazotto, *Adagio in sol minore* (Ricordi, 1958)",
+        "W. D. Lugert and V. Schütz, article in *Praxis des Musikunterrichts* (1998), with the library’s letter of 1990"
+      ]
+    }
+  ]
+}

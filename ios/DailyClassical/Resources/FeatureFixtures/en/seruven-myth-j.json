@@ -1,0 +1,40 @@
+{
+  "id": "myth-j",
+  "title": "Mozart’s “Twinkle, Twinkle”",
+  "year": 1780,
+  "hook": null,
+  "free": true,
+  "cardCount": 4,
+  "piece": "mozart-piano-sonata-11",
+  "composer": "mozart",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "Mozart wrote the tune of “Twinkle, Twinkle, Little Star”.",
+      "status": "L"
+    },
+    {
+      "kind": "verdict",
+      "text": "The tune is French, printed in 1761 as “Ah! vous dirai-je, maman”, when Mozart was five. Around 1781–82, in Vienna, he wrote twelve piano variations on it, published in 1785. That is where the mix-up comes from.",
+      "status": "D",
+      "verdict": "myth",
+      "label": "Myth"
+    },
+    {
+      "kind": "listen",
+      "text": "The English words are Jane Taylor’s poem “The Star”, printed in 1806 and first set to the tune in 1838, long after Mozart’s death. Germans sing it as “Morgen kommt der Weihnachtsmann”. For Mozart’s own art of variation, a sonata that opens with six:",
+      "status": "P",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "Mozart, Twelve Variations, K. 265 (Torricella, Vienna, 1785)",
+        "A. and J. Taylor, *Rhymes for the Nursery* (1806)"
+      ]
+    }
+  ]
+}

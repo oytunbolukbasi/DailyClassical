@@ -1,6 +1,9 @@
 import StoreKit
 import SwiftUI
 
+/// Pages a link can open in Settings (dailyclassical://reminders).
+enum SettingsRoute: Hashable { case reminders }
+
 /// Settings tab (SPEC §4.13): Account · Reading · Premium · About, as a system grouped list
 /// on paper with a Literata large title.
 struct SettingsScreen: View {
@@ -14,6 +17,10 @@ struct SettingsScreen: View {
     // ReminderScheduler persists the time under these keys; AppStorage keeps the row live.
     @AppStorage("reminderHour") private var reminderHour: Int?
     @AppStorage("reminderMinute") private var reminderMinute: Int?
+    @AppStorage("quizReminderHour") private var quizReminderHour: Int?
+    @AppStorage("quizReminderMinute") private var quizReminderMinute: Int?
+    @Environment(QuizStore.self) private var quiz
+    @Environment(SeruvenStore.self) private var seruven
 
     // Test builds only (TestBuild): replay the welcome flow, preview the free trial.
     @AppStorage("hasCompletedOnboarding") private var hasCompletedOnboarding = false
@@ -29,7 +36,8 @@ struct SettingsScreen: View {
     var body: some View {
         @Bindable var language = language
         @Bindable var appearance = appearance
-        NavigationStack {
+        @Bindable var router = router
+        NavigationStack(path: $router.settingsPath) {
             List {
                 Section {
                     ListLargeTitle(title: Text("settings.title"))
@@ -43,8 +51,8 @@ struct SettingsScreen: View {
                 }
 
                 Section {
-                    NavigationLink { ReminderSettingsScreen() } label: {
-                        SettingsValueRow("settings.dailyReminder", value: reminderValue)
+                    NavigationLink(value: SettingsRoute.reminders) {
+                        SettingsValueRow("settings.reminders", value: reminderValue)
                     }
                     .settingsRow()
 
@@ -152,11 +160,17 @@ struct SettingsScreen: View {
             // The Literata title lives in the list; the bar title only feeds the back button.
             .navigationTitle(Text("settings.title"))
             .toolbar(.hidden, for: .navigationBar)
+            .navigationDestination(for: SettingsRoute.self) { route in
+                switch route {
+                case .reminders: ReminderSettingsScreen()
+                }
+            }
             .topBounceDisabled()  // DesignSystem/Components/TopBounce.swift
             .manageSubscriptionsSheet(isPresented: $showManageSubscription)
             .task { adMeasurement = await AdAttribution.isAllowed() }
             .onChange(of: language.code) { _, code in
                 // Keep the scheduled notification in the language the app now speaks.
+                Task { await QuizReminder.refresh(language: code, force: true) }
                 guard let hour = reminderHour, let minute = reminderMinute else { return }
                 Task { await DailyReminder.schedule(hour: hour, minute: minute, languageCode: code) }
             }
@@ -198,6 +212,21 @@ struct SettingsScreen: View {
                 Text(verbatim: "Tüm katalogu göster (takvimde olmayanlar da)").foregroundStyle(Palette.ink)
             }
             .tint(Palette.accent)
+            .settingsRow()
+            Button { Task { await QuizReminder.sendTest(language: language.code) } } label: {
+                Text(verbatim: "Quiz bildirimini gönder (5 sn)").foregroundStyle(Palette.accent)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+            }
+            .settingsRow()
+            Button { quiz.resetToday() } label: {
+                Text(verbatim: "Bugünkü quiz'i sıfırla").foregroundStyle(Palette.accent)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+            }
+            .settingsRow()
+            Button { quiz.resetAll(); seruven.resetRead() } label: {
+                Text(verbatim: "Quiz serisini ve okunan anları sıfırla").foregroundStyle(Palette.accent)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+            }
             .settingsRow()
             Button { router.showRatePrompt = true } label: {
                 Text(verbatim: "Değerlendirme istemini göster").foregroundStyle(Palette.accent)
@@ -284,12 +313,12 @@ struct SettingsScreen: View {
         }
     }
 
+    /// "08:00", "08:00, 12:30" (piece, then quiz), or "Off".
     private var reminderValue: Text {
-        if let hour = reminderHour, let minute = reminderMinute {
-            Text(verbatim: DailyReminder.label(hour: hour, minute: minute))
-        } else {
-            Text("settings.dailyReminder.off")
-        }
+        var times: [String] = []
+        if let hour = reminderHour, let minute = reminderMinute { times.append(DailyReminder.label(hour: hour, minute: minute)) }
+        if let hour = quizReminderHour, let minute = quizReminderMinute { times.append(DailyReminder.label(hour: hour, minute: minute)) }
+        return times.isEmpty ? Text("settings.dailyReminder.off") : Text(verbatim: times.joined(separator: ", "))
     }
 
     private var themeOptions: [OptionPickerScreen<AppearanceSettings.Theme>.Option] {

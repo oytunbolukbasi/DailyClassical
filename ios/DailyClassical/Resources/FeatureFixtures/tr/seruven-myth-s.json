@@ -1,0 +1,40 @@
+{
+  "id": "myth-s",
+  "title": "*Bahar Ayini* arbedesi",
+  "year": 1913,
+  "hook": null,
+  "free": true,
+  "cardCount": 4,
+  "piece": "stravinsky-firebird-suite",
+  "composer": "stravinsky",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "Stravinski’nin *Bahar Ayini*’nin prömiyeri tam bir isyanla sona erdi.",
+      "status": "P"
+    },
+    {
+      "kind": "verdict",
+      "text": "29 Mayıs 1913’te Paris’te ortalık gerçekten karıştı: kahkahalar, yuhalar, tartışmalar ve zaman zaman orkestrayı bastıran bir gürültü. Ama gösteri sonuna kadar sürdü ve birkaç kez selamlamaya çıkıldı. “İsyan” sözcüğü ancak on yıl kadar sonra yerleşti.",
+      "status": "D",
+      "verdict": "half",
+      "label": "Yarı yarıya doğru"
+    },
+    {
+      "kind": "listen",
+      "text": "Bazı ünlü ayrıntılar şüpheli: dışarı atıldığı söylenen kırk kişi, polis, Saint-Saëns’ın salonu terk etmesi (Stravinski onun orada olmadığını söyledi). Pek çok kişi müzikten çok dansı suçladı. Bir yıl sonra bir konserde müzik tek başına zafer kazandı.",
+      "status": "P",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "reviews in *Le Figaro* and other Paris papers, May 1913",
+        "R. Taruskin, *Stravinsky and the Russian Traditions* (1996)"
+      ]
+    }
+  ]
+}

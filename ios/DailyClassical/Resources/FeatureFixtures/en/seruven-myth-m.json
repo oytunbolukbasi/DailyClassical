@@ -1,0 +1,41 @@
+{
+  "id": "myth-m",
+  "title": "The Mozart effect",
+  "year": 1990,
+  "hook": null,
+  "free": true,
+  "cardCount": 4,
+  "piece": "mozart-eine-kleine-nachtmusik",
+  "composer": "mozart",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "Listening to Mozart makes babies smarter.",
+      "status": "L"
+    },
+    {
+      "kind": "verdict",
+      "text": "The 1993 study behind it tested 36 college students, not babies. After about ten minutes of a Mozart sonata for two pianos, they did slightly better at one spatial task, for some fifteen minutes. IQ in general was never measured.",
+      "status": "P",
+      "verdict": "myth",
+      "label": "Myth"
+    },
+    {
+      "kind": "listen",
+      "text": "The press made it “Mozart makes you smart”; in 1998 Georgia’s governor proposed a classical CD for every newborn. A 2010 review of 39 studies found little evidence. In another test, listeners who preferred a Stephen King story did better after the story.",
+      "status": "D",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "F. Rauscher, G. Shaw and K. Ky, *Nature* (1993)",
+        "K. Nantais and E. G. Schellenberg, *Psychological Science* (1999)",
+        "J. Pietschnig, M. Voracek and A. Formann, *Intelligence* (2010)"
+      ]
+    }
+  ]
+}

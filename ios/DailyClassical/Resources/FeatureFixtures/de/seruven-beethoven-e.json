@@ -1,0 +1,92 @@
+{
+  "id": "beethoven-e",
+  "title": "Von Bonn zu Haydn",
+  "place": "Bonn · 29. Oktober 1792",
+  "year": 1792,
+  "free": true,
+  "hook": {
+    "url": "fixture:hooks/beethoven-e.jpg",
+    "thumbUrl": "fixture:hooks/beethoven-e.jpg",
+    "width": 720,
+    "height": 1280,
+    "placeholderColor": null
+  },
+  "cardCount": 9,
+  "piece": "beethoven-piano-sonata-8",
+  "letter": "E",
+  "myth": false,
+  "composer": "beethoven",
+  "composerName": "Ludwig van Beethoven",
+  "cards": [
+    {
+      "kind": "hook",
+      "text": "Beethoven, 21 Jahre alt, bricht bald nach Wien auf, um bei Haydn zu lernen. Ein Freund schreibt ihm einen Abschied ins Stammbuch.",
+      "status": "D"
+    },
+    {
+      "kind": "text",
+      "text": "In jenem Sommer war Haydn auf der Heimreise von London durch Bonn gekommen. Nach dem Bericht eines Bonner Freundes zeigte Beethoven ihm eine Kantate, und Haydn ermutigte ihn. Nun schickte der Kurfürst den jungen Hofmusiker nach Wien, zu Haydn.",
+      "status": "P",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Hardy_(1757-1804)_-_Joseph_Haydn_(1732%E2%80%931809)_-_PPHC000001_-_Royal_College_of_Music.jpg?width=900",
+        "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Hardy_(1757-1804)_-_Joseph_Haydn_(1732%E2%80%931809)_-_PPHC000001_-_Royal_College_of_Music.jpg?width=900",
+        "width": null,
+        "height": null,
+        "placeholderColor": null,
+        "credit": "Thomas Hardy, Portrait of Joseph Haydn, 1791",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    },
+    {
+      "kind": "text",
+      "text": "Mozart war elf Monate zuvor in Wien gestorben, mit 35 Jahren. Graf Ferdinand Waldstein, Beethovens Gönner, schrieb ins Stammbuch, Mozarts Genius trauere noch, und Beethoven werde ihn durch unermüdlichen Fleiß aus Haydns Händen empfangen.",
+      "status": "D",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Count_von_Waldstein.jpg?width=900",
+        "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Count_von_Waldstein.jpg?width=900",
+        "width": null,
+        "height": null,
+        "placeholderColor": null,
+        "credit": "Antonín Machek, Count Ferdinand von Waldstein, c. 1800",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "„… Mozart’s Geist aus Haydens Händen.“",
+      "status": "D",
+      "original": "„Mozart’s Geist aus Haydens Händen“",
+      "attribution": "Graf Ferdinand Waldstein, in Beethovens Stammbuch, Bonn, 29. Oktober 1792"
+    },
+    {
+      "kind": "text",
+      "text": "Anfang November reiste er ab. In einem Notizbuch hielt er die Reisekosten fest, darunter ein Trinkgeld für einen Kutscher, der wie der Teufel mitten durch die hessische Armee gefahren war. Am 10. November war er in Wien. Bonn sah er nie wieder.",
+      "status": "D"
+    },
+    {
+      "kind": "text",
+      "text": "Bald begann der Unterricht im Kontrapunkt. Beethovens Notizbuch verzeichnet kleine Ausgaben, etwa 22 Kreuzer für Schokolade für „Haidn“ und ihn selbst. Im Dezember kam die Nachricht, dass sein Vater in Bonn gestorben war. Der Unterricht dauerte bis Januar 1794, als Haydn wieder nach London reiste.",
+      "status": "D"
+    },
+    {
+      "kind": "text",
+      "text": "Haydn seinerseits schrieb dem Kurfürsten im November 1793, Beethoven werde einmal zu den größten Tonkünstlern Europas zählen. Die Antwort fiel kühl aus: Die meisten der übersandten Stücke, bemerkte der Kurfürst, seien schon in Bonn entstanden, vor Beethovens Abreise.",
+      "status": "D"
+    },
+    {
+      "kind": "listen",
+      "text": "Sechs Jahre später kannte Wien ihn vor allem als ungestümen Pianisten. Hören Sie die Sonate, die er damals schrieb, 1798.",
+      "status": "D",
+      "piece": "beethoven-piano-sonata-8"
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "Count Waldstein’s entry in Beethoven’s album, 29 October 1792",
+        "Beethoven’s memorandum book, 1792–93, in A. W. Thayer, *The Life of Ludwig van Beethoven*, ed. H. E. Krehbiel (1921)",
+        "Haydn to Elector Maximilian Franz, 23 November 1793",
+        "F. G. Wegeler and F. Ries, *Biographische Notizen* (1838)"
+      ]
+    }
+  ]
+}

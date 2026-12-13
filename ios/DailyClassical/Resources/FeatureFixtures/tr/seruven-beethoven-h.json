@@ -1,0 +1,75 @@
+{
+  "id": "beethoven-h",
+  "title": "Konuşma defterleri",
+  "place": "Viyana · 1818",
+  "year": 1820,
+  "free": false,
+  "hook": {
+    "url": "fixture:hooks/beethoven-h.jpg",
+    "thumbUrl": "fixture:hooks/beethoven-h.jpg",
+    "width": 720,
+    "height": 1280,
+    "placeholderColor": null
+  },
+  "cardCount": 8,
+  "piece": "beethoven-string-quartet-15",
+  "letter": "H",
+  "myth": false,
+  "composer": "beethoven",
+  "composerName": "Ludwig van Beethoven",
+  "cards": [
+    {
+      "kind": "hook",
+      "text": "47 yaşındaki Beethoven artık bir sohbeti izleyemiyor. Bundan sonra konuştuğu insanlar yazacak.",
+      "status": "D"
+    },
+    {
+      "kind": "text",
+      "text": "İşitmesi yirmi yıldır zayıflıyordu. Artık dostları, ailesi ve ziyaretçileri konuşmanın kendilerine düşen kısmını yanında taşıdığı küçük defterlere yazıyor, o da çoğunlukla sesli yanıt veriyordu. Bu yüzden sayfaların çoğunda sohbetin yarısı var: yanıtsız sorular.",
+      "status": "D"
+    },
+    {
+      "kind": "text",
+      "text": "Her şey bu defterlere girdi: alışveriş listeleri ve yapılacak işler, gazeteden kopyaladığı ilanlar, müzik fikirleri, yeğeni Karl için verilen kavga. On üç yaşındaki Karl da bir lokantada o gün çok aç olduğunu yazıyor.",
+      "status": "D",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ludwig_van_Beethoven_%C3%BCber_Julie_Guicciardi_sp%C3%A4tere_Gallenberg.jpg?width=900",
+        "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ludwig_van_Beethoven_%C3%BCber_Julie_Guicciardi_sp%C3%A4tere_Gallenberg.jpg?width=900",
+        "width": null,
+        "height": null,
+        "placeholderColor": null,
+        "credit": "Conversation-book entry of February 1823 in Beethoven’s own hand (about Giulietta Guicciardi and her husband), reproduced in R. Bory, Ludwig van Beethoven (1960)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    },
+    {
+      "kind": "text",
+      "text": "Nisan 1825’te ağır hastalandı. Doktoru Anton Braunhofer talimatlarını bir deftere yazdı: Şarap yok, kahve yok, hiçbir baharat yok. Mayıs’ta Beethoven ona, suyla karıştırılmış biraz beyaz şarap içip içemeyeceğini soruyordu.",
+      "status": "D"
+    },
+    {
+      "kind": "text",
+      "text": "Ölümünden sonra defterlerin çoğu sekreteri Anton Schindler’in eline geçti; Schindler 1845’te bunların 136’sını Berlin’deki Kraliyet Kütüphanesi’ne sattı. Bir kısmı kayıp; belki de Schindler yok etti. 1977’de, defterlere sahte notlar da eklediği ortaya çıktı.",
+      "status": "P"
+    },
+    {
+      "kind": "text",
+      "text": "Bugüne yaklaşık 140 defter kaldı; çoğu Berlin Devlet Kütüphanesi’nde. Tam basımları 1968’de yayımlanmaya başladı. Onlar sayesinde Beethoven’ın son on yılına kulak misafiri oluyoruz; daha doğrusu yarısına: ona söylenen yarısına.",
+      "status": "D"
+    },
+    {
+      "kind": "listen",
+      "text": "O hastalıktan, La minör 15. Yaylı Dörtlü’nün kalbindeki ağır şükran ilahisi doğdu.",
+      "status": "D",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "Beethoven’s conversation books (Staatsbibliothek zu Berlin), English edition by T. Albrecht (2018–)",
+        "A. W. Thayer, *Life of Beethoven*, ed. E. Forbes (1964)",
+        "P. Stadlen, “Schindler’s Beethoven Forgeries”, *The Musical Times*, 1977"
+      ]
+    }
+  ]
+}

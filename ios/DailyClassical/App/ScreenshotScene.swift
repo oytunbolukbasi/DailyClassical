@@ -46,6 +46,8 @@ enum ScreenshotScene {
         default: break
         }
         if let piece { router.todayPath = NavigationPath([PieceRoute(id: piece)]) }
+        // Any dailyclassical:// link (quiz, Serüven, reminders), without the system's "Open in" prompt.
+        if let link = defaults.string(forKey: "shotURL"), let url = URL(string: link) { DeepLinks.shared.open(url) }
         if ratePrompt { router.showRatePrompt = true }
         if widgetTip { router.widgetTip = .automatic }
         guard let sheet else { return }

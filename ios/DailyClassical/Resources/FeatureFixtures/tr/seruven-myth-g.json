@@ -1,0 +1,41 @@
+{
+  "id": "myth-g",
+  "title": "Vivaldi’nin tek konçertosu",
+  "year": 1720,
+  "hook": null,
+  "free": true,
+  "cardCount": 4,
+  "piece": "vivaldi-four-seasons-spring",
+  "composer": "vivaldi",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "Vivaldi aynı konçertoyu 500 kez yazdı.",
+      "status": "L"
+    },
+    {
+      "kind": "verdict",
+      "text": "Vivaldi gerçekten de 500’den fazla konçerto yazdı. Söz kimine göre Stravinski’nin, kimine göre İtalyan besteci Luigi Dallapiccola’nın; sayı da her anlatışta değişiyor. Stravinski’nin basılı sözleri daha yumuşaktı: Vivaldi abartılıyordu ve aynı kalıbı fazla tekrarlıyordu.",
+      "status": "P",
+      "verdict": "myth",
+      "label": "İyi bir espri, ama gerçek değil"
+    },
+    {
+      "kind": "listen",
+      "text": "Konçertoların yaklaşık 230’u keman için; ötekiler fagot, viyolonsel, obua, flüt, blok flüt, lavta ya da mandolin için. *Dört Mevsim*’de her sahne bir sonenin bir dizesini izler. Bu müziğin büyük bölümü, el yazmalarından ciltlerin Piedmont’taki bir manastırda ortaya çıktığı 1926’ya kadar bilinmiyordu.",
+      "status": "D",
+      "piece": "vivaldi-four-seasons-spring"
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "M. Talbot, *Vivaldi* (Master Musicians)",
+        "the Turin manuscripts (Biblioteca Nazionale Universitaria, Turin)",
+        "I. Stravinsky and R. Craft, *Conversations with Igor Stravinsky*"
+      ]
+    }
+  ]
+}

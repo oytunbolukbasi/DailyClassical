@@ -1,0 +1,42 @@
+{
+  "id": "myth-n",
+  "title": "“Für Elise” aslında Therese içindi",
+  "year": 1810,
+  "hook": null,
+  "free": true,
+  "cardCount": 4,
+  "piece": "beethoven-egmont-overture",
+  "composer": "beethoven",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "“Für Elise” aslında Therese Malfatti için yazıldı.",
+      "status": "P"
+    },
+    {
+      "kind": "verdict",
+      "text": "El yazması kayıp. Tek kaynağımız, onu 1865’te kopyalayıp 1867’de yayımlayan Ludwig Nohl: 27 Nisan 1810 tarihli, “Für Elise” notuyla. Araştırmacı Max Unger daha sonra Nohl’un “Therese” adını yanlış okuduğunu öne sürdü.",
+      "status": "D",
+      "verdict": "unknown",
+      "label": "Kimse bilmiyor"
+    },
+    {
+      "kind": "listen",
+      "text": "Therese’den yana: Beethoven’ın öğrencisiydi ve kayıp el yazması onun kâğıtları arasından geçmiş görünüyor. Karşısında: iki aday daha. Klaus Martin Kopitz, Elise diye anılan şarkıcı Elisabeth Röckel’i öne sürdü (2010); Rita Steblin ise temkinle genç Elise Barensfeld’i (2014). Aynı yıldan, 1810’dan:",
+      "status": "D",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "L. Nohl, *Neue Briefe Beethovens* (1867)",
+        "M. Lorenz on Babette Bredl (2011)",
+        "K. M. Kopitz (2010)",
+        "R. Steblin (2014)"
+      ]
+    }
+  ]
+}

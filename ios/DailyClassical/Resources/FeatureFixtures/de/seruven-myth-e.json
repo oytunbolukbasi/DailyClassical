@@ -1,0 +1,41 @@
+{
+  "id": "myth-e",
+  "title": "Allegris hohes C",
+  "year": 1630,
+  "hook": null,
+  "free": true,
+  "cardCount": 4,
+  "piece": "allegri-miserere",
+  "composer": "allegri",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "Das berühmte hohe C, das der Solosopran in Allegris *Miserere* singt, stammt von Allegri.",
+      "status": "L"
+    },
+    {
+      "kind": "verdict",
+      "text": "Allegri schrieb das *Miserere* in den 1630er-Jahren für die Sixtinische Kapelle, und seine Soloverse steigen nie so hoch. Das hohe C geht auf einen Abschreibfehler des 19. Jahrhunderts zurück, der einen Teil eines Verses um eine Quarte nach oben versetzte.",
+      "status": "P",
+      "verdict": "myth",
+      "label": "Mythos"
+    },
+    {
+      "kind": "listen",
+      "text": "Gedruckt wurde der Fehler 1880 in Groves *Dictionary of Music and Musicians*. Eine englische Ausgabe von 1951 und eine Aufnahme des Chors des King’s College in Cambridge von 1963, mit dem Knabensopran Roy Goodman, machten ihn berühmt. Die Aufnahme in der App behält ihn bei: Achten Sie fünfmal darauf.",
+      "status": "D",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "W. S. Rockstro, “Miserere”, in G. Grove (ed.), *A Dictionary of Music and Musicians* (1880)",
+        "I. Atkins, English edition (1951)",
+        "King’s College, Cambridge, recording (1963)"
+      ]
+    }
+  ]
+}

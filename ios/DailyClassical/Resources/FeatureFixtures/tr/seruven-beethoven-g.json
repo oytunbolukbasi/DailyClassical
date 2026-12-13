@@ -1,0 +1,101 @@
+{
+  "id": "beethoven-g",
+  "title": "“Ölümsüz Sevgili” mektubu",
+  "place": "Teplitz, Bohemya · 6 Temmuz 1812",
+  "year": 1812,
+  "free": false,
+  "hook": {
+    "url": "fixture:hooks/beethoven-g.jpg",
+    "thumbUrl": "fixture:hooks/beethoven-g.jpg",
+    "width": 720,
+    "height": 1280,
+    "placeholderColor": null
+  },
+  "cardCount": 9,
+  "piece": "beethoven-symphony-7",
+  "letter": "G",
+  "myth": false,
+  "composer": "beethoven",
+  "composerName": "Ludwig van Beethoven",
+  "cards": [
+    {
+      "kind": "hook",
+      "text": "41 yaşındaki Beethoven kurşunkalemle bir aşk mektubu yazıyor. Kadının adını hiç yazmıyor; mektup da hiç gönderilmiyor.",
+      "status": "D"
+    },
+    {
+      "kind": "text",
+      "text": "Bir gün önce sabahın dördünde varmıştı. Yolculuk korkunçtu, diye yazdı: At yetmemiş, dipsiz bir köy yolunda araba kırılmıştı. Mektubu kurşunkalemle yazıyordu; kadına söylediğine göre onun kalemiyle.",
+      "status": "D"
+    },
+    {
+      "kind": "text",
+      "text": "Mektup iki gün içinde, üç bölüm hâlinde büyüdü: pazartesi sabahı, pazartesi akşamı, salı sabahı. Ancak fedakârlıkla yaşayabilecek bir aşktan, ayrılıktan söz etti. Ona “ölümsüz sevgilim” demesi yalnızca bir kez, sona doğru.",
+      "status": "D"
+    },
+    {
+      "kind": "text",
+      "text": "Ne zarfı var ne adresi. Ölümünden sonra kâğıtları arasında bulundu; bugün Berlin Devlet Kütüphanesi’nde. Yılı da yazmıyor: “6 Temmuz pazartesi” 1795, 1801, 1807, 1812 ve 1818’e uyuyor.",
+      "status": "D",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/An_die_Unsterbliche_Geliebte_01.png?width=900",
+        "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/An_die_Unsterbliche_Geliebte_01.png?width=900",
+        "width": null,
+        "height": null,
+        "placeholderColor": null,
+        "credit": "First page of the letter (facsimile reproduced in Harry Goldschmidt, Um die Unsterbliche Geliebte, 1977)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    },
+    {
+      "kind": "text",
+      "text": "1840’ta Beethoven’ın sekreteri Anton Schindler, Kontes Giulietta Guicciardi’nin adını verdi; Lady Wallace’ın 1866 tarihli İngilizce baskısı ise mektubu 1800 yılına tarihledi. Yıl ancak 1950’lerde, kâğıdın filigranı incelenince kesinleşti: 1812.",
+      "status": "D"
+    },
+    {
+      "kind": "text",
+      "text": "Peki kadın kim? İki ad öne çıkıyor. Frankfurtlu bir tüccarın eşi ve Viyana’dan dostu Antonie Brentano, 3 Temmuz 1812’de Prag’daydı; Beethoven de öyle. Başkaları, yıllar önce sevdiği Josephine Brunsvik’i savunuyor. Araştırmacılar hâlâ uzlaşamadı.",
+      "status": "D",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Antonie_Brentano3.jpg?width=900",
+        "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Antonie_Brentano3.jpg?width=900",
+        "width": null,
+        "height": null,
+        "placeholderColor": null,
+        "credit": "Joseph Karl Stieler, Antonie Brentano, 1808",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "“Sonsuza dek senin. Sonsuza dek benim. Sonsuza dek bizim.”",
+      "status": "D",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/An_die_Unsterbliche_Geliebte_10.png?width=900",
+        "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/An_die_Unsterbliche_Geliebte_10.png?width=900",
+        "width": null,
+        "height": null,
+        "placeholderColor": null,
+        "credit": "Last page of the letter to the Immortal Beloved, Beethoven’s autograph",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      "original": "„ewig dein / ewig mein / ewig uns“",
+      "attribution": "Beethoven, Teplitz, 7 Temmuz 1812"
+    },
+    {
+      "kind": "listen",
+      "text": "7. Senfoni’nin bir bölümü de aynı kaplıca kasabasında, bir yaz önce yazılmıştı.",
+      "status": "D",
+      "piece": "beethoven-symphony-7"
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "Beethoven’s letter of 6–7 July 1812 (Staatsbibliothek zu Berlin)",
+        "Beethoven, *Briefwechsel*, ed. S. Brandenburg, No. 582",
+        "*Beethoven’s Letters*, trans. Lady Wallace (1866)",
+        "M. Solomon, *Beethoven* (1977)"
+      ]
+    }
+  ]
+}

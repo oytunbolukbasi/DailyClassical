@@ -1,0 +1,41 @@
+{
+  "id": "myth-l",
+  "title": "Salieri Mozart’ı zehirledi",
+  "year": 1790,
+  "hook": null,
+  "free": true,
+  "cardCount": 4,
+  "piece": "salieri-requiem",
+  "composer": "salieri",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "Salieri, Mozart’ı kıskançlıktan zehirledi.",
+      "status": "L"
+    },
+    {
+      "kind": "verdict",
+      "text": "Hiçbir kanıt yok; Mozart’ın belirtileri de zehirlenmeye işaret etmiyor. Söylenti on yıllar sonra yayıldı. 1823’te yaşlı ve zihni bulanık Salieri’nin kendini suçladığı anlatıldı; eski öğrencisi Ignaz Moscheles ise onun bunu reddettiğini kaydetti.",
+      "status": "P",
+      "verdict": "myth",
+      "label": "Efsane"
+    },
+    {
+      "kind": "listen",
+      "text": "Makamlar için yarıştılar, ama 1785’te birlikte bir kantat yazdılar; eser 2016’da yeniden bulundu. Ekim 1791’de Mozart, Salieri’yi *Sihirli Flüt*’e götürdü ve her parçada ondan bir “Bravo” duyduğunu yazdı. Gerisini Puşkin, Rimski-Korsakov ve *Amadeus* tamamladı.",
+      "status": "D",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "Mozart to Constanze, 14 October 1791",
+        "Salieri and Mozart, *Per la ricuperata salute di Ofelia* (Artaria, 1785)",
+        "*Aus Moscheles’ Leben* (1872)"
+      ]
+    }
+  ]
+}

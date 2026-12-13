@@ -1,0 +1,41 @@
+{
+  "id": "myth-k",
+  "title": "Mozart hiç düzeltme yapmazdı",
+  "year": 1780,
+  "hook": null,
+  "free": true,
+  "cardCount": 4,
+  "piece": "mozart-requiem",
+  "composer": "mozart",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "Mozart eserlerin tamamını kafasında duyar ve tek bir düzeltme yapmadan kâğıda dökerdi.",
+      "status": "L"
+    },
+    {
+      "kind": "verdict",
+      "text": "Bu inancın en bilinen kaynağı, editör Friedrich Rochlitz’in 1815’te yayımladığı ve bugün sahte sayılan bir mektup. Mozart’ın yaklaşık 320 eskiz ve taslağı bugüne kaldı; dul eşi Constanze ise daha birçoğunu yok etti.",
+      "status": "D",
+      "verdict": "myth",
+      "label": "Büyük ölçüde efsane"
+    },
+    {
+      "kind": "listen",
+      "text": "İşin içinde bir doğruluk payı var. Mozart pek çok şeyi gerçekten kafasında kuruyordu: 1780’de bir opera için “Her şey bestelendi, ama henüz yazılmadı” diye yazmıştı. Sonra eskizler, ezgi ve bastan oluşan bir taslak partisyon ve tam partisyon gelirdi. *Requiem* taslak aşamasında kaldı.",
+      "status": "D",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "Mozart to his father, 30 December 1780",
+        "U. Konrad, studies of the sketches (1992)",
+        "M. Solomon on the Rochlitz anecdotes (1991)"
+      ]
+    }
+  ]
+}

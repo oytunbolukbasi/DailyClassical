@@ -1,0 +1,92 @@
+{
+  "id": "beethoven-e",
+  "title": "Bonn’dan Haydn’a",
+  "place": "Bonn · 29 Ekim 1792",
+  "year": 1792,
+  "free": true,
+  "hook": {
+    "url": "fixture:hooks/beethoven-e.jpg",
+    "thumbUrl": "fixture:hooks/beethoven-e.jpg",
+    "width": 720,
+    "height": 1280,
+    "placeholderColor": null
+  },
+  "cardCount": 9,
+  "piece": "beethoven-piano-sonata-8",
+  "letter": "E",
+  "myth": false,
+  "composer": "beethoven",
+  "composerName": "Ludwig van Beethoven",
+  "cards": [
+    {
+      "kind": "hook",
+      "text": "21 yaşındaki Beethoven, Haydn’la çalışmak için Viyana’ya gitmek üzere. Bir dostu, anı defterine bir veda yazısı yazıyor.",
+      "status": "D"
+    },
+    {
+      "kind": "text",
+      "text": "O yaz Haydn, Londra’dan dönerken Bonn’a uğramıştı. Bonn’dan bir arkadaşının anlattığına göre Beethoven ona bir kantat gösterdi, Haydn da onu yüreklendirdi. Şimdi Köln Seçici Prensi genç saray müzisyenini Viyana’ya, Haydn’ın yanına gönderiyordu.",
+      "status": "P",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Hardy_(1757-1804)_-_Joseph_Haydn_(1732%E2%80%931809)_-_PPHC000001_-_Royal_College_of_Music.jpg?width=900",
+        "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Thomas_Hardy_(1757-1804)_-_Joseph_Haydn_(1732%E2%80%931809)_-_PPHC000001_-_Royal_College_of_Music.jpg?width=900",
+        "width": null,
+        "height": null,
+        "placeholderColor": null,
+        "credit": "Thomas Hardy, Portrait of Joseph Haydn, 1791",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    },
+    {
+      "kind": "text",
+      "text": "Mozart on bir ay önce, 35 yaşında Viyana’da ölmüştü. Beethoven’ın hamisi Kont Ferdinand Waldstein anı defterine, Mozart’ın dehasının hâlâ yasta olduğunu, Beethoven’ın çok çalışarak onu Haydn’dan devralacağını yazdı.",
+      "status": "D",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Count_von_Waldstein.jpg?width=900",
+        "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Count_von_Waldstein.jpg?width=900",
+        "width": null,
+        "height": null,
+        "placeholderColor": null,
+        "credit": "Antonín Machek, Count Ferdinand von Waldstein, c. 1800",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "“… Mozart’ın ruhunu Haydn’ın ellerinden.”",
+      "status": "D",
+      "original": "„Mozart’s Geist aus Haydens Händen“",
+      "attribution": "Kont Ferdinand Waldstein, Beethoven’ın anı defterine, Bonn, 29 Ekim 1792"
+    },
+    {
+      "kind": "text",
+      "text": "Kasım’ın ilk günlerinde yola çıktı. Yol masraflarını bir deftere yazıyordu; aralarında, arabayı “Hessen ordusunun tam ortasından şeytan gibi” süren bir arabacıya verilen bahşiş de vardı. 10 Kasım’da Viyana’daydı. Bonn’u bir daha hiç görmedi.",
+      "status": "D"
+    },
+    {
+      "kind": "text",
+      "text": "Kontrpuan dersleri kısa süre sonra başladı. Beethoven’ın defterinde “Haidn ve benim için çikolata, 22 kreuzer” gibi küçük harcamalar var. Aralık’ta babasının Bonn’da öldüğü haberi geldi. Dersler, Haydn Ocak 1794’te yeniden Londra’ya gidene dek sürdü.",
+      "status": "D"
+    },
+    {
+      "kind": "text",
+      "text": "Haydn ise Kasım 1793’te Seçici Prens’e, Beethoven’ın bir gün Avrupa’nın en büyük bestecileri arasında yer alacağını yazdı. Yanıt soğuktu: Prens, Haydn’ın gönderdiği parçaların çoğunun Beethoven daha Bonn’dan ayrılmadan yazıldığını belirtti.",
+      "status": "D"
+    },
+    {
+      "kind": "listen",
+      "text": "Altı yıl sonra Viyana onu her şeyden önce ateşli bir piyanist olarak tanıyordu. O sırada, 1798’de yazdığı sonatı dinleyin.",
+      "status": "D",
+      "piece": "beethoven-piano-sonata-8"
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "Count Waldstein’s entry in Beethoven’s album, 29 October 1792",
+        "Beethoven’s memorandum book, 1792–93, in A. W. Thayer, *The Life of Ludwig van Beethoven*, ed. H. E. Krehbiel (1921)",
+        "Haydn to Elector Maximilian Franz, 23 November 1793",
+        "F. G. Wegeler and F. Ries, *Biographische Notizen* (1838)"
+      ]
+    }
+  ]
+}

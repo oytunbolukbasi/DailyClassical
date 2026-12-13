@@ -1,0 +1,37 @@
+{
+  "settings.reminders": {
+    "en": "Reminders",
+    "tr": "Hatırlatmalar",
+    "de": "Erinnerungen"
+  },
+  "settings.reminders.piece": {
+    "en": "Piece of the day",
+    "tr": "Günün eseri",
+    "de": "Werk des Tages"
+  },
+  "settings.reminders.quiz": {
+    "en": "Daily Quiz",
+    "tr": "Günün quiz’i",
+    "de": "Tagesquiz"
+  },
+  "settings.quizReminder": {
+    "en": "Quiz reminder",
+    "tr": "Quiz hatırlatması",
+    "de": "Quiz-Erinnerung"
+  },
+  "settings.reminders.time": {
+    "en": "Time",
+    "tr": "Saat",
+    "de": "Uhrzeit"
+  },
+  "settings.reminders.time.hint": {
+    "en": "Shows the time wheel",
+    "tr": "Saat seçiciyi açar",
+    "de": "Öffnet die Zeitauswahl"
+  },
+  "settings.reminders.footer": {
+    "en": "The quiz notification comes at its own time, separate from the piece of the day. You can turn it off whenever you like; your streak doesn’t depend on it.",
+    "tr": "Quiz bildirimi günün eserinden ayrı bir saatte gelir. Dilediğiniz zaman kapatabilirsiniz; seriniz bildirime bağlı değildir.",
+    "de": "Die Quiz-Mitteilung kommt zu einer eigenen Uhrzeit, getrennt vom Werk des Tages. Sie können sie jederzeit ausschalten; Ihre Serie hängt nicht davon ab."
+  }
+}

@@ -1,0 +1,40 @@
+{
+  "id": "myth-p",
+  "title": "Paganini and the devil",
+  "year": 1820,
+  "hook": null,
+  "free": true,
+  "cardCount": 4,
+  "piece": "saint-saens-danse-macabre",
+  "composer": "saint",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "Paganini sold his soul to the devil in exchange for his violin playing.",
+      "status": "L"
+    },
+    {
+      "kind": "verdict",
+      "text": "In Vienna a listener claimed to have seen the devil guiding his bow. Paganini answered in a letter printed in the Paris *Revue musicale*, and even published a letter from his mother to show he had human parents.",
+      "status": "P",
+      "verdict": "myth",
+      "label": "A legend, and one he did not always discourage"
+    },
+    {
+      "kind": "listen",
+      "text": "The legend outlived him. He died in Nice in 1840 without the last rites, and the bishop refused him burial in consecrated ground; his body waited years for a grave. In music the devil’s fiddler lives on: Death tunes his violin to “the devil in music” in Saint-Saëns.",
+      "status": "D",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "Paganini to F.-J. Fétis, *Revue musicale*",
+        "G. Grove (ed.), *A Dictionary of Music and Musicians* (1900)"
+      ]
+    }
+  ]
+}

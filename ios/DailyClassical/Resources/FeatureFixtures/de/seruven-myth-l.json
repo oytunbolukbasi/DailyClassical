@@ -1,0 +1,41 @@
+{
+  "id": "myth-l",
+  "title": "Salieri vergiftete Mozart",
+  "year": 1790,
+  "hook": null,
+  "free": true,
+  "cardCount": 4,
+  "piece": "salieri-requiem",
+  "composer": "salieri",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "Salieri hat Mozart aus Neid vergiftet.",
+      "status": "L"
+    },
+    {
+      "kind": "verdict",
+      "text": "Es gibt keinen Beweis, und Mozarts Symptome deuten nicht auf Gift. Das Gerücht verbreitete sich erst Jahrzehnte später. 1823 soll sich der alte, verwirrte Salieri selbst bezichtigt haben; sein früherer Schüler Ignaz Moscheles hielt fest, dass er es bestritt.",
+      "status": "P",
+      "verdict": "myth",
+      "label": "Mythos"
+    },
+    {
+      "kind": "listen",
+      "text": "Sie konkurrierten um Stellen, doch 1785 schrieben sie gemeinsam eine Kantate, die 2016 wiederentdeckt wurde. Im Oktober 1791 nahm Mozart Salieri in die *Zauberflöte* mit und berichtete von einem „Bravo“ nach jeder Nummer. Den Rest besorgten Puschkin, Rimski-Korsakow und *Amadeus*.",
+      "status": "D",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "Mozart to Constanze, 14 October 1791",
+        "Salieri and Mozart, *Per la ricuperata salute di Ofelia* (Artaria, 1785)",
+        "*Aus Moscheles’ Leben* (1872)"
+      ]
+    }
+  ]
+}

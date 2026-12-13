@@ -1,7 +1,7 @@
 import Foundation
 
 /// Anonymous usage counts for the admin page (POST /v1/events, backend routes/events.ts): days the
-/// app was opened, piece pages opened, "Open in Spotify" taps, the rating card and the widget tip shown and answered. The install id is a random UUID made
+/// app was opened, piece pages opened, "Open in Spotify" taps, quizzes started and finished, Serüven stories opened and read to the end, the rating card and the widget tip shown and answered. The install id is a random UUID made
 /// here on first launch; it is never tied to the account, the device or an advertising id, and no
 /// other data is sent. Test builds (Xcode, TestFlight) are flagged so the counts leave them out.
 /// Events wait in UserDefaults until a send succeeds, so offline use is counted later.
@@ -13,6 +13,11 @@ final class Analytics {
         let type: String
         let day: String
         let pieceId: String?
+        // Daily Quiz and Serüven (1.7): quiz_start / quiz_complete, story_open / story_complete.
+        var quizNumber: Int? = nil
+        var quizKind: String? = nil
+        var score: Int? = nil
+        var storyId: String? = nil
     }
 
     private let defaults = UserDefaults.standard
@@ -58,6 +63,20 @@ final class Analytics {
     /// The widget tip was shown, "Got it" (`.yes`) or "Later" (Features/WidgetTip).
     func widgetPrompt(_ action: PromptAction) { record(Event(type: "widget_prompt_\(action.rawValue)", day: Self.today(), pieceId: nil)) }
 
+    /// A quiz round began: the daily quiz or a past day by its number, a quick round by kind only.
+    func quizStart(number: Int?, kind: QuizKind) {
+        record(Event(type: "quiz_start", day: Self.today(), pieceId: nil, quizNumber: number, quizKind: kind.rawValue))
+    }
+
+    /// A quiz round was finished, with its score out of 5.
+    func quizComplete(number: Int?, kind: QuizKind, score: Int) {
+        record(Event(type: "quiz_complete", day: Self.today(), pieceId: nil, quizNumber: number, quizKind: kind.rawValue, score: score))
+    }
+
+    /// A Serüven moment or myth was opened, or its last card reached.
+    func storyOpened(_ id: String) { record(Event(type: "story_open", day: Self.today(), pieceId: nil, storyId: id)) }
+    func storyCompleted(_ id: String) { record(Event(type: "story_complete", day: Self.today(), pieceId: nil, storyId: id)) }
+
     private func record(_ event: Event) {
         queue.append(event)
         if queue.count > 300 { queue.removeFirst(queue.count - 300) }
@@ -89,9 +108,13 @@ final class Analytics {
             "appVersion": AppVersion.current,
             "locale": Locale.current.language.languageCode?.identifier ?? "en",
             "test": TestBuild.isActive,
-            "events": batch.map { e -> [String: String] in
-                var d = ["type": e.type, "day": e.day]
+            "events": batch.map { e -> [String: Any] in
+                var d: [String: Any] = ["type": e.type, "day": e.day]
                 if let p = e.pieceId { d["pieceId"] = p }
+                if let n = e.quizNumber { d["quizNumber"] = n }
+                if let k = e.quizKind { d["quizKind"] = k }
+                if let s = e.score { d["score"] = s }
+                if let id = e.storyId { d["storyId"] = id }
                 return d
             },
         ]

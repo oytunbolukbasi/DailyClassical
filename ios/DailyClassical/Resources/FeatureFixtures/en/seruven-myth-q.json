@@ -1,0 +1,39 @@
+{
+  "id": "myth-q",
+  "title": "The Minute Waltz",
+  "year": 1840,
+  "hook": null,
+  "free": true,
+  "cardCount": 4,
+  "piece": "chopin-piano-sonata-3",
+  "composer": "chopin",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "Chopin’s “Minute Waltz” is meant to last one minute.",
+      "status": "L"
+    },
+    {
+      "kind": "verdict",
+      "text": "“Minute” here means small. The nickname is not Chopin’s; he wrote the waltz in 1847, the first of three published as his Op. 64, and dedicated it to Countess Delfina Potocka. Played well, it lasts between one and a half and two and a half minutes.",
+      "status": "P",
+      "verdict": "myth",
+      "label": "Myth"
+    },
+    {
+      "kind": "listen",
+      "text": "In French it is the “little dog waltz”: the story goes that Chopin watched George Sand’s dog chasing its tail. That one is unproven too. From the same years at Sand’s house in Nohant comes his Third Sonata.",
+      "status": "L",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "F. Chopin, *Trois Valses*, Op. 64 (Breitkopf & Härtel, 1847)"
+      ]
+    }
+  ]
+}

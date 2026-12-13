@@ -1,0 +1,40 @@
+{
+  "id": "myth-o",
+  "title": "Beethoven’s ear trumpet",
+  "year": 1810,
+  "hook": null,
+  "free": true,
+  "cardCount": 4,
+  "piece": "beethoven-piano-sonata-32",
+  "composer": "beethoven",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "Beethoven composed with an ear trumpet.",
+      "status": "P"
+    },
+    {
+      "kind": "verdict",
+      "text": "He did own ear trumpets, made around 1813 by Johann Nepomuk Mälzel, the man behind the metronome. Several survive, most in the Beethoven-Haus in Bonn. But they were for conversation, and they helped less and less.",
+      "status": "P",
+      "verdict": "half",
+      "label": "Half true"
+    },
+    {
+      "kind": "listen",
+      "text": "He composed at his desk, in sketchbooks, hearing the music in his head. By 1818 visitors were writing their side of the talk in notebooks. A wooden rod between his teeth, touching the piano, is often mentioned too: plausible, but poorly documented.",
+      "status": "L",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "ear trumpets by J. N. Mälzel (Beethoven-Haus Bonn)",
+        "Beethoven’s sketchbooks and conversation books (Staatsbibliothek zu Berlin)"
+      ]
+    }
+  ]
+}

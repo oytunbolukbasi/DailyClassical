@@ -1,0 +1,91 @@
+{
+  "id": "beethoven-a",
+  "title": "Das Heiligenstädter Testament",
+  "place": "Heiligenstadt bei Wien · 6. Oktober 1802",
+  "year": 1802,
+  "free": false,
+  "hook": {
+    "url": "fixture:hooks/beethoven-a.jpg",
+    "thumbUrl": "fixture:hooks/beethoven-a.jpg",
+    "width": 720,
+    "height": 1280,
+    "placeholderColor": null
+  },
+  "cardCount": 9,
+  "piece": "beethoven-piano-concerto-3",
+  "letter": "A",
+  "myth": false,
+  "composer": "beethoven",
+  "composerName": "Ludwig van Beethoven",
+  "cards": [
+    {
+      "kind": "hook",
+      "text": "Beethoven, 31 Jahre alt, schreibt seinen Brüdern einen Brief, den er nie abschicken wird.",
+      "status": "D"
+    },
+    {
+      "kind": "text",
+      "text": "Seit etwa vier Jahren ließ sein Gehör nach, und nur wenigen Freunden hatte er sich anvertraut. Im Frühjahr 1802 schickte ihn sein Arzt Johann Adam Schmidt zur Erholung aus der Stadt, nach Heiligenstadt, in ein Weindorf vor Wien.",
+      "status": "P",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beethoven_Hornemann.jpg?width=900",
+        "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Beethoven_Hornemann.jpg?width=900",
+        "width": null,
+        "height": null,
+        "placeholderColor": null,
+        "credit": "Christian Horneman, miniature portrait of Beethoven, 1803 (watercolour on ivory)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    },
+    {
+      "kind": "text",
+      "text": "Er richtete den Brief an seine Brüder: Carl nannte er beim Namen, wo Johanns Name stehen sollte, ließ er eine Lücke. Sie sollten verstehen, warum er so kalt und verschlossen wirkte. Er brachte es nicht über sich, zu sagen: „sprecht lauter, schreyt, denn ich bin Taub“.",
+      "status": "D",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beethoven_Heiligenstaedter_Testament.jpg?width=900",
+        "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Beethoven_Heiligenstaedter_Testament.jpg?width=900",
+        "width": null,
+        "height": null,
+        "placeholderColor": null,
+        "credit": "First page of the Testament",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    },
+    {
+      "kind": "text",
+      "text": "Am schlimmsten waren die Spaziergänge auf dem Land. Jemand neben ihm hörte von weitem eine Flöte oder einen Hirten singen, und er hörte nichts. Solche Augenblicke, schrieb er, hätten ihn fast dazu gebracht, sein Leben selbst zu beenden.",
+      "status": "D"
+    },
+    {
+      "kind": "quote",
+      "text": "„nur sie die Kunst, sie hielt mich zurück“",
+      "status": "D",
+      "original": "„nur sie die Kunst, sie hielt mich zurück“",
+      "attribution": "Beethoven, Heiligenstadt, 6. Oktober 1802"
+    },
+    {
+      "kind": "text",
+      "text": "Er könne die Welt nicht verlassen, fuhr er fort, bevor er alles hervorgebracht habe, wozu er sich berufen fühle. Die Geduld wolle er nun zur Führerin wählen. Vier Tage später fügte er einen kurzen Abschied hinzu.",
+      "status": "D"
+    },
+    {
+      "kind": "text",
+      "text": "Dann legte er die Blätter beiseite. Niemand las sie, bis Freunde im März 1827, nach seinem Tod, seine Papiere ordneten und sie fanden. Im Oktober desselben Jahres wurden sie gedruckt, ein Vierteljahrhundert nach ihrer Niederschrift.",
+      "status": "D"
+    },
+    {
+      "kind": "listen",
+      "text": "Ein halbes Jahr später, am 5. April 1803, trat er in Wien als Solist seines 3. Klavierkonzerts auf.",
+      "status": "D",
+      "piece": "beethoven-piano-concerto-3"
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "Beethoven’s letter to his brothers, 6 and 10 October 1802 (Staats- und Universitätsbibliothek Hamburg)",
+        "Beethoven, *Briefwechsel*, ed. S. Brandenburg (1996), No. 106",
+        "*Beethoven’s Letters*, trans. Lady Wallace (1866)"
+      ]
+    }
+  ]
+}

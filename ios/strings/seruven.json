@@ -1,0 +1,306 @@
+{
+  "seruven.name": {
+    "en": "The Composer’s Journey",
+    "tr": "Bestecinin Serüveni",
+    "de": "Lebenswege"
+  },
+  "seruven.intro": {
+    "en": "Moments from composers’ lives: letters, premieres, turning points. Each one is a few minutes’ read.",
+    "tr": "Bestecilerin hayatından anlar: mektuplar, prömiyerler, kırılma noktaları. Her an birkaç dakikalık bir okuma.",
+    "de": "Momente aus dem Leben der Komponisten: Briefe, Uraufführungen, Wendepunkte. Jeder ist eine Lektüre von wenigen Minuten."
+  },
+  "seruven.featured": {
+    "en": "Featured moment",
+    "tr": "Öne çıkan an",
+    "de": "Ausgewählter Moment"
+  },
+  "seruven.myths.title": {
+    "en": "Myth or fact?",
+    "tr": "Efsane mi, gerçek mi?",
+    "de": "Mythos oder Wahrheit?"
+  },
+  "seruven.myths.intro": {
+    "en": "Famous stories about composers, checked against the sources.",
+    "tr": "Besteciler hakkında bilinen hikâyeler, kaynaklarla karşılaştırıldı.",
+    "de": "Bekannte Geschichten über Komponisten, an den Quellen geprüft."
+  },
+  "seruven.all": {
+    "en": "See all ›",
+    "tr": "Tümü ›",
+    "de": "Alle ›"
+  },
+  "seruven.composers": {
+    "en": "Composers",
+    "tr": "Besteciler",
+    "de": "Komponisten"
+  },
+  "seruven.composers.all %lld": {
+    "en": "All composers (%lld) ›",
+    "tr": "Bütün besteciler (%lld) ›",
+    "de": "Alle Komponisten (%lld) ›"
+  },
+  "seruven.composer.all %@ %@": {
+    "en": "All %2$@ moments ›",
+    "tr": "%1$@ tüm anları ›",
+    "de": "Alle Momente von %2$@ ›"
+  },
+  "seruven.read": {
+    "en": "Read",
+    "tr": "Okundu",
+    "de": "Gelesen"
+  },
+  "seruven.free": {
+    "en": "Free",
+    "tr": "Ücretsiz",
+    "de": "Kostenlos"
+  },
+  "seruven.expanded": {
+    "en": "Expanded",
+    "tr": "Açık",
+    "de": "Aufgeklappt"
+  },
+  "seruven.collapsed": {
+    "en": "Collapsed",
+    "tr": "Kapalı",
+    "de": "Zugeklappt"
+  },
+  "seruven.tile.read %@": {
+    "en": "Read · %@",
+    "tr": "Okundu · %@",
+    "de": "Gelesen · %@"
+  },
+  "seruven.tile.meta": {
+    "en": "Moments from composers’ lives",
+    "tr": "Bestecilerin hayatından anlar",
+    "de": "Momente aus Komponistenleben"
+  },
+  "seruven.error.title": {
+    "en": "This didn’t load",
+    "tr": "Yüklenemedi",
+    "de": "Das wurde nicht geladen"
+  },
+  "seruven.error.message": {
+    "en": "Please check your connection and try again.",
+    "tr": "Lütfen bağlantınızı kontrol edip tekrar deneyin.",
+    "de": "Bitte prüfen Sie Ihre Verbindung und versuchen Sie es erneut."
+  },
+  "seruven.bridge.title": {
+    "en": "This piece’s story",
+    "tr": "Bu eserin hikâyesi",
+    "de": "Die Geschichte dieses Werks"
+  },
+  "seruven.legend": {
+    "en": "Legend",
+    "tr": "Rivayet",
+    "de": "Legende"
+  },
+  "seruven.listen.label": {
+    "en": "Listen now",
+    "tr": "Şimdi dinle",
+    "de": "Jetzt hören"
+  },
+  "seruven.listen.open": {
+    "en": "Open piece",
+    "tr": "Eseri aç",
+    "de": "Werk öffnen"
+  },
+  "seruven.lock.title": {
+    "en": "The rest of this moment is in Premium",
+    "tr": "Bu anın devamı Premium’da",
+    "de": "Der Rest dieses Moments gehört zu Premium"
+  },
+  "seruven.lock.message": {
+    "en": "Each composer’s first moment and every “Myth or fact?” are free. The other moments come with Premium.",
+    "tr": "Her bestecinin ilk anı ve bütün “Efsane mi, gerçek mi?” kartları ücretsiz. Diğer anları Premium ile okuyabilirsiniz.",
+    "de": "Der erste Moment jedes Komponisten und alle „Mythos oder Wahrheit?“ sind kostenlos. Die übrigen Momente lesen Sie mit Premium."
+  },
+  "seruven.lock.seePremium": {
+    "en": "See Premium",
+    "tr": "Premium’u gör",
+    "de": "Premium ansehen"
+  },
+  "seruven.lock.back": {
+    "en": "Back to free moments",
+    "tr": "Ücretsiz anlara dön",
+    "de": "Zurück zu den kostenlosen Momenten"
+  },
+  "seruven.quote.original": {
+    "en": "Original text",
+    "tr": "Özgün metin",
+    "de": "Originaltext"
+  },
+  "seruven.tapToContinue": {
+    "en": "Tap to continue",
+    "tr": "Devam etmek için dokunun",
+    "de": "Zum Weiterlesen tippen"
+  },
+  "seruven.sources": {
+    "en": "Sources",
+    "tr": "Kaynaklar",
+    "de": "Quellen"
+  },
+  "seruven.images": {
+    "en": "Images",
+    "tr": "Görseller",
+    "de": "Bilder"
+  },
+  "seruven.images.hook": {
+    "en": "Hook illustration: DailyClassical. Archive images are in the public domain, via Wikimedia Commons, unless noted.",
+    "tr": "Kanca illüstrasyonu: DailyClassical. Arşiv görselleri, aksi belirtilmedikçe kamu malı, Wikimedia Commons aracılığıyla.",
+    "de": "Einstiegsillustration: DailyClassical. Archivbilder gemeinfrei über Wikimedia Commons, sofern nicht anders angegeben."
+  },
+  "seruven.next.title": {
+    "en": "Next moment",
+    "tr": "Sıradaki an",
+    "de": "Nächster Moment"
+  },
+  "seruven.nextMyth": {
+    "en": "Next myth",
+    "tr": "Sıradaki efsane",
+    "de": "Nächster Mythos"
+  },
+  "seruven.next": {
+    "en": "Next card",
+    "tr": "Sonraki kart",
+    "de": "Nächste Karte"
+  },
+  "seruven.previous": {
+    "en": "Previous card",
+    "tr": "Önceki kart",
+    "de": "Vorherige Karte"
+  },
+  "seruven.progress %lld %lld": {
+    "en": "Card %1$lld of %2$lld",
+    "tr": "Kart %1$lld / %2$lld",
+    "de": "Karte %1$lld von %2$lld"
+  },
+  "seruven.listen.meta %@ %lld": {
+    "en": "%1$@ · About %2$lld minutes",
+    "tr": "%1$@ · Yaklaşık %2$lld dakika",
+    "de": "%1$@ · Etwa %2$lld Minuten"
+  },
+  "seruven.cards %lld": {
+    "en": "%#@cards@",
+    "tr": "%lld kart",
+    "de": "%#@cards@",
+    "plurals": {
+      "cards": {
+        "arg": 1,
+        "en": {
+          "one": "%arg card",
+          "other": "%arg cards"
+        },
+        "de": {
+          "one": "%arg Karte",
+          "other": "%arg Karten"
+        }
+      }
+    }
+  },
+  "seruven.moments %lld": {
+    "en": "%#@m@",
+    "tr": "%lld an",
+    "de": "%#@m@",
+    "plurals": {
+      "m": {
+        "arg": 1,
+        "en": {
+          "one": "%arg moment",
+          "other": "%arg moments"
+        },
+        "de": {
+          "one": "%arg Moment",
+          "other": "%arg Momente"
+        }
+      }
+    }
+  },
+  "seruven.composer.meta %lld": {
+    "en": "%#@m@",
+    "tr": "%lld an",
+    "de": "%#@m@",
+    "plurals": {
+      "m": {
+        "arg": 1,
+        "en": {
+          "one": "%arg moment",
+          "other": "%arg moments"
+        },
+        "de": {
+          "one": "%arg Moment",
+          "other": "%arg Momente"
+        }
+      }
+    }
+  },
+  "seruven.composer.metaRead %lld %lld": {
+    "en": "%1$#@m@ · %2$lld read",
+    "tr": "%1$lld an · %2$lld okundu",
+    "de": "%1$#@m@ · %2$lld gelesen",
+    "plurals": {
+      "m": {
+        "arg": 1,
+        "en": {
+          "one": "%arg moment",
+          "other": "%arg moments"
+        },
+        "de": {
+          "one": "%arg Moment",
+          "other": "%arg Momente"
+        }
+      }
+    }
+  },
+  "seruven.readCount %lld": {
+    "en": "%lld read",
+    "tr": "%lld okundu",
+    "de": "%lld gelesen"
+  },
+  "seruven.momentsLink %lld": {
+    "en": "%#@m@ ›",
+    "tr": "%lld an ›",
+    "de": "%#@m@ ›",
+    "plurals": {
+      "m": {
+        "arg": 1,
+        "en": {
+          "one": "%arg moment",
+          "other": "%arg moments"
+        },
+        "de": {
+          "one": "%arg Moment",
+          "other": "%arg Momente"
+        }
+      }
+    }
+  },
+  "seruven.bridge.meta %lld %lld": {
+    "en": "%1$#@cards@ · about %2$#@min@",
+    "tr": "%1$lld kart · yaklaşık %2$lld dakika",
+    "de": "%1$#@cards@ · etwa %2$#@min@",
+    "plurals": {
+      "cards": {
+        "arg": 1,
+        "en": {
+          "one": "%arg card",
+          "other": "%arg cards"
+        },
+        "de": {
+          "one": "%arg Karte",
+          "other": "%arg Karten"
+        }
+      },
+      "min": {
+        "arg": 2,
+        "en": {
+          "one": "%arg minute",
+          "other": "%arg minutes"
+        },
+        "de": {
+          "one": "%arg Minute",
+          "other": "%arg Minuten"
+        }
+      }
+    }
+  }
+}

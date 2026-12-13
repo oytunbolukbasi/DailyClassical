@@ -1,0 +1,46 @@
+{
+  "id": "myth-d",
+  "title": "„So pocht das Schicksal an die Pforte“",
+  "year": 1800,
+  "hook": {
+    "url": "fixture:hooks/myth-d.jpg",
+    "thumbUrl": "fixture:hooks/myth-d.jpg",
+    "width": 720,
+    "height": 1280,
+    "placeholderColor": null
+  },
+  "free": true,
+  "cardCount": 4,
+  "piece": "beethoven-symphony-5",
+  "composer": "beethoven",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "Beethoven zeigte auf den Beginn seiner 5. Sinfonie und sagte: „So pocht das Schicksal an die Pforte!“",
+      "status": "L"
+    },
+    {
+      "kind": "verdict",
+      "text": "Einzige Quelle ist Anton Schindler, der Beethoven erst 1814 kennenlernte, Jahre nach der Sinfonie, und den Satz in seiner Biographie überlieferte. 1977 wies Peter Stadlen nach, dass Schindler Einträge in Beethovens Konversationshefte gefälscht hatte.",
+      "status": "D",
+      "verdict": "myth",
+      "label": "Wohl ein Mythos"
+    },
+    {
+      "kind": "listen",
+      "text": "Beethovens Schüler Carl Czerny erzählte es leiser: Der Rhythmus stamme vom Ruf einer Goldammer, den Beethoven auf einem Spaziergang gehört habe. Auch das ist unbewiesen. Die vier Töne brauchen keine der beiden Geschichten.",
+      "status": "P",
+      "piece": "beethoven-symphony-5"
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "Schindler, *Biographie von Ludwig van Beethoven* (3rd ed., 1860)",
+        "P. Stadlen, “Schindler’s Beethoven Forgeries”, *The Musical Times*, 1977"
+      ]
+    }
+  ]
+}

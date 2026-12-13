@@ -1,0 +1,41 @@
+{
+  "id": "myth-f",
+  "title": "Pachelbels Kanon, ein Erfolg seiner Zeit",
+  "year": 1690,
+  "hook": null,
+  "free": true,
+  "cardCount": 4,
+  "piece": "pachelbel-canon",
+  "composer": "pachelbel",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "Pachelbels Kanon war schon zu seinen Lebzeiten ein Erfolg.",
+      "status": "L"
+    },
+    {
+      "kind": "verdict",
+      "text": "Pachelbel war berühmt, aber für seine Orgelmusik. Aus seiner Zeit ist keine Abschrift des Kanons erhalten: Die einzige Quelle ist eine Kopie von etwa 1840, heute in Berlin. Wann er ihn schrieb, weiß niemand.",
+      "status": "D",
+      "verdict": "myth",
+      "label": "Soweit wir wissen, ein Mythos"
+    },
+    {
+      "kind": "listen",
+      "text": "Gedruckt wurde er erstmals 1919, die erste Aufnahme entstand 1938. Berühmt wurde er durch eine langsame, üppige Einspielung des Kammerorchesters von Jean-François Paillard aus dem Jahr 1968. Ende der 1970er-Jahre war er überall zu hören, von Hochzeiten bis zur Werbung.",
+      "status": "D",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "Berlin State Library, Mus.ms. 16481/8",
+        "G. Beckmann’s edition (1919)",
+        "Jean-François Paillard Chamber Orchestra, recording (Erato, 1968)"
+      ]
+    }
+  ]
+}

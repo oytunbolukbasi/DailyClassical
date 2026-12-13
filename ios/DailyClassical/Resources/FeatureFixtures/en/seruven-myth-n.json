@@ -1,0 +1,42 @@
+{
+  "id": "myth-n",
+  "title": "“Für Elise” was for Therese",
+  "year": 1810,
+  "hook": null,
+  "free": true,
+  "cardCount": 4,
+  "piece": "beethoven-egmont-overture",
+  "composer": "beethoven",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "“Für Elise” was really written for Therese Malfatti.",
+      "status": "P"
+    },
+    {
+      "kind": "verdict",
+      "text": "The manuscript is lost. Our only source is Ludwig Nohl, who copied it in 1865 and printed it in 1867, dated 27 April 1810, “Für Elise”. The scholar Max Unger later suggested that Nohl had misread “Therese”.",
+      "status": "D",
+      "verdict": "unknown",
+      "label": "Nobody knows"
+    },
+    {
+      "kind": "listen",
+      "text": "For Therese: she was Beethoven’s pupil, and the lost manuscript seems to have passed through her papers. Against: two other candidates. Klaus Martin Kopitz argued for the singer Elisabeth Röckel, known as Elise (2010); Rita Steblin, cautiously, for the young Elise Barensfeld (2014). From the same year, 1810:",
+      "status": "D",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "L. Nohl, *Neue Briefe Beethovens* (1867)",
+        "M. Lorenz on Babette Bredl (2011)",
+        "K. M. Kopitz (2010)",
+        "R. Steblin (2014)"
+      ]
+    }
+  ]
+}

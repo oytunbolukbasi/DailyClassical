@@ -1,0 +1,40 @@
+{
+  "id": "myth-s",
+  "title": "The *Rite of Spring* riot",
+  "year": 1913,
+  "hook": null,
+  "free": true,
+  "cardCount": 4,
+  "piece": "stravinsky-firebird-suite",
+  "composer": "stravinsky",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "The premiere of Stravinsky’s *Rite of Spring* ended in a full-scale riot.",
+      "status": "P"
+    },
+    {
+      "kind": "verdict",
+      "text": "On 29 May 1913, in Paris, there was uproar: laughter, catcalls, shouting matches, noise that at times drowned the orchestra. But the performance went on to the end, with several curtain calls. The word “riot” only took hold about ten years later.",
+      "status": "D",
+      "verdict": "half",
+      "label": "Half true"
+    },
+    {
+      "kind": "listen",
+      "text": "Some famous details are doubtful: the forty people said to have been thrown out, the police, Saint-Saëns walking out (Stravinsky said he was not there). Many blamed the dancing more than the music. A year later, in a concert, the music alone triumphed.",
+      "status": "P",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "reviews in *Le Figaro* and other Paris papers, May 1913",
+        "R. Taruskin, *Stravinsky and the Russian Traditions* (1996)"
+      ]
+    }
+  ]
+}

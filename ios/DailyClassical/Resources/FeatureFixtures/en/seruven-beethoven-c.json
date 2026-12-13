@@ -1,0 +1,100 @@
+{
+  "id": "beethoven-c",
+  "title": "The Ninth Symphony premiere",
+  "place": "Kärntnertortheater, Vienna · 7 May 1824",
+  "year": 1824,
+  "free": false,
+  "hook": {
+    "url": "fixture:hooks/beethoven-c.jpg",
+    "thumbUrl": "fixture:hooks/beethoven-c.jpg",
+    "width": 720,
+    "height": 1280,
+    "placeholderColor": null
+  },
+  "cardCount": 9,
+  "piece": "beethoven-symphony-9",
+  "letter": "C",
+  "myth": false,
+  "composer": "beethoven",
+  "composerName": "Ludwig van Beethoven",
+  "cards": [
+    {
+      "kind": "hook",
+      "text": "Beethoven stands on stage for his new symphony. He can hardly hear a note of it.",
+      "status": "D"
+    },
+    {
+      "kind": "text",
+      "text": "It was his first time on a concert stage in ten years. The theatre’s music director, Michael Umlauf, conducted. Beethoven stood beside him, setting the tempo for each movement and beating time from his score.",
+      "status": "D",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph_Karl_Stieler%27s_Beethoven_mit_dem_Manuskript_der_Missa_solemnis.jpg?width=900",
+        "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Joseph_Karl_Stieler%27s_Beethoven_mit_dem_Manuskript_der_Missa_solemnis.jpg?width=900",
+        "width": null,
+        "height": null,
+        "placeholderColor": null,
+        "credit": "Joseph Karl Stieler, Beethoven with the Manuscript of the Missa solemnis, 1820",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    },
+    {
+      "kind": "text",
+      "text": "The orchestra was nearly twice its usual size, and there had been only two full rehearsals. Beethoven had chosen the young soloists himself, among them the soprano Henriette Sontag, 18, and the contralto Caroline Unger, 20.",
+      "status": "D",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Karoline_Unger.-Sabathier_Litho.JPG?width=900",
+        "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Karoline_Unger.-Sabathier_Litho.JPG?width=900",
+        "width": null,
+        "height": null,
+        "placeholderColor": null,
+        "credit": "Josef Kriehuber, lithograph portrait of Caroline Unger, 1839, Albertina, Vienna (Wurzbach No. 2301)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    },
+    {
+      "kind": "quote",
+      "text": "“O friends, not these sounds!”",
+      "status": "D",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Ninth_Symphony_original.png?width=900",
+        "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Ninth_Symphony_original.png?width=900",
+        "width": null,
+        "height": null,
+        "placeholderColor": null,
+        "credit": "Page 12 of the autograph score, Staatsbibliothek zu Berlin",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      },
+      "original": "„O Freunde, nicht diese Töne!“",
+      "attribution": "Beethoven’s own words, which open the singing in the finale"
+    },
+    {
+      "kind": "text",
+      "text": "When the music stopped, the hall broke into applause. Beethoven, still facing the orchestra, did not know. Someone turned him round, and he saw hats and handkerchiefs waving in the air.",
+      "status": "P"
+    },
+    {
+      "kind": "text",
+      "text": "Who turned him, and when? Witnesses differ. Some put the moment after the scherzo, in the middle of the symphony; others at the very end. Caroline Unger told the writer George Grove in 1869 that it was at the close, and that she turned him.",
+      "status": "P"
+    },
+    {
+      "kind": "text",
+      "text": "On the rest the reports agree. The audience cheered again and again, and waved so that the man who could not hear the applause could at least see it.",
+      "status": "D"
+    },
+    {
+      "kind": "listen",
+      "text": "Hear what the audience heard that night, and Beethoven did not.",
+      "piece": "beethoven-symphony-9"
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "report in the Vienna *Theater-Zeitung*, 1824",
+        "George Grove, *Beethoven’s Ninth Symphony* (1882), after Caroline Unger",
+        "A. W. Thayer, *Life of Beethoven*",
+        "Beethoven’s score (Staatsbibliothek zu Berlin)"
+      ]
+    }
+  ]
+}

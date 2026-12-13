@@ -10,6 +10,8 @@ struct DailyClassicalApp: App {
     @State private var session = SessionStore()
     @State private var entitlements = EntitlementStore()
     @State private var router = AppRouter()
+    @State private var quiz = QuizStore()
+    @State private var seruven = SeruvenStore()
     @Environment(\.scenePhase) private var scenePhase
 
     var body: some Scene {
@@ -21,6 +23,8 @@ struct DailyClassicalApp: App {
                 .environment(session)
                 .environment(entitlements)
                 .environment(router)
+                .environment(quiz)
+                .environment(seruven)
                 // One switch drives every Text lookup, date/number format and the API locale.
                 .environment(\.locale, language.locale)
                 .preferredColorScheme(appearance.theme.colorScheme)
@@ -29,6 +33,13 @@ struct DailyClassicalApp: App {
                     await content.reload(language: language.code)
                     // Reminders name each day's piece in the app's language.
                     await ReminderScheduler.refresh(language: language.code)
+                }
+                // Daily Quiz and Serüven (1.7).
+                .task(id: language.code) {
+                    async let q: Void = quiz.reload(language: language.code)
+                    async let s: Void = seruven.reload(language: language.code)
+                    _ = await (q, s)
+                    await QuizReminder.refresh(language: language.code)
                 }
                 .task {
                     // The widget fetches its own feed only when this build reads the API (debug builds
@@ -54,6 +65,11 @@ struct DailyClassicalApp: App {
                     Analytics.shared.appBecameActive()
                     // Keep the next days' reminders in step with the schedule (at most hourly).
                     Task { await ReminderScheduler.refresh(language: language.code) }
+                    // A new day: today's quiz, and the quiz reminders' streak line.
+                    Task {
+                        await quiz.refreshIfNewDay()
+                        await QuizReminder.refresh(language: language.code)
+                    }
                 }
                 // Push registration (Core/Services/PushNotifications.swift): only with permission.
                 .task(id: "\(language.code)|\(entitlements.isPremium)|\(session.userID ?? "-")|\(scenePhase == .active)") {

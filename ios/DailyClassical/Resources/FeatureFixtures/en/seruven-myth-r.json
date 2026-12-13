@@ -1,0 +1,40 @@
+{
+  "id": "myth-r",
+  "title": "The *1812* cannons",
+  "year": 1882,
+  "hook": null,
+  "free": true,
+  "cardCount": 4,
+  "piece": "tchaikovsky-1812-overture",
+  "composer": "tchaikovsky",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "Real cannons were fired at the premiere of Tchaikovsky’s *1812* Overture.",
+      "status": "L"
+    },
+    {
+      "kind": "verdict",
+      "text": "The premiere, in Moscow on 20 August 1882, took place in a tent near the unfinished Cathedral of Christ the Saviour. A grand open-air version, with cannon fired from an electric switchboard, was planned but never happened.",
+      "status": "D",
+      "verdict": "myth",
+      "label": "Probably a myth"
+    },
+    {
+      "kind": "listen",
+      "text": "Tchaikovsky’s note in the score says the “cannon” is the theatre’s instrument for a cannon shot, a large drum. Real artillery is a later habit; the app’s 1979 recording uses it. He expected the piece to be “very loud and noisy”, and written without love.",
+      "status": "D",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "Tchaikovsky to Nadezhda von Meck, 1880",
+        "score of *1812* (Jurgenson, 1882)"
+      ]
+    }
+  ]
+}

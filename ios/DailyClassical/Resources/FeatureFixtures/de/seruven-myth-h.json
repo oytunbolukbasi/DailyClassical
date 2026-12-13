@@ -1,0 +1,40 @@
+{
+  "id": "myth-h",
+  "title": "Albinonis Adagio",
+  "year": 1950,
+  "hook": null,
+  "free": true,
+  "cardCount": 4,
+  "piece": "albinoni-concerto-op-7-3",
+  "composer": "albinoni",
+  "myth": true,
+  "composerName": null,
+  "place": null,
+  "cards": [
+    {
+      "kind": "claim",
+      "text": "Das berühmte Adagio g-Moll stammt von Albinoni.",
+      "status": "L"
+    },
+    {
+      "kind": "verdict",
+      "text": "Veröffentlicht wurde das Adagio 1958 von Remo Giazotto, einem italienischen Musikwissenschaftler, der ein Buch über Albinoni geschrieben hatte. Er gab an, es beruhe auf einem Fragment aus der Dresdner Landesbibliothek: einer Basslinie und ein paar Takten Melodie.",
+      "status": "D",
+      "verdict": "myth",
+      "label": "Größtenteils ein Mythos"
+    },
+    {
+      "kind": "listen",
+      "text": "Das Fragment hat Giazotto nie vorgelegt, und in der Bibliothek fand sich keine Spur davon. Schon sein Titel von 1958 schrieb Albinoni nur zwei Themen und einen bezifferten Bass zu. Den echten Albinoni hören Sie in einem Oboenkonzert von 1715, hier auf der Trompete gespielt.",
+      "status": "D",
+      "piece": null
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "R. Giazotto, *Adagio in sol minore* (Ricordi, 1958)",
+        "W. D. Lugert and V. Schütz, article in *Praxis des Musikunterrichts* (1998), with the library’s letter of 1990"
+      ]
+    }
+  ]
+}

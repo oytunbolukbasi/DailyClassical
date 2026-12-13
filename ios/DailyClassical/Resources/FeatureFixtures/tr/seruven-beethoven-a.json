@@ -1,0 +1,91 @@
+{
+  "id": "beethoven-a",
+  "title": "Heiligenstadt Vasiyeti",
+  "place": "Heiligenstadt, Viyana yakınları · 6 Ekim 1802",
+  "year": 1802,
+  "free": false,
+  "hook": {
+    "url": "fixture:hooks/beethoven-a.jpg",
+    "thumbUrl": "fixture:hooks/beethoven-a.jpg",
+    "width": 720,
+    "height": 1280,
+    "placeholderColor": null
+  },
+  "cardCount": 9,
+  "piece": "beethoven-piano-concerto-3",
+  "letter": "A",
+  "myth": false,
+  "composer": "beethoven",
+  "composerName": "Ludwig van Beethoven",
+  "cards": [
+    {
+      "kind": "hook",
+      "text": "31 yaşındaki Beethoven, kardeşlerine hiç göndermeyeceği bir mektup yazıyor.",
+      "status": "D"
+    },
+    {
+      "kind": "text",
+      "text": "İşitmesi yaklaşık dört yıldır zayıflıyordu ve bunu yalnızca birkaç arkadaşına açmıştı. 1802 baharında doktoru Johann Adam Schmidt, dinlenmesi için onu şehirden uzaklaştırıp bağlarla çevrili bir köy olan Heiligenstadt’a gönderdi.",
+      "status": "P",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beethoven_Hornemann.jpg?width=900",
+        "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Beethoven_Hornemann.jpg?width=900",
+        "width": null,
+        "height": null,
+        "placeholderColor": null,
+        "credit": "Christian Horneman, miniature portrait of Beethoven, 1803 (watercolour on ivory)",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    },
+    {
+      "kind": "text",
+      "text": "Mektubu kardeşlerine yazdı: Carl’ın adı yerindeydi, Johann’ınkinin yerinde ise bir boşluk vardı. Neden soğuk ve içine kapanık göründüğünü anlamalarını istiyordu. İnsanlara “Daha yüksek sesle konuşun, bağırın, ben sağırım!” demeye bir türlü dili varmıyordu.",
+      "status": "D",
+      "image": {
+        "url": "https://commons.wikimedia.org/wiki/Special:FilePath/Beethoven_Heiligenstaedter_Testament.jpg?width=900",
+        "thumbUrl": "https://commons.wikimedia.org/wiki/Special:FilePath/Beethoven_Heiligenstaedter_Testament.jpg?width=900",
+        "width": null,
+        "height": null,
+        "placeholderColor": null,
+        "credit": "First page of the Testament",
+        "licenseUrl": "https://creativecommons.org/publicdomain/mark/1.0/"
+      }
+    },
+    {
+      "kind": "text",
+      "text": "En zoru kır yürüyüşleriydi. Yanındaki biri uzaktan bir flüt ya da şarkı söyleyen bir çoban duyuyor, kendisi hiçbir şey duymuyordu. Yazdığına göre böyle anlar onu neredeyse kendi canına kıymaya götürmüştü.",
+      "status": "D"
+    },
+    {
+      "kind": "quote",
+      "text": "“Beni yalnızca o, sanat alıkoydu.”",
+      "status": "D",
+      "original": "„nur sie die Kunst, sie hielt mich zurück“",
+      "attribution": "Beethoven, Heiligenstadt, 6 Ekim 1802"
+    },
+    {
+      "kind": "text",
+      "text": "İçinde olduğunu hissettiği bütün müziği ortaya koymadan dünyadan ayrılamazdı, diye devam etti. Bundan sonra sabrı kendine rehber edinecekti. Dört gün sonra mektuba kısa bir veda notu ekledi.",
+      "status": "D"
+    },
+    {
+      "kind": "text",
+      "text": "Sonra sayfaları kaldırdı. Mart 1827’ye, ölümünden sonra kâğıtlarını düzenleyen dostları onları bulana dek kimse okumadı. Mektup o yılın ekiminde, yazılışından çeyrek yüzyıl sonra basıldı.",
+      "status": "D"
+    },
+    {
+      "kind": "listen",
+      "text": "Altı ay sonra, 5 Nisan 1803’te Viyana’da 3. Piyano Konçertosu’nun solisti olarak sahneye çıktı.",
+      "status": "D",
+      "piece": "beethoven-piano-concerto-3"
+    },
+    {
+      "kind": "sources",
+      "items": [
+        "Beethoven’s letter to his brothers, 6 and 10 October 1802 (Staats- und Universitätsbibliothek Hamburg)",
+        "Beethoven, *Briefwechsel*, ed. S. Brandenburg (1996), No. 106",
+        "*Beethoven’s Letters*, trans. Lady Wallace (1866)"
+      ]
+    }
+  ]
+}
