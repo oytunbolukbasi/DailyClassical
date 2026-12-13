@@ -81,6 +81,9 @@ struct BrowseHome: View {
             // Daily Quiz and Bestecinin Serüveni (1.7, board K1).
             DiscoverTiles()
                 .padding(.top, 20)
+            // Dinleme Yolları (test build): a stand-in entry while Fable redesigns it.
+            PathsDiscoverEntry()
+                .padding(.top, 20)
             VStack(spacing: 34) {
                 plate(BrowseArt.composersPlate.map { composerPortrait($0) },
                       title: "browse.composers", meta: Text("browse.composers.meta"), route: .composers)

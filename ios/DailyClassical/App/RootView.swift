@@ -121,6 +121,23 @@ struct RootView: View {
             router.tab = .search
             router.searchPath = NavigationPath([BrowseRoute.seruven])
             if let arg { router.story = arg }
+        // Dinleme Yolları (test build): dailyclassical://paths[/<path>[/<step 1-based>|/end]].
+        case "paths":
+            router.sheet = nil
+            router.quiz = nil
+            router.story = nil
+            router.searchQuery = ""
+            router.tab = .search
+            var path = NavigationPath([PathRoute.list])
+            let parts = Array(url.pathComponents.dropFirst())
+            if let id = parts.first {
+                path.append(PathRoute.path(id))
+                if parts.count > 1 {
+                    if parts[1] == "end" { path.append(PathRoute.end(id)) }
+                    else if let n = Int(parts[1]) { path.append(PathRoute.step(id, n - 1)) }
+                }
+            }
+            router.searchPath = path
         // iOS Settings › Notifications › "DailyClassical Notification Settings".
         case "reminders":
             router.sheet = nil
