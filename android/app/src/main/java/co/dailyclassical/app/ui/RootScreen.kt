@@ -1,0 +1,111 @@
+package co.dailyclassical.app.ui
+
+import androidx.annotation.DrawableRes
+import androidx.annotation.StringRes
+import androidx.compose.animation.animateColorAsState
+import androidx.compose.animation.core.tween
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.interaction.MutableInteractionSource
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.statusBarsPadding
+import androidx.compose.foundation.layout.width
+import androidx.compose.foundation.shape.CircleShape
+import androidx.compose.material3.Icon
+import androidx.compose.material3.Text
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableIntStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.saveable.rememberSaveable
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.Role
+import androidx.compose.ui.text.font.FontWeight
+import androidx.compose.ui.unit.dp
+import co.dailyclassical.app.R
+import co.dailyclassical.app.ui.theme.DC
+import co.dailyclassical.app.ui.theme.Spacing
+import co.dailyclassical.app.ui.theme.Typography
+
+private enum class Tab(@StringRes val label: Int, @DrawableRes val icon: Int) {
+    Today(R.string.tab_today, R.drawable.ic_tab_today),
+    Library(R.string.tab_library, R.drawable.ic_tab_library),
+    Discover(R.string.tab_discover, R.drawable.ic_search),
+    Settings(R.string.tab_settings, R.drawable.ic_tab_settings),
+}
+
+/** Phase 0: the four-tab frame from the Android design canvas (N1-Nav). Tab contents come in phase 1. */
+@Composable
+fun RootScreen() {
+    val p = DC.palette
+    var tab by rememberSaveable { mutableIntStateOf(0) }
+    Column(Modifier.fillMaxSize().background(p.background)) {
+        Box(Modifier.weight(1f).fillMaxWidth()) {
+            Column(Modifier.statusBarsPadding().padding(horizontal = Spacing.pageGutter, vertical = 24.dp)) {
+                Text(stringResource(Tab.entries[tab].label), style = Typography.display, color = p.ink)
+                Spacer(Modifier.height(12.dp))
+                Text("Bir günde bir eser.", style = Typography.hookL, color = p.ink2)
+                Spacer(Modifier.height(20.dp))
+                Text(
+                    "Beethoven bu bölümün neredeyse her ölçüsünü ilk dört notadan kurar. Kısa, kısa, kısa, uzun; hem tema hem eşlik bu.",
+                    style = Typography.reading, color = p.ink,
+                )
+                Spacer(Modifier.height(16.dp))
+                Text("ALTYAPI HAZIR", style = Typography.sectionLabel, color = p.accent)
+                Spacer(Modifier.height(8.dp))
+                Text("Inter · gövde metni 15 sp · 1234567890", style = Typography.body15, color = p.ink2)
+            }
+        }
+        BottomBar(selected = tab, onSelect = { tab = it })
+    }
+}
+
+/** 64 dp + navigation inset, paper background, 0.5 dp top rule, 56 × 32 dp indicator (TOKENS.md §4). */
+@Composable
+private fun BottomBar(selected: Int, onSelect: (Int) -> Unit) {
+    val p = DC.palette
+    Row(
+        Modifier.fillMaxWidth().background(p.background)
+            .drawBehind { drawLine(p.rule, Offset(0f, 0f), Offset(size.width, 0f), strokeWidth = 0.5.dp.toPx()) }
+            .navigationBarsPadding().height(64.dp).padding(top = 8.dp),
+        horizontalArrangement = Arrangement.SpaceEvenly,
+    ) {
+        Tab.entries.forEachIndexed { i, t ->
+            val on = i == selected
+            val indicator by animateColorAsState(if (on) p.selected else p.selected.copy(alpha = 0f), tween(200), label = "indicator")
+            Column(
+                Modifier.weight(1f).clickable(
+                    interactionSource = remember { MutableInteractionSource() }, indication = null, role = Role.Tab,
+                ) { onSelect(i) },
+                horizontalAlignment = Alignment.CenterHorizontally,
+            ) {
+                Box(Modifier.width(56.dp).height(32.dp).clip(CircleShape).background(indicator), contentAlignment = Alignment.Center) {
+                    Icon(painterResource(t.icon), contentDescription = null, tint = if (on) p.ink else p.ink2, modifier = Modifier.size(24.dp))
+                }
+                Spacer(Modifier.height(4.dp))
+                Text(
+                    stringResource(t.label),
+                    style = Typography.tabLabel.copy(fontWeight = if (on) FontWeight.SemiBold else FontWeight.Medium),
+                    color = if (on) p.ink else p.ink2,
+                )
+            }
+        }
+    }
+}
