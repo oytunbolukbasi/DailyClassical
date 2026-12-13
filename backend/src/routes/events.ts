@@ -15,7 +15,7 @@ import { enforceRateLimit } from "../lib/rate-limit.js";
  * 1.7: `quiz_start` / `quiz_complete` with `quizKind` ("daily" | "archive" | "quick"), `quizNumber`
  * (daily and archive) and `score` (on completion) → quiz_activity; `story_open` / `story_complete`
  * with `storyId` (a Serüven moment or myth id) → story_activity. For the admin panel's counts of
- * quizzes solved and stories read (the panel itself comes later).
+ * quizzes solved and stories read (routes/admin-engagement.ts).
  */
 export const events = new Hono();
 

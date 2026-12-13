@@ -4,6 +4,7 @@ import { html, raw } from "hono/html";
 import type { HtmlEscapedString } from "hono/utils/html";
 import { jwtVerify, SignJWT } from "jose";
 import { sql } from "../db/client.js";
+import { engagementView, loadEngagement } from "./admin-engagement.js";
 import { env } from "../env.js";
 import { AD_NETWORKS } from "../lib/ad-postback.js";
 import { sendAdminCodeEmail } from "../lib/email.js";
@@ -316,8 +317,8 @@ async function loadDashboard(t: Timings = {}) {
     from ad_postbacks where received_at > now() - interval '90 days'
     group by ad_network_id, coalesce(source_identifier, '—') order by max(received_at) desc limit 50`;
     // Independent queries: run them together (they used to run one after another, ~2 s in all).
-  const [[kpi], [sales], series, schedule, catalogue, prompts, diagTotals, diagGroups, adGroups] = await Promise.all([timed(t, "kpi", kpiQ), timed(t, "sales", salesQ), timed(t, "series", seriesQ), timed(t, "schedule", scheduleQ), timed(t, "catalogue", catalogueQ), timed(t, "prompts", promptsQ), timed(t, "diagTotals", diagTotalsQ), timed(t, "diagGroups", diagGroupsQ), timed(t, "adGroups", adGroupsQ)]);
-  return { today, kpi: kpi!, sales: sales!, series, schedule, catalogue, prompts, diagTotals, diagGroups, adGroups };
+  const [[kpi], [sales], series, schedule, catalogue, prompts, diagTotals, diagGroups, adGroups, engagement] = await Promise.all([timed(t, "kpi", kpiQ), timed(t, "sales", salesQ), timed(t, "series", seriesQ), timed(t, "schedule", scheduleQ), timed(t, "catalogue", catalogueQ), timed(t, "prompts", promptsQ), timed(t, "diagTotals", diagTotalsQ), timed(t, "diagGroups", diagGroupsQ), timed(t, "adGroups", adGroupsQ), loadEngagement(today, (name, q) => timed(t, name, q))]);
+  return { today, kpi: kpi!, sales: sales!, series, schedule, catalogue, prompts, diagTotals, diagGroups, adGroups, engagement };
 }
 
 /**
@@ -446,7 +447,7 @@ function chart(series: { day: string; n: number }[], unit = "aktif kullanıcı",
 }
 
 async function dashboardView(email: string, linkFilter: LinkFilter, t: Timings = {}) {
-  const [{ today, kpi, sales, series, schedule, catalogue, prompts, diagTotals, diagGroups, adGroups }, links] =
+  const [{ today, kpi, sales, series, schedule, catalogue, prompts, diagTotals, diagGroups, adGroups, engagement }, links] =
     await Promise.all([timed(t, "dashboard", loadDashboard(t)), timed(t, "links", loadLinks(todayIn(TZ), linkFilter, t))]);
   const linkGroups = links.groups;
   const linkTotal = (k: "clicks" | "visitors" | "ios" | "instagram") => linkGroups.reduce((a, g) => a + g[k], 0);
@@ -490,6 +491,9 @@ async function dashboardView(email: string, linkFilter: LinkFilter, t: Timings =
       <p class="m small">Kullanıcı = uygulamanın bir kurulumu (anonim). Xcode ve TestFlight build'leri sayılmaz. Gün, kullanıcının kendi tarihine göre. Toplam okunma: tüm kitaplıkta eser sayfalarının kaç kez açıldığı (aynı kişi birden çok sayılır). Stickiness: son 30 günün (yayından bu yana geçen günlerin) ortalama DAU'sunun MAU'ya oranı; aylık kullanıcıların ortalama bir günde ne kadarının uygulamayı açtığı. Premium: bütün App Store satışları (RevenueCat; sandbox hariç), altında son bildirimin zamanı; ayrıntı RevenueCat'te.</p>
     </section>
 
+    ${engagementView(engagement, { fmt, dayLabel, tile, chart, num })}
+
+    <div class="pair">
     <section>
       <h2>Değerlendirme istemi <span class="m">1.0.1'den itibaren</span></h2>
       <div class="tiles">
@@ -529,6 +533,7 @@ async function dashboardView(email: string, linkFilter: LinkFilter, t: Timings =
         </ul>
       </details>
     </section>
+    </div>
 
     <section>
       <h2>Reklamdan gelen indirmeler <span class="m">SKAdNetwork ve AdAttributionKit, son 90 gün</span></h2>
@@ -766,6 +771,10 @@ a{color:var(--accent)}
 .top{display:flex;justify-content:space-between;align-items:center;gap:16px}.wordmark{display:flex;align-items:center;gap:10px;text-decoration:none;color:var(--ink);font:500 18px Literata,Georgia,serif;letter-spacing:-.01em}.wordmark .icon{width:28px;height:28px;border-radius:6.16px;background:#F5F2EC;box-shadow:inset 0 0 0 1px rgba(30,27,23,.12);display:flex;align-items:center;justify-content:center;font:500 22px/1 Literata,Georgia,serif;color:#1E1B17;padding-bottom:2px;flex:none}button.out{display:flex;align-items:center;justify-content:center;width:40px;height:40px;border-radius:50%;border:0;background:transparent;color:var(--ink2);cursor:pointer}button.out:hover{background:var(--surface);color:var(--ink);box-shadow:0 0 0 .5px var(--rule)}
 .tabs{display:flex;gap:4px;margin-right:auto;margin-left:12px;background:var(--surface);border-radius:20px;padding:3px;box-shadow:0 0 0 .5px var(--rule)}.tabs a{padding:6px 14px;border-radius:17px;text-decoration:none;color:var(--ink2);font-size:14px;font-weight:500}.tabs a.on{background:var(--accent);color:var(--onaccent)}.tabs a:not(.on):hover{color:var(--ink)}@media (max-width:560px){.top{flex-wrap:wrap}.tabs{order:3;flex:1 0 100%;margin:4px 0 0}.tabs a{flex:1;text-align:center}}
 .tiles{display:grid;grid-template-columns:repeat(auto-fit,minmax(132px,1fr));gap:10px}
+/* Two related sections side by side (quiz and Serüven, the two prompts); stacked on narrow screens. */
+.pair{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 28px;align-items:start}
+.pair .tiles{grid-template-columns:repeat(auto-fit,minmax(104px,1fr))}
+@media (max-width:900px){.pair{grid-template-columns:minmax(0,1fr)}}
 .skel{display:none}
 body.navigating>:not(header.top):not(.skel){display:none!important}
 body.navigating .skel{display:block;margin-top:28px}
