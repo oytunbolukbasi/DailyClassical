@@ -61,6 +61,9 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.CompositionLocalProvider
 import co.dailyclassical.app.ui.components.LocalGlossaryTap
 import co.dailyclassical.app.ui.sheets.Sheet
+import co.dailyclassical.app.ui.settings.*
+import co.dailyclassical.app.ui.discover.DiscoverScreen
+import co.dailyclassical.app.ui.discover.GlossaryListScreen
 import co.dailyclassical.app.ui.library.LibraryFilters
 import co.dailyclassical.app.ui.library.LibraryScreen
 import co.dailyclassical.app.ui.sheets.SheetHost
@@ -80,11 +83,13 @@ private enum class Tab(@StringRes val label: Int, @DrawableRes val icon: Int) {
 sealed interface Route {
     data class Piece(val id: String) : Route
     data class Artwork(val piece: co.dailyclassical.app.data.Piece) : Route
+    data class Settings(val page: SettingsPage) : Route
+    data object Glossary : Route
 }
 
 /** The four-tab frame from the Android design canvas (N1-Nav); each tab keeps its own stack. */
 @Composable
-fun RootScreen(content: ContentRepository) {
+fun RootScreen(content: ContentRepository, prefs: co.dailyclassical.app.data.Prefs) {
     val p = DC.palette
     var tab by rememberSaveable { mutableIntStateOf(0) }
     val stacks = remember { Tab.entries.map { mutableStateListOf<Route>() } }
@@ -99,9 +104,10 @@ fun RootScreen(content: ContentRepository) {
     BackHandler(enabled = stack.isNotEmpty()) { pop() }
     var sheet by remember { mutableStateOf<Sheet?>(null) }
     val libraryFilters = remember { LibraryFilters() }
+    androidx.compose.runtime.LaunchedEffect(Unit) { content.ensureLanguage() }
     val openComposer = { id: String, name: String -> sheet = Sheet.ComposerPage(id, name) }
     // Today's painting runs under the status bar: light icons there; screens over images set their own.
-    if (stack.isEmpty()) SystemBarIcons(darkIcons = tab != 0)
+    if (stack.isEmpty() || stack.last() is Route.Settings || stack.last() is Route.Glossary) SystemBarIcons(darkIcons = tab != 0 || stack.isNotEmpty())
 
     Column(Modifier.fillMaxSize().background(p.background)) {
         Box(Modifier.weight(1f).fillMaxWidth()) {
@@ -122,13 +128,30 @@ fun RootScreen(content: ContentRepository) {
                         )
                     }
                     is Route.Artwork -> ArtworkViewer(route.piece, onClose = pop)
+                    is Route.Glossary -> GlossaryListScreen(content, onBack = pop, onOpenTerm = { sheet = Sheet.Term(it) })
+                    is Route.Settings -> when (route.page) {
+                        SettingsPage.Reminders -> RemindersPage(prefs, pop)
+                        SettingsPage.Theme -> ThemePage(prefs, pop)
+                        SettingsPage.Language -> LanguagePage(pop)
+                        SettingsPage.About -> AboutPage(pop)
+                        SettingsPage.Sources -> SourcesPage(content, pop)
+                    }
                     null -> when (Tab.entries[tab]) {
                         Tab.Today -> TodayScreen(content, onOpenPiece = { push(Route.Piece(it)) }, onOpenComposer = openComposer)
                         Tab.Library -> LibraryScreen(
                             content, libraryFilters, onOpenPiece = { push(Route.Piece(it)) }, onOpenComposer = openComposer,
-                            onOpenGlossary = {},
+                            onOpenGlossary = { push(Route.Glossary) },
                         )
-                        else -> Placeholder(stringResource(Tab.entries[tab].label))
+                        Tab.Settings -> SettingsScreen(prefs, onSignIn = {}, onOpen = { push(Route.Settings(it)) })
+                        Tab.Discover -> DiscoverScreen(
+                            content, onOpenPiece = { push(Route.Piece(it)) }, onOpenComposer = openComposer,
+                            onOpenTerm = { sheet = Sheet.Term(it) }, onOpenGlossaryList = { push(Route.Glossary) },
+                            onFilterLibrary = { f ->
+                                libraryFilters.apply(f.form, f.era, f.composer)
+                                stacks[Tab.Library.ordinal].clear()
+                                tab = Tab.Library.ordinal
+                            },
+                        )
                     }
                 } }
             }

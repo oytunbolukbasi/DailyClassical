@@ -13,7 +13,14 @@ class MainActivity : ComponentActivity() {
         installSplashScreen()
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
-        val content = (application as DailyClassicalApp).content
-        setContent { DailyClassicalTheme { RootScreen(content) } }
+        val app = application as DailyClassicalApp
+        setContent {
+            val dark = when (app.prefs.theme) {
+                "light" -> false
+                "dark" -> true
+                else -> androidx.compose.foundation.isSystemInDarkTheme()
+            }
+            DailyClassicalTheme(dark) { RootScreen(app.content, app.prefs) }
+        }
     }
 }

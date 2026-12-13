@@ -1,0 +1,313 @@
+package co.dailyclassical.app.ui.settings
+
+import android.Manifest
+import android.app.LocaleManager
+import android.content.Intent
+import android.content.pm.PackageManager
+import android.os.Build
+import android.os.LocaleList
+import android.provider.Settings
+import androidx.activity.compose.rememberLauncherForActivityResult
+import androidx.activity.result.contract.ActivityResultContracts
+import androidx.compose.foundation.background
+import androidx.compose.foundation.clickable
+import androidx.compose.foundation.layout.Arrangement
+import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.Column
+import androidx.compose.foundation.layout.Row
+import androidx.compose.foundation.layout.Spacer
+import androidx.compose.foundation.layout.fillMaxSize
+import androidx.compose.foundation.layout.fillMaxWidth
+import androidx.compose.foundation.layout.heightIn
+import androidx.compose.foundation.layout.navigationBarsPadding
+import androidx.compose.foundation.layout.padding
+import androidx.compose.foundation.layout.size
+import androidx.compose.foundation.layout.statusBarsPadding
+import androidx.compose.foundation.rememberScrollState
+import androidx.compose.foundation.shape.RoundedCornerShape
+import androidx.compose.foundation.verticalScroll
+import androidx.compose.material3.AlertDialog
+import androidx.compose.material3.ExperimentalMaterial3Api
+import androidx.compose.material3.Icon
+import androidx.compose.material3.Switch
+import androidx.compose.material3.SwitchDefaults
+import androidx.compose.material3.Text
+import androidx.compose.material3.TextButton
+import androidx.compose.material3.TimePicker
+import androidx.compose.material3.rememberTimePickerState
+import androidx.compose.runtime.Composable
+import androidx.compose.runtime.collectAsState
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
+import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
+import androidx.compose.ui.Alignment
+import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.clip
+import androidx.compose.ui.graphics.Color
+import androidx.compose.ui.platform.LocalContext
+import androidx.compose.ui.res.painterResource
+import androidx.compose.ui.res.stringResource
+import androidx.compose.ui.semantics.heading
+import androidx.compose.ui.semantics.semantics
+import androidx.compose.ui.unit.dp
+import androidx.core.content.ContextCompat
+import androidx.core.net.toUri
+import co.dailyclassical.app.BuildConfig
+import co.dailyclassical.app.R
+import co.dailyclassical.app.data.ContentRepository
+import co.dailyclassical.app.data.Load
+import co.dailyclassical.app.data.Prefs
+import co.dailyclassical.app.reminder.DailyReminder
+import co.dailyclassical.app.ui.components.ChromeSurface
+import co.dailyclassical.app.ui.components.SectionLabel
+import co.dailyclassical.app.ui.components.hairlineTop
+import co.dailyclassical.app.ui.theme.DC
+import co.dailyclassical.app.ui.theme.Spacing
+import co.dailyclassical.app.ui.theme.Typography
+import java.util.Locale
+
+/** Grouped settings list on paper with surface rows (iOS Features/Settings). */
+@Composable
+fun SettingsScreen(prefs: Prefs, onSignIn: () -> Unit, onOpen: (SettingsPage) -> Unit) {
+    val p = DC.palette
+    val context = LocalContext.current
+    Column(Modifier.fillMaxSize().background(p.background).verticalScroll(rememberScrollState()).statusBarsPadding()) {
+        Text(
+            stringResource(R.string.settings_title), style = Typography.display, color = p.ink,
+            modifier = Modifier.padding(horizontal = Spacing.pageGutter).padding(top = 24.dp, bottom = 8.dp).semantics { heading() },
+        )
+        Group(stringResource(R.string.settings_section_account)) {
+            Row_(stringResource(R.string.settings_sign_in), accent = true, onClick = onSignIn)
+        }
+        Group(stringResource(R.string.settings_section_reading)) {
+            Row_(stringResource(R.string.settings_reminders), value = prefs.reminderMinutes?.let(::hhmm) ?: stringResource(R.string.settings_reminder_off)) { onOpen(SettingsPage.Reminders) }
+            Row_(stringResource(R.string.settings_theme), value = themeName(prefs.theme), divider = true) { onOpen(SettingsPage.Theme) }
+            // Per-app language is a system feature from Android 13.
+            if (Build.VERSION.SDK_INT >= 33) {
+                Row_(stringResource(R.string.settings_language), value = languageName(currentAppLanguage(context)), divider = true) { onOpen(SettingsPage.Language) }
+            }
+        }
+        Group(stringResource(R.string.settings_section_premium)) {
+            // Google Play promo codes are redeemed in the Play Store (decision 13 Dec).
+            Row_(stringResource(R.string.settings_redeem_code), accent = true) {
+                runCatching { context.startActivity(Intent(Intent.ACTION_VIEW, "https://play.google.com/redeem".toUri())) }
+            }
+        }
+        Group(stringResource(R.string.settings_section_about)) {
+            Row_(stringResource(R.string.settings_about_credits)) { onOpen(SettingsPage.About) }
+            Row_(stringResource(R.string.settings_about_sources), divider = true) { onOpen(SettingsPage.Sources) }
+        }
+        // Never in Play builds, so not localized (iOS Test section).
+        if (BuildConfig.DEBUG) {
+            Group("Test") {
+                Row_("Günün eseri bildirimi (5 sn)", accent = true) { DailyReminder.ensureChannel(context); DailyReminder.testIn(context, 5) }
+            }
+        }
+        Box(Modifier.padding(32.dp))
+    }
+}
+
+enum class SettingsPage { Reminders, Theme, Language, About, Sources }
+
+private fun hhmm(minutes: Int) = "%02d:%02d".format(minutes / 60, minutes % 60)
+
+@Composable
+private fun themeName(theme: String) = stringResource(
+    when (theme) { "light" -> R.string.settings_theme_light; "dark" -> R.string.settings_theme_dark; else -> R.string.settings_system }
+)
+
+@Composable
+private fun languageName(tag: String?) = when (tag) {
+    "en" -> "English"; "tr" -> "Türkçe"; "de" -> "Deutsch"; else -> stringResource(R.string.settings_system)
+}
+
+private fun currentAppLanguage(context: android.content.Context): String? =
+    if (Build.VERSION.SDK_INT >= 33) context.getSystemService(LocaleManager::class.java).applicationLocales.get(0)?.language else null
+
+@Composable
+private fun Group(title: String, content: @Composable () -> Unit) {
+    val p = DC.palette
+    Column(Modifier.padding(horizontal = 16.dp).padding(top = 22.dp)) {
+        if (title.isNotEmpty()) SectionLabel(title, Modifier.padding(start = 16.dp, bottom = 6.dp))
+        Column(Modifier.fillMaxWidth().clip(RoundedCornerShape(22.dp)).background(p.surface)) { content() }
+    }
+}
+
+@Composable
+private fun Row_(title: String, value: String? = null, accent: Boolean = false, divider: Boolean = false, onClick: () -> Unit) {
+    val p = DC.palette
+    Row(
+        Modifier.fillMaxWidth().then(if (divider) Modifier.padding(start = 16.dp).hairlineTop() else Modifier.padding(start = 16.dp))
+            .clickable(onClick = onClick).heightIn(min = 52.dp).padding(end = 16.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Text(title, style = Typography.body17, color = if (accent) p.accent else p.ink, modifier = Modifier.weight(1f).padding(vertical = 14.dp))
+        value?.let { Text(it, style = Typography.body17, color = p.ink2, modifier = Modifier.padding(start = 8.dp)) }
+        if (!accent) Icon(painterResource(R.drawable.ic_chevron_forward_small), null, Modifier.padding(start = 10.dp).size(7.dp, 12.dp), tint = p.ink3)
+    }
+}
+
+/** Pushed page with our own back circle and an Inter title (TOKENS: titled top bar 64 dp). */
+@Composable
+fun SettingsPageFrame(title: String, onBack: () -> Unit, content: @Composable () -> Unit) {
+    val p = DC.palette
+    Column(Modifier.fillMaxSize().background(p.background).statusBarsPadding()) {
+        Row(Modifier.fillMaxWidth().heightIn(min = 64.dp).padding(horizontal = 16.dp), verticalAlignment = Alignment.CenterVertically) {
+            ChromeSurface(Modifier.size(44.dp), onClick = onBack) {
+                Box(contentAlignment = Alignment.Center) {
+                    Icon(painterResource(R.drawable.ic_chevron_back), stringResource(R.string.common_back), Modifier.size(22.dp), tint = p.ink)
+                }
+            }
+            Text(title, style = Typography.titleS, color = p.ink, modifier = Modifier.padding(start = 12.dp))
+        }
+        Column(Modifier.weight(1f).verticalScroll(rememberScrollState()).navigationBarsPadding().padding(bottom = 32.dp)) { content() }
+    }
+}
+
+@Composable
+private fun Footer(text: String) {
+    Text(text, style = Typography.meta13, color = DC.palette.ink3, modifier = Modifier.padding(horizontal = 32.dp).padding(top = 8.dp))
+}
+
+@Composable
+private fun Choice(title: String, selected: Boolean, divider: Boolean, onClick: () -> Unit) {
+    val p = DC.palette
+    Row(
+        Modifier.fillMaxWidth().padding(start = 16.dp).then(if (divider) Modifier.hairlineTop() else Modifier)
+            .clickable(onClick = onClick).heightIn(min = 52.dp).padding(end = 16.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
+        Text(title, style = Typography.body17, color = p.ink, modifier = Modifier.weight(1f))
+        if (selected) Icon(painterResource(R.drawable.ic_checkmark), null, Modifier.size(20.dp), tint = p.accent)
+    }
+}
+
+@Composable
+fun ThemePage(prefs: Prefs, onBack: () -> Unit) = SettingsPageFrame(stringResource(R.string.settings_theme), onBack) {
+    Group("") {
+        listOf("system" to R.string.settings_system, "light" to R.string.settings_theme_light, "dark" to R.string.settings_theme_dark)
+            .forEachIndexed { i, (v, label) -> Choice(stringResource(label), prefs.theme == v, i > 0) { prefs.chooseTheme(v) } }
+    }
+}
+
+@Composable
+fun LanguagePage(onBack: () -> Unit) = SettingsPageFrame(stringResource(R.string.settings_language), onBack) {
+    val context = LocalContext.current
+    val current = currentAppLanguage(context)
+    Group("") {
+        listOf<Pair<String?, String>>(null to stringResource(R.string.settings_system), "en" to "English", "tr" to "Türkçe", "de" to "Deutsch")
+            .forEachIndexed { i, (tag, label) ->
+                Choice(label, current == tag, i > 0) {
+                    if (Build.VERSION.SDK_INT >= 33) {
+                        context.getSystemService(LocaleManager::class.java).applicationLocales =
+                            if (tag == null) LocaleList.getEmptyLocaleList() else LocaleList.forLanguageTags(tag)
+                    }
+                }
+            }
+    }
+    Footer(stringResource(R.string.settings_language_footer))
+}
+
+@OptIn(ExperimentalMaterial3Api::class)
+@Composable
+fun RemindersPage(prefs: Prefs, onBack: () -> Unit) = SettingsPageFrame(stringResource(R.string.settings_reminders), onBack) {
+    val p = DC.palette
+    val context = LocalContext.current
+    var denied by remember { mutableStateOf(false) }
+    var picking by remember { mutableStateOf(false) }
+    fun enable(minutes: Int) { prefs.chooseReminder(minutes); DailyReminder.ensureChannel(context); DailyReminder.schedule(context) }
+    val ask = rememberLauncherForActivityResult(ActivityResultContracts.RequestPermission()) { granted ->
+        denied = !granted
+        if (granted) enable(prefs.reminderMinutes ?: 9 * 60)
+    }
+    fun turnOn() {
+        if (Build.VERSION.SDK_INT >= 33 &&
+            ContextCompat.checkSelfPermission(context, Manifest.permission.POST_NOTIFICATIONS) != PackageManager.PERMISSION_GRANTED
+        ) ask.launch(Manifest.permission.POST_NOTIFICATIONS) else enable(9 * 60)
+    }
+    Group(stringResource(R.string.settings_reminders_piece)) {
+        Row(Modifier.fillMaxWidth().heightIn(min = 52.dp).padding(horizontal = 16.dp), verticalAlignment = Alignment.CenterVertically) {
+            Text(stringResource(R.string.settings_reminder), style = Typography.body17, color = p.ink, modifier = Modifier.weight(1f))
+            Switch(
+                checked = prefs.reminderMinutes != null,
+                onCheckedChange = { on -> if (on) turnOn() else { prefs.chooseReminder(null); DailyReminder.schedule(context) } },
+                colors = SwitchDefaults.colors(checkedTrackColor = p.accent, checkedThumbColor = p.onTint, uncheckedTrackColor = p.selected, uncheckedBorderColor = Color.Transparent, uncheckedThumbColor = p.chromeHigh),
+            )
+        }
+        prefs.reminderMinutes?.let { m ->
+            Row(
+                Modifier.fillMaxWidth().padding(start = 16.dp).hairlineTop().clickable { picking = true }.heightIn(min = 52.dp).padding(end = 16.dp),
+                verticalAlignment = Alignment.CenterVertically,
+            ) {
+                Text(stringResource(R.string.settings_time), style = Typography.body17, color = p.ink, modifier = Modifier.weight(1f))
+                Text(hhmm(m), style = Typography.body17, color = p.accent)
+            }
+        }
+    }
+    Footer(stringResource(if (denied) R.string.settings_reminder_denied else R.string.settings_reminder_footer))
+    if (denied) {
+        TextButton(onClick = {
+            context.startActivity(Intent(Settings.ACTION_APP_NOTIFICATION_SETTINGS).putExtra(Settings.EXTRA_APP_PACKAGE, context.packageName))
+        }, modifier = Modifier.padding(start = 20.dp)) { Text(stringResource(R.string.settings_open_settings), style = Typography.buttonS, color = p.accent) }
+    }
+    if (picking) {
+        val m = prefs.reminderMinutes ?: 540
+        val state = rememberTimePickerState(m / 60, m % 60, is24Hour = true)
+        AlertDialog(
+            onDismissRequest = { picking = false },
+            containerColor = p.chromeHigh,
+            confirmButton = { TextButton({ enable(state.hour * 60 + state.minute); picking = false }) { Text(stringResource(R.string.common_ok), color = p.accent) } },
+            dismissButton = { TextButton({ picking = false }) { Text(stringResource(R.string.common_cancel), color = p.ink2) } },
+            text = {
+                TimePicker(state)
+            },
+        )
+    }
+}
+
+@Composable
+fun AboutPage(onBack: () -> Unit) = SettingsPageFrame(stringResource(R.string.settings_about_credits), onBack) {
+    val p = DC.palette
+    val context = LocalContext.current
+    val lang = Locale.getDefault().language.takeIf { it in setOf("en", "tr", "de") } ?: "en"
+    fun open(url: String) { runCatching { context.startActivity(Intent(Intent.ACTION_VIEW, url.toUri())) } }
+    Text(stringResource(R.string.about_body), style = Typography.reading, color = p.ink, modifier = Modifier.padding(horizontal = Spacing.pageGutter).padding(top = 8.dp))
+    Group(stringResource(R.string.about_credits)) {
+        listOf(
+            R.string.about_paintings to R.string.about_paintings_detail,
+            R.string.about_recordings to R.string.about_recordings_detail,
+            R.string.about_typeface to R.string.about_typeface_detail,
+        ).forEachIndexed { i, (t, d) ->
+            Column(Modifier.fillMaxWidth().padding(start = 16.dp).then(if (i > 0) Modifier.hairlineTop() else Modifier).padding(end = 16.dp, top = 12.dp, bottom = 12.dp),
+                verticalArrangement = Arrangement.spacedBy(3.dp)) {
+                Text(stringResource(t), style = Typography.body17, color = p.ink)
+                Text(stringResource(d), style = Typography.meta13, color = p.ink2)
+            }
+        }
+    }
+    Group("") {
+        Row_(stringResource(R.string.about_website), accent = true) { open("https://www.dailyclassical.co") }
+        Row_(stringResource(R.string.about_terms), accent = true, divider = true) { open("https://www.dailyclassical.co/terms?locale=$lang") }
+        Row_(stringResource(R.string.about_privacy), accent = true, divider = true) { open("https://www.dailyclassical.co/privacy?locale=$lang") }
+        Row_(stringResource(R.string.about_imprint), accent = true, divider = true) { open("https://www.dailyclassical.co/imprint?locale=$lang") }
+    }
+    Footer(stringResource(R.string.about_version) + " " + BuildConfig.VERSION_NAME)
+}
+
+@Composable
+fun SourcesPage(content: ContentRepository, onBack: () -> Unit) = SettingsPageFrame(stringResource(R.string.settings_about_sources), onBack) {
+    val p = DC.palette
+    val library by content.library.collectAsState()
+    (library as? Load.Loaded)?.value?.forEach { piece ->
+        Column(Modifier.padding(horizontal = Spacing.pageGutter).padding(top = 18.dp), verticalArrangement = Arrangement.spacedBy(4.dp)) {
+            Text(piece.composer.name, style = Typography.meta13, color = p.ink2)
+            Text(piece.title, style = Typography.rowTitleXS, color = p.ink)
+            piece.painting?.let {
+                Text(stringResource(R.string.sources_painting, "${it.artist}, ${it.title}, ${it.yearLabel}. ${it.collection}."), style = Typography.meta13, color = p.ink2)
+            }
+        }
+    }
+    Spacer(Modifier.padding(8.dp))
+    Footer(stringResource(R.string.sources_footer))
+}

@@ -11,10 +11,14 @@ import co.dailyclassical.app.data.ContentRepository
 class DailyClassicalApp : Application(), SingletonImageLoader.Factory {
     lateinit var content: ContentRepository
         private set
+    lateinit var prefs: co.dailyclassical.app.data.Prefs
+        private set
 
     override fun onCreate() {
         super.onCreate()
         content = ContentRepository(ApiClient(this))
+        prefs = co.dailyclassical.app.data.Prefs(this)
+        co.dailyclassical.app.reminder.DailyReminder.schedule(this)
     }
 
     override fun newImageLoader(context: PlatformContext): ImageLoader =

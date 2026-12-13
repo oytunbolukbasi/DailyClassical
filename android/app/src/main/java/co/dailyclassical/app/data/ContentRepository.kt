@@ -29,7 +29,18 @@ class ContentRepository(private val api: ApiClient) {
 
     val todayDay: String get() = LocalDate.now().toString()
 
+    private var loadedLanguage: String? = null
+
+    /** After a language change (the activity is recreated), drop content in the old language. */
+    suspend fun ensureLanguage() {
+        if (loadedLanguage == null || loadedLanguage == language) return
+        pieces.clear()
+        _library.value = Load.Loading
+        reload()
+    }
+
     suspend fun reload() {
+        loadedLanguage = language
         _today.value = Load.Loading
         try {
             val r = api.today(todayDay, language)

@@ -1,0 +1,55 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Discover tab and the glossary list (iOS Features/Search, Features/Glossary; Localizable.xcstrings). -->
+<resources>
+    <string name="discover_title">Discover</string>
+    <string name="discover_search_placeholder">Pieces, composers, terms</string>
+    <string name="discover_search_clear">Clear search</string>
+    <string name="discover_search_idle_hint">Search pieces, composers and glossary terms.</string>
+    <string name="discover_search_empty_title">Nothing for “%1$s” yet</string>
+    <string name="discover_search_empty_body">We add one piece a day. Try a composer from the library, or a term like “coda”.</string>
+    <string name="discover_recent">Recent</string>
+    <string name="discover_recent_clear">Clear</string>
+    <string name="discover_group_pieces">Pieces</string>
+    <string name="discover_group_composers">Composers</string>
+    <string name="discover_group_glossary">Glossary</string>
+    <string name="discover_composers">Composers</string>
+    <string name="discover_composers_meta">From Tallis to Barber</string>
+    <string name="discover_eras">Eras</string>
+    <string name="discover_eras_meta">From the Renaissance to the 20th century</string>
+    <string name="discover_forms">Forms</string>
+    <string name="discover_forms_meta">Symphonies, concertos, chamber music</string>
+    <string name="discover_forms_footer">We add one piece a day. Other forms appear here with their first piece.</string>
+    <string name="discover_sort_az">A–Z</string>
+    <string name="discover_sort_era">By era</string>
+    <string name="discover_era_empty">No pieces from this era yet. We add one a day.</string>
+    <string name="discover_show_in_library">Show in Library</string>
+    <string name="discover_lifespan">%1$s – %2$s</string>
+    <string name="discover_composer_hint">Opens composer details</string>
+    <string name="discover_term_hint">Opens definition</string>
+    <plurals name="discover_count_pieces">
+        <item quantity="one">%d piece</item>
+        <item quantity="other">%d pieces</item>
+    </plurals>
+    <plurals name="discover_form_meta">
+        <item quantity="one">%d piece · by year written</item>
+        <item quantity="other">%d pieces · by year written</item>
+    </plurals>
+    <string name="discover_era_dates_renaissance">c. 1400–1600</string>
+    <string name="discover_era_dates_baroque">c. 1600–1750</string>
+    <string name="discover_era_dates_classical">c. 1750–1820</string>
+    <string name="discover_era_dates_romantic">c. 1820–1900</string>
+    <string name="discover_era_dates_late_romantic">c. 1850–1910</string>
+    <string name="discover_era_dates_modern">1900 onwards</string>
+    <string name="discover_era_line_renaissance">Music for voices, woven from many independent lines, much of it written for the church.</string>
+    <string name="discover_era_line_baroque">Ornate melody over a steady bass. The age of the concerto, the suite and the fugue.</string>
+    <string name="discover_era_line_classical">Clarity, balance and themes you can sing. The symphony, the string quartet and the piano sonata take their lasting shape.</string>
+    <string name="discover_era_line_romantic">Feeling comes first. Music tells stories, paints landscapes and becomes more personal.</string>
+    <string name="discover_era_line_late_romantic">Larger orchestras, longer works, national styles and new colours of sound.</string>
+    <string name="discover_era_line_modern">No single style. New rhythms and harmonies; folk music and jazz enter the concert hall.</string>
+
+    <string name="glossary_list_title">Glossary</string>
+    <string name="glossary_list_search_placeholder">Search terms</string>
+    <string name="glossary_list_empty_body">Try a shorter word, or a term like “coda”.</string>
+    <string name="glossary_list_index_a11y">Alphabetical index</string>
+    <string name="glossary_list_loading">Loading</string>
+</resources>

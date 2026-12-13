@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="discover_title">Entdecken</string>
+    <string name="discover_search_placeholder">Werk, Komponist, Begriff</string>
+    <string name="discover_search_clear">Suche löschen</string>
+    <string name="discover_search_idle_hint">Suchen Sie nach Werken, Komponisten und Glossarbegriffen.</string>
+    <string name="discover_search_empty_title">Noch nichts zu „%1$s“</string>
+    <string name="discover_search_empty_body">Wir fügen jeden Tag ein Werk hinzu. Versuchen Sie einen Namen aus der Bibliothek oder einen Begriff wie „Coda“.</string>
+    <string name="discover_recent">Zuletzt gesucht</string>
+    <string name="discover_recent_clear">Löschen</string>
+    <string name="discover_group_pieces">Werke</string>
+    <string name="discover_group_composers">Komponisten</string>
+    <string name="discover_group_glossary">Glossar</string>
+    <string name="discover_composers">Komponisten</string>
+    <string name="discover_composers_meta">Von Tallis bis Barber</string>
+    <string name="discover_eras">Epochen</string>
+    <string name="discover_eras_meta">Von der Renaissance bis ins 20. Jahrhundert</string>
+    <string name="discover_forms">Gattungen</string>
+    <string name="discover_forms_meta">Sinfonien, Konzerte, Kammermusik</string>
+    <string name="discover_forms_footer">Wir ergänzen jeden Tag ein Werk. Weitere Gattungen erscheinen hier mit ihrem ersten Werk.</string>
+    <string name="discover_sort_az">A–Z</string>
+    <string name="discover_sort_era">Nach Epoche</string>
+    <string name="discover_era_empty">Aus dieser Epoche gibt es noch keine Werke. Wir ergänzen jeden Tag eines.</string>
+    <string name="discover_show_in_library">In der Bibliothek zeigen</string>
+    <string name="discover_lifespan">%1$s – %2$s</string>
+    <string name="discover_composer_hint">Öffnet die Seite zu Leben und Werk</string>
+    <string name="discover_term_hint">Öffnet die Erklärung</string>
+    <plurals name="discover_count_pieces">
+        <item quantity="one">%d Werk</item>
+        <item quantity="other">%d Werke</item>
+    </plurals>
+    <plurals name="discover_form_meta">
+        <item quantity="one">%d Werk · nach Entstehungsjahr</item>
+        <item quantity="other">%d Werke · nach Entstehungsjahr</item>
+    </plurals>
+    <string name="discover_era_dates_renaissance">ca. 1400–1600</string>
+    <string name="discover_era_dates_baroque">ca. 1600–1750</string>
+    <string name="discover_era_dates_classical">ca. 1750–1820</string>
+    <string name="discover_era_dates_romantic">ca. 1820–1900</string>
+    <string name="discover_era_dates_late_romantic">ca. 1850–1910</string>
+    <string name="discover_era_dates_modern">ab 1900</string>
+    <string name="discover_era_line_renaissance">Musik für Singstimmen, aus vielen eigenständigen Linien gewoben, vieles davon für die Kirche.</string>
+    <string name="discover_era_line_baroque">Verzierte Melodien über einem stetigen Bass. Das Zeitalter von Konzert, Suite und Fuge.</string>
+    <string name="discover_era_line_classical">Klarheit, Ausgewogenheit und Themen zum Mitsingen. Sinfonie, Streichquartett und Klaviersonate finden ihre bleibende Gestalt.</string>
+    <string name="discover_era_line_romantic">Das Gefühl steht an erster Stelle. Musik erzählt Geschichten, malt Landschaften und wird persönlicher.</string>
+    <string name="discover_era_line_late_romantic">Größere Orchester, längere Werke, nationale Stile und neue Klangfarben.</string>
+    <string name="discover_era_line_modern">Kein einheitlicher Stil. Neue Rhythmen und Harmonien; Volksmusik und Jazz ziehen in den Konzertsaal ein.</string>
+
+    <string name="glossary_list_title">Glossar</string>
+    <string name="glossary_list_search_placeholder">Begriffe suchen</string>
+    <string name="glossary_list_empty_body">Versuchen Sie ein kürzeres Wort oder einen Begriff wie „Coda“.</string>
+    <string name="glossary_list_index_a11y">Alphabetischer Index</string>
+    <string name="glossary_list_loading">Wird geladen</string>
+</resources>

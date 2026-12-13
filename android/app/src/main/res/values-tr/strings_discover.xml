@@ -1,0 +1,54 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="discover_title">Keşfet</string>
+    <string name="discover_search_placeholder">Eser, besteci, terim</string>
+    <string name="discover_search_clear">Aramayı temizle</string>
+    <string name="discover_search_idle_hint">Eserlerde, bestecilerde ve sözlük terimlerinde arayın.</string>
+    <string name="discover_search_empty_title">“%1$s” için henüz bir şey yok</string>
+    <string name="discover_search_empty_body">Her gün bir eser ekliyoruz. Kitaplıktan bir besteci ya da “koda” gibi bir terim deneyin.</string>
+    <string name="discover_recent">Son aramalar</string>
+    <string name="discover_recent_clear">Temizle</string>
+    <string name="discover_group_pieces">Eserler</string>
+    <string name="discover_group_composers">Besteciler</string>
+    <string name="discover_group_glossary">Sözlük</string>
+    <string name="discover_composers">Besteciler</string>
+    <string name="discover_composers_meta">Tallis’ten Barber’a</string>
+    <string name="discover_eras">Dönemler</string>
+    <string name="discover_eras_meta">Rönesans’tan 20. yüzyıla</string>
+    <string name="discover_forms">Türler</string>
+    <string name="discover_forms_meta">Senfoniler, konçertolar, oda müziği</string>
+    <string name="discover_forms_footer">Her gün bir eser ekliyoruz. Diğer türler ilk eserleriyle burada görünecek.</string>
+    <string name="discover_sort_az">A–Z</string>
+    <string name="discover_sort_era">Döneme göre</string>
+    <string name="discover_era_empty">Bu dönemden henüz eser yok. Her gün bir eser ekliyoruz.</string>
+    <string name="discover_show_in_library">Kitaplık’ta göster</string>
+    <string name="discover_lifespan">%1$s – %2$s</string>
+    <string name="discover_composer_hint">Besteci ayrıntılarını açar</string>
+    <string name="discover_term_hint">Tanımı açar</string>
+    <plurals name="discover_count_pieces">
+        <item quantity="one">%d eser</item>
+        <item quantity="other">%d eser</item>
+    </plurals>
+    <plurals name="discover_form_meta">
+        <item quantity="one">%d eser · yazılış yılına göre</item>
+        <item quantity="other">%d eser · yazılış yılına göre</item>
+    </plurals>
+    <string name="discover_era_dates_renaissance">y. 1400–1600</string>
+    <string name="discover_era_dates_baroque">y. 1600–1750</string>
+    <string name="discover_era_dates_classical">y. 1750–1820</string>
+    <string name="discover_era_dates_romantic">y. 1820–1900</string>
+    <string name="discover_era_dates_late_romantic">y. 1850–1910</string>
+    <string name="discover_era_dates_modern">1900’den sonra</string>
+    <string name="discover_era_line_renaissance">Birbirinden bağımsız seslerin örüldüğü vokal müzik; önemli bir kısmı kilise için yazıldı.</string>
+    <string name="discover_era_line_baroque">Kesintisiz bir basın üzerinde süslü ezgiler. Konçertonun, süitin ve fügün çağı.</string>
+    <string name="discover_era_line_classical">Açıklık, denge ve akılda kalan temalar. Senfoni, yaylı dörtlü ve piyano sonatı kalıcı biçimini alır.</string>
+    <string name="discover_era_line_romantic">Önce duygu gelir. Müzik hikâye anlatır, manzara çizer, daha kişisel bir dile bürünür.</string>
+    <string name="discover_era_line_late_romantic">Daha büyük orkestralar, daha uzun eserler, ulusal üsluplar ve yeni ses renkleri.</string>
+    <string name="discover_era_line_modern">Tek bir üslup yok. Yeni ritimler ve armoniler; halk müziği ve caz konser salonuna girer.</string>
+
+    <string name="glossary_list_title">Sözlük</string>
+    <string name="glossary_list_search_placeholder">Terim ara</string>
+    <string name="glossary_list_empty_body">Daha kısa bir kelime ya da “koda” gibi bir terim deneyin.</string>
+    <string name="glossary_list_index_a11y">Alfabetik dizin</string>
+    <string name="glossary_list_loading">Yükleniyor</string>
+</resources>
