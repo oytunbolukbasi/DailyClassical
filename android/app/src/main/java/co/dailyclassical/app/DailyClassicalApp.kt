@@ -1,5 +1,24 @@
 package co.dailyclassical.app
 
 import android.app.Application
+import coil3.ImageLoader
+import coil3.PlatformContext
+import coil3.SingletonImageLoader
+import coil3.util.DebugLogger
+import co.dailyclassical.app.data.ApiClient
+import co.dailyclassical.app.data.ContentRepository
 
-class DailyClassicalApp : Application()
+class DailyClassicalApp : Application(), SingletonImageLoader.Factory {
+    lateinit var content: ContentRepository
+        private set
+
+    override fun onCreate() {
+        super.onCreate()
+        content = ContentRepository(ApiClient(this))
+    }
+
+    override fun newImageLoader(context: PlatformContext): ImageLoader =
+        ImageLoader.Builder(context)
+            .apply { if (BuildConfig.DEBUG) logger(DebugLogger()) }
+            .build()
+}

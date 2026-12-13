@@ -4,4 +4,21 @@
     <string name="tab_library">Bibliothek</string>
     <string name="tab_discover">Entdecken</string>
     <string name="tab_settings">Einstellungen</string>
+    <string name="today_start_listening">Jetzt hören</string>
+    <string name="today_listen_with_premium">Mit Premium hören</string>
+    <string name="today_meta">%1$s · Etwa %2$s · %3$s</string>
+    <string name="today_painting_a11y">Gemälde: %1$s von %2$s</string>
+    <string name="state_offline_title">Sie sind offline</string>
+    <string name="state_offline_body">Das Werk des Tages erscheint, sobald Sie wieder online sind. Bereits geöffnete Werke bleiben offline lesbar.</string>
+    <string name="state_error_generic">Etwas ist schiefgelaufen.</string>
+    <string name="state_error_body">Bitte versuchen Sie es gleich noch einmal.</string>
+    <string name="state_retry">Erneut versuchen</string>
+    <plurals name="minutes">
+        <item quantity="one">%d Minute</item>
+        <item quantity="other">%d Minuten</item>
+    </plurals>
+    <plurals name="movements">
+        <item quantity="one">%d Satz</item>
+        <item quantity="other">%d Sätze</item>
+    </plurals>
 </resources>

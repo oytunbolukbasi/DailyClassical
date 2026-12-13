@@ -4,4 +4,21 @@
     <string name="tab_library">Kitaplık</string>
     <string name="tab_discover">Keşfet</string>
     <string name="tab_settings">Ayarlar</string>
+    <string name="today_start_listening">Dinlemeye başla</string>
+    <string name="today_listen_with_premium">Premium ile dinle</string>
+    <string name="today_meta">%1$s · Yaklaşık %2$s · %3$s</string>
+    <string name="today_painting_a11y">Tablo: %2$s, %1$s</string>
+    <string name="state_offline_title">Çevrimdışısınız</string>
+    <string name="state_offline_body">Bağlantı gelir gelmez bugünün eseri burada olacak. Daha önce açtığınız eserler çevrimdışı da okunabilir.</string>
+    <string name="state_error_generic">Bir şeyler ters gitti.</string>
+    <string name="state_error_body">Lütfen birazdan tekrar deneyin.</string>
+    <string name="state_retry">Tekrar dene</string>
+    <plurals name="minutes">
+        <item quantity="one">%d dakika</item>
+        <item quantity="other">%d dakika</item>
+    </plurals>
+    <plurals name="movements">
+        <item quantity="one">%d bölüm</item>
+        <item quantity="other">%d bölüm</item>
+    </plurals>
 </resources>

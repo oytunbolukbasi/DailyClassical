@@ -39,7 +39,14 @@ import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.Role
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
+import android.app.Activity
+import androidx.compose.foundation.isSystemInDarkTheme
+import androidx.compose.runtime.SideEffect
+import androidx.compose.ui.platform.LocalView
+import androidx.core.view.WindowCompat
 import co.dailyclassical.app.R
+import co.dailyclassical.app.data.ContentRepository
+import co.dailyclassical.app.ui.today.TodayScreen
 import co.dailyclassical.app.ui.theme.DC
 import co.dailyclassical.app.ui.theme.Spacing
 import co.dailyclassical.app.ui.theme.Typography
@@ -51,29 +58,36 @@ private enum class Tab(@StringRes val label: Int, @DrawableRes val icon: Int) {
     Settings(R.string.tab_settings, R.drawable.ic_tab_settings),
 }
 
-/** Phase 0: the four-tab frame from the Android design canvas (N1-Nav). Tab contents come in phase 1. */
+/** The four-tab frame from the Android design canvas (N1-Nav). */
 @Composable
-fun RootScreen() {
+fun RootScreen(content: ContentRepository) {
     val p = DC.palette
     var tab by rememberSaveable { mutableIntStateOf(0) }
+    val view = LocalView.current
+    val dark = isSystemInDarkTheme()
+    // Light status-bar icons over Today's painting; otherwise they follow the theme.
+    SideEffect {
+        val window = (view.context as? Activity)?.window ?: return@SideEffect
+        WindowCompat.getInsetsController(window, view).isAppearanceLightStatusBars = !dark && tab != 0
+    }
     Column(Modifier.fillMaxSize().background(p.background)) {
         Box(Modifier.weight(1f).fillMaxWidth()) {
-            Column(Modifier.statusBarsPadding().padding(horizontal = Spacing.pageGutter, vertical = 24.dp)) {
-                Text(stringResource(Tab.entries[tab].label), style = Typography.display, color = p.ink)
-                Spacer(Modifier.height(12.dp))
-                Text("Bir günde bir eser.", style = Typography.hookL, color = p.ink2)
-                Spacer(Modifier.height(20.dp))
-                Text(
-                    "Beethoven bu bölümün neredeyse her ölçüsünü ilk dört notadan kurar. Kısa, kısa, kısa, uzun; hem tema hem eşlik bu.",
-                    style = Typography.reading, color = p.ink,
-                )
-                Spacer(Modifier.height(16.dp))
-                Text("ALTYAPI HAZIR", style = Typography.sectionLabel, color = p.accent)
-                Spacer(Modifier.height(8.dp))
-                Text("Inter · gövde metni 15 sp · 1234567890", style = Typography.body15, color = p.ink2)
+            when (Tab.entries[tab]) {
+                Tab.Today -> TodayScreen(content, onOpenPiece = {}, onOpenComposer = {})
+                else -> Placeholder(stringResource(Tab.entries[tab].label))
             }
         }
         BottomBar(selected = tab, onSelect = { tab = it })
+    }
+}
+
+@Composable
+private fun Placeholder(title: String) {
+    val p = DC.palette
+    Column(Modifier.statusBarsPadding().padding(horizontal = Spacing.pageGutter, vertical = 24.dp)) {
+        Text(title, style = Typography.display, color = p.ink)
+        Spacer(Modifier.height(12.dp))
+        Text("Faz 1'de geliyor.", style = Typography.body15, color = p.ink2)
     }
 }
 

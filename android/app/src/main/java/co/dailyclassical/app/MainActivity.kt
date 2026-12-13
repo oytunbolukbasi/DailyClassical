@@ -13,6 +13,7 @@ class MainActivity : ComponentActivity() {
         installSplashScreen()
         super.onCreate(savedInstanceState)
         enableEdgeToEdge()
-        setContent { DailyClassicalTheme { RootScreen() } }
+        val content = (application as DailyClassicalApp).content
+        setContent { DailyClassicalTheme { RootScreen(content) } }
     }
 }
