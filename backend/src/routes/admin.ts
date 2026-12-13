@@ -213,7 +213,7 @@ async function loadDashboard(t: Timings = {}) {
       (select count(*) from users where not premium_sandbox and premium_plan = 'lifetime' and premium_status = 'active')::int as premium_lifetime`;
   // Every App Store sale RevenueCat reported (routes/revenuecat.ts), with or without an account:
   // most buyers never sign in, so "Premium (hesaplı)" alone missed them. Sandbox left out.
-  const salesQ = sql<{ lifetime: number; monthly: number; trials: number; refunds: number; revenue: number | null; last_event_ms: number | null; events: number }[]>`
+  const salesQ = sql<{ lifetime: number; monthly: number; monthly_active: number; trials: number; refunds: number; lifetime_refunds: number; revenue: number | null; last_event_ms: number | null; events: number }[]>`
     -- raw holds the webhook body; older rows may hold it as a JSON string, so unwrap that first.
     with e as (select type, product_id,
         case when jsonb_typeof(raw) = 'string' then (raw #>> '{}')::jsonb else raw end as raw
@@ -225,6 +225,20 @@ async function loadDashboard(t: Timings = {}) {
         and coalesce(raw->'event'->>'period_type', '') <> 'TRIAL')::int as monthly,
       (select count(*) from e where type = 'INITIAL_PURCHASE' and raw->'event'->>'period_type' = 'TRIAL')::int as trials,
       (select count(*) from e where type = 'CANCELLATION' and raw->'event'->>'cancel_reason' = 'CUSTOMER_SUPPORT')::int as refunds,
+      (select count(*) from e where type = 'CANCELLATION' and raw->'event'->>'cancel_reason' = 'CUSTOMER_SUPPORT'
+        and product_id = 'co.dailyclassical.premium.lifetime')::int as lifetime_refunds,
+      -- Monthly subscriptions active now, as RevenueCat counts them: paid (not a trial), not refunded, and the
+      -- latest event's period still running (auto-renew turned off still counts until it ends).
+      (select count(*) from (
+        select distinct on (coalesce(raw->'event'->>'original_transaction_id', raw->'event'->>'app_user_id'))
+          type, raw->'event'->>'cancel_reason' as reason, raw->'event'->>'period_type' as period,
+          (raw->'event'->>'expiration_at_ms')::bigint as exp_ms
+        from e where product_id = 'co.dailyclassical.premium.monthly'
+          and raw->'event'->>'expiration_at_ms' ~ '^[0-9]+$'
+        order by coalesce(raw->'event'->>'original_transaction_id', raw->'event'->>'app_user_id'),
+          (raw->'event'->>'event_timestamp_ms')::bigint desc nulls last
+      ) s where type <> 'EXPIRATION' and coalesce(reason, '') <> 'CUSTOMER_SUPPORT' and coalesce(period, '') <> 'TRIAL'
+        and exp_ms > extract(epoch from now()) * 1000)::int as monthly_active,
       -- Refunds (CANCELLATION with cancel_reason CUSTOMER_SUPPORT) carry a negative price, so the sum is net.
       (select sum((raw->'event'->>'price')::numeric) from e
         where (type in ('INITIAL_PURCHASE', 'NON_RENEWING_PURCHASE', 'RENEWAL', 'PRODUCT_CHANGE')
@@ -485,6 +499,11 @@ async function dashboardView(email: string, linkFilter: LinkFilter, t: Timings =
     : "RevenueCat bildirimi yok";
   const tile = (label: string, value: number, note?: string) =>
     html`<div class="tile"><div class="k">${label}</div><div class="v">${fmt.format(value)}</div>${note ? html`<div class="m">${note}</div>` : ""}</div>`;
+  // Premium, split: lifetime purchases (refunds taken off) | monthly subscriptions active now.
+  const premiumTile = (x: typeof sales) => html`<div class="tile split">
+      <div><div class="k">Premium · Lifetime</div><div class="v">${fmt.format(Math.max(0, x.lifetime + LIFETIME_BEFORE_WEBHOOK - x.lifetime_refunds))}</div></div>
+      <div><div class="k">Aylık · aktif</div><div class="v">${fmt.format(x.monthly_active)}</div></div>
+      <div class="m">${x.lifetime_refunds ? `${fmt.format(x.lifetime_refunds)} iade düşüldü · ` : ""}${salesNote(x)}</div></div>`;
   const pctTile = (label: string, ratio: number | null, note: string) =>
     html`<div class="tile"><div class="k">${label}</div><div class="v">${ratio === null ? "—" : `%${fmt.format(Math.round(ratio * 1000) / 10)}`}</div><div class="m">${note}</div></div>`;
   return html`
@@ -499,14 +518,13 @@ async function dashboardView(email: string, linkFilter: LinkFilter, t: Timings =
         ${pctTile("Stickiness (DAU/MAU)", kpi.mau ? kpi.avg_dau_30 / kpi.mau : null, `bağlılık · ortalama DAU ${fmt.format(Math.round(kpi.avg_dau_30 * 10) / 10)}`)}
         ${tile("Toplam kullanıcı", kpi.installs, `son 7 günde ${fmt.format(kpi.new_7d)} yeni`)}
         ${tile("Hesap açan", kpi.accounts, `${fmt.format(kpi.favourites)} favori`)}
-        ${tile("Premium", Math.max(0, sales.lifetime + LIFETIME_BEFORE_WEBHOOK + sales.monthly - sales.refunds),
-          sales.refunds ? `${fmt.format(sales.refunds)} iade düşüldü · ${salesNote(sales)}` : salesNote(sales))}
+        ${premiumTile(sales)}
       </div>
       <div class="card">
         <div class="ct">Günlük aktif kullanıcı, son 30 gün</div>
         ${chart(series)}
       </div>
-      <p class="m small">Kullanıcı: uygulamanın bir kurulumu; test build'leri sayılmaz. Toplam okunma: eser sayfalarının kaç kez açıldığı. Stickiness: ortalama DAU / MAU. Premium: bütün App Store satışları (RevenueCat), Apple'ın onayladığı iadeler düşülerek.</p>
+      <p class="m small">Kullanıcı: uygulamanın bir kurulumu; test build'leri sayılmaz. Toplam okunma: eser sayfalarının kaç kez açıldığı. Stickiness: ortalama DAU / MAU. Premium: Lifetime satışları (Apple'ın onayladığı iadeler düşülerek) ve şu an aktif aylık abonelikler (deneme süresindekiler hariç), RevenueCat'ten.</p>
     `)}
 
     ${foldPair("quiz", ...engagementSides(engagement, { fmt, dayLabel, tile, chart, num }))}
@@ -801,6 +819,9 @@ body.navigating .skel{display:block;margin-top:28px}
 .tile .k{font-size:12px;color:var(--ink2);white-space:nowrap;overflow:hidden;text-overflow:ellipsis}
 .tile .v{font:500 28px/1.2 Literata,Georgia,serif;font-variant-numeric:tabular-nums;margin:3px 0 2px}
 .tile .m{font-size:12px;line-height:1.35}
+.tile.split{display:grid;grid-template-columns:1fr 1fr;column-gap:0;grid-column:span 2}
+.tile.split>div:nth-child(2){border-left:.5px solid var(--rule);padding-left:12px;margin-left:12px}
+.tile.split>.m{grid-column:1/-1}
 .card{margin-top:12px}
 .note{margin-top:12px;background:var(--surface);border-radius:16px;box-shadow:0 0 0 .5px var(--rule);padding:12px 18px;font-size:14px;line-height:1.5}
 .note summary{cursor:pointer;color:var(--accent);font-weight:500}
