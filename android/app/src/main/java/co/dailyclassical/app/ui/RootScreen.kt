@@ -61,6 +61,8 @@ import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.CompositionLocalProvider
 import co.dailyclassical.app.ui.components.LocalGlossaryTap
 import co.dailyclassical.app.ui.sheets.Sheet
+import co.dailyclassical.app.ui.library.LibraryFilters
+import co.dailyclassical.app.ui.library.LibraryScreen
 import co.dailyclassical.app.ui.sheets.SheetHost
 import androidx.compose.runtime.saveable.rememberSaveableStateHolder
 import co.dailyclassical.app.ui.theme.DC
@@ -96,6 +98,7 @@ fun RootScreen(content: ContentRepository) {
     }
     BackHandler(enabled = stack.isNotEmpty()) { pop() }
     var sheet by remember { mutableStateOf<Sheet?>(null) }
+    val libraryFilters = remember { LibraryFilters() }
     val openComposer = { id: String, name: String -> sheet = Sheet.ComposerPage(id, name) }
     // Today's painting runs under the status bar: light icons there; screens over images set their own.
     if (stack.isEmpty()) SystemBarIcons(darkIcons = tab != 0)
@@ -121,6 +124,10 @@ fun RootScreen(content: ContentRepository) {
                     is Route.Artwork -> ArtworkViewer(route.piece, onClose = pop)
                     null -> when (Tab.entries[tab]) {
                         Tab.Today -> TodayScreen(content, onOpenPiece = { push(Route.Piece(it)) }, onOpenComposer = openComposer)
+                        Tab.Library -> LibraryScreen(
+                            content, libraryFilters, onOpenPiece = { push(Route.Piece(it)) }, onOpenComposer = openComposer,
+                            onOpenGlossary = {},
+                        )
                         else -> Placeholder(stringResource(Tab.entries[tab].label))
                     }
                 } }
