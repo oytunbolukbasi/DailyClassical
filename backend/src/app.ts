@@ -1,12 +1,14 @@
 import { fileURLToPath } from "node:url";
 import { serveStatic } from "@hono/node-server/serve-static";
-import { Hono } from "hono";
+import { type Context, Hono } from "hono";
+import { bodyLimit } from "hono/body-limit";
 import { compress } from "hono/compress";
 import { HTTPException } from "hono/http-exception";
 import { logger } from "hono/logger";
 import { secureHeaders } from "hono/secure-headers";
 import { sql } from "./db/client.js";
 import { appleStatus } from "./lib/apple.js";
+import { redactRequestLine } from "./lib/request-log.js";
 import { account } from "./routes/account.js";
 import { admin } from "./routes/admin.js";
 import { adminMessages } from "./routes/admin-messages.js";
@@ -27,7 +29,20 @@ import { site } from "./routes/site.js";
 
 export const app = new Hono();
 
-app.use("*", logger(), secureHeaders());
+app.use("*", logger((line) => console.log(redactRequestLine(line))), secureHeaders());
+
+/**
+ * Request bodies are read whole into memory, mostly before any rate limit, so cap them up front.
+ * The largest legitimate bodies: MetricKit reports (routes/diagnostics.ts, up to 300,000 characters);
+ * everything else stays well under 64 KB (an events batch of 100 is ~25 KB, the contact form 5,000
+ * characters, RevenueCat webhooks are cut at 50,000).
+ */
+export const MAX_BODY_BYTES = 64 * 1024;
+export const MAX_DIAGNOSTICS_BODY_BYTES = 512 * 1024;
+const tooLarge = { onError: (c: Context) => c.json({ error: "too_large" }, 413) };
+const defaultBodyLimit = bodyLimit({ maxSize: MAX_BODY_BYTES, ...tooLarge });
+const diagnosticsBodyLimit = bodyLimit({ maxSize: MAX_DIAGNOSTICS_BODY_BYTES, ...tooLarge });
+app.use("*", (c, next) => (c.req.path === "/v1/diagnostics" ? diagnosticsBodyLimit : defaultBodyLimit)(c, next));
 
 // The bare domain (dailyclassical.co) points here so Apple can deliver ad attribution copies to
 // /.well-known/... (routes/attribution.ts), which it only sends to the registrable domain. Pages
