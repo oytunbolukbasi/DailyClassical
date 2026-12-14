@@ -130,6 +130,22 @@ test("GET /quiz/today, /quiz/day/:date and /quiz/quick", { skip }, async () => {
   assert.equal(((await quick.json()) as { questions: unknown[] }).questions.length, 7);
 });
 
+test("reader days are clamped: no schedule is read past the server's tomorrow", { skip }, async () => {
+  const asked: string[] = [];
+  const r = quizRoutes({
+    launchDate: LAUNCH,
+    data: built!.builds,
+    pieceForDay: async (d) => pieceFor(d),
+    schedule: async (until) => { asked.push(until); return schedule().filter((d) => d.day <= until); },
+    now: () => "2026-12-20",
+  });
+  assert.equal((await r.request("/quiz/quick?count=3&date=2099-01-01")).status, 200);
+  assert.equal((await r.request("/quiz/day/2026-12-19?today=2099-01-01")).status, 200);
+  assert.equal((await r.request("/quiz/today?date=2099-01-01")).status, 404);  // as before: not a quiz day yet
+  assert.ok(asked.length > 0);
+  for (const until of asked) assert.ok(until <= "2026-12-21", until);
+});
+
 test("links name only published pieces", { skip }, async () => {
   const r = routes();
   const body = await (await r.request("/quiz/today?date=2026-12-20")).json() as { questions: { links: string[] }[] };

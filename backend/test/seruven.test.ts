@@ -172,7 +172,11 @@ test("GET /seruven and /seruven/:id: listen piece null until published", async (
     .cards.find((c) => c.kind === "listen")!.piece;
   assert.equal(await listen("beethoven-e"), "published-piece");
   assert.equal(await listen("beethoven-a"), null);
-  const later = await (await r.request("/seruven/beethoven-a?date=2027-03-02")).json() as { cards: { kind: string; piece?: string | null }[] };
+  // A date ahead of the server's tomorrow is clamped: the piece stays hidden until its day comes.
+  const early = await (await r.request("/seruven/beethoven-a?date=2027-03-02")).json() as { cards: { kind: string; piece?: string | null }[] };
+  assert.equal(early.cards.find((c) => c.kind === "listen")!.piece, null);
+  const onTime = seruvenRoutes({ data: builds, schedule: async (until) => [{ day: "2027-03-01", pieceId: "unpublished-piece" }].filter((d) => d.day <= until), now: () => "2027-03-01" });
+  const later = await (await onTime.request("/seruven/beethoven-a?date=2027-03-02")).json() as { cards: { kind: string; piece?: string | null }[] };
   assert.equal(later.cards.find((c) => c.kind === "listen")!.piece, "unpublished-piece");
 
   const myth = await (await r.request("/seruven/myth-d?locale=de")).json() as { myth: boolean; composerName: string; cards: { kind: string; verdict?: string; label?: string }[] };

@@ -9,6 +9,7 @@ import {
 import { db } from "../db/client.js";
 import type { Locale } from "../db/schema.js";
 import { env } from "../env.js";
+import { clientDay as clampedDay } from "../lib/client-day.js";
 import { DEFAULT_LOCALE, requestLocale } from "../lib/locale.js";
 import { memo } from "../lib/memo.js";
 
@@ -44,6 +45,8 @@ export function quizRoutes(deps: QuizDeps) {
     const parsed = day.safeParse(value);
     return parsed.success ? parsed.data : serverToday();
   };
+  /** The reader's today (?today=, quick's ?date=), clamped like the content routes' days (lib/client-day.ts). */
+  const readerToday = (value: string | undefined) => clampedDay(value, serverToday());
   const latest = () => addDays(serverToday(), 1);  // the furthest time zone's today
   const inRange = (d: string) => d >= deps.launchDate && d <= latest();
   const index = () => deps.data.en;
@@ -84,7 +87,7 @@ export function quizRoutes(deps: QuizDeps) {
   r.get("/quiz/day/:date", async (c) => {
     const parsed = day.safeParse(c.req.param("date"));
     if (!parsed.success) return c.json({ error: "no_quiz" }, 404);
-    return dayResponse(c, parsed.data, clientDay(c.req.query("today")));
+    return dayResponse(c, parsed.data, readerToday(c.req.query("today")));
   });
 
   r.get("/quiz/quick", async (c) => {
@@ -93,7 +96,7 @@ export function quizRoutes(deps: QuizDeps) {
     c.header("Vary", "Accept-Language");
     if (!index()) return c.json({ error: "no_quiz" }, 404);
     const count = Math.min(20, Math.max(1, Number(c.req.query("count")) || 10));
-    const today = clientDay(c.req.query("date"));
+    const today = readerToday(c.req.query("date"));
     const pub = await published(today);
     const byId = questionsById(build(requestLocale(c))!);
     const questions = quickPicks(index()!, count, today, pub).map((id) => byId.get(id)).filter((q) => q !== undefined)

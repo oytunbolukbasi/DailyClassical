@@ -1,11 +1,11 @@
 import { type Context, Hono, type Next } from "hono";
-import { z } from "zod";
 import { scheduleUntil } from "../content/repository.js";
 import { publishDates, type ScheduledDay } from "../content/schedule.js";
 import type { SeruvenBuild } from "../content/seruven-build.js";
 import { momentResponse, seruvenData, seruvenList } from "../content/seruven.js";
 import { db } from "../db/client.js";
 import type { Locale } from "../db/schema.js";
+import { clientDay as clampedDay, utcToday } from "../lib/client-day.js";
 import { DEFAULT_LOCALE, requestLocale } from "../lib/locale.js";
 import { memo } from "../lib/memo.js";
 
@@ -26,14 +26,11 @@ export type SeruvenDeps = {
 };
 
 const TTL = 60_000;
-const day = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
 
 export function seruvenRoutes(deps: SeruvenDeps) {
   const r = new Hono();
-  const clientDay = (value: string | undefined) => {
-    const parsed = day.safeParse(value);
-    return parsed.success ? parsed.data : (deps.now?.() ?? new Date().toISOString().slice(0, 10));
-  };
+  // Clamped to the schedule's first day … server today + 1, so no unpublished piece is named.
+  const clientDay = (value: string | undefined) => clampedDay(value, deps.now?.() ?? utcToday());
   const build = (locale: Locale) => deps.data[locale] ?? deps.data[DEFAULT_LOCALE];
   const cache = async (c: Context, next: Next) => {
     await next();

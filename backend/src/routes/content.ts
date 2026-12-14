@@ -4,6 +4,7 @@ import { z } from "zod";
 import { getPiece, listCatalogue, listComposers, listGlossary, listPublishedPieces, pieceIdForDay, scheduleUntil, widgetDays } from "../content/repository.js";
 import { db } from "../db/client.js";
 import type { Locale } from "../db/schema.js";
+import { clientDay, shiftDay, utcToday } from "../lib/client-day.js";
 import { requestLocale } from "../lib/locale.js";
 import { memo } from "../lib/memo.js";
 import { isTestInstall } from "../lib/test-device.js";
@@ -23,15 +24,10 @@ const cacheContent = async (c: Context, next: Next) => {
 };
 for (const path of ["/today", "/pieces", "/pieces/:id", "/schedule", "/widget", "/glossary", "/composers"]) content.use(path, cacheContent);
 
-const day = z.string().regex(/^\d{4}-\d{2}-\d{2}$/);
-
-/** The reader's calendar day from a YYYY-MM-DD query value, else the server's UTC date. */
-const clientDay = (value: string | undefined) => {
-  const parsed = day.safeParse(value);
-  return parsed.success ? parsed.data : new Date().toISOString().slice(0, 10);
-};
-
-/** The client sends its own calendar date so "today" follows the user's time zone. */
+/**
+ * The client sends its own calendar date so "today" follows the user's time zone. Dates are clamped
+ * to the schedule's first day … server today + 1 (lib/client-day.ts): no unpublished day is served.
+ */
 content.get("/today", async (c) => {
   const d = clientDay(c.req.query("date"));
   const locale = requestLocale(c);
@@ -59,7 +55,9 @@ content.get("/schedule", async (c) => {
  */
 content.get("/widget", async (c) => {
   const count = Math.min(31, Math.max(1, Number(c.req.query("days")) || 4));
-  const locale = requestLocale(c), d = clientDay(c.req.query("date"));
+  // Always the reader's today (±1 day around UTC): each start day is up to 31 cache entries.
+  const today = utcToday();
+  const locale = requestLocale(c), d = clientDay(c.req.query("date"), today, shiftDay(today, -1));
   return c.json({ days: await memo(`widget:${d}:${count}:${locale}`, TTL, () => widgetDays(db, locale, d, count)) });
 });
 
@@ -113,7 +111,9 @@ export function catalogueRoutes(deps: CatalogueDeps) {
   r.use("/catalogue/*", testOnly);  // also matches /catalogue itself
 
   r.get("/catalogue", async (c) => {
-    const locale = requestLocale(c), d = clientDay(c.req.query("date"));
+    // Not clamped: test devices only, and every piece is in the answer whatever the day.
+    const date = c.req.query("date");
+    const locale = requestLocale(c), d = date && /^\d{4}-\d{2}-\d{2}$/.test(date) ? date : utcToday();
     return c.json({ pieces: await deps.list(locale, d) });
   });
 
