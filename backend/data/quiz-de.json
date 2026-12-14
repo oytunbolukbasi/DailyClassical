@@ -23885,6 +23885,150 @@
     ]
    }
   ],
+  "richard-strauss-piano-quartet": [
+   {
+    "id": "richard-strauss-piano-quartet-q1",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "richard-strauss-piano-quartet",
+    "topic": null,
+    "prompt": "Strauss schrieb sein Klavierquartett mit zwanzig, in Jahren, die er später seine „Schwärmerei“ für einen anderen Komponisten nannte. Für wen?",
+    "options": [
+     {
+      "text": "Wagner"
+     },
+     {
+      "text": "Liszt"
+     },
+     {
+      "text": "Brahms"
+     },
+     {
+      "text": "Mendelssohn"
+     }
+    ],
+    "answer": 2,
+    "fact": "Nach Peter Jost war Strauss die Ähnlichkeit später eher peinlich; dennoch spielte er das Quartett bis in die 1920er-Jahre in seinen Konzerten.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "richard-strauss-piano-quartet"
+    ]
+   },
+   {
+    "id": "richard-strauss-piano-quartet-q2",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "richard-strauss-piano-quartet",
+    "topic": null,
+    "prompt": "Wenige Wochen nach der Vollendung reichte Strauss sein Klavierquartett bei einem Berliner Wettbewerb für das beste Klavierquartett ein. Mit welchem Ergebnis?",
+    "options": [
+     {
+      "text": "Es gewann den ersten Preis"
+     },
+     {
+      "text": "Es wurde Zweiter"
+     },
+     {
+      "text": "Es wurde als zu lang disqualifiziert"
+     },
+     {
+      "text": "Es erhielt nur eine Belobigung"
+     }
+    ],
+    "answer": 0,
+    "fact": "Der Preis betrug 300 Mark, bei 23 Mitbewerbern; bei der Uraufführung im Dezember 1885 in Weimar spielte Strauss den Klavierpart selbst.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "richard-strauss-piano-quartet"
+    ]
+   },
+   {
+    "id": "richard-strauss-piano-quartet-q3",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "richard-strauss-piano-quartet",
+    "topic": null,
+    "prompt": "Wie beginnt der erste Satz von Strauss’ Klavierquartett?",
+    "options": [
+     {
+      "text": "Mit einem lauten Akkord aller vier"
+     },
+     {
+      "text": "Mit dem Klavier allein, ganz leise"
+     },
+     {
+      "text": "Mit einem Bratschensolo"
+     },
+     {
+      "text": "Leise, tiefe Streicher, dann bricht das Klavier herein"
+     }
+    ],
+    "answer": 3,
+    "fact": "Ähnlich eröffnet Brahms zwei seiner Klavierquartette: Die tiefe Melodie der Streicher hält auf einem verhaltenen Akkord inne, bevor der Sturm losbricht.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "richard-strauss-piano-quartet"
+    ]
+   },
+   {
+    "id": "richard-strauss-piano-quartet-q4",
+    "format": "four",
+    "difficulty": "medium",
+    "piece": "richard-strauss-piano-quartet",
+    "topic": null,
+    "prompt": "Im langsamen Satz von Strauss’ Klavierquartett singt das Klavier die erste Melodie. Welchem Streichinstrument gehört die zweite?",
+    "options": [
+     {
+      "text": "Violine"
+     },
+     {
+      "text": "Bratsche"
+     },
+     {
+      "text": "Violoncello"
+     },
+     {
+      "text": "Kontrabass"
+     }
+    ],
+    "answer": 1,
+    "fact": "Michael Kennedy hörte in einer kleinen Triolenfigur dieses Satzes einen Vorgeschmack auf Strauss’ fast dreißig Jahre spätere Oper „Ariadne auf Naxos“.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "richard-strauss-piano-quartet"
+    ]
+   },
+   {
+    "id": "richard-strauss-piano-quartet-q5",
+    "format": "myth",
+    "difficulty": "medium",
+    "piece": "richard-strauss-piano-quartet",
+    "topic": null,
+    "prompt": "Mythos oder Wahrheit? Wie viele Werke in Moll endet auch Strauss’ Klavierquartett c-Moll in hellem Dur.",
+    "options": [],
+    "answer": "myth",
+    "fact": "Zuvor hebt ein ruhiges zweites Thema im Cello, bezeichnet mit molto con espressione, das Finale kurz aus dem Sturm heraus.",
+    "verdict": "Mythos. Strauss hält es bis zum letzten Akkord in c-Moll.",
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "richard-strauss-piano-quartet"
+    ]
+   }
+  ],
   "rimsky-korsakov-capriccio-espagnol": [
    {
     "id": "rimsky-korsakov-capriccio-espagnol-q1",

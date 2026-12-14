@@ -1,0 +1,100 @@
+piece: richard-strauss-piano-quartet
+questions:
+  - id: richard-strauss-piano-quartet-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Strauss wrote his Piano Quartet at twenty, in years he later called his “infatuation” with another composer. Whom?"
+      tr: "Strauss Piyano Dörtlüsü’nü yirmi yaşında, sonradan başka bir besteciye duyduğu “tutku” diye andığı yıllarda yazdı. Kime?"
+      de: "Strauss schrieb sein Klavierquartett mit zwanzig, in Jahren, die er später seine „Schwärmerei“ für einen anderen Komponisten nannte. Für wen?"
+    options:
+      - { en: Wagner, tr: Wagner, de: Wagner }
+      - { en: Liszt, tr: Liszt, de: Liszt }
+      - { en: Brahms, tr: Brahms, de: Brahms }
+      - { en: Mendelssohn, tr: Mendelssohn, de: Mendelssohn }
+    answer: 2
+    fact:
+      en: "According to Peter Jost, Strauss was later rather embarrassed by the likeness, yet he kept playing the quartet in his concerts until the 1920s."
+      tr: "Peter Jost’a göre Strauss sonraki yıllarda bu benzerlikten biraz utanıyordu; yine de 1920’lere dek dörtlüyü konserlerinde çalmayı sürdürdü."
+      de: "Nach Peter Jost war Strauss die Ähnlichkeit später eher peinlich; dennoch spielte er das Quartett bis in die 1920er-Jahre in seinen Konzerten."
+    links: [richard-strauss-piano-quartet]
+    source: "app: content/en/pieces/richard-strauss-piano-quartet.md (The big picture); content/research/richard-strauss-piano-quartet.md §3 (en.wikipedia, citing Henle/Jost)"
+
+  - id: richard-strauss-piano-quartet-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "A few weeks after finishing his Piano Quartet, Strauss sent it to a Berlin competition for the best piano quartet. How did it do?"
+      tr: "Strauss, Piyano Dörtlüsü’nü bitirdikten birkaç hafta sonra eseri Berlin’de en iyi piyano dörtlüsü için açılan bir yarışmaya gönderdi. Sonuç?"
+      de: "Wenige Wochen nach der Vollendung reichte Strauss sein Klavierquartett bei einem Berliner Wettbewerb für das beste Klavierquartett ein. Mit welchem Ergebnis?"
+    options:
+      - { en: "It won first prize", tr: "Birincilik ödülünü kazandı", de: "Es gewann den ersten Preis" }
+      - { en: "It came second", tr: "İkinci oldu", de: "Es wurde Zweiter" }
+      - { en: "It was disqualified as too long", tr: "Fazla uzun bulunup elendi", de: "Es wurde als zu lang disqualifiziert" }
+      - { en: "It won a special mention only", tr: "Yalnızca mansiyon aldı", de: "Es erhielt nur eine Belobigung" }
+    answer: 0
+    fact:
+      en: "The prize was 300 marks, against 23 other entries; Strauss himself played the piano at the first performance, in Weimar in December 1885."
+      tr: "Ödül 300 marktı ve 23 rakibi vardı; Aralık 1885’te Weimar’daki ilk seslendirmede piyanoyu Strauss kendisi çaldı."
+      de: "Der Preis betrug 300 Mark, bei 23 Mitbewerbern; bei der Uraufführung im Dezember 1885 in Weimar spielte Strauss den Klavierpart selbst."
+    links: [richard-strauss-piano-quartet]
+    source: "app: content/en/pieces/richard-strauss-piano-quartet.md (The big picture); content/research/richard-strauss-piano-quartet.md §3 (en.wikipedia, Henle; LA Phil)"
+
+  - id: richard-strauss-piano-quartet-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "How does the first movement of Strauss’s Piano Quartet begin?"
+      tr: "Strauss’un Piyano Dörtlüsü’nün birinci bölümü nasıl başlıyor?"
+      de: "Wie beginnt der erste Satz von Strauss’ Klavierquartett?"
+    options:
+      - { en: "A loud chord from all four", tr: "Dördünden gür bir akorla", de: "Mit einem lauten Akkord aller vier" }
+      - { en: "The piano alone, very softly", tr: "Piyano tek başına, çok yumuşak", de: "Mit dem Klavier allein, ganz leise" }
+      - { en: "A solo for the viola", tr: "Bir viyola solosuyla", de: "Mit einem Bratschensolo" }
+      - { en: "Soft, low strings, then a piano outburst", tr: "Alçak, sessiz yaylılar; sonra piyano patlar", de: "Leise, tiefe Streicher, dann bricht das Klavier herein" }
+    answer: 3
+    fact:
+      en: "Brahms opens two of his piano quartets in a similar way: the strings’ low tune stops on a hushed chord before the storm."
+      tr: "Brahms da piyano dörtlülerinden ikisini benzer biçimde açar: yaylıların alçak ezgisi fırtınadan önce sessiz bir akorda durur."
+      de: "Ähnlich eröffnet Brahms zwei seiner Klavierquartette: Die tiefe Melodie der Streicher hält auf einem verhaltenen Akkord inne, bevor der Sturm losbricht."
+    links: [richard-strauss-piano-quartet]
+    source: "app: content/en/pieces/richard-strauss-piano-quartet.md (I. Summary, Listening stops); content/research/richard-strauss-piano-quartet.md §3"
+
+  - id: richard-strauss-piano-quartet-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In the slow movement of Strauss’s Piano Quartet, the piano sings the first melody. Which string instrument has the second?"
+      tr: "Strauss’un Piyano Dörtlüsü’nün ağır bölümünde ilk melodiyi piyano söylüyor. İkinci melodi hangi yaylı çalgının?"
+      de: "Im langsamen Satz von Strauss’ Klavierquartett singt das Klavier die erste Melodie. Welchem Streichinstrument gehört die zweite?"
+    options:
+      - { en: Violin, tr: Keman, de: Violine }
+      - { en: Viola, tr: Viyola, de: Bratsche }
+      - { en: Cello, tr: Viyolonsel, de: Violoncello }
+      - { en: Double bass, tr: Kontrbas, de: Kontrabass }
+    answer: 1
+    fact:
+      en: "Michael Kennedy heard in a small triplet figure of this movement a foretaste of Strauss’s opera Ariadne auf Naxos, written almost thirty years later."
+      tr: "Michael Kennedy, bu bölümdeki küçük bir üçleme figüründe Strauss’un neredeyse otuz yıl sonra yazacağı “Ariadne auf Naxos” operasının ön tadını duyuyordu."
+      de: "Michael Kennedy hörte in einer kleinen Triolenfigur dieses Satzes einen Vorgeschmack auf Strauss’ fast dreißig Jahre spätere Oper „Ariadne auf Naxos“."
+    links: [richard-strauss-piano-quartet]
+    source: "app: content/en/pieces/richard-strauss-piano-quartet.md (III. Summary, Main ideas, Things to notice); content/research/richard-strauss-piano-quartet.md §3 (Villa Musica; Kennedy via en.wikipedia)"
+
+  - id: richard-strauss-piano-quartet-q5
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Like many works in a minor key, Strauss’s Piano Quartet in C minor ends in a bright major key."
+      tr: "Efsane mi, gerçek mi? Minör tondaki pek çok eser gibi Strauss’un Do minör Piyano Dörtlüsü de parlak bir majör tonda biter."
+      de: "Mythos oder Wahrheit? Wie viele Werke in Moll endet auch Strauss’ Klavierquartett c-Moll in hellem Dur."
+    answer: myth
+    verdict:
+      en: "Myth. Strauss keeps it in C minor to the last chord."
+      tr: "Efsane. Strauss dörtlüyü son akora dek Do minörde tutar."
+      de: "Mythos. Strauss hält es bis zum letzten Akkord in c-Moll."
+    fact:
+      en: "Before that, a calm second theme in the cello, marked molto con espressione, briefly lifts the finale out of the storm."
+      tr: "Ondan önce viyolonseldeki, molto con espressione diye işaretlenmiş sakin ikinci tema finali bir an fırtınadan çıkarır."
+      de: "Zuvor hebt ein ruhiges zweites Thema im Cello, bezeichnet mit molto con espressione, das Finale kurz aus dem Sturm heraus."
+    links: [richard-strauss-piano-quartet]
+    source: "app: content/en/pieces/richard-strauss-piano-quartet.md (IV. Summary, Listening stops, Things to notice; Threads); content/research/richard-strauss-piano-quartet.md §3 (LA Phil; incipit)"

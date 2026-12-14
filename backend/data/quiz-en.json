@@ -23885,6 +23885,150 @@
     ]
    }
   ],
+  "richard-strauss-piano-quartet": [
+   {
+    "id": "richard-strauss-piano-quartet-q1",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "richard-strauss-piano-quartet",
+    "topic": null,
+    "prompt": "Strauss wrote his Piano Quartet at twenty, in years he later called his “infatuation” with another composer. Whom?",
+    "options": [
+     {
+      "text": "Wagner"
+     },
+     {
+      "text": "Liszt"
+     },
+     {
+      "text": "Brahms"
+     },
+     {
+      "text": "Mendelssohn"
+     }
+    ],
+    "answer": 2,
+    "fact": "According to Peter Jost, Strauss was later rather embarrassed by the likeness, yet he kept playing the quartet in his concerts until the 1920s.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "richard-strauss-piano-quartet"
+    ]
+   },
+   {
+    "id": "richard-strauss-piano-quartet-q2",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "richard-strauss-piano-quartet",
+    "topic": null,
+    "prompt": "A few weeks after finishing his Piano Quartet, Strauss sent it to a Berlin competition for the best piano quartet. How did it do?",
+    "options": [
+     {
+      "text": "It won first prize"
+     },
+     {
+      "text": "It came second"
+     },
+     {
+      "text": "It was disqualified as too long"
+     },
+     {
+      "text": "It won a special mention only"
+     }
+    ],
+    "answer": 0,
+    "fact": "The prize was 300 marks, against 23 other entries; Strauss himself played the piano at the first performance, in Weimar in December 1885.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "richard-strauss-piano-quartet"
+    ]
+   },
+   {
+    "id": "richard-strauss-piano-quartet-q3",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "richard-strauss-piano-quartet",
+    "topic": null,
+    "prompt": "How does the first movement of Strauss’s Piano Quartet begin?",
+    "options": [
+     {
+      "text": "A loud chord from all four"
+     },
+     {
+      "text": "The piano alone, very softly"
+     },
+     {
+      "text": "A solo for the viola"
+     },
+     {
+      "text": "Soft, low strings, then a piano outburst"
+     }
+    ],
+    "answer": 3,
+    "fact": "Brahms opens two of his piano quartets in a similar way: the strings’ low tune stops on a hushed chord before the storm.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "richard-strauss-piano-quartet"
+    ]
+   },
+   {
+    "id": "richard-strauss-piano-quartet-q4",
+    "format": "four",
+    "difficulty": "medium",
+    "piece": "richard-strauss-piano-quartet",
+    "topic": null,
+    "prompt": "In the slow movement of Strauss’s Piano Quartet, the piano sings the first melody. Which string instrument has the second?",
+    "options": [
+     {
+      "text": "Violin"
+     },
+     {
+      "text": "Viola"
+     },
+     {
+      "text": "Cello"
+     },
+     {
+      "text": "Double bass"
+     }
+    ],
+    "answer": 1,
+    "fact": "Michael Kennedy heard in a small triplet figure of this movement a foretaste of Strauss’s opera Ariadne auf Naxos, written almost thirty years later.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "richard-strauss-piano-quartet"
+    ]
+   },
+   {
+    "id": "richard-strauss-piano-quartet-q5",
+    "format": "myth",
+    "difficulty": "medium",
+    "piece": "richard-strauss-piano-quartet",
+    "topic": null,
+    "prompt": "Myth or fact? Like many works in a minor key, Strauss’s Piano Quartet in C minor ends in a bright major key.",
+    "options": [],
+    "answer": "myth",
+    "fact": "Before that, a calm second theme in the cello, marked molto con espressione, briefly lifts the finale out of the storm.",
+    "verdict": "Myth. Strauss keeps it in C minor to the last chord.",
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "richard-strauss-piano-quartet"
+    ]
+   }
+  ],
   "rimsky-korsakov-capriccio-espagnol": [
    {
     "id": "rimsky-korsakov-capriccio-espagnol-q1",

@@ -23885,6 +23885,150 @@
     ]
    }
   ],
+  "richard-strauss-piano-quartet": [
+   {
+    "id": "richard-strauss-piano-quartet-q1",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "richard-strauss-piano-quartet",
+    "topic": null,
+    "prompt": "Strauss Piyano Dörtlüsü’nü yirmi yaşında, sonradan başka bir besteciye duyduğu “tutku” diye andığı yıllarda yazdı. Kime?",
+    "options": [
+     {
+      "text": "Wagner"
+     },
+     {
+      "text": "Liszt"
+     },
+     {
+      "text": "Brahms"
+     },
+     {
+      "text": "Mendelssohn"
+     }
+    ],
+    "answer": 2,
+    "fact": "Peter Jost’a göre Strauss sonraki yıllarda bu benzerlikten biraz utanıyordu; yine de 1920’lere dek dörtlüyü konserlerinde çalmayı sürdürdü.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "richard-strauss-piano-quartet"
+    ]
+   },
+   {
+    "id": "richard-strauss-piano-quartet-q2",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "richard-strauss-piano-quartet",
+    "topic": null,
+    "prompt": "Strauss, Piyano Dörtlüsü’nü bitirdikten birkaç hafta sonra eseri Berlin’de en iyi piyano dörtlüsü için açılan bir yarışmaya gönderdi. Sonuç?",
+    "options": [
+     {
+      "text": "Birincilik ödülünü kazandı"
+     },
+     {
+      "text": "İkinci oldu"
+     },
+     {
+      "text": "Fazla uzun bulunup elendi"
+     },
+     {
+      "text": "Yalnızca mansiyon aldı"
+     }
+    ],
+    "answer": 0,
+    "fact": "Ödül 300 marktı ve 23 rakibi vardı; Aralık 1885’te Weimar’daki ilk seslendirmede piyanoyu Strauss kendisi çaldı.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "richard-strauss-piano-quartet"
+    ]
+   },
+   {
+    "id": "richard-strauss-piano-quartet-q3",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "richard-strauss-piano-quartet",
+    "topic": null,
+    "prompt": "Strauss’un Piyano Dörtlüsü’nün birinci bölümü nasıl başlıyor?",
+    "options": [
+     {
+      "text": "Dördünden gür bir akorla"
+     },
+     {
+      "text": "Piyano tek başına, çok yumuşak"
+     },
+     {
+      "text": "Bir viyola solosuyla"
+     },
+     {
+      "text": "Alçak, sessiz yaylılar; sonra piyano patlar"
+     }
+    ],
+    "answer": 3,
+    "fact": "Brahms da piyano dörtlülerinden ikisini benzer biçimde açar: yaylıların alçak ezgisi fırtınadan önce sessiz bir akorda durur.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "richard-strauss-piano-quartet"
+    ]
+   },
+   {
+    "id": "richard-strauss-piano-quartet-q4",
+    "format": "four",
+    "difficulty": "medium",
+    "piece": "richard-strauss-piano-quartet",
+    "topic": null,
+    "prompt": "Strauss’un Piyano Dörtlüsü’nün ağır bölümünde ilk melodiyi piyano söylüyor. İkinci melodi hangi yaylı çalgının?",
+    "options": [
+     {
+      "text": "Keman"
+     },
+     {
+      "text": "Viyola"
+     },
+     {
+      "text": "Viyolonsel"
+     },
+     {
+      "text": "Kontrbas"
+     }
+    ],
+    "answer": 1,
+    "fact": "Michael Kennedy, bu bölümdeki küçük bir üçleme figüründe Strauss’un neredeyse otuz yıl sonra yazacağı “Ariadne auf Naxos” operasının ön tadını duyuyordu.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "richard-strauss-piano-quartet"
+    ]
+   },
+   {
+    "id": "richard-strauss-piano-quartet-q5",
+    "format": "myth",
+    "difficulty": "medium",
+    "piece": "richard-strauss-piano-quartet",
+    "topic": null,
+    "prompt": "Efsane mi, gerçek mi? Minör tondaki pek çok eser gibi Strauss’un Do minör Piyano Dörtlüsü de parlak bir majör tonda biter.",
+    "options": [],
+    "answer": "myth",
+    "fact": "Ondan önce viyolonseldeki, molto con espressione diye işaretlenmiş sakin ikinci tema finali bir an fırtınadan çıkarır.",
+    "verdict": "Efsane. Strauss dörtlüyü son akora dek Do minörde tutar.",
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "richard-strauss-piano-quartet"
+    ]
+   }
+  ],
   "rimsky-korsakov-capriccio-espagnol": [
    {
     "id": "rimsky-korsakov-capriccio-espagnol-q1",
