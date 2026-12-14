@@ -199,20 +199,20 @@ export function ipBucket(raw: string): string | null {
 
 /**
  * Client address. Behind Railway's edge proxy (production) the socket peer is the proxy, so
- * the client comes from the headers: the left-most X-Forwarded-For entry, then X-Real-IP.
- * Railway's edge discards any X-Forwarded-For the client sent, so the first entry is the
- * address that connected to it. Trade-off: this trusts Railway's header handling, which it
- * doesn't formally document; if it ever appended to a client-sent header instead, a client
- * could rotate that value to escape the per-IP limits (the per-email ones would still hold).
- * Putting another proxy in front (e.g. Cloudflare with proxying on) would make every client
- * look like that proxy, so revisit this then. Outside production (local `npm run dev`) the
- * headers are ignored and the socket address is used.
+ * the client comes from the headers: X-Real-IP first, which Railway documents as the client's
+ * remote IP (docs.railway.com › Public networking › Specs and limits), then the left-most
+ * X-Forwarded-For entry. Railway doesn't document whether a client-sent X-Forwarded-For is
+ * replaced or appended to; if appended, its first entry would be the client's to choose and
+ * the per-IP limits could be dodged (security review 14 Dec, F17), so it is only a fallback.
+ * The per-email limits hold either way. Putting another proxy in front (e.g. Cloudflare with
+ * proxying on) would make every client look like that proxy, so revisit this then. Outside
+ * production (local `npm run dev`) the headers are ignored and the socket address is used.
  */
 export function clientIp(
   from: { forwardedFor?: string | null; realIp?: string | null; socket?: string | null },
   behindProxy: boolean,
 ): string {
-  const candidates = behindProxy ? [from.forwardedFor?.split(",")[0], from.realIp, from.socket] : [from.socket];
+  const candidates = behindProxy ? [from.realIp, from.forwardedFor?.split(",")[0], from.socket] : [from.socket];
   for (const candidate of candidates) {
     const bucket = candidate ? ipBucket(candidate) : null;
     if (bucket) return bucket;

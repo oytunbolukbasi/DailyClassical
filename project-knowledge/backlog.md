@@ -104,7 +104,7 @@ Kalanlar:
 - F14: Şifre hash'inde scrypt maliyeti düşük.
 - F15: İstemcinin bildirdiği sayılar (olaylar, push açılışları) sahte gönderilebilir ve admin istatistiklerini bozabilir.
 - F16: Hesap silinince bazı veriler kalıyor: RevenueCat müşteri kaydı ve olayları (KVKK), reklam postback'lerinin saklama süresi sınırsız, Apple refresh token'ı şifresiz saklanıyor.
-- F17: `NODE_ENV=production` Railway'de tanımlı (14 Aralık'ta bakıldı). Kalan: istemci IP'si `X-Forwarded-For`'un ilk değerinden okunuyor (`rate-limit.ts` › `clientIp`); Railway istemcinin gönderdiği başlığa ekleme yapıyorsa IP başına sınırlar atlatılabilir. Öneri: Railway'in kendi yazdığı `X-Real-IP` önce okunsun.
+- F17: kapandı (14 Aralık). `NODE_ENV=production` Railway'de tanımlı; istemci IP'si artık önce Railway'in belgelediği `X-Real-IP`'den okunuyor, `X-Forwarded-For` yalnız yedek.
 - F18: CI action'ları commit SHA'sına sabitlenmemiş; iş akışlarında `permissions:` tanımı yok.
 
 **iOS:** sonraki sürümler için; hangilerinin yapılacağına Oytun karar verecek.

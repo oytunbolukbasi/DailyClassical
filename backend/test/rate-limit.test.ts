@@ -105,8 +105,10 @@ test("ipBucket: IPv4 as is, mapped IPv4 unwrapped, IPv6 cut to /64, junk rejecte
 
 test("clientIp trusts proxy headers only behind the proxy", () => {
   const from = { forwardedFor: "198.51.100.4, 10.0.0.2", realIp: "198.51.100.9", socket: "10.0.0.1" };
-  assert.equal(clientIp(from, true), "198.51.100.4");
-  assert.equal(clientIp({ ...from, forwardedFor: "garbage" }, true), "198.51.100.9");
+  // X-Real-IP (set by Railway's edge) wins over X-Forwarded-For, which a client could prefix.
+  assert.equal(clientIp(from, true), "198.51.100.9");
+  assert.equal(clientIp({ ...from, realIp: "garbage" }, true), "198.51.100.4");
+  assert.equal(clientIp({ ...from, realIp: undefined }, true), "198.51.100.4");
   assert.equal(clientIp({ socket: "10.0.0.1" }, true), "10.0.0.1");
   // Locally a client could send any header, so only the socket counts.
   assert.equal(clientIp(from, false), "10.0.0.1");
