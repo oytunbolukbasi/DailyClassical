@@ -235,6 +235,46 @@ Yan bulgu (düzeltildi, 8b2a225): content router'ın "*" middleware'i bütün /v
 - **[Claude] E-posta değiştirme:** Hesap › E-posta satırı yalnızca bilgi; değiştirme akışı yok (`account.changeEmail.title` anahtarı ayrılmış).
 - **[Oytun] Kontrol edilmemiş durumlar:** Premium arama sonuçları ve giriş yapılmış ekranların (Hesap, favoriler) cihazda görsel kontrolü; 1.1 TestFlight build'iyle bakılabilir. ("Şeffaflığı Azalt" 11 Kasım'da kontrol edildi.)
 
+## Güvenlik denetimi (14 Aralık 2026)
+
+İlk güvenlik incelemesi: kod okuma, canlı test yok. Kontrol listesi: OWASP API Top 10 ve OWASP MASVS v2. Raporlar git'e girmiyor; Mac'te `design/security-audit-14-dec/` klasöründe duruyor (`backend.md`, `ios.md`, `android.md`). Her raporda şunlar var: saldırı senaryosu, ilgili kod satırları, düzeltme ve kontrol listesi. Aşağıdaki kimlikler raporlardaki kimlikler. Kritik bulgu ve koda girmiş gizli anahtar yok.
+
+**Backend:** F1–F6 aynı gün `security/backend-fixes` dalında düzeltiliyor. Kalanlar:
+- F7: Sign in with Apple'da nonce yok. Aşağıdaki iOS L3 ile birlikte yapılacak.
+- F8: Admin panelinde CSP yok; CSRF'e karşı yalnızca SameSite=Lax var.
+- F9: Admin oturumu 90 gün sürüyor ve iptal edilemiyor. Uygulama oturumu, admin oturumu ve kod hash'i aynı `JWT_SECRET` ile yapılıyor.
+- F10/F11: Premium içerik ve henüz yayınlanmamış içerik sunucudan okunabiliyor. F11'in tarih kısmı F4 ile kapandı. `/pieces/:id` için karar verilecek.
+- F12: E-postayla hesap silme talebinde gönderen adresi sahte olabilir. Silmeden önce o adrese bir onay bağlantısı gönderilmeli.
+- F13: Admin girişinin yanıt süresi, adresin admin adresi olup olmadığını ele veriyor.
+- F14: Şifre hash'inde scrypt maliyeti düşük.
+- F15: İstemcinin bildirdiği sayılar (olaylar, push açılışları) sahte gönderilebilir ve admin istatistiklerini bozabilir.
+- F16: Hesap silinince bazı veriler kalıyor: RevenueCat müşteri kaydı ve olayları (KVKK), reklam postback'lerinin saklama süresi sınırsız, Apple refresh token'ı şifresiz saklanıyor.
+- F17: Railway'de iki ayar kontrol edilecek: `NODE_ENV=production` ve X-Forwarded-For başlığının nasıl iletildiği.
+- F18: CI action'ları commit SHA'sına sabitlenmemiş; iş akışlarında `permissions:` tanımı yok.
+
+**iOS:** sonraki sürümler için; hangilerinin yapılacağına Oytun karar verecek.
+- **M2, Meta SDK onayı. Karar verildi (Oytun, 14 Aralık): (a).** Meta SDK yalnızca ATT izni verildiyse başlasın. Bu Türkiye ve diğer AB dışı ülkeler için de geçerli. RevenueCat'in reklam atıf token'ını toplaması da aynı onaya bağlansın. Sonra gizlilik manifestosu, App Store gizlilik etiketi ve gizlilik politikası buna göre kontrol edilecek. Bu iş reklam ölçümünü biraz azaltır; bunu bilerek kabul ettik. Dosyalar: `AdAttribution.swift`, `EntitlementStore.swift:70`, `project.yml:95`.
+- M1: `dailyclassical://piece/<id>` linki kilit kontrolü yapmadan eseri açıyor. Bağlantı açılınca kilitli eserde ödeme ekranı çıkmalı (`RootView.swift:84-88`). Sunucu tarafı F4/F11 ile kısmen kapandı.
+- L1: Premium kontrolü yalnızca uygulamada yapılıyor. Uygulama paketi tüm katalogu (takvimde olmayanlar dahil) içeriyor ve cihazın tarihi değiştirilerek başka günlerin eseri açılabiliyor. İçerik uygulaması için kabul edilebilir; bilinçli bir karar olarak kayda geçsin.
+- L2: Çıkış yapınca sunucudaki oturum token'ı geçerli kalıyor (180 gün). "Her yerden çıkış" ve token sürümü eklenecek; hesap silinince ya da şifre değişince eski oturumlar kapanacak. Bu iş backend'i de kapsıyor.
+- L3: Sign in with Apple'da nonce yok (F7 ile birlikte).
+- L4: Keychain'deki token için `ThisDeviceOnly` kullanılmıyor; uygulama silinip yeniden kurulunca oturum açık kalıyor.
+- L5: `/v1/me` ve `/v1/favourites` yanıtlarında `no-store` yok, ayrıca çıkışta URL önbelleği temizlenmiyor.
+- L6: Hesap silinince RevenueCat'teki müşteri kaydı kalıyor (F16 ile aynı konu).
+- L7: SDK sürümleri sabitlenmemiş ve `Package.resolved` commit edilmemiş.
+- I1: Yerel ağ için HTTP istisnası Release build'de de var.
+- I2: `test-device` linki onay istemeden çalışıyor.
+- I3: Analitik kurulum kimliğinin hesaba bağlandığı belgelenmemiş.
+
+**Android:** production'dan önce yapılacaklar.
+- **A-1 (yüksek, production'ı engeller):** Test Premium'un açılması her release build'inde var. Çözüm: `BuildConfig.TEST_PREMIUM` bayrağı varsayılan olarak kapalı olsun; `-Pdc.track=production` ile derlenirken bayrak açıksa derleme dursun; bayrak kapalıyken kayıtlı `testPremium` anahtarı silinsin. Play Billing gelince bu yol tamamen kaldırılacak.
+- A-2: Premium kontrolü yalnızca uygulamada yapılıyor (iOS L1 ile aynı karar).
+- A-3: `dailyclassical://piece/<id>` linki kilit kontrolü yapmıyor ve id doğrulanmıyor. id doğrulanmalı ve bağlantıyı işleyen kodda kilit kontrolü yapılmalı.
+- A-4: `allowBackup="true"` ve yedeklemeden hariç tutma kuralı yok. `entitlements` dosyası yedekten hariç tutulmalı.
+- A-5: Çıkış yalnızca cihazda (iOS L2 ile aynı).
+- A-6: Hesap silme ve kilit açma düğmelerinde tapjacking koruması yok (Android 9–11).
+- A-7: Debug ve release build'ler aynı production API'ye bağlanıyor.
+
 ## Altyapı ve test
 
 - **[Claude] Görselleri dosya depolama servisine taşımak (ertelendi):** Bugün bütün görseller (hero, thumb, full, widget; 114 eserde birkaç yüz MB) git reposunda (`backend/public/images`) duruyor ve Railway her deploy'da onları API'yle birlikte yayınlıyor. Katalog büyüdükçe repo ve her deploy şişiyor. Hedef: Cloudflare R2 (ya da S3) + CDN; `npm run images` çıktıyı oraya yükler, `ASSETS_BASE_URL` (env.ts'te hazır) görsel adreslerini oraya çevirir, repodan `public/images` çıkar. Uygulama değişmez (adresleri API'den alıyor). **Ertelendi (Oytun'un kararı, 9 Kasım):** kullanıcı sayısı belirli bir düzeye gelince yapılacak; o zamana kadar git ve Railway yetiyor. Erken yapmayı gerektirebilecek işaretler: Railway deploy'unun belirgin uzaması, repo boyutunun GitHub sınırlarına yaklaşması, görsel trafiğinin Railway faturasında öne çıkması.
