@@ -3,12 +3,8 @@
 Son güncelleme: 14 Aralık 2026. **[Claude]** kod ve içerik tarafı, **[Oytun]** karar ya da hesap erişimi gereken işler. İçerik durumu ve zamanlama `content_status.md`'de, proje bilgisi `project_information.md`'de. Bitmiş işlerin ayrıntısı git geçmişinde.
 
 ## Durum (14 Aralık)
-
-- **iOS, yayında: 1.6 (16), 5 Aralık'tan beri.** Almanca (üçüncü dil, bütün katalog), AB/BK/İsviçre için reklam ölçümü onay ekranı, Impressum ve iletişim formu, test cihazlarına sunucudan bütün katalog, `wind-concerto` türü (kodda; eserler henüz taşınmadı).
-- **1.7 (17): Apple 14 Aralık'ta onayladı.** 13 Aralık'ta gönderildi. İçinde Günün Quiz'i (günlük quiz ücretsiz, hızlı quiz Premium, seri, ayrı quiz bildirimi), Bestecinin Serüveni (216 an ve efsane, TR/EN/DE; her bestecinin bir anı ve bütün efsaneler ücretsiz) ve Keşfet'te iki kart. Backend ve içerik 13 Aralık'tan beri canlıda. Yayın için kalanlar:
-  - **[Oytun]** App Store Connect'te sürümü yayına almak (elle yayın mı, teyit edilecek).
+- **iOS, yayında: 1.7 (17), 14 Aralık'tan beri** (Apple 14 Aralık'ta onayladı; `/v1/config` latestVersion 1.7). İçinde Günün Quiz'i (günlük quiz ücretsiz, hızlı quiz Premium, seri, ayrı quiz bildirimi), Bestecinin Serüveni (216 an ve efsane, TR/EN/DE; her bestecinin bir anı ve bütün efsaneler ücretsiz) ve Keşfet'te iki kart. Önceki sürüm 1.6 (16, 5 Aralık): Almanca, AB/BK/İsviçre reklam ölçümü onay ekranı, Impressum ve iletişim formu, test cihazlarına bütün katalog, `wind-concerto` türü (eserler henüz taşınmadı).
   - **[Oytun]** Railway: `QUIZ_LAUNCH_DATE` = yayın günü (YYYY-MM-DD). Ayarlanmazsa varsayılan 2026-12-01 kalır ve quiz numaraları ondan sayılır.
-  - **[Oytun]** Railway: `LATEST_APP_VERSION=1.7` ("Apply changes" şeridine basmak). **[Claude]** `/v1/config`'te doğrular. Kayıtlı son değer 1.2 (14 Kasım); sonraki sürümlerde güncellenip güncellenmediği kayıtlı değil (durum teyit edilecek).
 - **Android:** `feature/android` dalı (origin'de 0.2.0'a kadar; 0.2.1 commit'leri 37accfd, ae40946, e42dba3 push edilmedi). Play'deki 11 kurulum adımı bitti (PEGI 3 / E10+). Kapalı test (Alpha) 0.2.0 ile 14 Aralık'ta Google incelemesine gönderildi (genelde 7 günden kısa). 0.2.1 (3) (ücretsiz katman + geçici paywall) Firebase App Distribution'da ve Play internal'da (14 Aralık). Production erişimi için 12 test kullanıcısı × 14 gün kesintisiz gerekiyor; listede şimdilik 2 kişi var.
 - **Reklam (bugün açık olanlar):** Meta "DailyClassical TR - Yükleme 2" ₺250/gün ve "DailyClassical EN - Install" ₺250/gün (kampanya bütçesi; reklam setleri 1 Ocak 2027 00:00'da bitiyor). EN "Figure" reel'inin öne çıkarılması ₺200/gün, 31 Aralık'a kadar (14 Aralık 20:30'da Meta incelemesinde). Toplam ₺700/gün. Kapalı: bütün DE kampanyaları, Google Ads DE YouTube (10 Aralık), Apple Ads (25 Kasım). Coda teklif kodu (CODA26) 31 Aralık'a kadar geçerli.
 - **İçerik:** katalog 223 eser, 62 besteci. Takvim 9 Kasım 2026'dan 25 Ocak 2027'ye (78 gün). Sıradaki ekleme 26 Ocak'tan itibaren; son tarih 10 Ocak (bildirimler 14 gün ileriyi adlandırıyor; hatırlatma görevi `dailyclassical-schedule-append-jan` 10 Ocak 10:00'da). Instagram'da 5. haftanın (14–20 Aralık) 7 gönderisi 19:00'a planlı.
@@ -24,11 +20,9 @@ Son güncelleme: 14 Aralık 2026. **[Claude]** kod ve içerik tarafı, **[Oytun]
 - **[Claude] "Dinledim" eser sayfasında:** Yollar kararlarında sonraki küçük iş olarak ayrıldı.
 - **[Claude] Besteci imzaları:** eksik 8 besteci (Şostakoviç, Grieg, Sibelius, Barber, Borodin, Vaughan Williams, Rodrigo, Musorgski) ve 18 Kasım'dan sonra gelen besteciler. Süreç: yeni besteciler biriktirilir, doğum günü yaklaşanlar önce, 2–3 haftada bir çıkan sürüme eklenir.
 - **[Claude] Paylaşım:** kart, tuvaldeki "≈ 4:30" yerine farklı bir durak seçebiliyor (EN/TR uzunluk farkı); gerekirse `share_stop` içerik alanı. OG görseli şimdilik widget JPEG'i (eser başına 1200×630 değil). Paylaşım için analitik olayı yok.
-- **[Oytun] Ertesi gün Premium mesajı** (ilk açılıştan bir gün sonra yerel bildirim ya da kart): metin onayı bekliyordu (durum teyit edilecek).
-- **[Oytun] Quiz'de aşağı kaydırarak kapatma** (onay sorusuyla) önerildi, cevap yok (durum teyit edilecek).
 - **[Claude] `wind-concerto` görseli:** içerik taşınırken `BrowseArt.formImage[.concerto]` (şimdi `haydn-trumpet-concerto`) "Diğer konçertolar"da kalan bir eserin tablosuna çevrilmeli; bu kısım build ister.
 - **[Claude] Solo piyano eserleri:** ertelendi, çünkü `piano` türü yok; eklemek uygulama güncellemesi ister.
-- **1.1'den kalanlar:** iPhone Duo canvas'ına açık dikey/yatay ve yarı açık dikey pozlar (`design/iphone-duo` 13 Aralık'ta silindi; durum teyit edilecek); **[Oytun]** Premium arama sonuçları ve giriş yapılmış ekranların (Hesap, favoriler) cihazda görsel kontrolü (durum teyit edilecek); VoiceOver'ın cihazda denenmesi (ertelendi; kod hazır).
+- **VoiceOver'ın cihazda denenmesi:** ertelendi; kod hazır.
 
 ### Android
 
@@ -62,13 +56,9 @@ Son güncelleme: 14 Aralık 2026. **[Claude]** kod ve içerik tarafı, **[Oytun]
 - **[Claude] Quiz soruları:** yeni eserlerin eser soruları takvim eklemesiyle aynı partide yazılır. 12b'nin 6 eserinde eser sorusu yok (`content/quiz/pieces` 217 dosya, katalog 223). Say'ın *İstanbul Senfonisi* 14 Aralık'ta takvimde; o günün 5 sorusu genel havuzdan doluyor.
 - **[Claude] `wind-concerto` taşınması (1.6 yaygınlaşınca):** `mozart-oboe-concerto`, `mozart-clarinet-concerto`, `mozart-horn-concerto-4`, `haydn-trumpet-concerto`, `albinoni-concerto-op-7-3` dosyalarında (en/tr/de, 15 dosya) `form: concerto` → `form: wind-concerto`, sonra `npm run content:build` ve yayın. `mozart-flute-and-harp-concerto` şimdilik `concerto`. Eski sürümler bilinmeyen türü `.other` okur.
 - **[Oytun]** Serüven 4. dalganın TR/DE başlıkları (`content/seruven/tools/titles.yaml`).
-- **[Claude]** 1.7 içeriği için hafif QA: `_REVIEW-NOTES.md` "kontrol edilecek" listeleri. `content/drafts` 13 Aralık'ta Çöp'e taşındı ("DailyClassical drafts 2026-12-13"); listeler oradan okunur (durum teyit edilecek).
 - **Açık doğrulamalar:**
   - Erkin: 2. Senfoni prömiyeri tek kaynağa dayanıyor; Keman Konçertosu prömiyeri 1948 mi 1949 mu.
   - *Sinfonia domestica* prömiyer tarihi: 21 mi 31 Mart mı.
-  - **[Oytun]** Say portresinin lisansı. Erkin portresi resmi sitedeki basın fotoğrafı (kaynak belirtildi); Oytun izin için e-posta atacaktı (durum teyit edilecek).
-  - **[Oytun]** Paton'un peri tablosu (*Bir Yaz Gecesi Rüyası* uvertürü; küçük çıplak figürler) (durum teyit edilecek).
-  - **[Claude]** Keşfet dönem tarihleri ve cümleleri kaynakla doğrulanacaktı (Romantik/Geç Romantik sınırı) (durum teyit edilecek).
 - **[Oytun + Claude] Beethoven 9 finali:** Spotify'da iki parça (6:26 + 17:35); durakların bölüm toplamına mı ikinci parçaya göre mi gösterileceği karar bekliyor.
 - **[Claude] Mozart 41 tablosu:** Hubert Robert, *Dikilitaş* yalnız 1952 px; daha büyük kaynak bulunursa değişir.
 - **[Oytun] Türkçe native okuma:** içerik ve arayüz metinleri. Mağaza görseli 2, açıklama ve tanıtım sayfasındaki "zamansız bir kayda göre" (EN "timed to a great recording"); bilinçli değilse "seçkin bir kayda göre".
@@ -79,28 +69,22 @@ Son güncelleme: 14 Aralık 2026. **[Claude]** kod ve içerik tarafı, **[Oytun]
 - **[Oytun + Claude] Ay sonu reklam değerlendirmesi:** TR/EN reklam setleri 1 Ocak 2027 00:00'da bitiyor, uzatmak Oytun'un kararı. Figure öne çıkarmasının sonuçları (profil ziyareti, ASC'de İngilizce ülkeler).
 - **Coda:** kalan push'lar 18 Aralık 20:00 ve 30 Aralık 20:00 ("Yarın son gün"); uygulama içi kartlar 31 Aralık 23:59'a kadar. **[Claude]** RevenueCat'te CODA26 satışlarını izlemek; 31 Aralık'tan sonra Instagram profil bağlantısını kaldırmak ve `/coda`'yı `/app`'e yönlendirmeyi düşünmek.
 - **[Claude] Instagram:** 6. hafta (21–27 Aralık) gönderi ve hikâyeleri (Fable tasarlar, artifact'te onay, Business Suite'te planlama); biten haftalar `marketing/instagram/archive/` altına taşınır.
-- **[Claude] SKAN deneme/satın alma değerleri** (hassas 40/50, kaba yüksek): reklamlar dururken eklenecekti (yayındayken eklemek 72 saat duraklatır). Güvenlikteki M2 kararı (Meta SDK yalnız ATT izniyle) Meta ölçümünü değiştirdiği için birlikte ele alınmalı (durum teyit edilecek).
 
 ### App Store / App Store Connect
 
 - **[Oytun] Ödemeler:** Ekim (1.413,02 TRY) ve Kasım (5.302,35 TRY + 25,88 USD) bakiyeleri "Balance Carried Forward"; hiç ödeme yapılmadı. Şüphe: TRY gelirleri bir banka hesabına atanmamıştı. 11 Aralık'ta USD hesabı eklendi ve Apple Finance'e soruldu (Case-ID 24079824). Gerçek cevap bekleniyor; Oytun iletecek.
-- **[Claude]** Apple Ads atıflamasının (1.2.1, AdServices → RevenueCat) RevenueCat'te kampanya/anahtar kelime gösterip göstermediği. Apple Ads 25 Kasım'dan beri durduğu için önemi düştü (durum teyit edilecek).
-- **[Oytun]** iPhone Duo mağaza görselleri (`design/app-store/out-duo/`) App Store Connect'e yüklendi mi (durum teyit edilecek). Nisan 2027'den itibaren iOS 27.1+ SDK'yla her gönderimde zorunlu.
-- **[Oytun]** App Privacy › Diagnostics: Crash Data ve Performance Data (kullanıcıya bağlı değil, takip yok, amaç App Functionality) eklendi mi (durum teyit edilecek). M2 sonrası etiket kontrolü güvenlik bölümünde.
+- **iPhone Duo görselleri:** Nisan 2027'den itibaren iOS 27.1+ SDK'yla her gönderimde zorunlu (`design/app-store/render-duo.sh`).
 
 ### Hukuk ve uyum
 
 - **[Oytun]** Kullanım koşulları ve gizlilik metinlerinin avukat ya da KVKK danışmanınca okunması.
-- **[Oytun]** Impressum'daki ad ve adres yazımının teyidi (4 Aralık'ta istendi; durum teyit edilecek).
 - Hesap silme e-postası (F12), RevenueCat kaydı ve saklama süreleri (F16): güvenlik bölümünde. Android gizlilik paragrafı ve satıcı beyanı: Android'de.
 
 ### Altyapı
 
 - **[Claude] Görselleri R2/CDN'e taşımak (ertelendi, Oytun 9 Kasım):** görseller `backend/public/images`'ta, her deploy'la birlikte. Hedef R2 (ya da S3) + CDN, `ASSETS_BASE_URL` hazır. Erken yapmayı gerektirecek işaretler: deploy'un belirgin uzaması, repo boyutunun GitHub sınırlarına yaklaşması, görsel trafiğinin Railway faturasında öne çıkması.
-- **[Oytun]** `backend/.env`'deki iki `DATABASE_URL` çiftinden hangisinin dev olduğu (4 Aralık'ta soruldu; durum teyit edilecek). Not: `node --env-file` sondakini alır; production'a yazarken adres açıkça verilir.
 - **[Oytun]** Sandbox'ta kalanlar: RevenueCat › Customers'ta işlemin görünmesi; uygulamayı silip kurunca "Satın alımları geri yükle".
 - **[Oytun + Claude]** Widget, Release build'de: gece yarısı yeni güne geçiyor ve uygulama açılmadan yeni eseri gösteriyor mu.
-- **[Oytun]** Kullanılmayan OneSignal uygulaması silinebilir (durum teyit edilecek).
 - Higgsfield: 13 Aralık'ta 8 kredi kaldı, aylık yenileniyor (210/ay); yeni illüstrasyon işleri buna göre planlanır.
 
 ## Güvenlik denetimi (14 Aralık 2026)
