@@ -2,8 +2,18 @@ package co.dailyclassical.app.ui.components
 
 import androidx.compose.material3.Text
 import androidx.compose.runtime.Composable
+import androidx.compose.runtime.getValue
+import androidx.compose.runtime.mutableStateOf
 import androidx.compose.runtime.remember
+import androidx.compose.runtime.setValue
 import androidx.compose.ui.Modifier
+import androidx.compose.ui.draw.drawBehind
+import androidx.compose.ui.geometry.Offset
+import androidx.compose.ui.graphics.PathEffect
+import androidx.compose.ui.graphics.StrokeCap
+import androidx.compose.ui.graphics.drawscope.DrawScope
+import androidx.compose.ui.text.TextLayoutResult
+import androidx.compose.ui.unit.dp
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.text.AnnotatedString
 import androidx.compose.ui.text.LinkAnnotation
@@ -73,5 +83,31 @@ fun RichTextView(
         val body = RichText.annotate(source, termColor, onTerm)
         if (prefix != null) prefix + body else body
     }
-    Text(text, modifier, style = style, color = color)
+    // Tappable terms carry a dotted accent underline, as on iOS (RichTextView.swift), so they read as links.
+    val terms = remember(text) { text.getLinkAnnotations(0, text.length).map { it.start until it.end } }
+    var layout by remember { mutableStateOf<TextLayoutResult?>(null) }
+    Text(
+        text,
+        if (terms.isEmpty()) modifier else modifier.drawBehind { layout?.let { drawDottedUnderlines(it, terms, termColor) } },
+        style = style, color = color, onTextLayout = { layout = it },
+    )
+}
+
+/** One dotted line under each line fragment of each term, just below the baseline. */
+private fun DrawScope.drawDottedUnderlines(layout: TextLayoutResult, terms: List<IntRange>, color: Color) {
+    val stroke = 1.3.dp.toPx()
+    val dots = PathEffect.dashPathEffect(floatArrayOf(0.01f, 3.dp.toPx()))
+    val drop = 3.dp.toPx()
+    for (range in terms) {
+        if (range.isEmpty()) continue
+        for (line in layout.getLineForOffset(range.first)..layout.getLineForOffset(range.last)) {
+            val start = maxOf(range.first, layout.getLineStart(line))
+            val end = minOf(range.last, layout.getLineEnd(line, visibleEnd = true) - 1)
+            if (end < start) continue
+            val left = layout.getBoundingBox(start).left
+            val right = layout.getBoundingBox(end).right
+            val y = layout.getLineBaseline(line) + drop
+            drawLine(color, Offset(minOf(left, right), y), Offset(maxOf(left, right), y), stroke, StrokeCap.Round, dots)
+        }
+    }
 }

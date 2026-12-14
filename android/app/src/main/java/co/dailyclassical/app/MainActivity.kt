@@ -15,6 +15,8 @@ class MainActivity : ComponentActivity() {
         enableEdgeToEdge()
         val app = application as DailyClassicalApp
         if (savedInstanceState == null) intent?.data?.let { app.deepLink.value = it }
+        // Store screenshots (iOS ScreenshotScene): show a fixed day on Today. Debug builds only.
+        if (BuildConfig.DEBUG) intent?.getStringExtra("shotDay")?.let { app.content.dayOverride = it }
         setContent {
             val dark = when (app.prefs.theme) {
                 "light" -> false

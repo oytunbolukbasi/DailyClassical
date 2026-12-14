@@ -77,6 +77,10 @@ sealed interface Sheet {
 
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable
+/**
+ * [fullHeight] opens fully expanded at the content's height (capped below the status bar), so a
+ * short sheet never opens cut off at the half-way stop; false keeps that stop for long lists.
+ */
 internal fun DCSheet(onDismiss: () -> Unit, fullHeight: Boolean, showHandle: Boolean = true, content: @Composable () -> Unit) {
     val p = DC.palette
     ModalBottomSheet(
@@ -99,7 +103,10 @@ internal fun DCSheet(onDismiss: () -> Unit, fullHeight: Boolean, showHandle: Boo
 
 /** The root's sheet host: one sheet at a time, a term opened from a sheet replaces it. */
 @Composable
-fun SheetHost(sheet: Sheet?, content: ContentRepository, onDismiss: () -> Unit, onPresent: (Sheet) -> Unit, onOpenPiece: (String) -> Unit) {
+fun SheetHost(
+    sheet: Sheet?, content: ContentRepository, onDismiss: () -> Unit, onPresent: (Sheet) -> Unit,
+    onOpenPiece: (String) -> Unit, onOpenGlossaryList: () -> Unit,
+) {
     when (sheet) {
         null -> Unit
         is Sheet.ComposerPage -> DCSheet(onDismiss, fullHeight = true, showHandle = false) {
@@ -107,7 +114,9 @@ fun SheetHost(sheet: Sheet?, content: ContentRepository, onDismiss: () -> Unit, 
                 ComposerSheet(sheet, content, onDismiss) { onDismiss(); onOpenPiece(it) }
             }
         }
-        is Sheet.Term -> DCSheet(onDismiss, fullHeight = false) { GlossaryTermSheet(sheet.id, content, onDismiss) }
+        is Sheet.Term -> DCSheet(onDismiss, fullHeight = true) {
+            GlossaryTermSheet(sheet.id, content) { onDismiss(); onOpenGlossaryList() }
+        }
         is Sheet.PieceGlossary -> DCSheet(onDismiss, fullHeight = false) {
             CompositionLocalProvider(LocalGlossaryTap provides { onPresent(Sheet.Term(it)) }) {
                 PieceGlossarySheet(sheet.document, content)
@@ -295,13 +304,13 @@ private fun PortraitCaption(portrait: Composer.Portrait, modifier: Modifier) {
 // MARK: Glossary
 
 @Composable
-private fun GlossaryTermSheet(termId: String, content: ContentRepository, onClose: () -> Unit) {
+private fun GlossaryTermSheet(termId: String, content: ContentRepository, onSeeAll: () -> Unit) {
     val p = DC.palette
     val glossary by content.glossary.collectAsState()
     var shown by remember { mutableStateOf(termId) }
     val term = glossary[shown]
     Column(
-        Modifier.fillMaxWidth().padding(horizontal = 24.dp).padding(top = 8.dp, bottom = 32.dp).navigationBarsPadding(),
+        Modifier.fillMaxWidth().padding(horizontal = 24.dp).padding(top = 8.dp, bottom = 24.dp).navigationBarsPadding(),
         verticalArrangement = Arrangement.spacedBy(14.dp),
     ) {
         Text(term?.term ?: shown, style = Typography.titleM, color = p.ink, modifier = Modifier.semantics { heading() })
@@ -309,6 +318,11 @@ private fun GlossaryTermSheet(termId: String, content: ContentRepository, onClos
         CompositionLocalProvider(LocalGlossaryTap provides { shown = it }) {
             term?.let { RichTextView(it.definition) }
         }
+        // iOS GlossaryTermSheet: "See all terms in Library ›", a 44 dp target that doesn't move the layout.
+        Text(
+            stringResource(R.string.glossary_sheet_see_all), style = Typography.meta13, color = p.accent,
+            modifier = Modifier.clickable(role = androidx.compose.ui.semantics.Role.Button, onClick = onSeeAll).padding(vertical = 8.dp),
+        )
     }
 }
 

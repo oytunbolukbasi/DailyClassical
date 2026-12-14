@@ -144,4 +144,17 @@
     <string name="sources_recording">Reference recording: %1$s</string>
     <string name="common_ok">OK</string>
     <string name="common_cancel">Cancel</string>
+    <!-- Wallpaper (iOS WallpaperSheet; Android sets it directly) -->
+    <string name="wallpaper_button_a11y">Set as wallpaper</string>
+    <string name="wallpaper_title">Wallpaper</string>
+    <string name="wallpaper_hint">Drag the painting to choose what fills your screen.</string>
+    <string name="wallpaper_preview_a11y">Wallpaper preview. Drag to move the painting.</string>
+    <string name="wallpaper_set">Set as wallpaper</string>
+    <string name="wallpaper_where">Use it on</string>
+    <string name="wallpaper_home">Home screen</string>
+    <string name="wallpaper_lock">Lock screen</string>
+    <string name="wallpaper_both">Home and lock screens</string>
+    <string name="wallpaper_done">Done</string>
+    <string name="wallpaper_done_hint">Your wallpaper is set.</string>
+    <string name="wallpaper_error_failed">The wallpaper couldn’t be set. Please try again.</string>
 </resources>

@@ -75,4 +75,7 @@
     <string name="favourites_row_savedToday">Bugün kaydedildi</string>
     <string name="favourites_toast_removed">Favorilerden çıkarıldı</string>
     <string name="favourites_toast_saved">Favorilere kaydedildi</string>
+    <!-- Substrings of auth_legal that become links; must match it exactly. -->
+    <string name="auth_legal_terms">Kullanım Koşulları</string>
+    <string name="auth_legal_privacy">Gizlilik Politikası</string>
 </resources>

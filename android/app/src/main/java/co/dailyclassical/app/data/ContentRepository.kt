@@ -27,7 +27,10 @@ class ContentRepository(val api: ApiClient) {
             return if (l in setOf("en", "tr", "de")) l else "en"
         }
 
-    val todayDay: String get() = LocalDate.now().toString()
+    val todayDay: String get() = dayOverride ?: LocalDate.now().toString()
+
+    /** Debug builds only: the day Today shows, for store screenshots (`adb shell am start … --es shotDay 2026-10-08`). */
+    var dayOverride: String? = null
 
     private var loadedLanguage: String? = null
 

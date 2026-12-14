@@ -156,7 +156,6 @@ fun DiscoverScreen(
     onOpenPiece: (String) -> Unit,
     onOpenComposer: (String, String) -> Unit,
     onOpenTerm: (String) -> Unit,
-    onOpenGlossaryList: () -> Unit,
     onFilterLibrary: (LibraryFilter) -> Unit,
     quizStore: co.dailyclassical.app.data.QuizStore,
     seruvenStore: co.dailyclassical.app.data.SeruvenStore,
@@ -184,7 +183,7 @@ fun DiscoverScreen(
     val endSearch = { query = ""; searching = false; focus.clearFocus(); keyboard?.hide(); Unit }
     BackHandler(enabled = stack.isNotEmpty() || searching) { if (stack.isNotEmpty()) pop() else endSearch() }
 
-    val env = DiscoverEnv(content, onOpenPiece, onOpenComposer, onOpenTerm, onOpenGlossaryList, onFilterLibrary, push, pop)
+    val env = DiscoverEnv(content, onOpenPiece, onOpenComposer, onOpenTerm, onFilterLibrary, push, pop)
     androidx.compose.runtime.LaunchedEffect(nav.request) {
         val keys = nav.request ?: return@LaunchedEffect
         stack.clear(); stack.addAll(keys.mapNotNull { BrowseRoute.from(it) })
@@ -248,7 +247,6 @@ internal class DiscoverEnv(
     val openPiece: (String) -> Unit,
     val openComposer: (String, String) -> Unit,
     val openTerm: (String) -> Unit,
-    val openGlossaryList: () -> Unit,
     val filterLibrary: (LibraryFilter) -> Unit,
     val push: (BrowseRoute) -> Unit,
     val back: () -> Unit,
@@ -289,17 +287,6 @@ private fun DiscoverHome(env: DiscoverEnv, tiles: @Composable () -> Unit, onStar
                 images = BrowseArt.formsPlate.map { paintingArt(it, library, thumb = true) },
                 height = 124.dp, title = stringResource(R.string.discover_forms), meta = stringResource(R.string.discover_forms_meta),
             ) { env.push(BrowseRoute.Forms) }
-        }
-        // The full glossary, also reachable from the Library's Glossary chip.
-        Row(
-            Modifier.gutter().padding(top = 26.dp).hairlineTop()
-                .clickable(role = Role.Button, onClick = env.openGlossaryList).padding(vertical = 14.dp),
-            verticalAlignment = Alignment.CenterVertically,
-        ) {
-            Icon(painterResource(R.drawable.ic_glossary_book), null, Modifier.size(20.dp), tint = p.ink)
-            Spacer(Modifier.width(12.dp))
-            Text(stringResource(R.string.glossary_list_title), style = Typography.rowTitle, color = p.ink, modifier = Modifier.weight(1f))
-            Chevron()
         }
         RecentSearchesBlock(Modifier.gutter().padding(top = 30.dp), onPick = onRecent)
         Spacer(Modifier.height(40.dp))

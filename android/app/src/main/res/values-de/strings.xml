@@ -143,4 +143,17 @@
     <string name="sources_recording">Referenzaufnahme: %1$s</string>
     <string name="common_ok">OK</string>
     <string name="common_cancel">Abbrechen</string>
+    <!-- Wallpaper (iOS WallpaperSheet; Android sets it directly) -->
+    <string name="wallpaper_button_a11y">Als Hintergrundbild festlegen</string>
+    <string name="wallpaper_title">Hintergrundbild</string>
+    <string name="wallpaper_hint">Ziehen Sie das Gemälde, um den Bildausschnitt zu wählen.</string>
+    <string name="wallpaper_preview_a11y">Vorschau des Hintergrundbilds. Ziehen Sie, um das Gemälde zu verschieben.</string>
+    <string name="wallpaper_set">Als Hintergrundbild festlegen</string>
+    <string name="wallpaper_where">Verwenden für</string>
+    <string name="wallpaper_home">Startbildschirm</string>
+    <string name="wallpaper_lock">Sperrbildschirm</string>
+    <string name="wallpaper_both">Start- und Sperrbildschirm</string>
+    <string name="wallpaper_done">Festgelegt</string>
+    <string name="wallpaper_done_hint">Ihr Hintergrundbild ist festgelegt.</string>
+    <string name="wallpaper_error_failed">Das Hintergrundbild konnte nicht festgelegt werden. Bitte versuchen Sie es erneut.</string>
 </resources>

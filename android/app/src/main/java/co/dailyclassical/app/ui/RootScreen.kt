@@ -105,7 +105,9 @@ fun RootScreen(app: co.dailyclassical.app.DailyClassicalApp) {
     val premium = app.premium
     val p = DC.palette
     var tab by rememberSaveable { mutableIntStateOf(0) }
-    val stacks = remember { Tab.entries.map { mutableStateListOf<Route>() } }
+    // In a ViewModel, so the stacks outlive the activity being recreated: a theme switch, or Android
+    // re-theming the app after a new wallpaper (Material You) from the wallpaper screen.
+    val stacks = androidx.lifecycle.viewmodel.compose.viewModel { RootNav() }.stacks
     val stack = stacks[tab]
     // Screens leave composition when covered; this keeps their saveable state (pager page, scroll).
     val saveable = rememberSaveableStateHolder()
@@ -189,16 +191,19 @@ fun RootScreen(app: co.dailyclassical.app.DailyClassicalApp) {
     CompositionLocalProvider(co.dailyclassical.app.ui.seruven.LocalSeruven provides seruvenHooks) {
     Column(Modifier.fillMaxSize().background(p.background)) {
         Box(Modifier.weight(1f).fillMaxWidth()) {
+            // The tab is part of the state, so a jump to another tab (e.g. "See all terms in Library")
+            // keys its screen by that tab: two screens at the same depth in different tabs never share a key.
             AnimatedContent(
-                targetState = stack.lastOrNull() to stack.size,
+                targetState = Triple(tab, stack.lastOrNull(), stack.size),
                 transitionSpec = {
-                    val forward = targetState.second > initialState.second
-                    if (forward) (slideInHorizontally(tween(280)) { it / 3 } + fadeIn(tween(200))) togetherWith fadeOut(tween(150))
+                    val forward = targetState.third > initialState.third
+                    if (targetState.first != initialState.first) androidx.compose.animation.EnterTransition.None togetherWith androidx.compose.animation.ExitTransition.None
+                    else if (forward) (slideInHorizontally(tween(280)) { it / 3 } + fadeIn(tween(200))) togetherWith fadeOut(tween(150))
                     else fadeIn(tween(200)) togetherWith (slideOutHorizontally(tween(250)) { it / 3 } + fadeOut(tween(200)))
                 },
                 label = "stack",
-            ) { (route, depth) ->
-                saveable.SaveableStateProvider("$tab/$depth") { when (route) {
+            ) { (shownTab, route, depth) ->
+                saveable.SaveableStateProvider("$shownTab/$depth") { when (route) {
                     is Route.Piece -> CompositionLocalProvider(LocalGlossaryTap provides { sheet = Sheet.Term(it) }) {
                         PieceScreen(
                             route.id, content, onBack = pop, onOpenComposer = openComposer,
@@ -206,7 +211,7 @@ fun RootScreen(app: co.dailyclassical.app.DailyClassicalApp) {
                             isFavourite = route.id in favourites, onToggleFavourite = { toggleFavourite(route.id) },
                         )
                     }
-                    is Route.Artwork -> ArtworkViewer(route.piece, onClose = pop)
+                    is Route.Artwork -> ArtworkViewer(route.piece, premium, onClose = pop)
                     is Route.Glossary -> GlossaryListScreen(content, onBack = pop, onOpenTerm = { sheet = Sheet.Term(it) })
                     is Route.Settings -> when (route.page) {
                         SettingsPage.Account -> AccountPage(session, content.language, pop)
@@ -216,7 +221,7 @@ fun RootScreen(app: co.dailyclassical.app.DailyClassicalApp) {
                         SettingsPage.About -> AboutPage(pop)
                         SettingsPage.Sources -> SourcesPage(content, pop)
                     }
-                    null -> when (Tab.entries[tab]) {
+                    null -> when (Tab.entries[shownTab]) {
                         Tab.Today -> TodayScreen(content, onOpenPiece = { push(Route.Piece(it)) }, onOpenComposer = openComposer)
                         Tab.Library -> LibraryScreen(
                             content, libraryFilters, onOpenPiece = { push(Route.Piece(it)) }, onOpenComposer = openComposer,
@@ -228,7 +233,7 @@ fun RootScreen(app: co.dailyclassical.app.DailyClassicalApp) {
                         Tab.Settings -> SettingsScreen(prefs, user?.email, onSignIn = { accountSheet = AccountSheet.Auth(AuthStart.SignIn) }, onOpen = { push(Route.Settings(it)) })
                         Tab.Discover -> DiscoverScreen(
                             content, onOpenPiece = { push(Route.Piece(it)) }, onOpenComposer = openComposer,
-                            onOpenTerm = { sheet = Sheet.Term(it) }, onOpenGlossaryList = { push(Route.Glossary) },
+                            onOpenTerm = { sheet = Sheet.Term(it) },
                             onFilterLibrary = { f ->
                                 libraryFilters.apply(f.form, f.era, f.composer)
                                 stacks[Tab.Library.ordinal].clear()
@@ -264,10 +269,18 @@ fun RootScreen(app: co.dailyclassical.app.DailyClassicalApp) {
         )
     }
     }
-    SheetHost(sheet, content, onDismiss = { sheet = null }, onPresent = { sheet = it }, onOpenPiece = { push(Route.Piece(it)) })
+    SheetHost(
+        sheet, content, onDismiss = { sheet = null }, onPresent = { sheet = it }, onOpenPiece = { push(Route.Piece(it)) },
+        // iOS AppRouter.openGlossaryList: on Library push the list (unless it's showing); elsewhere Library restarts at it.
+        onOpenGlossaryList = {
+            val library = stacks[Tab.Library.ordinal]
+            if (tab == Tab.Library.ordinal) { if (library.lastOrNull() !is Route.Glossary) library.add(Route.Glossary) }
+            else { library.clear(); library.add(Route.Glossary); tab = Tab.Library.ordinal }
+        },
+    )
     when (val a = accountSheet) {
         null -> Unit
-        AccountSheet.Prompt -> DCSheet({ accountSheet = null; pendingFavourite = null }, fullHeight = false) {
+        AccountSheet.Prompt -> DCSheet({ accountSheet = null; pendingFavourite = null }, fullHeight = true) {
             FavouritePrompt(
                 onCreate = { accountSheet = AccountSheet.Auth(AuthStart.CreateAccount) },
                 onSignIn = { accountSheet = AccountSheet.Auth(AuthStart.SignIn) },
@@ -286,6 +299,10 @@ fun RootScreen(app: co.dailyclassical.app.DailyClassicalApp) {
         }
     }
     toast?.let { Toast(stringResource(it)) }
+}
+
+private class RootNav : androidx.lifecycle.ViewModel() {
+    val stacks = Tab.entries.map { mutableStateListOf<Route>() }
 }
 
 private sealed interface AccountSheet {

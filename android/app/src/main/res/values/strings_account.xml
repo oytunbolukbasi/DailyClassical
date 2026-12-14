@@ -75,4 +75,7 @@
     <string name="favourites_row_savedToday">Saved today</string>
     <string name="favourites_toast_removed">Removed from Favourites</string>
     <string name="favourites_toast_saved">Saved to Favourites</string>
+    <!-- Substrings of auth_legal that become links; must match it exactly. -->
+    <string name="auth_legal_terms">Terms</string>
+    <string name="auth_legal_privacy">Privacy Policy</string>
 </resources>

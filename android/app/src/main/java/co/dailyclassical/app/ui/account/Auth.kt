@@ -168,8 +168,7 @@ fun AuthSheet(start: AuthStart, session: Session, language: String, onClose: () 
                         }
                         Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
                             SolidButton(stringResource(R.string.auth_create_cta), busy) { create() }
-                            Text(stringResource(R.string.auth_legal), style = Typography.caption, color = DC.palette.ink3,
-                                textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth())
+                            LegalText(language)
                         }
                         InlineLink(R.string.auth_haveAccount, R.string.auth_signInLink) { go(Step.SignIn) }
                     }
@@ -441,4 +440,28 @@ fun FavouritePrompt(onCreate: () -> Unit, onSignIn: () -> Unit, onNotNow: () -> 
         TextLink(stringResource(R.string.favourites_prompt_signIn), onSignIn)
         TextLink(stringResource(R.string.favourites_prompt_notNow), onNotNow)
     }
+}
+
+/** "By continuing you agree to the Terms and Privacy Policy", both names linking to the web pages (iOS auth.legal). */
+@Composable
+private fun LegalText(language: String) {
+    val p = DC.palette
+    val full = stringResource(R.string.auth_legal)
+    val links = listOf(
+        stringResource(R.string.auth_legal_terms) to "https://www.dailyclassical.co/terms?locale=$language",
+        stringResource(R.string.auth_legal_privacy) to "https://www.dailyclassical.co/privacy?locale=$language",
+    )
+    val text = buildAnnotatedString {
+        append(full)
+        links.forEach { (label, url) ->
+            val at = full.indexOf(label)
+            if (at >= 0) addLink(
+                androidx.compose.ui.text.LinkAnnotation.Url(
+                    url, androidx.compose.ui.text.TextLinkStyles(androidx.compose.ui.text.SpanStyle(color = p.accent)),
+                ),
+                at, at + label.length,
+            )
+        }
+    }
+    Text(text, style = Typography.caption, color = p.ink3, textAlign = TextAlign.Center, modifier = Modifier.fillMaxWidth())
 }

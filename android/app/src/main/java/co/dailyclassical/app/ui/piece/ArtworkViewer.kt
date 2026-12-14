@@ -44,12 +44,13 @@ import coil3.compose.AsyncImage
 
 /** Black full-screen painting with pinch zoom; double tap toggles 2.5×; caption below (TOKENS viewer colours). */
 @Composable
-fun ArtworkViewer(piece: Piece, onClose: () -> Unit) {
+fun ArtworkViewer(piece: Piece, premium: Boolean, onClose: () -> Unit) {
     val painting = piece.painting ?: return
     SystemBarIcons(darkIcons = false)
     var scale by remember { mutableFloatStateOf(1f) }
     var offset by remember { mutableStateOf(Offset.Zero) }
     var showChrome by remember { mutableStateOf(true) }
+    var showWallpaper by androidx.compose.runtime.saveable.rememberSaveable { mutableStateOf(false) }
     val state = rememberTransformableState { zoom, pan, _ ->
         scale = (scale * zoom).coerceIn(1f, 6f)
         offset = if (scale == 1f) Offset.Zero else offset + pan * scale
@@ -78,6 +79,15 @@ fun ArtworkViewer(piece: Piece, onClose: () -> Unit) {
                     Icon(painterResource(R.drawable.ic_close), stringResource(R.string.common_back), Modifier.size(18.dp), tint = Color(0xFFF0EBE3))
                 }
             }
+            // Premium (iOS): the painting as a wallpaper. No paywall on Android yet, so free readers don't see it.
+            if (premium) Surface(
+                onClick = { showWallpaper = true }, shape = CircleShape, color = Color(0xB8111010),
+                modifier = Modifier.align(Alignment.TopEnd).statusBarsPadding().padding(end = 16.dp, top = 8.dp).size(44.dp),
+            ) {
+                Box(contentAlignment = Alignment.Center) {
+                    Icon(painterResource(R.drawable.ic_wallpaper), stringResource(R.string.wallpaper_button_a11y), Modifier.size(20.dp), tint = Color(0xFFF0EBE3))
+                }
+            }
             Column(Modifier.align(Alignment.BottomStart).fillMaxWidth().navigationBarsPadding().padding(24.dp)) {
                 Text(
                     buildAnnotatedString {
@@ -90,5 +100,6 @@ fun ArtworkViewer(piece: Piece, onClose: () -> Unit) {
                 Text(painting.collection, style = Typography.caption, color = Color(0xFFB3ABA1))
             }
         }
+        if (showWallpaper) WallpaperScreen(piece, onClose = { showWallpaper = false })
     }
 }

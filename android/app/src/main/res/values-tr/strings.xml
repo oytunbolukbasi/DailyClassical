@@ -143,4 +143,17 @@
     <string name="sources_recording">Referans kayıt: %1$s</string>
     <string name="common_ok">Tamam</string>
     <string name="common_cancel">Vazgeç</string>
+    <!-- Wallpaper (iOS WallpaperSheet; Android sets it directly) -->
+    <string name="wallpaper_button_a11y">Duvar kâğıdı yap</string>
+    <string name="wallpaper_title">Duvar kâğıdı</string>
+    <string name="wallpaper_hint">Ekranınızı dolduracak kısmı seçmek için tabloyu sürükleyin.</string>
+    <string name="wallpaper_preview_a11y">Duvar kâğıdı önizlemesi. Tabloyu kaydırmak için sürükleyin.</string>
+    <string name="wallpaper_set">Duvar kâğıdı yap</string>
+    <string name="wallpaper_where">Nerede kullanılsın?</string>
+    <string name="wallpaper_home">Ana ekran</string>
+    <string name="wallpaper_lock">Kilit ekranı</string>
+    <string name="wallpaper_both">Ana ekran ve kilit ekranı</string>
+    <string name="wallpaper_done">Ayarlandı</string>
+    <string name="wallpaper_done_hint">Duvar kâğıdınız ayarlandı.</string>
+    <string name="wallpaper_error_failed">Duvar kâğıdı ayarlanamadı. Lütfen tekrar deneyin.</string>
 </resources>
