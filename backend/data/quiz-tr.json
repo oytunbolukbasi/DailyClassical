@@ -25786,6 +25786,150 @@
     ]
    }
   ],
+  "schmidt-symphony-4": [
+   {
+    "id": "schmidt-symphony-4-q1",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "schmidt-symphony-4",
+    "topic": null,
+    "prompt": "Schmidt’in 4. Senfonisi’nin en başında hangi çalgı, hiçbir eşlik olmadan tek başına çalıyor?",
+    "options": [
+     {
+      "text": "Korno"
+     },
+     {
+      "text": "Çello"
+     },
+     {
+      "text": "Trompet"
+     },
+     {
+      "text": "Klarnet"
+     }
+    ],
+    "answer": 2,
+    "fact": "Schmidt bu ezgiyi “öte dünyaya yanında götürdüğün son müzik” diye anlattı; trompet onu en sonda yeniden çalar.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "schmidt-symphony-4"
+    ]
+   },
+   {
+    "id": "schmidt-symphony-4-q2",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "schmidt-symphony-4",
+    "topic": null,
+    "prompt": "Franz Schmidt 4. Senfonisi’ni kimin için yazılmış bir ağıt (requiem) olarak adlandırdı?",
+    "options": [
+     {
+      "text": "Kızı"
+     },
+     {
+      "text": "Eşi"
+     },
+     {
+      "text": "Hocası"
+     },
+     {
+      "text": "Gustav Mahler"
+     }
+    ],
+    "answer": 0,
+    "fact": "Tek kızı Emma 1932’de, kendi kızını doğurduktan kısa süre sonra öldü; Schmidt senfoniyi 1932–33’te yazdı.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "schmidt-symphony-4"
+    ]
+   },
+   {
+    "id": "schmidt-symphony-4-q3",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "schmidt-symphony-4",
+    "topic": null,
+    "prompt": "Schmidt’in 4. Senfonisi’nin ağır bölümü, uzun ve şefkatli ezgisini söyleyen kendi çalgısına ait. Hangisi?",
+    "options": [
+     {
+      "text": "Keman"
+     },
+     {
+      "text": "Çello"
+     },
+     {
+      "text": "Viyola"
+     },
+     {
+      "text": "Piyano"
+     }
+    ],
+    "answer": 1,
+    "fact": "Schmidt yıllarca Viyana Saray Operası orkestrasında çellist olarak çaldı; bunun uzun bir bölümünde Mahler’in yönetiminde.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "schmidt-symphony-4"
+    ]
+   },
+   {
+    "id": "schmidt-symphony-4-q4",
+    "format": "four",
+    "difficulty": "medium",
+    "piece": "schmidt-symphony-4",
+    "topic": null,
+    "prompt": "Schmidt’in 4. Senfonisi’nin finali açılış ezgisini başka bir çalgıda, daha koyu ve yumuşak getiriyor. Hangisinde?",
+    "options": [
+     {
+      "text": "Obua"
+     },
+     {
+      "text": "Trombon"
+     },
+     {
+      "text": "Klarnet"
+     },
+     {
+      "text": "Korno"
+     }
+    ],
+    "answer": 3,
+    "fact": "Schmidt finali, ilk bölümün “her şeyin daha olgun ve daha arınmış göründüğü” yeniden sergilenişi olarak anlattı.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "schmidt-symphony-4"
+    ]
+   },
+   {
+    "id": "schmidt-symphony-4-q5",
+    "format": "myth",
+    "difficulty": "medium",
+    "piece": "schmidt-symphony-4",
+    "topic": null,
+    "prompt": "Efsane mi, gerçek mi? Schmidt’in 4. Senfonisi bütün orkestranın gür, görkemli bir kapanışıyla biter.",
+    "options": [],
+    "answer": "myth",
+    "fact": "Dört kesit ara vermeden birbirine bağlanır; böylece bütün senfoni tek bir dev ilk bölüm gibi işler.",
+    "verdict": "Efsane. Schmidt, dostu Alexander Wunderer ile konuştuktan sonra sessizce sönen bir sonu seçti.",
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "schmidt-symphony-4"
+    ]
+   }
+  ],
   "schoenberg-verklarte-nacht": [
    {
     "id": "schoenberg-verklarte-nacht-q1",

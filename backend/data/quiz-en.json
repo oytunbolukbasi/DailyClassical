@@ -25786,6 +25786,150 @@
     ]
    }
   ],
+  "schmidt-symphony-4": [
+   {
+    "id": "schmidt-symphony-4-q1",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "schmidt-symphony-4",
+    "topic": null,
+    "prompt": "Which instrument plays alone, with no accompaniment, at the very start of Schmidt’s Symphony No. 4?",
+    "options": [
+     {
+      "text": "Horn"
+     },
+     {
+      "text": "Cello"
+     },
+     {
+      "text": "Trumpet"
+     },
+     {
+      "text": "Clarinet"
+     }
+    ],
+    "answer": 2,
+    "fact": "Schmidt called its melody “the last music one takes across into the beyond”; the trumpet plays it again at the very end.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "schmidt-symphony-4"
+    ]
+   },
+   {
+    "id": "schmidt-symphony-4-q2",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "schmidt-symphony-4",
+    "topic": null,
+    "prompt": "Franz Schmidt called his Symphony No. 4 “a requiem for” whom?",
+    "options": [
+     {
+      "text": "My daughter"
+     },
+     {
+      "text": "My wife"
+     },
+     {
+      "text": "My teacher"
+     },
+     {
+      "text": "Gustav Mahler"
+     }
+    ],
+    "answer": 0,
+    "fact": "His only daughter, Emma, died in 1932 shortly after giving birth to her own daughter; he wrote the symphony in 1932–33.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "schmidt-symphony-4"
+    ]
+   },
+   {
+    "id": "schmidt-symphony-4-q3",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "schmidt-symphony-4",
+    "topic": null,
+    "prompt": "The slow movement of Schmidt’s Symphony No. 4 belongs to his own instrument, which sings its long, tender melody. Which?",
+    "options": [
+     {
+      "text": "Violin"
+     },
+     {
+      "text": "Cello"
+     },
+     {
+      "text": "Viola"
+     },
+     {
+      "text": "Piano"
+     }
+    ],
+    "answer": 1,
+    "fact": "Schmidt played the cello in the Vienna Court Opera orchestra for years, much of the time under Mahler.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "schmidt-symphony-4"
+    ]
+   },
+   {
+    "id": "schmidt-symphony-4-q4",
+    "format": "four",
+    "difficulty": "medium",
+    "piece": "schmidt-symphony-4",
+    "topic": null,
+    "prompt": "The finale of Schmidt’s Symphony No. 4 brings back the opening melody, darker and softer, on another instrument. Which?",
+    "options": [
+     {
+      "text": "Oboe"
+     },
+     {
+      "text": "Trombone"
+     },
+     {
+      "text": "Clarinet"
+     },
+     {
+      "text": "Horn"
+     }
+    ],
+    "answer": 3,
+    "fact": "Schmidt described the finale as the reprise of the first movement, in which “everything appears more mature and transfigured”.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "schmidt-symphony-4"
+    ]
+   },
+   {
+    "id": "schmidt-symphony-4-q5",
+    "format": "myth",
+    "difficulty": "medium",
+    "piece": "schmidt-symphony-4",
+    "topic": null,
+    "prompt": "Myth or fact? Schmidt’s Symphony No. 4 ends with a loud, solemn blaze for the full orchestra.",
+    "options": [],
+    "answer": "myth",
+    "fact": "The four sections run without a break, so the whole symphony works like one huge first movement.",
+    "verdict": "Myth. After talking it over with his friend Alexander Wunderer, Schmidt chose a quiet fade.",
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "schmidt-symphony-4"
+    ]
+   }
+  ],
   "schoenberg-verklarte-nacht": [
    {
     "id": "schoenberg-verklarte-nacht-q1",

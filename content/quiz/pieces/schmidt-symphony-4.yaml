@@ -1,0 +1,100 @@
+piece: schmidt-symphony-4
+questions:
+  - id: schmidt-symphony-4-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Which instrument plays alone, with no accompaniment, at the very start of Schmidt’s Symphony No. 4?"
+      tr: "Schmidt’in 4. Senfonisi’nin en başında hangi çalgı, hiçbir eşlik olmadan tek başına çalıyor?"
+      de: "Welches Instrument spielt ganz zu Beginn von Schmidts Sinfonie Nr. 4 allein, ohne jede Begleitung?"
+    options:
+      - { en: Horn, tr: Korno, de: Horn }
+      - { en: Cello, tr: Çello, de: Cello }
+      - { en: Trumpet, tr: Trompet, de: Trompete }
+      - { en: Clarinet, tr: Klarnet, de: Klarinette }
+    answer: 2
+    fact:
+      en: "Schmidt called its melody “the last music one takes across into the beyond”; the trumpet plays it again at the very end."
+      tr: "Schmidt bu ezgiyi “öte dünyaya yanında götürdüğün son müzik” diye anlattı; trompet onu en sonda yeniden çalar."
+      de: "Schmidt nannte die Melodie „die letzte Musik, die man ins Jenseits hinübernimmt“; ganz am Ende spielt die Trompete sie noch einmal."
+    links: [schmidt-symphony-4]
+    source: "app: content/en/pieces/schmidt-symphony-4.md (The big picture; I. Summary, Listening stops; IV. Listening stops); content/research/schmidt-symphony-4.md §3 (preface, Schlüren 2014)"
+
+  - id: schmidt-symphony-4-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Franz Schmidt called his Symphony No. 4 “a requiem for” whom?"
+      tr: "Franz Schmidt 4. Senfonisi’ni kimin için yazılmış bir ağıt (requiem) olarak adlandırdı?"
+      de: "Franz Schmidt nannte seine Sinfonie Nr. 4 ein „Requiem für“ wen?"
+    options:
+      - { en: "My daughter", tr: "Kızı", de: "Meine Tochter" }
+      - { en: "My wife", tr: "Eşi", de: "Meine Frau" }
+      - { en: "My teacher", tr: "Hocası", de: "Meinen Lehrer" }
+      - { en: "Gustav Mahler", tr: "Gustav Mahler", de: "Gustav Mahler" }
+    answer: 0
+    fact:
+      en: "His only daughter, Emma, died in 1932 shortly after giving birth to her own daughter; he wrote the symphony in 1932–33."
+      tr: "Tek kızı Emma 1932’de, kendi kızını doğurduktan kısa süre sonra öldü; Schmidt senfoniyi 1932–33’te yazdı."
+      de: "Seine einzige Tochter Emma starb 1932 kurz nach der Geburt ihrer eigenen Tochter; Schmidt schrieb die Sinfonie 1932–1933."
+    links: [schmidt-symphony-4]
+    source: "app: content/en/pieces/schmidt-symphony-4.md (The big picture); content/composers.yaml (schmidt bio); content/research/schmidt-symphony-4.md §3 (preface; ÖML)"
+
+  - id: schmidt-symphony-4-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The slow movement of Schmidt’s Symphony No. 4 belongs to his own instrument, which sings its long, tender melody. Which?"
+      tr: "Schmidt’in 4. Senfonisi’nin ağır bölümü, uzun ve şefkatli ezgisini söyleyen kendi çalgısına ait. Hangisi?"
+      de: "Der langsame Satz von Schmidts Sinfonie Nr. 4 gehört seinem eigenen Instrument, das die lange, zärtliche Melodie singt. Welchem?"
+    options:
+      - { en: Violin, tr: Keman, de: Violine }
+      - { en: Cello, tr: Çello, de: Cello }
+      - { en: Viola, tr: Viyola, de: Bratsche }
+      - { en: Piano, tr: Piyano, de: Klavier }
+    answer: 1
+    fact:
+      en: "Schmidt played the cello in the Vienna Court Opera orchestra for years, much of the time under Mahler."
+      tr: "Schmidt yıllarca Viyana Saray Operası orkestrasında çellist olarak çaldı; bunun uzun bir bölümünde Mahler’in yönetiminde."
+      de: "Schmidt war jahrelang Cellist im Orchester der Wiener Hofoper, lange Zeit unter Mahler."
+    links: [schmidt-symphony-4]
+    source: "app: content/en/pieces/schmidt-symphony-4.md (The big picture; II. Summary; Threads); content/composers.yaml (schmidt bio)"
+
+  - id: schmidt-symphony-4-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The finale of Schmidt’s Symphony No. 4 brings back the opening melody, darker and softer, on another instrument. Which?"
+      tr: "Schmidt’in 4. Senfonisi’nin finali açılış ezgisini başka bir çalgıda, daha koyu ve yumuşak getiriyor. Hangisinde?"
+      de: "Das Finale von Schmidts Sinfonie Nr. 4 bringt die Anfangsmelodie dunkler und weicher in einem anderen Instrument zurück. In welchem?"
+    options:
+      - { en: Oboe, tr: Obua, de: Oboe }
+      - { en: Trombone, tr: Trombon, de: Posaune }
+      - { en: Clarinet, tr: Klarnet, de: Klarinette }
+      - { en: Horn, tr: Korno, de: Horn }
+    answer: 3
+    fact:
+      en: "Schmidt described the finale as the reprise of the first movement, in which “everything appears more mature and transfigured”."
+      tr: "Schmidt finali, ilk bölümün “her şeyin daha olgun ve daha arınmış göründüğü” yeniden sergilenişi olarak anlattı."
+      de: "Schmidt beschrieb das Finale als Reprise des ersten Satzes, „in der alles gereifter und verklärter erscheint“."
+    links: [schmidt-symphony-4]
+    source: "app: content/en/pieces/schmidt-symphony-4.md (The big picture; IV. Summary, Listening stops, Things to notice); content/research/schmidt-symphony-4.md §3 (preface; Apple Music Classical; jpc)"
+
+  - id: schmidt-symphony-4-q5
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? Schmidt’s Symphony No. 4 ends with a loud, solemn blaze for the full orchestra."
+      tr: "Efsane mi, gerçek mi? Schmidt’in 4. Senfonisi bütün orkestranın gür, görkemli bir kapanışıyla biter."
+      de: "Mythos oder Wahrheit? Schmidts Sinfonie Nr. 4 endet mit einem lauten, feierlichen Schluss des ganzen Orchesters."
+    answer: myth
+    verdict:
+      en: "Myth. After talking it over with his friend Alexander Wunderer, Schmidt chose a quiet fade."
+      tr: "Efsane. Schmidt, dostu Alexander Wunderer ile konuştuktan sonra sessizce sönen bir sonu seçti."
+      de: "Mythos. Nach einem Gespräch mit seinem Freund Alexander Wunderer entschied sich Schmidt für ein leises Verklingen."
+    fact:
+      en: "The four sections run without a break, so the whole symphony works like one huge first movement."
+      tr: "Dört kesit ara vermeden birbirine bağlanır; böylece bütün senfoni tek bir dev ilk bölüm gibi işler."
+      de: "Die vier Abschnitte gehen ohne Pause ineinander über, sodass die ganze Sinfonie wie ein einziger riesiger erster Satz wirkt."
+    links: [schmidt-symphony-4]
+    source: "app: content/en/pieces/schmidt-symphony-4.md (The big picture; IV. Things to notice; Threads); content/research/schmidt-symphony-4.md §3 (Nemeth 1957 via preface; Wikipedia)"

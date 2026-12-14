@@ -25786,6 +25786,150 @@
     ]
    }
   ],
+  "schmidt-symphony-4": [
+   {
+    "id": "schmidt-symphony-4-q1",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "schmidt-symphony-4",
+    "topic": null,
+    "prompt": "Welches Instrument spielt ganz zu Beginn von Schmidts Sinfonie Nr. 4 allein, ohne jede Begleitung?",
+    "options": [
+     {
+      "text": "Horn"
+     },
+     {
+      "text": "Cello"
+     },
+     {
+      "text": "Trompete"
+     },
+     {
+      "text": "Klarinette"
+     }
+    ],
+    "answer": 2,
+    "fact": "Schmidt nannte die Melodie „die letzte Musik, die man ins Jenseits hinübernimmt“; ganz am Ende spielt die Trompete sie noch einmal.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "schmidt-symphony-4"
+    ]
+   },
+   {
+    "id": "schmidt-symphony-4-q2",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "schmidt-symphony-4",
+    "topic": null,
+    "prompt": "Franz Schmidt nannte seine Sinfonie Nr. 4 ein „Requiem für“ wen?",
+    "options": [
+     {
+      "text": "Meine Tochter"
+     },
+     {
+      "text": "Meine Frau"
+     },
+     {
+      "text": "Meinen Lehrer"
+     },
+     {
+      "text": "Gustav Mahler"
+     }
+    ],
+    "answer": 0,
+    "fact": "Seine einzige Tochter Emma starb 1932 kurz nach der Geburt ihrer eigenen Tochter; Schmidt schrieb die Sinfonie 1932–1933.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "schmidt-symphony-4"
+    ]
+   },
+   {
+    "id": "schmidt-symphony-4-q3",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "schmidt-symphony-4",
+    "topic": null,
+    "prompt": "Der langsame Satz von Schmidts Sinfonie Nr. 4 gehört seinem eigenen Instrument, das die lange, zärtliche Melodie singt. Welchem?",
+    "options": [
+     {
+      "text": "Violine"
+     },
+     {
+      "text": "Cello"
+     },
+     {
+      "text": "Bratsche"
+     },
+     {
+      "text": "Klavier"
+     }
+    ],
+    "answer": 1,
+    "fact": "Schmidt war jahrelang Cellist im Orchester der Wiener Hofoper, lange Zeit unter Mahler.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "schmidt-symphony-4"
+    ]
+   },
+   {
+    "id": "schmidt-symphony-4-q4",
+    "format": "four",
+    "difficulty": "medium",
+    "piece": "schmidt-symphony-4",
+    "topic": null,
+    "prompt": "Das Finale von Schmidts Sinfonie Nr. 4 bringt die Anfangsmelodie dunkler und weicher in einem anderen Instrument zurück. In welchem?",
+    "options": [
+     {
+      "text": "Oboe"
+     },
+     {
+      "text": "Posaune"
+     },
+     {
+      "text": "Klarinette"
+     },
+     {
+      "text": "Horn"
+     }
+    ],
+    "answer": 3,
+    "fact": "Schmidt beschrieb das Finale als Reprise des ersten Satzes, „in der alles gereifter und verklärter erscheint“.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "schmidt-symphony-4"
+    ]
+   },
+   {
+    "id": "schmidt-symphony-4-q5",
+    "format": "myth",
+    "difficulty": "medium",
+    "piece": "schmidt-symphony-4",
+    "topic": null,
+    "prompt": "Mythos oder Wahrheit? Schmidts Sinfonie Nr. 4 endet mit einem lauten, feierlichen Schluss des ganzen Orchesters.",
+    "options": [],
+    "answer": "myth",
+    "fact": "Die vier Abschnitte gehen ohne Pause ineinander über, sodass die ganze Sinfonie wie ein einziger riesiger erster Satz wirkt.",
+    "verdict": "Mythos. Nach einem Gespräch mit seinem Freund Alexander Wunderer entschied sich Schmidt für ein leises Verklingen.",
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "schmidt-symphony-4"
+    ]
+   }
+  ],
   "schoenberg-verklarte-nacht": [
    {
     "id": "schoenberg-verklarte-nacht-q1",
