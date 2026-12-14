@@ -1,0 +1,40 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- Premium, paywall and free-tier locks: copied from ios/DailyClassical/Resources/Localizable.xcstrings
+     (paywall.*, search.locked.*, settings.premium.*, birthday.openToday). The *_test strings are Android-only:
+     the temporary paywall unlocks Premium on the device until Play Billing lands. -->
+<resources>
+    <string name="paywall_title">More of this.</string>
+    <string name="paywall_subtitle">Every piece we have written about, whenever you want it.</string>
+    <string name="paywall_benefit_library">The full library of past pieces</string>
+    <string name="paywall_benefit_search">Search pieces, composers and terms</string>
+    <string name="paywall_benefit_catch_up">Catch up on the days you missed</string>
+    <string name="paywall_benefit_wallpaper">Each day\'s painting as a wallpaper</string>
+    <string name="paywall_painting_caption">Caspar David Friedrich, *Wanderer above the Sea of Fog*, c. 1818. Hamburger Kunsthalle.</string>
+    <string name="paywall_painting_a11y">Painting: Wanderer above the Sea of Fog by Caspar David Friedrich</string>
+    <string name="paywall_plan_badge_best_value">Best value</string>
+    <string name="paywall_plan_lifetime_name">Lifetime</string>
+    <string name="paywall_plan_lifetime_detail">One payment, forever</string>
+    <string name="paywall_plan_monthly_name">Monthly</string>
+    <string name="paywall_plan_monthly_detail">Per month, cancel any time</string>
+    <string name="paywall_terms">Terms of Use</string>
+    <string name="paywall_privacy">Privacy</string>
+    <string name="paywall_cta_test">Unlock test Premium</string>
+    <string name="paywall_test_note">Test build: Premium is unlocked on this device without payment.</string>
+
+    <string name="search_locked_title">Search is part of Premium</string>
+    <string name="search_locked_body">Find any piece, composer or term in the library in a moment.</string>
+    <string name="search_locked_cta">See Premium</string>
+
+    <string name="settings_premium_row">DailyClassical Premium</string>
+    <string name="settings_premium_status_free">Free</string>
+    <string name="settings_premium_status_account">Active</string>
+    <string name="settings_premium_status_test">Test (this device)</string>
+    <string name="settings_premium_test_off">Turn off test Premium</string>
+
+    <string name="birthday_library_line">%1$s birthday: all %2$s pieces are open today.</string>
+    <string name="birthday_library_show">Show them</string>
+    <string name="birthday_library_ended">%1$s birthday is over, and those pieces have closed again.</string>
+    <string name="birthday_library_premium">They stay open with Premium</string>
+    <string name="birthday_open_today">Open today</string>
+    <string name="library_row_locked_hint">Opens Premium</string>
+</resources>

@@ -222,8 +222,8 @@ private fun Stat(value: String, label: String, modifier: Modifier) {
 
 /**
  * The quick quiz lock (R5): a bottom sheet with the "d" mark, "See Premium" and "Not now",
- * left-aligned like the board. Android has no paywall yet: "See Premium" closes the sheet and
- * calls [onSeePremium].
+ * left-aligned like the board. "See Premium" closes the sheet and calls [onSeePremium] (the host
+ * opens the paywall).
  */
 @OptIn(ExperimentalMaterial3Api::class)
 @Composable

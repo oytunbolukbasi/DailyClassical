@@ -70,6 +70,9 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.style.TextAlign
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
+import androidx.compose.ui.unit.sp
+import androidx.compose.foundation.text.appendInlineContent
+import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.ui.zIndex
 import co.dailyclassical.app.R
 import co.dailyclassical.app.data.ContentRepository
@@ -222,15 +225,32 @@ private fun AnswerLink(q: QuizQuestion, content: ContentRepository, onOpenPiece:
     val id = q.links.firstOrNull() ?: q.piece ?: return
     val library by content.library.collectAsState()
     val piece = (library as? Load.Loaded)?.value?.firstOrNull { it.id == id } ?: return
-    LinkText(stringResource(R.string.quiz_answer_open_piece, piece.title)) { onOpenPiece(id) }
+    // A Premium piece carries a lock; the host opens the paywall instead of the piece (iOS).
+    val locked = co.dailyclassical.app.ui.paywall.LocalAccess.current.isLocked(id)
+    LinkText(stringResource(R.string.quiz_answer_open_piece, piece.title), locked) { onOpenPiece(id) }
 }
 
 @Composable
-private fun LinkText(text: String, onClick: () -> Unit) {
+private fun LinkText(text: String, locked: Boolean = false, onClick: () -> Unit) {
+    val content = if (!locked) androidx.compose.ui.text.AnnotatedString(text) else androidx.compose.ui.text.buildAnnotatedString {
+        appendInlineContent("lock", "🔒")
+        append(" ")
+        append(text)
+    }
+    val inline = if (!locked) emptyMap() else mapOf(
+        "lock" to androidx.compose.foundation.text.InlineTextContent(
+            androidx.compose.ui.text.Placeholder(16.sp, 16.sp, androidx.compose.ui.text.PlaceholderVerticalAlign.TextCenter),
+        ) {
+            androidx.compose.material3.Icon(
+                androidx.compose.ui.res.painterResource(R.drawable.ic_lock), stringResource(R.string.common_locked),
+                Modifier.fillMaxSize(), tint = DC.palette.accent,
+            )
+        },
+    )
     Text(
-        text,
+        content,
         Modifier.padding(top = 2.dp).fillMaxWidth().clickable(role = Role.Button, onClick = onClick).heightIn(min = 48.dp).padding(vertical = 13.dp),
-        style = Typography.body15, color = DC.palette.accent,
+        style = Typography.body15, color = DC.palette.accent, inlineContent = inline,
     )
 }
 

@@ -102,16 +102,34 @@ fun RootScreen(app: co.dailyclassical.app.DailyClassicalApp) {
     val content = app.content
     val prefs = app.prefs
     val session = app.session
-    val premium = app.premium
+    val premium by app.entitlements.premium.collectAsState()
+    // The paywall covers everything, the quiz and the story viewer included (iOS full-screen cover).
+    var paywall by rememberSaveable { mutableStateOf(false) }
+    val openPaywall = remember { { paywall = true } }
+    androidx.compose.runtime.LaunchedEffect(premium) { if (premium) paywall = false }
     val p = DC.palette
     var tab by rememberSaveable { mutableIntStateOf(0) }
+    // Who may open what (iOS ContentStore.isLocked), for every screen below.
+    val todayLoad by content.today.collectAsState()
+    val composerMap by content.composers.collectAsState()
+    val libraryLoad by content.library.collectAsState()
+    val simulatedBirthday = co.dailyclassical.app.data.Birthdays.simulated
+    val access = remember(premium, todayLoad, composerMap, libraryLoad, simulatedBirthday) {
+        val todayPiece = (todayLoad as? co.dailyclassical.app.data.Load.Loaded)?.value
+        val day = java.time.LocalDate.parse(content.todayDay)
+        val celebrated = co.dailyclassical.app.data.Birthdays.celebrated(day, composerMap.values, todayPiece?.composer?.id, today = day)
+        val ids = celebrated.map { it.id }.toSet()
+        val gifts = if (ids.isEmpty()) emptyMap() else (libraryLoad as? co.dailyclassical.app.data.Load.Loaded)?.value.orEmpty()
+            .filter { it.composer.id in ids && it.id != todayPiece?.id }.associate { it.id to it.composer.id }
+        co.dailyclassical.app.ui.paywall.Access(premium, todayPiece?.id, gifts, celebrated, openPaywall)
+    }
     // In a ViewModel, so the stacks outlive the activity being recreated: a theme switch, or Android
     // re-theming the app after a new wallpaper (Material You) from the wallpaper screen.
     val stacks = androidx.lifecycle.viewmodel.compose.viewModel { RootNav() }.stacks
     val stack = stacks[tab]
     // Screens leave composition when covered; this keeps their saveable state (pager page, scroll).
     val saveable = rememberSaveableStateHolder()
-    val push = { r: Route -> stack.add(r); Unit }
+    val push = { r: Route -> if (r is Route.Piece) access.noteOpened(r.id, content.todayDay); stack.add(r); Unit }
     val pop = {
         if (stack.isNotEmpty()) { saveable.removeState("$tab/${stack.size}"); stack.removeAt(stack.lastIndex) }
         Unit
@@ -153,6 +171,7 @@ fun RootScreen(app: co.dailyclassical.app.DailyClassicalApp) {
     /** A piece opened from the quiz or a story: on Keşfet's stack when Keşfet is showing, otherwise on Today (iOS). */
     val openPieceFromOverlay = { id: String ->
         if (tab != Tab.Discover.ordinal) { tab = Tab.Today.ordinal }
+        access.noteOpened(id, content.todayDay)
         stacks[tab].add(Route.Piece(id)); Unit
     }
     val goToDiscover = {
@@ -175,6 +194,7 @@ fun RootScreen(app: co.dailyclassical.app.DailyClassicalApp) {
                 story = uri.pathSegments.firstOrNull()
             }
             "piece" -> uri.pathSegments.firstOrNull()?.let { quizLaunch = null; story = null; openPieceFromOverlay(it) }
+            "premium" -> if (!premium) paywall = true
         }
     }
     val seruvenHooks = remember(premium) {
@@ -185,9 +205,10 @@ fun RootScreen(app: co.dailyclassical.app.DailyClassicalApp) {
         )
     }
     // Today's painting runs under the status bar: light icons there; screens over images set their own.
-    if (story == null && quizLaunch != null) SystemBarIcons(darkIcons = true)
-    if (story == null && quizLaunch == null && (stack.isEmpty() || stack.last() is Route.Settings || stack.last() is Route.Glossary)) SystemBarIcons(darkIcons = tab != 0 || stack.isNotEmpty())
+    if (!paywall && story == null && quizLaunch != null) SystemBarIcons(darkIcons = true)
+    if (!paywall && story == null && quizLaunch == null && (stack.isEmpty() || stack.last() is Route.Settings || stack.last() is Route.Glossary)) SystemBarIcons(darkIcons = tab != 0 || stack.isNotEmpty())
 
+    CompositionLocalProvider(co.dailyclassical.app.ui.paywall.LocalAccess provides access) {
     CompositionLocalProvider(co.dailyclassical.app.ui.seruven.LocalSeruven provides seruvenHooks) {
     Column(Modifier.fillMaxSize().background(p.background)) {
         Box(Modifier.weight(1f).fillMaxWidth()) {
@@ -230,7 +251,10 @@ fun RootScreen(app: co.dailyclassical.app.DailyClassicalApp) {
                             onSignIn = { accountSheet = AccountSheet.Auth(AuthStart.SignIn) },
                             onRemoveFavourite = { toggleFavourite(it) },
                         )
-                        Tab.Settings -> SettingsScreen(prefs, user?.email, onSignIn = { accountSheet = AccountSheet.Auth(AuthStart.SignIn) }, onOpen = { push(Route.Settings(it)) })
+                        Tab.Settings -> SettingsScreen(
+                            prefs, user?.email, app.entitlements, onSignIn = { accountSheet = AccountSheet.Auth(AuthStart.SignIn) },
+                            onOpen = { push(Route.Settings(it)) }, onOpenPaywall = openPaywall,
+                        )
                         Tab.Discover -> DiscoverScreen(
                             content, onOpenPiece = { push(Route.Piece(it)) }, onOpenComposer = openComposer,
                             onOpenTerm = { sheet = Sheet.Term(it) },
@@ -256,16 +280,32 @@ fun RootScreen(app: co.dailyclassical.app.DailyClassicalApp) {
         Box(Modifier.fillMaxSize().background(p.background)) {
             co.dailyclassical.app.ui.quiz.QuizFlowScreen(
                 content, app.quiz, onClose = { quizLaunch = null },
-                onOpenPiece = { id -> quizLaunch = null; scope.launch { kotlinx.coroutines.delay(350); openPieceFromOverlay(id) } },
-                launch = launch, premium = premium,
+                onOpenPiece = { id ->
+                    if (access.isLocked(id)) openPaywall()
+                    else { quizLaunch = null; scope.launch { kotlinx.coroutines.delay(350); openPieceFromOverlay(id) } }
+                },
+                launch = launch, premium = premium, onLocked = openPaywall,
                 onOpenStory = { id -> quizLaunch = null; scope.launch { kotlinx.coroutines.delay(450); story = id } },
             )
         }
     }
     story?.let { id ->
         co.dailyclassical.app.ui.seruven.StoryViewer(
-            content, app.seruven, id, premium, onClose = { story = null }, onLocked = { story = null },
-            onOpenPiece = { pieceId -> story = null; scope.launch { kotlinx.coroutines.delay(350); openPieceFromOverlay(pieceId) } },
+            content, app.seruven, id, premium, onClose = { story = null }, onLocked = openPaywall,
+            onOpenPiece = { pieceId ->
+                if (access.isLocked(pieceId)) openPaywall()
+                else { story = null; scope.launch { kotlinx.coroutines.delay(350); openPieceFromOverlay(pieceId) } }
+            },
+            paused = paywall,
+        )
+    }
+    androidx.compose.animation.AnimatedVisibility(
+        visible = paywall,
+        enter = androidx.compose.animation.slideInVertically(tween(320)) { it },
+        exit = androidx.compose.animation.slideOutVertically(tween(260)) { it },
+    ) {
+        co.dailyclassical.app.ui.paywall.PaywallScreen(
+            content.language, onUnlock = { app.entitlements.unlockTestPremium() }, onClose = { paywall = false },
         )
     }
     }
@@ -299,6 +339,7 @@ fun RootScreen(app: co.dailyclassical.app.DailyClassicalApp) {
         }
     }
     toast?.let { Toast(stringResource(it)) }
+    }
 }
 
 private class RootNav : androidx.lifecycle.ViewModel() {

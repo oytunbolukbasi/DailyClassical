@@ -70,9 +70,14 @@ import kotlinx.coroutines.launch
 
 /** Grouped settings list on paper with surface rows (iOS Features/Settings). */
 @Composable
-fun SettingsScreen(prefs: Prefs, email: String?, onSignIn: () -> Unit, onOpen: (SettingsPage) -> Unit) {
+fun SettingsScreen(
+    prefs: Prefs, email: String?, entitlements: co.dailyclassical.app.data.Entitlements,
+    onSignIn: () -> Unit, onOpen: (SettingsPage) -> Unit, onOpenPaywall: () -> Unit,
+) {
     val p = DC.palette
     val context = LocalContext.current
+    val accountPremium by entitlements.accountPremium.collectAsState()
+    val testPremium by entitlements.testPremium.collectAsState()
     Column(Modifier.fillMaxSize().background(p.background).verticalScroll(rememberScrollState()).statusBarsPadding()) {
         Text(
             stringResource(R.string.settings_title), style = Typography.display, color = p.ink,
@@ -91,11 +96,22 @@ fun SettingsScreen(prefs: Prefs, email: String?, onSignIn: () -> Unit, onOpen: (
             }
         }
         Group(stringResource(R.string.settings_section_premium)) {
+            // iOS premiumRow: the account's comp Premium, else (temporary, no Play Billing yet) test
+            // Premium on this device, else Free, which opens the paywall. Restore purchases waits for billing.
+            when {
+                accountPremium -> Row_(stringResource(R.string.settings_premium_row), value = stringResource(R.string.settings_premium_status_account), chevron = false) {}
+                testPremium -> Row_(stringResource(R.string.settings_premium_row), value = stringResource(R.string.settings_premium_status_test), chevron = false) {}
+                else -> Row_(stringResource(R.string.settings_premium_row), value = stringResource(R.string.settings_premium_status_free), onClick = onOpenPaywall)
+            }
+            if (testPremium) {
+                Row_(stringResource(R.string.settings_premium_test_off), accent = true, divider = true) { entitlements.setTestPremium(false) }
+            }
             // Google Play promo codes are redeemed in the Play Store (decision 13 Dec).
-            Row_(stringResource(R.string.settings_redeem_code), accent = true) {
+            Row_(stringResource(R.string.settings_redeem_code), accent = true, divider = true) {
                 runCatching { context.startActivity(Intent(Intent.ACTION_VIEW, "https://play.google.com/redeem".toUri())) }
             }
         }
+        if (testPremium) Footer(stringResource(R.string.paywall_test_note))
         Group(stringResource(R.string.settings_section_about)) {
             Row_(stringResource(R.string.settings_about_credits)) { onOpen(SettingsPage.About) }
             Row_(stringResource(R.string.settings_about_sources), divider = true) { onOpen(SettingsPage.Sources) }
@@ -105,6 +121,18 @@ fun SettingsScreen(prefs: Prefs, email: String?, onSignIn: () -> Unit, onOpen: (
             Group("Test") {
                 Row_("Günün eseri bildirimi (5 sn)", accent = true) { DailyReminder.ensureChannel(context); DailyReminder.testIn(context, 5) }
                 Row_("Quiz bildirimi (5 sn)", accent = true) { co.dailyclassical.app.reminder.QuizReminder.testIn(context, 5) }
+                // iOS Settings › Test "simulate birthday": the composer of yesterday's piece celebrates today.
+                val simulated = co.dailyclassical.app.data.Birthdays.simulated
+                Row_(if (simulated == null) "Doğum günü simüle et (dünkü besteci)" else "Doğum günü simülasyonunu kapat ($simulated)", accent = true) {
+                    val app = context.applicationContext as co.dailyclassical.app.DailyClassicalApp
+                    if (simulated != null) co.dailyclassical.app.data.Birthdays.simulate(null)
+                    else {
+                        val days = app.content.days.value
+                        val id = days.getOrNull(days.size - 2)?.pieceId
+                        val composer = (app.content.library.value as? Load.Loaded)?.value?.firstOrNull { it.id == id }?.composer?.id
+                        co.dailyclassical.app.data.Birthdays.simulate(composer)
+                    }
+                }
                 Row_("Quiz serisini ve okunan anları sıfırla", accent = true) {
                     val app = context.applicationContext as co.dailyclassical.app.DailyClassicalApp
                     app.quiz.resetAll(); app.seruven.resetRead()
@@ -142,7 +170,10 @@ internal fun Group(title: String, content: @Composable () -> Unit) {
 }
 
 @Composable
-internal fun Row_(title: String, value: String? = null, accent: Boolean = false, divider: Boolean = false, color: Color? = null, onClick: () -> Unit) {
+internal fun Row_(
+    title: String, value: String? = null, accent: Boolean = false, divider: Boolean = false, color: Color? = null,
+    chevron: Boolean = !accent, onClick: () -> Unit,
+) {
     val p = DC.palette
     Row(
         Modifier.fillMaxWidth().then(if (divider) Modifier.padding(start = 16.dp).hairlineTop() else Modifier.padding(start = 16.dp))
@@ -151,7 +182,7 @@ internal fun Row_(title: String, value: String? = null, accent: Boolean = false,
     ) {
         Text(title, style = Typography.body17, color = color ?: if (accent) p.accent else p.ink, modifier = Modifier.weight(1f).padding(vertical = 14.dp))
         value?.let { Text(it, style = Typography.body17, color = p.ink2, modifier = Modifier.padding(start = 8.dp)) }
-        if (!accent) Icon(painterResource(R.drawable.ic_chevron_forward_small), null, Modifier.padding(start = 10.dp).size(7.dp, 12.dp), tint = p.ink3)
+        if (chevron) Icon(painterResource(R.drawable.ic_chevron_forward_small), null, Modifier.padding(start = 10.dp).size(7.dp, 12.dp), tint = p.ink3)
     }
 }
 

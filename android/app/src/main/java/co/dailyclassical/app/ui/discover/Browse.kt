@@ -50,6 +50,7 @@ import androidx.compose.ui.text.style.TextOverflow
 import androidx.compose.ui.unit.Dp
 import androidx.compose.ui.unit.dp
 import co.dailyclassical.app.R
+import co.dailyclassical.app.ui.components.lockedSemantics
 import co.dailyclassical.app.data.Composer
 import co.dailyclassical.app.data.Load
 import co.dailyclassical.app.data.PieceSummary
@@ -233,13 +234,22 @@ private fun browsePieces(env: DiscoverEnv, keep: (PieceSummary) -> Boolean): Pai
     return pieces to todayId
 }
 
-/** The Library's row (board E5): 60 dp thumb, meta, Literata title, chevron. Every piece is open for now. */
+/**
+ * The Library's row (board E5): 60 dp thumb, meta, Literata title, chevron. Locked pieces behave as
+ * in the Library: a lock on the row, the paywall on tap (iOS BrowsePieceList).
+ */
 @Composable
 private fun BrowsePieceList(pieces: List<PieceSummary>, todayId: String?, onOpen: (String) -> Unit) {
     val p = DC.palette
+    val access = co.dailyclassical.app.ui.paywall.LocalAccess.current
     pieces.forEach { piece ->
+        val locked = access.isLocked(piece.id)
         Row(
-            Modifier.gutter().hairlineTop().clickable { onOpen(piece.id) }.padding(vertical = 12.dp),
+            Modifier.gutter().hairlineTop()
+                .clickable(onClickLabel = co.dailyclassical.app.ui.components.lockedClickLabel(locked)) {
+                    if (locked) access.openPaywall() else onOpen(piece.id)
+                }
+                .then(Modifier.lockedSemantics(locked)).padding(vertical = 12.dp),
             verticalAlignment = Alignment.CenterVertically,
         ) {
             FocusImage(
@@ -247,16 +257,10 @@ private fun BrowsePieceList(pieces: List<PieceSummary>, todayId: String?, onOpen
                 Modifier.size(60.dp).clip(RoundedCornerShape(Radius.thumbM)),
             )
             Column(Modifier.padding(start = 14.dp, end = 12.dp).weight(1f), verticalArrangement = Arrangement.spacedBy(3.dp)) {
-                Text(
-                    stringResource(
-                        if (piece.id == todayId) R.string.library_row_meta_today else R.string.library_row_meta,
-                        piece.composer.shortName, piece.year.toString(),
-                    ),
-                    style = Typography.meta13, color = p.ink2,
-                )
+                co.dailyclassical.app.ui.components.PieceMetaLine(piece, isToday = piece.id == todayId, gift = access.isBirthdayGift(piece.id))
                 Text(piece.title, style = Typography.rowTitleS, color = p.ink)
             }
-            Chevron()
+            co.dailyclassical.app.ui.components.RowTrailing(locked)
         }
     }
 }

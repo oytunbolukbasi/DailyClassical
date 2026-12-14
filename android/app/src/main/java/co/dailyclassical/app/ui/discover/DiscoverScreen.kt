@@ -233,6 +233,7 @@ fun DiscoverScreen(
                     BrowseRoute.SeruvenMyths -> co.dailyclassical.app.ui.seruven.SeruvenMythsScreen(content, seruvenStore, premium, onBack = pop, onOpenStory = onOpenStory)
                     BrowseRoute.QuizDone -> co.dailyclassical.app.ui.quiz.QuizDoneScreen(
                         quizStore, onBack = pop, onOpenQuiz = onOpenQuiz, onOpenStats = { push(BrowseRoute.QuizStats) }, premium = premium,
+                        onLocked = co.dailyclassical.app.ui.paywall.LocalAccess.current.openPaywall,
                     )
                     BrowseRoute.QuizStats -> co.dailyclassical.app.ui.quiz.QuizStatsScreen(quizStore, onBack = pop)
                 }
@@ -288,7 +289,8 @@ private fun DiscoverHome(env: DiscoverEnv, tiles: @Composable () -> Unit, onStar
                 height = 124.dp, title = stringResource(R.string.discover_forms), meta = stringResource(R.string.discover_forms_meta),
             ) { env.push(BrowseRoute.Forms) }
         }
-        RecentSearchesBlock(Modifier.gutter().padding(top = 30.dp), onPick = onRecent)
+        // Recent searches are Premium, as search is (iOS SearchContent).
+        if (co.dailyclassical.app.ui.paywall.LocalAccess.current.premium) RecentSearchesBlock(Modifier.gutter().padding(top = 30.dp), onPick = onRecent)
         Spacer(Modifier.height(40.dp))
     }
 }
@@ -369,10 +371,13 @@ private fun SearchMode(env: DiscoverEnv, query: String, onQueryChange: (String) 
     val language = content.language
     val locale = remember(language) { contentLocale(language) }
     val q = TextMatch.normalized(query)
-    var recents by remember { mutableStateOf(RecentSearches.load(context)) }
+    // Search is Premium (iOS LockedSearchView): free readers see "Search is part of Premium" once they type.
+    val access = co.dailyclassical.app.ui.paywall.LocalAccess.current
+    val premium = access.premium
+    var recents by remember(premium) { mutableStateOf(if (premium) RecentSearches.load(context) else emptyList()) }
 
-    val results = remember(q, libraryLoad, composerMap, glossary, todayId, language) {
-        if (q.isEmpty()) return@remember SearchResults(emptyList(), emptyList(), emptyList())
+    val results = remember(q, libraryLoad, composerMap, glossary, todayId, language, premium) {
+        if (q.isEmpty() || !premium) return@remember SearchResults(emptyList(), emptyList(), emptyList())
         val has = { s: String? -> TextMatch.matches(s, q, locale) }
         val library = (libraryLoad as? Load.Loaded)?.value.orEmpty()
         var pieces = library.filter { has(it.title) || has(it.composer.name) || has(it.composer.shortName) || has(it.keyLabel) || has(it.catalogue) }
@@ -390,7 +395,7 @@ private fun SearchMode(env: DiscoverEnv, query: String, onQueryChange: (String) 
     }
 
     val rememberQuery = { s: String ->
-        if (s.isNotEmpty()) { recents = RecentSearches.adding(s, recents, locale); RecentSearches.save(context, recents) }
+        if (s.isNotEmpty() && premium) { recents = RecentSearches.adding(s, recents, locale); RecentSearches.save(context, recents) }
     }
     val focusRequester = remember { FocusRequester() }
     // Raise the keyboard on entering search; coming back to results (from a piece, or a recent search) leaves it down.
@@ -454,7 +459,9 @@ private fun SearchMode(env: DiscoverEnv, query: String, onQueryChange: (String) 
                 else -> {}
             }
         }
-        if (q.isNotEmpty() && results.isEmpty) {
+        if (q.isNotEmpty() && !premium) {
+            LockedSearchView(Modifier.align(Alignment.Center)) { keyboard?.hide(); access.openPaywall() }
+        } else if (q.isNotEmpty() && results.isEmpty) {
             SearchEmptyState(
                 stringResource(R.string.discover_search_empty_title, q), stringResource(R.string.discover_search_empty_body),
                 Modifier.align(Alignment.Center),
@@ -534,5 +541,30 @@ private fun SearchGlossaryRow(term: GlossaryTerm, q: String, locale: Locale, onC
             )
         }
         Chevron()
+    }
+}
+
+/** Free readers who type (iOS LockedSearchView): lock, "Search is part of Premium", the paywall button. */
+@Composable
+private fun LockedSearchView(modifier: Modifier, onSeePremium: () -> Unit) {
+    val p = DC.palette
+    Column(
+        modifier.fillMaxWidth().padding(horizontal = 48.dp),
+        horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(10.dp),
+    ) {
+        Icon(painterResource(R.drawable.ic_lock), null, Modifier.size(32.dp), tint = p.ink3)
+        Text(
+            stringResource(R.string.search_locked_title), style = Typography.titleS, color = p.ink,
+            textAlign = androidx.compose.ui.text.style.TextAlign.Center, modifier = Modifier.semantics { heading() },
+        )
+        Text(
+            stringResource(R.string.search_locked_body), style = Typography.body15, color = p.ink2,
+            textAlign = androidx.compose.ui.text.style.TextAlign.Center,
+        )
+        Surface(onClick = onSeePremium, shape = CircleShape, color = p.tint, modifier = Modifier.padding(top = 6.dp).heightIn(min = 44.dp)) {
+            Box(Modifier.padding(horizontal = 22.dp).heightIn(min = 44.dp), contentAlignment = Alignment.Center) {
+                Text(stringResource(R.string.search_locked_cta), style = Typography.body15.copy(fontWeight = androidx.compose.ui.text.font.FontWeight.SemiBold), color = p.onTint)
+            }
+        }
     }
 }

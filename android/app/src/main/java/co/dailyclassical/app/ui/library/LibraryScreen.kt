@@ -12,6 +12,7 @@ import androidx.compose.foundation.layout.Spacer
 import androidx.compose.foundation.layout.fillMaxSize
 import androidx.compose.foundation.layout.fillMaxWidth
 import androidx.compose.foundation.layout.height
+import androidx.compose.foundation.layout.offset
 import androidx.compose.foundation.layout.padding
 import androidx.compose.foundation.layout.size
 import androidx.compose.foundation.layout.statusBarsPadding
@@ -45,12 +46,17 @@ import androidx.compose.ui.semantics.semantics
 import androidx.compose.ui.text.font.FontWeight
 import androidx.compose.ui.unit.dp
 import co.dailyclassical.app.R
+import co.dailyclassical.app.data.Birthdays
 import co.dailyclassical.app.data.ComposerRef
 import co.dailyclassical.app.data.ContentRepository
 import co.dailyclassical.app.data.Load
 import co.dailyclassical.app.data.PieceSummary
 import co.dailyclassical.app.ui.components.ChromeSurface
 import co.dailyclassical.app.ui.components.PaintingImage
+import co.dailyclassical.app.ui.components.PieceMetaLine
+import co.dailyclassical.app.ui.components.RowTrailing
+import co.dailyclassical.app.ui.components.lockedClickLabel
+import co.dailyclassical.app.ui.components.lockedSemantics
 import co.dailyclassical.app.ui.components.hairlineTop
 import co.dailyclassical.app.ui.sheets.eraName
 import co.dailyclassical.app.ui.theme.DC
@@ -113,6 +119,9 @@ fun LibraryScreen(
     val today by content.today.collectAsState()
     val todayId = (today as? Load.Loaded)?.value?.id
     val scope = rememberCoroutineScope()
+    val access = co.dailyclassical.app.ui.paywall.LocalAccess.current
+    // Free readers see every piece with a small lock; a locked one opens the paywall (iOS `open(_:locked:)`).
+    val open = { id: String -> if (access.isLocked(id)) access.openPaywall() else onOpenPiece(id) }
     val all = (library as? Load.Loaded)?.value.orEmpty()
     val ordered = remember(all, todayId) {
         val t = all.firstOrNull { it.id == todayId }
@@ -179,7 +188,7 @@ fun LibraryScreen(
                 else -> {
                     items(saved, key = { "fav-" + it.id }) { piece ->
                         SwipeToRemove(onRemove = { onRemoveFavourite(piece.id) }) {
-                            LibraryRow(piece, isToday = piece.id == todayId) { onOpenPiece(piece.id) }
+                            LibraryRow(piece, isToday = piece.id == todayId) { open(piece.id) }
                         }
                     }
                     item {
@@ -199,7 +208,12 @@ fun LibraryScreen(
                     }
                 }
             }
-            is Load.Loaded -> if (shown.isEmpty()) item {
+            is Load.Loaded -> {
+            // Free readers only (iOS birthdayNotes): the birthday gift, or the day after, that it closed again.
+            if (!access.premium) item(key = "birthday") {
+                BirthdayNotes(access, content, onShow = { filters.composer = it })
+            }
+            if (shown.isEmpty()) item {
                 Column(Modifier.fillMaxWidth().padding(horizontal = 32.dp, vertical = 48.dp), horizontalAlignment = Alignment.CenterHorizontally,
                     verticalArrangement = Arrangement.spacedBy(10.dp)) {
                     Text(stringResource(R.string.library_empty_title), style = Typography.titleS, color = p.ink)
@@ -211,9 +225,61 @@ fun LibraryScreen(
                     }
                 }
             } else items(shown, key = { it.id }) { piece ->
-                LibraryRow(piece, isToday = piece.id == todayId) { onOpenPiece(piece.id) }
+                LibraryRow(
+                    piece, isToday = piece.id == todayId, locked = access.isLocked(piece.id), gift = access.isBirthdayGift(piece.id),
+                ) { open(piece.id) }
+            }
             }
         }
+    }
+}
+
+/**
+ * One line under the filters (iOS LibraryScreen.birthdayNotes, A3): on a birthday, "Mozart’s
+ * birthday: all Mozart pieces are open today." with "Show them" (filters to the composer); the day
+ * after a reader opened a gift piece, a dismissible line that the pieces closed again, with the paywall.
+ */
+@Composable
+private fun BirthdayNotes(access: co.dailyclassical.app.ui.paywall.Access, content: ContentRepository, onShow: (String) -> Unit) {
+    val p = DC.palette
+    val language = content.language
+    val celebrated = access.birthdayComposers.firstOrNull()
+    if (celebrated != null) {
+        Column(Modifier.padding(horizontal = Spacing.pageGutter).padding(vertical = 12.dp), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            Text(
+                stringResource(R.string.birthday_library_line, Birthdays.possessive(celebrated, language), celebrated.shortName),
+                style = Typography.body15, color = p.ink,
+            )
+            AccentLink(stringResource(R.string.birthday_library_show)) { onShow(celebrated.id) }
+        }
+        return
+    }
+    val composers by content.composers.collectAsState()
+    val revision = Birthdays.giftLineRevision
+    val endedId = remember(revision) { Birthdays.giftEndedComposerId(java.time.LocalDate.now()) }
+    val ended = endedId?.let { composers[it] } ?: return
+    Row(Modifier.padding(start = Spacing.pageGutter, end = 12.dp).padding(vertical = 12.dp), verticalAlignment = Alignment.Top) {
+        Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(6.dp)) {
+            Text(stringResource(R.string.birthday_library_ended, Birthdays.possessive(ended, language)), style = Typography.body15, color = p.ink)
+            AccentLink(stringResource(R.string.birthday_library_premium), access.openPaywall)
+        }
+        Box(
+            Modifier.offset(y = (-12).dp).size(44.dp).clip(CircleShape)
+                .clickable { Birthdays.dismissGiftEndedLine(java.time.LocalDate.now()) },
+            contentAlignment = Alignment.Center,
+        ) {
+            Icon(painterResource(R.drawable.ic_close), stringResource(R.string.common_close), Modifier.size(14.dp), tint = p.ink3)
+        }
+    }
+}
+
+@Composable
+private fun AccentLink(text: String, onClick: () -> Unit) {
+    val p = DC.palette
+    Row(Modifier.clickable(onClick = onClick).padding(vertical = 2.dp), verticalAlignment = Alignment.CenterVertically) {
+        Text(text, style = Typography.body15.copy(fontWeight = FontWeight.Medium), color = p.accent)
+        Spacer(Modifier.width(4.dp))
+        Icon(painterResource(R.drawable.ic_chevron_forward_small), null, Modifier.size(7.dp, 12.dp), tint = p.accent)
     }
 }
 
@@ -272,12 +338,17 @@ private fun ComposerPageLink(ref: ComposerRef, onClick: () -> Unit) {
     }
 }
 
-/** 60 dp thumb, meta, Literata title, chevron (board E5). */
+/**
+ * 60 dp thumb, meta, Literata title, chevron (board E5); a lock instead of the chevron when the
+ * piece needs Premium. Locked rows are never dimmed: the painting and title sell what is inside (iOS LibraryRow).
+ */
 @Composable
-private fun LibraryRow(piece: PieceSummary, isToday: Boolean, onClick: () -> Unit) {
+private fun LibraryRow(piece: PieceSummary, isToday: Boolean, locked: Boolean = false, gift: Boolean = false, onClick: () -> Unit) {
     val p = DC.palette
     Row(
-        Modifier.fillMaxWidth().padding(horizontal = Spacing.pageGutter).hairlineTop().clickable(onClick = onClick).padding(vertical = 12.dp),
+        Modifier.fillMaxWidth().padding(horizontal = Spacing.pageGutter).hairlineTop()
+            .clickable(onClickLabel = lockedClickLabel(locked), onClick = onClick)
+            .lockedSemantics(locked).padding(vertical = 12.dp),
         verticalAlignment = Alignment.CenterVertically,
     ) {
         PaintingImage(
@@ -285,13 +356,10 @@ private fun LibraryRow(piece: PieceSummary, isToday: Boolean, onClick: () -> Uni
             Modifier.size(60.dp).clip(RoundedCornerShape(10.dp)),
         )
         Column(Modifier.padding(start = 14.dp).weight(1f), verticalArrangement = Arrangement.spacedBy(3.dp)) {
-            Text(
-                stringResource(if (isToday) R.string.library_row_meta_today else R.string.library_row_meta, piece.composer.shortName, piece.year.toString()),
-                style = Typography.meta13, color = p.ink2,
-            )
+            PieceMetaLine(piece, isToday, gift)
             Text(piece.title, style = Typography.rowTitleS, color = p.ink)
         }
-        Icon(painterResource(R.drawable.ic_chevron_forward_small), null, Modifier.padding(start = 12.dp).size(8.dp, 14.dp), tint = p.ink3)
+        RowTrailing(locked, Modifier.padding(start = 12.dp))
     }
 }
 

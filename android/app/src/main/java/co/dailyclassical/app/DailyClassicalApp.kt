@@ -20,12 +20,9 @@ class DailyClassicalApp : Application(), SingletonImageLoader.Factory {
     lateinit var seruven: co.dailyclassical.app.data.SeruvenStore
         private set
 
-    /**
-     * Premium on Android. There is no Play Billing yet, so every test build (preview, Firebase,
-     * Play internal/closed testing) opens everything, as the founder decided on 13 Dec.
-     * Must be backed by RevenueCat before a production release.
-     */
-    val premium: Boolean = true
+    /** Premium (account comp Premium or the temporary test unlock); the seam for Play Billing. */
+    lateinit var entitlements: co.dailyclassical.app.data.Entitlements
+        private set
 
     /** A dailyclassical:// link waiting for RootScreen (from a notification or another app). */
     val deepLink = kotlinx.coroutines.flow.MutableStateFlow<android.net.Uri?>(null)
@@ -36,6 +33,8 @@ class DailyClassicalApp : Application(), SingletonImageLoader.Factory {
         content = ContentRepository(api)
         session = co.dailyclassical.app.data.Session(this, api)
         prefs = co.dailyclassical.app.data.Prefs(this)
+        entitlements = co.dailyclassical.app.data.Entitlements(this, session)
+        co.dailyclassical.app.data.Birthdays.init(this)
         quiz = co.dailyclassical.app.data.QuizStore(this, api)
         seruven = co.dailyclassical.app.data.SeruvenStore(this, api)
         co.dailyclassical.app.reminder.DailyReminder.schedule(this)

@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="paywall_title">Mehr davon.</string>
+    <string name="paywall_subtitle">Jedes Werk, über das wir geschrieben haben, wann immer Sie möchten.</string>
+    <string name="paywall_benefit_library">Die ganze Bibliothek bisheriger Werke</string>
+    <string name="paywall_benefit_search">Werke, Komponisten und Begriffe durchsuchen</string>
+    <string name="paywall_benefit_catch_up">Verpasste Tage nachholen</string>
+    <string name="paywall_benefit_wallpaper">Das Gemälde des Tages als Hintergrundbild</string>
+    <string name="paywall_painting_caption">Caspar David Friedrich, *Der Wanderer über dem Nebelmeer*, um 1818. Hamburger Kunsthalle.</string>
+    <string name="paywall_painting_a11y">Gemälde: Der Wanderer über dem Nebelmeer von Caspar David Friedrich</string>
+    <string name="paywall_plan_badge_best_value">Bestes Angebot</string>
+    <string name="paywall_plan_lifetime_name">Einmalkauf</string>
+    <string name="paywall_plan_lifetime_detail">Einmal zahlen, für immer</string>
+    <string name="paywall_plan_monthly_name">Monatlich</string>
+    <string name="paywall_plan_monthly_detail">Pro Monat, jederzeit kündbar</string>
+    <string name="paywall_terms">Nutzungsbedingungen</string>
+    <string name="paywall_privacy">Datenschutz</string>
+    <string name="paywall_cta_test">Test-Premium freischalten</string>
+    <string name="paywall_test_note">Testversion: Premium wird auf diesem Gerät ohne Zahlung freigeschaltet.</string>
+
+    <string name="search_locked_title">Die Suche gehört zu Premium</string>
+    <string name="search_locked_body">Finden Sie jedes Werk, jeden Namen und jeden Begriff der Bibliothek im Nu.</string>
+    <string name="search_locked_cta">Premium ansehen</string>
+
+    <string name="settings_premium_row">DailyClassical Premium</string>
+    <string name="settings_premium_status_free">Kostenlos</string>
+    <string name="settings_premium_status_account">Aktiv</string>
+    <string name="settings_premium_status_test">Test (dieses Gerät)</string>
+    <string name="settings_premium_test_off">Test-Premium ausschalten</string>
+
+    <string name="birthday_library_line">%1$s Geburtstag: Heute sind alle Werke von %2$s frei zugänglich.</string>
+    <string name="birthday_library_show">Anzeigen</string>
+    <string name="birthday_library_ended">%1$s Geburtstag ist vorbei, die Werke sind wieder gesperrt.</string>
+    <string name="birthday_library_premium">Mit Premium bleiben sie freigeschaltet</string>
+    <string name="birthday_open_today">Heute freigeschaltet</string>
+    <string name="library_row_locked_hint">Öffnet Premium</string>
+</resources>

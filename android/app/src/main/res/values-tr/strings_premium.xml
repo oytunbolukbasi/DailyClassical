@@ -1,0 +1,37 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="paywall_title">Bundan daha fazlası.</string>
+    <string name="paywall_subtitle">Hakkında yazdığımız her eser, ne zaman isterseniz.</string>
+    <string name="paywall_benefit_library">Geçmiş eserlerin tamamını içeren kitaplık</string>
+    <string name="paywall_benefit_search">Eserlerde, bestecilerde ve terimlerde arama</string>
+    <string name="paywall_benefit_catch_up">Kaçırdığınız günleri yakalayın</string>
+    <string name="paywall_benefit_wallpaper">Günün tablosu duvar kâğıdı olarak</string>
+    <string name="paywall_painting_caption">Caspar David Friedrich, *Sis Denizi Üzerindeki Gezgin*, y. 1818. Hamburger Kunsthalle.</string>
+    <string name="paywall_painting_a11y">Tablo: Caspar David Friedrich, Sis Denizi Üzerindeki Gezgin</string>
+    <string name="paywall_plan_badge_best_value">En avantajlı</string>
+    <string name="paywall_plan_lifetime_name">Ömür boyu</string>
+    <string name="paywall_plan_lifetime_detail">Tek ödeme, süresiz</string>
+    <string name="paywall_plan_monthly_name">Aylık</string>
+    <string name="paywall_plan_monthly_detail">Her ay, istediğiniz zaman iptal edin</string>
+    <string name="paywall_terms">Kullanım Koşulları</string>
+    <string name="paywall_privacy">Gizlilik</string>
+    <string name="paywall_cta_test">Test Premium’u aç</string>
+    <string name="paywall_test_note">Test sürümü: Premium bu cihazda ödemesiz açılır.</string>
+
+    <string name="search_locked_title">Arama Premium’a dahil</string>
+    <string name="search_locked_body">Kitaplıktaki her eseri, besteciyi ve terimi bir anda bulun.</string>
+    <string name="search_locked_cta">Premium’u gör</string>
+
+    <string name="settings_premium_row">DailyClassical Premium</string>
+    <string name="settings_premium_status_free">Ücretsiz</string>
+    <string name="settings_premium_status_account">Etkin</string>
+    <string name="settings_premium_status_test">Test (bu cihaz)</string>
+    <string name="settings_premium_test_off">Test Premium’u kapat</string>
+
+    <string name="birthday_library_line">%1$s doğum günü: bugün bütün %2$s eserleri açık.</string>
+    <string name="birthday_library_show">Göster</string>
+    <string name="birthday_library_ended">%1$s doğum günü bitti; o eserler yeniden kilitlendi.</string>
+    <string name="birthday_library_premium">Premium ile açık kalırlar</string>
+    <string name="birthday_open_today">Bugün açık</string>
+    <string name="library_row_locked_hint">Premium’u açar</string>
+</resources>

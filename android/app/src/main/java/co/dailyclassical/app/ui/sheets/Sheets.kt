@@ -50,6 +50,7 @@ import androidx.compose.ui.text.font.FontStyle
 import androidx.compose.ui.text.withStyle
 import androidx.compose.ui.unit.dp
 import co.dailyclassical.app.R
+import co.dailyclassical.app.ui.components.lockedSemantics
 import co.dailyclassical.app.data.Composer
 import co.dailyclassical.app.data.ContentRepository
 import co.dailyclassical.app.data.Load
@@ -172,7 +173,14 @@ private fun ComposerSheet(ref: Sheet.ComposerPage, content: ContentRepository, o
                     verticalArrangement = Arrangement.spacedBy(10.dp),
                 ) {
                     SectionLabel(stringResource(R.string.composer_section_in_app), keepsCase = true)
-                    pieces.forEach { piece -> ComposerPieceRow(piece, isToday = piece.id == todayId) { onOpenPiece(piece.id) } }
+                    // Locked pieces carry a lock; a tap closes the sheet and opens the paywall (iOS ComposerSheet.open).
+                    val access = co.dailyclassical.app.ui.paywall.LocalAccess.current
+                    pieces.forEach { piece ->
+                        val locked = access.isLocked(piece.id)
+                        ComposerPieceRow(piece, isToday = piece.id == todayId, locked = locked) {
+                            if (locked) { onClose(); access.openPaywall() } else onOpenPiece(piece.id)
+                        }
+                    }
                     Text(stringResource(R.string.composer_more_pieces), style = Typography.meta13, color = p.ink3)
                 }
             }
@@ -253,9 +261,13 @@ private fun factLabel(key: String): String = stringResource(
 )
 
 @Composable
-private fun ComposerPieceRow(piece: PieceSummary, isToday: Boolean, onClick: () -> Unit) {
+private fun ComposerPieceRow(piece: PieceSummary, isToday: Boolean, locked: Boolean, onClick: () -> Unit) {
     val p = DC.palette
-    Row(Modifier.fillMaxWidth().clickable(onClick = onClick).padding(vertical = 8.dp), verticalAlignment = Alignment.CenterVertically) {
+    Row(
+        Modifier.fillMaxWidth().clickable(onClickLabel = co.dailyclassical.app.ui.components.lockedClickLabel(locked), onClick = onClick)
+            .lockedSemantics(locked).padding(vertical = 8.dp),
+        verticalAlignment = Alignment.CenterVertically,
+    ) {
         PaintingImage(
             piece.painting?.thumbUrl ?: piece.painting?.imageUrl, piece.painting?.placeholderColor,
             Modifier.size(44.dp).clip(RoundedCornerShape(8.dp)),
@@ -264,6 +276,7 @@ private fun ComposerPieceRow(piece: PieceSummary, isToday: Boolean, onClick: () 
             Text(piece.title, style = Typography.rowTitleXS, color = p.ink)
             Text(if (isToday) stringResource(R.string.composer_piece_today) else piece.year.toString(), style = Typography.meta13, color = p.ink2)
         }
+        if (locked) Icon(painterResource(R.drawable.ic_lock), null, Modifier.padding(start = 12.dp).size(16.dp), tint = p.ink3)
     }
 }
 

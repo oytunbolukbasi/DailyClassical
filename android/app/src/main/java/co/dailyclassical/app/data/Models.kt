@@ -198,6 +198,8 @@ data class Composer(
     val facts: List<Fact> = emptyList(),
     val bio: String? = null,
     val birthday: String? = null,
+    /** TR "Mozart’ın", DE "Mozarts": for "… doğum günü" / "… Geburtstag". */
+    val shortGenitive: String? = null,
     val portrait: Portrait? = null,
 ) {
     @Serializable

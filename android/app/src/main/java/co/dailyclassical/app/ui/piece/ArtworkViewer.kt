@@ -79,9 +79,10 @@ fun ArtworkViewer(piece: Piece, premium: Boolean, onClose: () -> Unit) {
                     Icon(painterResource(R.drawable.ic_close), stringResource(R.string.common_back), Modifier.size(18.dp), tint = Color(0xFFF0EBE3))
                 }
             }
-            // Premium (iOS): the painting as a wallpaper. No paywall on Android yet, so free readers don't see it.
-            if (premium) Surface(
-                onClick = { showWallpaper = true }, shape = CircleShape, color = Color(0xB8111010),
+            // Premium (iOS): the painting as a wallpaper; free readers see the paywall first.
+            val access = co.dailyclassical.app.ui.paywall.LocalAccess.current
+            Surface(
+                onClick = { if (premium) showWallpaper = true else access.openPaywall() }, shape = CircleShape, color = Color(0xB8111010),
                 modifier = Modifier.align(Alignment.TopEnd).statusBarsPadding().padding(end = 16.dp, top = 8.dp).size(44.dp),
             ) {
                 Box(contentAlignment = Alignment.Center) {

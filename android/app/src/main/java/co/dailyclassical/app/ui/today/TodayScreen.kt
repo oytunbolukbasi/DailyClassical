@@ -127,8 +127,9 @@ private fun TodayContent(
     val p = DC.palette
     val density = LocalDensity.current
     var textHeight by remember(piece.id) { mutableIntStateOf(0) }
-    // Past days are Premium on iOS; until billing lands (phase 2) every day is open.
-    val locked = false
+    // Past days are Premium (iOS `content.isLocked`): the capsule says so and opens the paywall.
+    val access = co.dailyclassical.app.ui.paywall.LocalAccess.current
+    val locked = access.isLocked(piece.id)
     BoxWithConstraints(Modifier.fillMaxSize().background(p.background)) {
         val screen = maxHeight
         val textDp = with(density) { textHeight.toDp() }
@@ -151,7 +152,7 @@ private fun TodayContent(
                 }
                 PrimaryCapsule(
                     text = stringResource(if (locked) R.string.today_listen_with_premium else R.string.today_start_listening),
-                    locked = locked, onClick = { onOpenPiece(piece.id) },
+                    locked = locked, onClick = { if (locked) access.openPaywall() else onOpenPiece(piece.id) },
                     modifier = Modifier.align(Alignment.BottomCenter).offset(y = 28.dp),
                 )
             }
