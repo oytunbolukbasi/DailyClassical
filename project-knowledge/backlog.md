@@ -4,7 +4,6 @@ Son güncelleme: 14 Aralık 2026. **[Claude]** kod ve içerik tarafı, **[Oytun]
 
 ## Durum (14 Aralık)
 - **iOS, yayında: 1.7 (17), 14 Aralık'tan beri** (Apple 14 Aralık'ta onayladı; `/v1/config` latestVersion 1.7). İçinde Günün Quiz'i (günlük quiz ücretsiz, hızlı quiz Premium, seri, ayrı quiz bildirimi), Bestecinin Serüveni (216 an ve efsane, TR/EN/DE; her bestecinin bir anı ve bütün efsaneler ücretsiz) ve Keşfet'te iki kart. Önceki sürüm 1.6 (16, 5 Aralık): Almanca, AB/BK/İsviçre reklam ölçümü onay ekranı, Impressum ve iletişim formu, test cihazlarına bütün katalog, `wind-concerto` türü (eserler henüz taşınmadı).
-  - **[Oytun]** Railway: `QUIZ_LAUNCH_DATE` = yayın günü (YYYY-MM-DD). Ayarlanmazsa varsayılan 2026-12-01 kalır ve quiz numaraları ondan sayılır.
 - **Android:** `feature/android` dalı (origin'de 0.2.0'a kadar; 0.2.1 commit'leri 37accfd, ae40946, e42dba3 push edilmedi). Play'deki 11 kurulum adımı bitti (PEGI 3 / E10+). Kapalı test (Alpha) 0.2.0 ile 14 Aralık'ta Google incelemesine gönderildi (genelde 7 günden kısa). 0.2.1 (3) (ücretsiz katman + geçici paywall) Firebase App Distribution'da ve Play internal'da (14 Aralık). Production erişimi için 12 test kullanıcısı × 14 gün kesintisiz gerekiyor; listede şimdilik 2 kişi var.
 - **Reklam (bugün açık olanlar):** Meta "DailyClassical TR - Yükleme 2" ₺250/gün ve "DailyClassical EN - Install" ₺250/gün (kampanya bütçesi; reklam setleri 1 Ocak 2027 00:00'da bitiyor). EN "Figure" reel'inin öne çıkarılması ₺200/gün, 31 Aralık'a kadar (14 Aralık 20:30'da Meta incelemesinde). Toplam ₺700/gün. Kapalı: bütün DE kampanyaları, Google Ads DE YouTube (10 Aralık), Apple Ads (25 Kasım). Coda teklif kodu (CODA26) 31 Aralık'a kadar geçerli.
 - **İçerik:** katalog 223 eser, 62 besteci. Takvim 9 Kasım 2026'dan 25 Ocak 2027'ye (78 gün). Sıradaki ekleme 26 Ocak'tan itibaren; son tarih 10 Ocak (bildirimler 14 gün ileriyi adlandırıyor; hatırlatma görevi `dailyclassical-schedule-append-jan` 10 Ocak 10:00'da). Instagram'da 5. haftanın (14–20 Aralık) 7 gönderisi 19:00'a planlı.
@@ -91,7 +90,7 @@ Son güncelleme: 14 Aralık 2026. **[Claude]** kod ve içerik tarafı, **[Oytun]
 
 İlk güvenlik incelemesi: kod okuma, canlı test yok. Kontrol listesi: OWASP API Top 10 ve OWASP MASVS v2. Raporlar git'e girmiyor; Mac'te `design/security-audit-14-dec/` klasöründe duruyor (`backend.md`, `ios.md`, `android.md`). Her raporda şunlar var: saldırı senaryosu, ilgili kod satırları, düzeltme ve kontrol listesi. Aşağıdaki kimlikler raporlardaki kimlikler. Kritik bulgu ve koda girmiş gizli anahtar yok.
 
-**Backend:** F1–F6 14 Aralık'ta `security/backend-fixes` dalında düzeltildi (d3b7ab2, 45877d3, 1a81b3b, a6ee8e3; migration 0026, yalnız sütun ekler). Deploy Oytun'un onayını bekliyor.
+**Backend:** F1–F6 14 Aralık'ta düzeltildi ve yayında (d3b7ab2, 45877d3, 1a81b3b, a6ee8e3; migration 0026, yalnız sütun ekler).
 - **[Claude] F1'in uygulama tarafı (iOS ve Android, sıradaki sürümler):** `/auth/verify` isteğine kayıtta girilen `password` da eklenmeli. Bugünkü uygulamalar yalnız e-posta ve kodu gönderiyor. Aynı adrese 24 saat içinde farklı şifreyle ikinci bir kayıt gelirse ("çekişmeli") hesap şifresiz doğrulanıyor; kullanıcı oturum açmış oluyor ama şifre için "Şifremi unuttum" demesi gerekiyor. Uygulamalar şifreyi gönderince bu durum ortadan kalkar.
 - F11'in kalan kısmı: `/pieces/:id` takvim dışı yayımlı eserleri döndürüyor; karar verilecek.
 
@@ -105,7 +104,7 @@ Kalanlar:
 - F14: Şifre hash'inde scrypt maliyeti düşük.
 - F15: İstemcinin bildirdiği sayılar (olaylar, push açılışları) sahte gönderilebilir ve admin istatistiklerini bozabilir.
 - F16: Hesap silinince bazı veriler kalıyor: RevenueCat müşteri kaydı ve olayları (KVKK), reklam postback'lerinin saklama süresi sınırsız, Apple refresh token'ı şifresiz saklanıyor.
-- F17: Railway'de iki ayar kontrol edilecek: `NODE_ENV=production` ve X-Forwarded-For başlığının nasıl iletildiği.
+- F17: `NODE_ENV=production` Railway'de tanımlı (14 Aralık'ta bakıldı). Kalan: istemci IP'si `X-Forwarded-For`'un ilk değerinden okunuyor (`rate-limit.ts` › `clientIp`); Railway istemcinin gönderdiği başlığa ekleme yapıyorsa IP başına sınırlar atlatılabilir. Öneri: Railway'in kendi yazdığı `X-Real-IP` önce okunsun.
 - F18: CI action'ları commit SHA'sına sabitlenmemiş; iş akışlarında `permissions:` tanımı yok.
 
 **iOS:** sonraki sürümler için; hangilerinin yapılacağına Oytun karar verecek.
@@ -138,7 +137,7 @@ Kalanlar:
 - Ödeme ekranı: deneme hiçbir zaman fiyattan büyük yazılmaz, butonda "ücretsiz" geçmez. Reklam ve abonelik ifadeleri de bu kurala uyar. Aynı tanıtım görseli iki üründe kullanılmaz.
 - Mağaza ekran görüntüleri yalnız 6,3 inç yuvasında; 6,9 inç yuvası bilerek boş (oradaki tek görsel her şeyi bozar). Build numarası her yüklemede artar (sıradaki: 18).
 - Archive'dan önce `npm run images` + `npm run images:widget`: yeni takvim eserlerinin tabloları uygulamaya ve widget'a gömülür.
-- Railway: `LATEST_APP_VERSION` bir kez güncelleme önerir, `MIN_APP_VERSION` zorunlu ekran gösterir (normalde boş); her yeni sürüm yayınlanınca `LATEST_APP_VERSION` güncellenir. `QUIZ_LAUNCH_DATE` quiz #1'in günü. Değişkenden sonra "Apply changes".
+- Railway: `LATEST_APP_VERSION` bir kez güncelleme önerir, `MIN_APP_VERSION` zorunlu ekran gösterir (normalde boş); her yeni sürüm yayınlanınca `LATEST_APP_VERSION` güncellenir. `QUIZ_LAUNCH_DATE` quiz #1'in günü (2026-12-14). Değişkenden sonra "Apply changes".
 - Push yalnız Production APNs anahtarıyla gider: TestFlight, Ad Hoc ve App Store build'leri; Xcode build'leri değil.
 
 **İçerik**

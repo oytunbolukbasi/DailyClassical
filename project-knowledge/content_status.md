@@ -1,6 +1,6 @@
 # İçerik durumu
 
-Son güncelleme: 2 Aralık 2026. Katalog: **217 eser** (takvimdekiler `schedule.yaml`'da; gerisi takvim dışı), 157 sözlük terimi, 59 besteci. Proje bilgisi ve içerik yazım rehberi `project_information.md`'de, açık işler `backlog.md`'de.
+Son güncelleme: 14 Aralık 2026. Katalog: **223 eser** (takvimdekiler `schedule.yaml`'da, 78 gün; gerisi takvim dışı), 157 sözlük terimi, 62 besteci. 12b partisinin 6 eserinde eser quiz sorusu yok (`content/quiz/pieces` 217 dosya). Proje bilgisi ve içerik yazım rehberi `project_information.md`'de, açık işler `backlog.md`'de.
 
 ## Aşamalar
 
@@ -22,7 +22,8 @@ Oytun zamanlamayı bıraktı: çok vakit alıyor. Kulakla zamanlanan 7 eser (Ero
 - **28 Kasım değişikliği:** 5 Aralık'ta Şehrazat yerine Mahler 6 (Oytun'un isteği, yeni haftanın ilk günü); Şehrazat sona, 28 Aralık'a taşındı.
 - **30 Kasım – 27 Aralık (17 Kasım'da eklendi, 28 gün):** tanınmış eserler önce; özel günler: 6 Ara Finlandia (Finlandiya bağımsızlık günü), 17 Ara Beethoven 5. Piyano Konçertosu (uygulamada Beethoven günü, vaftiz), 21 Ara Vivaldi Kış (gündönümü), 24 Ara Ave verum corpus, 25 Ara Handel Havai Fişek Müziği.
 - **29 Aralık – 24 Ocak (6 Aralık'ta eklendi, 27 gün, takvim artık 77 gün):** tanınmış eserler önce; özel günler: 31 Ara *1812 Uvertürü* (yılbaşı gecesi), 1 Oca *The Lark Ascending* (yılbaşı), 4 Oca Pergolesi *Stabat Mater* (Pergolesi'nin doğum günü), 6 Oca Bruch 1. Keman Konçertosu (Bruch'un doğum günü). Zayıf zamanlamalı eserler hiç girmedi. 18 Ocak'ta Mozart Requiem yerine Pachelbel'in Kanon'u var: Requiem'den önce sürüm dağılımında 1.3.1 öncesi sürümlerin payına bakılacak.
-- **Sıradaki ekleme 25 Ocak'tan itibaren, son tarih 10 Ocak** (bildirimler 14 gün önceden). Lalo *Symphonie espagnole* 27 Ocak'ta ya da öncesinde (doğum günü; Lalo'nun takvimde eseri yok); Corelli 17 Şubat'tan önce, Erkin Keman Konçertosu 14 Mart'ta, Bartók 25 Mart'tan önce. Doğum günü yalnız eseri takvimde olan besteci için gösterilir (sunucu, 22 Kasım), yani eksik kalırsa kutlama atlanır. Op. 131'in 7 bölümlü seçicisi 1.3'ten beri yayında; IV. bölüm zamanlaması zayıf olduğu için sonraya bırakıldı. Nefesli çalgı konçertoları `wind-concerto` taşınmasından sonra.
+- **14 Aralık değişikliği:** 14 Aralık'a Fazıl Say *İstanbul Senfonisi* (doğum günü) girdi; Mahler 1 25 Ocak'a taşındı (384d9e4). Takvim 9 Kasım – 25 Ocak, 78 gün.
+- **Sıradaki ekleme 26 Ocak'tan itibaren, son tarih 10 Ocak** (bildirimler 14 gün önceden). Lalo *Symphonie espagnole* 27 Ocak'ta ya da öncesinde (doğum günü; Lalo'nun takvimde eseri yok); Corelli 17 Şubat'tan önce, Erkin Keman Konçertosu 14 Mart'ta, Bartók 25 Mart'tan önce. Doğum günü yalnız eseri takvimde olan besteci için gösterilir (sunucu, 22 Kasım), yani eksik kalırsa kutlama atlanır. Op. 131'in 7 bölümlü seçicisi 1.3'ten beri yayında; IV. bölüm zamanlaması zayıf olduğu için sonraya bırakıldı. Nefesli çalgı konçertoları `wind-concerto` taşınmasından sonra.
 
 ## Aralık 2026 partisi (8 eser): tamamlandı
 
