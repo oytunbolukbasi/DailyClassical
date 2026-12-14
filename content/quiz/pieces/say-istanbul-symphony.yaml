@@ -1,0 +1,100 @@
+piece: say-istanbul-symphony
+questions:
+  - id: say-istanbul-symphony-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the “Blue Mosque” movement of Say’s Istanbul Symphony, one Turkish instrument leads the melodies throughout. Which?"
+      tr: "Say’ın İstanbul Senfonisi’nin “Sultanahmet Camii” bölümünde melodileri baştan sona bir Türk çalgısı taşıyor. Hangisi?"
+      de: "Im Satz „Blaue Moschee“ aus Says Istanbul-Sinfonie führt ein türkisches Instrument durchweg die Melodien. Welches?"
+    options:
+      - { en: Kanun, tr: Kanun, de: Kanun }
+      - { en: Bağlama, tr: Bağlama, de: Bağlama }
+      - { en: Ney, tr: Ney, de: Ney }
+      - { en: Kemençe, tr: Kemençe, de: Kemençe }
+    answer: 2
+    fact:
+      en: "For Say the movement is like a concerto for the ney; its sound is full of breath, and its pitch bends between the notes of a Western scale."
+      tr: "Say için bu bölüm bir ney konçertosu gibidir; neyin sesi nefes doludur, perdeleri Batı dizisinin notaları arasında kayar."
+      de: "Für Say ist der Satz wie ein Konzert für die Ney; ihr Klang ist voller Atem, und ihre Tonhöhe gleitet zwischen den Tönen einer westlichen Tonleiter."
+    links: [say-istanbul-symphony]
+    source: "app: content/en/pieces/say-istanbul-symphony.md (III. Summary, Main ideas, Things to notice); content/research/say-istanbul-symphony.md §3 (booklet, Nayir 2017)"
+
+  - id: say-istanbul-symphony-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Say’s Istanbul Symphony begins and ends with the same sound. What does it imitate?"
+      tr: "Say’ın İstanbul Senfonisi aynı sesle başlıyor ve bitiyor. Bu ses neyi taklit ediyor?"
+      de: "Says Istanbul-Sinfonie beginnt und endet mit demselben Klang. Was ahmt er nach?"
+    options:
+      - { en: "The waves of the Sea of Marmara", tr: "Marmara Denizi’nin dalgalarını", de: "Die Wellen des Marmarameers" }
+      - { en: "A ferry’s horn", tr: "Bir vapur düdüğünü", de: "Das Horn einer Fähre" }
+      - { en: "Seagulls over the Bosphorus", tr: "Boğaz’ın üstündeki martıları", de: "Möwen über dem Bosporus" }
+      - { en: "Rain on the rooftops", tr: "Damlara yağan yağmuru", de: "Regen auf den Dächern" }
+    answer: 0
+    fact:
+      en: "An instrument called “ocean waves” makes the sound; the nostalgia, Say explains, is for the Istanbul of the 1940s, or perhaps the 1910s."
+      tr: "Sesi “ocean waves” adlı bir çalgı çıkarır; Say’ın anlattığına göre buradaki nostalji 1940’ların, belki de 1910’ların İstanbul’una duyulan özlemdir."
+      de: "Den Klang erzeugt ein Instrument namens „Ocean Waves“; die Sehnsucht, so Say, gilt dem Istanbul der 1940er-, vielleicht der 1910er-Jahre."
+    links: [say-istanbul-symphony]
+    source: "app: content/en/pieces/say-istanbul-symphony.md (I. Summary, Listening stops; VII. Listening stops; Threads); content/research/say-istanbul-symphony.md §3 (booklet)"
+
+  - id: say-istanbul-symphony-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? Every note of the Istanbul Symphony was written down by Fazıl Say."
+      tr: "Efsane mi, gerçek mi? İstanbul Senfonisi’nin her notasını Fazıl Say yazmıştır."
+      de: "Mythos oder Wahrheit? Jede Note der Istanbul-Sinfonie hat Fazıl Say aufgeschrieben."
+    answer: myth
+    verdict:
+      en: "Myth. The kanun’s solo at the start of the sixth movement, a taksim, is improvised by the player."
+      tr: "Efsane. Altıncı bölümün başındaki kanun solosu bir taksimdir ve çalgıcı onu doğaçlar."
+      de: "Mythos. Das Solo des Kanun zu Beginn des sechsten Satzes, ein Taksim, improvisiert der Spieler."
+    fact:
+      en: "So the solo is different at every performance, and its length shifts the timing of everything after it."
+      tr: "Bu yüzden solo her seslendirmede farklıdır; süresi ondan sonra gelen her şeyin zamanlamasını değiştirir."
+      de: "Deshalb klingt das Solo bei jeder Aufführung anders, und seine Länge verschiebt die Zeiten von allem, was folgt."
+    links: [say-istanbul-symphony]
+    source: "app: content/en/pieces/say-istanbul-symphony.md (VI. Summary, Things to notice); content/research/say-istanbul-symphony.md §3 (booklet: the only part not by Say)"
+
+  - id: say-istanbul-symphony-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Fazıl Say’s Istanbul Symphony had its first performance in March 2010. In which city?"
+      tr: "Fazıl Say’ın İstanbul Senfonisi ilk kez Mart 2010’da seslendirildi. Hangi şehirde?"
+      de: "Fazıl Says Istanbul-Sinfonie wurde im März 2010 uraufgeführt. In welcher Stadt?"
+    options:
+      - { en: Istanbul, tr: İstanbul, de: Istanbul }
+      - { en: Dortmund, tr: Dortmund, de: Dortmund }
+      - { en: Ankara, tr: Ankara, de: Ankara }
+      - { en: Vienna, tr: Viyana, de: Wien }
+    answer: 1
+    fact:
+      en: "Say wrote it for the Konzerthaus Dortmund and the WDR; in 2010 Istanbul and the Ruhr were both European Capitals of Culture."
+      tr: "Say eseri Dortmund Konzerthaus ve WDR için yazdı; 2010’da İstanbul ve Ruhr bölgesi birlikte Avrupa Kültür Başkenti’ydi."
+      de: "Say schrieb das Werk für das Konzerthaus Dortmund und den WDR; 2010 waren Istanbul und das Ruhrgebiet gemeinsam Kulturhauptstadt Europas."
+    links: [say-istanbul-symphony]
+    source: "app: content/en/pieces/say-istanbul-symphony.md (The big picture); content/research/say-istanbul-symphony.md §3 (booklet p. 3; fazilsay.com; Nayir p. 2048)"
+
+  - id: say-istanbul-symphony-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In the movement about travellers leaving Haydarpaşa station, a frame drum taps out the train’s rhythm. How many beats to the bar?"
+      tr: "Haydarpaşa Garı’ndan yola çıkan yolcuları anlatan bölümde bir çerçeve davul trenin ritmini tutuyor. Ölçüde kaç vuruş var?"
+      de: "Im Satz über die Reisenden, die vom Bahnhof Haydarpaşa abfahren, klopft eine Rahmentrommel den Rhythmus des Zuges. Wie viele Schläge pro Takt?"
+    options:
+      - { en: Five, tr: Beş, de: Fünf }
+      - { en: Nine, tr: Dokuz, de: Neun }
+      - { en: Thirteen, tr: On üç, de: Dreizehn }
+      - { en: Seven, tr: Yedi, de: Sieben }
+    answer: 3
+    fact:
+      en: "Say grew up in Ankara and often took the night train between the two cities; the bendir hardly stops for the whole movement."
+      tr: "Çocukluğu Ankara’da geçen Say, iki şehir arasında sık sık gece treniyle yolculuk ederdi; bendir bölüm boyunca neredeyse hiç durmaz."
+      de: "Say wuchs in Ankara auf und fuhr oft mit dem Nachtzug zwischen den beiden Städten; die Bendir setzt den ganzen Satz über kaum aus."
+    links: [say-istanbul-symphony]
+    source: "app: content/en/pieces/say-istanbul-symphony.md (V. Summary, Main ideas, Things to notice); content/research/say-istanbul-symphony.md §3 (booklet; Nayir p. 2051)"

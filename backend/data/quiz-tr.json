@@ -25053,6 +25053,150 @@
     ]
    }
   ],
+  "say-istanbul-symphony": [
+   {
+    "id": "say-istanbul-symphony-q1",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "say-istanbul-symphony",
+    "topic": null,
+    "prompt": "Say’ın İstanbul Senfonisi’nin “Sultanahmet Camii” bölümünde melodileri baştan sona bir Türk çalgısı taşıyor. Hangisi?",
+    "options": [
+     {
+      "text": "Kanun"
+     },
+     {
+      "text": "Bağlama"
+     },
+     {
+      "text": "Ney"
+     },
+     {
+      "text": "Kemençe"
+     }
+    ],
+    "answer": 2,
+    "fact": "Say için bu bölüm bir ney konçertosu gibidir; neyin sesi nefes doludur, perdeleri Batı dizisinin notaları arasında kayar.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "say-istanbul-symphony"
+    ]
+   },
+   {
+    "id": "say-istanbul-symphony-q2",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "say-istanbul-symphony",
+    "topic": null,
+    "prompt": "Say’ın İstanbul Senfonisi aynı sesle başlıyor ve bitiyor. Bu ses neyi taklit ediyor?",
+    "options": [
+     {
+      "text": "Marmara Denizi’nin dalgalarını"
+     },
+     {
+      "text": "Bir vapur düdüğünü"
+     },
+     {
+      "text": "Boğaz’ın üstündeki martıları"
+     },
+     {
+      "text": "Damlara yağan yağmuru"
+     }
+    ],
+    "answer": 0,
+    "fact": "Sesi “ocean waves” adlı bir çalgı çıkarır; Say’ın anlattığına göre buradaki nostalji 1940’ların, belki de 1910’ların İstanbul’una duyulan özlemdir.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "say-istanbul-symphony"
+    ]
+   },
+   {
+    "id": "say-istanbul-symphony-q3",
+    "format": "myth",
+    "difficulty": "friendly",
+    "piece": "say-istanbul-symphony",
+    "topic": null,
+    "prompt": "Efsane mi, gerçek mi? İstanbul Senfonisi’nin her notasını Fazıl Say yazmıştır.",
+    "options": [],
+    "answer": "myth",
+    "fact": "Bu yüzden solo her seslendirmede farklıdır; süresi ondan sonra gelen her şeyin zamanlamasını değiştirir.",
+    "verdict": "Efsane. Altıncı bölümün başındaki kanun solosu bir taksimdir ve çalgıcı onu doğaçlar.",
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "say-istanbul-symphony"
+    ]
+   },
+   {
+    "id": "say-istanbul-symphony-q4",
+    "format": "four",
+    "difficulty": "medium",
+    "piece": "say-istanbul-symphony",
+    "topic": null,
+    "prompt": "Fazıl Say’ın İstanbul Senfonisi ilk kez Mart 2010’da seslendirildi. Hangi şehirde?",
+    "options": [
+     {
+      "text": "İstanbul"
+     },
+     {
+      "text": "Dortmund"
+     },
+     {
+      "text": "Ankara"
+     },
+     {
+      "text": "Viyana"
+     }
+    ],
+    "answer": 1,
+    "fact": "Say eseri Dortmund Konzerthaus ve WDR için yazdı; 2010’da İstanbul ve Ruhr bölgesi birlikte Avrupa Kültür Başkenti’ydi.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "say-istanbul-symphony"
+    ]
+   },
+   {
+    "id": "say-istanbul-symphony-q5",
+    "format": "four",
+    "difficulty": "medium",
+    "piece": "say-istanbul-symphony",
+    "topic": null,
+    "prompt": "Haydarpaşa Garı’ndan yola çıkan yolcuları anlatan bölümde bir çerçeve davul trenin ritmini tutuyor. Ölçüde kaç vuruş var?",
+    "options": [
+     {
+      "text": "Beş"
+     },
+     {
+      "text": "Dokuz"
+     },
+     {
+      "text": "On üç"
+     },
+     {
+      "text": "Yedi"
+     }
+    ],
+    "answer": 3,
+    "fact": "Çocukluğu Ankara’da geçen Say, iki şehir arasında sık sık gece treniyle yolculuk ederdi; bendir bölüm boyunca neredeyse hiç durmaz.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "say-istanbul-symphony"
+    ]
+   }
+  ],
   "schoenberg-verklarte-nacht": [
    {
     "id": "schoenberg-verklarte-nacht-q1",

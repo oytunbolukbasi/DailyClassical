@@ -25053,6 +25053,150 @@
     ]
    }
   ],
+  "say-istanbul-symphony": [
+   {
+    "id": "say-istanbul-symphony-q1",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "say-istanbul-symphony",
+    "topic": null,
+    "prompt": "In the “Blue Mosque” movement of Say’s Istanbul Symphony, one Turkish instrument leads the melodies throughout. Which?",
+    "options": [
+     {
+      "text": "Kanun"
+     },
+     {
+      "text": "Bağlama"
+     },
+     {
+      "text": "Ney"
+     },
+     {
+      "text": "Kemençe"
+     }
+    ],
+    "answer": 2,
+    "fact": "For Say the movement is like a concerto for the ney; its sound is full of breath, and its pitch bends between the notes of a Western scale.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "say-istanbul-symphony"
+    ]
+   },
+   {
+    "id": "say-istanbul-symphony-q2",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "say-istanbul-symphony",
+    "topic": null,
+    "prompt": "Say’s Istanbul Symphony begins and ends with the same sound. What does it imitate?",
+    "options": [
+     {
+      "text": "The waves of the Sea of Marmara"
+     },
+     {
+      "text": "A ferry’s horn"
+     },
+     {
+      "text": "Seagulls over the Bosphorus"
+     },
+     {
+      "text": "Rain on the rooftops"
+     }
+    ],
+    "answer": 0,
+    "fact": "An instrument called “ocean waves” makes the sound; the nostalgia, Say explains, is for the Istanbul of the 1940s, or perhaps the 1910s.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "say-istanbul-symphony"
+    ]
+   },
+   {
+    "id": "say-istanbul-symphony-q3",
+    "format": "myth",
+    "difficulty": "friendly",
+    "piece": "say-istanbul-symphony",
+    "topic": null,
+    "prompt": "Myth or fact? Every note of the Istanbul Symphony was written down by Fazıl Say.",
+    "options": [],
+    "answer": "myth",
+    "fact": "So the solo is different at every performance, and its length shifts the timing of everything after it.",
+    "verdict": "Myth. The kanun’s solo at the start of the sixth movement, a taksim, is improvised by the player.",
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "say-istanbul-symphony"
+    ]
+   },
+   {
+    "id": "say-istanbul-symphony-q4",
+    "format": "four",
+    "difficulty": "medium",
+    "piece": "say-istanbul-symphony",
+    "topic": null,
+    "prompt": "Fazıl Say’s Istanbul Symphony had its first performance in March 2010. In which city?",
+    "options": [
+     {
+      "text": "Istanbul"
+     },
+     {
+      "text": "Dortmund"
+     },
+     {
+      "text": "Ankara"
+     },
+     {
+      "text": "Vienna"
+     }
+    ],
+    "answer": 1,
+    "fact": "Say wrote it for the Konzerthaus Dortmund and the WDR; in 2010 Istanbul and the Ruhr were both European Capitals of Culture.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "say-istanbul-symphony"
+    ]
+   },
+   {
+    "id": "say-istanbul-symphony-q5",
+    "format": "four",
+    "difficulty": "medium",
+    "piece": "say-istanbul-symphony",
+    "topic": null,
+    "prompt": "In the movement about travellers leaving Haydarpaşa station, a frame drum taps out the train’s rhythm. How many beats to the bar?",
+    "options": [
+     {
+      "text": "Five"
+     },
+     {
+      "text": "Nine"
+     },
+     {
+      "text": "Thirteen"
+     },
+     {
+      "text": "Seven"
+     }
+    ],
+    "answer": 3,
+    "fact": "Say grew up in Ankara and often took the night train between the two cities; the bendir hardly stops for the whole movement.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "say-istanbul-symphony"
+    ]
+   }
+  ],
   "schoenberg-verklarte-nacht": [
    {
     "id": "schoenberg-verklarte-nacht-q1",

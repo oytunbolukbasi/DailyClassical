@@ -25053,6 +25053,150 @@
     ]
    }
   ],
+  "say-istanbul-symphony": [
+   {
+    "id": "say-istanbul-symphony-q1",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "say-istanbul-symphony",
+    "topic": null,
+    "prompt": "Im Satz „Blaue Moschee“ aus Says Istanbul-Sinfonie führt ein türkisches Instrument durchweg die Melodien. Welches?",
+    "options": [
+     {
+      "text": "Kanun"
+     },
+     {
+      "text": "Bağlama"
+     },
+     {
+      "text": "Ney"
+     },
+     {
+      "text": "Kemençe"
+     }
+    ],
+    "answer": 2,
+    "fact": "Für Say ist der Satz wie ein Konzert für die Ney; ihr Klang ist voller Atem, und ihre Tonhöhe gleitet zwischen den Tönen einer westlichen Tonleiter.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "say-istanbul-symphony"
+    ]
+   },
+   {
+    "id": "say-istanbul-symphony-q2",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "say-istanbul-symphony",
+    "topic": null,
+    "prompt": "Says Istanbul-Sinfonie beginnt und endet mit demselben Klang. Was ahmt er nach?",
+    "options": [
+     {
+      "text": "Die Wellen des Marmarameers"
+     },
+     {
+      "text": "Das Horn einer Fähre"
+     },
+     {
+      "text": "Möwen über dem Bosporus"
+     },
+     {
+      "text": "Regen auf den Dächern"
+     }
+    ],
+    "answer": 0,
+    "fact": "Den Klang erzeugt ein Instrument namens „Ocean Waves“; die Sehnsucht, so Say, gilt dem Istanbul der 1940er-, vielleicht der 1910er-Jahre.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "say-istanbul-symphony"
+    ]
+   },
+   {
+    "id": "say-istanbul-symphony-q3",
+    "format": "myth",
+    "difficulty": "friendly",
+    "piece": "say-istanbul-symphony",
+    "topic": null,
+    "prompt": "Mythos oder Wahrheit? Jede Note der Istanbul-Sinfonie hat Fazıl Say aufgeschrieben.",
+    "options": [],
+    "answer": "myth",
+    "fact": "Deshalb klingt das Solo bei jeder Aufführung anders, und seine Länge verschiebt die Zeiten von allem, was folgt.",
+    "verdict": "Mythos. Das Solo des Kanun zu Beginn des sechsten Satzes, ein Taksim, improvisiert der Spieler.",
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "say-istanbul-symphony"
+    ]
+   },
+   {
+    "id": "say-istanbul-symphony-q4",
+    "format": "four",
+    "difficulty": "medium",
+    "piece": "say-istanbul-symphony",
+    "topic": null,
+    "prompt": "Fazıl Says Istanbul-Sinfonie wurde im März 2010 uraufgeführt. In welcher Stadt?",
+    "options": [
+     {
+      "text": "Istanbul"
+     },
+     {
+      "text": "Dortmund"
+     },
+     {
+      "text": "Ankara"
+     },
+     {
+      "text": "Wien"
+     }
+    ],
+    "answer": 1,
+    "fact": "Say schrieb das Werk für das Konzerthaus Dortmund und den WDR; 2010 waren Istanbul und das Ruhrgebiet gemeinsam Kulturhauptstadt Europas.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "say-istanbul-symphony"
+    ]
+   },
+   {
+    "id": "say-istanbul-symphony-q5",
+    "format": "four",
+    "difficulty": "medium",
+    "piece": "say-istanbul-symphony",
+    "topic": null,
+    "prompt": "Im Satz über die Reisenden, die vom Bahnhof Haydarpaşa abfahren, klopft eine Rahmentrommel den Rhythmus des Zuges. Wie viele Schläge pro Takt?",
+    "options": [
+     {
+      "text": "Fünf"
+     },
+     {
+      "text": "Neun"
+     },
+     {
+      "text": "Dreizehn"
+     },
+     {
+      "text": "Sieben"
+     }
+    ],
+    "answer": 3,
+    "fact": "Say wuchs in Ankara auf und fuhr oft mit dem Nachtzug zwischen den beiden Städten; die Bendir setzt den ganzen Satz über kaum aus.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "say-istanbul-symphony"
+    ]
+   }
+  ],
   "schoenberg-verklarte-nacht": [
    {
     "id": "schoenberg-verklarte-nacht-q1",
