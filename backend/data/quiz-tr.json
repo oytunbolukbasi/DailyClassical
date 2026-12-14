@@ -12540,6 +12540,150 @@
     ]
    }
   ],
+  "erkin-symphony-2": [
+   {
+    "id": "erkin-symphony-2-q1",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "erkin-symphony-2",
+    "topic": null,
+    "prompt": "Erkin’in 2. Senfonisi’nin finali “alla köçekçe” diye işaretlenmiş. Osmanlı eğlencelerindeki köçekler kimlerdi?",
+    "options": [
+     {
+      "text": "Askerî bando müzisyenleri"
+     },
+     {
+      "text": "Kadın kıyafetli genç erkek dansçılar"
+     },
+     {
+      "text": "Semazen dervişler"
+     },
+     {
+      "text": "Saray meddahları"
+     }
+    ],
+    "answer": 1,
+    "fact": "Erkin, 1943 tarihli kendi “Köçekçe”sinde olduğu gibi finali Anadolu’nun dört bir yanından dans ezgileriyle kurar.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "erkin-symphony-2"
+    ]
+   },
+   {
+    "id": "erkin-symphony-2-q2",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "erkin-symphony-2",
+    "topic": null,
+    "prompt": "Erkin’in 2. Senfonisi’nin ağır bölümü, baslarda bir duayı hatırlatan karanlık bir temadan büyüyor. Hangi ayindeki bir duayı?",
+    "options": [
+     {
+      "text": "Mevlevi ayini"
+     },
+     {
+      "text": "Bizans kilise ayini"
+     },
+     {
+      "text": "Osmanlı saray düğünü"
+     },
+     {
+      "text": "Yeniçerilerin sefere uğurlanması"
+     }
+    ],
+    "answer": 0,
+    "fact": "Bölüm, passacaglia tarzında bir tema ve sekiz varyasyondur; çalgılar birer birer katılır.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "erkin-symphony-2"
+    ]
+   },
+   {
+    "id": "erkin-symphony-2-q3",
+    "format": "myth",
+    "difficulty": "friendly",
+    "piece": "erkin-symphony-2",
+    "topic": null,
+    "prompt": "Efsane mi, gerçek mi? Ulvi Cemal Erkin, 2. Senfoni’sinden sonra bir üçüncü senfoni daha yazdı.",
+    "options": [],
+    "answer": "myth",
+    "fact": "Birinci Senfoni’sini 1946’da bitirmişti; İkinci Senfoni onun senfonik yazısının doruğudur.",
+    "verdict": "Efsane. Başka senfoni yazmadı; İkinci, onun son senfonisi oldu.",
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "erkin-symphony-2"
+    ]
+   },
+   {
+    "id": "erkin-symphony-2-q4",
+    "format": "four",
+    "difficulty": "medium",
+    "piece": "erkin-symphony-2",
+    "topic": null,
+    "prompt": "Erkin’in 2. Senfonisi’nin finalinde, son koşudan hemen önce bir üflemeli çalgı kıvrımlı, süslü bir solo çalıyor. Hangisi?",
+    "options": [
+     {
+      "text": "Obua"
+     },
+     {
+      "text": "Flüt"
+     },
+     {
+      "text": "Klarnet"
+     },
+     {
+      "text": "Fagot"
+     }
+    ],
+    "answer": 2,
+    "fact": "Ardından yaylıların güçlü açılış figürü geri döner ve coşkuyla sona koşar.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "erkin-symphony-2"
+    ]
+   },
+   {
+    "id": "erkin-symphony-2-q5",
+    "format": "four",
+    "difficulty": "medium",
+    "piece": "erkin-symphony-2",
+    "topic": null,
+    "prompt": "Erkin’in 2. Senfonisi’nin ağır bölümü nasıl bir biçim çiziyor?",
+    "options": [
+     {
+      "text": "Her varyasyonda hızlanıyor"
+     },
+     {
+      "text": "Gür başlıyor, yavaş yavaş sakinleşiyor"
+     },
+     {
+      "text": "Baştan sona yumuşak kalıyor"
+     },
+     {
+      "text": "Bir doruğa kabarıyor, sonra sönüyor"
+     }
+    ],
+    "answer": 3,
+    "fact": "Bir kemer gibi, baslardaki tek bir çizgiden bütün orkestraya büyür; sonra büyüdüğü gibi incelir ve geriye yalnızca sessizlik kalır.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "erkin-symphony-2"
+    ]
+   }
+  ],
   "erkin-violin-concerto": [
    {
     "id": "erkin-violin-concerto-q1",

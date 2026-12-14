@@ -12540,6 +12540,150 @@
     ]
    }
   ],
+  "erkin-symphony-2": [
+   {
+    "id": "erkin-symphony-2-q1",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "erkin-symphony-2",
+    "topic": null,
+    "prompt": "The finale of Erkin’s Symphony No. 2 is marked “alla köçekçe”. Who were the köçek of Ottoman entertainments?",
+    "options": [
+     {
+      "text": "Military bandsmen"
+     },
+     {
+      "text": "Young male dancers dressed as women"
+     },
+     {
+      "text": "Whirling dervishes"
+     },
+     {
+      "text": "Court storytellers"
+     }
+    ],
+    "answer": 1,
+    "fact": "As in his own “Köçekçe” of 1943, Erkin builds the finale from dance tunes from all over Anatolia.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "erkin-symphony-2"
+    ]
+   },
+   {
+    "id": "erkin-symphony-2-q2",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "erkin-symphony-2",
+    "topic": null,
+    "prompt": "The slow movement of Erkin’s Symphony No. 2 grows from a dark theme in the basses that recalls a prayer. From which ceremony?",
+    "options": [
+     {
+      "text": "The Mevlevi dervish ceremony"
+     },
+     {
+      "text": "A Byzantine church liturgy"
+     },
+     {
+      "text": "An Ottoman court wedding"
+     },
+     {
+      "text": "A Janissary send-off"
+     }
+    ],
+    "answer": 0,
+    "fact": "The movement is a theme and eight variations in the manner of a passacaglia, with instruments joining one by one.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "erkin-symphony-2"
+    ]
+   },
+   {
+    "id": "erkin-symphony-2-q3",
+    "format": "myth",
+    "difficulty": "friendly",
+    "piece": "erkin-symphony-2",
+    "topic": null,
+    "prompt": "Myth or fact? After his Symphony No. 2, Ulvi Cemal Erkin went on to write a third symphony.",
+    "options": [],
+    "answer": "myth",
+    "fact": "He had finished his First Symphony in 1946; the Second is the summit of his symphonic writing.",
+    "verdict": "Myth. He wrote no other symphony; the Second was his last.",
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "erkin-symphony-2"
+    ]
+   },
+   {
+    "id": "erkin-symphony-2-q4",
+    "format": "four",
+    "difficulty": "medium",
+    "piece": "erkin-symphony-2",
+    "topic": null,
+    "prompt": "Near the end of the finale of Erkin’s Symphony No. 2, one wind instrument plays a winding, ornamented solo before the last rush. Which?",
+    "options": [
+     {
+      "text": "Oboe"
+     },
+     {
+      "text": "Flute"
+     },
+     {
+      "text": "Clarinet"
+     },
+     {
+      "text": "Bassoon"
+     }
+    ],
+    "answer": 2,
+    "fact": "Then the strings’ strong opening figure returns and drives furiously to the end.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "erkin-symphony-2"
+    ]
+   },
+   {
+    "id": "erkin-symphony-2-q5",
+    "format": "four",
+    "difficulty": "medium",
+    "piece": "erkin-symphony-2",
+    "topic": null,
+    "prompt": "How is the slow movement of Erkin’s Symphony No. 2 shaped?",
+    "options": [
+     {
+      "text": "It gets faster with each variation"
+     },
+     {
+      "text": "It starts loud and slowly calms down"
+     },
+     {
+      "text": "It stays soft from start to finish"
+     },
+     {
+      "text": "It swells to a climax, then fades"
+     }
+    ],
+    "answer": 3,
+    "fact": "Like an arch, it grows from a single line in the basses to the whole orchestra, then thins out as it grew until only silence is left.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "erkin-symphony-2"
+    ]
+   }
+  ],
   "erkin-violin-concerto": [
    {
     "id": "erkin-violin-concerto-q1",

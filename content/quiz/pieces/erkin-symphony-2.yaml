@@ -1,0 +1,100 @@
+piece: erkin-symphony-2
+questions:
+  - id: erkin-symphony-2-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The finale of Erkin’s Symphony No. 2 is marked “alla köçekçe”. Who were the köçek of Ottoman entertainments?"
+      tr: "Erkin’in 2. Senfonisi’nin finali “alla köçekçe” diye işaretlenmiş. Osmanlı eğlencelerindeki köçekler kimlerdi?"
+      de: "Das Finale von Erkins Sinfonie Nr. 2 trägt die Bezeichnung „alla köçekçe“. Wer waren die Köçek osmanischer Vergnügungen?"
+    options:
+      - { en: "Military bandsmen", tr: "Askerî bando müzisyenleri", de: "Musiker der Militärkapellen" }
+      - { en: "Young male dancers dressed as women", tr: "Kadın kıyafetli genç erkek dansçılar", de: "Junge Tänzer in Frauenkleidern" }
+      - { en: "Whirling dervishes", tr: "Semazen dervişler", de: "Tanzende Derwische" }
+      - { en: "Court storytellers", tr: "Saray meddahları", de: "Geschichtenerzähler bei Hofe" }
+    answer: 1
+    fact:
+      en: "As in his own “Köçekçe” of 1943, Erkin builds the finale from dance tunes from all over Anatolia."
+      tr: "Erkin, 1943 tarihli kendi “Köçekçe”sinde olduğu gibi finali Anadolu’nun dört bir yanından dans ezgileriyle kurar."
+      de: "Wie in seiner eigenen „Köçekçe“ von 1943 baut Erkin das Finale aus Tanzweisen aus ganz Anatolien."
+    links: [erkin-symphony-2]
+    source: "app: content/en/pieces/erkin-symphony-2.md (The big picture; III. Summary); content/research/erkin-symphony-2.md §3 (Naxos booklet)"
+
+  - id: erkin-symphony-2-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "The slow movement of Erkin’s Symphony No. 2 grows from a dark theme in the basses that recalls a prayer. From which ceremony?"
+      tr: "Erkin’in 2. Senfonisi’nin ağır bölümü, baslarda bir duayı hatırlatan karanlık bir temadan büyüyor. Hangi ayindeki bir duayı?"
+      de: "Der langsame Satz von Erkins Sinfonie Nr. 2 wächst aus einem dunklen Thema der Bässe, das an ein Gebet erinnert. Aus welcher Zeremonie?"
+    options:
+      - { en: "The Mevlevi dervish ceremony", tr: "Mevlevi ayini", de: "Zeremonie der Mevlevi-Derwische" }
+      - { en: "A Byzantine church liturgy", tr: "Bizans kilise ayini", de: "Byzantinische Liturgie" }
+      - { en: "An Ottoman court wedding", tr: "Osmanlı saray düğünü", de: "Osmanische Hofhochzeit" }
+      - { en: "A Janissary send-off", tr: "Yeniçerilerin sefere uğurlanması", de: "Abschied der Janitscharen" }
+    answer: 0
+    fact:
+      en: "The movement is a theme and eight variations in the manner of a passacaglia, with instruments joining one by one."
+      tr: "Bölüm, passacaglia tarzında bir tema ve sekiz varyasyondur; çalgılar birer birer katılır."
+      de: "Der Satz ist ein Thema mit acht Variationen nach Art einer Passacaglia, und ein Instrument nach dem anderen tritt hinzu."
+    links: [erkin-symphony-2]
+    source: "app: content/en/pieces/erkin-symphony-2.md (The big picture; II. Summary); content/research/erkin-symphony-2.md §3 (Naxos booklet)"
+
+  - id: erkin-symphony-2-q3
+    format: myth
+    difficulty: friendly
+    prompt:
+      en: "Myth or fact? After his Symphony No. 2, Ulvi Cemal Erkin went on to write a third symphony."
+      tr: "Efsane mi, gerçek mi? Ulvi Cemal Erkin, 2. Senfoni’sinden sonra bir üçüncü senfoni daha yazdı."
+      de: "Mythos oder Wahrheit? Nach seiner Sinfonie Nr. 2 schrieb Ulvi Cemal Erkin noch eine dritte."
+    answer: myth
+    verdict:
+      en: "Myth. He wrote no other symphony; the Second was his last."
+      tr: "Efsane. Başka senfoni yazmadı; İkinci, onun son senfonisi oldu."
+      de: "Mythos. Er schrieb keine weitere Sinfonie; die Zweite blieb seine letzte."
+    fact:
+      en: "He had finished his First Symphony in 1946; the Second is the summit of his symphonic writing."
+      tr: "Birinci Senfoni’sini 1946’da bitirmişti; İkinci Senfoni onun senfonik yazısının doruğudur."
+      de: "Seine 1. Sinfonie hatte er 1946 vollendet; die Zweite ist der Gipfel seines sinfonischen Schaffens."
+    links: [erkin-symphony-2]
+    source: "app: content/en/pieces/erkin-symphony-2.md (The big picture, Threads); content/composers.yaml (erkin: symphonies Two); content/research/erkin-symphony-2.md §3"
+
+  - id: erkin-symphony-2-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "Near the end of the finale of Erkin’s Symphony No. 2, one wind instrument plays a winding, ornamented solo before the last rush. Which?"
+      tr: "Erkin’in 2. Senfonisi’nin finalinde, son koşudan hemen önce bir üflemeli çalgı kıvrımlı, süslü bir solo çalıyor. Hangisi?"
+      de: "Gegen Ende des Finales von Erkins Sinfonie Nr. 2 spielt ein Blasinstrument vor dem letzten Ansturm ein geschwungenes, verziertes Solo. Welches?"
+    options:
+      - { en: Oboe, tr: Obua, de: Oboe }
+      - { en: Flute, tr: Flüt, de: Flöte }
+      - { en: Clarinet, tr: Klarnet, de: Klarinette }
+      - { en: Bassoon, tr: Fagot, de: Fagott }
+    answer: 2
+    fact:
+      en: "Then the strings’ strong opening figure returns and drives furiously to the end."
+      tr: "Ardından yaylıların güçlü açılış figürü geri döner ve coşkuyla sona koşar."
+      de: "Dann kehrt die kräftige Anfangsfigur der Streicher zurück und strebt in wildem Tempo dem Ende zu."
+    links: [erkin-symphony-2]
+    source: "app: content/en/pieces/erkin-symphony-2.md (III. Summary, Listening stops, Things to notice); content/research/erkin-symphony-2.md §3 (The Classical Reviewer)"
+
+  - id: erkin-symphony-2-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "How is the slow movement of Erkin’s Symphony No. 2 shaped?"
+      tr: "Erkin’in 2. Senfonisi’nin ağır bölümü nasıl bir biçim çiziyor?"
+      de: "Welche Gestalt hat der langsame Satz von Erkins Sinfonie Nr. 2?"
+    options:
+      - { en: "It gets faster with each variation", tr: "Her varyasyonda hızlanıyor", de: "Er wird mit jeder Variation schneller" }
+      - { en: "It starts loud and slowly calms down", tr: "Gür başlıyor, yavaş yavaş sakinleşiyor", de: "Er beginnt laut und beruhigt sich" }
+      - { en: "It stays soft from start to finish", tr: "Baştan sona yumuşak kalıyor", de: "Er bleibt durchweg leise" }
+      - { en: "It swells to a climax, then fades", tr: "Bir doruğa kabarıyor, sonra sönüyor", de: "Er schwillt an und verklingt dann" }
+    answer: 3
+    fact:
+      en: "Like an arch, it grows from a single line in the basses to the whole orchestra, then thins out as it grew until only silence is left."
+      tr: "Bir kemer gibi, baslardaki tek bir çizgiden bütün orkestraya büyür; sonra büyüdüğü gibi incelir ve geriye yalnızca sessizlik kalır."
+      de: "Wie ein Bogen wächst er von einer einzelnen Linie der Bässe zum ganzen Orchester und dünnt sich dann aus, bis nur noch Stille bleibt."
+    links: [erkin-symphony-2]
+    source: "app: content/en/pieces/erkin-symphony-2.md (II. Summary, Listening stops, Things to notice); content/research/erkin-symphony-2.md §3 (Naxos booklet)"

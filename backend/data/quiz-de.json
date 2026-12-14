@@ -12540,6 +12540,150 @@
     ]
    }
   ],
+  "erkin-symphony-2": [
+   {
+    "id": "erkin-symphony-2-q1",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "erkin-symphony-2",
+    "topic": null,
+    "prompt": "Das Finale von Erkins Sinfonie Nr. 2 trägt die Bezeichnung „alla köçekçe“. Wer waren die Köçek osmanischer Vergnügungen?",
+    "options": [
+     {
+      "text": "Musiker der Militärkapellen"
+     },
+     {
+      "text": "Junge Tänzer in Frauenkleidern"
+     },
+     {
+      "text": "Tanzende Derwische"
+     },
+     {
+      "text": "Geschichtenerzähler bei Hofe"
+     }
+    ],
+    "answer": 1,
+    "fact": "Wie in seiner eigenen „Köçekçe“ von 1943 baut Erkin das Finale aus Tanzweisen aus ganz Anatolien.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "erkin-symphony-2"
+    ]
+   },
+   {
+    "id": "erkin-symphony-2-q2",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "erkin-symphony-2",
+    "topic": null,
+    "prompt": "Der langsame Satz von Erkins Sinfonie Nr. 2 wächst aus einem dunklen Thema der Bässe, das an ein Gebet erinnert. Aus welcher Zeremonie?",
+    "options": [
+     {
+      "text": "Zeremonie der Mevlevi-Derwische"
+     },
+     {
+      "text": "Byzantinische Liturgie"
+     },
+     {
+      "text": "Osmanische Hofhochzeit"
+     },
+     {
+      "text": "Abschied der Janitscharen"
+     }
+    ],
+    "answer": 0,
+    "fact": "Der Satz ist ein Thema mit acht Variationen nach Art einer Passacaglia, und ein Instrument nach dem anderen tritt hinzu.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "erkin-symphony-2"
+    ]
+   },
+   {
+    "id": "erkin-symphony-2-q3",
+    "format": "myth",
+    "difficulty": "friendly",
+    "piece": "erkin-symphony-2",
+    "topic": null,
+    "prompt": "Mythos oder Wahrheit? Nach seiner Sinfonie Nr. 2 schrieb Ulvi Cemal Erkin noch eine dritte.",
+    "options": [],
+    "answer": "myth",
+    "fact": "Seine 1. Sinfonie hatte er 1946 vollendet; die Zweite ist der Gipfel seines sinfonischen Schaffens.",
+    "verdict": "Mythos. Er schrieb keine weitere Sinfonie; die Zweite blieb seine letzte.",
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "erkin-symphony-2"
+    ]
+   },
+   {
+    "id": "erkin-symphony-2-q4",
+    "format": "four",
+    "difficulty": "medium",
+    "piece": "erkin-symphony-2",
+    "topic": null,
+    "prompt": "Gegen Ende des Finales von Erkins Sinfonie Nr. 2 spielt ein Blasinstrument vor dem letzten Ansturm ein geschwungenes, verziertes Solo. Welches?",
+    "options": [
+     {
+      "text": "Oboe"
+     },
+     {
+      "text": "Flöte"
+     },
+     {
+      "text": "Klarinette"
+     },
+     {
+      "text": "Fagott"
+     }
+    ],
+    "answer": 2,
+    "fact": "Dann kehrt die kräftige Anfangsfigur der Streicher zurück und strebt in wildem Tempo dem Ende zu.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "erkin-symphony-2"
+    ]
+   },
+   {
+    "id": "erkin-symphony-2-q5",
+    "format": "four",
+    "difficulty": "medium",
+    "piece": "erkin-symphony-2",
+    "topic": null,
+    "prompt": "Welche Gestalt hat der langsame Satz von Erkins Sinfonie Nr. 2?",
+    "options": [
+     {
+      "text": "Er wird mit jeder Variation schneller"
+     },
+     {
+      "text": "Er beginnt laut und beruhigt sich"
+     },
+     {
+      "text": "Er bleibt durchweg leise"
+     },
+     {
+      "text": "Er schwillt an und verklingt dann"
+     }
+    ],
+    "answer": 3,
+    "fact": "Wie ein Bogen wächst er von einer einzelnen Linie der Bässe zum ganzen Orchester und dünnt sich dann aus, bis nur noch Stille bleibt.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "erkin-symphony-2"
+    ]
+   }
+  ],
   "erkin-violin-concerto": [
    {
     "id": "erkin-violin-concerto-q1",
