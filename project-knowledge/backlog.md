@@ -107,7 +107,11 @@ Son güncelleme: 14 Aralık 2026. **[Claude]** kod ve içerik tarafı, **[Oytun]
 
 İlk güvenlik incelemesi: kod okuma, canlı test yok. Kontrol listesi: OWASP API Top 10 ve OWASP MASVS v2. Raporlar git'e girmiyor; Mac'te `design/security-audit-14-dec/` klasöründe duruyor (`backend.md`, `ios.md`, `android.md`). Her raporda şunlar var: saldırı senaryosu, ilgili kod satırları, düzeltme ve kontrol listesi. Aşağıdaki kimlikler raporlardaki kimlikler. Kritik bulgu ve koda girmiş gizli anahtar yok.
 
-**Backend:** F1–F6 aynı gün `security/backend-fixes` dalında düzeltiliyor. Kalanlar:
+**Backend:** F1–F6 14 Aralık'ta `security/backend-fixes` dalında düzeltildi (d3b7ab2, 45877d3, 1a81b3b, a6ee8e3; migration 0026, yalnız sütun ekler). Deploy Oytun'un onayını bekliyor.
+- **[Claude] F1'in uygulama tarafı (iOS ve Android, sıradaki sürümler):** `/auth/verify` isteğine kayıtta girilen `password` da eklenmeli. Bugünkü uygulamalar yalnız e-posta ve kodu gönderiyor. Aynı adrese 24 saat içinde farklı şifreyle ikinci bir kayıt gelirse ("çekişmeli") hesap şifresiz doğrulanıyor; kullanıcı oturum açmış oluyor ama şifre için "Şifremi unuttum" demesi gerekiyor. Uygulamalar şifreyi gönderince bu durum ortadan kalkar.
+- F11'in kalan kısmı: `/pieces/:id` takvim dışı yayımlı eserleri döndürüyor; karar verilecek.
+
+Kalanlar:
 - F7: Sign in with Apple'da nonce yok. Aşağıdaki iOS L3 ile birlikte yapılacak.
 - F8: Admin panelinde CSP yok; CSRF'e karşı yalnızca SameSite=Lax var.
 - F9: Admin oturumu 90 gün sürüyor ve iptal edilemiyor. Uygulama oturumu, admin oturumu ve kod hash'i aynı `JWT_SECRET` ile yapılıyor.
