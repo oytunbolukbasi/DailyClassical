@@ -24029,6 +24029,150 @@
     ]
    }
   ],
+  "richard-strauss-sinfonia-domestica": [
+   {
+    "id": "richard-strauss-sinfonia-domestica-q1",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "richard-strauss-sinfonia-domestica",
+    "topic": null,
+    "prompt": "Wessen Familie porträtiert Richard Strauss in seiner Sinfonia domestica?",
+    "options": [
+     {
+      "text": "Die von Wagner"
+     },
+     {
+      "text": "Seine eigene"
+     },
+     {
+      "text": "Die des Kaisers"
+     },
+     {
+      "text": "Die seines Verlegers"
+     }
+    ],
+    "answer": 1,
+    "fact": "Die Partitur trägt die Widmung „Meiner lieben Frau und unserem Jungen“: der Sopranistin Pauline de Ahna und dem damals sechsjährigen Sohn Franz.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "richard-strauss-sinfonia-domestica"
+    ]
+   },
+   {
+    "id": "richard-strauss-sinfonia-domestica-q2",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "richard-strauss-sinfonia-domestica",
+    "topic": null,
+    "prompt": "In der Sinfonia domestica bekommt das Kind ein Instrument, das Bach liebte und das danach rund hundert Jahre kaum gespielt wurde. Welches?",
+    "options": [
+     {
+      "text": "Viola da gamba"
+     },
+     {
+      "text": "Blockflöte"
+     },
+     {
+      "text": "Cembalo"
+     },
+     {
+      "text": "Oboe d’amore"
+     }
+    ],
+    "answer": 3,
+    "fact": "Auch Mann und Frau haben eigene Themen, in Tonarten, die so weit wie möglich auseinanderliegen: er in F-Dur, sie in H-Dur.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "richard-strauss-sinfonia-domestica"
+    ]
+   },
+   {
+    "id": "richard-strauss-sinfonia-domestica-q3",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "richard-strauss-sinfonia-domestica",
+    "topic": null,
+    "prompt": "Zweimal schlägt in der Sinfonia domestica ein Glockenspiel die Stunde, einmal abends, einmal morgens. Welche?",
+    "options": [
+     {
+      "text": "Sieben"
+     },
+     {
+      "text": "Sechs"
+     },
+     {
+      "text": "Acht"
+     },
+     {
+      "text": "Zwölf"
+     }
+    ],
+    "answer": 0,
+    "fact": "Der Abendschlag beschließt ein Wiegenlied nach Mendelssohns Venezianischem Gondellied; zwischen den beiden Schlägen liegt die Nacht der Eltern.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "richard-strauss-sinfonia-domestica"
+    ]
+   },
+   {
+    "id": "richard-strauss-sinfonia-domestica-q4",
+    "format": "four",
+    "difficulty": "medium",
+    "piece": "richard-strauss-sinfonia-domestica",
+    "topic": null,
+    "prompt": "Im Finale der Sinfonia domestica streiten Mann und Frau. Welche musikalische Form gibt Strauss ihrem Streit?",
+    "options": [
+     {
+      "text": "Eine Passacaglia"
+     },
+     {
+      "text": "Eine Doppelfuge"
+     },
+     {
+      "text": "Ein Rondo"
+     },
+     {
+      "text": "Menuett und Trio"
+     }
+    ],
+    "answer": 1,
+    "fact": "Als die Partitur wuchs, schrieb ihm sein Vater: „Im Hause (Domus) darf man keinen solchen Lärm machen!“",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "richard-strauss-sinfonia-domestica"
+    ]
+   },
+   {
+    "id": "richard-strauss-sinfonia-domestica-q5",
+    "format": "myth",
+    "difficulty": "medium",
+    "piece": "richard-strauss-sinfonia-domestica",
+    "topic": null,
+    "prompt": "Mythos oder Wahrheit? Wenige Wochen nach der Uraufführung dirigierte Strauss die Sinfonia domestica in einem New Yorker Kaufhaus.",
+    "options": [],
+    "answer": "fact",
+    "fact": "Die Presse fand das vulgär; Strauss antwortete, wahre Kunst adle jeden Saal, und ein anständiges Honorar für Frau und Kind sei keine Schande.",
+    "verdict": "Wahrheit. Er dirigierte es zweimal im Kaufhaus Wanamaker, gegen ein hohes Honorar.",
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "richard-strauss-sinfonia-domestica"
+    ]
+   }
+  ],
   "rimsky-korsakov-capriccio-espagnol": [
    {
     "id": "rimsky-korsakov-capriccio-espagnol-q1",

@@ -1,0 +1,100 @@
+piece: richard-strauss-sinfonia-domestica
+questions:
+  - id: richard-strauss-sinfonia-domestica-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Whose family does Richard Strauss portray in his Sinfonia domestica?"
+      tr: "Richard Strauss, Sinfonia domestica’da kimin ailesini resmediyor?"
+      de: "Wessen Familie porträtiert Richard Strauss in seiner Sinfonia domestica?"
+    options:
+      - { en: "Wagner’s", tr: "Wagner’in", de: "Die von Wagner" }
+      - { en: "His own", tr: "Kendi ailesini", de: "Seine eigene" }
+      - { en: "The Kaiser’s", tr: "Kayzer’in", de: "Die des Kaisers" }
+      - { en: "His publisher’s", tr: "Yayıncısının", de: "Die seines Verlegers" }
+    answer: 1
+    fact:
+      en: "The score is dedicated “to my dear wife and our boy”: the soprano Pauline de Ahna and their son Franz, then six."
+      tr: "Partisyon “sevgili eşime ve oğlumuza” ithaf edilmiştir: soprano Pauline de Ahna’ya ve o sırada altı yaşında olan oğulları Franz’a."
+      de: "Die Partitur trägt die Widmung „Meiner lieben Frau und unserem Jungen“: der Sopranistin Pauline de Ahna und dem damals sechsjährigen Sohn Franz."
+    links: [richard-strauss-sinfonia-domestica]
+    source: "app: content/en/pieces/richard-strauss-sinfonia-domestica.md (The big picture); content/research/richard-strauss-sinfonia-domestica.md §3 (de.wikipedia, dedication)"
+
+  - id: richard-strauss-sinfonia-domestica-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "In the Sinfonia domestica, the child’s tune is given to an instrument Bach loved, then out of use for about a hundred years. Which?"
+      tr: "Sinfonia domestica’da çocuğun ezgisi, Bach’ın sevdiği ve sonra yüz yıl kadar kullanılmamış bir çalgıya verilmiş. Hangisi?"
+      de: "In der Sinfonia domestica bekommt das Kind ein Instrument, das Bach liebte und das danach rund hundert Jahre kaum gespielt wurde. Welches?"
+    options:
+      - { en: Viola da gamba, tr: Viola da gamba, de: Viola da gamba }
+      - { en: Recorder, tr: Blokflüt, de: Blockflöte }
+      - { en: Harpsichord, tr: Klavsen, de: Cembalo }
+      - { en: Oboe d’amore, tr: Oboe d’amore, de: Oboe d’amore }
+    answer: 3
+    fact:
+      en: "Husband and wife have their own themes too, in keys as far apart as possible: F major for him, B major for her."
+      tr: "Karı kocanın da kendi temaları vardır, birbirinden olabildiğince uzak tonlarda: koca Fa majörde, eş Si majörde."
+      de: "Auch Mann und Frau haben eigene Themen, in Tonarten, die so weit wie möglich auseinanderliegen: er in F-Dur, sie in H-Dur."
+    links: [richard-strauss-sinfonia-domestica]
+    source: "app: content/en/pieces/richard-strauss-sinfonia-domestica.md (I. Main ideas, Listening stops, Things to notice; Threads); content/research/richard-strauss-sinfonia-domestica.md §3 (Laki; BSO; en.wikipedia “Oboe d’amore”)"
+
+  - id: richard-strauss-sinfonia-domestica-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Twice in the Sinfonia domestica a glockenspiel strikes the hour, once in the evening and once in the morning. Which hour?"
+      tr: "Sinfonia domestica’da glockenspiel iki kez saati vuruyor: bir kez akşam, bir kez sabah. Saat kaç?"
+      de: "Zweimal schlägt in der Sinfonia domestica ein Glockenspiel die Stunde, einmal abends, einmal morgens. Welche?"
+    options:
+      - { en: Seven, tr: Yedi, de: Sieben }
+      - { en: Six, tr: Altı, de: Sechs }
+      - { en: Eight, tr: Sekiz, de: Acht }
+      - { en: Twelve, tr: On iki, de: Zwölf }
+    answer: 0
+    fact:
+      en: "The evening stroke ends a lullaby built on Mendelssohn’s Venetian Boat Song; between the two strokes lies the parents’ night."
+      tr: "Akşamki vuruş, Mendelssohn’un Venedik Gondol Şarkısı’na dayanan ninniyi kapatır; iki vuruş arasında anne babanın gecesi vardır."
+      de: "Der Abendschlag beschließt ein Wiegenlied nach Mendelssohns Venezianischem Gondellied; zwischen den beiden Schlägen liegt die Nacht der Eltern."
+    links: [richard-strauss-sinfonia-domestica]
+    source: "app: content/en/pieces/richard-strauss-sinfonia-domestica.md (II and III. Summary, Listening stops; Threads); content/research/richard-strauss-sinfonia-domestica.md §3 (Laki; en.wikipedia)"
+
+  - id: richard-strauss-sinfonia-domestica-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "In the finale of the Sinfonia domestica, husband and wife quarrel. What musical form does Strauss give their quarrel?"
+      tr: "Sinfonia domestica’nın finalinde karı koca tartışıyor. Strauss kavgalarına hangi müzikal biçimi veriyor?"
+      de: "Im Finale der Sinfonia domestica streiten Mann und Frau. Welche musikalische Form gibt Strauss ihrem Streit?"
+    options:
+      - { en: A passacaglia, tr: Passacaglia, de: Eine Passacaglia }
+      - { en: A double fugue, tr: Çifte füg, de: Eine Doppelfuge }
+      - { en: A rondo, tr: Rondo, de: Ein Rondo }
+      - { en: A minuet and trio, tr: Menüet ve trio, de: Menuett und Trio }
+    answer: 1
+    fact:
+      en: "Seeing the score grow, Strauss’s father wrote to him: “In the house (domus) one must not make such a noise!”"
+      tr: "Partisyonun büyüdüğünü gören babası Strauss’a şöyle yazdı: “Evde (domus) böyle gürültü yapılmaz!”"
+      de: "Als die Partitur wuchs, schrieb ihm sein Vater: „Im Hause (Domus) darf man keinen solchen Lärm machen!“"
+    links: [richard-strauss-sinfonia-domestica]
+    source: "app: content/en/pieces/richard-strauss-sinfonia-domestica.md (IV. Summary, Things to notice; Threads); content/research/richard-strauss-sinfonia-domestica.md §3 (Laki; Nonnenmann, letter of 20 Nov 1903)"
+
+  - id: richard-strauss-sinfonia-domestica-q5
+    format: myth
+    difficulty: medium
+    prompt:
+      en: "Myth or fact? A few weeks after its premiere, Strauss conducted the Sinfonia domestica in a New York department store."
+      tr: "Efsane mi, gerçek mi? Strauss, ilk seslendirmeden birkaç hafta sonra Sinfonia domestica’yı New York’ta bir mağazada yönetti."
+      de: "Mythos oder Wahrheit? Wenige Wochen nach der Uraufführung dirigierte Strauss die Sinfonia domestica in einem New Yorker Kaufhaus."
+    answer: fact
+    verdict:
+      en: "Fact. He conducted it twice at Wanamaker’s, for a large fee."
+      tr: "Gerçek. Eseri Wanamaker’s mağazasında, yüklü bir ücret karşılığında iki kez yönetti."
+      de: "Wahrheit. Er dirigierte es zweimal im Kaufhaus Wanamaker, gegen ein hohes Honorar."
+    fact:
+      en: "The press found it vulgar; Strauss replied that true art ennobles any hall, and a respectable fee for his wife and child was no disgrace."
+      tr: "Basın bunu bayağı buldu; Strauss, gerçek sanatın her salonu yücelttiğini, karısı ve çocuğu için saygın bir ücretin ayıp olmadığını söyledi."
+      de: "Die Presse fand das vulgär; Strauss antwortete, wahre Kunst adle jeden Saal, und ein anständiges Honorar für Frau und Kind sei keine Schande."
+    links: [richard-strauss-sinfonia-domestica]
+    source: "app: content/en/pieces/richard-strauss-sinfonia-domestica.md (The big picture); content/research/richard-strauss-sinfonia-domestica.md §3 (en.wikipedia: Wanamaker’s, 16 and 18 April 1904)"

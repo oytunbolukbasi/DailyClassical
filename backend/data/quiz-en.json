@@ -24029,6 +24029,150 @@
     ]
    }
   ],
+  "richard-strauss-sinfonia-domestica": [
+   {
+    "id": "richard-strauss-sinfonia-domestica-q1",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "richard-strauss-sinfonia-domestica",
+    "topic": null,
+    "prompt": "Whose family does Richard Strauss portray in his Sinfonia domestica?",
+    "options": [
+     {
+      "text": "Wagner’s"
+     },
+     {
+      "text": "His own"
+     },
+     {
+      "text": "The Kaiser’s"
+     },
+     {
+      "text": "His publisher’s"
+     }
+    ],
+    "answer": 1,
+    "fact": "The score is dedicated “to my dear wife and our boy”: the soprano Pauline de Ahna and their son Franz, then six.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "richard-strauss-sinfonia-domestica"
+    ]
+   },
+   {
+    "id": "richard-strauss-sinfonia-domestica-q2",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "richard-strauss-sinfonia-domestica",
+    "topic": null,
+    "prompt": "In the Sinfonia domestica, the child’s tune is given to an instrument Bach loved, then out of use for about a hundred years. Which?",
+    "options": [
+     {
+      "text": "Viola da gamba"
+     },
+     {
+      "text": "Recorder"
+     },
+     {
+      "text": "Harpsichord"
+     },
+     {
+      "text": "Oboe d’amore"
+     }
+    ],
+    "answer": 3,
+    "fact": "Husband and wife have their own themes too, in keys as far apart as possible: F major for him, B major for her.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "richard-strauss-sinfonia-domestica"
+    ]
+   },
+   {
+    "id": "richard-strauss-sinfonia-domestica-q3",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "richard-strauss-sinfonia-domestica",
+    "topic": null,
+    "prompt": "Twice in the Sinfonia domestica a glockenspiel strikes the hour, once in the evening and once in the morning. Which hour?",
+    "options": [
+     {
+      "text": "Seven"
+     },
+     {
+      "text": "Six"
+     },
+     {
+      "text": "Eight"
+     },
+     {
+      "text": "Twelve"
+     }
+    ],
+    "answer": 0,
+    "fact": "The evening stroke ends a lullaby built on Mendelssohn’s Venetian Boat Song; between the two strokes lies the parents’ night.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "richard-strauss-sinfonia-domestica"
+    ]
+   },
+   {
+    "id": "richard-strauss-sinfonia-domestica-q4",
+    "format": "four",
+    "difficulty": "medium",
+    "piece": "richard-strauss-sinfonia-domestica",
+    "topic": null,
+    "prompt": "In the finale of the Sinfonia domestica, husband and wife quarrel. What musical form does Strauss give their quarrel?",
+    "options": [
+     {
+      "text": "A passacaglia"
+     },
+     {
+      "text": "A double fugue"
+     },
+     {
+      "text": "A rondo"
+     },
+     {
+      "text": "A minuet and trio"
+     }
+    ],
+    "answer": 1,
+    "fact": "Seeing the score grow, Strauss’s father wrote to him: “In the house (domus) one must not make such a noise!”",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "richard-strauss-sinfonia-domestica"
+    ]
+   },
+   {
+    "id": "richard-strauss-sinfonia-domestica-q5",
+    "format": "myth",
+    "difficulty": "medium",
+    "piece": "richard-strauss-sinfonia-domestica",
+    "topic": null,
+    "prompt": "Myth or fact? A few weeks after its premiere, Strauss conducted the Sinfonia domestica in a New York department store.",
+    "options": [],
+    "answer": "fact",
+    "fact": "The press found it vulgar; Strauss replied that true art ennobles any hall, and a respectable fee for his wife and child was no disgrace.",
+    "verdict": "Fact. He conducted it twice at Wanamaker’s, for a large fee.",
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "richard-strauss-sinfonia-domestica"
+    ]
+   }
+  ],
   "rimsky-korsakov-capriccio-espagnol": [
    {
     "id": "rimsky-korsakov-capriccio-espagnol-q1",

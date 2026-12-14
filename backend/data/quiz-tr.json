@@ -24029,6 +24029,150 @@
     ]
    }
   ],
+  "richard-strauss-sinfonia-domestica": [
+   {
+    "id": "richard-strauss-sinfonia-domestica-q1",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "richard-strauss-sinfonia-domestica",
+    "topic": null,
+    "prompt": "Richard Strauss, Sinfonia domestica’da kimin ailesini resmediyor?",
+    "options": [
+     {
+      "text": "Wagner’in"
+     },
+     {
+      "text": "Kendi ailesini"
+     },
+     {
+      "text": "Kayzer’in"
+     },
+     {
+      "text": "Yayıncısının"
+     }
+    ],
+    "answer": 1,
+    "fact": "Partisyon “sevgili eşime ve oğlumuza” ithaf edilmiştir: soprano Pauline de Ahna’ya ve o sırada altı yaşında olan oğulları Franz’a.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "richard-strauss-sinfonia-domestica"
+    ]
+   },
+   {
+    "id": "richard-strauss-sinfonia-domestica-q2",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "richard-strauss-sinfonia-domestica",
+    "topic": null,
+    "prompt": "Sinfonia domestica’da çocuğun ezgisi, Bach’ın sevdiği ve sonra yüz yıl kadar kullanılmamış bir çalgıya verilmiş. Hangisi?",
+    "options": [
+     {
+      "text": "Viola da gamba"
+     },
+     {
+      "text": "Blokflüt"
+     },
+     {
+      "text": "Klavsen"
+     },
+     {
+      "text": "Oboe d’amore"
+     }
+    ],
+    "answer": 3,
+    "fact": "Karı kocanın da kendi temaları vardır, birbirinden olabildiğince uzak tonlarda: koca Fa majörde, eş Si majörde.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "richard-strauss-sinfonia-domestica"
+    ]
+   },
+   {
+    "id": "richard-strauss-sinfonia-domestica-q3",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "richard-strauss-sinfonia-domestica",
+    "topic": null,
+    "prompt": "Sinfonia domestica’da glockenspiel iki kez saati vuruyor: bir kez akşam, bir kez sabah. Saat kaç?",
+    "options": [
+     {
+      "text": "Yedi"
+     },
+     {
+      "text": "Altı"
+     },
+     {
+      "text": "Sekiz"
+     },
+     {
+      "text": "On iki"
+     }
+    ],
+    "answer": 0,
+    "fact": "Akşamki vuruş, Mendelssohn’un Venedik Gondol Şarkısı’na dayanan ninniyi kapatır; iki vuruş arasında anne babanın gecesi vardır.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "richard-strauss-sinfonia-domestica"
+    ]
+   },
+   {
+    "id": "richard-strauss-sinfonia-domestica-q4",
+    "format": "four",
+    "difficulty": "medium",
+    "piece": "richard-strauss-sinfonia-domestica",
+    "topic": null,
+    "prompt": "Sinfonia domestica’nın finalinde karı koca tartışıyor. Strauss kavgalarına hangi müzikal biçimi veriyor?",
+    "options": [
+     {
+      "text": "Passacaglia"
+     },
+     {
+      "text": "Çifte füg"
+     },
+     {
+      "text": "Rondo"
+     },
+     {
+      "text": "Menüet ve trio"
+     }
+    ],
+    "answer": 1,
+    "fact": "Partisyonun büyüdüğünü gören babası Strauss’a şöyle yazdı: “Evde (domus) böyle gürültü yapılmaz!”",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "richard-strauss-sinfonia-domestica"
+    ]
+   },
+   {
+    "id": "richard-strauss-sinfonia-domestica-q5",
+    "format": "myth",
+    "difficulty": "medium",
+    "piece": "richard-strauss-sinfonia-domestica",
+    "topic": null,
+    "prompt": "Efsane mi, gerçek mi? Strauss, ilk seslendirmeden birkaç hafta sonra Sinfonia domestica’yı New York’ta bir mağazada yönetti.",
+    "options": [],
+    "answer": "fact",
+    "fact": "Basın bunu bayağı buldu; Strauss, gerçek sanatın her salonu yücelttiğini, karısı ve çocuğu için saygın bir ücretin ayıp olmadığını söyledi.",
+    "verdict": "Gerçek. Eseri Wanamaker’s mağazasında, yüklü bir ücret karşılığında iki kez yönetti.",
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "richard-strauss-sinfonia-domestica"
+    ]
+   }
+  ],
   "rimsky-korsakov-capriccio-espagnol": [
    {
     "id": "rimsky-korsakov-capriccio-espagnol-q1",
