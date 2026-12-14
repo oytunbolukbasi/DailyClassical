@@ -29,3 +29,40 @@ export function checkCode(code: string, row: { codeHash: string; expiresAt: Date
   if (row.expiresAt.getTime() <= now.getTime()) return "expired";
   return codeMatches(code, row.codeHash) ? "ok" : "wrong";
 }
+
+// ---- Which password a sign-up code confirms (security review 14 Dec, F1) ----
+//
+// Each sign-up code is bound to the password of the registration that asked for it. A new
+// registration with another password replaces the pending one and the old code stops working;
+// users.password_hash is written only when the code is confirmed. Apps that send the password with
+// the code are checked against it. Apps that don't (all builds up to 1.7 / Android 0.2) can't be
+// told apart from someone who re-registered the address in between, so a contested sign-up is
+// verified without a password: the person with the inbox gets the session, nobody gets a password
+// they chose for someone else's address, and "Forgot password" sets one.
+
+/**
+ * How long after a code was sent a client may still be waiting on its code screen. A different
+ * password registered within it marks the sign-up contested; later, it starts afresh (so an
+ * abandoned sign-up never blocks the address).
+ */
+export const CONTEST_WINDOW_MS = 24 * 60 * 60 * 1000;
+
+type PendingRow = { passwordHash: string | null; contested: boolean; sentAt: Date };
+
+/** The password a pending sign-up stands for: the code's own, else the account's (older rows, reset links). */
+export function pendingPasswordHash(row: Pick<PendingRow, "passwordHash"> | undefined, user: { passwordHash: string | null }): string | null {
+  return row?.passwordHash ?? user.passwordHash;
+}
+
+/** Whether a registration with a different password, now, makes the sign-up contested. */
+export function contestedByNewPassword(row: Pick<PendingRow, "sentAt"> | undefined, now = new Date()): boolean {
+  return !!row && now.getTime() - row.sentAt.getTime() < CONTEST_WINDOW_MS;
+}
+
+/**
+ * The account's password once its code is confirmed. `appSentPassword`: the request carried the
+ * password and it matched the pending one (a mismatch never gets here).
+ */
+export function passwordOnVerify(pendingHash: string | null, contested: boolean, appSentPassword: boolean): string | null {
+  return appSentPassword || !contested ? pendingHash : null;
+}

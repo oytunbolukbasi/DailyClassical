@@ -1,4 +1,4 @@
-import { and, eq, gt, isNotNull, isNull, ne } from "drizzle-orm";
+import { and, eq, gt, isNotNull, isNull, ne, sql } from "drizzle-orm";
 import { Hono } from "hono";
 import { HTTPException } from "hono/http-exception";
 import { z } from "zod";
@@ -8,9 +8,11 @@ import { exchangeAppleCode, revokeAppleToken, verifyAppleIdentityToken } from ".
 import { type AuthVars, hashPassword, issueToken, requireUser, verifyPassword } from "../lib/auth.js";
 import { sendEmailChangeCodeEmail, sendEmailChangedEmail, sendPasswordResetEmail, sendVerificationCodeEmail, sendWelcomeEmail } from "../lib/email.js";
 import { requestLocale } from "../lib/locale.js";
-import { enforceRateLimit } from "../lib/rate-limit.js";
+import { enforceRateLimit, overRateLimit } from "../lib/rate-limit.js";
 import { generateResetToken, hashResetToken, resetTokenExpiry } from "../lib/reset-token.js";
-import { checkCode, CODE_TTL_MS, generateCode, hashCode, RESEND_COOLDOWN_MS } from "../lib/verification-code.js";
+import {
+  checkCode, CODE_TTL_MS, contestedByNewPassword, generateCode, hashCode, passwordOnVerify, pendingPasswordHash, RESEND_COOLDOWN_MS,
+} from "../lib/verification-code.js";
 
 export const account = new Hono<AuthVars>();
 
@@ -40,16 +42,30 @@ function userPayload(u: Pick<UserRow, "id" | "email" | "compPremiumUntil" | "app
 }
 
 /**
- * Creates a fresh 6-digit code and emails it, unless one was sent within the cooldown.
- * Returns false when throttled.
+ * Emails a fresh 6-digit code for a pending sign-up. Without `bind` it is for the pending password
+ * (login, "Send again") and skipped within RESEND_COOLDOWN_MS. With `bind` (a registration with
+ * another password) it replaces the pending password at once, and the code sent for the old one
+ * stops working. At most AUTH_RATE_LIMITS.verificationCode codes go to one address, whichever
+ * call asks. Returns false when no email was sent.
  */
-async function issueVerificationCode(user: Pick<UserRow, "id" | "email" | "locale">, fallback: Locale): Promise<boolean> {
+async function issueVerificationCode(
+  user: Pick<UserRow, "id" | "email" | "locale">,
+  fallback: Locale,
+  bind?: { passwordHash: string; contested: boolean },
+): Promise<boolean> {
   const [existing] = await db.select().from(emailVerificationCodes).where(eq(emailVerificationCodes.userId, user.id));
-  if (existing && Date.now() - existing.sentAt.getTime() < RESEND_COOLDOWN_MS) return false;
+  if (!bind && existing && Date.now() - existing.sentAt.getTime() < RESEND_COOLDOWN_MS) return false;
+  const capped = await overRateLimit("verificationCode", user.email);
+  if (capped && !bind) return false;
   const code = generateCode();
-  const row = { codeHash: hashCode(code), expiresAt: new Date(Date.now() + CODE_TTL_MS), attempts: 0, sentAt: new Date() };
+  // Over the cap no email goes out, but the new password still replaces the old one: the row gets
+  // a code nobody was sent, already expired.
+  const row = capped
+    ? { codeHash: hashCode(generateCode()), expiresAt: new Date(), attempts: 0, sentAt: existing?.sentAt ?? new Date(), ...bind }
+    : { codeHash: hashCode(code), expiresAt: new Date(Date.now() + CODE_TTL_MS), attempts: 0, sentAt: new Date(), ...bind };
   await db.insert(emailVerificationCodes).values({ userId: user.id, ...row })
     .onConflictDoUpdate({ target: emailVerificationCodes.userId, set: row });
+  if (capped) return false;
   void sendVerificationCodeEmail(user.email, code, storedLocale(user.locale, fallback))
     .catch((err) => console.error("verification email failed", err));
   return true;
@@ -57,37 +73,58 @@ async function issueVerificationCode(user: Pick<UserRow, "id" | "email" | "local
 
 /**
  * Sign-up: the account starts unverified and a code is emailed. No session until the code
- * is confirmed (POST /auth/verify). Re-registering an address that was never verified just
- * replaces the password and sends a new code, so a typo'd or abandoned sign-up can't block it.
+ * is confirmed (POST /auth/verify). Re-registering an address that was never verified replaces
+ * the pending password and sends a new code, so a typo'd or abandoned sign-up can't block it.
+ * The password reaches users.password_hash only when its own code is confirmed
+ * (lib/verification-code.ts, security review 14 Dec F1).
  */
 account.post("/auth/register", async (c) => {
   const { email, password } = await body(c.req.raw, credentials);
   await enforceRateLimit(c, "register", email);
   const locale = requestLocale(c);
-  const passwordHash = await hashPassword(password);
   const [existing] = await db.select().from(users).where(eq(users.email, email));
   if (existing?.emailVerifiedAt) throw new HTTPException(409, { message: "email_taken" });
   const user = existing
-    ? (await db.update(users).set({ passwordHash, locale }).where(eq(users.id, existing.id)).returning())[0]!
-    : (await db.insert(users).values({ email, passwordHash, locale }).returning())[0]!;
-  await issueVerificationCode(user, locale);
+    ? (await db.update(users).set({ locale }).where(eq(users.id, existing.id)).returning())[0]!
+    : (await db.insert(users).values({ email, passwordHash: null, locale }).returning())[0]!;
+  const [pending] = await db.select().from(emailVerificationCodes).where(eq(emailVerificationCodes.userId, user.id));
+  if (await verifyPassword(password, pendingPasswordHash(pending, user))) {
+    // The same sign-up again (a double tap, back and forward): its code still stands.
+    await issueVerificationCode(user, locale);
+  } else {
+    const passwordHash = await hashPassword(password);
+    await issueVerificationCode(user, locale, { passwordHash, contested: contestedByNewPassword(pending) });
+    // Rows from before 0026 kept the pending password on the account; it goes with its code.
+    if (user.passwordHash) await db.update(users).set({ passwordHash: null }).where(eq(users.id, user.id));
+  }
   return c.json({ status: "verification_required", email: user.email }, 202);
 });
 
 account.post("/auth/verify", async (c) => {
-  const { email, code } = await body(c.req.raw, z.object({ email: credentials.shape.email, code: z.string().regex(/^\d{6}$/) }));
+  const { email, code, password } = await body(c.req.raw, z.object({
+    email: credentials.shape.email,
+    code: z.string().regex(/^\d{6}$/),
+    // The password just registered (apps after the 14 Dec review): the code then confirms only it.
+    password: z.string().max(200).optional(),
+  }));
   await enforceRateLimit(c, "verify");
   const [user] = await db.select().from(users).where(eq(users.email, email));
   const [row] = user ? await db.select().from(emailVerificationCodes).where(eq(emailVerificationCodes.userId, user.id)) : [];
   if (!user || !row) throw new HTTPException(400, { message: "invalid_code" });
-  const result = checkCode(code, row);
+  // Counted per address across all its codes, so asking for new codes doesn't buy new guesses.
+  if (await overRateLimit("codeGuess", email)) throw new HTTPException(400, { message: "too_many_attempts" });
+  const pendingHash = pendingPasswordHash(row, user);
+  let result = checkCode(code, row);
+  if (result === "ok" && password !== undefined && !(await verifyPassword(password, pendingHash))) result = "wrong";
   if (result !== "ok") {
     if (result === "wrong") {
-      await db.update(emailVerificationCodes).set({ attempts: row.attempts + 1 }).where(eq(emailVerificationCodes.userId, user.id));
+      await db.update(emailVerificationCodes).set({ attempts: sql`${emailVerificationCodes.attempts} + 1` })
+        .where(eq(emailVerificationCodes.userId, user.id));
     }
     throw new HTTPException(400, { message: result === "wrong" ? "invalid_code" : result });
   }
-  const [verified] = await db.update(users).set({ emailVerifiedAt: new Date() }).where(eq(users.id, user.id)).returning();
+  const passwordHash = passwordOnVerify(pendingHash, row.contested, password !== undefined);
+  const [verified] = await db.update(users).set({ emailVerifiedAt: new Date(), passwordHash }).where(eq(users.id, user.id)).returning();
   await db.delete(emailVerificationCodes).where(eq(emailVerificationCodes.userId, user.id));
   void sendWelcomeEmail(user.email, storedLocale(user.locale, requestLocale(c))).catch((err) => console.error("welcome email failed", err));
   return c.json({ token: await issueToken(user.id), user: userPayload(verified!) });
@@ -106,7 +143,12 @@ account.post("/auth/login", async (c) => {
   const { email, password } = await body(c.req.raw, credentials);
   await enforceRateLimit(c, "login", email);
   const [user] = await db.select().from(users).where(eq(users.email, email));
-  if (!user || !(await verifyPassword(password, user.passwordHash))) {
+  // Not verified yet: the password is the pending sign-up's (see /auth/register).
+  const [pending] = user && !user.emailVerifiedAt
+    ? await db.select().from(emailVerificationCodes).where(eq(emailVerificationCodes.userId, user.id))
+    : [];
+  const passwordHash = user && !user.emailVerifiedAt ? pendingPasswordHash(pending, user) : user?.passwordHash ?? null;
+  if (!user || !(await verifyPassword(password, passwordHash))) {
     throw new HTTPException(401, { message: "invalid_credentials" });
   }
   if (!user.emailVerifiedAt) {
@@ -219,6 +261,9 @@ account.post("/auth/password-reset/confirm", async (c) => {
     if (!claimed) return false;
     // passwordChangedAt invalidates every session token issued before now (see requireUser).
     await tx.update(users).set({ passwordHash, passwordChangedAt: new Date() }).where(eq(users.id, claimed.userId));
+    // A pending sign-up now confirms the password just set from the inbox, not the registered one.
+    await tx.update(emailVerificationCodes).set({ passwordHash: null, contested: false })
+      .where(eq(emailVerificationCodes.userId, claimed.userId));
     await tx.delete(passwordResetTokens).where(eq(passwordResetTokens.userId, claimed.userId));
     return true;
   });

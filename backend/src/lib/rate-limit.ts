@@ -21,6 +21,7 @@ import { env } from "../env.js";
 
 const MINUTE = 60_000;
 const HOUR = 60 * MINUTE;
+const DAY = 24 * HOUR;
 
 /** What a counter is keyed on. "ip" is the client address (an IPv6 /64, see ipBucket). */
 export type RateLimitScope = "ip" | "email" | "ip_email";
@@ -52,6 +53,18 @@ export const AUTH_RATE_LIMITS = {
     // Email bombing: the app's "Send a new code" waits 30 s, so 5 an hour is ample for a person.
     { scope: "email", limit: 5, windowMs: HOUR },
     { scope: "ip", limit: 20, windowMs: HOUR },
+  ],
+  verificationCode: [
+    // Every sign-up code emailed to one address, whichever call asked for it (register, login,
+    // resend; checked with overRateLimit, so the caller's answer doesn't change). Login alone
+    // used to allow one every 30 s. A person needs one or two; 10 a day leaves room for retries.
+    { scope: "email", limit: 5, windowMs: HOUR },
+    { scope: "email", limit: 10, windowMs: DAY },
+  ],
+  codeGuess: [
+    // Sign-up code entries per address, across all its codes: a new code resets its own 5 tries
+    // (verification-code.ts), not this. Bounds guessing at 10 in 10⁶ per address a day.
+    { scope: "email", limit: 10, windowMs: DAY },
   ],
   emailChange: [
     // Checks the current password and emails a code to the new address: password guessing on
@@ -146,9 +159,13 @@ export function retryAfterSeconds(hits: { rule: RateLimitRule; counter: Counter 
 
 // ---- Keys and client address (pure) ----
 
-/** Counter key. Only a hash of the address/email is stored, so the table holds no personal data. */
-export function rateLimitKey(action: RateLimitAction, scope: RateLimitScope, subject: string): string {
-  return `${action}:${scope}:${createHash("sha256").update(subject).digest("hex").slice(0, 32)}`;
+/**
+ * Counter key. Only a hash of the address/email is stored, so the table holds no personal data.
+ * `windowMs` tells apart two rules of one action on the same scope (an hourly and a daily cap).
+ */
+export function rateLimitKey(action: RateLimitAction, scope: RateLimitScope, subject: string, windowMs?: number): string {
+  const key = `${action}:${scope}:${createHash("sha256").update(subject).digest("hex").slice(0, 32)}`;
+  return windowMs === undefined ? key : `${key}:${windowMs}`;
 }
 
 function ipv6Hextets(address: string): number[] {
@@ -230,31 +247,30 @@ function cleanUpExpired(now: number) {
 }
 
 /**
- * Counts this request against every rule for `action` and throws 429 `rate_limited` (with
- * Retry-After) when any is over its limit. Call it after the body is validated and before any
- * expensive work (scrypt, email). `email` is the normalized address from the body, for the
- * actions that have one. Fails open if the counter query errors: the limits are a guard, and
- * auth shouldn't go down with them.
+ * Counts one request against every rule for `action` and returns the Retry-After seconds when
+ * any is over its limit, else null. Fails open (null) if the counter query errors: the limits are
+ * a guard, and auth shouldn't go down with them.
  */
-export async function enforceRateLimit(c: Context, action: RateLimitAction, email?: string): Promise<void> {
+async function countRequest(ip: string | undefined, action: RateLimitAction, email?: string): Promise<number | null> {
   const now = Date.now();
-  const ip = requestIp(c);
   const subjects: Record<RateLimitScope, string | undefined> = {
     ip,
     email,
-    ip_email: email === undefined ? undefined : `${ip}|${email}`,
+    ip_email: email === undefined || ip === undefined ? undefined : `${ip}|${email}`,
   };
+  const actionRules = AUTH_RATE_LIMITS[action] as readonly RateLimitRule[];
   const rules = new Map<string, RateLimitRule>();
   const rows = [];
-  for (const rule of AUTH_RATE_LIMITS[action] as readonly RateLimitRule[]) {
+  for (const rule of actionRules) {
     const subject = subjects[rule.scope];
     if (subject === undefined) continue;
-    const key = rateLimitKey(action, rule.scope, subject);
+    const shared = actionRules.filter((r) => r.scope === rule.scope).length > 1;
+    const key = rateLimitKey(action, rule.scope, subject, shared ? rule.windowMs : undefined);
     const start = windowStart(now, rule.windowMs);
     rules.set(key, rule);
     rows.push({ key, windowStart: new Date(start), count: 1, expiresAt: new Date(start + rule.windowMs) });
   }
-  if (rows.length === 0) return;
+  if (rows.length === 0) return null;
 
   let counters: { key: string; windowStart: Date; count: number }[];
   try {
@@ -271,16 +287,35 @@ export async function enforceRateLimit(c: Context, action: RateLimitAction, emai
       .returning({ key: rateLimits.key, windowStart: rateLimits.windowStart, count: rateLimits.count });
   } catch (err) {
     console.error("rate limit check failed", err);
-    return;
+    return null;
   }
   cleanUpExpired(now);
 
-  const retryAfter = retryAfterSeconds(
+  return retryAfterSeconds(
     counters.map((r) => ({ rule: rules.get(r.key)!, counter: { windowStart: r.windowStart.getTime(), count: r.count } })),
     now,
   );
+}
+
+/**
+ * Counts this request against every rule for `action` and throws 429 `rate_limited` (with
+ * Retry-After) when any is over its limit. Call it after the body is validated and before any
+ * expensive work (scrypt, email). `email` is the normalized address from the body, for the
+ * actions that have one.
+ */
+export async function enforceRateLimit(c: Context, action: RateLimitAction, email?: string): Promise<void> {
+  const retryAfter = await countRequest(requestIp(c), action, email);
   if (retryAfter !== null) {
     c.header("Retry-After", String(retryAfter)); // kept on the error response built in app.onError
     throw new HTTPException(429, { message: "rate_limited" });
   }
+}
+
+/**
+ * Counts one use of a per-address limit (`action`'s email rules) and says whether it's over, without
+ * throwing: for steps whose answer must not change (no account enumeration), such as whether a
+ * code email goes out.
+ */
+export async function overRateLimit(action: RateLimitAction, email: string): Promise<boolean> {
+  return (await countRequest(undefined, action, email)) !== null;
 }

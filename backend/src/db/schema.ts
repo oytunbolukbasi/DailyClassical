@@ -220,6 +220,17 @@ export const emailVerificationCodes = pgTable("email_verification_codes", {
   expiresAt: timestamp("expires_at", { withTimezone: true }).notNull(),
   attempts: smallint("attempts").notNull().default(0),
   sentAt: timestamp("sent_at", { withTimezone: true }).notNull().defaultNow(),
+  /**
+   * The password this sign-up's code confirms; copied to users.password_hash only on verify. Null on
+   * rows from before 0026 and after a password reset: the password is then users.password_hash.
+   */
+  passwordHash: text("password_hash"),
+  /**
+   * A sign-up was replaced by one with another password while its code could still be in use.
+   * An app that doesn't send the password with the code then verifies without setting one
+   * (lib/verification-code.ts › passwordOnVerify).
+   */
+  contested: boolean("contested").notNull().default(false),
 });
 
 /** A signed-in account's pending change of address: the code goes to the new address. */
