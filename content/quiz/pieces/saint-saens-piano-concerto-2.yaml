@@ -1,0 +1,101 @@
+piece: saint-saens-piano-concerto-2
+questions:
+  - id: saint-saens-piano-concerto-2-q1
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "Saint-Saëns wrote his Piano Concerto No. 2 in a hurry, for a concert in Paris in May 1868. How long did it take him?"
+      tr: "Saint-Saëns 2. Piyano Konçertosu’nu Mayıs 1868’de Paris’teki bir konser için aceleyle yazdı. Ne kadar sürdü?"
+      de: "Saint-Saëns schrieb sein Klavierkonzert Nr. 2 in Eile, für ein Konzert in Paris im Mai 1868. Wie lange brauchte er?"
+    options:
+      - { en: Three days, tr: Üç gün, de: Drei Tage }
+      - { en: Seventeen days, tr: On yedi gün, de: Siebzehn Tage }
+      - { en: Three months, tr: Üç ay, de: Drei Monate }
+      - { en: A whole year, tr: Bir yıl, de: Ein ganzes Jahr }
+    answer: 1
+    fact:
+      en: "Anton Rubinstein wanted to make his Paris debut as a conductor with Saint-Saëns as soloist, and the concert was about three weeks away."
+      tr: "Anton Rubinstein, Paris’te ilk kez şef olarak sahneye çıkmak ve solist olarak Saint-Saëns’ı çaldırmak istiyordu; konsere üç hafta kadar vardı."
+      de: "Anton Rubinstein wollte in Paris zum ersten Mal als Dirigent auftreten, mit Saint-Saëns als Solisten; bis zum Konzert blieben etwa drei Wochen."
+    links: [saint-saens-piano-concerto-2]
+    source: "app: content/en/pieces/saint-saens-piano-concerto-2.md (The big picture); content/research/saint-saens-piano-concerto-2.md §3 (LA Phil, Henken; Bru Zane)"
+
+  - id: saint-saens-piano-concerto-2-q2
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "How does Saint-Saëns’s Piano Concerto No. 2 begin?"
+      tr: "Saint-Saëns’ın 2. Piyano Konçertosu nasıl başlıyor?"
+      de: "Wie beginnt Saint-Saëns’ Klavierkonzert Nr. 2?"
+    options:
+      - { en: "The piano alone, like Bach", tr: "Piyano tek başına, Bach gibi", de: "Das Klavier allein, wie bei Bach" }
+      - { en: "A loud orchestral fanfare", tr: "Gür bir orkestra fanfarıyla", de: "Mit einer lauten Orchesterfanfare" }
+      - { en: "Soft taps on the timpani", tr: "Timpanide hafif vuruşlarla", de: "Mit leisen Paukenschlägen" }
+      - { en: "A long tune in the cellos", tr: "Viyolonsellerde uzun bir ezgiyle", de: "Mit einer langen Melodie der Celli" }
+    answer: 0
+    fact:
+      en: "The same Bach-like prelude returns at the end of the first movement, first an opening, then a farewell."
+      tr: "Aynı Bach’vari prelüd birinci bölümün sonunda geri gelir; önce bir açılış, sonra bir veda olarak."
+      de: "Dasselbe bachsche Präludium kehrt am Ende des ersten Satzes wieder, zuerst als Eröffnung, dann als Abschied."
+    links: [saint-saens-piano-concerto-2]
+    source: "app: content/en/pieces/saint-saens-piano-concerto-2.md (I. Summary, Listening stops, Things to notice); content/research/saint-saens-piano-concerto-2.md §3 (Wikipedia; Henken)"
+
+  - id: saint-saens-piano-concerto-2-q3
+    format: four
+    difficulty: friendly
+    prompt:
+      en: "A famous quip says Saint-Saëns’s Piano Concerto No. 2 begins with Bach. With whom does it end?"
+      tr: "Ünlü bir nükteye göre Saint-Saëns’ın 2. Piyano Konçertosu Bach’la başlar. Peki kimle biter?"
+      de: "Einem berühmten Bonmot zufolge beginnt Saint-Saëns’ Klavierkonzert Nr. 2 mit Bach. Mit wem endet es?"
+    options:
+      - { en: Beethoven, tr: Beethoven, de: Beethoven }
+      - { en: Chopin, tr: Chopin, de: Chopin }
+      - { en: Wagner, tr: Wagner, de: Wagner }
+      - { en: Offenbach, tr: Offenbach, de: Offenbach }
+    answer: 3
+    fact:
+      en: "The quip is attributed to the pianist Zygmunt Stojowski; the finale is a breathless dance in triplets, often called a tarantella."
+      tr: "Nükte piyanist Zygmunt Stojowski’ye atfedilir; final, hızlı üçlemelerle akan, çoğu zaman tarantella diye anılan soluksuz bir danstır."
+      de: "Das Bonmot wird dem Pianisten Zygmunt Stojowski zugeschrieben; das Finale ist ein atemloser Tanz in Triolen, oft als Tarantella beschrieben."
+    links: [saint-saens-piano-concerto-2]
+    source: "app: content/en/pieces/saint-saens-piano-concerto-2.md (The big picture; III. Summary); content/research/saint-saens-piano-concerto-2.md §3 (attribution cautious)"
+
+  - id: saint-saens-piano-concerto-2-q4
+    format: four
+    difficulty: medium
+    prompt:
+      en: "What is unusual about the order of the three movements in Saint-Saëns’s Piano Concerto No. 2?"
+      tr: "Saint-Saëns’ın 2. Piyano Konçertosu’nda üç bölümün sıralanışında alışılmadık olan ne?"
+      de: "Was ist an der Folge der drei Sätze in Saint-Saëns’ Klavierkonzert Nr. 2 ungewöhnlich?"
+    options:
+      - { en: "The slow movement comes last", tr: "Ağır bölüm en sonda", de: "Der langsame Satz steht am Schluss" }
+      - { en: "It has two slow movements", tr: "İki ağır bölümü var", de: "Es hat zwei langsame Sätze" }
+      - { en: "Each is faster than the one before", tr: "Her biri öncekinden daha hızlı", de: "Jeder ist schneller als der vorige" }
+      - { en: "All three are in the same key", tr: "Üçü de aynı tonda", de: "Alle drei stehen in derselben Tonart" }
+    answer: 2
+    fact:
+      en: "There is no slow movement after the first, so the concerto is more like a symphony without its first movement."
+      tr: "İlk bölümden sonra ağır bölüm yoktur; bu yüzden konçerto daha çok ilk bölümü olmayan bir senfoniye benzer."
+      de: "Nach dem ersten gibt es keinen langsamen Satz mehr; das Konzert gleicht eher einer Sinfonie ohne ersten Satz."
+    links: [saint-saens-piano-concerto-2]
+    source: "app: content/en/pieces/saint-saens-piano-concerto-2.md (The big picture; Threads); content/research/saint-saens-piano-concerto-2.md §3 (Henken; Wikipedia; Bru Zane)"
+
+  - id: saint-saens-piano-concerto-2-q5
+    format: four
+    difficulty: medium
+    prompt:
+      en: "The second movement of Saint-Saëns’s Piano Concerto No. 2, a light scherzo, opens with a surprise. What do you hear first?"
+      tr: "Saint-Saëns’ın 2. Piyano Konçertosu’nun hafif bir scherzo olan ikinci bölümü bir sürprizle açılıyor. İlk ne duyuyorsun?"
+      de: "Der zweite Satz von Saint-Saëns’ Klavierkonzert Nr. 2, ein leichtes Scherzo, beginnt mit einer Überraschung. Was hörst du zuerst?"
+    options:
+      - { en: "A trumpet fanfare", tr: "Bir trompet fanfarı", de: "Eine Trompetenfanfare" }
+      - { en: "A long flute solo", tr: "Uzun bir flüt solosu", de: "Ein langes Flötensolo" }
+      - { en: "The piano alone, very loud", tr: "Piyano tek başına, çok gür", de: "Das Klavier allein, sehr laut" }
+      - { en: "A plucked chord and timpani taps", tr: "Parmakla çekilen akor ve timpani", de: "Gezupfter Akkord und leise Pauken" }
+    answer: 3
+    fact:
+      en: "At the premiere only this scherzo pleased at once: Saint-Saëns recalled that the first movement was found incoherent, the finale a failure."
+      tr: "İlk seslendirmede yalnızca bu scherzo hemen beğenildi; Saint-Saëns’ın anlattığına göre ilk bölüm tutarsız, final başarısız bulundu."
+      de: "Bei der Uraufführung gefiel nur dieses Scherzo sofort; den ersten Satz, so Saint-Saëns, fand man zusammenhanglos, das Finale missraten."
+    links: [saint-saens-piano-concerto-2]
+    source: "app: content/en/pieces/saint-saens-piano-concerto-2.md (The big picture; II. Summary, Listening stops); content/research/saint-saens-piano-concerto-2.md §3 (Henken; Bru Zane)"

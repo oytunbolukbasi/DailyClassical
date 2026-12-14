@@ -25197,6 +25197,163 @@
     ]
    }
   ],
+  "saint-saens-piano-concerto-2": [
+   {
+    "id": "saint-saens-piano-concerto-2-q1",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "saint-saens-piano-concerto-2",
+    "topic": null,
+    "prompt": "Saint-Saëns 2. Piyano Konçertosu’nu Mayıs 1868’de Paris’teki bir konser için aceleyle yazdı. Ne kadar sürdü?",
+    "options": [
+     {
+      "text": "Üç gün"
+     },
+     {
+      "text": "On yedi gün"
+     },
+     {
+      "text": "Üç ay"
+     },
+     {
+      "text": "Bir yıl"
+     }
+    ],
+    "answer": 1,
+    "fact": "Anton Rubinstein, Paris’te ilk kez şef olarak sahneye çıkmak ve solist olarak Saint-Saëns’ı çaldırmak istiyordu; konsere üç hafta kadar vardı.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "saint-saens-piano-concerto-2"
+    ]
+   },
+   {
+    "id": "saint-saens-piano-concerto-2-q2",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "saint-saens-piano-concerto-2",
+    "topic": null,
+    "prompt": "Saint-Saëns’ın 2. Piyano Konçertosu nasıl başlıyor?",
+    "options": [
+     {
+      "text": "Piyano tek başına, Bach gibi"
+     },
+     {
+      "text": "Gür bir orkestra fanfarıyla"
+     },
+     {
+      "text": "Timpanide hafif vuruşlarla"
+     },
+     {
+      "text": "Viyolonsellerde uzun bir ezgiyle"
+     }
+    ],
+    "answer": 0,
+    "fact": "Aynı Bach’vari prelüd birinci bölümün sonunda geri gelir; önce bir açılış, sonra bir veda olarak.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "saint-saens-piano-concerto-2"
+    ]
+   },
+   {
+    "id": "saint-saens-piano-concerto-2-q3",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "saint-saens-piano-concerto-2",
+    "topic": null,
+    "prompt": "Ünlü bir nükteye göre Saint-Saëns’ın 2. Piyano Konçertosu Bach’la başlar. Peki kimle biter?",
+    "options": [
+     {
+      "text": "Beethoven"
+     },
+     {
+      "text": "Chopin"
+     },
+     {
+      "text": "Wagner"
+     },
+     {
+      "text": "Offenbach"
+     }
+    ],
+    "answer": 3,
+    "fact": "Nükte piyanist Zygmunt Stojowski’ye atfedilir; final, hızlı üçlemelerle akan, çoğu zaman tarantella diye anılan soluksuz bir danstır.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "saint-saens-piano-concerto-2"
+    ]
+   },
+   {
+    "id": "saint-saens-piano-concerto-2-q4",
+    "format": "four",
+    "difficulty": "medium",
+    "piece": "saint-saens-piano-concerto-2",
+    "topic": null,
+    "prompt": "Saint-Saëns’ın 2. Piyano Konçertosu’nda üç bölümün sıralanışında alışılmadık olan ne?",
+    "options": [
+     {
+      "text": "Ağır bölüm en sonda"
+     },
+     {
+      "text": "İki ağır bölümü var"
+     },
+     {
+      "text": "Her biri öncekinden daha hızlı"
+     },
+     {
+      "text": "Üçü de aynı tonda"
+     }
+    ],
+    "answer": 2,
+    "fact": "İlk bölümden sonra ağır bölüm yoktur; bu yüzden konçerto daha çok ilk bölümü olmayan bir senfoniye benzer.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "saint-saens-piano-concerto-2"
+    ]
+   },
+   {
+    "id": "saint-saens-piano-concerto-2-q5",
+    "format": "four",
+    "difficulty": "medium",
+    "piece": "saint-saens-piano-concerto-2",
+    "topic": null,
+    "prompt": "Saint-Saëns’ın 2. Piyano Konçertosu’nun hafif bir scherzo olan ikinci bölümü bir sürprizle açılıyor. İlk ne duyuyorsun?",
+    "options": [
+     {
+      "text": "Bir trompet fanfarı"
+     },
+     {
+      "text": "Uzun bir flüt solosu"
+     },
+     {
+      "text": "Piyano tek başına, çok gür"
+     },
+     {
+      "text": "Parmakla çekilen akor ve timpani"
+     }
+    ],
+    "answer": 3,
+    "fact": "İlk seslendirmede yalnızca bu scherzo hemen beğenildi; Saint-Saëns’ın anlattığına göre ilk bölüm tutarsız, final başarısız bulundu.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "saint-saens-piano-concerto-2"
+    ]
+   }
+  ],
   "saint-saens-symphony-3": [
    {
     "id": "saint-saens-symphony-3-q1",

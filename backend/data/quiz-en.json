@@ -25197,6 +25197,163 @@
     ]
    }
   ],
+  "saint-saens-piano-concerto-2": [
+   {
+    "id": "saint-saens-piano-concerto-2-q1",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "saint-saens-piano-concerto-2",
+    "topic": null,
+    "prompt": "Saint-Saëns wrote his Piano Concerto No. 2 in a hurry, for a concert in Paris in May 1868. How long did it take him?",
+    "options": [
+     {
+      "text": "Three days"
+     },
+     {
+      "text": "Seventeen days"
+     },
+     {
+      "text": "Three months"
+     },
+     {
+      "text": "A whole year"
+     }
+    ],
+    "answer": 1,
+    "fact": "Anton Rubinstein wanted to make his Paris debut as a conductor with Saint-Saëns as soloist, and the concert was about three weeks away.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "saint-saens-piano-concerto-2"
+    ]
+   },
+   {
+    "id": "saint-saens-piano-concerto-2-q2",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "saint-saens-piano-concerto-2",
+    "topic": null,
+    "prompt": "How does Saint-Saëns’s Piano Concerto No. 2 begin?",
+    "options": [
+     {
+      "text": "The piano alone, like Bach"
+     },
+     {
+      "text": "A loud orchestral fanfare"
+     },
+     {
+      "text": "Soft taps on the timpani"
+     },
+     {
+      "text": "A long tune in the cellos"
+     }
+    ],
+    "answer": 0,
+    "fact": "The same Bach-like prelude returns at the end of the first movement, first an opening, then a farewell.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "saint-saens-piano-concerto-2"
+    ]
+   },
+   {
+    "id": "saint-saens-piano-concerto-2-q3",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "saint-saens-piano-concerto-2",
+    "topic": null,
+    "prompt": "A famous quip says Saint-Saëns’s Piano Concerto No. 2 begins with Bach. With whom does it end?",
+    "options": [
+     {
+      "text": "Beethoven"
+     },
+     {
+      "text": "Chopin"
+     },
+     {
+      "text": "Wagner"
+     },
+     {
+      "text": "Offenbach"
+     }
+    ],
+    "answer": 3,
+    "fact": "The quip is attributed to the pianist Zygmunt Stojowski; the finale is a breathless dance in triplets, often called a tarantella.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "saint-saens-piano-concerto-2"
+    ]
+   },
+   {
+    "id": "saint-saens-piano-concerto-2-q4",
+    "format": "four",
+    "difficulty": "medium",
+    "piece": "saint-saens-piano-concerto-2",
+    "topic": null,
+    "prompt": "What is unusual about the order of the three movements in Saint-Saëns’s Piano Concerto No. 2?",
+    "options": [
+     {
+      "text": "The slow movement comes last"
+     },
+     {
+      "text": "It has two slow movements"
+     },
+     {
+      "text": "Each is faster than the one before"
+     },
+     {
+      "text": "All three are in the same key"
+     }
+    ],
+    "answer": 2,
+    "fact": "There is no slow movement after the first, so the concerto is more like a symphony without its first movement.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "saint-saens-piano-concerto-2"
+    ]
+   },
+   {
+    "id": "saint-saens-piano-concerto-2-q5",
+    "format": "four",
+    "difficulty": "medium",
+    "piece": "saint-saens-piano-concerto-2",
+    "topic": null,
+    "prompt": "The second movement of Saint-Saëns’s Piano Concerto No. 2, a light scherzo, opens with a surprise. What do you hear first?",
+    "options": [
+     {
+      "text": "A trumpet fanfare"
+     },
+     {
+      "text": "A long flute solo"
+     },
+     {
+      "text": "The piano alone, very loud"
+     },
+     {
+      "text": "A plucked chord and timpani taps"
+     }
+    ],
+    "answer": 3,
+    "fact": "At the premiere only this scherzo pleased at once: Saint-Saëns recalled that the first movement was found incoherent, the finale a failure.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "saint-saens-piano-concerto-2"
+    ]
+   }
+  ],
   "saint-saens-symphony-3": [
    {
     "id": "saint-saens-symphony-3-q1",

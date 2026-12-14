@@ -25197,6 +25197,163 @@
     ]
    }
   ],
+  "saint-saens-piano-concerto-2": [
+   {
+    "id": "saint-saens-piano-concerto-2-q1",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "saint-saens-piano-concerto-2",
+    "topic": null,
+    "prompt": "Saint-Saëns schrieb sein Klavierkonzert Nr. 2 in Eile, für ein Konzert in Paris im Mai 1868. Wie lange brauchte er?",
+    "options": [
+     {
+      "text": "Drei Tage"
+     },
+     {
+      "text": "Siebzehn Tage"
+     },
+     {
+      "text": "Drei Monate"
+     },
+     {
+      "text": "Ein ganzes Jahr"
+     }
+    ],
+    "answer": 1,
+    "fact": "Anton Rubinstein wollte in Paris zum ersten Mal als Dirigent auftreten, mit Saint-Saëns als Solisten; bis zum Konzert blieben etwa drei Wochen.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "saint-saens-piano-concerto-2"
+    ]
+   },
+   {
+    "id": "saint-saens-piano-concerto-2-q2",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "saint-saens-piano-concerto-2",
+    "topic": null,
+    "prompt": "Wie beginnt Saint-Saëns’ Klavierkonzert Nr. 2?",
+    "options": [
+     {
+      "text": "Das Klavier allein, wie bei Bach"
+     },
+     {
+      "text": "Mit einer lauten Orchesterfanfare"
+     },
+     {
+      "text": "Mit leisen Paukenschlägen"
+     },
+     {
+      "text": "Mit einer langen Melodie der Celli"
+     }
+    ],
+    "answer": 0,
+    "fact": "Dasselbe bachsche Präludium kehrt am Ende des ersten Satzes wieder, zuerst als Eröffnung, dann als Abschied.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "saint-saens-piano-concerto-2"
+    ]
+   },
+   {
+    "id": "saint-saens-piano-concerto-2-q3",
+    "format": "four",
+    "difficulty": "friendly",
+    "piece": "saint-saens-piano-concerto-2",
+    "topic": null,
+    "prompt": "Einem berühmten Bonmot zufolge beginnt Saint-Saëns’ Klavierkonzert Nr. 2 mit Bach. Mit wem endet es?",
+    "options": [
+     {
+      "text": "Beethoven"
+     },
+     {
+      "text": "Chopin"
+     },
+     {
+      "text": "Wagner"
+     },
+     {
+      "text": "Offenbach"
+     }
+    ],
+    "answer": 3,
+    "fact": "Das Bonmot wird dem Pianisten Zygmunt Stojowski zugeschrieben; das Finale ist ein atemloser Tanz in Triolen, oft als Tarantella beschrieben.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "saint-saens-piano-concerto-2"
+    ]
+   },
+   {
+    "id": "saint-saens-piano-concerto-2-q4",
+    "format": "four",
+    "difficulty": "medium",
+    "piece": "saint-saens-piano-concerto-2",
+    "topic": null,
+    "prompt": "Was ist an der Folge der drei Sätze in Saint-Saëns’ Klavierkonzert Nr. 2 ungewöhnlich?",
+    "options": [
+     {
+      "text": "Der langsame Satz steht am Schluss"
+     },
+     {
+      "text": "Es hat zwei langsame Sätze"
+     },
+     {
+      "text": "Jeder ist schneller als der vorige"
+     },
+     {
+      "text": "Alle drei stehen in derselben Tonart"
+     }
+    ],
+    "answer": 2,
+    "fact": "Nach dem ersten gibt es keinen langsamen Satz mehr; das Konzert gleicht eher einer Sinfonie ohne ersten Satz.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "saint-saens-piano-concerto-2"
+    ]
+   },
+   {
+    "id": "saint-saens-piano-concerto-2-q5",
+    "format": "four",
+    "difficulty": "medium",
+    "piece": "saint-saens-piano-concerto-2",
+    "topic": null,
+    "prompt": "Der zweite Satz von Saint-Saëns’ Klavierkonzert Nr. 2, ein leichtes Scherzo, beginnt mit einer Überraschung. Was hörst du zuerst?",
+    "options": [
+     {
+      "text": "Eine Trompetenfanfare"
+     },
+     {
+      "text": "Ein langes Flötensolo"
+     },
+     {
+      "text": "Das Klavier allein, sehr laut"
+     },
+     {
+      "text": "Gezupfter Akkord und leise Pauken"
+     }
+    ],
+    "answer": 3,
+    "fact": "Bei der Uraufführung gefiel nur dieses Scherzo sofort; den ersten Satz, so Saint-Saëns, fand man zusammenhanglos, das Finale missraten.",
+    "verdict": null,
+    "quote": null,
+    "clue": null,
+    "image": null,
+    "links": [
+     "saint-saens-piano-concerto-2"
+    ]
+   }
+  ],
   "saint-saens-symphony-3": [
    {
     "id": "saint-saens-symphony-3-q1",
