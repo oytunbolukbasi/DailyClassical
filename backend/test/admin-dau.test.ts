@@ -4,7 +4,7 @@ import { test } from "node:test";
 process.env.ADMIN_EMAILS ??= "admin@example.com";
 process.env.JWT_SECRET ??= "test-secret-test-secret-test-secret-123";
 process.env.DATABASE_URL ??= "postgres://user:pass@localhost:5432/none";
-const { admin, dauRangeOf, weekly } = await import("../src/routes/admin.js");
+const { admin, chart, dauRangeOf, weekly } = await import("../src/routes/admin.js");
 
 const range = (q: Record<string, string>) => dauRangeOf((k) => q[k]);
 
@@ -28,4 +28,12 @@ test("weekly averages count back from the last day", () => {
 
 test("the chart needs a session", async () => {
   assert.equal((await admin.request("/admin/dau?r=all")).status, 401);
+});
+
+test("every bar shows its count, flat or upright", () => {
+  for (const [n, upright] of [[30, false], [55, false], [90, true], [120, true]] as const) {
+    const svg = String(chart(Array.from({ length: n }, (_, i) => ({ day: "2026-12-01", n: 100 + i }))));
+    assert.equal(svg.match(/class="val/g)?.length, n, `${n} days`);
+    assert.equal(svg.includes("rotate(-90)"), upright, `${n} days`);
+  }
 });

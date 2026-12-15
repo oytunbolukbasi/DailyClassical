@@ -67,6 +67,8 @@ Son güncelleme: 15 Aralık 2026. **[Claude]** kod ve içerik tarafı, **[Oytun]
 
 ### Pazarlama ve reklam
 
+- **[Oytun] Yeni indirme kreatifi seçimi (15 Aralık):** dört yalın fikir, TR/EN, akış ve hikâye boyu: https://claude.ai/artifact/S4xTUEMs15W8Wqjg1CgLyn (kaynak `design/app-store/round4/set2`, commit edilmedi). Seçilenler Meta'ya eklenecek. Kural: yalın, uygulamadan gerçek ekran; illüstrasyon ve quiz yok.
+- **[Oytun + Claude] Claude iPhone KPI widget'ı:** tasarım `design/claude-widget`'ta, örnek sayılarla; canlı verinin nereden geleceği kararlaştırılacak.
 - **[Oytun + Claude] Ay sonu reklam değerlendirmesi:** TR/EN reklam setleri 1 Ocak 2027 00:00'da bitiyor, uzatmak Oytun'un kararı. Figure öne çıkarmasının sonuçları (profil ziyareti, ASC'de İngilizce ülkeler).
 - **Coda:** kalan push'lar 18 Aralık 20:00 ve 30 Aralık 20:00 ("Yarın son gün"); uygulama içi kartlar 31 Aralık 23:59'a kadar. **[Claude]** RevenueCat'te CODA26 satışlarını izlemek; 31 Aralık'tan sonra Instagram profil bağlantısını kaldırmak ve `/coda`'yı `/app`'e yönlendirmeyi düşünmek.
 - **[Claude] Instagram:** 6. hafta (21–27 Aralık) gönderi ve hikâyeleri (Fable tasarlar, artifact'te onay, Business Suite'te planlama); biten haftalar `marketing/instagram/archive/` altına taşınır.

@@ -196,7 +196,7 @@ const DAU_PRESETS = { "1m": { label: "1 ay", days: 30 }, "3m": { label: "3 ay", 
 type DauPreset = keyof typeof DAU_PRESETS;
 type DauRange = { preset: DauPreset } | { from: string; to: string };
 /** Above this many days a bar per day gets too thin to read: each bar is a week's average. */
-const DAU_DAILY_MAX = 200;
+const DAU_DAILY_MAX = 120;
 
 const isDay = (d: string | undefined): d is string =>
   !!d && /^\d{4}-\d{2}-\d{2}$/.test(d) && !Number.isNaN(Date.parse(d)) && new Date(d).toISOString().startsWith(d);
@@ -503,16 +503,23 @@ function linkFilterForm(f: LinkFilter, options: LinkOption[]) {
   </form>`;
 }
 
-function chart(series: { day: string; n: number }[], unit = "aktif kullanıcı", label = "Son 30 günde günlük aktif kullanıcı") {
+/** Every bar carries its count: the type shrinks with the bar, and turns upright once a flat number no longer fits. */
+export function chart(series: { day: string; n: number }[], unit = "aktif kullanıcı", label = "Son 30 günde günlük aktif kullanıcı") {
   const w = 720, h = 160, gap = series.length > 120 ? 0.75 : series.length > 60 ? 1 : 2, bw = w / series.length - gap;
   const r = Math.min(4, bw / 3);
   const max = Math.max(1, ...series.map((s) => s.n));
+  const digits = 0.62 * fmt.format(max).length, flat = Math.min(8.5, (bw + gap) * 0.87 / digits);
+  const upright = flat < 5.5, size = upright ? Math.min(8.5, (bw + gap) * 0.95) : flat;
+  const top = upright ? Math.max(20, size * digits + 7) : 20;
+  const val = (x: number, y: number, n: number) => upright
+    ? `<text transform="translate(${(x + size * 0.36).toFixed(2)},${(y - 3).toFixed(2)}) rotate(-90)" class="val up" style="font-size:${size.toFixed(2)}px">${fmt.format(n)}</text>`
+    : `<text x="${x}" y="${y - 4}" class="val" style="font-size:${size.toFixed(2)}px">${fmt.format(n)}</text>`;
   const bars = series.map((s, i) => {
-    const bh = s.n ? Math.max(2, (s.n / max) * (h - 20)) : 0;
+    const bh = s.n ? Math.max(2, (s.n / max) * (h - top)) : 0;
     const x = i * (bw + gap), y = h - bh;
     return `<g class="bar"><rect class="hit" x="${x}" y="0" width="${bw + gap}" height="${h}"/>`
       + (bh ? `<path d="M${x},${h} V${y + r} q0,${-r} ${r},${-r} h${bw - 2 * r} q${r},0 ${r},${r} V${h} Z"/>` : "")
-      + (s.n && bw >= 15 ? `<text x="${x + bw / 2}" y="${y - 4}" class="val">${fmt.format(s.n)}</text>` : "")
+      + (s.n ? val(x + bw / 2, y, s.n) : "")
       + `<title>${dayLabel(s.day)}: ${fmt.format(s.n)} ${unit}</title></g>`;
   }).join("");
   return raw(`<svg viewBox="0 0 ${w} ${h + 18}" role="img" aria-label="${label}" class="chart">
@@ -925,6 +932,7 @@ code{font:12px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;word-break:break-
 .chart .axis{stroke:var(--rule)}
 .chart .tick{font:11px -apple-system,system-ui,sans-serif;fill:var(--ink3)}
 .chart .val{font:600 8.5px -apple-system,system-ui,sans-serif;fill:var(--ink2);text-anchor:middle;font-variant-numeric:tabular-nums}
+.chart .val.up{text-anchor:start}
 .scroll{overflow-x:auto;background:var(--surface);border-radius:16px;box-shadow:0 0 0 .5px var(--rule)}
 table{width:100%;border-collapse:collapse;font-size:14px}
 th,td{text-align:left;padding:10px 14px;border-bottom:.5px solid var(--rule);vertical-align:top}
