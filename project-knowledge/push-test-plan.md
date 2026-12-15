@@ -1,6 +1,8 @@
 # Push ve uygulama içi mesaj: cihaz test planı (1.4)
 
-Ortam: canlı backend (Railway, APNS_KEY_ID ve APNS_PRIVATE_KEY tanımlı), iPhone'da Ad Hoc imzalı 1.4 (14) (production APNs; Xcode build'leri sandbox olduğu için push almaz). Gönderimler /admin/messages › "Test cihazlarına şimdi gönder" ile.
+> Yalnız iOS. Android'de sunucudan push ve uygulama içi kart henüz yok; FCM gelince bu liste onun için de uygulanacak. Push altyapısı değişince yeniden kullanılır.
+
+Ortam: canlı backend (Railway, APNS_KEY_ID ve APNS_PRIVATE_KEY tanımlı), iPhone'da Ad Hoc imzalı build (liste ilk kez 1.4 (14) ile kullanıldı) (production APNs; Xcode build'leri sandbox olduğu için push almaz). Gönderimler /admin/messages › "Test cihazlarına şimdi gönder" ile.
 
 ## 0. Hazırlık
 - [x] Panel › Test cihazları › kendi e-postana davet; e-postadaki bağlantıyı iPhone'da aç → DailyClassical açılır, "Bu iPhone artık test cihazı" bildirimi.

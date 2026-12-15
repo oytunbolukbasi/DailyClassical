@@ -1,14 +1,22 @@
 # DailyClassical
 
 One great work a day, with a listening guide you follow while the music plays.
-Native iOS (SwiftUI, Liquid Glass), English and Turkish.
+Native apps for iOS (SwiftUI, Liquid Glass) and Android (Kotlin, Jetpack Compose), in English, Turkish and German.
 
 | Folder | What lives there |
 | --- | --- |
-| `ios/` | SwiftUI app (XcodeGen, `ios/project.yml`) |
-| `backend/` | API (Node + Hono + Drizzle) on Railway, Neon Postgres; landing page and legal pages |
-| `content/` | Piece guides (`en|tr/pieces/*.md`), glossary, composers, paintings, schedule, research notes |
-| `design/` | App icon, SVG icon set, App Store assets, landing page design |
-| `project-knowledge/` | **All documentation:** `project_information.md` (product, infrastructure, commands, content guide, App Store, design), `content_status.md` (catalogue, stop timing, release plan), `backlog.md` (open work) |
+| `ios/` | SwiftUI app, widget and notification extension (XcodeGen, `ios/project.yml`) |
+| `android/` | Compose app; on the `feature/android` branch until the first production release |
+| `backend/` | API, admin panel, landing page and legal pages (Node, TypeScript, Hono, Drizzle) on Railway, with Neon Postgres |
+| `content/` | Piece guides (`en|tr|de/pieces/*.md`), glossary, composers, paintings, quiz, composer stories, schedule, research notes |
+| `design/` | App icon, SVG icon set, store assets, landing page design |
+| `marketing/` | Instagram and campaign sources |
+| `project-knowledge/` | Documentation: `project_information.md` (product, stack, infrastructure, commands, content guide, stores, design), `content_status.md` (catalogue, release plan), `backlog.md` (open work, decisions, release history) |
 
-Quick start: `cd backend && npm install && npm run content:build && npm run dev`; `cd ios && xcodegen generate`. Details in `project-knowledge/project_information.md`.
+Quick start:
+
+- **Backend:** `cd backend && npm install && npm run content:build && npm run dev`
+- **iOS:** `cd ios && xcodegen generate`, then open `DailyClassical.xcodeproj`
+- **Android:** `cd android && ./gradlew :app:assembleDebug`
+
+Details are in `project-knowledge/project_information.md`. Working rules for coding agents are in `CLAUDE.md`.

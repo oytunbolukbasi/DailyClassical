@@ -5,7 +5,7 @@ Son güncelleme: 15 Aralık 2026. **[Claude]** kod ve içerik tarafı, **[Oytun]
 ## Durum (15 Aralık)
 - **iOS, yayında: 1.7 (17), 14 Aralık'tan beri** (Apple 14 Aralık'ta onayladı; `/v1/config` latestVersion 1.7). İçinde Günün Quiz'i (günlük quiz ücretsiz, hızlı quiz Premium, seri, ayrı quiz bildirimi), Bestecinin Serüveni (216 an ve efsane, TR/EN/DE; her bestecinin bir anı ve bütün efsaneler ücretsiz) ve Keşfet'te iki kart. Önceki sürüm 1.6 (16, 5 Aralık): Almanca, AB/BK/İsviçre reklam ölçümü onay ekranı, Impressum ve iletişim formu, test cihazlarına bütün katalog, `wind-concerto` türü (eserler henüz taşınmadı).
 - **Android:** `feature/android` dalı (origin'de 0.2.0'a kadar; 0.2.1 ve 0.2.2 commit'leri, 37accfd … ff9996e, push edilmedi). Play'deki 11 kurulum adımı bitti (PEGI 3 / E10+). Kapalı test (Alpha) 0.2.0 ile 14 Aralık'ta Google incelemesine gönderildi (genelde 7 günden kısa). 0.2.1 (3) (ücretsiz katman + geçici paywall) Play internal'da (14 Aralık); 0.2.2 (4) Firebase App Distribution'da (15 Aralık): besteci sayfasında Serüven bölümü, "Eseri aç" doğrudan esere gider, durum çubuğu simgeleri. Production erişimi için 12 test kullanıcısı × 14 gün kesintisiz gerekiyor; listede şimdilik 2 kişi var.
-- **Reklam (bugün açık olanlar):** Meta "DailyClassical TR - Yükleme 2" ₺250/gün ve "DailyClassical EN - Install" ₺250/gün (kampanya bütçesi; reklam setleri 1 Ocak 2027 00:00'da bitiyor). EN "Figure" reel'inin öne çıkarılması ₺200/gün, 31 Aralık'a kadar (14 Aralık 20:30'da Meta incelemesinde). Toplam ₺700/gün. Kapalı: bütün DE kampanyaları, Google Ads DE YouTube (10 Aralık), Apple Ads (25 Kasım). Coda teklif kodu (CODA26) 31 Aralık'a kadar geçerli.
+- **Reklam (bugün açık olanlar):** Meta "DailyClassical TR - Yükleme 2" ₺250/gün ve "DailyClassical EN - Install" ₺250/gün (kampanya bütçesi; reklam setleri 1 Ocak 2027 00:00'da bitiyor). İki sette de 15 Aralık'tan beri eski reklamın yanında yeni Dalga reklamı var ("Bu tablonun bir müziği var."). EN "Figure" reel'inin öne çıkarılması ₺200/gün, 31 Aralık'a kadar (aktif). Toplam ₺700/gün. Kapalı: bütün DE kampanyaları, Google Ads DE YouTube (10 Aralık), Apple Ads (25 Kasım). Coda teklif kodu (CODA26) 31 Aralık'a kadar geçerli.
 - **İçerik:** katalog 223 eser, 62 besteci. Takvim 9 Kasım 2026'dan 25 Ocak 2027'ye (78 gün). Sıradaki ekleme 26 Ocak'tan itibaren; son tarih 10 Ocak (bildirimler 14 gün ileriyi adlandırıyor; hatırlatma görevi `dailyclassical-schedule-append-jan` 10 Ocak 10:00'da). Instagram'da 5. haftanın (14–20 Aralık) 7 gönderisi 19:00'a planlı.
 
 ## Açık işler
@@ -45,7 +45,6 @@ Son güncelleme: 15 Aralık 2026. **[Claude]** kod ve içerik tarafı, **[Oytun]
 - **[Claude]** Engage: uygulama içi test kartı (`/admin/messages/inapp/test`) Premium kitle filtresini atlamıyor; Premium test telefonu kartı yalnız "Herkes" kitlesiyle görüyor. Hata, düzeltme onaylanmadı.
 - **[Oytun]** Netmera'nın uygulama içi özelliklerinden esinlenen gösterim iyileştirme brief'i. Gelene kadar uygulama içi mantığa dokunulmaz; yukarıdaki hata da onunla birlikte.
 - **[Claude]** Engage'de zamanlanmış kartların başlangıç ve bitiş saatini düzenleme (bugün yalnız Kapat/Arşivle var).
-- **[Claude]** Kullanılmayan `/v1/quiz/archive` uç noktasını kaldırmak (Tur 4'te arşiv uygulamadan çıktı).
 - **Kullanıcı sayısı artınca:** kaldırma/kayıp analitiği (App Store Connect "Deletions", APNs'te geçersiz olan token'ları silmek yerine işaretlemek, "30+ gündür pasif" kutusu).
 
 ### İçerik
@@ -67,8 +66,8 @@ Son güncelleme: 15 Aralık 2026. **[Claude]** kod ve içerik tarafı, **[Oytun]
 
 ### Pazarlama ve reklam
 
-- **[Oytun + Claude] Yeni indirme kreatifi Meta'ya eklenecek (15 Aralık):** seçilen "Bu tablonun bir müziği var. / Her gün bir klasik eser." (EN "This painting has a soundtrack. / One classical work a day."), akış ve hikâye: https://claude.ai/artifact/S4xTUEMs15W8Wqjg1CgLyn (kaynak `design/app-store/round4/set2`, commit edilmedi). Kural: yalın, uygulamadan gerçek ekran; illüstrasyon ve quiz yok.
-- **[Oytun + Claude] Claude iPhone KPI widget'ı:** tasarım `design/claude-widget`'ta (commit edilmedi). Canlı veri `backend/src/routes/kpi-connector.ts`'ten: Claude'a özel, salt okunur bağlantı (`https://www.dailyclassical.co/mcp`, giriş paneldeki kodla, `/admin/connect` izin ekranı). Yayına çıkınca: Oytun bağlantıyı Claude ayarlarından ekler, sonra widget ona bağlanıp yayınlanır. Jetonlar saklanmaz; erişimi kesmek için adres `ADMIN_EMAILS`'ten çıkarılır.
+- **[Claude] Dalga reklamlarını izlemek:** TR-6 "Dalga" ve EN-6 "Wave" 15 Aralık'ta yayına gönderildi (bütçe aynı; Meta incelemesinde). 22 Aralık'a kadar hiçbir şeye dokunulmaz; sonra eski TR-1 / EN-1 ile kurulum başına maliyet karşılaştırılır. Kaynak `design/app-store/round4/set2` (commit edilmedi), tuval https://claude.ai/artifact/S4xTUEMs15W8Wqjg1CgLyn.
+- **[Claude] Claude iPhone KPI widget'ı:** canlı veri bağlantısı yayında (`https://www.dailyclassical.co/mcp`, salt okunur, 58b265b). Kalan: widget'ı (`design/claude-widget`, commit edilmedi) bağlantıya geçirip Oytun'un telefonu için yayınlamak. Ayrıntı `project_information.md` §2.
 - **[Oytun + Claude] Ay sonu reklam değerlendirmesi:** TR/EN reklam setleri 1 Ocak 2027 00:00'da bitiyor, uzatmak Oytun'un kararı. Figure öne çıkarmasının sonuçları (profil ziyareti, ASC'de İngilizce ülkeler).
 - **Coda:** kalan push'lar 18 Aralık 20:00 ve 30 Aralık 20:00 ("Yarın son gün"); uygulama içi kartlar 31 Aralık 23:59'a kadar. **[Claude]** RevenueCat'te CODA26 satışlarını izlemek; 31 Aralık'tan sonra Instagram profil bağlantısını kaldırmak ve `/coda`'yı `/app`'e yönlendirmeyi düşünmek.
 - **[Claude] Instagram:** 6. hafta (21–27 Aralık) gönderi ve hikâyeleri (Fable tasarlar, artifact'te onay, Business Suite'te planlama); biten haftalar `marketing/instagram/archive/` altına taşınır.
@@ -80,6 +79,8 @@ Son güncelleme: 15 Aralık 2026. **[Claude]** kod ve içerik tarafı, **[Oytun]
 
 ### Hukuk ve uyum
 
+- **[Oytun]** GitHub deposunun görünürlüğü (bugün herkese açık): gizliye alma kararı. Önce Railway bağlantısı ve GitHub Actions kotası kontrol edilir.
+- **[Claude]** Gizlilik politikası (EN/TR/DE): anonim sayaçlar bölümünde 1.7'den beri toplanan quiz ve Serüven sayıları yazmıyor. Android paragrafıyla birlikte eklenmeli; metin Oytun'un onayına.
 - **[Oytun]** Kullanım koşulları ve gizlilik metinlerinin avukat ya da KVKK danışmanınca okunması.
 - Hesap silme e-postası (F12), RevenueCat kaydı ve saklama süreleri (F16): güvenlik bölümünde. Android gizlilik paragrafı ve satıcı beyanı: Android'de.
 
@@ -164,7 +165,7 @@ Kalanlar:
 
 **Reklam ve pazarlama**
 - Para harcatan her adım (yayına alma, bütçe, öne çıkarma) Oytun'un açık onayıyla. Ödeme yöntemi ve girişler Oytun'da.
-- Meta'da her düzenleme öğrenmeyi sıfırlar: düzenlemeler tek seferde toplanır, sonra ~7 gün dokunulmaz. Yeni uygulama kampanyası teslimata ~1 günde başlayabilir; yeniden kurmadan önce o günün harcamasına bakılır. Yeni kampanya SKAN ayarından sonra kurulur ya da çalışan bir kampanyadan kopyalanır.
+- Meta'da her düzenleme öğrenmeyi sıfırlayabilir: düzenlemeler tek seferde toplanır, sonra ~7 gün dokunulmaz. Yeni uygulama kampanyası teslimata ~1 günde başlayabilir; yeniden kurmadan önce o günün harcamasına bakılır. Yeni kampanya SKAN ayarından sonra kurulur ya da çalışan bir kampanyadan kopyalanır.
 - Ads Manager: oluşturma sihirbazı her reklama "İlgili medya"yı sessizce geri ekler, her seferinde silinir. Seçerek yayın için editörü kapatıp üst çubuktaki "Gözden Geçir ve Yayınla" listesi kullanılır.
 - Öne çıkarma Business Suite'ten (Instagram uygulaması iOS uygulama içi satın alma ücreti ekliyor). Lisanslı müzikli reel öne çıkarılamaz.
 - Kampanya bağlantıları: `https://apps.apple.com/app/apple-store/id6820556910?pt=129257819&ct=<etiket>&mt=8` (`ct` serbest, en fazla 30 karakter). Kullanılanlar: `ig-bio`, `ig-story-tr`, `ig-story-en`, `ig-post-tr`, `ig-post-en`, `site`, `youtube-de`. Ayrıca `dailyclassical.co/app` ve `/coda` sayılan yönlendirmeler (UTM'li, panelde).
@@ -174,15 +175,15 @@ Kalanlar:
 - Sırlar (veritabanı adresleri, anahtarlar, token'lar, `.p8`) repoya, commit'e ya da sohbete girmez.
 - Kök alan adı Cloudflare'de; `dailyclassical.co` Cloudflare Worker `dailyclassical-apex` ile çalışıyor (Railway planı üçüncü özel alan adına izin vermiyor). hello@ Cloudflare Email Routing ile Oytun'a gelir.
 - Railway logları Chrome'dan okunur (proje › DailyClassical › Deployments › View logs); railway CLI yok.
-- Dokümanlar `project-knowledge/`'daki dosyalarda tutulur; yeni doküman açılmaz.
+- Dokümanlar `project-knowledge/`'daki dosyalarda tutulur; yeni doküman açılmaz. Ajanların çalışma kuralları kökteki `CLAUDE.md`'de.
 
 ## Reklam
 
 **Hesaplar:** Meta Business portföyü "Oytun Bolukbasi" (548834825812965), reklam hesabı DailyClassical (1879665749888643, TRY, İstanbul). Facebook Sayfası DailyClassical ↔ Instagram @dailyclassical.co. Meta for Developers uygulaması DailyClassical (App ID 1661415735766563, Live). Meta SDK 1.2'den beri uygulamada, sınırlı modda (ATT yok, IDFA yok); M2 kararıyla yalnız ATT izniyle başlayacak. Apple Ads (Advanced) ve Google Ads hesapları duruyor.
 
-**Açık kampanyalar (14 Aralık):**
-- Meta "DailyClassical TR - Yükleme 2", reklam seti "TR - Instagram 2" (Türkiye): ₺250/gün, TR-1 "Her gün bir eser". Bitiş 1 Ocak 2027 00:00. En düşük iOS 26.0.
-- Meta "DailyClassical EN - Install", reklam seti "EN - Instagram" (Avrupa, ABD, Kanada, Yeni Zelanda; TR, DE, AT, CH hariç; Avustralya reklamveren doğrulaması yüzünden 6 Aralık'ta çıkarıldı): ₺250/gün, EN-1 "One piece a day". Bitiş 1 Ocak 2027 00:00. En düşük iOS 26.0.
+**Açık kampanyalar (15 Aralık):**
+- Meta "DailyClassical TR - Yükleme 2", reklam seti "TR - Instagram 2" (Türkiye): ₺250/gün, TR-1 "Her gün bir eser" ve TR-6 "Dalga". Bitiş 1 Ocak 2027 00:00. En düşük iOS 26.0.
+- Meta "DailyClassical EN - Install", reklam seti "EN - Instagram" (Avrupa, ABD, Kanada, Yeni Zelanda; TR, DE, AT, CH hariç; Avustralya reklamveren doğrulaması yüzünden 6 Aralık'ta çıkarıldı): ₺250/gün, EN-1 "One piece a day" ve EN-6 "Wave". Bitiş 1 Ocak 2027 00:00. En düşük iOS 26.0.
 - Instagram öne çıkarma, EN "Figure" reel'i (Bach Prelude): profil ziyareti hedefi, kitle "EN - Klassik 35+ kadın" (ABD, BK, Kanada, Avustralya, Yeni Zelanda, İrlanda; Advantage+ kitle açık), ₺200/gün × 17 gün, 31 Aralık'a kadar (₺3.400 + KDV).
 - Durdurulmuş: DE (DACH görsel, DE video), Google Ads "DailyClassical DE - YouTube Video", Apple Ads "DC Search - TR" ve "DC Search - UK" (30 günde ~$43, 11 kurulum).
 
@@ -216,7 +217,7 @@ Kalanlar:
 
 ## Yayın geçmişi
 
-- **1.7 (17), 14 Aralık 2026 onaylandı** (yayın bekliyor). Günün Quiz'i, Bestecinin Serüveni (DE "Lebenswege"), Keşfet'te iki kart, ayrı quiz bildirimi; admin Dashboard'da quiz ve Serüven sayaçları. Backend 0b04d4b, içerik 530ad87, iOS 5c1c086.
+- **1.7 (17), 14 Aralık 2026.** Günün Quiz'i, Bestecinin Serüveni (DE "Lebenswege"), Keşfet'te iki kart, ayrı quiz bildirimi; admin Dashboard'da quiz ve Serüven sayaçları. Backend 0b04d4b, içerik 530ad87, iOS 5c1c086.
 - **1.6 (16), 5 Aralık.** Almanca (217 eser, 157 terim), AB reklam ölçümü onay ekranı, Impressum ve iletişim formu, test cihazlarına sunucudan bütün katalog, `wind-concerto` türü (dd6cd98 … 74ddcab, b3f95e8).
 - **1.5 (15), 28 Kasım.** Ara sekmesinde Keşfet (Besteciler / Dönemler / Türler), uygulama içi "Kod kullan", Keşfet deeplink'leri, hatırlatma görseli düzeltmesi (cfeac78, 6528ef1).
 - **1.4 (14), 25 Kasım'da gönderildi, 28 Kasım itibarıyla yayında.** Kendi push ve uygulama içi mesaj sistemimiz (APNs, /admin Engage); OneSignal'lı 1.4 (13) geri çekildi. Besteci sayfasında "DailyClassical'da" büyük harfe çevrilmiyor.
@@ -229,6 +230,7 @@ Kalanlar:
 
 ## Tamamlananlar (özet)
 
+- **15 Aralık:** Claude KPI bağlantısı (58b265b), Dashboard grafiğinde tarih aralığı ve çubuk üstü sayılar (ee64c17, a386a86), Dalga reklamları. Dokümanlar güncellendi: iki platform, teknoloji listesi, uç noktalar, ekranlar; `CLAUDE.md` eklendi.
 - **13–14 Aralık:** Android 0.1.0 → 0.2.1 (bütün sekmeler, e-posta hesabı, Quiz ve Serüven), Play kurulumu ve kapalı test gönderimi. Web'den e-postayla hesap silme (60dcfca). Admin Premium kutusu iadeleri düşüyor ve Lifetime/aylık ayrı (08f3257, fc0de06). 12b partisi (223 eser; a43ae90), Say *İstanbul Senfonisi* 14 Aralık'ta (384d9e4). Güvenlik denetimi.
 - **12–13 Aralık:** 1.7 içeriği: 1.426 quiz sorusu, 216 Serüven anı ve efsanesi, her biri için kanca illüstrasyonu (Higgsfield).
 - **6 Aralık:** takvim 29 Aralık – 24 Ocak eklendi (248306e).
