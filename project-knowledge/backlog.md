@@ -52,7 +52,7 @@ Son güncelleme: 14 Aralık 2026. **[Claude]** kod ve içerik tarafı, **[Oytun]
   - 12b partisinin takvim dışı 5 eseri: R. Strauss piyano dörtlüsü ve *Sinfonia domestica*, Erkin 2. Senfoni, Schmidt 4. Senfoni, Saint-Saëns 2. Piyano Konçertosu. Schmidt'in eseri takvime girince doğum günü "12-22" geri yazılır.
   - Doğum günleri: Lalo *Symphonie espagnole* 27 Ocak'ta ya da önce; Corelli 17 Şubat'tan önce; Erkin Keman Konçertosu 14 Mart'ta; Bartók 25 Mart'tan önce.
   - Mozart Requiem (14 bölüm): önce Engage › Sürümler'de 1.3.1 öncesi sürümlerin payına bakılır. Op. 131: IV. bölüm zamanlaması zayıf, sonraya.
-- **[Claude] Quiz soruları:** yeni eserlerin eser soruları takvim eklemesiyle aynı partide yazılır. 12b'nin 6 eserinde eser sorusu yok (`content/quiz/pieces` 217 dosya, katalog 223). Say'ın *İstanbul Senfonisi* 14 Aralık'ta takvimde; o günün 5 sorusu genel havuzdan doluyor.
+- **[Claude] Quiz soruları:** yeni eserlerin eser soruları takvim eklemesiyle aynı partide yazılır. Katalogdaki 223 eserin hepsinde eser sorusu var (12b'nin 6 eseri 15 Aralık'ta eklendi).
 - **[Claude] `wind-concerto` taşınması (1.6 yaygınlaşınca):** `mozart-oboe-concerto`, `mozart-clarinet-concerto`, `mozart-horn-concerto-4`, `haydn-trumpet-concerto`, `albinoni-concerto-op-7-3` dosyalarında (en/tr/de, 15 dosya) `form: concerto` → `form: wind-concerto`, sonra `npm run content:build` ve yayın. `mozart-flute-and-harp-concerto` şimdilik `concerto`. Eski sürümler bilinmeyen türü `.other` okur.
 - **[Oytun]** Serüven 4. dalganın TR/DE başlıkları (`content/seruven/tools/titles.yaml`).
 - **Açık doğrulamalar:**

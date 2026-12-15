@@ -1,6 +1,6 @@
 # İçerik durumu
 
-Son güncelleme: 14 Aralık 2026. Katalog: **223 eser** (takvimdekiler `schedule.yaml`'da, 78 gün; gerisi takvim dışı), 157 sözlük terimi, 62 besteci. 12b partisinin 6 eserinde eser quiz sorusu yok (`content/quiz/pieces` 217 dosya). Proje bilgisi ve içerik yazım rehberi `project_information.md`'de, açık işler `backlog.md`'de.
+Son güncelleme: 15 Aralık 2026. Katalog: **223 eser** (takvimdekiler `schedule.yaml`'da, 78 gün; gerisi takvim dışı), 157 sözlük terimi, 62 besteci. Her eserin 5 quiz sorusu var (1.122 eser sorusu, 334 genel soru). Proje bilgisi ve içerik yazım rehberi `project_information.md`'de, açık işler `backlog.md`'de.
 
 ## Aşamalar
 
