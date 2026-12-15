@@ -17,8 +17,8 @@ android {
         applicationId = "co.dailyclassical.app"
         minSdk = 28
         targetSdk = 36
-        versionCode = 3
-        versionName = "0.2.1"
+        versionCode = 4
+        versionName = "0.2.2"
         buildConfigField("String", "API_BASE_URL", "\"https://api.dailyclassical.co\"")
     }
 
