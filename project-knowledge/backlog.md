@@ -1,16 +1,18 @@
 # Yapılacaklar
 
-Son güncelleme: 14 Aralık 2026. **[Claude]** kod ve içerik tarafı, **[Oytun]** karar ya da hesap erişimi gereken işler. İçerik durumu ve zamanlama `content_status.md`'de, proje bilgisi `project_information.md`'de. Bitmiş işlerin ayrıntısı git geçmişinde.
+Son güncelleme: 15 Aralık 2026. **[Claude]** kod ve içerik tarafı, **[Oytun]** karar ya da hesap erişimi gereken işler. İçerik durumu ve zamanlama `content_status.md`'de, proje bilgisi `project_information.md`'de. Bitmiş işlerin ayrıntısı git geçmişinde.
 
-## Durum (14 Aralık)
+## Durum (15 Aralık)
 - **iOS, yayında: 1.7 (17), 14 Aralık'tan beri** (Apple 14 Aralık'ta onayladı; `/v1/config` latestVersion 1.7). İçinde Günün Quiz'i (günlük quiz ücretsiz, hızlı quiz Premium, seri, ayrı quiz bildirimi), Bestecinin Serüveni (216 an ve efsane, TR/EN/DE; her bestecinin bir anı ve bütün efsaneler ücretsiz) ve Keşfet'te iki kart. Önceki sürüm 1.6 (16, 5 Aralık): Almanca, AB/BK/İsviçre reklam ölçümü onay ekranı, Impressum ve iletişim formu, test cihazlarına bütün katalog, `wind-concerto` türü (eserler henüz taşınmadı).
-- **Android:** `feature/android` dalı (origin'de 0.2.0'a kadar; 0.2.1 commit'leri 37accfd, ae40946, e42dba3 push edilmedi). Play'deki 11 kurulum adımı bitti (PEGI 3 / E10+). Kapalı test (Alpha) 0.2.0 ile 14 Aralık'ta Google incelemesine gönderildi (genelde 7 günden kısa). 0.2.1 (3) (ücretsiz katman + geçici paywall) Firebase App Distribution'da ve Play internal'da (14 Aralık). Production erişimi için 12 test kullanıcısı × 14 gün kesintisiz gerekiyor; listede şimdilik 2 kişi var.
+- **Android:** `feature/android` dalı (origin'de 0.2.0'a kadar; 0.2.1 ve 0.2.2 commit'leri, 37accfd … ff9996e, push edilmedi). Play'deki 11 kurulum adımı bitti (PEGI 3 / E10+). Kapalı test (Alpha) 0.2.0 ile 14 Aralık'ta Google incelemesine gönderildi (genelde 7 günden kısa). 0.2.1 (3) (ücretsiz katman + geçici paywall) Play internal'da (14 Aralık); 0.2.2 (4) Firebase App Distribution'da (15 Aralık): besteci sayfasında Serüven bölümü, "Eseri aç" doğrudan esere gider, durum çubuğu simgeleri. Production erişimi için 12 test kullanıcısı × 14 gün kesintisiz gerekiyor; listede şimdilik 2 kişi var.
 - **Reklam (bugün açık olanlar):** Meta "DailyClassical TR - Yükleme 2" ₺250/gün ve "DailyClassical EN - Install" ₺250/gün (kampanya bütçesi; reklam setleri 1 Ocak 2027 00:00'da bitiyor). EN "Figure" reel'inin öne çıkarılması ₺200/gün, 31 Aralık'a kadar (14 Aralık 20:30'da Meta incelemesinde). Toplam ₺700/gün. Kapalı: bütün DE kampanyaları, Google Ads DE YouTube (10 Aralık), Apple Ads (25 Kasım). Coda teklif kodu (CODA26) 31 Aralık'a kadar geçerli.
 - **İçerik:** katalog 223 eser, 62 besteci. Takvim 9 Kasım 2026'dan 25 Ocak 2027'ye (78 gün). Sıradaki ekleme 26 Ocak'tan itibaren; son tarih 10 Ocak (bildirimler 14 gün ileriyi adlandırıyor; hatırlatma görevi `dailyclassical-schedule-append-jan` 10 Ocak 10:00'da). Instagram'da 5. haftanın (14–20 Aralık) 7 gönderisi 19:00'a planlı.
 
 ## Açık işler
 
 ### Sıradaki iOS sürümü (1.8 adayları)
+
+- **1.8'e girdi, push bekliyor:** `feature/1.8` (21ff7d0), sürüm 1.8 (18). Besteci sayfasından açılan Serüven'de "Eseri aç" artık besteci sayfasına dönmeden doğrudan esere gidiyor; eser zaten açıksa ikinci kez yığılmıyor.
 
 - **[Oytun] Sıradaki büyük özellik kararı:** araştırma sayfası `design/next-feature/index.html` (commit edilmedi; https://claude.ai/artifact/MyK2DXW7UJzFbszbhBb5WR). Kısa liste: A Dinleme Yolları, B Eşlik (kendiliğinden ilerleyen rehber), C Dinleme Defteri + yıl özeti, D Kısa dinleme (Bugün'de tek bölüm). Öneri: 1.8 = Yollar + D + "Dinledim" işareti; 1.9 = Eşlik (2 günlük prototipten sonra); 2.0 = Defter ve Aralık 2027 yıl özeti.
 - **Dinleme Yolları:** kararlar `design/listening-paths/DECISIONS-13-Dec.md`'de (13 madde: Bugün'de yol kapsülü; karşılamada yol seçimi 1.9'a; adım 6–16 dk; kısa başlık "7. Senfoni, II. bölüm"; ilerleme hesapla eşitlenir; yol bildirimi 20:00; DE düğme "Gehört"; widget ilk sürümde yok; Keşfet girişi Ray kartı). Tam akış canvas'ı: https://claude.ai/artifact/VjUFoUh7pwyC5zv4VFgjaf.
@@ -26,7 +28,7 @@ Son güncelleme: 14 Aralık 2026. **[Claude]** kod ve içerik tarafı, **[Oytun]
 ### Android
 
 - **[Oytun]** Kapalı test onaylanınca opt-in bağlantısını paylaşmak ve listeyi 12+ kişiye çıkarmak; 14 gün kesintisiz katılım production'ın önkoşulu.
-- **[Claude]** 0.2.1 commit'lerini Oytun'un onayıyla push etmek. Mozart 40'la yeniden üretilen Play ekran görüntüsü 01 (`design/android/play/out/*/01.png`) yüklenmedi.
+- **[Claude]** 0.2.1 ve 0.2.2 commit'lerini Oytun'un onayıyla push etmek. 0.2.2'de denenmeyenler: Serüven'den farklı bir esere giden bağlantı, koyu mod. Mozart 40'la yeniden üretilen Play ekran görüntüsü 01 (`design/android/play/out/*/01.png`) yüklenmedi.
 - **[Claude] Faz 2 (test sürerken):**
   - Play Billing / RevenueCat. Geçici paywall ve yerel test Premium'un yerine geçer; production'dan önce şart (güvenlik A-1).
   - Google ile giriş ve web üzerinden Apple ile giriş.
