@@ -40,6 +40,7 @@ import androidx.compose.ui.Modifier
 import androidx.compose.ui.draw.clip
 import androidx.compose.ui.graphics.Color
 import androidx.compose.ui.layout.ContentScale
+import androidx.compose.ui.layout.layout
 import androidx.compose.ui.res.painterResource
 import androidx.compose.ui.res.stringResource
 import androidx.compose.ui.semantics.heading
@@ -161,12 +162,15 @@ private fun ComposerSheet(ref: Sheet.ComposerPage, content: ContentRepository, o
                         paragraphs.forEach { RichTextView(it) }
                     }
                 }
+                // The section keeps its own gutter so its strip runs to the sheet's edges.
                 co.dailyclassical.app.ui.seruven.LocalSeruven.current?.let { h ->
-                    co.dailyclassical.app.ui.seruven.SeruvenComposerSection(
-                        content, h.store, ref.id, h.premium,
-                        onOpenStory = { onClose(); h.openStory(it) },
-                        onOpenComposer = { onClose(); h.openComposerJourney(ref.id) },
-                    )
+                    Box(Modifier.bleedGutter()) {
+                        co.dailyclassical.app.ui.seruven.SeruvenComposerSection(
+                            content, h.store, ref.id, h.premium,
+                            onOpenStory = { onClose(); h.openStory(it) },
+                            onOpenComposer = { onClose(); h.openComposerJourney(ref.id) },
+                        )
+                    }
                 }
                 Column(
                     Modifier.padding(top = 28.dp).fillMaxWidth().hairlineTop().padding(top = 20.dp),
@@ -202,6 +206,13 @@ private fun ComposerSheet(ref: Sheet.ComposerPage, content: ContentRepository, o
             Box(Modifier.align(Alignment.TopCenter).padding(top = 10.dp).size(36.dp, 5.dp).clip(CircleShape).background(Color.White.copy(alpha = 0.7f)))
         }
     }
+}
+
+/** Full sheet width inside a column padded by the page gutter. */
+private fun Modifier.bleedGutter(): Modifier = layout { measurable, constraints ->
+    val gutter = Spacing.pageGutter.roundToPx()
+    val placeable = measurable.measure(constraints.copy(minWidth = 0, maxWidth = constraints.maxWidth + gutter * 2))
+    layout(constraints.maxWidth, placeable.height) { placeable.place(-gutter, 0) }
 }
 
 private val FACT_KEYS = setOf("born", "died", "symphonies", "bestKnownFor")

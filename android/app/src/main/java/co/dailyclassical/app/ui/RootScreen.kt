@@ -168,11 +168,15 @@ fun RootScreen(app: co.dailyclassical.app.DailyClassicalApp) {
     androidx.compose.runtime.LaunchedEffect(lifecycle) {
         lifecycle.lifecycle.repeatOnLifecycle(androidx.lifecycle.Lifecycle.State.RESUMED) { app.quiz.refreshIfNewDay(content.language) }
     }
-    /** A piece opened from the quiz or a story: on Keşfet's stack when Keşfet is showing, otherwise on Today (iOS). */
+    /**
+     * A piece opened from the quiz or a story: on the current tab's stack; Settings goes to
+     * Library (iOS AppRouter.openPiece). A piece already on top isn't stacked again.
+     */
     val openPieceFromOverlay = { id: String ->
-        if (tab != Tab.Discover.ordinal) { tab = Tab.Today.ordinal }
+        if (tab == Tab.Settings.ordinal) tab = Tab.Library.ordinal
         access.noteOpened(id, content.todayDay)
-        stacks[tab].add(Route.Piece(id)); Unit
+        if (stacks[tab].lastOrNull() != Route.Piece(id)) stacks[tab].add(Route.Piece(id))
+        Unit
     }
     val goToDiscover = {
         sheet = null; accountSheet = null
@@ -193,7 +197,9 @@ fun RootScreen(app: co.dailyclassical.app.DailyClassicalApp) {
                 quizLaunch = null; goToDiscover(); discoverNav.showSeruven()
                 story = uri.pathSegments.firstOrNull()
             }
-            "piece" -> uri.pathSegments.firstOrNull()?.let { quizLaunch = null; story = null; openPieceFromOverlay(it) }
+            "piece" -> uri.pathSegments.firstOrNull()?.let {
+                quizLaunch = null; story = null; sheet = null; tab = Tab.Today.ordinal; openPieceFromOverlay(it)
+            }
             "premium" -> if (!premium) paywall = true
         }
     }
@@ -308,7 +314,7 @@ fun RootScreen(app: co.dailyclassical.app.DailyClassicalApp) {
             content.language, onUnlock = { app.entitlements.unlockTestPremium() }, onClose = { paywall = false },
         )
     }
-    }
+    // Inside LocalSeruven: the composer sheet shows the composer's stories.
     SheetHost(
         sheet, content, onDismiss = { sheet = null }, onPresent = { sheet = it }, onOpenPiece = { push(Route.Piece(it)) },
         // iOS AppRouter.openGlossaryList: on Library push the list (unless it's showing); elsewhere Library restarts at it.
@@ -318,6 +324,7 @@ fun RootScreen(app: co.dailyclassical.app.DailyClassicalApp) {
             else { library.clear(); library.add(Route.Glossary); tab = Tab.Library.ordinal }
         },
     )
+    }
     when (val a = accountSheet) {
         null -> Unit
         AccountSheet.Prompt -> DCSheet({ accountSheet = null; pendingFavourite = null }, fullHeight = true) {
@@ -365,15 +372,31 @@ private fun Toast(text: String) {
     }
 }
 
-/** Status-bar icon colour for the screen on top (light icons over paintings). */
+private class BarIcons(var darkIcons: Boolean)
+
+/** Screens asking for a status-bar icon colour, the one on top last. */
+private val barIcons = mutableListOf<BarIcons>()
+
+/**
+ * Status-bar icon colour for the screen on top (light icons over paintings). The last screen to
+ * appear wins; when it closes, the one under it gets its colour back.
+ */
 @Composable
 fun SystemBarIcons(darkIcons: Boolean) {
     val view = LocalView.current
     val dark = DC.palette === co.dailyclassical.app.ui.theme.Palette.Dark
-    SideEffect {
-        val window = (view.context as? Activity)?.window ?: return@SideEffect
-        WindowCompat.getInsetsController(window, view).isAppearanceLightStatusBars = darkIcons && !dark
+    val request = remember { BarIcons(darkIcons) }
+    fun apply() {
+        val window = (view.context as? Activity)?.window ?: return
+        val top = barIcons.lastOrNull() ?: return
+        WindowCompat.getInsetsController(window, view).isAppearanceLightStatusBars = top.darkIcons && !dark
     }
+    androidx.compose.runtime.DisposableEffect(request) {
+        barIcons.add(request)
+        apply()
+        onDispose { barIcons.remove(request); apply() }
+    }
+    SideEffect { request.darkIcons = darkIcons; apply() }
 }
 
 @Composable
