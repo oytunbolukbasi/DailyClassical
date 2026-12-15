@@ -74,6 +74,23 @@ final class AppRouter {
         }
     }
 
+    /// True when this piece's page is on top of the current tab's stack.
+    func isShowing(piece id: String) -> Bool {
+        let path: NavigationPath
+        switch tab {
+        case .today: path = todayPath
+        case .library: path = libraryPath
+        case .search: path = searchPath
+        case .settings: return false
+        }
+        guard !path.isEmpty else { return false }
+        // NavigationPath doesn't expose its elements, but two paths compare element by element.
+        var same = path
+        same.removeLast()
+        same.append(PieceRoute(id: id))
+        return same == path
+    }
+
     /// "See all terms in Library". From a piece opened in Library the list is pushed on top, so
     /// Back returns to the piece; from another tab the Library stack starts over at the list.
     func openGlossaryList() {

@@ -87,8 +87,13 @@ enum QuizNavigation {
 
     static func openPiece(_ id: String) {
         guard let router else { return }
+        // A story opened from the composer sheet leaves that sheet under the cover: close it too, so
+        // the link lands on the piece and not back on the composer.
+        router.sheet = nil
         Task {
             try? await Task.sleep(for: .milliseconds(350))
+            // The piece the reader came from is already on screen: showing it again would stack a copy.
+            guard !router.isShowing(piece: id) else { return }
             if router.tab == .search { router.searchPath.append(PieceRoute(id: id)) } else { router.openPiece(id) }
         }
     }

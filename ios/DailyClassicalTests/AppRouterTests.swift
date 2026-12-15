@@ -30,4 +30,17 @@ struct AppRouterTests {
         router.openGlossaryList()
         #expect(router.libraryPath.count == 1)
     }
+
+    @Test("isShowing(piece:) is true only for the piece on top of the current tab")
+    func showingPiece() {
+        let router = AppRouter()
+        #expect(!router.isShowing(piece: "a"))
+        router.openPiece("a")
+        #expect(router.isShowing(piece: "a"))
+        #expect(!router.isShowing(piece: "b"))
+        router.openPiece("b")
+        #expect(!router.isShowing(piece: "a"))
+        router.tab = .library
+        #expect(!router.isShowing(piece: "b"))
+    }
 }
