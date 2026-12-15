@@ -40,7 +40,7 @@ async function noStore(c: Context, next: () => Promise<void>) {
   c.header("X-Robots-Tag", "noindex, nofollow");
 }
 
-const isAdmin = (email: string) => env.ADMIN_EMAILS.includes(email.trim().toLowerCase());
+export const isAdmin = (email: string) => env.ADMIN_EMAILS.includes(email.trim().toLowerCase());
 
 export async function sessionEmail(c: Context): Promise<string | null> {
   const token = getCookie(c, COOKIE);
@@ -72,6 +72,9 @@ async function startSession(c: Context, email: string) {
 
 // ---- Sign-in ----
 
+/** Where to go after the code: the connector's consent page (routes/kpi-connector.ts), else the Panel. */
+export const safeNext = (v: unknown) => (typeof v === "string" && /^\/admin\/connect\?[\x21-\x7e]*$/.test(v) ? v : "");
+
 admin.get("/admin", async (c) => {
   if (env.ADMIN_EMAILS.length === 0) return c.html(page("Yönetim", closedView()), 404);
   const email = await sessionEmail(c);
@@ -94,8 +97,8 @@ admin.get("/admin/dau", async (c) => {
 
 admin.post("/admin/login", async (c) => {
   const form = await c.req.parseBody();
-  const email = String(form.email ?? "").trim().toLowerCase();
-  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return c.html(page("Giriş", loginView("Geçerli bir e-posta adresi girin.")), 400);
+  const email = String(form.email ?? "").trim().toLowerCase(), next = safeNext(form.next);
+  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return c.html(page("Giriş", loginView("Geçerli bir e-posta adresi girin.", next)), 400);
   await enforceRateLimit(c, "adminLogin", email);
   // Same answer whether or not the address is an admin, so the page can't be used to probe.
   if (isAdmin(email)) {
@@ -110,13 +113,13 @@ admin.post("/admin/login", async (c) => {
       await sendAdminCodeEmail(email, code).catch((e) => console.error("admin code email", e));
     }
   }
-  return c.html(page("Kod", codeView(email)));
+  return c.html(page("Kod", codeView(email, undefined, next)));
 });
 
 admin.post("/admin/verify", async (c) => {
   await enforceRateLimit(c, "adminVerify");
   const form = await c.req.parseBody();
-  const email = String(form.email ?? "").trim().toLowerCase();
+  const email = String(form.email ?? "").trim().toLowerCase(), next = safeNext(form.next);
   const code = String(form.code ?? "").replace(/\D/g, "");
   const [row] = await sql<{ code_hash: string; expires_at: Date | string; attempts: number }[]>`
     select code_hash, expires_at, attempts from admin_login_codes where email = ${email}`;
@@ -125,11 +128,11 @@ admin.post("/admin/verify", async (c) => {
     if (row) await sql`update admin_login_codes set attempts = attempts + 1 where email = ${email}`;
     const message = result === "expired" ? "Kodun süresi doldu; yeni kod isteyin."
       : result === "too_many_attempts" ? "Çok fazla deneme; yeni kod isteyin." : "Kod hatalı.";
-    return c.html(page("Kod", codeView(email, message)), 400);
+    return c.html(page("Kod", codeView(email, message, next)), 400);
   }
   await sql`delete from admin_login_codes where email = ${email}`;
   await startSession(c, email);
-  return c.redirect("/admin", 303);
+  return c.redirect(next || "/admin", 303);
 });
 
 admin.post("/admin/logout", (c) => {
@@ -189,7 +192,7 @@ const timed = <T,>(t: Timings, name: string, q: PromiseLike<T>): Promise<T> => {
 };
 const serverTiming = (t: Timings) => Object.entries(t).map(([k, v]) => `${k};dur=${v.toFixed(1)}`).join(", ");
 
-const todayIn = (tz: string) => new Intl.DateTimeFormat("en-CA", { timeZone: tz }).format(new Date());
+export const todayIn = (tz: string) => new Intl.DateTimeFormat("en-CA", { timeZone: tz }).format(new Date());
 
 /** Range of the daily-active chart: the last n days, everything (null), or two chosen days. */
 const DAU_PRESETS = { "1m": { label: "1 ay", days: 30 }, "3m": { label: "3 ay", days: 90 }, "6m": { label: "6 ay", days: 180 }, all: { label: "Lifetime", days: null } } as const;
@@ -218,7 +221,7 @@ export function weekly(series: { day: string; n: number }[]): { day: string; n: 
 }
 
 /** Days before the first one with data are left out, so 3 ay on a young app isn't mostly empty. */
-async function loadDau(range: DauRange) {
+export async function loadDau(range: DauRange) {
   const today = todayIn(TZ);
   const days = "preset" in range ? DAU_PRESETS[range.preset].days : null;
   const from = "from" in range ? range.from : null, to = "to" in range ? range.to : today;
@@ -233,9 +236,8 @@ async function loadDau(range: DauRange) {
   return { range, today, first: rows[0]?.first ?? today, series: rows.map(({ day, n }) => ({ day, n })) };
 }
 
-async function loadDashboard(t: Timings = {}) {
-  const today = todayIn(TZ);
-  const kpiQ = sql<{ dau: number; dau_yesterday: number; mau: number; wau: number; avg_dau_30: number; installs: number; new_7d: number; accounts: number; favourites: number; opens: number; opens_7d: number; premium: number; premium_trial: number; premium_monthly: number; premium_lifetime: number }[]>`
+/** The counts on the first tiles (routes/kpi-connector.ts shows the same ones). */
+export const kpiQuery = (today: string) => sql<{ dau: number; dau_yesterday: number; mau: number; wau: number; avg_dau_30: number; installs: number; new_7d: number; accounts: number; favourites: number; opens: number; opens_7d: number; premium: number; premium_trial: number; premium_monthly: number; premium_lifetime: number }[]>`
     with real_days as (
       select d.install_id, d.day from app_install_days d join app_installs i using (install_id) where not i.is_test
     )
@@ -259,9 +261,10 @@ async function loadDashboard(t: Timings = {}) {
       (select count(*) from users where not premium_sandbox and premium_status = 'trial')::int as premium_trial,
       (select count(*) from users where not premium_sandbox and premium_plan = 'monthly' and premium_status in ('active', 'cancelled', 'billing_issue'))::int as premium_monthly,
       (select count(*) from users where not premium_sandbox and premium_plan = 'lifetime' and premium_status = 'active')::int as premium_lifetime`;
-  // Every App Store sale RevenueCat reported (routes/revenuecat.ts), with or without an account:
-  // most buyers never sign in, so "Premium (hesaplı)" alone missed them. Sandbox left out.
-  const salesQ = sql<{ lifetime: number; monthly: number; monthly_active: number; trials: number; refunds: number; lifetime_refunds: number; revenue: number | null; last_event_ms: number | null; events: number }[]>`
+
+// Every App Store sale RevenueCat reported (routes/revenuecat.ts), with or without an account:
+// most buyers never sign in, so "Premium (hesaplı)" alone missed them. Sandbox left out.
+export const salesQuery = () => sql<{ lifetime: number; monthly: number; monthly_active: number; trials: number; refunds: number; lifetime_refunds: number; revenue: number | null; last_event_ms: number | null; events: number }[]>`
     -- raw holds the webhook body; older rows may hold it as a JSON string, so unwrap that first.
     with e as (select type, product_id,
         case when jsonb_typeof(raw) = 'string' then (raw #>> '{}')::jsonb else raw end as raw
@@ -295,6 +298,15 @@ async function loadDashboard(t: Timings = {}) {
       -- Epoch ms: this client returns timestamps as text, which Intl.DateTimeFormat rejects.
       (select extract(epoch from max(received_at)) * 1000 from revenuecat_events)::float as last_event_ms,
       (select count(*) from revenuecat_events)::int as events`;
+
+/** Lifetime purchases with Apple's refunds taken off. */
+export const lifetimeSold = (x: { lifetime: number; lifetime_refunds: number }) =>
+  Math.max(0, x.lifetime + LIFETIME_BEFORE_WEBHOOK - x.lifetime_refunds);
+
+async function loadDashboard(t: Timings = {}) {
+  const today = todayIn(TZ);
+  const kpiQ = kpiQuery(today);
+  const salesQ = salesQuery();
   const dauQ = loadDau({ preset: "1m" });
   const pieceColumns = sql`
     pl.title, cl.short_name as composer, p.artist, ptl.title as painting_title,
@@ -575,7 +587,7 @@ async function dashboardView(email: string, linkFilter: LinkFilter, t: Timings =
     html`<div class="tile"><div class="k">${label}</div><div class="v">${fmt.format(value)}</div>${note ? html`<div class="m">${note}</div>` : ""}</div>`;
   // Premium, split: lifetime purchases (refunds taken off) | monthly subscriptions active now.
   const premiumTile = (x: typeof sales) => html`<div class="tile split">
-      <div><div class="k">Premium · Lifetime</div><div class="v">${fmt.format(Math.max(0, x.lifetime + LIFETIME_BEFORE_WEBHOOK - x.lifetime_refunds))}</div></div>
+      <div><div class="k">Premium · Lifetime</div><div class="v">${fmt.format(lifetimeSold(x))}</div></div>
       <div><div class="k">Aylık · aktif</div><div class="v">${fmt.format(x.monthly_active)}</div></div>
       <div class="m">${x.lifetime_refunds ? `${fmt.format(x.lifetime_refunds)} iade düşüldü · ` : ""}${salesNote(x)}</div></div>`;
   const pctTile = (label: string, ratio: number | null, note: string) =>
@@ -763,10 +775,12 @@ function calendarJson(today: string, schedule: ScheduleRow[], catalogue: Catalog
   return JSON.stringify({ today, days, totals }).replace(/</g, "\\u003c");
 }
 
-function loginView(error?: string) {
+const nextField = (next: string) => (next ? html`<input type="hidden" name="next" value="${next}">` : "");
+
+export function loginView(error?: string, next = "") {
   return html`<main class="narrow">
     <a class="wordmark" href="/admin" lang="en" style="margin-bottom:28px"><span class="icon" aria-hidden="true">d</span><span>DailyClassical</span></a><h1>Yönetim</h1>
-    <form method="post" action="/admin/login" class="stack">
+    <form method="post" action="/admin/login" class="stack">${nextField(next)}
       <label for="email">E-posta</label>
       <input id="email" name="email" type="email" autocomplete="email" required autofocus>
       ${error ? html`<p class="err">${error}</p>` : ""}
@@ -774,18 +788,18 @@ function loginView(error?: string) {
     </form></main>`;
 }
 
-function codeView(email: string, error?: string) {
+function codeView(email: string, error?: string, next = "") {
   return html`<main class="narrow">
     <a class="wordmark" href="/admin" lang="en" style="margin-bottom:28px"><span class="icon" aria-hidden="true">d</span><span>DailyClassical</span></a><h1>Kodu girin</h1>
     <p class="m">${email} yönetici adresiyse, 6 haneli bir kod gönderdik. Kod 10 dakika geçerli.</p>
-    <form method="post" action="/admin/verify" class="stack">
+    <form method="post" action="/admin/verify" class="stack">${nextField(next)}
       <input type="hidden" name="email" value="${email}">
       <label for="code">Kod</label>
       <input id="code" name="code" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9 ]{6,7}" maxlength="7" required autofocus>
       ${error ? html`<p class="err">${error}</p>` : ""}
       <button class="primary">Giriş yap</button>
     </form>
-    <form method="post" action="/admin/login"><input type="hidden" name="email" value="${email}"><button class="link">Yeni kod gönder</button></form>
+    <form method="post" action="/admin/login">${nextField(next)}<input type="hidden" name="email" value="${email}"><button class="link">Yeni kod gönder</button></form>
   </main>`;
 }
 

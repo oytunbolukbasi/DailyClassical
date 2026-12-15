@@ -113,6 +113,11 @@ export const AUTH_RATE_LIMITS = {
   adminVerify: [
     { scope: "ip", limit: 20, windowMs: 15 * MINUTE },
   ],
+  kpiConnector: [
+    // Claude's servers registering and fetching tokens (routes/kpi-connector.ts): a few calls an hour,
+    // but they come from addresses shared with every other Claude user.
+    { scope: "ip", limit: 120, windowMs: 15 * MINUTE },
+  ],
   contact: [
     // The website's contact form (routes/contact.ts): each message is an email to our inbox.
     { scope: "email", limit: 5, windowMs: HOUR },
