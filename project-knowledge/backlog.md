@@ -12,10 +12,15 @@ Son güncelleme: 16 Aralık 2026. **[Claude]** kod ve içerik tarafı, **[Oytun]
 
 ### Sıradaki iOS sürümü (1.8 adayları)
 
-- **1.8'de hazır olan düzeltmeler** (dal `feature/1.8`, sürüm 1.8 (18), push bekliyor). Şimdilik yalnız düzeltme var, yeni özellik yok:
+- **1.8'de hazır olan düzeltmeler** (dal `feature/1.8`, sürüm 1.8 (18)). Şimdilik yalnız düzeltme var, yeni özellik yok:
   - **Serüven'den esere geçiş:** besteci sayfasından açılan Serüven'de "Eseri aç" artık besteci sayfasına dönmeden doğrudan esere gidiyor; eser zaten açıksa ikinci kez yığılmıyor (21ff7d0).
   - **Dönem sayfası, besteciler:** sıra her ekran genişliğinde devamı olduğunu gösteriyor: başta sağdaki, sonda soldaki portre yarım. 440 pt iPhone'larda 4 besteci tam sığıyor ve liste bitmiş gibi duruyordu. İlk portre artık başlıkla aynı hizada (d31a03c).
   - **Bestecinin Serüveni, kartlar:** aynı düzeltme; 420–440 pt iPhone'larda kartlar biraz büyüdü (132 → en çok 151 pt) ve kenarda kartın yaklaşık yarısı görünüyor (7fff488).
+  - **Meta SDK yalnız izleme izniyle (güvenlik M2):** iOS'un izleme sorusu (ATT) karşılamadan sonra bir kez çıkıyor; güncelleyen mevcut kullanıcılara da. AB/AEA, BK ve İsviçre'de önce uygulamanın kendi onayı soruluyor. Meta SDK ve RevenueCat'in Apple Ads token'ı yalnız izin verilince çalışıyor; reklam kimliği yine kullanılmıyor. İzin vermeyenlerde Meta'ya veri gitmiyor, yalnız Apple'ın anonim kurulum raporu (SKAdNetwork / AdAttributionKit) sürüyor; Ayarlar › Gizlilik › Reklam ölçümü ikisini de kapatıyor. Dönüşüm değerleri Meta şemasıyla aynı: 1, 10, 20. Simülatörde denendi; gerçek telefonda denenmedi.
+  - **Kayıt onayında şifre (güvenlik F1):** e-posta doğrulanırken kayıtta girilen şifre de gönderiliyor.
+- **[Oytun] 1.8 gönderilmeden önce App Store gizlilik etiketi değişmeli:** Product Interaction, Purchase History ve Device ID için "Used to Track You" işaretlenmeli (bugün "takip yok" diyor, `PrivacyInfo.xcprivacy` artık takip bildiriyor). İnceleme notuna izleme sorusunun nerede çıktığı yazılmalı.
+- **[Oytun] Gizlilik politikası** (TR/EN/DE, 16 Aralık tarihli, 1.8 ve eski sürümleri ayrı anlatıyor) dalda hazır; `main`'e birleşince yayına çıkar, en geç 1.8 ile birlikte çıkmalı. Hukuki kontrolden geçmedi.
+- **[Claude] Çeviri dosyası:** `Localizable.xcstrings`, `ios/strings/quiz.json`'ın gerisinde (kodda kullanılmayan 18 quiz metni, 2 değişik metin; quiz arşivi ve seri dondurma taslaklarından). `build-strings.py` çalıştırılınca geri gelirler; kilit metni henüz olmayan arşivden söz ediyor. `quiz.json` temizlenmeli.
 - **[Oytun] Sıradaki büyük özellik kararı:** araştırma sayfası `design/next-feature/index.html` (commit edilmedi; https://claude.ai/artifact/MyK2DXW7UJzFbszbhBb5WR). Kısa liste: A Dinleme Yolları, B Eşlik (kendiliğinden ilerleyen rehber), C Dinleme Defteri + yıl özeti, D Kısa dinleme (Bugün'de tek bölüm). Öneri: 1.8 = Yollar + D + "Dinledim" işareti; 1.9 = Eşlik (2 günlük prototipten sonra); 2.0 = Defter ve Aralık 2027 yıl özeti.
 - **Dinleme Yolları:** kararlar `design/listening-paths/DECISIONS-13-Dec.md`'de (13 madde: Bugün'de yol kapsülü; karşılamada yol seçimi 1.9'a; adım 6–16 dk; kısa başlık "7. Senfoni, II. bölüm"; ilerleme hesapla eşitlenir; yol bildirimi 20:00; DE düğme "Gehört"; widget ilk sürümde yok; Keşfet girişi Ray kartı). Tam akış canvas'ı: https://claude.ai/artifact/VjUFoUh7pwyC5zv4VFgjaf.
   - **[Oytun]** Test build'iyle telefonda deneyim testi: dal `proto/listening-paths` (9ffbaf1, push edilmedi; 8 taslak yol, bildirim ve Premium kapısı yok). Vazgeçilirse dal silinir, telefona ana hat build'i kurulur.
@@ -99,7 +104,7 @@ Son güncelleme: 16 Aralık 2026. **[Claude]** kod ve içerik tarafı, **[Oytun]
 İlk güvenlik incelemesi: kod okuma, canlı test yok. Kontrol listesi: OWASP API Top 10 ve OWASP MASVS v2. Raporlar git'e girmiyor; Mac'te `design/security-audit-14-dec/` klasöründe duruyor (`backend.md`, `ios.md`, `android.md`). Her raporda şunlar var: saldırı senaryosu, ilgili kod satırları, düzeltme ve kontrol listesi. Aşağıdaki kimlikler raporlardaki kimlikler. Kritik bulgu ve koda girmiş gizli anahtar yok.
 
 **Backend:** F1–F6 14 Aralık'ta düzeltildi ve yayında (d3b7ab2, 45877d3, 1a81b3b, a6ee8e3; migration 0026, yalnız sütun ekler).
-- **[Claude] F1'in uygulama tarafı (iOS ve Android, sıradaki sürümler):** `/auth/verify` isteğine kayıtta girilen `password` da eklenmeli. Bugünkü uygulamalar yalnız e-posta ve kodu gönderiyor. Aynı adrese 24 saat içinde farklı şifreyle ikinci bir kayıt gelirse ("çekişmeli") hesap şifresiz doğrulanıyor; kullanıcı oturum açmış oluyor ama şifre için "Şifremi unuttum" demesi gerekiyor. Uygulamalar şifreyi gönderince bu durum ortadan kalkar.
+- F1'in uygulama tarafı: iOS 1.8'de ve `feature/android` dalında hazır; Android'de sıradaki sürümle (0.2.4) çıkar.
 - F11'in kalan kısmı: `/pieces/:id` takvim dışı yayımlı eserleri döndürüyor; karar verilecek.
 
 Kalanlar:
@@ -116,7 +121,7 @@ Kalanlar:
 - F18: CI action'ları commit SHA'sına sabitlenmemiş; iş akışlarında `permissions:` tanımı yok.
 
 **iOS:** sonraki sürümler için; hangilerinin yapılacağına Oytun karar verecek.
-- **M2, Meta SDK onayı. Karar verildi (Oytun, 14 Aralık): (a).** Meta SDK yalnızca ATT izni verildiyse başlasın. Bu Türkiye ve diğer AB dışı ülkeler için de geçerli. RevenueCat'in reklam atıf token'ını toplaması da aynı onaya bağlansın. Sonra gizlilik manifestosu, App Store gizlilik etiketi ve gizlilik politikası buna göre kontrol edilecek. Bu iş reklam ölçümünü biraz azaltır; bunu bilerek kabul ettik. Dosyalar: `AdAttribution.swift`, `EntitlementStore.swift:70`, `project.yml:95`.
+- M2 (Meta SDK onayı): 1.8 dalında yapıldı, ayrıntısı "Sıradaki iOS sürümü" bölümünde.
 - M1: `dailyclassical://piece/<id>` linki kilit kontrolü yapmadan eseri açıyor. Bağlantı açılınca kilitli eserde ödeme ekranı çıkmalı (`RootView.swift:84-88`). Sunucu tarafı F4/F11 ile kısmen kapandı.
 - L1: Premium kontrolü yalnızca uygulamada yapılıyor. Uygulama paketi tüm katalogu (takvimde olmayanlar dahil) içeriyor ve cihazın tarihi değiştirilerek başka günlerin eseri açılabiliyor. İçerik uygulaması için kabul edilebilir; bilinçli bir karar olarak kayda geçsin.
 - L2: Çıkış yapınca sunucudaki oturum token'ı geçerli kalıyor (180 gün). "Her yerden çıkış" ve token sürümü eklenecek; hesap silinince ya da şifre değişince eski oturumlar kapanacak. Bu iş backend'i de kapsıyor.
@@ -182,7 +187,7 @@ Kalanlar:
 
 ## Reklam
 
-**Hesaplar:** Meta Business portföyü "Oytun Bolukbasi" (548834825812965), reklam hesabı DailyClassical (1879665749888643, TRY, İstanbul). Facebook Sayfası DailyClassical ↔ Instagram @dailyclassical.co. Meta for Developers uygulaması DailyClassical (App ID 1661415735766563, Live). Meta SDK 1.2'den beri uygulamada, sınırlı modda (ATT yok, IDFA yok); M2 kararıyla yalnız ATT izniyle başlayacak. Apple Ads (Advanced) ve Google Ads hesapları duruyor.
+**Hesaplar:** Meta Business portföyü "Oytun Bolukbasi" (548834825812965), reklam hesabı DailyClassical (1879665749888643, TRY, İstanbul). Facebook Sayfası DailyClassical ↔ Instagram @dailyclassical.co. Meta for Developers uygulaması DailyClassical (App ID 1661415735766563, Live). Meta SDK 1.2'den beri uygulamada, sınırlı modda (ATT yok, IDFA yok); 1.8'den itibaren yalnız ATT izniyle başlıyor. Apple Ads (Advanced) ve Google Ads hesapları duruyor.
 
 **Açık kampanyalar (15 Aralık):**
 - Meta "DailyClassical TR - Yükleme 2", reklam seti "TR - Instagram 2" (Türkiye): ₺250/gün, TR-1 "Her gün bir eser" ve TR-6 "Dalga". Bitiş 1 Ocak 2027 00:00. En düşük iOS 26.0.
