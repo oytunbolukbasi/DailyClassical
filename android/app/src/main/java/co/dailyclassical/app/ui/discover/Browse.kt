@@ -6,6 +6,7 @@ import androidx.compose.foundation.border
 import androidx.compose.foundation.clickable
 import androidx.compose.foundation.layout.Arrangement
 import androidx.compose.foundation.layout.Box
+import androidx.compose.foundation.layout.BoxWithConstraints
 import androidx.compose.foundation.layout.Column
 import androidx.compose.foundation.layout.ColumnScope
 import androidx.compose.foundation.layout.PaddingValues
@@ -62,6 +63,7 @@ import co.dailyclassical.app.ui.sheets.eraName
 import co.dailyclassical.app.ui.theme.DC
 import co.dailyclassical.app.ui.theme.Radius
 import co.dailyclassical.app.ui.theme.Typography
+import kotlin.math.floor
 
 /** The pictures: each a piece's own painting (iOS `BrowseArt`, Features/Search/Browse.swift). */
 internal object BrowseArt {
@@ -412,25 +414,7 @@ internal fun BrowseEraPage(env: DiscoverEnv, era: String) {
         Text(eraLine(era), Modifier.gutter().padding(top = 14.dp), style = Typography.reading, color = p.ink)
 
         SectionLabel(stringResource(R.string.discover_composers), Modifier.gutter().padding(top = 30.dp, bottom = 14.dp))
-        LazyRow(
-            Modifier.fillMaxWidth(),
-            contentPadding = PaddingValues(horizontal = 24.dp - 10.dp),
-            horizontalArrangement = Arrangement.spacedBy(14.dp),
-        ) {
-            items(composers, key = { it.id }) { c ->
-                // One line, never broken inside a name ("Mendelssohn"); the column is a little wider than the portrait.
-                Column(
-                    Modifier.width(92.dp).clickable { env.openComposer(c.id, c.name) },
-                    horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(8.dp),
-                ) {
-                    ComposerThumb(c, 72.dp)
-                    Text(
-                        c.shortName, style = Typography.meta13, color = p.ink, maxLines = 1, overflow = TextOverflow.Ellipsis,
-                        textAlign = TextAlign.Center,
-                    )
-                }
-            }
-        }
+        EraComposerRow(composers, env)
 
         Row(Modifier.gutter().padding(top = 30.dp, bottom = 10.dp), verticalAlignment = Alignment.CenterVertically) {
             SectionLabel(stringResource(R.string.discover_group_pieces), Modifier.weight(1f))
@@ -448,6 +432,51 @@ internal fun BrowseEraPage(env: DiscoverEnv, era: String) {
             ShowInLibrary(env, LibraryFilter(era = era))
         }
     }
+}
+
+/**
+ * The era's composers, edge to edge. The gap between portraits follows the row's width so that a row that scrolls
+ * never looks complete: at its start the last portrait is cut in half by the screen's edge, at its end the first one is.
+ */
+@Composable
+private fun EraComposerRow(composers: List<Composer>, env: DiscoverEnv) {
+    val portrait = 72.dp
+    BoxWithConstraints(Modifier.fillMaxWidth()) {
+        val pitch = composerPitch(maxWidth, portrait)
+        LazyRow(
+            Modifier.fillMaxWidth(),
+            // The first portrait, not its wider column, starts on the page's gutter.
+            contentPadding = PaddingValues(horizontal = 24.dp - (pitch - portrait) / 2),
+        ) {
+            items(composers, key = { it.id }) { c ->
+                // One line, never broken inside a name ("Mendelssohn"); the column is a little wider than the portrait.
+                Column(
+                    Modifier.width(pitch).clickable { env.openComposer(c.id, c.name) },
+                    horizontalAlignment = Alignment.CenterHorizontally, verticalArrangement = Arrangement.spacedBy(8.dp),
+                ) {
+                    ComposerThumb(c, portrait)
+                    Text(
+                        c.shortName, Modifier.padding(horizontal = 3.dp), style = Typography.meta13, color = DC.palette.ink,
+                        maxLines = 1, overflow = TextOverflow.Ellipsis, textAlign = TextAlign.Center,
+                    )
+                }
+            }
+        }
+    }
+}
+
+/**
+ * Distance from one portrait to the next: the value nearest the design's 106 dp that puts the edge through the middle
+ * of a portrait. The margins are equal, so both ends match. Same rule as iOS (Browse.swift, EraComposerRow).
+ */
+internal fun composerPitch(width: Dp, portrait: Dp): Dp {
+    val design = 106.dp
+    val toMiddle = width - 24.dp - portrait / 2
+    if (toMiddle <= design) return design
+    val whole = floor(toMiddle / design)
+    val wide = toMiddle / whole
+    val tight = toMiddle / (whole + 1)
+    return if (wide - design < design - tight) wide else tight
 }
 
 // MARK: - Forms
