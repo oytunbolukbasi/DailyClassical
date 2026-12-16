@@ -208,7 +208,7 @@ fun AuthSheet(start: AuthStart, session: Session, language: String, onClose: () 
                             modifier = Modifier.padding(top = 0.dp))
                         VerifyCode(
                             verify = { code ->
-                                try { session.verify(s.address, code, language); onSignedIn(); null } catch (e: ApiError) { authMessage(e) }
+                                try { session.verify(s.address, code, password, language); onSignedIn(); null } catch (e: ApiError) { authMessage(e) }
                             },
                             resend = { runCatching { session.resendCode(s.address, language) } },
                             changeEmail = { go(Step.CreateAccount) },

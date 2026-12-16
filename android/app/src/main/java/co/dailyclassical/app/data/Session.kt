@@ -57,8 +57,12 @@ class Session(context: Context, private val api: ApiClient) {
         api.send("v1/auth/register", "POST", mapOf("email" to email, "password" to password), language)
     }
 
-    suspend fun verify(email: String, code: String, language: String) {
-        store(api.json.decodeFromString(api.send("v1/auth/verify", "POST", mapOf("email" to email, "code" to code), language)))
+    /**
+     * The password typed at sign-up goes along: the server then confirms only that one, even if someone else registered
+     * the same address with another password meanwhile.
+     */
+    suspend fun verify(email: String, code: String, password: String, language: String) {
+        store(api.json.decodeFromString(api.send("v1/auth/verify", "POST", mapOf("email" to email, "code" to code, "password" to password), language)))
         refreshFavourites()
     }
 
