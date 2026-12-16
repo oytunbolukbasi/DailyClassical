@@ -10,5 +10,11 @@
     "tr": "Seçtiğiniz tabloları ve paylaşım kartlarını fotoğraflarınıza kaydeder.",
     "de": "Speichert die Gemälde und Bilder zum Teilen, die Sie auswählen, in Ihren Fotos.",
     "comment": "Photo library add-only permission (Info.plist)."
+  },
+  "NSUserTrackingUsageDescription": {
+    "en": "If you allow it, we tell the platforms we advertise on about a few steps (install, first read, trial, purchase), so we can see which of our ads work. Never your name or email.",
+    "tr": "İzin verirseniz reklam verdiğimiz platformlara birkaç adımı (yükleme, ilk okuma, deneme, satın alma) bildiririz; böylece hangi reklamımızın işe yaradığını görürüz. Adınızı ve e-postanızı asla paylaşmayız.",
+    "de": "Wenn Sie es erlauben, melden wir den Plattformen, auf denen wir werben, einige Schritte (Installation, erstes Werk, Probeabo, Kauf). So sehen wir, welche unserer Anzeigen wirken. Name und E-Mail geben wir nie weiter.",
+    "comment": "iOS tracking permission prompt (ATT), after the welcome. Also Info.plist in project.yml."
   }
 }

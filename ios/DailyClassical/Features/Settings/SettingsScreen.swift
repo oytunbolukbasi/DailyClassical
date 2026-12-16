@@ -117,6 +117,7 @@ struct SettingsScreen: View {
                             set: { on in
                                 self.adMeasurement = on
                                 AdAttribution.setConsent(on ? .granted : .denied)
+                                if on { Task { await AdAttribution.requestTracking() } }
                             }
                         )) {
                             Text("settings.adMeasurement").foregroundStyle(Palette.ink)

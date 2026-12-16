@@ -21,7 +21,7 @@ xcrun simctl ui $D appearance light
 shot() {  # shot <lang> <name> <seconds> [launch args…]
   local lang=$1 name=$2 wait=$3; shift 3
   xcrun simctl launch --terminate-running-process $D co.dailyclassical.app \
-    -hasCompletedOnboarding YES -widgetTip.done YES -appLanguage $lang -AppleLanguages "($lang)" "$@" >/dev/null
+    -hasCompletedOnboarding YES -widgetTip.done YES -adAttribution.consent denied -appLanguage $lang -AppleLanguages "($lang)" "$@" >/dev/null
   sleep $wait
   mkdir -p $OUT/$lang
   xcrun simctl io $D screenshot $OUT/$lang/$name.png >/dev/null 2>&1

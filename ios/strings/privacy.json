@@ -6,9 +6,9 @@
     "comment": "Ad-measurement consent (EU/EEA, UK, CH storefronts): onboarding step and one-time sheet. Title."
   },
   "adConsent.body": {
-    "en": "With your permission, the app shares a few anonymous steps with the platforms we advertise on, so we can see which ads work.",
-    "tr": "İzin verirseniz uygulama, hangi reklamımızın işe yaradığını görmemiz için reklam verdiğimiz platformlara birkaç anonim adım bildirir.",
-    "de": "Mit Ihrer Erlaubnis meldet die App den Plattformen, auf denen wir werben, einige anonyme Schritte, damit wir sehen, welche Werbung wirkt.",
+    "en": "With your permission, the app shares a few steps with the platforms we advertise on, so we can see which ads work.",
+    "tr": "İzin verirseniz uygulama, hangi reklamımızın işe yaradığını görmemiz için reklam verdiğimiz platformlara birkaç adım bildirir.",
+    "de": "Mit Ihrer Erlaubnis meldet die App den Plattformen, auf denen wir werben, einige Schritte, damit wir sehen, welche Werbung wirkt.",
     "comment": "Ad-measurement consent: body. The steps and 'no advertising ID' are drawn in the card below. Platforms are named in the privacy policy, not here."
   },
   "adConsent.step.install": {
@@ -36,15 +36,15 @@
     "comment": "Ad-measurement consent card: step 4 shared."
   },
   "adConsent.notShared": {
-    "en": "No advertising ID, no tracking",
-    "tr": "Reklam kimliği yok, izleme yok",
-    "de": "Keine Werbe-ID, kein Tracking",
+    "en": "No name, no email, no advertising ID",
+    "tr": "Ad yok, e-posta yok, reklam kimliği yok",
+    "de": "Kein Name, keine E-Mail, keine Werbe-ID",
     "comment": "Ad-measurement consent card: bottom line, what is never shared."
   },
   "adConsent.footnote": {
-    "en": "Change it any time in Settings › Privacy. Our partners are listed in the [Privacy Policy](https://api.dailyclassical.co/privacy?locale=en).",
-    "tr": "Ayarlar › Gizlilik’ten her an değiştirebilirsiniz. Ortaklarımız [Gizlilik Politikası](https://api.dailyclassical.co/privacy?locale=tr)’nda listelenir.",
-    "de": "Jederzeit änderbar unter Einstellungen › Datenschutz. Unsere Partner nennt die [Datenschutzerklärung](https://api.dailyclassical.co/privacy?locale=de).",
+    "en": "If you allow it, iOS will ask once more. Change it any time in Settings › Privacy. Our partners are listed in the [Privacy Policy](https://api.dailyclassical.co/privacy?locale=en).",
+    "tr": "İzin verirseniz iOS bir kez daha sorar. Ayarlar › Gizlilik’ten her an değiştirebilirsiniz. Ortaklarımız [Gizlilik Politikası](https://api.dailyclassical.co/privacy?locale=tr)’nda listelenir.",
+    "de": "Wenn Sie es erlauben, fragt iOS noch einmal nach. Jederzeit änderbar unter Einstellungen › Datenschutz. Unsere Partner nennt die [Datenschutzerklärung](https://api.dailyclassical.co/privacy?locale=de).",
     "comment": "Ad-measurement consent: small print under the buttons, with a link to the privacy policy."
   },
   "adConsent.allow": {
@@ -72,9 +72,9 @@
     "comment": "Settings › Privacy: switch for ad measurement."
   },
   "settings.adMeasurement.footer": {
-    "en": "Shares anonymous steps with the platforms we advertise on, so we can see which ads work. No advertising ID.",
-    "tr": "Hangi reklamımızın işe yaradığını görmek için reklam verdiğimiz platformlara anonim adımlar bildirir. Reklam kimliği kullanılmaz.",
-    "de": "Meldet den Plattformen, auf denen wir werben, anonyme Schritte, damit wir sehen, welche Werbung wirkt. Keine Werbe-ID.",
+    "en": "Shows us which of our ads work, through Apple’s anonymous reports. The platforms we advertise on learn of a few steps only if you allow tracking in iOS Settings. No advertising ID.",
+    "tr": "Hangi reklamımızın işe yaradığını Apple’ın anonim raporlarıyla görürüz. Reklam verdiğimiz platformlara birkaç adım, yalnızca iOS Ayarlar’da izlemeye izin verirseniz bildirilir. Reklam kimliği kullanılmaz.",
+    "de": "Zeigt uns über anonyme Berichte von Apple, welche unserer Anzeigen wirken. Die Plattformen, auf denen wir werben, erfahren einige Schritte nur, wenn Sie in den iOS-Einstellungen Tracking erlauben. Keine Werbe-ID.",
     "comment": "Settings › Privacy: footer under the ad measurement switch."
   }
 }

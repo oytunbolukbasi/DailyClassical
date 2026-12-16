@@ -2,7 +2,8 @@ import SwiftUI
 
 /// Ad-measurement consent (EU/EEA, UK, Switzerland storefronts; Core/Services/AdAttribution.swift):
 /// the last welcome step for new readers, a one-time sheet for readers who finished the welcome
-/// before 1.6. Yes and no carry the same weight, side by side, as the law asks.
+/// before 1.6. Yes and no carry the same weight, side by side, as the law asks. After a yes, iOS
+/// asks its own tracking question; elsewhere only iOS asks (AdAttribution.requestTracking).
 struct AdConsentScreen: View {
     var dots: PageDots?
     let onAnswer: () -> Void
@@ -119,7 +120,8 @@ private struct AdConsentSteps: View {
 
 extension View {
     /// Readers who finished the welcome before 1.6 are asked once, on a sheet, when their
-    /// storefront needs it. New readers answer inside the welcome flow instead.
+    /// storefront needs it; new readers answer inside the welcome flow instead. Then iOS's tracking
+    /// question, once, for everyone who hasn't refused.
     func adConsentPrompt(onboarded: Bool) -> some View {
         modifier(AdConsentPrompt(onboarded: onboarded))
     }
@@ -127,20 +129,29 @@ extension View {
 
 private struct AdConsentPrompt: ViewModifier {
     let onboarded: Bool
+    @Environment(\.scenePhase) private var scenePhase
     @State private var show = false
 
     func body(content: Content) -> some View {
         content
             .background {
                 Color.clear
-                    .sheet(isPresented: $show) {
+                    .sheet(isPresented: $show, onDismiss: askTracking) {
                         AdConsentScreen { show = false }
                             .interactiveDismissDisabled()
                     }
             }
-            .task(id: onboarded) {
-                guard onboarded else { return }
-                show = await AdAttribution.shouldAskConsent()
+            .task(id: onboarded && scenePhase == .active) {
+                guard onboarded, scenePhase == .active, !show else { return }
+                if await AdAttribution.shouldAskConsent() { show = true } else { askTracking() }
             }
+    }
+
+    /// Not tied to the view's task: iOS's prompt makes the scene inactive, which would cancel it.
+    private func askTracking() {
+        Task {
+            try? await Task.sleep(for: .seconds(1))  // let the welcome cover or the sheet close first
+            await AdAttribution.requestTracking()
+        }
     }
 }

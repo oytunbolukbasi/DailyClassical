@@ -87,8 +87,8 @@ targets:
         NSAdvertisingAttributionReportEndpoint: https://dailyclassical.co
         AdAttributionKit:
           AttributionCopyEndpoint: https://dailyclassical.co
-        # Meta SDK (Core/Services/MetaEvents.swift). The client token is a public app token, not a secret.
-        # No ATT prompt: the SDK runs without the advertising identifier.
+        # Meta SDK (Core/Services/AdAttribution.swift). The client token is a public app token, not a secret.
+        # It starts only with the tracking permission (ATT), and runs without the advertising identifier.
         FacebookAppID: "1661415735766563"
         FacebookClientToken: 78ffcf78f6e25e9f356409b783a61b83
         FacebookDisplayName: DailyClassical
@@ -100,6 +100,7 @@ targets:
         # Translated in Resources/InfoPlist.xcstrings (from strings/infoplist.json; build-strings.py),
         # which the DailyClassical source folder adds to the app's resources.
         NSLocalNetworkUsageDescription: "Debug builds connect to the development server on this network."
+        NSUserTrackingUsageDescription: "If you allow it, we tell the platforms we advertise on about a few steps (install, first read, trial, purchase), so we can see which of our ads work. Never your name or email."
         NSPhotoLibraryAddUsageDescription: "Saves paintings and share cards you choose to your photos."
         # Widget taps open dailyclassical://piece/<id>
         CFBundleURLTypes:

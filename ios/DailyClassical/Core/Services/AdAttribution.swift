@@ -1,24 +1,34 @@
+import AdAttributionKit
+import AppTrackingTransparency
 import UserNotifications
 import FacebookCore
+import RevenueCat
 import StoreKit
 import UIKit
 
-/// Ad measurement for Meta install campaigns, through the Meta SDK (FacebookCore) in its limited mode,
-/// behind a consent gate where the law asks for one (see Consent below):
-/// the app never asks for tracking permission (ATT), so there is no advertising identifier and Meta
-/// sees aggregated, privacy-preserving data only (Aggregated Event Measurement + SKAdNetwork).
+/// Ad measurement for our own install campaigns, in two layers (decided 14 Dec 2026, security review M2):
 ///
-/// The SDK manages Apple's SKAdNetwork / AdAttributionKit conversion values itself, from the schema set
-/// in Meta Events Manager (coarse values: low = opened or onboarded, medium = read a piece, high = trial
-/// or purchase). The app must not set conversion values of its own any more, or the two would fight.
-/// Apple still sends us a copy of each winning postback (backend routes/attribution.ts; admin page
-/// "Reklamdan gelen indirmeler" counts by the coarse value).
+/// 1. **Meta SDK** (FacebookCore) and RevenueCat's Apple Ads token: only for readers who allowed
+///    tracking in iOS's own prompt (ATT), everywhere, and where the law asks for a consent of its own
+///    (see Consent below) only after that one too. The advertising identifier stays unused
+///    (FacebookAdvertiserIDCollectionEnabled in Info.plist).
+/// 2. **Apple's report** (SKAdNetwork / AdAttributionKit) for everyone else who hasn't turned
+///    measurement off: iOS itself tells the ad network, days later and without any identifier, which
+///    campaign an install came from. iOS sends it only if the app reports a first launch, which the
+///    SDK does when it runs; `report` does it when the SDK doesn't. No data goes from the app to Meta.
+///
+/// While the SDK runs it sets Apple's conversion values itself, from the schema in Meta Events Manager;
+/// `Step` uses the same numbers, and the app stays quiet then, or the two would fight. Apple also sends
+/// us a copy of each winning postback (backend routes/attribution.ts; admin page "Reklamdan gelen
+/// indirmeler" counts by the coarse value).
 enum AdAttribution {
-    enum Step { case onboarded, readPiece }
+    /// The raw values are Meta's schema (Events Manager): change them there and here together.
+    enum Step: Int { case opened = 1, onboarded = 10, readPiece = 20 }
     enum Consent: String { case granted, denied }
 
     // MARK: Consent (EU/EEA, UK, Switzerland: opt-in before the SDK touches the device; §25 TDDDG,
-    // ePrivacy Art. 5(3)). Elsewhere the SDK runs unless the reader turns it off in Settings › Privacy.
+    // ePrivacy Art. 5(3)). Elsewhere measurement is on unless the reader turns it off in Settings › Privacy;
+    // the SDK still needs the tracking permission on top.
 
     private static let consentKey = "adAttribution.consent"
     private static let regionKey = "adAttribution.optInRegion"
@@ -61,7 +71,8 @@ enum AdAttribution {
         consent == nil ? await needsOptIn() : false
     }
 
-    /// Settings › Privacy shows the switch on when measurement runs (or would run) for this reader.
+    /// Settings › Privacy shows the switch on when measurement runs for this reader: Apple's report,
+    /// and the SDK with the tracking permission.
     static func isAllowed() async -> Bool {
         switch consent {
         case .granted: true
@@ -70,19 +81,49 @@ enum AdAttribution {
         }
     }
 
+    // MARK: Tracking permission (ATT)
+
+    @MainActor private static var asking = false
+
+    /// Asks iOS's tracking question once, when measurement is allowed and the reader hasn't answered
+    /// yet, then starts the SDK on a yes. The prompt only appears while the app is active; when it
+    /// isn't, the question waits for the next call (AdConsent.swift calls on every activation).
+    @MainActor static func requestTracking() async {
+        guard !asking else { return }
+        asking = true
+        defer { asking = false }
+        guard await isAllowed() else { return }
+        if ATTrackingManager.trackingAuthorizationStatus == .notDetermined {
+            guard UIApplication.shared.applicationState == .active else { return }
+            _ = await ATTrackingManager.requestTrackingAuthorization()
+        }
+        await startIfPermitted()
+    }
+
     // MARK: SDK
 
     @MainActor private static var application: UIApplication?
     @MainActor private static var launchOptions: [UIApplication.LaunchOptionsKey: Any]?
     @MainActor private(set) static var started = false
 
-    /// From the app delegate at launch: starts the SDK only when allowed (it then logs the install
+    /// Steps taken before the reader answered the tracking question; logged if the answer is yes.
+    @MainActor private static var waiting: [Step] = []
+
+    /// From the app delegate at launch: starts the SDK only when permitted (it then logs the install
     /// and app activations, FacebookAutoLogAppEventsEnabled in Info.plist). Without a call to
     /// ApplicationDelegate the SDK (18.x, no auto-init) does nothing.
     @MainActor static func start(_ application: UIApplication, options: [UIApplication.LaunchOptionsKey: Any]?) {
         self.application = application
         launchOptions = options
-        Task { @MainActor in if await isAllowed() { startSDK() } }
+        Task { @MainActor in
+            await startIfPermitted()
+            await report(.opened)
+        }
+    }
+
+    @MainActor private static func startIfPermitted() async {
+        guard ATTrackingManager.trackingAuthorizationStatus == .authorized, await isAllowed() else { return }
+        startSDK()
     }
 
     @MainActor private static func startSDK() {
@@ -92,15 +133,28 @@ enum AdAttribution {
         started = true
         // Started after the app became active (storefront lookup, or a yes given now): log this activation.
         if application.applicationState == .active { AppEvents.shared.activateApp() }
+        for step in waiting { log(step) }
+        waiting = []
+        // Apple Ads: RevenueCat reads the AdServices token and asks Apple which campaign, ad group and
+        // keyword led to the install, so trials and purchases show up per keyword.
+        if Purchases.isConfigured { Purchases.shared.attribution.enableAdServicesAttributionTokenCollection() }
     }
 
     /// The reader's answer from the consent step, the sheet or Settings › Privacy. A no stops all
     /// logging at once; the SDK itself stays loaded until the next launch, where it no longer starts.
+    /// After a yes, `requestTracking` asks iOS's own question.
     @MainActor static func setConsent(_ value: Consent) {
         consent = value
         switch value {
-        case .granted: startSDK()
-        case .denied: if started { Settings.shared.isAutoLogAppEventsEnabled = false }
+        case .granted:
+            if started { Settings.shared.isAutoLogAppEventsEnabled = true }
+            Task {
+                await startIfPermitted()
+                await report(.opened)
+            }
+        case .denied:
+            waiting = []
+            if started { Settings.shared.isAutoLogAppEventsEnabled = false }
         }
     }
 
@@ -110,18 +164,53 @@ enum AdAttribution {
 
     static func record(_ step: Step) {
         Task { @MainActor in
-            guard canLog else { return }
-            switch step {
-            case .onboarded:
-                AppEvents.shared.logEvent(.completedTutorial)
-            case .readPiece:
-                // Once per install is enough for optimisation; repeats add noise, not signal.
-                let key = "adAttribution.readPieceLogged"
-                guard !UserDefaults.standard.bool(forKey: key) else { return }
-                UserDefaults.standard.set(true, forKey: key)
-                AppEvents.shared.logEvent(.viewedContent, parameters: [.contentType: "piece"])
+            if canLog {
+                log(step)
+            } else if ATTrackingManager.trackingAuthorizationStatus == .notDetermined, consent != .denied, !waiting.contains(step) {
+                waiting.append(step)
             }
+            await report(step)
         }
+    }
+
+    @MainActor private static func log(_ step: Step) {
+        switch step {
+        case .opened:
+            break  // the SDK logs activations itself
+        case .onboarded:
+            AppEvents.shared.logEvent(.completedTutorial)
+        case .readPiece:
+            // Once per install is enough for optimisation; repeats add noise, not signal.
+            guard !UserDefaults.standard.bool(forKey: readPieceKey) else { return }
+            UserDefaults.standard.set(true, forKey: readPieceKey)
+            AppEvents.shared.logEvent(.viewedContent, parameters: [.contentType: "piece"])
+        }
+    }
+
+    private static let readPieceKey = "adAttribution.readPieceLogged"
+
+    // MARK: Apple's report, without the SDK
+
+    private static let reportedKey = "adAttribution.reportedStep"
+
+    /// Whether Apple should hear of this step: steps only go up. Nothing reported yet can also mean an
+    /// install from before 1.8, where the SDK reported, so a value it may have passed is left alone.
+    static func isNews(_ step: Step, reported: Int?, onboarded: Bool, readPiece: Bool) -> Bool {
+        if let reported { return step.rawValue > reported }
+        return !readPiece && !(step == .opened && onboarded)
+    }
+
+    @MainActor private static func report(_ step: Step) async {
+        guard await isAllowed() else { return }
+        let defaults = UserDefaults.standard
+        let reported = defaults.object(forKey: reportedKey) as? Int
+        guard isNews(step, reported: reported, onboarded: defaults.bool(forKey: "hasCompletedOnboarding"),
+                     readPiece: defaults.bool(forKey: readPieceKey)) else { return }
+        defaults.set(step.rawValue, forKey: reportedKey)
+        guard !started else { return }  // the SDK has told Apple
+        let medium = step == .readPiece
+        try? await Postback.updateConversionValue(step.rawValue, coarseConversionValue: medium ? .medium : .low, lockPostback: false)
+        try? await SKAdNetwork.updatePostbackConversionValue(step.rawValue, coarseValue: medium ? .medium : .low, lockWindow: false)
     }
 
     /// After a successful purchase. A monthly plan with a free trial counts as a started trial (no

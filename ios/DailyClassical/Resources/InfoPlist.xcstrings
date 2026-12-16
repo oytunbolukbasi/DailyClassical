@@ -49,6 +49,30 @@
         }
       },
       "comment": "Photo library add-only permission (Info.plist)."
+    },
+    "NSUserTrackingUsageDescription": {
+      "extractionState": "manual",
+      "localizations": {
+        "en": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "If you allow it, we tell the platforms we advertise on about a few steps (install, first read, trial, purchase), so we can see which of our ads work. Never your name or email."
+          }
+        },
+        "tr": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "İzin verirseniz reklam verdiğimiz platformlara birkaç adımı (yükleme, ilk okuma, deneme, satın alma) bildiririz; böylece hangi reklamımızın işe yaradığını görürüz. Adınızı ve e-postanızı asla paylaşmayız."
+          }
+        },
+        "de": {
+          "stringUnit": {
+            "state": "translated",
+            "value": "Wenn Sie es erlauben, melden wir den Plattformen, auf denen wir werben, einige Schritte (Installation, erstes Werk, Probeabo, Kauf). So sehen wir, welche unserer Anzeigen wirken. Name und E-Mail geben wir nie weiter."
+          }
+        }
+      },
+      "comment": "iOS tracking permission prompt (ATT), after the welcome. Also Info.plist in project.yml."
     }
   }
 }

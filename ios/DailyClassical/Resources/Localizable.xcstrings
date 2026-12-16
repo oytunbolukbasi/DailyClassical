@@ -863,19 +863,19 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "With your permission, the app shares a few anonymous steps with the platforms we advertise on, so we can see which ads work."
+            "value": "With your permission, the app shares a few steps with the platforms we advertise on, so we can see which ads work."
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "İzin verirseniz uygulama, hangi reklamımızın işe yaradığını görmemiz için reklam verdiğimiz platformlara birkaç anonim adım bildirir."
+            "value": "İzin verirseniz uygulama, hangi reklamımızın işe yaradığını görmemiz için reklam verdiğimiz platformlara birkaç adım bildirir."
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Mit Ihrer Erlaubnis meldet die App den Plattformen, auf denen wir werben, einige anonyme Schritte, damit wir sehen, welche Werbung wirkt."
+            "value": "Mit Ihrer Erlaubnis meldet die App den Plattformen, auf denen wir werben, einige Schritte, damit wir sehen, welche Werbung wirkt."
           }
         }
       },
@@ -911,19 +911,19 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Change it any time in Settings › Privacy. Our partners are listed in the [Privacy Policy](https://api.dailyclassical.co/privacy?locale=en)."
+            "value": "If you allow it, iOS will ask once more. Change it any time in Settings › Privacy. Our partners are listed in the [Privacy Policy](https://api.dailyclassical.co/privacy?locale=en)."
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Ayarlar › Gizlilik’ten her an değiştirebilirsiniz. Ortaklarımız [Gizlilik Politikası](https://api.dailyclassical.co/privacy?locale=tr)’nda listelenir."
+            "value": "İzin verirseniz iOS bir kez daha sorar. Ayarlar › Gizlilik’ten her an değiştirebilirsiniz. Ortaklarımız [Gizlilik Politikası](https://api.dailyclassical.co/privacy?locale=tr)’nda listelenir."
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Jederzeit änderbar unter Einstellungen › Datenschutz. Unsere Partner nennt die [Datenschutzerklärung](https://api.dailyclassical.co/privacy?locale=de)."
+            "value": "Wenn Sie es erlauben, fragt iOS noch einmal nach. Jederzeit änderbar unter Einstellungen › Datenschutz. Unsere Partner nennt die [Datenschutzerklärung](https://api.dailyclassical.co/privacy?locale=de)."
           }
         }
       },
@@ -935,19 +935,19 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "No advertising ID, no tracking"
+            "value": "No name, no email, no advertising ID"
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Reklam kimliği yok, izleme yok"
+            "value": "Ad yok, e-posta yok, reklam kimliği yok"
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Keine Werbe-ID, kein Tracking"
+            "value": "Kein Name, keine E-Mail, keine Werbe-ID"
           }
         }
       },
@@ -11161,19 +11161,19 @@
         "en": {
           "stringUnit": {
             "state": "translated",
-            "value": "Shares anonymous steps with the platforms we advertise on, so we can see which ads work. No advertising ID."
+            "value": "Shows us which of our ads work, through Apple’s anonymous reports. The platforms we advertise on learn of a few steps only if you allow tracking in iOS Settings. No advertising ID."
           }
         },
         "tr": {
           "stringUnit": {
             "state": "translated",
-            "value": "Hangi reklamımızın işe yaradığını görmek için reklam verdiğimiz platformlara anonim adımlar bildirir. Reklam kimliği kullanılmaz."
+            "value": "Hangi reklamımızın işe yaradığını Apple’ın anonim raporlarıyla görürüz. Reklam verdiğimiz platformlara birkaç adım, yalnızca iOS Ayarlar’da izlemeye izin verirseniz bildirilir. Reklam kimliği kullanılmaz."
           }
         },
         "de": {
           "stringUnit": {
             "state": "translated",
-            "value": "Meldet den Plattformen, auf denen wir werben, anonyme Schritte, damit wir sehen, welche Werbung wirkt. Keine Werbe-ID."
+            "value": "Zeigt uns über anonyme Berichte von Apple, welche unserer Anzeigen wirken. Die Plattformen, auf denen wir werben, erfahren einige Schritte nur, wenn Sie in den iOS-Einstellungen Tracking erlauben. Keine Werbe-ID."
           }
         }
       },

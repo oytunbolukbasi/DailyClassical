@@ -65,6 +65,8 @@
 	<string>Debug builds connect to the development server on this network.</string>
 	<key>NSPhotoLibraryAddUsageDescription</key>
 	<string>Saves paintings and share cards you choose to your photos.</string>
+	<key>NSUserTrackingUsageDescription</key>
+	<string>If you allow it, we tell the platforms we advertise on about a few steps (install, first read, trial, purchase), so we can see which of our ads work. Never your name or email.</string>
 	<key>REVENUECAT_API_KEY</key>
 	<string>$(REVENUECAT_API_KEY)</string>
 	<key>SKAdNetworkItems</key>
