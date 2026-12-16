@@ -48,8 +48,8 @@ final class SessionStore {
     }
 
     /// Sign-up step 2 (also after signing in to an unverified account).
-    func verifyEmail(email: String, code: String, language: String) async throws {
-        apply(try await api.verifyEmail(email: email, code: code, language: language))
+    func verifyEmail(email: String, code: String, password: String, language: String) async throws {
+        apply(try await api.verifyEmail(email: email, code: code, password: password, language: language))
         await refreshFavourites()
     }
 

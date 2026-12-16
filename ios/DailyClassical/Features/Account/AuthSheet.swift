@@ -191,7 +191,7 @@ struct AuthSheet: View {
             email: address,
             verify: { code in
                 do {
-                    try await session.verifyEmail(email: address, code: code, language: language.code)
+                    try await session.verifyEmail(email: address, code: code, password: password, language: language.code)
                     await finishSignedIn()
                     return nil
                 } catch {

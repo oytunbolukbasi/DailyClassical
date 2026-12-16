@@ -42,8 +42,10 @@ extension APIClient {
         try await send("v1/auth/register", method: "POST", body: ["email": email, "password": password], language: language)
     }
 
-    func verifyEmail(email: String, code: String, language: String) async throws -> AuthResponse {
-        try await send("v1/auth/verify", method: "POST", body: ["email": email, "code": code], language: language)
+    /// The password typed at sign-up goes along: the server then confirms only that one, even if
+    /// someone else registered the same address with another password meanwhile.
+    func verifyEmail(email: String, code: String, password: String, language: String) async throws -> AuthResponse {
+        try await send("v1/auth/verify", method: "POST", body: ["email": email, "code": code, "password": password], language: language)
     }
 
     func resendVerificationCode(email: String, language: String) async throws {
