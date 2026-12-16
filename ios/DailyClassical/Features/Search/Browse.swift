@@ -466,29 +466,8 @@ struct BrowseEraPage: View {
                 .padding(.top, 14)
 
             SectionLabel("browse.composers").padding(.top, 30).padding(.bottom, 14)
-            ScrollView(.horizontal, showsIndicators: false) {
-                HStack(alignment: .top, spacing: 14) {
-                    ForEach(composers, id: \.id) { c in
-                        Button {
-                            router.present(.composer(ComposerRef(id: c.id, name: c.name, shortName: c.shortName)))
-                        } label: {
-                            VStack(spacing: 8) {
-                                ComposerThumb(composer: c, size: 72)
-                                // One line, never broken inside a name ("Mendelssohn"):
-                                // shrinks a little, and the column is a little wider than the portrait.
-                                Text(verbatim: c.shortName)
-                                    .font(Typography.meta13)
-                                    .foregroundStyle(Palette.ink)
-                                    .lineLimit(1)
-                                    .minimumScaleFactor(0.75)
-                                    .frame(width: 92)
-                            }
-                        }
-                        .buttonStyle(.plain)
-                    }
-                }
-            }
-            .scrollClipDisabled()
+            EraComposerRow(composers: composers)
+                .padding(.horizontal, -Spacing.pageGutter)
 
             HStack(alignment: .firstTextBaseline) {
                 SectionLabel("search.group.pieces")
@@ -510,6 +489,59 @@ struct BrowseEraPage: View {
                 ShowInLibrary(request: .init(era: era))
             }
         }
+    }
+}
+
+/// The era's composers, edge to edge. The gap between portraits follows the row's width so that a
+/// row that scrolls never looks complete: at its start the last portrait is cut in half by the
+/// screen's edge, at its end the first one is.
+struct EraComposerRow: View {
+    let composers: [Composer]
+    @Environment(AppRouter.self) private var router
+    @State private var width: CGFloat = 0
+
+    private static let portrait: CGFloat = 72
+
+    /// Distance from one portrait to the next: the value nearest the design's 106 pt that puts
+    /// the edge through the middle of a portrait. The margins are equal, so both ends match.
+    static func pitch(in width: CGFloat) -> CGFloat {
+        let design: CGFloat = 106
+        let toMiddle = width - Spacing.pageGutter - portrait / 2
+        guard toMiddle > design else { return design }
+        let whole = (toMiddle / design).rounded(.down)
+        let (wide, tight) = (toMiddle / whole, toMiddle / (whole + 1))
+        return wide - design < design - tight ? wide : tight
+    }
+
+    var body: some View {
+        let pitch = Self.pitch(in: width)
+        ScrollView(.horizontal) {
+            HStack(alignment: .top, spacing: 0) {
+                ForEach(composers, id: \.id) { c in
+                    Button {
+                        router.present(.composer(ComposerRef(id: c.id, name: c.name, shortName: c.shortName)))
+                    } label: {
+                        VStack(spacing: 8) {
+                            ComposerThumb(composer: c, size: Self.portrait)
+                            // One line, never broken inside a name ("Mendelssohn"):
+                            // shrinks a little, and the column is a little wider than the portrait.
+                            Text(verbatim: c.shortName)
+                                .font(Typography.meta13)
+                                .foregroundStyle(Palette.ink)
+                                .lineLimit(1)
+                                .minimumScaleFactor(0.75)
+                                .frame(width: pitch - 6)
+                        }
+                        .frame(width: pitch)
+                    }
+                    .buttonStyle(.plain)
+                }
+            }
+            // The first portrait, not its wider column, starts on the page's gutter.
+            .padding(.horizontal, Spacing.pageGutter - (pitch - Self.portrait) / 2)
+        }
+        .scrollIndicators(.hidden)
+        .onGeometryChange(for: CGFloat.self) { $0.size.width } action: { width = $0 }
     }
 }
 
