@@ -4,7 +4,7 @@ Son güncelleme: 16 Aralık 2026. **[Claude]** kod ve içerik tarafı, **[Oytun]
 
 ## Durum (16 Aralık)
 - **iOS, yayında: 1.7 (17), 14 Aralık'tan beri** (Apple 14 Aralık'ta onayladı; `/v1/config` latestVersion 1.7). İçinde Günün Quiz'i (günlük quiz ücretsiz, hızlı quiz Premium, seri, ayrı quiz bildirimi), Bestecinin Serüveni (216 an ve efsane, TR/EN/DE; her bestecinin bir anı ve bütün efsaneler ücretsiz) ve Keşfet'te iki kart. Önceki sürüm 1.6 (16, 5 Aralık): Almanca, AB/BK/İsviçre reklam ölçümü onay ekranı, Impressum ve iletişim formu, test cihazlarına bütün katalog, `wind-concerto` türü (eserler henüz taşınmadı).
-- **Android:** `feature/android` dalı (origin'de 0.2.3'e kadar; `main`'e birleştirilmedi). Play'deki 11 kurulum adımı bitti (PEGI 3 / E10+). Kapalı test (Alpha) 0.2.0 ile 14 Aralık'ta Google incelemesine gönderildi (genelde 7 günden kısa). 0.2.1 (3) (ücretsiz katman + geçici paywall) Play internal'da (14 Aralık); 0.2.2 (4) Firebase App Distribution'da (15 Aralık): besteci sayfasında Serüven bölümü, "Eseri aç" doğrudan esere gider, durum çubuğu simgeleri. 0.2.3 (5) Firebase'de (16 Aralık, 5dcfd48): ana ekran widget'ı ve iOS'taki Keşfet boşlukları. Production erişimi için 12 test kullanıcısı × 14 gün kesintisiz gerekiyor; listede şimdilik 2 kişi var.
+- **Android:** `feature/android` dalı (origin'de 0.2.4'e kadar; `main`'e birleştirilmedi). Play'deki 11 kurulum adımı bitti (PEGI 3 / E10+). Kapalı test (Alpha) 0.2.0 ile 14 Aralık'ta Google incelemesine gönderildi (genelde 7 günden kısa). 0.2.1 (3) (ücretsiz katman + geçici paywall) Play internal'da (14 Aralık); 0.2.2 (4) Firebase App Distribution'da (15 Aralık): besteci sayfasında Serüven bölümü, "Eseri aç" doğrudan esere gider, durum çubuğu simgeleri. 0.2.3 (5) Firebase'de (16 Aralık, 5dcfd48): ana ekran widget'ı ve iOS'taki Keşfet boşlukları. 0.2.4 (6) Firebase'de (16 Aralık, 8a8a6bf): dönem sayfasında kenarda yarım portre, kayıt onayında şifre (F1). Production erişimi için 12 test kullanıcısı × 14 gün kesintisiz gerekiyor; listede şimdilik 2 kişi var.
 - **Reklam (bugün açık olanlar):** Meta "DailyClassical TR - Yükleme 2" ₺250/gün ve "DailyClassical EN - Install" ₺250/gün (kampanya bütçesi; reklam setleri 1 Ocak 2027 00:00'da bitiyor). İki sette de 15 Aralık'tan beri eski reklamın yanında yeni Dalga reklamı var ("Bu tablonun bir müziği var."). Öne çıkarılan iki reel, 31 Aralık'a kadar: EN "Figure" ₺100/gün ve TR "Dün Bach" ₺100/gün (TR, 35 yaş üstü; 16 Aralık'ta başlatıldı). Toplam ₺700/gün. Kapalı: bütün DE kampanyaları, Google Ads DE YouTube (10 Aralık), Apple Ads (25 Kasım). Coda teklif kodu (CODA26) 31 Aralık'a kadar geçerli.
 - **İçerik:** katalog 223 eser, 62 besteci. Takvim 9 Kasım 2026'dan 25 Ocak 2027'ye (78 gün). Sıradaki ekleme 26 Ocak'tan itibaren; son tarih 10 Ocak (bildirimler 14 gün ileriyi adlandırıyor; hatırlatma görevi `dailyclassical-schedule-append-jan` 10 Ocak 10:00'da). Instagram'da 5. haftanın (14–20 Aralık) 7 gönderisi 19:00'a planlı.
 
@@ -104,7 +104,7 @@ Son güncelleme: 16 Aralık 2026. **[Claude]** kod ve içerik tarafı, **[Oytun]
 İlk güvenlik incelemesi: kod okuma, canlı test yok. Kontrol listesi: OWASP API Top 10 ve OWASP MASVS v2. Raporlar git'e girmiyor; Mac'te `design/security-audit-14-dec/` klasöründe duruyor (`backend.md`, `ios.md`, `android.md`). Her raporda şunlar var: saldırı senaryosu, ilgili kod satırları, düzeltme ve kontrol listesi. Aşağıdaki kimlikler raporlardaki kimlikler. Kritik bulgu ve koda girmiş gizli anahtar yok.
 
 **Backend:** F1–F6 14 Aralık'ta düzeltildi ve yayında (d3b7ab2, 45877d3, 1a81b3b, a6ee8e3; migration 0026, yalnız sütun ekler).
-- F1'in uygulama tarafı: iOS 1.8'de ve `feature/android` dalında hazır; Android'de sıradaki sürümle (0.2.4) çıkar.
+- F1'in uygulama tarafı: iOS 1.8 dalında hazır; Android 0.2.4 ile Firebase'de. Gerçek bir kayıtla henüz denenmedi.
 - F11'in kalan kısmı: `/pieces/:id` takvim dışı yayımlı eserleri döndürüyor; karar verilecek.
 
 Kalanlar:
@@ -238,6 +238,7 @@ Kalanlar:
 
 ## Tamamlananlar (özet)
 
+- **16 Aralık:** Android 0.2.4 (6), Firebase: dönem sayfasındaki besteci sırası kenarda yarım portre gösteriyor (8dfcf8c), kayıt onayında şifre de gidiyor (244811c).
 - **16 Aralık:** Android 0.2.3 (5): "Günün eseri" widget'ı (küçük, orta, büyük; TR/EN/DE; açık/koyu; düz RemoteViews, Glance kullanılmadı), Ayarlar › Ana ekrana widget ekle, Keşfet ve Dönemler boşlukları (5dcfd48). iOS'taki otomatik widget tanıtım kartı bilerek yok.
 - **15 Aralık:** Claude KPI bağlantısı (58b265b), Dashboard grafiğinde tarih aralığı ve çubuk üstü sayılar (ee64c17, a386a86), Dalga reklamları. Dokümanlar güncellendi: iki platform, teknoloji listesi, uç noktalar, ekranlar; `CLAUDE.md` eklendi.
 - **13–14 Aralık:** Android 0.1.0 → 0.2.1 (bütün sekmeler, e-posta hesabı, Quiz ve Serüven), Play kurulumu ve kapalı test gönderimi. Web'den e-postayla hesap silme (60dcfca). Admin Premium kutusu iadeleri düşüyor ve Lifetime/aylık ayrı (08f3257, fc0de06). 12b partisi (223 eser; a43ae90), Say *İstanbul Senfonisi* 14 Aralık'ta (384d9e4). Güvenlik denetimi.
