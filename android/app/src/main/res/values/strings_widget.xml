@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="widget_name">Today’s piece</string>
+    <string name="widget_description">Today’s piece and its painting.</string>
+    <string name="widget_today">Today · %1$s</string>
+    <!-- %1$s: the possessive in English (Mozart’s), the short name in Turkish and German. -->
+    <string name="widget_birthday">%1$s birthday · %2$d</string>
+    <string name="settings_widget">Add widget to home screen</string>
+</resources>

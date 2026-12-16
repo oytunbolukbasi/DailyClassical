@@ -161,13 +161,20 @@ private fun joined(parts: List<String>) = parts.filter { it.isNotEmpty() }.joinT
 
 // MARK: - Plates
 
-/** A strip of paintings over a label: name (Literata 20), meta (13), chevron (board E4). */
+/** Between Keşfet's plates: iOS's 34 pt (Browse.swift, 13 Dec), less the dp our 18 sp meta line adds under its text. */
+internal val BrowsePlateGap = 33.dp
+
+/**
+ * A strip of paintings over a label: name (Literata 20), meta (13), chevron (board E4). The label
+ * hugs its own plate, so a title never reads as the caption of the plate below it: 2 dp here looks
+ * like 12, since Literata's line box is tall above the capitals (iOS BrowsePlate).
+ */
 @Composable
 internal fun BrowsePlate(images: List<Art>, height: Dp, title: String, meta: String, onClick: () -> Unit) {
     val p = DC.palette
     Column(Modifier.fillMaxWidth().clickable(role = Role.Button, onClick = onClick)) {
         BrowseStrip(images, height)
-        Row(Modifier.fillMaxWidth().padding(top = 10.dp), verticalAlignment = Alignment.CenterVertically) {
+        Row(Modifier.fillMaxWidth().padding(top = 2.dp), verticalAlignment = Alignment.CenterVertically) {
             Column(Modifier.weight(1f), verticalArrangement = Arrangement.spacedBy(1.dp)) {
                 Text(title, style = Typography.titleS, color = p.ink)
                 Text(meta, style = Typography.meta13, color = p.ink2)
@@ -372,7 +379,7 @@ internal fun BrowseErasPage(env: DiscoverEnv) {
     val library = remember(all) { all.associateBy { it.id } }
     BrowsePage(stringResource(R.string.discover_eras), env) {
         PageTitle(stringResource(R.string.discover_eras))
-        Column(Modifier.gutter().padding(top = 20.dp), verticalArrangement = Arrangement.spacedBy(26.dp)) {
+        Column(Modifier.gutter().padding(top = 20.dp), verticalArrangement = Arrangement.spacedBy(BrowsePlateGap)) {
             BrowseArt.eras.forEach { era ->
                 // Published pieces only: composers are listed before their pieces are published.
                 val count = all.count { it.era == era }

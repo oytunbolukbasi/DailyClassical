@@ -17,6 +17,8 @@ class MainActivity : ComponentActivity() {
         if (savedInstanceState == null) intent?.data?.let { app.deepLink.value = it }
         // Store screenshots (iOS ScreenshotScene): show a fixed day on Today. Debug builds only.
         if (BuildConfig.DEBUG) intent?.getStringExtra("shotDay")?.let { app.content.dayOverride = it }
+        // Also after a language change, which recreates the activity.
+        co.dailyclassical.app.widget.TodayWidget.appOpened(this)
         setContent {
             val dark = when (app.prefs.theme) {
                 "light" -> false

@@ -271,7 +271,8 @@ private fun DiscoverHome(env: DiscoverEnv, tiles: @Composable () -> Unit, onStar
         SearchFieldButton(stringResource(R.string.discover_search_placeholder), Modifier.barGutter().padding(top = 16.dp), onStartSearch)
         // Daily Quiz and Composer's Journey (iOS 1.7 DiscoverTiles), above the plates.
         Box(Modifier.gutter().padding(top = 20.dp)) { tiles() }
-        Column(Modifier.gutter().padding(top = 24.dp), verticalArrangement = Arrangement.spacedBy(22.dp)) {
+        // iOS BrowseHome: the plates sit as far from the tiles as from each other.
+        Column(Modifier.gutter().padding(top = BrowsePlateGap), verticalArrangement = Arrangement.spacedBy(BrowsePlateGap)) {
             BrowsePlate(
                 images = BrowseArt.composersPlate.map { id ->
                     val portrait = composers[id]?.portrait

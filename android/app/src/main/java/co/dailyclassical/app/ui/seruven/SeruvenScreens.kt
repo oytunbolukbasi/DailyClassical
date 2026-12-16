@@ -139,7 +139,7 @@ fun SeruvenTile(content: ContentRepository, store: SeruvenStore, onOpen: () -> U
             }
             if (read) ReadBadge(Modifier.align(Alignment.TopEnd).padding(8.dp))
         }
-        Text(stringResource(R.string.seruven_name), Modifier.padding(top = 4.dp), style = SeruvenType.tileName, color = p.ink)
+        Text(stringResource(R.string.seruven_name), style = SeruvenType.tileName, color = p.ink)
     }
 }
 

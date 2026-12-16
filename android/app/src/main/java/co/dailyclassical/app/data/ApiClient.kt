@@ -22,6 +22,8 @@ sealed class ApiError : Exception() {
     data object Decoding : ApiError()
 }
 
+internal val AppJson = Json { ignoreUnknownKeys = true; coerceInputValues = true; explicitNulls = false }
+
 /**
  * Thin client for the DailyClassical API, 1:1 with iOS APIClient: content requests carry the
  * language (query `locale` + Accept-Language); successful responses are cached on disk so the
@@ -34,7 +36,7 @@ class ApiClient(context: Context) {
         .build()
     private val cacheDir = File(context.cacheDir, "api").apply { mkdirs() }
 
-    val json = Json { ignoreUnknownKeys = true; coerceInputValues = true; explicitNulls = false }
+    val json = AppJson
 
     suspend fun today(day: String, language: String): TodayResponse =
         get("v1/today", mapOf("date" to day), language, "today-$day")

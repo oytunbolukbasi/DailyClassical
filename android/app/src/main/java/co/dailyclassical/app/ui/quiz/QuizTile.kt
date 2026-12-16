@@ -102,7 +102,8 @@ fun QuizTile(
                 }
             }
         }
-        Text(stringResource(R.string.quiz_name), Modifier.padding(top = 4.dp), style = Typography.rowTitle, color = p.ink)
+        // No gap: Literata's tall line box already leaves iOS's 8 pt above the capitals.
+        Text(stringResource(R.string.quiz_name), style = Typography.rowTitle, color = p.ink)
     }
 }
 

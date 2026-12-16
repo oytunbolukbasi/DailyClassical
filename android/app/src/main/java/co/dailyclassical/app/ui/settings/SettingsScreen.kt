@@ -94,6 +94,10 @@ fun SettingsScreen(
             if (Build.VERSION.SDK_INT >= 33) {
                 Row_(stringResource(R.string.settings_language), value = languageName(currentAppLanguage(context)), divider = true) { onOpen(SettingsPage.Language) }
             }
+            // iOS Settings › Home Screen widget; here the launcher adds it itself, so no how-to card.
+            if (co.dailyclassical.app.widget.TodayWidget.canPin(context)) {
+                Row_(stringResource(R.string.settings_widget), accent = true, divider = true) { co.dailyclassical.app.widget.TodayWidget.requestPin(context) }
+            }
         }
         Group(stringResource(R.string.settings_section_premium)) {
             // iOS premiumRow: the account's comp Premium, else (temporary, no Play Billing yet) test
