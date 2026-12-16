@@ -12,8 +12,10 @@ Son güncelleme: 16 Aralık 2026. **[Claude]** kod ve içerik tarafı, **[Oytun]
 
 ### Sıradaki iOS sürümü (1.8 adayları)
 
-- **1.8'e girdi, push bekliyor:** `feature/1.8` (21ff7d0), sürüm 1.8 (18). Besteci sayfasından açılan Serüven'de "Eseri aç" artık besteci sayfasına dönmeden doğrudan esere gidiyor; eser zaten açıksa ikinci kez yığılmıyor.
-
+- **1.8'de hazır olan düzeltmeler** (dal `feature/1.8`, sürüm 1.8 (18), push bekliyor). Şimdilik yalnız düzeltme var, yeni özellik yok:
+  - **Serüven'den esere geçiş:** besteci sayfasından açılan Serüven'de "Eseri aç" artık besteci sayfasına dönmeden doğrudan esere gidiyor; eser zaten açıksa ikinci kez yığılmıyor (21ff7d0).
+  - **Dönem sayfası, besteciler:** sıra her ekran genişliğinde devamı olduğunu gösteriyor: başta sağdaki, sonda soldaki portre yarım. 440 pt iPhone'larda 4 besteci tam sığıyor ve liste bitmiş gibi duruyordu. İlk portre artık başlıkla aynı hizada (d31a03c).
+  - **Bestecinin Serüveni, kartlar:** aynı düzeltme; 420–440 pt iPhone'larda kartlar biraz büyüdü (132 → en çok 151 pt) ve kenarda kartın yaklaşık yarısı görünüyor (7fff488).
 - **[Oytun] Sıradaki büyük özellik kararı:** araştırma sayfası `design/next-feature/index.html` (commit edilmedi; https://claude.ai/artifact/MyK2DXW7UJzFbszbhBb5WR). Kısa liste: A Dinleme Yolları, B Eşlik (kendiliğinden ilerleyen rehber), C Dinleme Defteri + yıl özeti, D Kısa dinleme (Bugün'de tek bölüm). Öneri: 1.8 = Yollar + D + "Dinledim" işareti; 1.9 = Eşlik (2 günlük prototipten sonra); 2.0 = Defter ve Aralık 2027 yıl özeti.
 - **Dinleme Yolları:** kararlar `design/listening-paths/DECISIONS-13-Dec.md`'de (13 madde: Bugün'de yol kapsülü; karşılamada yol seçimi 1.9'a; adım 6–16 dk; kısa başlık "7. Senfoni, II. bölüm"; ilerleme hesapla eşitlenir; yol bildirimi 20:00; DE düğme "Gehört"; widget ilk sürümde yok; Keşfet girişi Ray kartı). Tam akış canvas'ı: https://claude.ai/artifact/VjUFoUh7pwyC5zv4VFgjaf.
   - **[Oytun]** Test build'iyle telefonda deneyim testi: dal `proto/listening-paths` (9ffbaf1, push edilmedi; 8 taslak yol, bildirim ve Premium kapısı yok). Vazgeçilirse dal silinir, telefona ana hat build'i kurulur.
@@ -30,6 +32,7 @@ Son güncelleme: 16 Aralık 2026. **[Claude]** kod ve içerik tarafı, **[Oytun]
 - **[Oytun]** Kapalı test onaylanınca opt-in bağlantısını paylaşmak ve listeyi 12+ kişiye çıkarmak; 14 gün kesintisiz katılım production'ın önkoşulu.
 - **[Oytun]** 0.2.3 widget'ını gerçek telefonda denemek: ekleme, boyut değiştirme, köşeler, gece yarısı geçişi. Yalnız Android 17 emülatöründe denendi; Samsung/Xiaomi ana ekranları ve Android 11 ve öncesi (köşeleri uygulama yuvarlıyor) denenmedi.
 - **[Claude]** 0.2.2'de denenmeyenler: Serüven'den farklı bir esere giden bağlantı, koyu mod. Mozart 40'la yeniden üretilen Play ekran görüntüsü 01 (`design/android/play/out/*/01.png`) yüklenmedi.
+- **0.2.3'ten sonra, sıradaki sürümde:** dönem sayfasındaki besteci sırası iOS'taki gibi iki uçta portreyi yarım gösteriyor (8dfcf8c); Firebase'e henüz yüklenmedi.
 - **[Claude] Faz 2 (test sürerken):**
   - Play Billing / RevenueCat. Geçici paywall ve yerel test Premium'un yerine geçer; production'dan önce şart (güvenlik A-1).
   - Google ile giriş ve web üzerinden Apple ile giriş.
