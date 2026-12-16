@@ -237,15 +237,31 @@ struct SeruvenMeta: View {
 
 // MARK: - Strip of moment cards
 
-/// A horizontal strip of 132 pt cards (S1, S3): the hook at 132 × 176, the year (or the myth's
-/// composer) in accent, the title and a meta line.
+/// A horizontal strip of cards (S1, S3): the hook at 132 × 176, the year (or the myth's composer)
+/// in accent, the title and a meta line. On some widths the cards are a little larger or smaller,
+/// so that a strip that scrolls never looks complete: about half of a card shows at the edge.
 struct MomentStrip: View {
     let items: [SeruvenSummary]
     @Environment(AppRouter.self) private var router
 
+    private static let spacing: CGFloat = 12
+
+    /// The card width nearest the design's 132 pt that leaves 40–60 % of a card at the edge. The
+    /// margins are equal, so the first card is cut the same way at the end of the strip.
+    static func cardWidth(in width: CGFloat) -> CGFloat {
+        let design: CGFloat = 132
+        let room = width - Spacing.pageGutter
+        let widths = (1...12).compactMap { (whole: Int) -> CGFloat? in
+            let cards = room - CGFloat(whole) * spacing
+            guard cards > 0 else { return nil }
+            return min(max(design, cards / (CGFloat(whole) + 0.6)), cards / (CGFloat(whole) + 0.4))
+        }
+        return widths.min { abs($0 - design) < abs($1 - design) } ?? design
+    }
+
     var body: some View {
         ScrollView(.horizontal) {
-            HStack(alignment: .top, spacing: 12) {
+            HStack(alignment: .top, spacing: Self.spacing) {
                 ForEach(items) { item in
                     Button { router.story = item.id } label: { MomentCard(summary: item) }
                         .buttonStyle(.plain)
@@ -271,8 +287,9 @@ struct MomentCard: View {
 
     var body: some View {
         VStack(alignment: .leading, spacing: 0) {
-            SeruvenThumb(summary: summary)
-                .frame(width: 132, height: 176)
+            Color.clear
+                .aspectRatio(132 / 176, contentMode: .fit)
+                .overlay { SeruvenThumb(summary: summary) }
                 .clipShape(.rect(cornerRadius: 12, style: .continuous))
                 .overlay(alignment: .topTrailing) {
                     if store.isRead(summary.id) {
@@ -298,7 +315,7 @@ struct MomentCard: View {
                 .padding(.top, 2)
             SeruvenMeta(summary: summary, font: Typography.caption).padding(.top, 3)
         }
-        .frame(width: 132, alignment: .leading)
+        .containerRelativeFrame(.horizontal, alignment: .leading) { width, _ in MomentStrip.cardWidth(in: width) }
         .contentShape(.rect)
         .accessibilityElement(children: .combine)
         .accessibilityAddTraits(.isButton)
