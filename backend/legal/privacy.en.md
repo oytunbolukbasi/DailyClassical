@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Last updated: 4 December 2026
+Last updated: 16 December 2026
 
 DailyClassical (“we”, “us”) is an app that offers one classical work a day with a listening guide. This policy explains what information the app and our server handle, why, and the choices you have.
 
@@ -13,7 +13,7 @@ The controller for your data is İsmail Oytun Bölükbaşı, Çınar Mahallesi, 
 - You can use DailyClassical without an account. In that case we store nothing about you on our servers apart from anonymous usage counts and crash reports that are not linked to you.
 - If you create an account, we store your email address, a protected form of your password, your language and your favourites.
 - Purchases are handled by Apple. We never see your payment details.
-- There are no ads in the app and no tracking. To measure our own ad campaigns, the app can share a few anonymous steps with the platforms we advertise on, without the advertising identifier and, in the EU, the EEA, the UK and Switzerland, only with your consent (see Ad measurement). We never sell your data.
+- There are no ads in the app. To measure our own ad campaigns we use Apple’s anonymous install reports. We tell the platforms we advertise on about a few steps, from version 1.8 only if you allow tracking when iOS asks, and without the advertising identifier (see Ad measurement). We never sell your data.
 
 ## Information we handle
 
@@ -25,7 +25,7 @@ Your settings (language, theme, daily reminder time) and the pieces you have ope
 
 **Crash and performance reports.** When the app crashes, freezes, starts slowly or uses too much processor time or storage, iOS prepares a technical report (Apple’s MetricKit) and hands it to the app on a later launch, and the app sends it to our server. A report contains the app and iOS version, the device model (such as “iPhone17,2”) and where in the program it happened; it contains nothing you wrote or read, no identifier and nothing linked to your account. We use these reports only to find and fix faults and delete them after 180 days.
 
-**Ad measurement.** To learn which of our ads bring people to the app, the app can include the software development kits of the platforms we advertise on. Currently there is one: Meta (Facebook and Instagram), through the Meta SDK in its limited mode. It tells the platform that the app was installed and opened, and when the welcome screens were finished, a piece page was first opened, a free trial started or a purchase was made (with its price). It sends no name, email address or account details, and it never uses the advertising identifier: we do not ask for tracking permission, so the platform can only use this information in aggregated, privacy-preserving form (for Meta: Aggregated Event Measurement and Apple’s SKAdNetwork / AdAttributionKit) to measure our campaigns. If your App Store country is in the EU, the EEA, the UK or Switzerland, the SDK does not start until you allow it; elsewhere it runs unless you turn it off. You can change your choice at any time in Settings › Privacy › Ad measurement. Apple also sends us a delayed, anonymous copy of each ad install report, showing the campaign and how far the app was used in its first days; no platform code is involved in this. Meta’s handling of this information is described in Meta’s Privacy Policy (facebook.com/privacy/policy). We add any new platform to this list before its code is added to the app.
+**Ad measurement.** To learn which of our ads bring people to the app, the app can include the software development kits of the platforms we advertise on. Currently there is one: Meta (Facebook and Instagram), through the Meta SDK in its limited mode. It tells the platform that the app was installed and opened, and when the welcome screens were finished, a piece page was first opened, a free trial started or a purchase was made (with its price). It sends no name, email address or account details, and it never uses the advertising identifier. From version 1.8 the SDK does not start in any country until you allow tracking when iOS asks; if your App Store country is in the EU, the EEA, the UK or Switzerland, we ask for your consent in the app first. The same permission covers RevenueCat reading an anonymous token from Apple (AdServices) that recognises installs from our Apple Ads. Older versions do not ask the tracking question: there the SDK runs with your consent in the app in those countries and unless you turn it off elsewhere, and the platform can only use the information in aggregated form. If you do not allow tracking, the app sends nothing to Meta; it only tells iOS that the install is in use and that a piece was opened (SKAdNetwork / AdAttributionKit), and if the install came from an ad, iOS reports that to the ad network later and without identifying you. In the EU, the EEA, the UK and Switzerland this too depends on your consent. You can turn all of this off at any time in Settings › Privacy › Ad measurement, and change the tracking permission in iOS Settings › DailyClassical. Apple also sends us a delayed, anonymous copy of each ad install report, showing the campaign and how far the app was used in its first days; no platform code is involved in this. Meta’s handling of this information is described in Meta’s Privacy Policy (facebook.com/privacy/policy). We add any new platform to this list before its code is added to the app.
 
 **When you create an account.** We store:
 
@@ -53,12 +53,12 @@ To confirm your email address or reset your password we send you a short code or
 ## What we do not do
 
 - We do not show advertising in the app.
-- We do not use third-party analytics software, and we do not track you across other apps or websites. Ad-platform code runs only to measure our ads, as described under Ad measurement.
+- We do not use third-party analytics software. From version 1.8, ad-platform code runs only with your permission and only to measure our ads, as described under Ad measurement.
 - We do not sell your information or share it with anyone for their marketing.
 
 ## Why we use your information
 
-We use account information to provide the service you asked for: signing you in, keeping your favourites across devices and giving you access to Premium. We use the push token and its labels only to send our own notifications and messages. We use anonymous usage counts to understand which pieces people read and to plan the catalogue, crash and performance reports to fix faults, and technical request data and abuse counters because we have a legitimate interest in keeping the service available and secure. Where the law requires us to keep or disclose information, we do so only to that extent. Ad measurement is based on your consent where the law requires it (the EU, the EEA, the UK and Switzerland) and otherwise on our legitimate interest in knowing which ads work; either way you can turn it off in Settings.
+We use account information to provide the service you asked for: signing you in, keeping your favourites across devices and giving you access to Premium. We use the push token and its labels only to send our own notifications and messages. We use anonymous usage counts to understand which pieces people read and to plan the catalogue, crash and performance reports to fix faults, and technical request data and abuse counters because we have a legitimate interest in keeping the service available and secure. Where the law requires us to keep or disclose information, we do so only to that extent. From version 1.8, reporting to ad platforms is based on your permission. Apple’s anonymous reports, and measurement in older versions, are based on your consent where the law requires it (the EU, the EEA, the UK and Switzerland) and otherwise on our legitimate interest in knowing which ads work. You can turn both off in Settings.
 
 ## Service providers
 
