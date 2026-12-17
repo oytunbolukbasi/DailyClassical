@@ -102,10 +102,18 @@ struct TodayWidgetView: View {
 
     @ViewBuilder private var picture: some View {
         if let url = entry.imageURL, let image = WidgetData.painting(at: url, maxPixel: maxPixel) {
-            Image(uiImage: image)
-                .resizable()
-                .widgetAccentedRenderingMode(.desaturated)
-                .aspectRatio(contentMode: .fill)
+            GeometryReader { box in
+                let scale = max(box.size.width / image.size.width, box.size.height / image.size.height)
+                let size = CGSize(width: image.size.width * scale, height: image.size.height * scale)
+                // Upright paintings are mostly portraits: the crop stays near the top, so nobody loses
+                // their head (same share as Android's WidgetViews). Others stay centred.
+                let focus = image.size.height > image.size.width * 1.1 ? 0.12 : 0.5
+                Image(uiImage: image)
+                    .resizable()
+                    .widgetAccentedRenderingMode(.desaturated)
+                    .frame(width: size.width, height: size.height)
+                    .offset(x: (box.size.width - size.width) / 2, y: (box.size.height - size.height) * focus)
+            }
         } else {
             Palette.stripeA
         }
