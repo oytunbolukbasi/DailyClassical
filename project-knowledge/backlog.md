@@ -6,7 +6,7 @@ Son güncelleme: 17 Aralık 2026. **[Claude]** kod ve içerik tarafı, **[Oytun]
 - **iOS, yayında: 1.7 (17), 14 Aralık'tan beri** (Apple 14 Aralık'ta onayladı; `/v1/config` latestVersion 1.7). İçinde Günün Quiz'i (günlük quiz ücretsiz, hızlı quiz Premium, seri, ayrı quiz bildirimi), Bestecinin Serüveni (216 an ve efsane, TR/EN/DE; her bestecinin bir anı ve bütün efsaneler ücretsiz) ve Keşfet'te iki kart. Önceki sürüm 1.6 (16, 5 Aralık): Almanca, AB/BK/İsviçre reklam ölçümü onay ekranı, Impressum ve iletişim formu, test cihazlarına bütün katalog, `wind-concerto` türü (eserler henüz taşınmadı).
 - **Android:** `feature/android` dalı (origin'de 0.2.4'e kadar; `main`'e birleştirilmedi). Play'deki 11 kurulum adımı bitti (PEGI 3 / E10+). Kapalı test (Alpha) açık: Google 0.2.0'ı 14 Aralık'ta onayladı. 0.2.4 (6) 16 Aralık'ta aynı teste gönderildi, incelemede. 0.2.1 (3) (ücretsiz katman + geçici paywall) Play internal'da (14 Aralık); 0.2.2 (4) Firebase App Distribution'da (15 Aralık): besteci sayfasında Serüven bölümü, "Eseri aç" doğrudan esere gider, durum çubuğu simgeleri. 0.2.3 (5) Firebase'de (16 Aralık, 5dcfd48): ana ekran widget'ı ve iOS'taki Keşfet boşlukları. 0.2.4 (6) Firebase'de (16 Aralık, 8a8a6bf): dönem sayfasında kenarda yarım portre, kayıt onayında şifre (F1). Production erişimi için 12 test kullanıcısı × 14 gün kesintisiz gerekiyor; listede şimdilik 2 kişi var.
 - **Reklam (bugün açık olanlar):** Meta "DailyClassical TR - Yükleme 2" ₺250/gün ve "DailyClassical EN - Install" ₺250/gün (kampanya bütçesi; reklam setleri 1 Ocak 2027 00:00'da bitiyor). İki sette de 15 Aralık'tan beri eski reklamın yanında yeni Dalga reklamı var ("Bu tablonun bir müziği var."). Öne çıkarılan iki reel, 31 Aralık'a kadar: EN "Figure" ₺100/gün ve TR "Dün Bach" ₺100/gün (TR, 35 yaş üstü; 16 Aralık'ta başlatıldı). Toplam ₺700/gün. Kapalı: bütün DE kampanyaları, Google Ads DE YouTube (10 Aralık), Apple Ads (25 Kasım). Coda teklif kodu (CODA26) 31 Aralık'a kadar geçerli.
-- **Panel hedeflemesi:** dört filtre, gönderim öncesi kişi sayısı ve haftada bir kart sınırı `feature/message-segments` dalında hazır (17 Aralık); `main`'e birleştirilmedi, yayında değil. Ayrıntı "Backend ve admin"de.
+- **Panel hedeflemesi:** dört filtre, gönderim öncesi kişi sayısı ve haftada bir kart sınırı 17 Aralık'ta yayına alındı (`main`, de864eb; migration 0027). Ayrıntı "Backend ve admin"de.
 - **İçerik:** katalog 223 eser, 62 besteci. Takvim 9 Kasım 2026'dan 25 Ocak 2027'ye (78 gün). Sıradaki ekleme 26 Ocak'tan itibaren; son tarih 10 Ocak (bildirimler 14 gün ileriyi adlandırıyor; hatırlatma görevi `dailyclassical-schedule-append-jan` 10 Ocak 10:00'da). Instagram'da 5. haftanın (14–20 Aralık) 7 gönderisi 19:00'a planlı.
 
 ## Açık işler
@@ -21,7 +21,6 @@ Son güncelleme: 17 Aralık 2026. **[Claude]** kod ve içerik tarafı, **[Oytun]
   - **Kayıt onayında şifre (güvenlik F1):** e-posta doğrulanırken kayıtta girilen şifre de gönderiliyor.
   - **Widget yerleşimi:** dikey tablolarda orta boy widget kendi yüksekliğini aşıyordu; tarih satırı ve açıklamanın ikinci satırı kesiliyor, arada boşluk kalıyordu (17 Aralık, İmparator). Çok yatay tablolarda küçük ve büyük boyda yazının solu kesiliyordu (Fantastik Senfoni). Tablo artık yerleşimi etkilemiyor. 1.0'dan beri var, yayındaki 1.7'de sürüyor; 25 Ocak'a kadarki 78 günün 21'inde orta boy etkileniyor. Android widget'ında yok. Dikey tablolar artık Android'deki gibi üste yakın kırpılıyor (%12); portrelerin başı kesilmiyor.
   - **Paywall sayacı:** Premium'u olmayan biri paywall'ı açınca hangi ekrandan açtığıyla birlikte sayılıyor (Bugün, Kitaplık, Keşfet, Arama, besteci, doğum günü, Ayarlar, duvar kâğıdı, Serüven, quiz, bağlantı). Simülatörden dev sunucuya denendi. "Paywall'ı x kez açanlar" filtresi ve Dashboard görünümü henüz yok; veri 1.8 ile birikmeye başlar.
-- **Sıra önemli: `feature/message-segments` yayında olmadan 1.8 gönderilmemeli.** Eski sunucu `paywall_open` olayını tanımaz, 400 döner ve uygulama o paketteki bütün sayıları atar.
 - **[Oytun] 1.8 gönderilmeden önce App Store gizlilik etiketi değişmeli:** Product Interaction, Purchase History ve Device ID için "Used to Track You" işaretlenmeli (bugün "takip yok" diyor, `PrivacyInfo.xcprivacy` artık takip bildiriyor). Kullanım sayıları artık kendi mesajlarımızın kitlesini de seçtiği için Product Interaction ve Device ID'de "Developer's Advertising or Marketing" amacı da işaretli olmalı. İnceleme notuna izleme sorusunun nerede çıktığı yazılmalı.
 - **[Oytun] Gizlilik politikası** (TR/EN/DE, 17 Aralık tarihli, 1.8 ve eski sürümleri ayrı anlatıyor; mesaj hedeflemesi de içinde) dalda hazır; `main`'e birleşince yayına çıkar, en geç 1.8 ile birlikte çıkmalı. Hukuki kontrolden geçmedi.
 - **[Claude] Widget'ta tabloya özel kırpma (isteğe bağlı, iki platform):** küçük ve büyük boyda tek oran her dikey tabloya uymuyor; figürü aşağıda olanlarda (Mozart 21 salıncak, Vivaldi İlkbahar, Ateş Kuşu) konu kısmen ya da tamamen dışarıda kalıyor. Çözüm: tablo başına odak değeri.
@@ -63,12 +62,12 @@ Son güncelleme: 17 Aralık 2026. **[Claude]** kod ve içerik tarafı, **[Oytun]
 
 ### Backend ve admin
 
-- **[Oytun] Panel hedeflemesi yayına alınacak mı?** Dal `feature/message-segments`, migration 0027 (yalnız ekleme). İçinde:
+- **Panel hedeflemesi (yayında, 17 Aralık):** nasıl çalıştığı:
   - **Dört filtre:** yeni indirenler (son n gün; push ve kart), uzun süredir açmayanlar (n gündür; yalnız push), bildirimi açık olmayanlar (yalnız kart), çok okuyanlar (n günde en az x farklı eser; push ve kart). "Kime" seçimiyle birlikte çalışır.
   - **Kişi sayısı:** form doldurulurken ve onay penceresinde, dile göre kırılımla. Push'ta gönderimle aynı kural; kartta son 30 günde açanlardan tahmin.
   - **Haftada en fazla bir yeni kart:** sunucuda, bu yüzden yayındaki 1.7'de de geçerli. Test kartları sınırın dışında.
   - Bildirimlerini sonradan Ayarlar'dan kapatanlar "bildirimi açık olmayanlar"a girmez, token'ı geçersizleşene kadar. Premium olup olmadığı yalnız bildirimi açık olanlarda bilinir, kart sayımı bu yüzden yaklaşık.
-  - Gizlilik politikası (TR/EN/DE) bu dalda güncellendi; birleşince yayına çıkar. Hukuki kontrolden geçmedi.
+  - Gizlilik politikası (TR/EN/DE) buna göre güncellendi ve yayında. Hukuki kontrolden geçmedi.
 - **[Claude] Hedefleme, sonraki adımlar:** "paywall'ı x kez açanlar" filtresi ve Dashboard'da paywall açılışları (1.8'den sonra veri gelince); kendiliğinden tekrarlanan push ("7 gündür açmayanlar" her gün yeniden); Ayarlar'da davranışa göre mesajları kapatma anahtarı (bugün itiraz yalnız e-postayla).
 - **[Claude]** Engage: uygulama içi test kartı (`/admin/messages/inapp/test`) Premium kitle filtresini atlamıyor; Premium test telefonu kartı yalnız "Herkes" kitlesiyle görüyor. Hata, düzeltme onaylanmadı.
 - **[Oytun]** Netmera'nın uygulama içi özelliklerinden esinlenen gösterim iyileştirme brief'i. Gelene kadar uygulama içi mantığa dokunulmaz; tek istisna Oytun'un 17 Aralık'ta istediği filtreler ve haftalık sınır. Yukarıdaki hata da brief ile birlikte.
@@ -108,7 +107,7 @@ Son güncelleme: 17 Aralık 2026. **[Claude]** kod ve içerik tarafı, **[Oytun]
 ### Hukuk ve uyum
 
 - **[Oytun]** GitHub deposunun görünürlüğü (bugün herkese açık): gizliye alma kararı. Önce Railway bağlantısı ve GitHub Actions kotası kontrol edilir.
-- **[Claude]** Gizlilik politikası (EN/TR/DE): quiz ve Serüven sayıları yayındaki metinde yok; `feature/message-segments` ve `feature/1.8` dallarındaki taslakta var, metin Oytun'un onayına. Android paragrafı ayrıca eklenmeli.
+- **[Claude]** Gizlilik politikası (EN/TR/DE): Android paragrafı eklenmeli (quiz ve Serüven sayıları 17 Aralık'ta eklendi).
 - **[Oytun]** Kullanım koşulları ve gizlilik metinlerinin avukat ya da KVKK danışmanınca okunması.
 - Hesap silme e-postası (F12), RevenueCat kaydı ve saklama süreleri (F16): güvenlik bölümünde. Android gizlilik paragrafı ve satıcı beyanı: Android'de.
 
