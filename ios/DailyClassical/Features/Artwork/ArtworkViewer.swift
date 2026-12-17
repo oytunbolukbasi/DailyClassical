@@ -71,7 +71,7 @@ struct ArtworkViewer: View {
                 .presentationDetents([.large])
                 .presentationBackground(.black)
         }
-        .fullScreenCover(isPresented: $showPaywall) { PaywallScreen() }
+        .fullScreenCover(isPresented: $showPaywall) { PaywallScreen(source: .wallpaper) }
         #if DEBUG
         .task {
             guard ScreenshotScene.wallpaper else { return }

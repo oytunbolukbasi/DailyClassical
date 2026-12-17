@@ -35,7 +35,7 @@ struct QuizFlowView: View {
         .tint(Palette.accent)
         .task { await session.load(store: store, language: language.code) }
         .quizPremiumLock(isPresented: $lock, paywall: $paywall)
-        .fullScreenCover(isPresented: $paywall) { PaywallScreen() }
+        .fullScreenCover(isPresented: $paywall) { PaywallScreen(source: .quiz) }
     }
 
     @ViewBuilder private var stage: some View {

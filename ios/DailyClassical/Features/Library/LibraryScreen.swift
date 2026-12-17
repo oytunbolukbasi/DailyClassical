@@ -292,7 +292,7 @@ struct LibraryScreen: View {
                         .font(Typography.body15)
                         .foregroundStyle(Palette.ink)
                         .fixedSize(horizontal: false, vertical: true)
-                    Button { router.present(.paywall) } label: {
+                    Button { router.present(.paywall(.birthday)) } label: {
                         HStack(spacing: 4) { Text("birthday.library.premium"); Icon("chevron-forward-small", size: 12) }
                             .font(Typography.body15.weight(.medium))
                             .foregroundStyle(Palette.accent)
@@ -429,7 +429,7 @@ struct LibraryScreen: View {
 
     private func open(_ piece: PieceSummary, locked: Bool) {
         if locked {
-            router.present(.paywall)
+            router.present(.paywall(.library))
         } else {
             router.libraryPath.append(PieceRoute(id: piece.id))
         }

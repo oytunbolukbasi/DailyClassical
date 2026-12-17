@@ -5,7 +5,7 @@ import SwiftUI
 @Observable
 final class AppRouter {
     enum Sheet: Identifiable, Equatable {
-        case paywall
+        case paywall(PaywallSource)
         case signInPrompt
         case auth(AuthFlow)
         case composer(ComposerRef)
@@ -23,6 +23,8 @@ final class AppRouter {
             case .birthday(let ids): "birthday-\(ids.joined(separator: "-"))"
             }
         }
+
+        var paywallSource: PaywallSource? { if case .paywall(let source) = self { source } else { nil } }
     }
 
     enum AuthFlow: String, Equatable { case createAccount, signIn }

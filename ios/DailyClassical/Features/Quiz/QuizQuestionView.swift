@@ -29,7 +29,7 @@ struct QuizQuestionScreen: View {
             } bottom: {
                 bottomButton(q, answered: answered)
             }
-            .fullScreenCover(isPresented: $paywall) { PaywallScreen() }
+            .fullScreenCover(isPresented: $paywall) { PaywallScreen(source: .quiz) }
         }
     }
 

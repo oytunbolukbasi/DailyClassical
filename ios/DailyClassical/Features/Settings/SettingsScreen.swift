@@ -298,7 +298,7 @@ struct SettingsScreen: View {
             SettingsValueRow("settings.premium.row", value: Text("settings.premium.status.account"))
                 .settingsRow()
         case nil:
-            Button { router.present(.paywall) } label: {
+            Button { router.present(.paywall(.settings)) } label: {
                 SettingsValueRow("settings.premium.row", value: Text("settings.premium.status.free"), showsChevron: true)
             }
             .settingsRow()

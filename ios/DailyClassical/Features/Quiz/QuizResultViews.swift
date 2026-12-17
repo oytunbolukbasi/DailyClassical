@@ -129,7 +129,7 @@ struct QuizDoneScreen: View {
         .toolbar(removing: .title)
         .navigationDestination(isPresented: $showStats) { QuizStatsScreen().environment(\.quizSystemBack, systemBack) }
         .quizPremiumLock(isPresented: $lock, paywall: $paywall)
-        .fullScreenCover(isPresented: $paywall) { PaywallScreen() }
+        .fullScreenCover(isPresented: $paywall) { PaywallScreen(source: .quiz) }
     }
 }
 

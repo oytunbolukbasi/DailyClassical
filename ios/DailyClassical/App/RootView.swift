@@ -31,12 +31,12 @@ struct RootView: View {
         // may place the field at the top of the screen (it did on iPhone 16 Pro Max, iOS 27.0.1).
         .searchable(text: $router.searchQuery, prompt: Text("search.placeholder"))
         .tabViewSearchActivation(.searchTabSelection)
-        .sheet(item: Binding(get: { router.sheet == .paywall ? nil : router.sheet }, set: { router.sheet = $0 })) { sheet in
+        .sheet(item: Binding(get: { router.sheet?.paywallSource == nil ? router.sheet : nil }, set: { router.sheet = $0 })) { sheet in
             AppSheetView(sheet: sheet)
         }
         // The paywall is a full-height page with the painting under the status bar (SPEC §4.10).
-        .fullScreenCover(isPresented: Binding(get: { router.sheet == .paywall }, set: { if !$0 { router.sheet = nil } })) {
-            PaywallScreen()
+        .fullScreenCover(isPresented: Binding(get: { router.sheet?.paywallSource != nil }, set: { if !$0 { router.sheet = nil } })) {
+            PaywallScreen(source: router.sheet?.paywallSource ?? .link)
         }
         // The quiz and the story viewer cover everything, tab bar included. Attached to a background
         // view so they never compete with the sheet and paywall presentations above.
@@ -87,7 +87,7 @@ struct RootView: View {
             router.tab = .today
             router.todayPath = NavigationPath([PieceRoute(id: arg)])
         case "premium":
-            router.sheet = .paywall
+            router.sheet = .paywall(.link)
         // Keşfet (1.5): the Search tab at its root, or one of its pages.
         case "discover", "composers", "eras", "forms":
             router.sheet = nil

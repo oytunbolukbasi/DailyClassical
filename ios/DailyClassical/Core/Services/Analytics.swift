@@ -1,7 +1,7 @@
 import Foundation
 
 /// Anonymous usage counts for the admin page (POST /v1/events, backend routes/events.ts): days the
-/// app was opened, piece pages opened, "Open in Spotify" taps, quizzes started and finished, Serüven stories opened and read to the end, the rating card and the widget tip shown and answered. The install id is a random UUID made
+/// app was opened, piece pages opened, "Open in Spotify" taps, quizzes started and finished, Serüven stories opened and read to the end, the rating card and the widget tip shown and answered, the paywall opened and from where (1.8). The install id is a random UUID made
 /// here on first launch; it is never tied to the account, the device or an advertising id, and no
 /// other data is sent. Test builds (Xcode, TestFlight) are flagged so the counts leave them out.
 /// Events wait in UserDefaults until a send succeeds, so offline use is counted later.
@@ -18,6 +18,8 @@ final class Analytics {
         var quizKind: String? = nil
         var score: Int? = nil
         var storyId: String? = nil
+        // The paywall (1.8): where it was opened from.
+        var source: String? = nil
     }
 
     private let defaults = UserDefaults.standard
@@ -77,6 +79,11 @@ final class Analytics {
     func storyOpened(_ id: String) { record(Event(type: "story_open", day: Self.today(), pieceId: nil, storyId: id)) }
     func storyCompleted(_ id: String) { record(Event(type: "story_complete", day: Self.today(), pieceId: nil, storyId: id)) }
 
+    /// The paywall was opened by a reader without Premium.
+    func paywallOpened(_ source: PaywallSource) {
+        record(Event(type: "paywall_open", day: Self.today(), pieceId: nil, source: source.rawValue))
+    }
+
     private func record(_ event: Event) {
         queue.append(event)
         if queue.count > 300 { queue.removeFirst(queue.count - 300) }
@@ -115,6 +122,7 @@ final class Analytics {
                 if let k = e.quizKind { d["quizKind"] = k }
                 if let s = e.score { d["score"] = s }
                 if let id = e.storyId { d["storyId"] = id }
+                if let s = e.source { d["source"] = s }
                 return d
             },
         ]

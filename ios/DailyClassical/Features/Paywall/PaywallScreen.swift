@@ -1,10 +1,24 @@
 import StoreKit
 import SwiftUI
 
+/// Where the paywall was opened from. The raw value is what the server stores (backend
+/// routes/events.ts, PAYWALL_SOURCES): never rename one, and add new ones there first.
+enum PaywallSource: String, CaseIterable {
+    /// Today's locked piece; a locked piece in Library, Keşfet's pages, search results, a composer
+    /// sheet; a birthday sheet or the "gift ended" line.
+    case today, library, browse, search, composer, birthday
+    case settings, wallpaper, seruven, quiz
+    /// dailyclassical://premium: a push, an in-app message or a web link.
+    case link
+}
+
 /// "More of this." (SPEC §4.10): solid full-screen page; only the close button is glass.
 /// Two products (EntitlementStore: RevenueCat or StoreKit 2): lifetime (Best value) and monthly
 /// (preselected; carries the free trial while the Apple ID can take it).
 struct PaywallScreen: View {
+    /// What opened it, for the anonymous count (Analytics.paywallOpened).
+    let source: PaywallSource
+
     @Environment(EntitlementStore.self) private var entitlements
     @Environment(\.dismiss) private var dismiss
     @Environment(\.locale) private var locale
@@ -14,6 +28,7 @@ struct PaywallScreen: View {
     @State private var restoring = false
     @State private var redeemingCode = false
     @State private var message: LocalizedStringKey?
+    @State private var counted = false
     @ScaledMetric(relativeTo: .subheadline) private var restoreSize: CGFloat = 14
 
     var body: some View {
@@ -85,6 +100,11 @@ struct PaywallScreen: View {
             GlassIconButton(icon: "close", iconSize: 18, label: "common.close.accessibilityLabel") { dismiss() }
                 .padding(.top, 4)  // top 58 on the 844 pt frame = 4 below its status bar; lines up with nav-row buttons
                 .padding(.trailing, 16)
+        }
+        .onAppear {
+            guard !counted, !entitlements.isPremium else { return }
+            counted = true
+            Analytics.shared.paywallOpened(source)
         }
         .task { if entitlements.prices.isEmpty { await entitlements.load() } }
         #if DEBUG
@@ -285,6 +305,6 @@ private struct PlanCard: View {
 }
 
 #Preview {
-    Color.gray.sheet(isPresented: .constant(true)) { PaywallScreen() }
+    Color.gray.sheet(isPresented: .constant(true)) { PaywallScreen(source: .settings) }
         .environment(EntitlementStore())
 }

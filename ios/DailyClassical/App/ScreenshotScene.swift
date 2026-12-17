@@ -56,7 +56,7 @@ enum ScreenshotScene {
         switch (parts.first, parts.count > 1 ? parts[1] : nil) {
         case ("glossary", let id?): router.present(.glossaryTerm(id))
         case ("composer", let id?): router.present(.composer(ComposerRef(id: id, name: "", shortName: "")))
-        case ("paywall", _): router.present(.paywall)
+        case ("paywall", _): router.present(.paywall(.link))
         case ("auth", let flow?): router.present(.auth(AppRouter.AuthFlow(rawValue: flow) ?? .signIn))
         default: break
         }

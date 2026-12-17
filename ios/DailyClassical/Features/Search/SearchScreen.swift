@@ -86,7 +86,7 @@ private struct LockedSearchView: View {
         EmptyStateView(icon: "lock",
                        title: Text("search.locked.title"),
                        message: Text("search.locked.body")) {
-            Button { router.present(.paywall) } label: {
+            Button { router.present(.paywall(.search)) } label: {
                 Text("search.locked.cta")
                     .font(Typography.body15.weight(.semibold))
                     .foregroundStyle(Palette.onTint)
@@ -203,7 +203,7 @@ private struct PremiumSearchView: View {
                     let locked = content.isLocked(piece.id, premium: entitlements.isPremium)
                     SearchPieceRow(piece: piece, query: q, locale: locale, isLocked: locked) {
                         remember(q)
-                        if locked { router.present(.paywall) } else { router.openPiece(piece.id) }
+                        if locked { router.present(.paywall(.search)) } else { router.openPiece(piece.id) }
                     }
                 }
             }

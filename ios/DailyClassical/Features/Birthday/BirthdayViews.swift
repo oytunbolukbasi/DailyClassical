@@ -200,7 +200,7 @@ struct BirthdaySheet: View {
     private func open(_ piece: PieceSummary) {
         dismiss()
         if content.isLocked(piece.id, premium: entitlements.isPremium) {
-            router.present(.paywall)
+            router.present(.paywall(.birthday))
         } else {
             router.openPiece(piece.id)
         }

@@ -247,7 +247,7 @@ struct ComposerSheet: View {
     private func open(_ piece: PieceSummary) {
         dismiss()
         if content.isLocked(piece.id, premium: entitlements.isPremium) {
-            router.present(.paywall)
+            router.present(.paywall(.composer))
         } else {
             router.openPiece(piece.id)
         }

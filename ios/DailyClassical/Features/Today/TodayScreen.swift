@@ -279,7 +279,7 @@ private struct TodayContent: View {
 
     private func startListening() {
         if content.isLocked(piece.id, premium: entitlements.isPremium) {
-            router.present(.paywall)
+            router.present(.paywall(.today))
         } else {
             router.todayPath.append(PieceRoute(id: piece.id))
         }

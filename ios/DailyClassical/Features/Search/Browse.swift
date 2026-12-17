@@ -199,7 +199,7 @@ private struct BrowsePieceList: View {
                 let locked = content.isLocked(piece.id, premium: entitlements.isPremium)
                 LibraryRow(piece: piece, isToday: piece.id == content.todayID, isLocked: locked,
                            isBirthdayGift: !entitlements.isPremium && content.isBirthdayGift(piece.id)) {
-                    if locked { router.present(.paywall) } else { router.searchPath.append(PieceRoute(id: piece.id)) }
+                    if locked { router.present(.paywall(.browse)) } else { router.searchPath.append(PieceRoute(id: piece.id)) }
                 }
             }
         }

@@ -98,7 +98,7 @@ struct StoryViewer: View {
         .task(id: "\(moment?.id ?? "")-\(index)-\(locked)") { await runTimer() }
         .statusBarHidden(false)
         .task(id: currentID) { await load() }
-        .fullScreenCover(isPresented: $paywall) { PaywallScreen() }
+        .fullScreenCover(isPresented: $paywall) { PaywallScreen(source: .seruven) }
         .onChange(of: entitlements.isPremium) { if entitlements.isPremium, let m = moment { Analytics.shared.storyOpened(m.id) } }
         .accessibilityAction(named: Text("seruven.next")) { if let m = moment { go(index + 1, in: m) } }
         .accessibilityAction(named: Text("seruven.previous")) { if let m = moment { go(index - 1, in: m) } }
