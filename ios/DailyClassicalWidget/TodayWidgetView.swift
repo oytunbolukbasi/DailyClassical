@@ -24,7 +24,7 @@ struct TodayWidgetView: View {
 
     private func small(_ p: WidgetPiece) -> some View {
         VStack(alignment: .leading, spacing: 0) {
-            painting.frame(height: 96).clipped()
+            painting.frame(height: 96)
             VStack(alignment: .leading, spacing: 3) {
                 Text(verbatim: p.composerShortName).modifier(Overline(color: Palette.accent)).widgetAccentable()
                 Text(verbatim: p.shortTitle)
@@ -40,7 +40,7 @@ struct TodayWidgetView: View {
 
     private func medium(_ p: WidgetPiece) -> some View {
         HStack(spacing: 0) {
-            painting.frame(width: 146).clipped()
+            painting.frame(width: 146)
             VStack(alignment: .leading, spacing: 4) {
                 dateLine(short: true)
                 Text(verbatim: p.composerName)
@@ -61,7 +61,7 @@ struct TodayWidgetView: View {
 
     private func large(_ p: WidgetPiece) -> some View {
         VStack(alignment: .leading, spacing: 0) {
-            painting.frame(height: 168).clipped()
+            painting.frame(height: 168)
             VStack(alignment: .leading, spacing: 5) {
                 dateLine(short: false)
                 Text(verbatim: p.composerName)
@@ -93,7 +93,14 @@ struct TodayWidgetView: View {
         }
     }
 
-    @ViewBuilder private var painting: some View {
+    /// Fills the frame it is given and never asks for more: as an overlay the picture can't push the
+    /// layout. Laid out on its own, a tall painting (David's Napoleon, 17 Dec) made the medium widget's
+    /// row taller than the widget, and the first and last lines of the text were cut off.
+    private var painting: some View {
+        Color.clear.overlay { picture }.clipped()
+    }
+
+    @ViewBuilder private var picture: some View {
         if let url = entry.imageURL, let image = WidgetData.painting(at: url, maxPixel: maxPixel) {
             Image(uiImage: image)
                 .resizable()
