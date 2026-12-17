@@ -1,4 +1,5 @@
 import { sql } from "../db/client.js";
+import { pushWhere, segmentOf, type SegmentColumns } from "./segments.js";
 import { apnsConfigured, apnsEnvironments, apnsSession, type ApnsEnvironment, type ApnsMessage } from "./apns.js";
 
 /**
@@ -11,13 +12,13 @@ export type Audience = "all" | "free" | "premium";
 export type CampaignRow = {
   id: string; title_en: string | null; body_en: string | null; title_tr: string | null; body_tr: string | null;
   title_de: string | null; body_de: string | null; link: string | null; image_url: string | null; audience: Audience; test_only: boolean;
-};
+} & Partial<SegmentColumns>;
 type Device = { token: string; environment: ApnsEnvironment; locale: string };
 
 const PARALLEL = 20;
 
 /** The devices a campaign goes to, in the environments we can send to. */
-export async function recipients(c: Pick<CampaignRow, "audience" | "test_only">): Promise<Device[]> {
+export async function recipients(c: Pick<CampaignRow, "audience" | "test_only"> & Partial<SegmentColumns>): Promise<Device[]> {
   // Test sends go to the verified test devices (push_test_devices), whatever their Premium state.
   if (c.test_only) {
     return sql<Device[]>`
@@ -26,10 +27,8 @@ export async function recipients(c: Pick<CampaignRow, "audience" | "test_only">)
         and exists (select 1 from push_test_devices t where t.verified_at is not null
                     and (t.push_token = d.token or (t.install_id is not null and t.install_id = d.install_id)))`;
   }
-  return sql<Device[]>`
-    select token, environment, locale from push_devices
-    where environment = any(${apnsEnvironments()})
-      and (${c.audience} = 'all' or (${c.audience} = 'premium') = is_premium)`;
+  const segment = segmentOf({ segment: c.segment ?? null, segment_days: c.segment_days ?? null, segment_min: c.segment_min ?? null });
+  return sql<Device[]>`select d.token, d.environment, d.locale from push_devices d where ${pushWhere(c.audience, segment)}`;
 }
 
 export type MessageLanguage = "en" | "tr" | "de";
@@ -94,7 +93,8 @@ export async function sendDueCampaigns(): Promise<void> {
   const due = await sql<CampaignRow[]>`
     update push_campaigns set status = 'sending'
     where id in (select id from push_campaigns where status = 'scheduled' and send_at <= now() order by send_at limit 5)
-    returning id, title_en, body_en, title_tr, body_tr, title_de, body_de, link, image_url, audience, test_only`;
+    returning id, title_en, body_en, title_tr, body_tr, title_de, body_de, link, image_url, audience, test_only,
+      segment, segment_days, segment_min`;
   for (const c of due) {
     try {
       const r = await sendCampaign(c);

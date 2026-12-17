@@ -374,6 +374,21 @@ export const storyActivity = pgTable(
 );
 
 /**
+ * Per install, day and place: how often a reader without Premium opened the paywall (iOS 1.8, POST
+ * /v1/events paywall_open). `source` is one of PAYWALL_SOURCES (routes/events.ts).
+ */
+export const paywallActivity = pgTable(
+  "paywall_activity",
+  {
+    installId: uuid("install_id").notNull().references(() => appInstalls.installId, { onDelete: "cascade" }),
+    day: date("day").notNull(),
+    source: text("source").notNull(),
+    opens: integer("opens").notNull().default(0),
+  },
+  (t) => [primaryKey({ columns: [t.installId, t.day, t.source] }), index("paywall_activity_day_idx").on(t.day)],
+);
+
+/**
  * MetricKit crash, hang, launch, CPU and disk-write reports (POST /v1/diagnostics). No install or
  * account id: versions, device model, a few figures and the call stack tree. `signature` groups
  * reports of the same fault (routes/diagnostics.ts). Rows older than 180 days are deleted.
@@ -515,6 +530,10 @@ export const pushCampaigns = pgTable(
     link: text("link"),
     imageUrl: text("image_url"),
     audience: text("audience").notNull(),         // all | free | premium
+    /** What the install did (lib/segments.ts): new | inactive | no_push | reader; null = no such filter. */
+    segment: text("segment"),
+    segmentDays: integer("segment_days"),
+    segmentMin: integer("segment_min"),
     testOnly: boolean("test_only").notNull().default(false),
     sendAt: timestamp("send_at", { withTimezone: true }).notNull(),
     status: text("status").notNull().default("scheduled"),
@@ -549,6 +568,10 @@ export const inAppMessages = pgTable("in_app_messages", {
   link: text("link"),
   imageUrl: text("image_url"),
   audience: text("audience").notNull(),           // all | free | premium
+  /** What the install did (lib/segments.ts): new | inactive | no_push | reader; null = no such filter. */
+  segment: text("segment"),
+  segmentDays: integer("segment_days"),
+  segmentMin: integer("segment_min"),
   testOnly: boolean("test_only").notNull().default(false),
   minAppVersion: text("min_app_version"),
   startsAt: timestamp("starts_at", { withTimezone: true }).notNull(),
@@ -559,6 +582,20 @@ export const inAppMessages = pgTable("in_app_messages", {
   /** Hidden from the Engage list (admin "Arşivle"); an archived message is also switched off. */
   archivedAt: timestamp("archived_at", { withTimezone: true }),
 });
+
+/**
+ * When an in-app message was first handed to an install (GET /v1/messages). Keeps it to one card a
+ * week per person (lib/segments.ts › pickCard). Rows older than 400 days are deleted, as the counts.
+ */
+export const inAppDeliveries = pgTable(
+  "in_app_deliveries",
+  {
+    installId: uuid("install_id").notNull(),
+    messageId: uuid("message_id").notNull().references(() => inAppMessages.id, { onDelete: "cascade" }),
+    offeredAt: timestamp("offered_at", { withTimezone: true }).notNull().defaultNow(),
+  },
+  (t) => [primaryKey({ columns: [t.installId, t.messageId] }), index("in_app_deliveries_message_idx").on(t.messageId)],
+);
 
 /**
  * Test devices for pushes and in-app messages: an admin invites an email address

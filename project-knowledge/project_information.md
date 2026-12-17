@@ -54,7 +54,7 @@ Yeni bir özellik tasarlanırken ikisi de düşünülür; birinde eksik kalan bu
 | iOS | Swift 6 (strict concurrency, varsayılan `MainActor`), SwiftUI, WidgetKit, StoreKit 2; en düşük iOS 26, iOS 27 SDK. Paketler: RevenueCat 5, Meta SDK 18 (yalnız `FacebookCore`). XcodeGen |
 | Android | Kotlin 2.5, Jetpack Compose (Material 3), Navigation Compose, DataStore, kotlinx.serialization, OkHttp 5, Coil 3; AGP 9.5, Gradle 9.9, Java 17. `minSdk` 28, `targetSdk` 36, `compileSdk` 37 |
 | Backend | Node ≥ 22, TypeScript 7 (`tsx` ile çalışır, derleme adımı yok), Hono 4, Drizzle ORM + `postgres`, Zod 4, jose (JWT). Testler `node:test` |
-| Veritabanı | Neon Postgres (ABD doğu); migration'lar `backend/drizzle/`, son migration 0026 |
+| Veritabanı | Neon Postgres (ABD doğu); migration'lar `backend/drizzle/`, son migration 0027 |
 | Barındırma | Railway (API ve site); Cloudflare (DNS, `dailyclassical-apex` Worker, Email Routing) |
 | Servisler | Resend (e-posta), APNs (push), RevenueCat (satın alma), Meta (reklam ölçümü). Üçüncü taraf analitik yok |
 | CI | GitHub Actions: `backend.yml` (tip kontrolü, test, içerik derleme), `content-publish.yml` (production içerik yayını) |
@@ -68,7 +68,8 @@ Sürüm numaralarının kaynağı kod: `ios/project.yml`, `android/gradle/libs.v
 - **E-posta:** Resend; gönderen `EMAIL_FROM`. İletişim adresi `hello@dailyclassical.co` (Cloudflare Email Routing).
 - **Yönetim paneli:** `www.dailyclassical.co/admin`. Giriş, `ADMIN_EMAILS`'teki adrese gelen 6 haneli kodla; `/admin`'e sınırlı imzalı çerez. Bölümler: Dashboard (kullanıcı, Premium, aktif kullanıcı grafiği, quiz ve Serüven sayaçları, reklamdan gelen indirmeler, çökme raporları), takvim, katalog, Engage (push kampanyaları, uygulama içi kartlar, sürümler, test cihazları).
 - **Claude KPI bağlantısı:** `https://www.dailyclassical.co/mcp` (`src/routes/kpi-connector.ts`). Salt okunur MCP sunucusu, tek araç `get_kpis`: yalnız toplam sayılar. OAuth 2.1 + PKCE, yalnız Claude'un geri dönüş adresi kabul edilir, izin ekranı `/admin/connect`. Jetonlar saklanmaz; erişim, adres `ADMIN_EMAILS`'ten çıkarılınca kesilir.
-- **Anonim sayaç:** iOS uygulaması (`Core/Services/Analytics.swift`) ilk açılışta rastgele bir kurulum kimliği üretir; açılan günleri, eser açılışlarını, Spotify dokunuşlarını, quiz ve Serüven olaylarını `POST /v1/events`'e yollar (reklam kimliği yok; Xcode/TestFlight build'leri `test` işaretli ve sayılmaz). 400 günden eski satırlar silinir. Push token'ları kurulum kimliğiyle, giriş yapılmışsa hesapla birlikte saklanır.
+- **Anonim sayaç:** iOS uygulaması (`Core/Services/Analytics.swift`) ilk açılışta rastgele bir kurulum kimliği üretir; açılan günleri, eser açılışlarını, Spotify dokunuşlarını, quiz ve Serüven olaylarını `POST /v1/events`'e yollar (reklam kimliği yok; Xcode/TestFlight build'leri `test` işaretli ve sayılmaz). 400 günden eski satırlar silinir. Push token'ları kurulum kimliğiyle, giriş yapılmışsa hesapla birlikte saklanır. Paywall açılışları iOS 1.8'den itibaren (`paywall_activity`). Sunucunun tanımadığı bir olay türü bütün paketi 400 ile düşürür: yeni tür önce sunucuda yayınlanır.
+- **Mesaj hedeflemesi:** push ve uygulama içi kartlar kitleye ek olarak dört filtreyle daraltılabilir (`src/lib/segments.ts`): yeni indirenler, uzun süredir açmayanlar, bildirimi açık olmayanlar, çok okuyanlar. Bir kuruluma haftada en fazla bir yeni kart verilir (`in_app_deliveries`).
 - **Çökme raporları:** MetricKit → `POST /v1/diagnostics`; 180 gün sonra silinir.
 - **Railway değişkenleri** (tam liste ve açıklamalar `backend/src/env.ts`):
   - Zorunlu: `DATABASE_URL`, `DATABASE_URL_UNPOOLED`, `JWT_SECRET`, `RESEND_API_KEY`, `NODE_ENV=production`.

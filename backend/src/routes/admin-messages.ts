@@ -4,6 +4,7 @@ import { sql } from "../db/client.js";
 import { apnsConfigured, apnsEnvironments } from "../lib/apns.js";
 import { sendTestDeviceInviteEmail } from "../lib/email.js";
 import { sendCampaign } from "../lib/push-sender.js";
+import { cardReach, pushReach, readSegment, segmentLabel, segmentOf, SEGMENTS, type Channel, type Segment, type SegmentColumns, type SegmentKind } from "../lib/segments.js";
 import { generateResetToken, hashResetToken } from "../lib/reset-token.js";
 import { fold, FOLD_JS, headerView, page, sessionEmail, TZ } from "./admin.js";
 
@@ -12,7 +13,8 @@ import { fold, FOLD_JS, headerView, page, sessionEmail, TZ } from "./admin.js";
  * lib/push-sender.ts). A push is written in Turkish and English (a reader gets their app
  * language's text), goes now or at a set time (Istanbul time) to everyone, free readers or
  * Premium readers, or only to test devices (TestFlight and Xcode builds). In-app messages are a
- * card the app shows once, between a start and an optional end.
+ * card the app shows once, between a start and an optional end. Both can be narrowed by what people
+ * did (lib/segments.ts); the form says how many that is now. One person gets one new card a week.
  */
 export const adminMessages = new Hono();
 
@@ -33,14 +35,14 @@ type Campaign = {
   title_de: string | null; body_de: string | null;
   link: string | null; image_url: string | null; audience: Audience; test_only: boolean; send_at: string; status: string;
   sent_count: number; failed_count: number; opened_count: number;
-};
+} & SegmentColumns;
 type Message = {
   id: string; created_at: string; title_en: string | null; body_en: string | null; button_en: string | null;
   title_tr: string | null; body_tr: string | null; button_tr: string | null;
   title_de: string | null; body_de: string | null; button_de: string | null; link: string | null; image_url: string | null;
   audience: Audience; test_only: boolean; min_app_version: string | null; starts_at: string; ends_at: string | null; active: boolean;
   shown_count: number; tapped_count: number;
-};
+} & SegmentColumns;
 
 const fmt = new Intl.NumberFormat("tr-TR");
 /** "1.10" after "1.4"; anything that isn't a version ("?") last. */
@@ -72,6 +74,9 @@ const imageOf = (v: unknown) => {
   const s = text(v, 500);
   return s && /^https:\/\/\S+$/.test(s) ? s : s ? undefined : null;
 };
+const SEGMENT_NAMES: Record<SegmentKind, string> = {
+  new: "Yeni indirenler", inactive: "Uzun süredir açmayanlar", no_push: "Bildirimi açık olmayanlar", reader: "Çok okuyanlar",
+};
 /** App screens a push or card can open (the app's dailyclassical:// links, RootView.open). */
 const APP_LINKS: [string, string][] = [
   ["dailyclassical://premium", "Premium ekranı"],
@@ -80,6 +85,7 @@ const APP_LINKS: [string, string][] = [
   ["dailyclassical://composers", "Keşfet › Besteciler (1.5+)"],
   ["dailyclassical://eras", "Keşfet › Dönemler (1.5+)"],
   ["dailyclassical://forms", "Keşfet › Türler (1.5+)"],
+  ["dailyclassical://reminders", "Ayarlar › Hatırlatmalar (1.7+)"],
 ];
 const audienceOf = (v: unknown): Audience => (v === "free" || v === "premium" ? v : "all");
 
@@ -132,7 +138,7 @@ const withFlash = (back: string, key: "ok" | "err", text: string) => {
 };
 
 type PushForm = {
-  titleTr: string | null; bodyTr: string | null; titleEn: string | null; bodyEn: string | null; titleDe: string | null; bodyDe: string | null; link: string | null; image: string | null; audience: Audience };
+  titleTr: string | null; bodyTr: string | null; titleEn: string | null; bodyEn: string | null; titleDe: string | null; bodyDe: string | null; link: string | null; image: string | null; audience: Audience; segment: Segment | null };
 
 /** The push form, checked; a Turkish error message when something is missing or malformed. */
 function readPush(f: Record<string, unknown>): PushForm | string {
@@ -142,6 +148,7 @@ function readPush(f: Record<string, unknown>): PushForm | string {
   };
   const link = linkOf(f.link === "__custom" ? f.link_custom : f.link);
   const image = imageOf(f.image);
+  const segment = readSegment(f, "push");
   const tr = !!(t.titleTr && t.bodyTr), en = !!(t.titleEn && t.bodyEn), de = !!(t.titleDe && t.bodyDe);
   return !tr && !en ? "Türkçe ya da İngilizce başlık ve metin gerekli."
     : (t.titleTr || t.bodyTr) && !tr ? "Türkçe başlık ve metin birlikte yazılmalı."
@@ -149,7 +156,8 @@ function readPush(f: Record<string, unknown>): PushForm | string {
     : (t.titleDe || t.bodyDe) && !de ? "Almanca başlık ve metin birlikte yazılmalı."
     : link === undefined ? "Link dailyclassical:// ya da https:// ile başlamalı."
     : image === undefined ? "Görsel adresi https:// ile başlamalı."
-    : { ...t, link, image, audience: audienceOf(f.audience) };
+    : typeof segment === "string" ? segment
+    : { ...t, link, image, audience: audienceOf(f.audience), segment };
 }
 
 adminMessages.post("/admin/messages/push", async (c) => {
@@ -161,9 +169,11 @@ adminMessages.post("/admin/messages/push", async (c) => {
   const err = typeof p === "string" ? p : !sendAt ? "Gönderim zamanı seçin." : null;
   if (err || typeof p === "string") return c.redirect(`/admin/messages?err=${encodeURIComponent(err!)}#push`, 303);
   await sql`
-    insert into push_campaigns (created_by, title_en, body_en, title_tr, body_tr, title_de, body_de, link, image_url, audience, test_only, send_at)
+    insert into push_campaigns (created_by, title_en, body_en, title_tr, body_tr, title_de, body_de, link, image_url, audience, test_only, send_at,
+                                segment, segment_days, segment_min)
     values (${email}, ${p.titleEn}, ${p.bodyEn}, ${p.titleTr}, ${p.bodyTr}, ${p.titleDe}, ${p.bodyDe}, ${p.link}, ${p.image},
-            ${p.audience}, false, ${sendAt!.toISOString()}::timestamptz)`;
+            ${p.audience}, false, ${sendAt!.toISOString()}::timestamptz,
+            ${p.segment?.kind ?? null}, ${p.segment?.days ?? null}, ${p.segment?.min ?? null})`;
   const ok = f.when === "later" ? "Push zamanlandı." : apnsConfigured() ? "Push gönderim sırasına alındı; bir dakika içinde gider." : "Push kaydedildi; APNs anahtarı tanımlı olmadığı için gönderilmeyecek.";
   return c.redirect(`/admin/messages?ok=${encodeURIComponent(ok)}#history`, 303);
 });
@@ -190,6 +200,25 @@ adminMessages.post("/admin/messages/push/test", async (c) => {
   if (r.sent + r.failed === 0) return c.json({ error: "Gönderilecek test cihazı yok: davet edilen cihaz doğrulanmış ve bildirime izin vermiş olmalı." }, 400);
   if (r.sent === 0) return c.json({ error: `${r.failed} test cihazına gönderilemedi.` }, 502);
   return c.json({ ok: `${r.sent} test cihazına gönderildi${r.failed ? `, ${r.failed} hata` : ""}.` });
+});
+
+/** How many people the form's audience and filter reach now; called with fetch as they change. */
+adminMessages.post("/admin/messages/reach/:channel", async (c) => {
+  if (!(await requireAdmin(c))) return c.json({ error: "Oturum kapanmış; sayfayı yenileyip yeniden girin." }, 401);
+  const channel = c.req.param("channel");
+  if (channel !== "push" && channel !== "card") return c.notFound();
+  const f = await c.req.parseBody();
+  const segment = readSegment(f, channel);
+  if (typeof segment === "string") return c.json({ error: segment }, 400);
+  const audience = audienceOf(f.audience);
+  const r = channel === "push" ? await pushReach(audience, segment) : await cardReach(audience, segment);
+  const about = channel === "push" || audience === "all" ? "" : audience === "free" ? "en fazla " : "en az ";
+  const people = `${about}${fmt.format(r.total)} ${channel === "push" ? "cihaz" : "kişi"}`;
+  return c.json({
+    total: r.total, people,
+    text: `${channel === "push" ? "Şu an bu kitlede" : "Son 30 günde açanlardan bu kitlede"} ${people} var (TR ${fmt.format(r.tr)} · EN ${fmt.format(r.en)} · DE ${fmt.format(r.de)}).`
+      + (channel === "push" ? " Zamanlanan push'ta liste gönderim anında yeniden çıkarılır." : " Kart, koşula uyanlara uygulamayı açtıkça gösterilir; bir kişi haftada en fazla bir yeni kart görür."),
+  });
 });
 
 // ---- Test devices ----
@@ -305,7 +334,7 @@ adminMessages.post("/admin/messages/inapp/:id/delete", async (c) => {
 type InAppForm = {
   titleTr: string | null; bodyTr: string | null; buttonTr: string | null; titleEn: string | null; bodyEn: string | null; buttonEn: string | null;
   titleDe: string | null; bodyDe: string | null; buttonDe: string | null;
-  link: string | null; image: string | null; audience: Audience; minVersion: string | null; startsAt: Date; endsAt: Date | null;
+  link: string | null; image: string | null; audience: Audience; segment: Segment | null; minVersion: string | null; startsAt: Date; endsAt: Date | null;
 };
 
 function readInApp(f: Record<string, unknown>): InAppForm | string {
@@ -319,6 +348,7 @@ function readInApp(f: Record<string, unknown>): InAppForm | string {
   const startsAt = fromLocal(String(f.starts_at ?? "")) ?? new Date();
   const endsAt = fromLocal(String(f.ends_at ?? ""));
   const minVersion = text(f.min_version, 20);
+  const segment = readSegment(f, "card");
   const tr = !!(t.titleTr && t.bodyTr), en = !!(t.titleEn && t.bodyEn), de = !!(t.titleDe && t.bodyDe);
   return !tr && !en ? "Türkçe ya da İngilizce başlık ve metin gerekli."
     : (t.titleDe || t.bodyDe) && !de ? "Almanca başlık ve metin birlikte yazılmalı."
@@ -326,16 +356,19 @@ function readInApp(f: Record<string, unknown>): InAppForm | string {
     : image === undefined ? "Görsel adresi https:// ile başlamalı."
     : minVersion && !/^\d+(\.\d+){0,2}$/.test(minVersion) ? "En düşük sürüm 1.4 gibi yazılmalı."
     : endsAt && endsAt <= startsAt ? "Bitiş başlangıçtan sonra olmalı."
-    : { ...t, link, image, audience: audienceOf(f.audience), minVersion, startsAt, endsAt };
+    : typeof segment === "string" ? segment
+    : { ...t, link, image, audience: audienceOf(f.audience), segment, minVersion, startsAt, endsAt };
 }
 
 async function saveInApp(email: string, m: InAppForm, test: boolean) {
   await sql`
     insert into in_app_messages (created_by, title_en, body_en, button_en, title_tr, body_tr, button_tr,
-                                 title_de, body_de, button_de, link, image_url, audience, test_only, min_app_version, starts_at, ends_at)
+                                 title_de, body_de, button_de, link, image_url, audience, test_only, min_app_version, starts_at, ends_at,
+                                 segment, segment_days, segment_min)
     values (${email}, ${m.titleEn}, ${m.bodyEn}, ${m.buttonEn}, ${m.titleTr}, ${m.bodyTr}, ${m.buttonTr},
             ${m.titleDe}, ${m.bodyDe}, ${m.buttonDe}, ${m.link}, ${m.image}, ${m.audience}, ${test}, ${m.minVersion}, ${m.startsAt.toISOString()}::timestamptz,
-            ${m.endsAt ? m.endsAt.toISOString() : null}::timestamptz)`;
+            ${m.endsAt ? m.endsAt.toISOString() : null}::timestamptz,
+            ${m.segment?.kind ?? null}, ${m.segment?.days ?? null}, ${m.segment?.min ?? null})`;
 }
 
 adminMessages.post("/admin/messages/inapp", async (c) => {
@@ -408,12 +441,12 @@ async function messagesView(email: string, ok?: string, err?: string, lq: ListQu
     ${lq.inapp.q ? sql`and concat_ws(' ', title_tr, body_tr, button_tr, title_en, body_en, button_en, title_de, body_de, button_de, link) ilike ${like(lq.inapp.q)}` : sql``}`;
   const campaignsQ = sql<(Campaign & { total: number })[]>`
     select id, created_at::text, created_by, title_en, body_en, title_tr, body_tr, title_de, body_de, link, image_url, audience, test_only,
-           send_at::text, status, sent_count, failed_count, opened_count, count(*) over ()::int as total
+           segment, segment_days, segment_min, send_at::text, status, sent_count, failed_count, opened_count, count(*) over ()::int as total
     from push_campaigns where ${pushWhere}
     order by send_at desc limit ${PAGE_SIZE} offset ${(lq.push.page - 1) * PAGE_SIZE}`;
   const messagesQ = sql<(Message & { total: number })[]>`
     select id, created_at::text, title_en, body_en, button_en, title_tr, body_tr, button_tr, title_de, body_de, button_de, link, image_url, audience, test_only,
-           min_app_version, starts_at::text, ends_at::text, active, shown_count, tapped_count, count(*) over ()::int as total
+           segment, segment_days, segment_min, min_app_version, starts_at::text, ends_at::text, active, shown_count, tapped_count, count(*) over ()::int as total
     from in_app_messages where ${inappWhere}
     order by created_at desc limit ${PAGE_SIZE} offset ${(lq.inapp.page - 1) * PAGE_SIZE}`;
   const archivedQ = sql<{ push: number; inapp: number }[]>`
@@ -440,7 +473,20 @@ async function messagesView(email: string, ok?: string, err?: string, lq: ListQu
   const pct = (a: number, b: number) => (b ? `%${Math.round((a / b) * 100)}` : "—");
   const both = (tr: string | null, en: string | null, de: string | null) =>
     html`${tr ? html`<div><span class="lang">TR</span> ${tr}</div>` : ""}${en ? html`<div><span class="lang">EN</span> ${en}</div>` : ""}${de ? html`<div><span class="lang">DE</span> ${de}</div>` : ""}`;
-  const audienceCell = (a: Audience, test: boolean) => html`${AUDIENCES[a]}${test ? html`<div class="pill">yalnız test</div>` : ""}`;
+  const audienceCell = (x: { audience: Audience; test_only: boolean } & SegmentColumns) => {
+    const segment = segmentOf(x);
+    return html`${AUDIENCES[x.audience]}${segment ? html`<div class="m small">${segmentLabel(segment)}</div>` : ""}${x.test_only ? html`<div class="pill">yalnız test</div>` : ""}`;
+  };
+  /** Who gets it: the audience, then a filter on what people did, with its numbers, and how many that is. */
+  const audiencePicker = (channel: Channel) => html`
+          <label>Kime <select name="audience">${(Object.keys(AUDIENCES) as Audience[]).map((a) => html`<option value="${a}">${AUDIENCES[a]}</option>`)}</select></label>
+          <label>Filtre <select name="segment" data-segment>
+            <option value="">Yok</option>
+            ${(Object.keys(SEGMENTS) as SegmentKind[]).filter((k) => SEGMENTS[k][channel]).map((k) =>
+              html`<option value="${k}" data-days="${SEGMENTS[k].days}" data-min="${SEGMENTS[k].min ?? ""}">${SEGMENT_NAMES[k]}</option>`)}
+          </select></label>
+          <label class="seg-days"><span data-days-label>Gün</span> <input type="number" name="segment_days" min="1" max="365" inputmode="numeric"></label>
+          <label class="seg-min">En az eser <input type="number" name="segment_min" min="1" max="200" inputmode="numeric"></label>`;
   /** Where a tap leads: an app screen, a piece, or a web page (then the field below). */
   const linkPicker = () => html`<label class="grow">Deeplink
             <select name="link" data-link>
@@ -575,12 +621,12 @@ async function messagesView(email: string, ok?: string, err?: string, lq: ListQu
           ${linkPicker()}
           <label class="grow">Görsel <input name="image" data-p="image" placeholder="https://www.dailyclassical.co/images/…jpg · {lang} = tr/en/de"></label>
         </div>
-        <div class="foot">
-          <label>Kime <select name="audience">${(Object.keys(AUDIENCES) as Audience[]).map((a) => html`<option value="${a}">${AUDIENCES[a]}</option>`)}</select></label>
+        <div class="foot">${audiencePicker("push")}
           <label>Ne zaman <select name="when" data-when><option value="now">Hemen</option><option value="later">Zamanla</option></select></label>
           <label class="when-at">Saat <input type="datetime-local" name="send_at" value="${now}"></label>
           <button class="primary end" data-confirm="Bu push seçilen kitledeki gerçek kullanıcılara gidecek. Emin misiniz?" data-ok="Gönder">Kullanıcılara gönder</button>
         </div>
+        <p class="reach m" data-reach="/admin/messages/reach/push" aria-live="polite"></p>
       </form>
     `)}
 
@@ -593,7 +639,7 @@ async function messagesView(email: string, ok?: string, err?: string, lq: ListQu
           <td class="day">${when(x.send_at)}</td>
           <td class="msg">${both(x.title_tr && `${x.title_tr} — ${x.body_tr}`, x.title_en && `${x.title_en} — ${x.body_en}`, x.title_de && `${x.title_de} — ${x.body_de}`)}
             ${x.link ? html`<div class="m small"><code>${x.link}</code></div>` : ""}</td>
-          <td>${audienceCell(x.audience, x.test_only)}</td>
+          <td>${audienceCell(x)}</td>
           <td>${STATUS[x.status] ?? x.status}</td>
           <td class="n">${x.status === "sent" ? html`${fmt.format(x.sent_count)}${x.failed_count ? html`<div class="m small">${fmt.format(x.failed_count)} hata</div>` : ""}` : "—"}</td>
           <td class="n">${x.status === "sent" ? html`${fmt.format(x.opened_count)}<div class="m small">${pct(x.opened_count, x.sent_count)}</div>` : "—"}</td>
@@ -646,13 +692,13 @@ async function messagesView(email: string, ok?: string, err?: string, lq: ListQu
           ${linkPicker()}
           <label class="grow">Görsel <input name="image" data-q="image" placeholder="https://www.dailyclassical.co/images/…jpg · {lang} = tr/en/de"></label>
         </div>
-        <div class="foot">
-          <label>Kime <select name="audience">${(Object.keys(AUDIENCES) as Audience[]).map((a) => html`<option value="${a}">${AUDIENCES[a]}</option>`)}</select></label>
+        <div class="foot">${audiencePicker("card")}
           <label>En düşük sürüm <input name="min_version" placeholder="1.4" size="5"></label>
           <label>Başlangıç <input type="datetime-local" name="starts_at" value="${toLocal(new Date())}"></label>
           <label>Bitiş <input type="datetime-local" name="ends_at"></label>
           <button class="primary end" data-confirm="Bu kart seçilen kitledeki gerçek kullanıcılara gösterilecek. Emin misiniz?" data-ok="Yayınla">Kullanıcılar için yayınla</button>
         </div>
+        <p class="reach m" data-reach="/admin/messages/reach/card" aria-live="polite"></p>
       </form>
     `)}
 
@@ -668,7 +714,7 @@ async function messagesView(email: string, ok?: string, err?: string, lq: ListQu
           <td class="day">${when(m.starts_at)}${m.ends_at ? html`<div class="m small">→ ${when(m.ends_at)}</div>` : ""}</td>
           <td class="msg">${both(m.title_tr && `${m.title_tr} — ${m.body_tr}`, m.title_en && `${m.title_en} — ${m.body_en}`, m.title_de && `${m.title_de} — ${m.body_de}`)}
             ${m.link ? html`<div class="m small"><code>${m.link}</code></div>` : ""}</td>
-          <td>${audienceCell(m.audience, m.test_only)}${m.min_app_version ? html`<div class="m small">${m.min_app_version}+</div>` : ""}</td>
+          <td>${audienceCell(m)}${m.min_app_version ? html`<div class="m small">${m.min_app_version}+</div>` : ""}</td>
           <td>${state}</td>
           <td class="n">${fmt.format(m.shown_count)}</td>
           <td class="n">${fmt.format(m.tapped_count)}<div class="m small">${pct(m.tapped_count, m.shown_count)}</div></td>
@@ -767,6 +813,12 @@ td.actions{white-space:nowrap}td.actions form{display:inline}td.actions form+for
 .compose .link-custom{display:none}
 .compose .row:has(select[data-link] option[value=__custom]:checked) .link-custom{display:flex}
 .compose:has(select[data-when] option[value=later]:checked) .when-at{display:flex}
+.compose .foot input[type=number]{width:84px}
+.compose .seg-days,.compose .seg-min{display:none}
+.compose:has(select[data-segment] option:not([value=""]):checked) .seg-days{display:flex}
+.compose:has(select[data-segment] option[value=reader]:checked) .seg-min{display:flex}
+.reach{margin:0;font-size:14px;line-height:1.45;min-height:20px}
+.reach.bad{color:var(--danger)}
 .testsend{display:flex;justify-content:center;margin-top:14px}
 .invite{padding:14px 18px}.invite .row{align-items:flex-end}.invite .primary{align-self:flex-end;margin:0;height:40px;padding:0 20px}
 `;
@@ -832,7 +884,7 @@ dlg.addEventListener("click", (e) => { if (e.target === dlg) dlg.close("no"); })
 document.querySelectorAll("[data-confirm]").forEach((b) => b.addEventListener("click", (e) => {
   if (b.dataset.confirmed) { delete b.dataset.confirmed; return; }
   e.preventDefault();
-  dlg.querySelector(".q").textContent = b.dataset.confirm;
+  dlg.querySelector(".q").textContent = b.dataset.confirm + (b.dataset.people ? " Şu anki kitle: " + b.dataset.people + "." : "");
   const ok = dlg.querySelector(".ok");
   ok.textContent = b.dataset.ok || "Evet";
   ok.classList.toggle("danger", b.classList.contains("danger"));
@@ -845,6 +897,42 @@ document.querySelectorAll("[data-confirm]").forEach((b) => b.addEventListener("c
     b.click();
   }, { once: true });
 }));
+// The filter: its default numbers, what usually goes with it, and how many people it reaches now.
+const DAY_LABELS = { new: "Son kaç gün", inactive: "Kaç gündür", no_push: "İlk kaç gün hariç", reader: "Son kaç gün" };
+document.querySelectorAll("[data-reach]").forEach((out) => {
+  const form = out.closest("form");
+  const f = form.elements;
+  const send = form.querySelector(".primary.end");
+  let timer, turn = 0;
+  const count = async () => {
+    const mine = ++turn;
+    const body = new FormData();
+    for (const k of ["audience", "segment", "segment_days", "segment_min"]) body.set(k, f[k].value);
+    let j;
+    try { j = await (await fetch(out.dataset.reach, { method: "POST", body, credentials: "same-origin" })).json(); }
+    catch { j = { error: "Kişi sayısı alınamadı." }; }
+    if (mine !== turn) return;
+    out.textContent = j.text ?? j.error;
+    out.classList.toggle("bad", !j.text);
+    send.dataset.people = j.people ?? "";
+  };
+  const later = () => { clearTimeout(timer); send.dataset.people = ""; timer = setTimeout(count, 300); };
+  f.segment.addEventListener("change", () => {
+    const o = f.segment.selectedOptions[0];
+    f.segment_days.value = o.dataset.days ?? "";
+    f.segment_min.value = o.dataset.min ?? "";
+    form.querySelector("[data-days-label]").textContent = DAY_LABELS[o.value] ?? "Gün";
+    if (o.value === "reader" && f.audience.value === "all") f.audience.value = "free";
+    // The reminders screen opens from 1.7; taken back when another filter is chosen.
+    const reminders = [[f.link, "dailyclassical://reminders"], [f.min_version, "1.7"]];
+    for (const [field, value] of f.min_version ? reminders : []) {
+      if (o.value === "no_push" && !field.value) { field.value = value; field.dataset.auto = value; }
+      else if (o.value !== "no_push" && field.dataset.auto === field.value) { field.value = ""; delete field.dataset.auto; }
+    }
+  });
+  for (const k of ["audience", "segment", "segment_days", "segment_min"]) f[k].addEventListener("input", later);
+  count();
+});
 // "Zamanla" shows the time field (CSS) and renames the send button.
 const whenSelect = document.querySelector("select[data-when]");
 whenSelect?.addEventListener("change", () => {

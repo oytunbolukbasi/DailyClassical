@@ -1,19 +1,31 @@
 # Yapılacaklar
 
-Son güncelleme: 15 Aralık 2026. **[Claude]** kod ve içerik tarafı, **[Oytun]** karar ya da hesap erişimi gereken işler. İçerik durumu ve zamanlama `content_status.md`'de, proje bilgisi `project_information.md`'de. Bitmiş işlerin ayrıntısı git geçmişinde.
+Son güncelleme: 17 Aralık 2026. **[Claude]** kod ve içerik tarafı, **[Oytun]** karar ya da hesap erişimi gereken işler. İçerik durumu ve zamanlama `content_status.md`'de, proje bilgisi `project_information.md`'de. Bitmiş işlerin ayrıntısı git geçmişinde.
 
-## Durum (15 Aralık)
+## Durum (17 Aralık)
 - **iOS, yayında: 1.7 (17), 14 Aralık'tan beri** (Apple 14 Aralık'ta onayladı; `/v1/config` latestVersion 1.7). İçinde Günün Quiz'i (günlük quiz ücretsiz, hızlı quiz Premium, seri, ayrı quiz bildirimi), Bestecinin Serüveni (216 an ve efsane, TR/EN/DE; her bestecinin bir anı ve bütün efsaneler ücretsiz) ve Keşfet'te iki kart. Önceki sürüm 1.6 (16, 5 Aralık): Almanca, AB/BK/İsviçre reklam ölçümü onay ekranı, Impressum ve iletişim formu, test cihazlarına bütün katalog, `wind-concerto` türü (eserler henüz taşınmadı).
-- **Android:** `feature/android` dalı (origin'de 0.2.0'a kadar; 0.2.1 ve 0.2.2 commit'leri, 37accfd … ff9996e, push edilmedi). Play'deki 11 kurulum adımı bitti (PEGI 3 / E10+). Kapalı test (Alpha) 0.2.0 ile 14 Aralık'ta Google incelemesine gönderildi (genelde 7 günden kısa). 0.2.1 (3) (ücretsiz katman + geçici paywall) Play internal'da (14 Aralık); 0.2.2 (4) Firebase App Distribution'da (15 Aralık): besteci sayfasında Serüven bölümü, "Eseri aç" doğrudan esere gider, durum çubuğu simgeleri. Production erişimi için 12 test kullanıcısı × 14 gün kesintisiz gerekiyor; listede şimdilik 2 kişi var.
-- **Reklam (bugün açık olanlar):** Meta "DailyClassical TR - Yükleme 2" ₺250/gün ve "DailyClassical EN - Install" ₺250/gün (kampanya bütçesi; reklam setleri 1 Ocak 2027 00:00'da bitiyor). İki sette de 15 Aralık'tan beri eski reklamın yanında yeni Dalga reklamı var ("Bu tablonun bir müziği var."). EN "Figure" reel'inin öne çıkarılması ₺200/gün, 31 Aralık'a kadar (aktif). Toplam ₺700/gün. Kapalı: bütün DE kampanyaları, Google Ads DE YouTube (10 Aralık), Apple Ads (25 Kasım). Coda teklif kodu (CODA26) 31 Aralık'a kadar geçerli.
+- **Android:** `feature/android` dalı (origin'de 0.2.4'e kadar; `main`'e birleştirilmedi). Play'deki 11 kurulum adımı bitti (PEGI 3 / E10+). Kapalı test (Alpha) açık: Google 0.2.0'ı 14 Aralık'ta onayladı. 0.2.4 (6) 16 Aralık'ta aynı teste gönderildi, incelemede. 0.2.1 (3) (ücretsiz katman + geçici paywall) Play internal'da (14 Aralık); 0.2.2 (4) Firebase App Distribution'da (15 Aralık): besteci sayfasında Serüven bölümü, "Eseri aç" doğrudan esere gider, durum çubuğu simgeleri. 0.2.3 (5) Firebase'de (16 Aralık, 5dcfd48): ana ekran widget'ı ve iOS'taki Keşfet boşlukları. 0.2.4 (6) Firebase'de (16 Aralık, 8a8a6bf): dönem sayfasında kenarda yarım portre, kayıt onayında şifre (F1). Production erişimi için 12 test kullanıcısı × 14 gün kesintisiz gerekiyor; listede şimdilik 2 kişi var.
+- **Reklam (bugün açık olanlar):** Meta "DailyClassical TR - Yükleme 2" ₺250/gün ve "DailyClassical EN - Install" ₺250/gün (kampanya bütçesi; reklam setleri 1 Ocak 2027 00:00'da bitiyor). İki sette de 15 Aralık'tan beri eski reklamın yanında yeni Dalga reklamı var ("Bu tablonun bir müziği var."). Öne çıkarılan iki reel, 31 Aralık'a kadar: EN "Figure" ₺100/gün ve TR "Dün Bach" ₺100/gün (TR, 35 yaş üstü; 16 Aralık'ta başlatıldı). Toplam ₺700/gün. Kapalı: bütün DE kampanyaları, Google Ads DE YouTube (10 Aralık), Apple Ads (25 Kasım). Coda teklif kodu (CODA26) 31 Aralık'a kadar geçerli.
+- **Panel hedeflemesi:** dört filtre, gönderim öncesi kişi sayısı ve haftada bir kart sınırı `feature/message-segments` dalında hazır (17 Aralık); `main`'e birleştirilmedi, yayında değil. Ayrıntı "Backend ve admin"de.
 - **İçerik:** katalog 223 eser, 62 besteci. Takvim 9 Kasım 2026'dan 25 Ocak 2027'ye (78 gün). Sıradaki ekleme 26 Ocak'tan itibaren; son tarih 10 Ocak (bildirimler 14 gün ileriyi adlandırıyor; hatırlatma görevi `dailyclassical-schedule-append-jan` 10 Ocak 10:00'da). Instagram'da 5. haftanın (14–20 Aralık) 7 gönderisi 19:00'a planlı.
 
 ## Açık işler
 
 ### Sıradaki iOS sürümü (1.8 adayları)
 
-- **1.8'e girdi, push bekliyor:** `feature/1.8` (21ff7d0), sürüm 1.8 (18). Besteci sayfasından açılan Serüven'de "Eseri aç" artık besteci sayfasına dönmeden doğrudan esere gidiyor; eser zaten açıksa ikinci kez yığılmıyor.
-
+- **1.8'de hazır olan düzeltmeler** (dal `feature/1.8`, sürüm 1.8 (18)). Şimdilik yalnız düzeltme var, yeni özellik yok:
+  - **Serüven'den esere geçiş:** besteci sayfasından açılan Serüven'de "Eseri aç" artık besteci sayfasına dönmeden doğrudan esere gidiyor; eser zaten açıksa ikinci kez yığılmıyor (21ff7d0).
+  - **Dönem sayfası, besteciler:** sıra her ekran genişliğinde devamı olduğunu gösteriyor: başta sağdaki, sonda soldaki portre yarım. 440 pt iPhone'larda 4 besteci tam sığıyor ve liste bitmiş gibi duruyordu. İlk portre artık başlıkla aynı hizada (d31a03c).
+  - **Bestecinin Serüveni, kartlar:** aynı düzeltme; 420–440 pt iPhone'larda kartlar biraz büyüdü (132 → en çok 151 pt) ve kenarda kartın yaklaşık yarısı görünüyor (7fff488).
+  - **Meta SDK yalnız izleme izniyle (güvenlik M2):** iOS'un izleme sorusu (ATT) karşılamadan sonra bir kez çıkıyor; güncelleyen mevcut kullanıcılara da. AB/AEA, BK ve İsviçre'de önce uygulamanın kendi onayı soruluyor. Meta SDK ve RevenueCat'in Apple Ads token'ı yalnız izin verilince çalışıyor; reklam kimliği yine kullanılmıyor. İzin vermeyenlerde Meta'ya veri gitmiyor, yalnız Apple'ın anonim kurulum raporu (SKAdNetwork / AdAttributionKit) sürüyor; Ayarlar › Gizlilik › Reklam ölçümü ikisini de kapatıyor. Dönüşüm değerleri Meta şemasıyla aynı: 1, 10, 20. Simülatörde denendi; gerçek telefonda denenmedi.
+  - **Kayıt onayında şifre (güvenlik F1):** e-posta doğrulanırken kayıtta girilen şifre de gönderiliyor.
+  - **Widget yerleşimi:** dikey tablolarda orta boy widget kendi yüksekliğini aşıyordu; tarih satırı ve açıklamanın ikinci satırı kesiliyor, arada boşluk kalıyordu (17 Aralık, İmparator). Çok yatay tablolarda küçük ve büyük boyda yazının solu kesiliyordu (Fantastik Senfoni). Tablo artık yerleşimi etkilemiyor. 1.0'dan beri var, yayındaki 1.7'de sürüyor; 25 Ocak'a kadarki 78 günün 21'inde orta boy etkileniyor. Android widget'ında yok. Dikey tablolar artık Android'deki gibi üste yakın kırpılıyor (%12); portrelerin başı kesilmiyor.
+  - **Paywall sayacı:** Premium'u olmayan biri paywall'ı açınca hangi ekrandan açtığıyla birlikte sayılıyor (Bugün, Kitaplık, Keşfet, Arama, besteci, doğum günü, Ayarlar, duvar kâğıdı, Serüven, quiz, bağlantı). Simülatörden dev sunucuya denendi. "Paywall'ı x kez açanlar" filtresi ve Dashboard görünümü henüz yok; veri 1.8 ile birikmeye başlar.
+- **Sıra önemli: `feature/message-segments` yayında olmadan 1.8 gönderilmemeli.** Eski sunucu `paywall_open` olayını tanımaz, 400 döner ve uygulama o paketteki bütün sayıları atar.
+- **[Oytun] 1.8 gönderilmeden önce App Store gizlilik etiketi değişmeli:** Product Interaction, Purchase History ve Device ID için "Used to Track You" işaretlenmeli (bugün "takip yok" diyor, `PrivacyInfo.xcprivacy` artık takip bildiriyor). Kullanım sayıları artık kendi mesajlarımızın kitlesini de seçtiği için Product Interaction ve Device ID'de "Developer's Advertising or Marketing" amacı da işaretli olmalı. İnceleme notuna izleme sorusunun nerede çıktığı yazılmalı.
+- **[Oytun] Gizlilik politikası** (TR/EN/DE, 17 Aralık tarihli, 1.8 ve eski sürümleri ayrı anlatıyor; mesaj hedeflemesi de içinde) dalda hazır; `main`'e birleşince yayına çıkar, en geç 1.8 ile birlikte çıkmalı. Hukuki kontrolden geçmedi.
+- **[Claude] Widget'ta tabloya özel kırpma (isteğe bağlı, iki platform):** küçük ve büyük boyda tek oran her dikey tabloya uymuyor; figürü aşağıda olanlarda (Mozart 21 salıncak, Vivaldi İlkbahar, Ateş Kuşu) konu kısmen ya da tamamen dışarıda kalıyor. Çözüm: tablo başına odak değeri.
+- **[Claude] Çeviri dosyası:** `Localizable.xcstrings`, `ios/strings/quiz.json`'ın gerisinde (kodda kullanılmayan 18 quiz metni, 2 değişik metin; quiz arşivi ve seri dondurma taslaklarından). `build-strings.py` çalıştırılınca geri gelirler; kilit metni henüz olmayan arşivden söz ediyor. `quiz.json` temizlenmeli.
 - **[Oytun] Sıradaki büyük özellik kararı:** araştırma sayfası `design/next-feature/index.html` (commit edilmedi; https://claude.ai/artifact/MyK2DXW7UJzFbszbhBb5WR). Kısa liste: A Dinleme Yolları, B Eşlik (kendiliğinden ilerleyen rehber), C Dinleme Defteri + yıl özeti, D Kısa dinleme (Bugün'de tek bölüm). Öneri: 1.8 = Yollar + D + "Dinledim" işareti; 1.9 = Eşlik (2 günlük prototipten sonra); 2.0 = Defter ve Aralık 2027 yıl özeti.
 - **Dinleme Yolları:** kararlar `design/listening-paths/DECISIONS-13-Dec.md`'de (13 madde: Bugün'de yol kapsülü; karşılamada yol seçimi 1.9'a; adım 6–16 dk; kısa başlık "7. Senfoni, II. bölüm"; ilerleme hesapla eşitlenir; yol bildirimi 20:00; DE düğme "Gehört"; widget ilk sürümde yok; Keşfet girişi Ray kartı). Tam akış canvas'ı: https://claude.ai/artifact/VjUFoUh7pwyC5zv4VFgjaf.
   - **[Oytun]** Test build'iyle telefonda deneyim testi: dal `proto/listening-paths` (9ffbaf1, push edilmedi; 8 taslak yol, bildirim ve Premium kapısı yok). Vazgeçilirse dal silinir, telefona ana hat build'i kurulur.
@@ -27,23 +39,39 @@ Son güncelleme: 15 Aralık 2026. **[Claude]** kod ve içerik tarafı, **[Oytun]
 
 ### Android
 
-- **[Oytun]** Kapalı test onaylanınca opt-in bağlantısını paylaşmak ve listeyi 12+ kişiye çıkarmak; 14 gün kesintisiz katılım production'ın önkoşulu.
-- **[Claude]** 0.2.1 ve 0.2.2 commit'lerini Oytun'un onayıyla push etmek. 0.2.2'de denenmeyenler: Serüven'den farklı bir esere giden bağlantı, koyu mod. Mozart 40'la yeniden üretilen Play ekran görüntüsü 01 (`design/android/play/out/*/01.png`) yüklenmedi.
+- **[Oytun]** Kapalı test açık, ama 16 Aralık'ta katılan 0 kişi (listede 2 adres). Listeye 12+ adres eklenmeli ve katılım bağlantısı paylaşılmalı: https://play.google.com/apps/testing/co.dailyclassical.app . Herkes listedeki Google hesabıyla katılmalı. Production başvurusu için en az 12 kişi 14 gün kesintisiz katılmış olmalı.
+- **[Oytun]** 0.2.3 widget'ını gerçek telefonda denemek: ekleme, boyut değiştirme, köşeler, gece yarısı geçişi. Yalnız Android 17 emülatöründe denendi; Samsung/Xiaomi ana ekranları ve Android 11 ve öncesi (köşeleri uygulama yuvarlıyor) denenmedi.
+- **[Claude]** 0.2.2'de denenmeyenler: Serüven'den farklı bir esere giden bağlantı, koyu mod. Mozart 40'la yeniden üretilen Play ekran görüntüsü 01 (`design/android/play/out/*/01.png`) yüklenmedi.
+- **[Claude] Panel hedeflemesine uyum (Oytun, 17 Aralık): herkese açık ilk Android sürümünün koşulu; iş kapalı test bittikten sonra başlar.** Bugün Android uygulaması kullanım sayısı göndermiyor, push ve uygulama içi kart almıyor; panelin kitlesinde hiç görünmüyor. Sırayla:
+  1. **Kullanım sayıları:** iOS `Analytics.swift`'in karşılığı, `POST /v1/events` (rastgele kurulum kimliği, açılan günler, eser açılışları, Spotify dokunuşları, quiz, Serüven). Sunucuya platform bilgisi eklenir (`app_installs.platform`) ki panel iOS ve Android'i ayırabilsin.
+  2. **Uygulama içi kartlar:** `GET /v1/messages` + `POST /v1/messages/:id/event`, iOS'taki kart tasarımı, gösterilenlerin cihazda saklanması. Haftada bir sınırı ve filtreler sunucuda, ek iş istemez. Kartın "en düşük sürüm" alanı platforma göre ayrılmalı (iOS 1.7, Android 0.x).
+  3. **Deeplink'ler:** paneldeki bütün `dailyclassical://` adresleri (premium, reminders, quiz, seruven, eser, besteci, dönem, tür).
+  4. **Push:** sunucu bugün yalnız APNs konuşuyor. FCM göndericisi, `push_devices`'a platform, token kaydı ve yenilenmesi, Android 13+ bildirim izni, bildirim kanalı, görselli bildirim, geçersiz token temizliği. **[Oytun]** FCM servis hesabı anahtarı Railway'e.
+  5. **Paywall sayacı:** Play Billing paywall'ı ile birlikte, iOS'takiyle aynı ekran adları (`PAYWALL_SOURCES`).
+  6. **Panel:** kitlede platform seçimi (Hepsi / iOS / Android), kişi sayısında platform kırılımı, Android test cihazı daveti.
+  7. **Metinler:** gizlilik politikasına Android paragrafı; **[Oytun]** Play Data safety formunda "App activity" ve "Device or other IDs" güncellenir.
+  - Kabul: dört filtre Android test cihazında tek tek denenir, sonra production başvurusu.
 - **[Claude] Faz 2 (test sürerken):**
   - Play Billing / RevenueCat. Geçici paywall ve yerel test Premium'un yerine geçer; production'dan önce şart (güvenlik A-1).
   - Google ile giriş ve web üzerinden Apple ile giriş.
-  - Glance widget.
-  - FCM push: SHA-1 parmak izleri Firebase'e; **[Oytun]** FCM servis hesabı anahtarını Railway'e ekler.
+  - FCM push: "Panel hedeflemesine uyum"un 4. adımı; SHA-1 parmak izleri Firebase'e.
   - Paylaşım ve doğum günü.
 - **[Claude]** Gizlilik politikasına Android paragrafı (Oytun 13 Aralık'ta "sonra" dedi).
 - **[Oytun]** Play Billing gelince IARC'deki "dijital ürün" cevabı güncellenmeli.
 - **[Oytun]** Play'de satıcı (trader) durumu beyanı, Şubat 2027'ye kadar.
-- **Production önkoşulları:** 12 × 14 gün kapalı test, Play Billing, güvenlik bölümündeki A-1–A-7.
+- **Production önkoşulları:** 12 × 14 gün kapalı test, panel hedeflemesine uyum, Play Billing, güvenlik bölümündeki A-1–A-7.
 
 ### Backend ve admin
 
+- **[Oytun] Panel hedeflemesi yayına alınacak mı?** Dal `feature/message-segments`, migration 0027 (yalnız ekleme). İçinde:
+  - **Dört filtre:** yeni indirenler (son n gün; push ve kart), uzun süredir açmayanlar (n gündür; yalnız push), bildirimi açık olmayanlar (yalnız kart), çok okuyanlar (n günde en az x farklı eser; push ve kart). "Kime" seçimiyle birlikte çalışır.
+  - **Kişi sayısı:** form doldurulurken ve onay penceresinde, dile göre kırılımla. Push'ta gönderimle aynı kural; kartta son 30 günde açanlardan tahmin.
+  - **Haftada en fazla bir yeni kart:** sunucuda, bu yüzden yayındaki 1.7'de de geçerli. Test kartları sınırın dışında.
+  - Bildirimlerini sonradan Ayarlar'dan kapatanlar "bildirimi açık olmayanlar"a girmez, token'ı geçersizleşene kadar. Premium olup olmadığı yalnız bildirimi açık olanlarda bilinir, kart sayımı bu yüzden yaklaşık.
+  - Gizlilik politikası (TR/EN/DE) bu dalda güncellendi; birleşince yayına çıkar. Hukuki kontrolden geçmedi.
+- **[Claude] Hedefleme, sonraki adımlar:** "paywall'ı x kez açanlar" filtresi ve Dashboard'da paywall açılışları (1.8'den sonra veri gelince); kendiliğinden tekrarlanan push ("7 gündür açmayanlar" her gün yeniden); Ayarlar'da davranışa göre mesajları kapatma anahtarı (bugün itiraz yalnız e-postayla).
 - **[Claude]** Engage: uygulama içi test kartı (`/admin/messages/inapp/test`) Premium kitle filtresini atlamıyor; Premium test telefonu kartı yalnız "Herkes" kitlesiyle görüyor. Hata, düzeltme onaylanmadı.
-- **[Oytun]** Netmera'nın uygulama içi özelliklerinden esinlenen gösterim iyileştirme brief'i. Gelene kadar uygulama içi mantığa dokunulmaz; yukarıdaki hata da onunla birlikte.
+- **[Oytun]** Netmera'nın uygulama içi özelliklerinden esinlenen gösterim iyileştirme brief'i. Gelene kadar uygulama içi mantığa dokunulmaz; tek istisna Oytun'un 17 Aralık'ta istediği filtreler ve haftalık sınır. Yukarıdaki hata da brief ile birlikte.
 - **[Claude]** Engage'de zamanlanmış kartların başlangıç ve bitiş saatini düzenleme (bugün yalnız Kapat/Arşivle var).
 - **Kullanıcı sayısı artınca:** kaldırma/kayıp analitiği (App Store Connect "Deletions", APNs'te geçersiz olan token'ları silmek yerine işaretlemek, "30+ gündür pasif" kutusu).
 
@@ -80,7 +108,7 @@ Son güncelleme: 15 Aralık 2026. **[Claude]** kod ve içerik tarafı, **[Oytun]
 ### Hukuk ve uyum
 
 - **[Oytun]** GitHub deposunun görünürlüğü (bugün herkese açık): gizliye alma kararı. Önce Railway bağlantısı ve GitHub Actions kotası kontrol edilir.
-- **[Claude]** Gizlilik politikası (EN/TR/DE): anonim sayaçlar bölümünde 1.7'den beri toplanan quiz ve Serüven sayıları yazmıyor. Android paragrafıyla birlikte eklenmeli; metin Oytun'un onayına.
+- **[Claude]** Gizlilik politikası (EN/TR/DE): quiz ve Serüven sayıları yayındaki metinde yok; `feature/message-segments` ve `feature/1.8` dallarındaki taslakta var, metin Oytun'un onayına. Android paragrafı ayrıca eklenmeli.
 - **[Oytun]** Kullanım koşulları ve gizlilik metinlerinin avukat ya da KVKK danışmanınca okunması.
 - Hesap silme e-postası (F12), RevenueCat kaydı ve saklama süreleri (F16): güvenlik bölümünde. Android gizlilik paragrafı ve satıcı beyanı: Android'de.
 
@@ -96,7 +124,7 @@ Son güncelleme: 15 Aralık 2026. **[Claude]** kod ve içerik tarafı, **[Oytun]
 İlk güvenlik incelemesi: kod okuma, canlı test yok. Kontrol listesi: OWASP API Top 10 ve OWASP MASVS v2. Raporlar git'e girmiyor; Mac'te `design/security-audit-14-dec/` klasöründe duruyor (`backend.md`, `ios.md`, `android.md`). Her raporda şunlar var: saldırı senaryosu, ilgili kod satırları, düzeltme ve kontrol listesi. Aşağıdaki kimlikler raporlardaki kimlikler. Kritik bulgu ve koda girmiş gizli anahtar yok.
 
 **Backend:** F1–F6 14 Aralık'ta düzeltildi ve yayında (d3b7ab2, 45877d3, 1a81b3b, a6ee8e3; migration 0026, yalnız sütun ekler).
-- **[Claude] F1'in uygulama tarafı (iOS ve Android, sıradaki sürümler):** `/auth/verify` isteğine kayıtta girilen `password` da eklenmeli. Bugünkü uygulamalar yalnız e-posta ve kodu gönderiyor. Aynı adrese 24 saat içinde farklı şifreyle ikinci bir kayıt gelirse ("çekişmeli") hesap şifresiz doğrulanıyor; kullanıcı oturum açmış oluyor ama şifre için "Şifremi unuttum" demesi gerekiyor. Uygulamalar şifreyi gönderince bu durum ortadan kalkar.
+- F1'in uygulama tarafı: iOS 1.8 dalında hazır; Android 0.2.4 ile Firebase'de. Gerçek bir kayıtla henüz denenmedi.
 - F11'in kalan kısmı: `/pieces/:id` takvim dışı yayımlı eserleri döndürüyor; karar verilecek.
 
 Kalanlar:
@@ -113,7 +141,7 @@ Kalanlar:
 - F18: CI action'ları commit SHA'sına sabitlenmemiş; iş akışlarında `permissions:` tanımı yok.
 
 **iOS:** sonraki sürümler için; hangilerinin yapılacağına Oytun karar verecek.
-- **M2, Meta SDK onayı. Karar verildi (Oytun, 14 Aralık): (a).** Meta SDK yalnızca ATT izni verildiyse başlasın. Bu Türkiye ve diğer AB dışı ülkeler için de geçerli. RevenueCat'in reklam atıf token'ını toplaması da aynı onaya bağlansın. Sonra gizlilik manifestosu, App Store gizlilik etiketi ve gizlilik politikası buna göre kontrol edilecek. Bu iş reklam ölçümünü biraz azaltır; bunu bilerek kabul ettik. Dosyalar: `AdAttribution.swift`, `EntitlementStore.swift:70`, `project.yml:95`.
+- M2 (Meta SDK onayı): 1.8 dalında yapıldı, ayrıntısı "Sıradaki iOS sürümü" bölümünde.
 - M1: `dailyclassical://piece/<id>` linki kilit kontrolü yapmadan eseri açıyor. Bağlantı açılınca kilitli eserde ödeme ekranı çıkmalı (`RootView.swift:84-88`). Sunucu tarafı F4/F11 ile kısmen kapandı.
 - L1: Premium kontrolü yalnızca uygulamada yapılıyor. Uygulama paketi tüm katalogu (takvimde olmayanlar dahil) içeriyor ve cihazın tarihi değiştirilerek başka günlerin eseri açılabiliyor. İçerik uygulaması için kabul edilebilir; bilinçli bir karar olarak kayda geçsin.
 - L2: Çıkış yapınca sunucudaki oturum token'ı geçerli kalıyor (180 gün). "Her yerden çıkış" ve token sürümü eklenecek; hesap silinince ya da şifre değişince eski oturumlar kapanacak. Bu iş backend'i de kapsıyor.
@@ -179,7 +207,7 @@ Kalanlar:
 
 ## Reklam
 
-**Hesaplar:** Meta Business portföyü "Oytun Bolukbasi" (548834825812965), reklam hesabı DailyClassical (1879665749888643, TRY, İstanbul). Facebook Sayfası DailyClassical ↔ Instagram @dailyclassical.co. Meta for Developers uygulaması DailyClassical (App ID 1661415735766563, Live). Meta SDK 1.2'den beri uygulamada, sınırlı modda (ATT yok, IDFA yok); M2 kararıyla yalnız ATT izniyle başlayacak. Apple Ads (Advanced) ve Google Ads hesapları duruyor.
+**Hesaplar:** Meta Business portföyü "Oytun Bolukbasi" (548834825812965), reklam hesabı DailyClassical (1879665749888643, TRY, İstanbul). Facebook Sayfası DailyClassical ↔ Instagram @dailyclassical.co. Meta for Developers uygulaması DailyClassical (App ID 1661415735766563, Live). Meta SDK 1.2'den beri uygulamada, sınırlı modda (ATT yok, IDFA yok); 1.8'den itibaren yalnız ATT izniyle başlıyor. Apple Ads (Advanced) ve Google Ads hesapları duruyor.
 
 **Açık kampanyalar (15 Aralık):**
 - Meta "DailyClassical TR - Yükleme 2", reklam seti "TR - Instagram 2" (Türkiye): ₺250/gün, TR-1 "Her gün bir eser" ve TR-6 "Dalga". Bitiş 1 Ocak 2027 00:00. En düşük iOS 26.0.
@@ -203,6 +231,7 @@ Kalanlar:
 
 ## Test notları
 
+- **iOS `StoreTests`:** `pricesAndMonthlyTrialLoad` ara sıra düşüyor (simülatör mağaza ülkesini geç değiştiriyor, fiyat dolar geliyor); yeniden koşturunca geçer.
 - **Debug build:** Premium açık (`EntitlementStore.debugUnlock`), içerik uygulamaya gömülü fixture'lardan (`DC_USE_API=1` ile API'den); giriş ve favoriler production API'ye gider. Release/TestFlight StoreKit/RevenueCat ve production API kullanır.
 - **Telefonda yerel API'yle test:** `-configuration Release` ve `API_BASE_URL=http:/$()/MacBook-Pro.local:3101`; çıktı `build-device/Build/Products/Release-iphoneos`; yükleme `xcrun devicectl device install app`. `.claude/launch.json` "api" yapılandırması yerel API'yi açar.
 - **Push testi:** yalnız Ad Hoc (ExportOptions `release-testing` + devicectl), TestFlight ya da App Store build'inde. Test listesi `project-knowledge/push-test-plan.md`.
@@ -230,6 +259,8 @@ Kalanlar:
 
 ## Tamamlananlar (özet)
 
+- **16 Aralık:** Android 0.2.4 (6), Firebase ve Play kapalı test: dönem sayfasındaki besteci sırası kenarda yarım portre gösteriyor (8dfcf8c), kayıt onayında şifre de gidiyor (244811c).
+- **16 Aralık:** Android 0.2.3 (5): "Günün eseri" widget'ı (küçük, orta, büyük; TR/EN/DE; açık/koyu; düz RemoteViews, Glance kullanılmadı), Ayarlar › Ana ekrana widget ekle, Keşfet ve Dönemler boşlukları (5dcfd48). iOS'taki otomatik widget tanıtım kartı bilerek yok.
 - **15 Aralık:** Claude KPI bağlantısı (58b265b), Dashboard grafiğinde tarih aralığı ve çubuk üstü sayılar (ee64c17, a386a86), Dalga reklamları. Dokümanlar güncellendi: iki platform, teknoloji listesi, uç noktalar, ekranlar; `CLAUDE.md` eklendi.
 - **13–14 Aralık:** Android 0.1.0 → 0.2.1 (bütün sekmeler, e-posta hesabı, Quiz ve Serüven), Play kurulumu ve kapalı test gönderimi. Web'den e-postayla hesap silme (60dcfca). Admin Premium kutusu iadeleri düşüyor ve Lifetime/aylık ayrı (08f3257, fc0de06). 12b partisi (223 eser; a43ae90), Say *İstanbul Senfonisi* 14 Aralık'ta (384d9e4). Güvenlik denetimi.
 - **12–13 Aralık:** 1.7 içeriği: 1.426 quiz sorusu, 216 Serüven anı ve efsanesi, her biri için kanca illüstrasyonu (Higgsfield).

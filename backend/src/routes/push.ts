@@ -5,6 +5,7 @@ import { optionalUserId } from "../lib/auth.js";
 import { hashResetToken } from "../lib/reset-token.js";
 import { enforceRateLimit } from "../lib/rate-limit.js";
 import { isTestInstall } from "../lib/test-device.js";
+import { cardMatches, pickCard, segmentOf, type SegmentColumns } from "../lib/segments.js";
 import { localizedImage, messageLanguage } from "../lib/push-sender.js";
 
 /**
@@ -14,7 +15,8 @@ import { localizedImage, messageLanguage } from "../lib/push-sender.js";
  * POST /v1/push/devices   the app's APNs token, sent when notifications are allowed and again when
  *                         the language, Premium or the signed-in account changes.
  * POST /v1/push/opened    a push was tapped (counts per campaign).
- * GET  /v1/messages       in-app messages to show now, in the reader's language.
+ * GET  /v1/messages       the in-app message to show now, in the reader's language; at most one new
+ *                         one a week per install (lib/segments.ts). Test cards come on top of that.
  * POST /v1/messages/:id/event   shown | tapped (counts per message).
  * POST /v1/push/test-device       verifies this device from an emailed invite (see below).
  */
@@ -76,8 +78,8 @@ type MessageRow = {
   id: string; title_en: string | null; body_en: string | null; button_en: string | null;
   title_tr: string | null; body_tr: string | null; button_tr: string | null;
   title_de: string | null; body_de: string | null; button_de: string | null;
-  link: string | null; image_url: string | null; min_app_version: string | null; ends_at: Date | string | null;
-};
+  link: string | null; image_url: string | null; min_app_version: string | null; ends_at: Date | string | null; test_only: boolean;
+} & SegmentColumns;
 
 const query = z.object({
   locale,
@@ -87,6 +89,20 @@ const query = z.object({
   installId: z.uuid().optional(),
 });
 
+/** The card this install gets now, noting it as offered. Without an install id (never sent by a real build) no filter can match. */
+async function cardFor(rows: MessageRow[], installId: string | undefined): Promise<MessageRow[]> {
+  if (rows.length === 0) return [];
+  if (!installId) return rows.filter((m) => !m.segment).slice(0, 5);
+  const fits = await Promise.all(rows.map((m) => { const s = segmentOf(m); return !s || cardMatches(s, installId); }));
+  const matching = rows.filter((_, i) => fits[i]);
+  if (matching.length === 0) return [];
+  const offered = await sql<{ message_id: string; offered_at: Date | string }[]>`
+    select message_id, offered_at from in_app_deliveries where install_id = ${installId}`;
+  const { cards, fresh } = pickCard(matching, new Map(offered.map((o) => [o.message_id, new Date(o.offered_at)])));
+  if (fresh) await sql`insert into in_app_deliveries (install_id, message_id) values (${installId}, ${fresh.id}) on conflict do nothing`;
+  return cards;
+}
+
 push.get("/messages", async (c) => {
   await enforceRateLimit(c, "push");
   const parsed = query.safeParse(c.req.query());
@@ -94,15 +110,21 @@ push.get("/messages", async (c) => {
   const q = parsed.data;
   const isTest = q.installId ? await isTestInstall(q.installId) : false;
   const rows = await sql<MessageRow[]>`
-    select id, title_en, body_en, button_en, title_tr, body_tr, button_tr, title_de, body_de, button_de, link, image_url, min_app_version, ends_at
+    select id, title_en, body_en, button_en, title_tr, body_tr, button_tr, title_de, body_de, button_de, link, image_url, min_app_version, ends_at,
+           test_only, segment, segment_days, segment_min
     from in_app_messages
     where active and starts_at <= now() and (ends_at is null or ends_at > now())
       and (not test_only or ${isTest})
       and (audience = 'all' or (audience = 'premium') = ${q.premium})
     order by starts_at desc
-    limit 5`;
-  const messages = rows
+    limit 20`;
+  const readable = rows
     .filter((m) => !m.min_app_version || versionAtLeast(q.appVersion, m.min_app_version))
+    .filter((m) => { const l = messageLanguage(m, q.locale); return !!m[`title_${l}`]?.trim() && !!m[`body_${l}`]?.trim(); });
+  // A test card is for trying its look: no filter, no weekly limit.
+  const tests = readable.filter((m) => m.test_only);
+  const cards = await cardFor(readable.filter((m) => !m.test_only), q.installId);
+  const messages = [...tests, ...cards]
     .map((m) => ({ m, lang: messageLanguage(m, q.locale) }))
     .map(({ m, lang }) => ({
       id: m.id,
