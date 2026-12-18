@@ -54,14 +54,14 @@ Son güncelleme: 18 Aralık 2026. **[Claude]** kod ve içerik tarafı, **[Oytun]
   - Kabul: dört filtre Android test cihazında tek tek denenir, sonra production başvurusu.
 - **[Claude] Faz 2 (test sürerken):**
   - Play Billing / RevenueCat. Geçici paywall ve yerel test Premium'un yerine geçer; production'dan önce şart (güvenlik A-1).
-  - **Google ile giriş: yapıldı (18 Aralık), gerçek hesapla deneme bekliyor.** Sunucu `POST /v1/auth/google` (migration 0028, Railway `GOOGLE_CLIENT_ID`), uygulama 0.2.5. Gmail/Workspace adresi var olan hesaba bağlanır; başka adresle açılmış Google hesabı, aynı adresle doğrulanmış hesabımız varsa şifreyle girişe yönlendirilir. Google Cloud projesi `dailyclassical-e1d3c`: bir Web, dört Android istemcisi (Play anahtarı, kuantum sonrası, önceki, yükleme anahtarı). Debug ve preview build'lerinin istemcisi bilerek yok. **[Oytun]** 0.2.5'i telefonda denemek; sonra kapalı teste gönderilir.
+  - **Google ile giriş: yapıldı; Oytun 18 Aralık'ta Firebase paketiyle gerçek hesapla denedi, çalışıyor.** Sunucu `POST /v1/auth/google` (migration 0028, Railway `GOOGLE_CLIENT_ID`), uygulama 0.2.5. Gmail/Workspace adresi var olan hesaba bağlanır; başka adresle açılmış Google hesabı, aynı adresle doğrulanmış hesabımız varsa şifreyle girişe yönlendirilir. Google Cloud projesi `dailyclassical-e1d3c`: bir Web, dört Android istemcisi (Play anahtarı, kuantum sonrası, önceki, yükleme anahtarı). Debug ve preview build'lerinin istemcisi bilerek yok. 0.2.5 kapalı teste ayrıca gönderilmeyecek (Oytun, 18 Aralık); sıradaki Play sürümüyle gider. **[Oytun]** O sürümde Play'den kurulan uygulamayla bir kez daha denemek (Play paketi başka anahtarla imzalanıyor).
   - Web üzerinden Apple ile giriş: yapılmayacak (Oytun, 18 Aralık). E-postasını gizleyen iPhone kullanıcısı adresini iPhone'da değiştirip Android'de o adresle girer. Bugünkü engeller: "Sıradaki iOS sürümü"ndeki e-posta maddesi.
   - FCM push: "Panel hedeflemesine uyum"un 4. adımı; SHA-1 parmak izleri Firebase'e.
   - Paylaşım ve doğum günü.
 - **[Claude]** Gizlilik politikasına Android paragrafı (Oytun 13 Aralık'ta "sonra" dedi).
 - **[Oytun]** Play Billing gelince IARC'deki "dijital ürün" cevabı güncellenmeli.
 - **[Oytun]** Play'de satıcı (trader) durumu beyanı, Şubat 2027'ye kadar.
-- **Production önkoşulları:** 12 × 14 gün kapalı test, Google ile giriş (gerçek hesapla denenmiş), panel hedeflemesine uyum, Play Billing, güvenlik bölümündeki A-1–A-7.
+- **Production önkoşulları:** 12 × 14 gün kapalı test, Google ile giriş (Play'den kurulan sürümde denenmiş), panel hedeflemesine uyum, Play Billing, güvenlik bölümündeki A-1–A-7.
 
 ### Backend ve admin
 
