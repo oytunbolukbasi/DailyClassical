@@ -54,7 +54,7 @@ Yeni bir özellik tasarlanırken ikisi de düşünülür; birinde eksik kalan bu
 | iOS | Swift 6 (strict concurrency, varsayılan `MainActor`), SwiftUI, WidgetKit, StoreKit 2; en düşük iOS 26, iOS 27 SDK. Paketler: RevenueCat 5, Meta SDK 18 (yalnız `FacebookCore`). XcodeGen |
 | Android | Kotlin 2.5, Jetpack Compose (Material 3), Navigation Compose, DataStore, kotlinx.serialization, OkHttp 5, Coil 3; AGP 9.5, Gradle 9.9, Java 17. `minSdk` 28, `targetSdk` 36, `compileSdk` 37 |
 | Backend | Node ≥ 22, TypeScript 7 (`tsx` ile çalışır, derleme adımı yok), Hono 4, Drizzle ORM + `postgres`, Zod 4, jose (JWT). Testler `node:test` |
-| Veritabanı | Neon Postgres (ABD doğu); migration'lar `backend/drizzle/`, son migration 0027 |
+| Veritabanı | Neon Postgres (ABD doğu); migration'lar `backend/drizzle/`, son migration 0028 |
 | Barındırma | Railway (API ve site); Cloudflare (DNS, `dailyclassical-apex` Worker, Email Routing) |
 | Servisler | Resend (e-posta), APNs (push), RevenueCat (satın alma), Meta (reklam ölçümü). Üçüncü taraf analitik yok |
 | CI | GitHub Actions: `backend.yml` (tip kontrolü, test, içerik derleme), `content-publish.yml` (production içerik yayını) |
@@ -76,6 +76,7 @@ Sürüm numaralarının kaynağı kod: `ios/project.yml`, `android/gradle/libs.v
   - Adresler: `PUBLIC_API_URL`, `EMAIL_FROM`, `APP_STORE_URL`, `ASSETS_BASE_URL`.
   - Sürümler: `LATEST_APP_VERSION`, `MIN_APP_VERSION`.
   - Apple: `APPLE_TEAM_ID`, `APPLE_KEY_ID`, `APPLE_PRIVATE_KEY` (giriş); `APNS_KEY_ID`, `APNS_PRIVATE_KEY` (push).
+  - Google: `GOOGLE_CLIENT_ID` (Android'de Google ile giriş; Web istemci kimliği, gizli değil; boşsa uç 404 döner).
   - Diğer: `ADMIN_EMAILS` (boşsa `/admin` kapalı), `QUIZ_LAUNCH_DATE`, `REVENUECAT_WEBHOOK_AUTH`.
 - **Deploy:** `main`'e push Railway'i tetikler. `backend/railway.json` deploy'dan önce migration çalıştırır, `/health`'i kontrol eder.
 - **Sırlar:** Neon URL'leri, Resend anahtarı, `JWT_SECRET`, Apple `.p8` anahtarları, RevenueCat secret key, Android keystore şifreleri asla repoya, commit'e ya da sohbete girmez. `backend/.env`, `backend/test-accounts.local.md` ve `android/keystore.properties` git'te yok.
@@ -102,7 +103,7 @@ npm run typecheck
 | İçerik | `GET /today`, `/pieces`, `/pieces/:id`, `/schedule`, `/glossary`, `/composers`, `/widget`, `/config` |
 | Test cihazı | `GET /catalogue`, `/catalogue/:id` (bütün katalog; yalnız doğrulanmış test cihazı) |
 | Quiz, Serüven | `GET /quiz/today`, `/quiz/day/:date`, `/quiz/quick`, `/seruven`, `/seruven/:id` |
-| Hesap | `POST /auth/register`, `/auth/verify`, `/auth/verify/resend`, `/auth/login`, `/auth/password-reset`, `/auth/password-reset/confirm`, `/auth/apple`; `GET|DELETE /me`; `POST /me/email`, `/me/email/confirm`, `/me/email/resend`; `GET /favourites`, `PUT|DELETE /favourites/:pieceId` |
+| Hesap | `POST /auth/register`, `/auth/verify`, `/auth/verify/resend`, `/auth/login`, `/auth/password-reset`, `/auth/password-reset/confirm`, `/auth/apple`, `/auth/google` (Android); `GET|DELETE /me`; `POST /me/email`, `/me/email/confirm`, `/me/email/resend`; `GET /favourites`, `PUT|DELETE /favourites/:pieceId` |
 | Olaylar | `POST /events`, `/diagnostics` |
 | Push ve kartlar | `POST /push/devices`, `/push/opened`, `/push/test-device`; `GET /messages`, `POST /messages/:id/event` |
 | Webhook | `POST /webhooks/revenuecat` |
