@@ -3,6 +3,7 @@ import { html, raw } from "hono/html";
 import { sql } from "../db/client.js";
 import { apnsConfigured, apnsEnvironments } from "../lib/apns.js";
 import { sendTestDeviceInviteEmail } from "../lib/email.js";
+import { pushClock } from "../lib/push-clock.js";
 import { sendCampaign } from "../lib/push-sender.js";
 import { cardReach, pushReach, readSegment, segmentLabel, segmentOf, SEGMENTS, type Channel, type Segment, type SegmentColumns, type SegmentKind } from "../lib/segments.js";
 import { generateResetToken, hashResetToken } from "../lib/reset-token.js";
@@ -174,6 +175,7 @@ adminMessages.post("/admin/messages/push", async (c) => {
     values (${email}, ${p.titleEn}, ${p.bodyEn}, ${p.titleTr}, ${p.bodyTr}, ${p.titleDe}, ${p.bodyDe}, ${p.link}, ${p.image},
             ${p.audience}, false, ${sendAt!.toISOString()}::timestamptz,
             ${p.segment?.kind ?? null}, ${p.segment?.days ?? null}, ${p.segment?.min ?? null})`;
+  pushClock.wake();
   const ok = f.when === "later" ? "Push zamanlandı." : apnsConfigured() ? "Push gönderim sırasına alındı; bir dakika içinde gider." : "Push kaydedildi; APNs anahtarı tanımlı olmadığı için gönderilmeyecek.";
   return c.redirect(`/admin/messages?ok=${encodeURIComponent(ok)}#history`, 303);
 });

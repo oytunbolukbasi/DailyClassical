@@ -1,10 +1,11 @@
 import { sql } from "../db/client.js";
+import { pushClock } from "./push-clock.js";
 import { pushWhere, segmentOf, type SegmentColumns } from "./segments.js";
 import { apnsConfigured, apnsEnvironments, apnsSession, type ApnsEnvironment, type ApnsMessage } from "./apns.js";
 
 /**
- * Sends the push campaigns from /admin/messages when their time comes. A loop checks once a
- * minute; a campaign is taken with a single UPDATE … WHERE status = 'scheduled' RETURNING, so with
+ * Sends the push campaigns from /admin/messages when their time comes. A loop ticks once a
+ * minute and asks the database only when a campaign can be due (lib/push-clock.ts); a campaign is taken with a single UPDATE … WHERE status = 'scheduled' RETURNING, so with
  * several API instances only one sends it. Each device gets the text in its language (tr, or en
  * for everything else); a language whose title or text is empty is skipped.
  */
@@ -88,8 +89,8 @@ export async function sendCampaign(c: CampaignRow): Promise<{ sent: number; fail
   return { sent, failed };
 }
 
-/** Takes and sends every campaign whose time has come. */
-export async function sendDueCampaigns(): Promise<void> {
+/** Takes and sends the campaigns whose time has come (five at most); the time of the next one, if any. */
+export async function sendDueCampaigns(): Promise<Date | null> {
   const due = await sql<CampaignRow[]>`
     update push_campaigns set status = 'sending'
     where id in (select id from push_campaigns where status = 'scheduled' and send_at <= now() order by send_at limit 5)
@@ -105,6 +106,10 @@ export async function sendDueCampaigns(): Promise<void> {
       await sql`update push_campaigns set status = 'failed', sent_at = now() where id = ${c.id}`;
     }
   }
+  // Milliseconds, as drizzle leaves timestamps as text on this client.
+  const [next] = await sql<{ ms: number | null }[]>`
+    select (extract(epoch from min(send_at)) * 1000)::float8 as ms from push_campaigns where status = 'scheduled'`;
+  return next?.ms == null ? null : new Date(next.ms);
 }
 
 /** Started once from index.ts. Without an APNs key it does nothing (campaigns wait). */
@@ -115,9 +120,10 @@ export function startPushLoop(): void {
   }
   let running = false;
   const tick = async () => {
-    if (running) return;
+    const now = Date.now();
+    if (running || !pushClock.due(now)) return;
     running = true;
-    try { await sendDueCampaigns(); } catch (e) { console.error("push loop", e); } finally { running = false; }
+    try { await pushClock.run(now, sendDueCampaigns); } catch (e) { console.error("push loop", e); } finally { running = false; }
   };
   setInterval(tick, 60_000).unref();
   void tick();
