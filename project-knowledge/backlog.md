@@ -1,8 +1,9 @@
 # Yapılacaklar
 
-Son güncelleme: 17 Aralık 2026. **[Claude]** kod ve içerik tarafı, **[Oytun]** karar ya da hesap erişimi gereken işler. İçerik durumu ve zamanlama `content_status.md`'de, proje bilgisi `project_information.md`'de. Bitmiş işlerin ayrıntısı git geçmişinde.
+Son güncelleme: 18 Aralık 2026. **[Claude]** kod ve içerik tarafı, **[Oytun]** karar ya da hesap erişimi gereken işler. İçerik durumu ve zamanlama `content_status.md`'de, proje bilgisi `project_information.md`'de. Bitmiş işlerin ayrıntısı git geçmişinde.
 
-## Durum (17 Aralık)
+## Durum (18 Aralık)
+- **Kesinti, 18 Aralık (hata alan ilk istek 05:52, düzelme 09:14):** Neon'un ücretsiz planındaki aylık 100 CU-saat bitti, veritabanı durdu; API ve panel 500 verdi. Oytun Launch planına geçti (kullandıkça öde; beş projenin hepsi aynı planda). Neden: push döngüsü her dakika veritabanına soruyor ve Neon hiç uyuyamıyordu. Döngü artık yalnız zamanı gelen push varken, panelden yeni push yazılınca ve saatte bir soruyor (`backend/src/lib/push-clock.ts`).
 - **iOS, yayında: 1.7 (17), 14 Aralık'tan beri** (Apple 14 Aralık'ta onayladı; `/v1/config` latestVersion 1.7). İçinde Günün Quiz'i (günlük quiz ücretsiz, hızlı quiz Premium, seri, ayrı quiz bildirimi), Bestecinin Serüveni (216 an ve efsane, TR/EN/DE; her bestecinin bir anı ve bütün efsaneler ücretsiz) ve Keşfet'te iki kart. Önceki sürüm 1.6 (16, 5 Aralık): Almanca, AB/BK/İsviçre reklam ölçümü onay ekranı, Impressum ve iletişim formu, test cihazlarına bütün katalog, `wind-concerto` türü (eserler henüz taşınmadı).
 - **Android:** `feature/android` dalı (origin'de 0.2.4'e kadar; `main`'e birleştirilmedi). Play'deki 11 kurulum adımı bitti (PEGI 3 / E10+). Kapalı test (Alpha) açık: Google 0.2.0'ı 14 Aralık'ta onayladı. 0.2.4 (6) 16 Aralık'ta aynı teste gönderildi, incelemede. 0.2.1 (3) (ücretsiz katman + geçici paywall) Play internal'da (14 Aralık); 0.2.2 (4) Firebase App Distribution'da (15 Aralık): besteci sayfasında Serüven bölümü, "Eseri aç" doğrudan esere gider, durum çubuğu simgeleri. 0.2.3 (5) Firebase'de (16 Aralık, 5dcfd48): ana ekran widget'ı ve iOS'taki Keşfet boşlukları. 0.2.4 (6) Firebase'de (16 Aralık, 8a8a6bf): dönem sayfasında kenarda yarım portre, kayıt onayında şifre (F1). Production erişimi için 12 test kullanıcısı × 14 gün kesintisiz gerekiyor; listede şimdilik 2 kişi var.
 - **Reklam (bugün açık olanlar):** Meta "DailyClassical TR - Yükleme 2" ₺250/gün ve "DailyClassical EN - Install" ₺250/gün (kampanya bütçesi; reklam setleri 1 Ocak 2027 00:00'da bitiyor). İki sette de 15 Aralık'tan beri eski reklamın yanında yeni Dalga reklamı var ("Bu tablonun bir müziği var."). Öne çıkarılan iki reel, 31 Aralık'a kadar: EN "Figure" ₺100/gün ve TR "Dün Bach" ₺100/gün (TR, 35 yaş üstü; 16 Aralık'ta başlatıldı). Toplam ₺700/gün. Kapalı: bütün DE kampanyaları, Google Ads DE YouTube (10 Aralık), Apple Ads (25 Kasım). Coda teklif kodu (CODA26) 31 Aralık'a kadar geçerli.
@@ -113,6 +114,8 @@ Son güncelleme: 17 Aralık 2026. **[Claude]** kod ve içerik tarafı, **[Oytun]
 
 ### Altyapı
 
+- **[Oytun] Neon harcama sınırı:** Billing › Spending limit. "Yalnız e-posta uyarısı" seçilmeli; "projeleri durdur" seçilirse sınır dolunca uygulama yine kapanır.
+- **[Claude] Kesinti uyarısı:** `/health` 500 verince haber veren bir izleme yok; 18 Aralık'taki kesintiyi Oytun fark etti.
 - **[Claude] Görselleri R2/CDN'e taşımak (ertelendi, Oytun 9 Kasım):** görseller `backend/public/images`'ta, her deploy'la birlikte. Hedef R2 (ya da S3) + CDN, `ASSETS_BASE_URL` hazır. Erken yapmayı gerektirecek işaretler: deploy'un belirgin uzaması, repo boyutunun GitHub sınırlarına yaklaşması, görsel trafiğinin Railway faturasında öne çıkması.
 - **[Oytun]** Sandbox'ta kalanlar: RevenueCat › Customers'ta işlemin görünmesi; uygulamayı silip kurunca "Satın alımları geri yükle".
 - **[Oytun + Claude]** Widget, Release build'de: gece yarısı yeni güne geçiyor ve uygulama açılmadan yeni eseri gösteriyor mu.
