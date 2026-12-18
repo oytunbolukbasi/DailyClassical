@@ -82,6 +82,10 @@ export const AUTH_RATE_LIMITS = {
     // Each call verifies a token Apple signed; this only bounds CPU and token replay.
     { scope: "ip", limit: 30, windowMs: 15 * MINUTE },
   ],
+  google: [
+    // As apple: the token is signed by Google.
+    { scope: "ip", limit: 30, windowMs: 15 * MINUTE },
+  ],
   events: [
     // Anonymous usage counts (routes/events.ts): an app sends a few batches a day; this only
     // stops a script from flooding the tables.

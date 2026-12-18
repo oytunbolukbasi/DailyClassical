@@ -32,6 +32,12 @@ const schema = z.object({
   APPLE_KEY_ID: z.string().optional(),
   APPLE_PRIVATE_KEY: z.string().optional().transform((v) => v?.replace(/\\n/g, "\n").trim() || undefined),
   /**
+   * Sign in with Google (Android): the OAuth *Web* client id from Google Cloud › Clients, which the
+   * app passes as serverClientId, so ID tokens are issued for it. Public, not a secret. Unset =
+   * POST /v1/auth/google answers 404.
+   */
+  GOOGLE_CLIENT_ID: z.string().optional().transform((v) => v?.trim() || undefined),
+  /**
    * Push notifications (lib/apns.ts): an APNs auth key from Apple Developer › Keys. APNS_PRIVATE_KEY
    * is the .p8 file's contents (pasted as is, or with \n). The team is APPLE_TEAM_ID. The key is
    * Production-only, so pushes reach TestFlight and App Store builds; sandbox tokens are skipped

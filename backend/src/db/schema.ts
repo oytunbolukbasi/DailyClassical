@@ -180,7 +180,7 @@ export const dailySchedule = pgTable("daily_schedule", {
 export const users = pgTable("users", {
   id: uuid("id").primaryKey().defaultRandom(),
   email: text("email").notNull().unique(), // stored lower-cased
-  /** Null for accounts created with Sign in with Apple (they can add one via password reset). */
+  /** Null for accounts created with Apple or Google (they can add one via password reset). */
   passwordHash: text("password_hash"),
   locale: text("locale").notNull().default("en"),
   createdAt: timestamp("created_at", { withTimezone: true }).notNull().defaultNow(),
@@ -197,6 +197,8 @@ export const users = pgTable("users", {
   appleSub: text("apple_sub").unique(),
   /** Apple refresh token, kept only to revoke the Apple link when the account is deleted. */
   appleRefreshToken: text("apple_refresh_token"),
+  /** Sign in with Google (Android): the stable user id (`sub`) Google issues. */
+  googleSub: text("google_sub").unique(),
   /**
    * App Store Premium as RevenueCat reports it (webhook, routes/revenuecat.ts), for reading only:
    * the app unlocks Premium from the Apple ID, never from these. Null until a purchase is made
