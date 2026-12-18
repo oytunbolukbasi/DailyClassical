@@ -78,4 +78,14 @@
     <!-- Substrings of auth_legal that become links; must match it exactly. -->
     <string name="auth_legal_terms">Terms</string>
     <string name="auth_legal_privacy">Privacy Policy</string>
+
+    <!-- Google sign-in (Android only) -->
+    <string name="auth_google_continue">Continue with Google</string>
+    <string name="auth_google_error_failed">Signing in with Google didn’t work. Please try again.</string>
+    <string name="auth_google_error_otherAccount">This email is already linked to a different Google account.</string>
+    <string name="auth_google_error_hasAccount">You already have an account with this email. Please sign in with your password.</string>
+    <string name="auth_google_error_noEmail">Google didn’t share an email address. Please sign up with your email.</string>
+    <string name="auth_google_error_noAccount">There is no Google account on this device. Add one in Android’s settings, or use your email.</string>
+    <string name="account_email_google_footer">You sign in with Google, so your email comes from your Google Account.</string>
+    <string name="account_email_apple_footer">You sign in with Apple, so your email comes from your Apple Account.</string>
 </resources>

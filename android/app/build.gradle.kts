@@ -17,9 +17,12 @@ android {
         applicationId = "co.dailyclassical.app"
         minSdk = 28
         targetSdk = 36
-        versionCode = 6
-        versionName = "0.2.4"
+        versionCode = 7
+        versionName = "0.2.5"
         buildConfigField("String", "API_BASE_URL", "\"https://api.dailyclassical.co\"")
+        // Google sign-in: the OAuth *Web* client id (public; the backend's GOOGLE_CLIENT_ID). Empty hides the button.
+        // Each signing key also needs its own Android client in Google Cloud (package + SHA-1).
+        buildConfigField("String", "GOOGLE_CLIENT_ID", "\"51681016205-qtvt7nka962mvi7brfbu1maa7lh6gk3k.apps.googleusercontent.com\"")
     }
 
     // Upload key for Google Play (Play App Signing holds the real signing key). The keystore and its
@@ -80,4 +83,7 @@ dependencies {
     implementation(libs.okhttp)
     implementation(libs.coil.compose)
     implementation(libs.coil.network.okhttp)
+    implementation(libs.androidx.credentials)
+    implementation(libs.androidx.credentials.play.services)
+    implementation(libs.googleid)
 }

@@ -14,6 +14,7 @@ data class AccountUser(
     val email: String,
     val premium: Boolean = false,
     val apple: Boolean = false,
+    val google: Boolean = false,
     val password: Boolean = true,
 )
 
@@ -72,6 +73,12 @@ class Session(context: Context, private val api: ApiClient) {
 
     suspend fun signIn(email: String, password: String, language: String) {
         store(api.json.decodeFromString(api.send("v1/auth/login", "POST", mapOf("email" to email, "password" to password), language)))
+        refreshFavourites()
+    }
+
+    /** Sign-up and sign-in in one: the server finds, links or creates the account from Google's ID token. */
+    suspend fun signInWithGoogle(idToken: String, language: String) {
+        store(api.json.decodeFromString(api.send("v1/auth/google", "POST", mapOf("idToken" to idToken), language)))
         refreshFavourites()
     }
 

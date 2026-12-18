@@ -78,4 +78,14 @@
     <!-- Substrings of auth_legal that become links; must match it exactly. -->
     <string name="auth_legal_terms">Nutzungsbedingungen</string>
     <string name="auth_legal_privacy">Datenschutzerklärung</string>
+
+    <!-- Google sign-in (Android only) -->
+    <string name="auth_google_continue">Weiter mit Google</string>
+    <string name="auth_google_error_failed">Die Anmeldung mit Google hat nicht funktioniert. Bitte versuchen Sie es erneut.</string>
+    <string name="auth_google_error_otherAccount">Diese E-Mail-Adresse ist bereits mit einem anderen Google-Konto verknüpft.</string>
+    <string name="auth_google_error_hasAccount">Mit dieser E-Mail-Adresse haben Sie bereits ein Konto. Bitte melden Sie sich mit Ihrem Passwort an.</string>
+    <string name="auth_google_error_noEmail">Google hat keine E-Mail-Adresse übermittelt. Bitte registrieren Sie sich mit Ihrer E-Mail-Adresse.</string>
+    <string name="auth_google_error_noAccount">Auf diesem Gerät gibt es kein Google-Konto. Fügen Sie in den Android-Einstellungen eines hinzu oder nutzen Sie Ihre E-Mail-Adresse.</string>
+    <string name="account_email_google_footer">Sie melden sich mit Google an, daher stammt Ihre E-Mail-Adresse aus Ihrem Google-Konto.</string>
+    <string name="account_email_apple_footer">Sie melden sich mit Apple an, daher stammt Ihre E-Mail-Adresse aus Ihrem Apple Account.</string>
 </resources>

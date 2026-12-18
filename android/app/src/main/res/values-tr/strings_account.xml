@@ -78,4 +78,14 @@
     <!-- Substrings of auth_legal that become links; must match it exactly. -->
     <string name="auth_legal_terms">Kullanım Koşulları</string>
     <string name="auth_legal_privacy">Gizlilik Politikası</string>
+
+    <!-- Google sign-in (Android only) -->
+    <string name="auth_google_continue">Google ile devam et</string>
+    <string name="auth_google_error_failed">Google ile giriş yapılamadı. Lütfen tekrar deneyin.</string>
+    <string name="auth_google_error_otherAccount">Bu e-posta adresi başka bir Google hesabına bağlı.</string>
+    <string name="auth_google_error_hasAccount">Bu e-postayla zaten bir hesabınız var. Lütfen şifrenizle giriş yapın.</string>
+    <string name="auth_google_error_noEmail">Google bir e-posta adresi paylaşmadı. Lütfen e-postanızla kaydolun.</string>
+    <string name="auth_google_error_noAccount">Bu cihazda Google hesabı yok. Android ayarlarından bir hesap ekleyin ya da e-postanızı kullanın.</string>
+    <string name="account_email_google_footer">Google ile giriş yaptığınız için e-postanız Google hesabınızdan gelir.</string>
+    <string name="account_email_apple_footer">Apple ile giriş yaptığınız için e-postanız Apple hesabınızdan gelir.</string>
 </resources>

@@ -362,6 +362,7 @@ fun AccountPage(session: co.dailyclassical.app.data.Session, language: String, o
         val p = DC.palette
         val user by session.user.collectAsState()
         val scope = androidx.compose.runtime.rememberCoroutineScope()
+        val context = androidx.compose.ui.platform.LocalContext.current
         var passwordDialog by remember { mutableStateOf(false) }
         var passwordSent by remember { mutableStateOf(false) }
         var confirmDelete by remember { mutableStateOf(false) }
@@ -375,7 +376,12 @@ fun AccountPage(session: co.dailyclassical.app.data.Session, language: String, o
             }
             if (user?.password != false) Row_(stringResource(R.string.account_changePassword), divider = true) { passwordSent = false; passwordDialog = true }
         }
-        Group("") { Row_(stringResource(R.string.account_signOut), accent = true) { session.signOut() } }
+        // Without a password the address comes from the provider (iOS account.email.apple.footer).
+        if (user?.password == false) user?.let {
+            if (it.google) Footer(stringResource(R.string.account_email_google_footer))
+            else if (it.apple) Footer(stringResource(R.string.account_email_apple_footer))
+        }
+        Group("") { Row_(stringResource(R.string.account_signOut), accent = true) { session.signOut(); scope.launch { co.dailyclassical.app.ui.account.forgetGoogleChoice(context) } } }
         Footer(stringResource(R.string.account_signOut_footer))
         Group("") { Row_(stringResource(R.string.account_delete), color = p.danger) { confirmDelete = true } }
         Footer(stringResource(R.string.account_delete_footer))

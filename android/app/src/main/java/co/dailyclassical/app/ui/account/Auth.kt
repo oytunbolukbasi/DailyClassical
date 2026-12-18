@@ -107,8 +107,8 @@ fun authMessage(e: Throwable): Int = when {
 }
 
 /**
- * Create account / sign in / reset / verify (iOS Features/Account/AuthSheet.swift), email only.
- * Google sign-in waits for the product decision (design/android Z-Decisions, question 4).
+ * Create account / sign in / reset / verify (iOS Features/Account/AuthSheet.swift), with Google where
+ * iOS has Apple (GoogleSignIn.kt).
  */
 @Composable
 fun AuthSheet(start: AuthStart, session: Session, language: String, onClose: () -> Unit, onSignedIn: () -> Unit) {
@@ -145,6 +145,14 @@ fun AuthSheet(start: AuthStart, session: Session, language: String, onClose: () 
             }
         }
     }
+    val google: @Composable () -> Unit = {
+        GoogleSignInButton(
+            enabled = !busy,
+            signIn = { token -> session.signInWithGoogle(token, language); focus.clearFocus(); onSignedIn() },
+            onStart = { error = null; focus.clearFocus() },
+            onError = { error = it },
+        )
+    }
     fun reset() {
         if (!isPlausibleEmail(trimmed)) { error = R.string.auth_error_invalidEmail; return }
         submit { session.requestPasswordReset(trimmed, language); focus.clearFocus(); go(Step.CheckEmail(trimmed)) }
@@ -159,6 +167,7 @@ fun AuthSheet(start: AuthStart, session: Session, language: String, onClose: () 
                 when (s) {
                     Step.CreateAccount -> {
                         Header(stringResource(R.string.auth_create_title), stringResource(R.string.auth_create_subtitle), onClose)
+                        google()
                         Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
                             FormCard {
                                 EmailRow(email, { email = it }, ImeAction.Next) { focus.moveFocus(androidx.compose.ui.focus.FocusDirection.Down) }
@@ -174,6 +183,7 @@ fun AuthSheet(start: AuthStart, session: Session, language: String, onClose: () 
                     }
                     Step.SignIn -> {
                         Header(stringResource(R.string.auth_signIn_title), stringResource(R.string.auth_signIn_subtitle), onClose)
+                        google()
                         Column(verticalArrangement = Arrangement.spacedBy(14.dp)) {
                             FormCard {
                                 EmailRow(email, { email = it }, ImeAction.Next) { focus.moveFocus(androidx.compose.ui.focus.FocusDirection.Down) }
