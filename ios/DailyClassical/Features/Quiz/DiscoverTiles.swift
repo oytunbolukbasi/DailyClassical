@@ -21,6 +21,9 @@ struct DiscoverTiles: View {
     }
 
     private func drawPortrait() {
+        #if DEBUG
+        if let id = UserDefaults.standard.string(forKey: "shotPortrait") { portraitID = id; return }
+        #endif
         let pool = content.composers.values
             .filter { $0.portrait?.imageUrl != nil && !ComposerPortraitDisc.excluded.contains($0.id) }
             .map(\.id)

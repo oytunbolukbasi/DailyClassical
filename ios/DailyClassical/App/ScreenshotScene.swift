@@ -5,6 +5,7 @@ import SwiftUI
 /// so every language is shot on the same frame without driving the simulator by hand.
 ///
 ///     -shotTab library              Library tab (also settings, search = Discover)
+///     -shotPortrait chopin         Discover's quiz tile shows this composer, not a random one
 ///     -shotPiece <id>               push a piece on Today
 ///     -shotScroll <points>          scroll that piece's page down
 ///     -shotSheet glossary:<term>    a router sheet (also composer:<id>, paywall, auth:signIn)

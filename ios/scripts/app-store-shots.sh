@@ -37,7 +37,7 @@ for lang in $LANGS; do
   shot $lang 04-library   20 -shotTab library
   shot $lang 05-composer  24 -shotSheet composer:tchaikovsky
   shot $lang 06-wallpaper 34 -shotPiece rachmaninoff-piano-concerto-2 -shotArtwork YES -shotWallpaper YES
-  shot $lang 07-discover  24 -shotTab search
+  shot $lang 07-discover  24 -shotTab search -shotPortrait chopin -pathsSeed none
 done
 
 # In-app purchase review screenshots (App Store Connect › each product › Review Screenshot), English.
