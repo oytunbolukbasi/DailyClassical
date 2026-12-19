@@ -65,21 +65,21 @@ painting:
 
 | Zaman | Ne duyuyorsunuz | Ne oluyor |
 | --- | --- | --- |
-| ≈ 0:00 | Tiz bir ses tek başına yavaş, sakin bir çizgi söyler; ikinci bir ses katılır, sonra üçüncüsü | Birinci koro başlıyor: "Spem in alium" ("Başkasına umut") |
-| ≈ 0:40 | Yeni sesler girmeyi sürdürür; her biri aynı fikirle başlar | Müzik ikinci ve üçüncü korolara geçiyor |
-| ≈ 1:50 | Ses dolgunlaşır; erken başlayan sesler yenileri girdikçe susar | Dalga ortadaki korolara ulaşıyor |
-| ≈ 2:50 | Birden herkes birlikte söyler: engin, sıcak bir akor | Kırk ses ilk kez bir arada |
-| ≈ 3:10 | Ses incelir ve geldiği yoldan geri dönüyormuş gibi duyulur | Sekizinci korodan birinciye geri |
-| ≈ 4:20 | Bütün sesler kısa bir süre yeniden birlikte | İkinci tam bölüm |
-| ≈ 5:00–7:15 | Ses grupları sanki bir odanın iki ucundan birbirine karşılık verir | Korolar ikişer ikişer söylüyor; sözcükleri aradaki boşluğa fırlatıyorlar |
-| ≈ 7:20 | Ani bir sessizlik. Ardından kırk ses birlikte, yavaş ve güçlü | "Respice humilitatem nostram" ("Düşkünlüğümüze bak") |
-| ≈ 8:25 | Kapanış müziği yeniden başlar | Bu kayıtta son kısım iki kez söyleniyor |
+| 0:12 | Tiz bir ses tek başına yavaş, sakin bir çizgi söyler; ikinci bir ses katılır, sonra üçüncüsü | Birinci koro başlıyor: "Spem in alium" ("Başkasına umut") |
+| 0:50 | Yeni sesler girmeyi sürdürür; her biri aynı fikirle başlar | Müzik ikinci ve üçüncü korolara geçiyor |
+| 1:50 | Ses dolgunlaşır; erken başlayan sesler yenileri girdikçe susar | Dalga ortadaki korolara ulaşıyor |
+| 2:50 | Birden herkes birlikte söyler: engin, sıcak bir akor | Kırk ses ilk kez bir arada |
+| 3:10 | Ses incelir ve geldiği yoldan geri dönüyormuş gibi duyulur | Sekizinci korodan birinciye geri |
+| 4:20 | Bütün sesler kısa bir süre yeniden birlikte | İkinci tam bölüm |
+| 5:00–7:15 | Ses grupları sanki bir odanın iki ucundan birbirine karşılık verir | Korolar ikişer ikişer söylüyor; sözcükleri aradaki boşluğa fırlatıyorlar |
+| 7:28 | Ani bir sessizlik. Ardından kırk ses birlikte, yavaş ve güçlü | "Respice humilitatem nostram" ("Düşkünlüğümüze bak") |
+| 8:29 | Kapanış müziği yeniden başlar | Bu kayıtta son kısım iki kez söyleniyor |
 | Sona doğru | Sesler uzun, parlak tek bir akorda durulur | Son |
 
 **Dikkat edilecekler**
 
 1. Olabiliyorsa kulaklıkla dinleyin. Stereo bir kayıtta korolar yayılmıştır ve müziğin bir yandan öbür yana süzüldüğünü duyabilirsiniz.
-2. ≈ 7:20'deki sessizliği bekleyin. Neredeyse hiç durmadan süren yedi dakikadan sonra Tallis, son yakarıştan önce herkesi bir anlığına susturur.
+2. 7:28'deki sessizliği bekleyin. Neredeyse hiç durmadan süren yedi dakikadan sonra Tallis, son yakarıştan önce herkesi bir anlığına susturur.
 
 **Bu kayıtta.** The Tallis Scholars, her partiye bir şarkıcı düşecek biçimde kırk şarkıcıyla, Oxford'daki Merton College şapelinde söylüyor. Kayıt ilk kez 1985'te yayımlandı; Spotify'daki albüm, moteti tek bir parçada veren daha sonraki bir Gimell derlemesi.
 

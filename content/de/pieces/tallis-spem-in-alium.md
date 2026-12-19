@@ -65,21 +65,21 @@ painting:
 
 | Zeit | Was Sie hören | Was geschieht |
 | --- | --- | --- |
-| ≈ 0:00 | Eine hohe Stimme singt allein eine langsame, ruhige Linie; eine zweite kommt hinzu, dann eine dritte | Der erste Chor beginnt: „Spem in alium“ (Hoffnung auf einen anderen) |
-| ≈ 0:40 | Immer neue Stimmen setzen ein, jede mit demselben Gedanken | Die Musik geht auf den zweiten und dritten Chor über |
-| ≈ 1:50 | Der Klang wird voller; Stimmen, die früher begonnen haben, verstummen, während neue einsetzen | Die Welle erreicht die mittleren Chöre |
-| ≈ 2:50 | Plötzlich singen alle zusammen: ein weiter, warmer Akkord | Zum ersten Mal alle vierzig Stimmen |
-| ≈ 3:10 | Der Klang lichtet sich und scheint denselben Weg zurückzuwandern | Vom achten Chor zurück zum ersten |
-| ≈ 4:20 | Wieder alle Stimmen zusammen, kurz | Die zweite Passage im vollen Chor |
-| ≈ 5:00–7:15 | Stimmgruppen antworten einander hin und her, wie quer durch einen Raum | Die Chöre singen paarweise und werfen sich die Worte über den Raum zwischen ihnen zu |
-| ≈ 7:20 | Eine plötzliche Stille. Dann alle vierzig Stimmen zusammen, langsam und kraftvoll | „Respice humilitatem nostram“ (Sieh an unsere Niedrigkeit) |
-| ≈ 8:25 | Die Schlussmusik beginnt von Neuem | In dieser Aufnahme wird der letzte Abschnitt zweimal gesungen |
+| 0:12 | Eine hohe Stimme singt allein eine langsame, ruhige Linie; eine zweite kommt hinzu, dann eine dritte | Der erste Chor beginnt: „Spem in alium“ (Hoffnung auf einen anderen) |
+| 0:50 | Immer neue Stimmen setzen ein, jede mit demselben Gedanken | Die Musik geht auf den zweiten und dritten Chor über |
+| 1:50 | Der Klang wird voller; Stimmen, die früher begonnen haben, verstummen, während neue einsetzen | Die Welle erreicht die mittleren Chöre |
+| 2:50 | Plötzlich singen alle zusammen: ein weiter, warmer Akkord | Zum ersten Mal alle vierzig Stimmen |
+| 3:10 | Der Klang lichtet sich und scheint denselben Weg zurückzuwandern | Vom achten Chor zurück zum ersten |
+| 4:20 | Wieder alle Stimmen zusammen, kurz | Die zweite Passage im vollen Chor |
+| 5:00–7:15 | Stimmgruppen antworten einander hin und her, wie quer durch einen Raum | Die Chöre singen paarweise und werfen sich die Worte über den Raum zwischen ihnen zu |
+| 7:28 | Eine plötzliche Stille. Dann alle vierzig Stimmen zusammen, langsam und kraftvoll | „Respice humilitatem nostram“ (Sieh an unsere Niedrigkeit) |
+| 8:29 | Die Schlussmusik beginnt von Neuem | In dieser Aufnahme wird der letzte Abschnitt zweimal gesungen |
 | Gegen Ende | Die Stimmen kommen auf einem langen, hellen Akkord zur Ruhe | Das Ende |
 
 **Hörtipps**
 
 1. Hören Sie nach Möglichkeit mit Kopfhörern. In einer Stereoaufnahme sind die Chöre im Raum verteilt, und Sie hören die Musik von einer Seite zur anderen wandern.
-2. Warten Sie auf die Stille bei ≈ 7:20. Nach sieben Minuten fast ununterbrochenen Klangs lässt Tallis alle für einen Moment innehalten, vor der letzten Bitte.
+2. Warten Sie auf die Stille bei 7:28. Nach sieben Minuten fast ununterbrochenen Klangs lässt Tallis alle für einen Moment innehalten, vor der letzten Bitte.
 
 **In dieser Aufnahme.** Die Tallis Scholars singen in solistischer Besetzung, mit vierzig Stimmen, eine für jede Partie, in der Kapelle des Merton College in Oxford. Die Aufnahme erschien erstmals 1985; das Spotify-Album ist eine spätere Zusammenstellung von Gimell, auf der die Motette einen einzigen Titel einnimmt.
 

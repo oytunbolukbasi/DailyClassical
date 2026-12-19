@@ -51,7 +51,7 @@ for lang in ("en", "tr", "de"):
         if len(idx) != len(stops):
             checks.append(f"{lang} {n}: {len(idx)} stops in the file, {len(stops)} on the page")
             continue
-        prev = -1
+        prev, last = -1, None  # last = (old start, old end, new start, new end) of the stop before
         for k, (i, s) in enumerate(zip(idx, stops), 1):
             cell = lines[i].split(" | ")[0][2:]
             m = re.match(rf"^(?:≈ )?({CLOCK})(?:(?:–| to | bis )({CLOCK}))?(.*)$", cell)
@@ -64,6 +64,9 @@ for lang in ("en", "tr", "de"):
                 continue
             if not m:
                 if s.get("t") is None:
+                    tail = re.match(r"^Last (\d+) seconds$|^(Last minute)$", cell) if lang == "en" else None
+                    if tail and last and durs.get(n) and max(last[2], last[3] or 0) > durs[n] - int(tail[1] or 60):
+                        checks.append(f"{here}: '{cell}' starts at {fmt(durs[n] - int(tail[1] or 60))}, before the end of the stop above ({fmt(max(last[2], last[3] or 0))})")
                     continue
                 a, b, rest, old, oldb = s["t"], s.get("t2"), "", None, None
                 if lang == "en":
@@ -88,7 +91,11 @@ for lang in ("en", "tr", "de"):
                     checks.append(f"{here}: {fmt(max(a, b or 0))} is past the end of the movement ({fmt(dur)})")
                 if s.get("t") is not None and abs(a - old) > max(30, .08 * (dur or 0)):
                     checks.append(f"{here}: {fmt(old)} → {fmt(a)}, a big move")
-                prev = a
+                if last and s.get("t") is not None and old - last[0] >= 45 and a - last[2] < (old - last[0]) / 3:
+                    checks.append(f"{here}: only {fmt(a - last[2])} after the stop before it, the estimate was {fmt(old - last[0])}")
+                if last and last[1] and last[1] == old and a - last[3] > 15:
+                    checks.append(f"{here}: starts {fmt(a - last[3])} after the stop before it ends, they used to meet")
+                prev, last = a, (old, oldb, a, b)
                 report.append(f"{here}: {cell} → {new}" + ("" if s.get("t") is not None else "  (accepted)"))
     table = {i for v in rows.values() for i in v}
     head = False

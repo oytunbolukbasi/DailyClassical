@@ -64,21 +64,21 @@ painting:
 
 | Time | What you hear | What is happening |
 | --- | --- | --- |
-| ≈ 0:00 | One high voice alone sings a slow, calm line; a second voice joins, then a third | The first choir begins: "Spem in alium" ("Hope in any other") |
-| ≈ 0:40 | New voices keep entering, each starting with the same idea | The music passes to the second and third choirs |
-| ≈ 1:50 | The sound grows fuller; voices that began earlier fall silent as new ones come in | The wave reaches the middle choirs |
-| ≈ 2:50 | Suddenly everyone sings together: a vast, warm chord | All forty voices for the first time |
-| ≈ 3:10 | The sound thins out and seems to travel back the way it came | From the eighth choir back to the first |
-| ≈ 4:20 | All the voices together again, briefly | The second full passage |
-| ≈ 5:00–7:15 | Groups of voices answer each other back and forth, as if across a room | The choirs sing in pairs, throwing the words across the space between them |
-| ≈ 7:20 | A sudden silence. Then all forty voices together, slow and strong | "Respice humilitatem nostram" ("Look upon our lowliness") |
-| ≈ 8:25 | The closing music begins again | In this recording the last section is sung twice |
+| 0:12 | One high voice alone sings a slow, calm line; a second voice joins, then a third | The first choir begins: "Spem in alium" ("Hope in any other") |
+| 0:50 | New voices keep entering, each starting with the same idea | The music passes to the second and third choirs |
+| 1:50 | The sound grows fuller; voices that began earlier fall silent as new ones come in | The wave reaches the middle choirs |
+| 2:50 | Suddenly everyone sings together: a vast, warm chord | All forty voices for the first time |
+| 3:10 | The sound thins out and seems to travel back the way it came | From the eighth choir back to the first |
+| 4:20 | All the voices together again, briefly | The second full passage |
+| 5:00–7:15 | Groups of voices answer each other back and forth, as if across a room | The choirs sing in pairs, throwing the words across the space between them |
+| 7:28 | A sudden silence. Then all forty voices together, slow and strong | "Respice humilitatem nostram" ("Look upon our lowliness") |
+| 8:29 | The closing music begins again | In this recording the last section is sung twice |
 | Near the end | The voices settle on one long, bright chord | The end |
 
 **Things to notice**
 
 1. Listen with headphones if you can. In a stereo recording the choirs are spread out, and you can hear the music drift from side to side.
-2. Wait for the silence at ≈ 7:20. After seven minutes of almost constant sound, Tallis stops everyone for a moment before the last plea.
+2. Wait for the silence at 7:28. After seven minutes of almost constant sound, Tallis stops everyone for a moment before the last plea.
 
 **In this recording.** The Tallis Scholars sing with forty singers, one to each part, in the chapel of Merton College, Oxford. The recording first appeared in 1985; the Spotify album is a later Gimell collection that keeps the motet on a single track.
 

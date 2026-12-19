@@ -87,7 +87,7 @@ Son güncelleme: 19 Aralık 2026. **[Claude]** kod ve içerik tarafı, **[Oytun]
 
 ### İçerik
 
-- **[Oytun] Kulakla zamanlama yeniden başladı (19 Aralık):** dinlediği günlerde eserin duraklarını Durak Zamanlayıcı'da işaretliyor, hedef günün eserini bir gün önceden bitirmek. **[Claude]** "Zamanladım" denince süreleri üç dile işleyip yayına alıyor; şüpheli süre yoksa sormadan. Akış `content_status.md` › Kulakla zamanlama. Zamanlanan: 6 / 223.
+- **[Oytun] Kulakla zamanlama yeniden başladı (19 Aralık):** dinlediği günlerde eserin duraklarını Durak Zamanlayıcı'da işaretliyor, hedef günün eserini bir gün önceden bitirmek. **[Claude]** "Zamanladım" denince süreleri üç dile işleyip yayına alıyor; şüpheli süre yoksa sormadan. Akış `content_status.md` › Kulakla zamanlama. Zamanlanan: 7 / 223.
 - **[Claude] 10 Ocak'a kadar takvim eklemesi** (26 Ocak'tan itibaren, ~4 hafta; Oytun'un onayıyla):
   - 12b partisinin takvim dışı 5 eseri: R. Strauss piyano dörtlüsü ve *Sinfonia domestica*, Erkin 2. Senfoni, Schmidt 4. Senfoni, Saint-Saëns 2. Piyano Konçertosu. Schmidt'in eseri takvime girince doğum günü "12-22" geri yazılır.
   - Doğum günleri: Lalo *Symphonie espagnole* 27 Ocak'ta ya da önce; Corelli 17 Şubat'tan önce; Erkin Keman Konçertosu 14 Mart'ta; Bartók 25 Mart'tan önce.

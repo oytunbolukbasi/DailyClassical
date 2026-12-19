@@ -14,7 +14,7 @@ Son güncelleme: 15 Aralık 2026. Katalog: **223 eser** (takvimdekiler `schedule
 Oytun eserleri dinlediği günlerde Durak Zamanlayıcı'da (https://claude.ai/artifact/XxHjkkNYbpT5qA823QbPpH) zamanlıyor; hedef, günün eserini bir gün önceden bitirmek. Sayfada 223 eserin hepsi güncel referans kaydı ve parça linkleriyle duruyor (19 Aralık); bugünün ve yarının eseri üstte.
 
 - **Akış:** Oytun "zamanladım" der → Claude sayfanın kaydını okur → `content/research/apply-timings.py <id> <kayıt.json>` süreleri TR/EN/DE dosyalarına yazar ve ≈'yi kaldırır → düz yazıda geçen süreler (PROSE satırları) elle düzeltilir → `content:build`, test, `main`'e push. Şüpheli süre (CHECK satırı) yoksa sormadan yayına alınır (Oytun, 19 Aralık); varsa önce sorulur. Boş bırakılan durak "tahmin doğru" demektir.
-- **Zamanlananlar (6):** Eroica, Vivaldi İlkbahar, Ay Işığı, Dvořák Çello, Boléro, Mozart 41. Geri kalan bütün duraklar tahmin olarak ≈ ile yayında.
+- **Zamanlananlar (7):** Eroica, Vivaldi İlkbahar, Ay Işığı, Dvořák Çello, Boléro, Mozart 41, Spem in alium (19 Aralık). Geri kalan bütün duraklar tahmin olarak ≈ ile yayında.
 - **Katalog ya da referans kayıt değişirse** sayfanın verisi de yenilenmeli. Yeni partilerde duraklar yine kaynaktan ve parça süresinden tahmin edilir (≈).
 
 - **Kayıt değişirse:** Spotify embed sayfasından parça süreleri ve Türkiye'de çalınabilirlik (`isPlayable`) okunur; `reference_recording` ile `also_recommended` yer değiştirir; Bölümler tablosu, `duration_min`, duraklar (parça süresine oranla; tekrar farkı varsa ölçü sayısına göre) ve kayda özel cümleler ("Bu kayıtta") güncellenir.
@@ -152,7 +152,7 @@ Takvimdekiler yayın sırasıyla, ardından takvim dışı parti. Spotify sütun
 | 55 | vivaldi-four-seasons-spring | violin-concerto | 3 | Simon Standage / Trevor Pinnock · The English Concert, 1982 | `5tgFFNHTrkzpihDgYvpXEL` | Jean-Antoine Watteau, *Fêtes vénitiennes* | Kulakla zamanlandı (17 Eki; I ölçüldü, II–III tahminler onaylandı) |
 | 56 | bach-brandenburg-concerto-5 | concerto | 3 | Trevor Pinnock / Trevor Pinnock · The English Concert, 1982 | `3N0xJn1EFWr5GLuslWdBQy` | Adolph Menzel, *The Flute Concert of Frederick the Great at Sanssouci* | Takvim dışı · duraklar ≈ |
 | 57 | franck-violin-sonata | sonata | 4 | Itzhak Perlman, 1969 | `5HaEcNyN82ue3NHkqIBVQu` | Fernand Khnopff, *Listening to Schumann* | Takvim dışı · duraklar ≈ |
-| 58 | tallis-spem-in-alium | choral | 1 | Peter Phillips, 1985 | `7BdRzzRBSBvoin2yIveUmn` | Jacopo Tintoretto, *Paradise* | Takvim dışı · duraklar ≈ |
+| 58 | tallis-spem-in-alium | choral | 1 | Peter Phillips, 1985 | `7BdRzzRBSBvoin2yIveUmn` | Jacopo Tintoretto, *Paradise* | Kulakla zamanlandı (19 Ara; 4 durak ölçüldü, kalanlar tahmin olarak onaylandı) |
 | 59 | smetana-vltava | orchestral | 1 | Rafael Kubelík · Boston Symphony Orchestra, 1971 | `2wnHlBJhXW9dQn5I2s8KxM` | Zdenka Braunerová, *Backwater of the Vltava at Roztoky* | Takvim dışı · duraklar ≈ |
 | 60 | debussy-la-mer | orchestral | 3 | Herbert von Karajan · Berliner Philharmoniker, 1964 | `7nI7p3GS9ENddrxwqk4LSJ` | Katsushika Hokusai, *Under the Wave off Kanagawa (The Great Wave)* | Takvim dışı · duraklar ≈ |
 | 61 | ravel-bolero | orchestral | 1 | Charles Dutoit · Orchestre symphonique de Montréal, 1982 | `07g1hfGy288giLhTE18BHS` | John Singer Sargent, *El Jaleo* | Kulakla zamanlandı (17 Eki; boş duraklar tahmin olarak onaylandı) |
@@ -374,7 +374,6 @@ Written from the score, published analyses and the exact track lengths; none wer
 | Vivaldi – The Four Seasons: Spring, Concerto in E major | done | – | – | – | Standage / Pinnock 1982 | – | Closed 17 Oct 2026. I timed by ear (0:33, 1:06, 1:14, 2:10, 2:17, 2:58); I 0:00 and the storm 1:44, and all of II–III are the original estimates, accepted as final by the user without ear-timing |
 | Bach – Brandenburg Concerto No. 5 in D major | all | – | – | – | see `research/bach-brandenburg-concerto-5.md` | every stop (≈) | New piece, never timed by ear: every stop is an estimate. Details in `research/bach-brandenburg-concerto-5.md` |
 | Franck – Violin Sonata in A major | all | – | – | – | see `research/franck-violin-sonata.md` | every stop (≈) | New piece, never timed by ear: every stop is an estimate. Details in `research/franck-violin-sonata.md` |
-| Tallis – Spem in alium | all | – | – | – | see `research/tallis-spem-in-alium.md` | every stop (≈) | New piece, never timed by ear: every stop is an estimate. Details in `research/tallis-spem-in-alium.md` |
 | Smetana – Vltava (The Moldau), from Má vlast | all | – | – | – | see `research/smetana-vltava.md` | every stop (≈) | New piece, never timed by ear: every stop is an estimate. Details in `research/smetana-vltava.md` |
 | Debussy – La mer | all | – | – | – | see `research/debussy-la-mer.md` | every stop (≈) | New piece, never timed by ear: every stop is an estimate. Details in `research/debussy-la-mer.md` |
 | Ravel – Boléro | done | – | 15:03 | – | Dutoit / Montréal 1982 | – | Closed 17 Oct 2026. Timed by ear: 1:00, 1:49, 6:35, 8:13, 9:47, 13:43–14:25; 0:00, 4:10, 5:00 (saxophones, range now ends at 6:35) and the last 30 seconds kept as estimates, accepted by the user. Statements fall about every 48 s |
