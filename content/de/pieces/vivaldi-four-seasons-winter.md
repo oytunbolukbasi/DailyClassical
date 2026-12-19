@@ -72,12 +72,12 @@ painting:
 
 | Zeit | Was Sie hören | Was geschieht |
 | --- | --- | --- |
-| ≈ 0:00 | Sehr leise, rasche Tonwiederholungen; ein Instrument nach dem anderen kommt hinzu, bis die Akkorde reiben und beben | „Erstarrt im eisigen Schnee zittern“: das erste [[ritornello|Ritornell]] |
-| ≈ 0:30 | Die Solovioline fährt mit schnellen, zackigen Läufen dazwischen | „Das raue Wehen eines grimmigen Windes“ |
-| ≈ 0:45 | Wieder die zitternden Akkorde | Das Ritornell kehrt zurück |
-| ≈ 1:00 | Laute, schwere Akkorde, vom ganzen Ensemble gehämmert; die Solovioline jagt darüber hinweg | „Laufen und mit den Füßen stampfen“ |
-| ≈ 1:40 | Die Solovioline stürmt allein weiter, in schnellen, wirbelnden Figuren | Noch mehr Wind |
-| ≈ 2:25 | Die Solovioline spielt sehr schnelle Tonwiederholungen auf zwei Saiten zugleich, ratternd und nervös | „Vor bitterer Kälte mit den Zähnen klappern“ |
+| 0:06 | Sehr leise, rasche Tonwiederholungen; ein Instrument nach dem anderen kommt hinzu, bis die Akkorde reiben und beben | „Erstarrt im eisigen Schnee zittern“: das erste [[ritornello|Ritornell]] |
+| 0:39 | Die Solovioline fährt mit schnellen, zackigen Läufen dazwischen | „Das raue Wehen eines grimmigen Windes“ |
+| 0:55 | Wieder die zitternden Akkorde | Das Ritornell kehrt zurück |
+| 1:11 | Laute, schwere Akkorde, vom ganzen Ensemble gehämmert; die Solovioline jagt darüber hinweg | „Laufen und mit den Füßen stampfen“ |
+| 1:40 | Die Solovioline stürmt allein weiter, in schnellen, wirbelnden Figuren | Noch mehr Wind |
+| 2:25 | Die Solovioline spielt sehr schnelle Tonwiederholungen auf zwei Saiten zugleich, ratternd und nervös | „Vor bitterer Kälte mit den Zähnen klappern“ |
 | Letzte 20 Sekunden | Das ganze Ensemble, laut und bebend, bis zum Schluss | Das Schlussritornell |
 
 **Hörtipps**
@@ -98,8 +98,8 @@ painting:
 
 | Zeit | Was Sie hören | Was geschieht |
 | --- | --- | --- |
-| ≈ 0:00 | Sanft gezupfte Töne, leise und gleichmäßig; die Solovioline beginnt eine warme, ruhige Melodie | Draußen der Regen, drinnen das Feuer. Die Violinen des Ensembles spielen im [[pizzicato|Pizzicato]] |
-| ≈ 0:55 | Die Melodie steigt höher und erreicht ihre weiteste Phrase | Die Mitte des Gesangs |
+| 0:03 | Sanft gezupfte Töne, leise und gleichmäßig; die Solovioline beginnt eine warme, ruhige Melodie | Draußen der Regen, drinnen das Feuer. Die Violinen des Ensembles spielen im [[pizzicato|Pizzicato]] |
+| 1:10 | Die Melodie steigt höher und erreicht ihre weiteste Phrase | Die Mitte des Gesangs |
 | Gegen Ende | Die Melodie sinkt herab und schließt leise; das Zupfen hört auf | Die Szene verblasst |
 
 **Hörtipps**
@@ -120,13 +120,13 @@ painting:
 
 | Zeit | Was Sie hören | Was geschieht |
 | --- | --- | --- |
-| ≈ 0:00 | Die Solovioline allein über einem langen, ausgehaltenen Basston, in kleinen, gleitenden Schritten | „Langsamen Schrittes über das Eis gehen, aus Furcht zu fallen“ |
-| ≈ 0:30 | Plötzlich schnelle Töne, die nach unten purzeln | „Ausgleiten und zu Boden stürzen“ |
-| ≈ 0:45 | Das Ensemble setzt ein; die Musik wird schneller | „Wieder aufs Eis gehen und kräftig laufen“ |
-| ≈ 1:05 | Schnelle, knisternde Figuren im ganzen Ensemble | „Bis das Eis bricht und sich auftut“ |
-| ≈ 1:20 | Langsamer und ruhiger: eine warme, sanfte Melodie | Der Südwind, der Schirokko, weht durch die Türen |
-| ≈ 1:55 | Schnelle, rauschende Tonleitern und laute Akkorde im ganzen Ensemble | „Schirokko, Boreas und alle Winde im Krieg“ |
-| Letzte 15 Sekunden | Ein lauter, fester Schluss in f-Moll | „Das ist der Winter, doch einer, der Freude bringt“ |
+| 0:00 | Die Solovioline allein über einem langen, ausgehaltenen Basston, in kleinen, gleitenden Schritten | „Langsamen Schrittes über das Eis gehen, aus Furcht zu fallen“ |
+| 0:30 | Plötzlich schnelle Töne, die nach unten purzeln | „Ausgleiten und zu Boden stürzen“ |
+| 0:58 | Das Ensemble setzt ein; die Musik wird schneller | „Wieder aufs Eis gehen und kräftig laufen“ |
+| 1:10 | Schnelle, knisternde Figuren im ganzen Ensemble | „Bis das Eis bricht und sich auftut“ |
+| 1:44 | Langsamer und ruhiger: eine warme, sanfte Melodie | Der Südwind, der Schirokko, weht durch die Türen |
+| 2:33 | Schnelle, rauschende Tonleitern und laute Akkorde im ganzen Ensemble | „Schirokko, Boreas und alle Winde im Krieg“ |
+| Letzte Sekunden | Ein lauter, fester Schluss in f-Moll | „Das ist der Winter, doch einer, der Freude bringt“ |
 
 **Hörtipps**
 

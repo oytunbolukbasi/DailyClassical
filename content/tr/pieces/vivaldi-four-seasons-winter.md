@@ -72,12 +72,12 @@ painting:
 
 | Zaman | Ne duyuyorsunuz | Ne oluyor |
 | --- | --- | --- |
-| ≈ 0:00 | Çok sessiz, hızlı, yinelenen notalar; çalgılar birbiri ardına katılır, akorlar çatışıp titreyene dek | "Buz gibi karda donup titremek": açılış [[ritornello|ritornellosu]] |
-| ≈ 0:30 | Solo keman hızlı, sivri koşularla içeri dalar | "Korkunç bir rüzgârın sert soluğu" |
-| ≈ 0:45 | Titreyen akorlar yeniden | Ritornello dönüyor |
-| ≈ 1:00 | Bütün topluluğun çekiçlediği güçlü, ağır akorlar; solist üstte yarışır | "Koşup ayakları yere vurmak" |
-| ≈ 1:40 | Solo keman tek başına, hızlı, dönen figürlerle ilerler | Yine rüzgâr |
-| ≈ 2:25 | Solo keman iki telde birden çok hızlı yinelenen notalar çalar; takırtılı, sinirli | "Dondurucu soğukta dişlerin takırdaması" |
+| 0:06 | Çok sessiz, hızlı, yinelenen notalar; çalgılar birbiri ardına katılır, akorlar çatışıp titreyene dek | "Buz gibi karda donup titremek": açılış [[ritornello|ritornellosu]] |
+| 0:39 | Solo keman hızlı, sivri koşularla içeri dalar | "Korkunç bir rüzgârın sert soluğu" |
+| 0:55 | Titreyen akorlar yeniden | Ritornello dönüyor |
+| 1:11 | Bütün topluluğun çekiçlediği güçlü, ağır akorlar; solist üstte yarışır | "Koşup ayakları yere vurmak" |
+| 1:40 | Solo keman tek başına, hızlı, dönen figürlerle ilerler | Yine rüzgâr |
+| 2:25 | Solo keman iki telde birden çok hızlı yinelenen notalar çalar; takırtılı, sinirli | "Dondurucu soğukta dişlerin takırdaması" |
 | Son 20 saniye | Bütün topluluk, güçlü ve titreyerek, sonuna dek | Kapanış ritornellosu |
 
 **Dikkat edilecekler**
@@ -98,8 +98,8 @@ painting:
 
 | Zaman | Ne duyuyorsunuz | Ne oluyor |
 | --- | --- | --- |
-| ≈ 0:00 | Yumuşak ve düzenli, parmakla çekilen notalar; solo keman sıcak, sakin bir ezgiye başlar | Dışarıda yağmur, içeride ateş. Topluluğun kemanları [[pizzicato|pizzicato]] çalıyor |
-| ≈ 0:55 | Ezgi daha yükseğe tırmanır ve en geniş cümlesine ulaşır | Şarkının ortası |
+| 0:03 | Yumuşak ve düzenli, parmakla çekilen notalar; solo keman sıcak, sakin bir ezgiye başlar | Dışarıda yağmur, içeride ateş. Topluluğun kemanları [[pizzicato|pizzicato]] çalıyor |
+| 1:10 | Ezgi daha yükseğe tırmanır ve en geniş cümlesine ulaşır | Şarkının ortası |
 | Sona doğru | Ezgi iner ve yumuşakça kapanır; parmakla çekilen notalar susar | Sahne kararıyor |
 
 **Dikkat edilecekler**
@@ -120,13 +120,13 @@ painting:
 
 | Zaman | Ne duyuyorsunuz | Ne oluyor |
 | --- | --- | --- |
-| ≈ 0:00 | Solo keman tek başına, uzun tutulan tek bir bas notasının üstünde, küçük ve düzgün adımlarla | "Buzun üstünde yavaşça yürürüz, düşmekten korkarak" |
-| ≈ 0:30 | Aşağı yuvarlanan ani, hızlı notalar | "Kayar, yere yığılırız" |
-| ≈ 0:45 | Topluluk katılır; müzik hızlanır | "Kalkar, buzun üstünde var gücümüzle koşarız" |
-| ≈ 1:05 | Bütün topluluktan hızlı, çıtırdayan figürler | "Ta ki buz çatlayıp açılana dek" |
-| ≈ 1:20 | Daha yavaş ve sakin: sıcak, yumuşak bir ezgi | Güney rüzgârı Sirocco kapılardan içeri esiyor |
-| ≈ 1:55 | Herkesten hızlı, koşan diziler ve güçlü akorlar | "Sirocco, Boreas ve bütün rüzgârlar savaşta" |
-| Son 15 saniye | Fa minörde güçlü, kararlı bir son | "İşte kış; ama kendi sevinçlerini de getirir" |
+| 0:00 | Solo keman tek başına, uzun tutulan tek bir bas notasının üstünde, küçük ve düzgün adımlarla | "Buzun üstünde yavaşça yürürüz, düşmekten korkarak" |
+| 0:30 | Aşağı yuvarlanan ani, hızlı notalar | "Kayar, yere yığılırız" |
+| 0:58 | Topluluk katılır; müzik hızlanır | "Kalkar, buzun üstünde var gücümüzle koşarız" |
+| 1:10 | Bütün topluluktan hızlı, çıtırdayan figürler | "Ta ki buz çatlayıp açılana dek" |
+| 1:44 | Daha yavaş ve sakin: sıcak, yumuşak bir ezgi | Güney rüzgârı Sirocco kapılardan içeri esiyor |
+| 2:33 | Herkesten hızlı, koşan diziler ve güçlü akorlar | "Sirocco, Boreas ve bütün rüzgârlar savaşta" |
+| Son saniyeler | Fa minörde güçlü, kararlı bir son | "İşte kış; ama kendi sevinçlerini de getirir" |
 
 **Dikkat edilecekler**
 

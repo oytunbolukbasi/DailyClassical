@@ -71,12 +71,12 @@ painting:
 
 | Time | What you hear | What is happening |
 | --- | --- | --- |
-| ≈ 0:00 | Very quiet, rapid repeated notes; one instrument after another joins until the chords clash and shudder | "Frozen, trembling in the icy snow": the opening [[ritornello]] |
-| ≈ 0:30 | The solo violin bursts in with fast, jagged runs | "The harsh breath of a horrid wind" |
-| ≈ 0:45 | The shivering chords again | The ritornello returns |
-| ≈ 1:00 | Loud, heavy chords hammered by the whole band; the soloist races above | "Running and stamping one's feet" |
-| ≈ 1:40 | The solo violin rushes on alone in quick, swirling figures | More wind |
-| ≈ 2:25 | The solo violin plays very fast repeated notes on two strings at once, rattling and nervous | "Teeth chattering in the bitter cold" |
+| 0:06 | Very quiet, rapid repeated notes; one instrument after another joins until the chords clash and shudder | "Frozen, trembling in the icy snow": the opening [[ritornello]] |
+| 0:39 | The solo violin bursts in with fast, jagged runs | "The harsh breath of a horrid wind" |
+| 0:55 | The shivering chords again | The ritornello returns |
+| 1:11 | Loud, heavy chords hammered by the whole band; the soloist races above | "Running and stamping one's feet" |
+| 1:40 | The solo violin rushes on alone in quick, swirling figures | More wind |
+| 2:25 | The solo violin plays very fast repeated notes on two strings at once, rattling and nervous | "Teeth chattering in the bitter cold" |
 | Last 20 seconds | The whole band, loud and shuddering, to the end | The closing ritornello |
 
 **Things to notice**
@@ -97,8 +97,8 @@ painting:
 
 | Time | What you hear | What is happening |
 | --- | --- | --- |
-| ≈ 0:00 | Gentle plucked notes, soft and even; the solo violin begins a warm, calm melody | The rain outside, the fire inside. The violins of the band play [[pizzicato]] |
-| ≈ 0:55 | The melody climbs higher and reaches its widest phrase | The middle of the song |
+| 0:03 | Gentle plucked notes, soft and even; the solo violin begins a warm, calm melody | The rain outside, the fire inside. The violins of the band play [[pizzicato]] |
+| 1:10 | The melody climbs higher and reaches its widest phrase | The middle of the song |
 | Near the end | The melody comes down and closes softly; the plucking stops | The scene fades |
 
 **Things to notice**
@@ -119,13 +119,13 @@ painting:
 
 | Time | What you hear | What is happening |
 | --- | --- | --- |
-| ≈ 0:00 | The solo violin alone over one long, held bass note, moving in small, smooth steps | "We walk on the ice, slowly, for fear of falling" |
-| ≈ 0:30 | Sudden fast notes tumbling down | "We slip and crash to the ground" |
-| ≈ 0:45 | The band joins in; the music speeds up | "We get up and run hard across the ice" |
-| ≈ 1:05 | Quick, crackling figures from the whole band | "Until the ice cracks and breaks open" |
-| ≈ 1:20 | Slower and calmer: a warm, gentle tune | The south wind, the Sirocco, blows through the doors |
-| ≈ 1:55 | Fast, rushing scales and loud chords from everyone | "Sirocco, Boreas and all the winds at war" |
-| Last 15 seconds | A loud, firm end in F minor | "This is winter, but it brings its own joys" |
+| 0:00 | The solo violin alone over one long, held bass note, moving in small, smooth steps | "We walk on the ice, slowly, for fear of falling" |
+| 0:30 | Sudden fast notes tumbling down | "We slip and crash to the ground" |
+| 0:58 | The band joins in; the music speeds up | "We get up and run hard across the ice" |
+| 1:10 | Quick, crackling figures from the whole band | "Until the ice cracks and breaks open" |
+| 1:44 | Slower and calmer: a warm, gentle tune | The south wind, the Sirocco, blows through the doors |
+| 2:33 | Fast, rushing scales and loud chords from everyone | "Sirocco, Boreas and all the winds at war" |
+| Last seconds | A loud, firm end in F minor | "This is winter, but it brings its own joys" |
 
 **Things to notice**
 
