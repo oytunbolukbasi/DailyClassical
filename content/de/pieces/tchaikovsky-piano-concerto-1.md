@@ -76,19 +76,19 @@ painting:
 
 | Zeit | Was Sie hören | Was geschieht |
 | --- | --- | --- |
-| ≈ 0:00 | Vier laute, fallende Töne in den Hörnern, dann krachende Akkorde | Der Eröffnungsruf, in b-Moll |
-| ≈ 0:10 | Violinen und Celli schwingen sich in die große Melodie hinein; das Klavier hämmert dagegen gewaltige Akkorde über die ganze Tastatur | Das berühmte Thema der Einleitung, in Des-Dur |
-| ≈ 1:10 | Das Klavier spielt die große Melodie selbst und geht dann in ein kurzes, freies Solo über | Die zweite Darbietung und eine erste [[cadenza|Kadenz]] |
-| ≈ 2:10 | Die Streicher übernehmen die Melodie noch einmal, mit voller Kraft, umspielt von ausladenden Klavierläufen | Die Melodie erklingt zum dritten und letzten Mal |
-| ≈ 3:00 | Die Musik sinkt ab und wird still | Die Einleitung verklingt. Die große Melodie kehrt nie zurück |
-| ≈ 3:15 | Das Klavier beginnt eine schnelle, sprunghafte, leicht hinkende Melodie | Die Volksweise, in b-Moll. Jetzt beginnt die eigentliche [[exposition|Exposition]] |
-| ≈ 4:45 | Die Holzbläser spielen leise eine ruhigere, sanftere Melodie; das Klavier antwortet | Die zweite Themengruppe |
-| ≈ 5:30 | Die Streicher spielen eine ruhig fließende, tröstende Melodie über einem ausgehaltenen tiefen Ton | Das tröstende Thema, in As-Dur, über einem [[pedal note|Orgelpunkt]] |
-| ≈ 6:15–7:15 | Die Melodie der Holzbläser kehrt wieder, angetrieben von brausenden Klavierläufen, bis zu einem stürmischen Höhepunkt; dann ein kurzes Klaviersolo | Der Höhepunkt der Exposition und eine kurze Kadenz |
-| ≈ 8:00–11:00 | Bedrohliche Phrasen, die sich steigern; Oktaven im Klavier; Bruchstücke der Themen in neuen Tonarten, darunter ein leiser Paukenwirbel | Die [[development|Durchführung]] |
-| ≈ 11:30 | Die sprunghafte Volksweise ist wieder da, kürzer | Die [[recapitulation|Reprise]] |
-| ≈ 13:45–16:30 | Das Orchester schweigt; das Klavier allein spielt ein langes, kunstvolles Solo, abwechselnd stürmisch und still | Die lange Kadenz |
-| ≈ 16:30 | Das Orchester kehrt mit dem tröstenden Thema zurück, jetzt in B-Dur | Der Schlussteil, in Dur |
+| 0:00 | Vier laute, fallende Töne in den Hörnern, dann krachende Akkorde | Der Eröffnungsruf, in b-Moll |
+| 0:14 | Violinen und Celli schwingen sich in die große Melodie hinein; das Klavier hämmert dagegen gewaltige Akkorde über die ganze Tastatur | Das berühmte Thema der Einleitung, in Des-Dur |
+| 0:55 | Das Klavier spielt die große Melodie selbst und geht dann in ein kurzes, freies Solo über | Die zweite Darbietung und eine erste [[cadenza|Kadenz]] |
+| 2:14 | Die Streicher übernehmen die Melodie noch einmal, mit voller Kraft, umspielt von ausladenden Klavierläufen | Die Melodie erklingt zum dritten und letzten Mal |
+| 3:10 | Die Musik sinkt ab und wird still | Die Einleitung verklingt. Die große Melodie kehrt nie zurück |
+| 4:09 | Das Klavier beginnt eine schnelle, sprunghafte, leicht hinkende Melodie | Die Volksweise, in b-Moll. Jetzt beginnt die eigentliche [[exposition|Exposition]] |
+| 4:50 | Die Holzbläser spielen leise eine ruhigere, sanftere Melodie; das Klavier antwortet | Die zweite Themengruppe |
+| 6:28 | Die Streicher spielen eine ruhig fließende, tröstende Melodie über einem ausgehaltenen tiefen Ton | Das tröstende Thema, in As-Dur, über einem [[pedal note|Orgelpunkt]] |
+| 7:40–8:20 | Die Melodie der Holzbläser kehrt wieder, angetrieben von brausenden Klavierläufen, bis zu einem stürmischen Höhepunkt; dann ein kurzes Klaviersolo | Der Höhepunkt der Exposition und eine kurze Kadenz |
+| 9:13–11:00 | Bedrohliche Phrasen, die sich steigern; Oktaven im Klavier; Bruchstücke der Themen in neuen Tonarten, darunter ein leiser Paukenwirbel | Die [[development|Durchführung]] |
+| 12:00 | Die sprunghafte Volksweise ist wieder da, kürzer | Die [[recapitulation|Reprise]] |
+| 15:04–17:50 | Das Orchester schweigt; das Klavier allein spielt ein langes, kunstvolles Solo, abwechselnd stürmisch und still | Die lange Kadenz |
+| 17:50 | Das Orchester kehrt mit dem tröstenden Thema zurück, jetzt in B-Dur | Der Schlussteil, in Dur |
 | Letzte Minute | Alles steigert sich zu einem kurzen, triumphalen Schluss | Die [[coda|Coda]] |
 
 **Hörtipps**
@@ -111,14 +111,14 @@ painting:
 
 | Zeit | Was Sie hören | Was geschieht |
 | --- | --- | --- |
-| ≈ 0:00 | Leise, gezupfte Streicher | Eine kurze Einleitung, im [[pizzicato|Pizzicato]] |
-| ≈ 0:10 | Eine Flöte spielt eine schlichte, sanfte Melodie | Das Hauptthema |
-| ≈ 0:45 | Das Klavier wiederholt die Melodie, leicht verändert | Das Klavier übernimmt |
-| ≈ 1:20–2:20 | Die Melodie wandert zwischen Klavier und Holzbläsern hin und her; das Klavier verziert sie | Der erste Teil entfaltet sich |
-| ≈ 2:30 | Plötzlich sehr schnell: Das Klavier flackert und flattert | *Prestissimo*. Das Scherzo beginnt |
-| ≈ 2:50 | Unter dem Flattern des Klaviers taucht im Orchester eine leichte, hüpfende Melodie auf | Das französische Lied „Il faut s’amuser, danser et rire“ |
-| ≈ 4:30 | Ein perlender Lauf im Klavier; die Musik wird langsamer | Zurück zum Anfangstempo |
-| ≈ 4:45 | Die sanfte Melodie kehrt zurück | Das Hauptthema ist wieder da (*Tempo I*) |
+| 0:03 | Leise, gezupfte Streicher | Eine kurze Einleitung, im [[pizzicato|Pizzicato]] |
+| 0:15 | Eine Flöte spielt eine schlichte, sanfte Melodie | Das Hauptthema |
+| 0:42 | Das Klavier wiederholt die Melodie, leicht verändert | Das Klavier übernimmt |
+| 1:18–3:00 | Die Melodie wandert zwischen Klavier und Holzbläsern hin und her; das Klavier verziert sie | Der erste Teil entfaltet sich |
+| 3:03 | Plötzlich sehr schnell: Das Klavier flackert und flattert | *Prestissimo*. Das Scherzo beginnt |
+| 3:21 | Unter dem Flattern des Klaviers taucht im Orchester eine leichte, hüpfende Melodie auf | Das französische Lied „Il faut s’amuser, danser et rire“ |
+| 4:31 | Ein perlender Lauf im Klavier; die Musik wird langsamer | Zurück zum Anfangstempo |
+| 4:42 | Die sanfte Melodie kehrt zurück | Das Hauptthema ist wieder da (*Tempo I*) |
 | Letzte 30 Sekunden | Leise Akkorde; der Satz endet ganz leise | Die [[coda|Coda]] |
 
 **Hörtipps**
@@ -138,14 +138,14 @@ painting:
 
 | Zeit | Was Sie hören | Was geschieht |
 | --- | --- | --- |
-| ≈ 0:00 | Ein kurzer, leiser Beginn im Orchester; dann stimmt das Klavier einen schnellen, stampfenden Tanz an | Thema 1, das ukrainische Frühlingslied, in b-Moll |
-| ≈ 0:30 | Das Orchester übernimmt den Tanz; das Klavier antwortet mit scharfen Akkorden | Der Tanz geht hin und her |
-| ≈ 1:00 | Die Streicher spielen eine breite, warme Melodie | Thema 2 |
-| ≈ 1:30 | Das Klavier greift die Melodie in großen Akkorden auf | Thema 2 im Klavier |
-| ≈ 2:00–3:30 | Der Tanz kehrt zurück und wird herumgereicht; glänzende Klavierläufe | Die Mitte des Satzes |
-| ≈ 3:40 | Die breite Melodie erklingt erneut, in einer neuen Tonart | Wieder Thema 2 |
-| ≈ 4:30–5:15 | Die Musik sammelt sich; eine lange Steigerung, immer lauter | Der Weg zum Höhepunkt |
-| ≈ 5:15 | Das ganze Orchester spielt die breite Melodie mit voller Kraft in B-Dur; das Klavier schmettert Akkorde dazu | *Molto meno mosso*: die große Melodie als Höhepunkt, im [[tutti|Tutti]] |
+| 0:00 | Ein kurzer, leiser Beginn im Orchester; dann stimmt das Klavier einen schnellen, stampfenden Tanz an | Thema 1, das ukrainische Frühlingslied, in b-Moll |
+| 0:33 | Das Orchester übernimmt den Tanz; das Klavier antwortet mit scharfen Akkorden | Der Tanz geht hin und her |
+| 1:09 | Die Streicher spielen eine breite, warme Melodie | Thema 2 |
+| 1:36 | Das Klavier greift die Melodie in großen Akkorden auf | Thema 2 im Klavier |
+| 2:00–3:30 | Der Tanz kehrt zurück und wird herumgereicht; glänzende Klavierläufe | Die Mitte des Satzes |
+| 4:00 | Die breite Melodie erklingt erneut, in einer neuen Tonart | Wieder Thema 2 |
+| 4:50–5:45 | Die Musik sammelt sich; eine lange Steigerung, immer lauter | Der Weg zum Höhepunkt |
+| 5:55 | Das ganze Orchester spielt die breite Melodie mit voller Kraft in B-Dur; das Klavier schmettert Akkorde dazu | *Molto meno mosso*: die große Melodie als Höhepunkt, im [[tutti|Tutti]] |
 | Letzte 40 Sekunden | Jagende Oktaven im Klavier und Schlussakkorde | *Allegro vivo*: die [[coda|Coda]] |
 
 **Hörtipps**

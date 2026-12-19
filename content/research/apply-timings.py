@@ -75,6 +75,10 @@ for lang in ("en", "tr", "de"):
             old, oldb, rest = sec(m[1]), m[2] and sec(m[2]), m[3]
             a = old if s.get("t") is None else s["t"]
             b = oldb if s.get("t2") is None else s["t2"]
+            if oldb and s.get("t2") is None and k < len(idx):  # an empty end that met the next stop follows it
+                nx = re.match(rf"^\| (?:≈ )?({CLOCK})", lines[idx[k]])
+                if nx and sec(nx[1]) == oldb and stops[k].get("t") is not None:
+                    b = stops[k]["t"]
             new = fmt(a) + (f"–{fmt(b)}" if b is not None else "") + rest
             lines[i] = "| " + new + lines[i][2 + len(cell):]
             if int(a + .5) != old:

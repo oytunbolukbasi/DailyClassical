@@ -75,19 +75,19 @@ painting:
 
 | Time | What you hear | What is happening |
 | --- | --- | --- |
-| ≈ 0:00 | Four loud, falling notes on the horns, then crashing chords | The opening call, in B-flat minor |
-| ≈ 0:10 | Violins and cellos sweep into the big tune; the piano pounds huge chords up and down the keyboard against it | The introduction's famous theme, in D-flat major |
-| ≈ 1:10 | The piano plays the big tune itself, then breaks into a short, free solo | The second statement, and a first [[cadenza]] |
-| ≈ 2:10 | The strings take the tune once more, at full strength, with sweeping piano runs around it | The third and last time we hear it |
-| ≈ 3:00 | The music sinks and goes quiet | The introduction fades away. The big tune never returns |
-| ≈ 3:15 | The piano starts a quick, jumpy, slightly limping tune | The folk tune, in B-flat minor. The [[exposition]] proper begins |
-| ≈ 4:45 | The woodwinds, softly, play a calmer, gentler melody; the piano answers | The second group of themes |
-| ≈ 5:30 | The strings play a smooth, consoling melody over a held low note | The consoling theme, in A-flat major, over a [[pedal note]] |
-| ≈ 6:15–7:15 | The woodwind melody returns, driven by surging piano runs, up to a stormy climax; then a short piano solo | The climax of the exposition and a brief cadenza |
-| ≈ 8:00–11:00 | Ominous, building phrases; piano octaves; fragments of the themes in new keys, a soft drum roll underneath | The [[development]] |
-| ≈ 11:30 | The jumpy folk tune returns, shorter | The [[recapitulation]] |
-| ≈ 13:45–16:30 | The orchestra drops out; the piano alone plays a long, elaborate solo, by turns stormy and quiet | The long cadenza |
-| ≈ 16:30 | The orchestra comes back with the consoling theme, now in B-flat major | The closing section, in the major |
+| 0:00 | Four loud, falling notes on the horns, then crashing chords | The opening call, in B-flat minor |
+| 0:14 | Violins and cellos sweep into the big tune; the piano pounds huge chords up and down the keyboard against it | The introduction's famous theme, in D-flat major |
+| 0:55 | The piano plays the big tune itself, then breaks into a short, free solo | The second statement, and a first [[cadenza]] |
+| 2:14 | The strings take the tune once more, at full strength, with sweeping piano runs around it | The third and last time we hear it |
+| 3:10 | The music sinks and goes quiet | The introduction fades away. The big tune never returns |
+| 4:09 | The piano starts a quick, jumpy, slightly limping tune | The folk tune, in B-flat minor. The [[exposition]] proper begins |
+| 4:50 | The woodwinds, softly, play a calmer, gentler melody; the piano answers | The second group of themes |
+| 6:28 | The strings play a smooth, consoling melody over a held low note | The consoling theme, in A-flat major, over a [[pedal note]] |
+| 7:40–8:20 | The woodwind melody returns, driven by surging piano runs, up to a stormy climax; then a short piano solo | The climax of the exposition and a brief cadenza |
+| 9:13–11:00 | Ominous, building phrases; piano octaves; fragments of the themes in new keys, a soft drum roll underneath | The [[development]] |
+| 12:00 | The jumpy folk tune returns, shorter | The [[recapitulation]] |
+| 15:04–17:50 | The orchestra drops out; the piano alone plays a long, elaborate solo, by turns stormy and quiet | The long cadenza |
+| 17:50 | The orchestra comes back with the consoling theme, now in B-flat major | The closing section, in the major |
 | Last minute | Everything builds to a short, triumphant ending | The [[coda]] |
 
 **Things to notice**
@@ -110,14 +110,14 @@ painting:
 
 | Time | What you hear | What is happening |
 | --- | --- | --- |
-| ≈ 0:00 | Soft, plucked strings | A short introduction, in [[pizzicato]] |
-| ≈ 0:10 | A flute plays a simple, gentle tune | The main theme |
-| ≈ 0:45 | The piano repeats the tune, a little changed | The piano takes over |
-| ≈ 1:20–2:20 | The tune passes between piano and woodwinds; the piano decorates it | The first section unfolds |
-| ≈ 2:30 | Suddenly very fast: the piano flickers and flutters | *Prestissimo*. The scherzo begins |
-| ≈ 2:50 | Under the piano's flutter, a light, skipping tune appears in the orchestra | The French song "Il faut s'amuser, danser et rire" |
-| ≈ 4:30 | A rippling run on the piano; the music slows | Back to the opening tempo |
-| ≈ 4:45 | The gentle tune returns | The main theme comes back (*Tempo I*) |
+| 0:03 | Soft, plucked strings | A short introduction, in [[pizzicato]] |
+| 0:15 | A flute plays a simple, gentle tune | The main theme |
+| 0:42 | The piano repeats the tune, a little changed | The piano takes over |
+| 1:18–3:00 | The tune passes between piano and woodwinds; the piano decorates it | The first section unfolds |
+| 3:03 | Suddenly very fast: the piano flickers and flutters | *Prestissimo*. The scherzo begins |
+| 3:21 | Under the piano's flutter, a light, skipping tune appears in the orchestra | The French song "Il faut s'amuser, danser et rire" |
+| 4:31 | A rippling run on the piano; the music slows | Back to the opening tempo |
+| 4:42 | The gentle tune returns | The main theme comes back (*Tempo I*) |
 | Last 30 seconds | Quiet chords; the movement ends very softly | The [[coda]] |
 
 **Things to notice**
@@ -137,14 +137,14 @@ painting:
 
 | Time | What you hear | What is happening |
 | --- | --- | --- |
-| ≈ 0:00 | A short, quiet start in the orchestra; then the piano launches a quick, stamping dance | Theme 1, the Ukrainian spring song, in B-flat minor |
-| ≈ 0:30 | The orchestra takes the dance; the piano answers with sharp chords | The dance passes back and forth |
-| ≈ 1:00 | The strings play a broad, warm melody | Theme 2 |
-| ≈ 1:30 | The piano takes up the melody in big chords | Theme 2 on the piano |
-| ≈ 2:00–3:30 | The dance returns and is passed around; brilliant piano runs | The middle of the movement |
-| ≈ 3:40 | The broad melody returns, in a new key | Theme 2 again |
-| ≈ 4:30–5:15 | The music gathers itself; a long build, louder and louder | The approach to the climax |
-| ≈ 5:15 | The whole orchestra plays the broad melody at full power in B-flat major; the piano crashes out chords | *Molto meno mosso*: the big tune as the climax, in [[tutti]] |
+| 0:00 | A short, quiet start in the orchestra; then the piano launches a quick, stamping dance | Theme 1, the Ukrainian spring song, in B-flat minor |
+| 0:33 | The orchestra takes the dance; the piano answers with sharp chords | The dance passes back and forth |
+| 1:09 | The strings play a broad, warm melody | Theme 2 |
+| 1:36 | The piano takes up the melody in big chords | Theme 2 on the piano |
+| 2:00–3:30 | The dance returns and is passed around; brilliant piano runs | The middle of the movement |
+| 4:00 | The broad melody returns, in a new key | Theme 2 again |
+| 4:50–5:45 | The music gathers itself; a long build, louder and louder | The approach to the climax |
+| 5:55 | The whole orchestra plays the broad melody at full power in B-flat major; the piano crashes out chords | *Molto meno mosso*: the big tune as the climax, in [[tutti]] |
 | Last 40 seconds | Racing piano octaves and closing chords | *Allegro vivo*: the [[coda]] |
 
 **Things to notice**

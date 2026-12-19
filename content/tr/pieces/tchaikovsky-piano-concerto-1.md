@@ -76,19 +76,19 @@ painting:
 
 | Zaman | Ne duyuyorsunuz | Ne oluyor |
 | --- | --- | --- |
-| ≈ 0:00 | Kornolarda dört güçlü, inen nota, ardından gümbürdeyen akorlar | Açılış çağrısı, Si bemol minörde |
-| ≈ 0:10 | Kemanlar ve çellolar büyük ezgiye atılır; piyano ona karşı klavyenin bir ucundan öbürüne kocaman akorlar döver | Girişin ünlü teması, Re bemol majörde |
-| ≈ 1:10 | Piyano büyük ezgiyi kendisi çalar, sonra kısa, serbest bir soloya geçer | İkinci söyleyiş ve ilk [[cadenza|kadans]] |
-| ≈ 2:10 | Yaylılar ezgiyi bir kez daha, tüm güçleriyle alır; çevresinde piyanonun geniş koşuları | Ezgiyi üçüncü ve son kez duyuyoruz |
-| ≈ 3:00 | Müzik çöker ve sessizleşir | Giriş sönüyor. Büyük ezgi bir daha hiç dönmeyecek |
-| ≈ 3:15 | Piyano hızlı, sıçrayan, hafifçe aksayan bir ezgiye başlar | Halk ezgisi, Si bemol minörde. Asıl [[exposition|serim]] başlıyor |
-| ≈ 4:45 | Tahta üflemeliler yumuşacık, daha sakin, daha yumuşak bir melodi çalar; piyano yanıt verir | İkinci tema grubu |
-| ≈ 5:30 | Yaylılar pes bir notanın üzerinde akıcı, avutan bir melodi çalar | Avutan tema, La bemol majörde, bir [[pedal note|pedal sesi]] üzerinde |
-| ≈ 6:15–7:15 | Tahta üflemelilerin melodisi, piyanonun kabaran koşularıyla itilerek fırtınalı bir doruğa çıkar; ardından kısa bir piyano solosu | Serimin doruğu ve kısa bir kadans |
-| ≈ 8:00–11:00 | Uğursuz, giderek büyüyen cümleler; piyanoda oktavlar; temaların parçaları yeni tonlarda, altında yumuşak bir davul gürlemesi | [[development|Gelişme]] |
-| ≈ 11:30 | Sıçrayan halk ezgisi, kısalmış olarak geri gelir | [[recapitulation|Yeniden serim]] |
-| ≈ 13:45–16:30 | Orkestra susar; piyano tek başına, kâh fırtınalı kâh sessiz, uzun ve ayrıntılı bir solo çalar | Uzun kadans |
-| ≈ 16:30 | Orkestra avutan temayla geri döner, artık Si bemol majörde | Kapanış kısmı, majörde |
+| 0:00 | Kornolarda dört güçlü, inen nota, ardından gümbürdeyen akorlar | Açılış çağrısı, Si bemol minörde |
+| 0:14 | Kemanlar ve çellolar büyük ezgiye atılır; piyano ona karşı klavyenin bir ucundan öbürüne kocaman akorlar döver | Girişin ünlü teması, Re bemol majörde |
+| 0:55 | Piyano büyük ezgiyi kendisi çalar, sonra kısa, serbest bir soloya geçer | İkinci söyleyiş ve ilk [[cadenza|kadans]] |
+| 2:14 | Yaylılar ezgiyi bir kez daha, tüm güçleriyle alır; çevresinde piyanonun geniş koşuları | Ezgiyi üçüncü ve son kez duyuyoruz |
+| 3:10 | Müzik çöker ve sessizleşir | Giriş sönüyor. Büyük ezgi bir daha hiç dönmeyecek |
+| 4:09 | Piyano hızlı, sıçrayan, hafifçe aksayan bir ezgiye başlar | Halk ezgisi, Si bemol minörde. Asıl [[exposition|serim]] başlıyor |
+| 4:50 | Tahta üflemeliler yumuşacık, daha sakin, daha yumuşak bir melodi çalar; piyano yanıt verir | İkinci tema grubu |
+| 6:28 | Yaylılar pes bir notanın üzerinde akıcı, avutan bir melodi çalar | Avutan tema, La bemol majörde, bir [[pedal note|pedal sesi]] üzerinde |
+| 7:40–8:20 | Tahta üflemelilerin melodisi, piyanonun kabaran koşularıyla itilerek fırtınalı bir doruğa çıkar; ardından kısa bir piyano solosu | Serimin doruğu ve kısa bir kadans |
+| 9:13–11:00 | Uğursuz, giderek büyüyen cümleler; piyanoda oktavlar; temaların parçaları yeni tonlarda, altında yumuşak bir davul gürlemesi | [[development|Gelişme]] |
+| 12:00 | Sıçrayan halk ezgisi, kısalmış olarak geri gelir | [[recapitulation|Yeniden serim]] |
+| 15:04–17:50 | Orkestra susar; piyano tek başına, kâh fırtınalı kâh sessiz, uzun ve ayrıntılı bir solo çalar | Uzun kadans |
+| 17:50 | Orkestra avutan temayla geri döner, artık Si bemol majörde | Kapanış kısmı, majörde |
 | Son dakika | Her şey kısa, zafer dolu bir sona doğru büyür | [[coda|Koda]] |
 
 **Dikkat edilecekler**
@@ -111,14 +111,14 @@ painting:
 
 | Zaman | Ne duyuyorsunuz | Ne oluyor |
 | --- | --- | --- |
-| ≈ 0:00 | Yumuşak, parmakla çekilen teller | [[pizzicato|Pizzicato]] ile kısa bir giriş |
-| ≈ 0:10 | Bir flüt sade, yumuşak bir ezgi çalar | Ana tema |
-| ≈ 0:45 | Piyano ezgiyi biraz değiştirerek tekrarlar | Piyano devralıyor |
-| ≈ 1:20–2:20 | Ezgi piyano ile tahta üflemeliler arasında gidip gelir; piyano onu süsler | İlk kısım açılıyor |
-| ≈ 2:30 | Birden çok hızlı: piyano titreşir, pır pır eder | *Prestissimo*. Scherzo başlıyor |
-| ≈ 2:50 | Piyanonun titreşiminin altında orkestrada hafif, seken bir ezgi belirir | Fransız şarkısı "Il faut s'amuser, danser et rire" |
-| ≈ 4:30 | Piyanoda dalgalanan bir koşu; müzik yavaşlar | Açılış temposuna dönüş |
-| ≈ 4:45 | Yumuşak ezgi geri gelir | Ana tema dönüyor (*Tempo I*) |
+| 0:03 | Yumuşak, parmakla çekilen teller | [[pizzicato|Pizzicato]] ile kısa bir giriş |
+| 0:15 | Bir flüt sade, yumuşak bir ezgi çalar | Ana tema |
+| 0:42 | Piyano ezgiyi biraz değiştirerek tekrarlar | Piyano devralıyor |
+| 1:18–3:00 | Ezgi piyano ile tahta üflemeliler arasında gidip gelir; piyano onu süsler | İlk kısım açılıyor |
+| 3:03 | Birden çok hızlı: piyano titreşir, pır pır eder | *Prestissimo*. Scherzo başlıyor |
+| 3:21 | Piyanonun titreşiminin altında orkestrada hafif, seken bir ezgi belirir | Fransız şarkısı "Il faut s'amuser, danser et rire" |
+| 4:31 | Piyanoda dalgalanan bir koşu; müzik yavaşlar | Açılış temposuna dönüş |
+| 4:42 | Yumuşak ezgi geri gelir | Ana tema dönüyor (*Tempo I*) |
 | Son 30 saniye | Sessiz akorlar; bölüm çok yumuşak biter | [[coda|Koda]] |
 
 **Dikkat edilecekler**
@@ -138,14 +138,14 @@ painting:
 
 | Zaman | Ne duyuyorsunuz | Ne oluyor |
 | --- | --- | --- |
-| ≈ 0:00 | Orkestrada kısa, sessiz bir başlangıç; ardından piyano hızlı, tepinişli bir dansa atılır | 1. tema, Ukrayna bahar şarkısı, Si bemol minörde |
-| ≈ 0:30 | Orkestra dansı alır; piyano keskin akorlarla yanıt verir | Dans bir o yana bir bu yana geçiyor |
-| ≈ 1:00 | Yaylılar geniş, sıcak bir melodi çalar | 2. tema |
-| ≈ 1:30 | Piyano melodiyi büyük akorlarla devralır | 2. tema piyanoda |
-| ≈ 2:00–3:30 | Dans geri döner ve elden ele dolaşır; parlak piyano koşuları | Bölümün ortası |
-| ≈ 3:40 | Geniş melodi yeni bir tonda geri gelir | 2. tema yeniden |
-| ≈ 4:30–5:15 | Müzik toparlanır; uzun bir hazırlık, giderek daha gür | Doruğa yaklaşma |
-| ≈ 5:15 | Bütün orkestra geniş melodiyi Si bemol majörde tüm gücüyle çalar; piyano akorlarla gürler | *Molto meno mosso*: doruk olarak büyük ezgi, [[tutti|tutti]] |
+| 0:00 | Orkestrada kısa, sessiz bir başlangıç; ardından piyano hızlı, tepinişli bir dansa atılır | 1. tema, Ukrayna bahar şarkısı, Si bemol minörde |
+| 0:33 | Orkestra dansı alır; piyano keskin akorlarla yanıt verir | Dans bir o yana bir bu yana geçiyor |
+| 1:09 | Yaylılar geniş, sıcak bir melodi çalar | 2. tema |
+| 1:36 | Piyano melodiyi büyük akorlarla devralır | 2. tema piyanoda |
+| 2:00–3:30 | Dans geri döner ve elden ele dolaşır; parlak piyano koşuları | Bölümün ortası |
+| 4:00 | Geniş melodi yeni bir tonda geri gelir | 2. tema yeniden |
+| 4:50–5:45 | Müzik toparlanır; uzun bir hazırlık, giderek daha gür | Doruğa yaklaşma |
+| 5:55 | Bütün orkestra geniş melodiyi Si bemol majörde tüm gücüyle çalar; piyano akorlarla gürler | *Molto meno mosso*: doruk olarak büyük ezgi, [[tutti|tutti]] |
 | Son 40 saniye | Koşan piyano oktavları ve kapanış akorları | *Allegro vivo*: [[coda|koda]] |
 
 **Dikkat edilecekler**
