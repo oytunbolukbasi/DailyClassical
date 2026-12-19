@@ -79,16 +79,17 @@ export function pathSides(e: PathStats, h: Helpers): [Side, Side] {
   };
   return [
     { title: "Dinleme Yolları", rows: [
-      html`<div class="tiles">
+      // One row, so the tall table beside it does not stretch the tiles.
+      html`<div class="pcol"><div class="tiles">
         ${tile("Yol açan", k.openers_30d, "kişi, son 30 gün")}
         ${tile("Başlayan", k.starters_30d, `${pct(k.starters_30d, k.openers_30d)} · bir adım açtı`)}
         ${tile("Bitiren", k.finishers_30d, "en az bir yolu")}
         ${tile("Dinlenen adım", k.steps_30d, `bugün ${fmt.format(k.steps_today)} · 7 günde ${fmt.format(k.steps_7d)}`)}
-        ${tile("Premium sayfası", k.paywall_30d, "yollardan açılış")}
-      </div>`,
-      e.daily.some((d) => d.n > 0)
-        ? html`<div class="card"><div class="ct">Günlük dinlenen adım, son ${CHART_DAYS} gün</div>${chart(e.daily, "dinlenen adım", "Günlük dinlenen adım")}</div>` : "",
-      html`<details class="note">
+        ${tile("Paywall", k.paywall_30d, "yollardan açılış")}
+      </div>
+      ${e.daily.some((d) => d.n > 0)
+        ? html`<div class="card"><div class="ct">Günlük dinlenen adım, son ${CHART_DAYS} gün</div>${chart(e.daily, "dinlenen adım", "Günlük dinlenen adım")}</div>` : ""}
+      <details class="note">
         <summary>Bu sayılar nasıl okunur?</summary>
         <ul>
           <li><b>Dinlenen adım</b>: "Dinledim" ile işaretlenen adım. Bir kişi aynı adımı aynı gün yeniden işaretlerse bir kez sayılır.</li>
@@ -96,7 +97,7 @@ export function pathSides(e: PathStats, h: Helpers): [Side, Side] {
           <li>Tablo yayından bu yana herkesi sayar. <b>En çok bırakılan yer</b>, yolu bitirmeyip ${STOPPED_AFTER_DAYS} gündür açmayanların işaretlediği son adımdır.</li>
           <li>iOS 1.8 ve sonrası; eski sürümlerde Dinleme Yolları yok.</li>
         </ul>
-      </details>`,
+      </details></div>`,
     ] },
     { title: "Yol yol", rows: [
       e.paths.length === 0

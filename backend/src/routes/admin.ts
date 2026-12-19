@@ -865,6 +865,9 @@ export function page(title: string, body: HtmlEscapedString | Promise<HtmlEscape
   <style>${raw(CSS)}</style></head><body>${body}</body></html>`;
 }
 
+/** Fold icon as a CSS mask, so it takes the theme's color. */
+const CHEVRON = `url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 24 24' fill='none' stroke='%23000' stroke-width='2.2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9.5 6 6 6-6'/%3E%3C/svg%3E")`;
+
 const CSS = `
 @font-face{font-family:Literata;font-weight:400 600;font-display:swap;src:url(/assets/fonts/literata-latin.woff2) format("woff2");unicode-range:U+0000-00FF,U+0131,U+0152-0153,U+2000-206F}
 @font-face{font-family:Literata;font-weight:400 600;font-display:swap;src:url(/assets/fonts/literata-latin-ext.woff2) format("woff2");unicode-range:U+0100-02BA,U+1E00-1E9F}
@@ -892,6 +895,8 @@ a{color:var(--accent)}
 .pair .tile .v{font-size:25px}
 .pair>div>.card,.pair>div>.note,.pair>div>.scroll,.pair>div>p{margin-top:0;margin-bottom:0}
 .pair .colh{display:none}
+.pcol{display:grid;gap:12px;min-width:0}.pcol>.tiles{grid-template-columns:repeat(5,minmax(0,1fr));gap:8px}.pcol>.card,.pcol>.note{margin:0}
+@media (max-width:560px){.pcol>.tiles{grid-template-columns:repeat(6,minmax(0,1fr))}.pcol>.tiles>.tile{grid-column:span 2}.pcol>.tiles>.tile:nth-child(n+4){grid-column:span 3}}
 @media (max-width:900px){.pairhead,.pair{display:flex;flex-direction:column}.pairhead h2+h2{display:none}.pair>.r{order:1}.pair .colh{display:flex}}
 .skel{display:none}
 body.navigating>:not(header.top):not(.skel){display:none!important}
@@ -969,9 +974,22 @@ td:has(.t){min-width:170px}
 /* Folding sections (fold, foldPair): the title row opens and shuts the section. */
 .fold>summary{list-style:none;cursor:pointer}
 .fold>summary::-webkit-details-marker{display:none}
-.fold>summary h2::before{content:"▾";font-size:16px;color:var(--ink2);margin-right:4px;display:inline-block;transition:transform .15s}
-.fold:not([open])>summary h2::before{transform:rotate(-90deg)}
+/* The icon: a round button (::before) with a chevron (::after), down when open, right when shut. */
+.fold>summary h2{position:relative;padding-left:42px}
+.fold>summary h2::before,.fold>summary h2::after{content:"";position:absolute;left:0;top:1px;width:30px;height:30px}
+.fold>summary h2::before{border-radius:50%;background:var(--surface);box-shadow:0 0 0 .5px var(--rule),0 1px 2px rgba(30,27,23,.06);transition:background .15s}
+.fold>summary h2::after{background:var(--accent);-webkit-mask:${CHEVRON} center/18px no-repeat;mask:${CHEVRON} center/18px no-repeat;transition:transform .2s ease,background .15s}
+.fold:not([open])>summary h2::after{transform:rotate(-90deg)}
+.fold>summary:hover h2::before{background:var(--accent)}
+.fold>summary:hover h2::after{background:var(--onaccent)}
+.fold>summary:focus-visible{outline:0}
+.fold>summary:focus-visible h2::before{outline:2px solid var(--accent);outline-offset:2px}
 .fold:not([open])>summary h2{margin-bottom:0}
+.note summary{display:flex;align-items:center;gap:8px;list-style:none}
+.note summary::-webkit-details-marker{display:none}
+.note summary::before{content:"";flex:none;width:18px;height:18px;background:currentColor;-webkit-mask:${CHEVRON} center/16px no-repeat;mask:${CHEVRON} center/16px no-repeat;transform:rotate(-90deg);transition:transform .2s ease}
+.note[open] summary::before{transform:none}
+@media (prefers-reduced-motion:reduce){.fold>summary h2::before,.fold>summary h2::after,.note summary::before{transition:none}}
 .calnav{display:flex;align-items:center;gap:8px;margin-bottom:10px}
 .caltitle{font:500 20px Literata,Georgia,serif;min-width:170px;text-align:center}
 .navbtn{width:36px;height:36px;border-radius:18px;border:0;background:var(--surface);box-shadow:0 0 0 .5px var(--rule);color:var(--ink);font-size:20px;line-height:1}
