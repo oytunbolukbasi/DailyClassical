@@ -137,15 +137,25 @@ def secs(d):
     return int(m) * 60 + int(s)
 
 
+def tempo_cell(head, cells):
+    """The tempo column by its heading (the tables differ: some add key, metre or a title)."""
+    for name in ('Tempo', 'Başlık veya tempo', 'Bölüm', 'Başlık'):
+        if name in head:
+            return cells[head.index(name)]
+    return ''
+
+
 def piece_info(pid):
     s = (ROOT / f'content/tr/pieces/{pid}.md').read_text()
     album = re.search(r'reference_recording:.*?spotify_url:\s*(\S+)', s, re.S)
     table = s.split('### Bölümler', 1)[1].split('\n###', 1)[0]
-    rows = []
+    rows, head = [], []
     for line in table.splitlines():
         cells = [c.strip() for c in line.strip().strip('|').split('|')]
+        if cells[-1] == 'Süre':
+            head = cells
         if len(cells) >= 2 and cells[0] in ROMAN and re.fullmatch(r'\d+:\d\d', cells[-1]):
-            rows.append(dict(numeral=cells[0], tempo=cells[-2] if len(cells) > 2 else '', dur=secs(cells[-1])))
+            rows.append(dict(numeral=cells[0], tempo=tempo_cell(head, cells), dur=secs(cells[-1])))
     return dict(album=album.group(1) if album else None, movements=rows)
 
 
@@ -195,7 +205,7 @@ def main():
             mv = next(m for m in info['movements'] if m['numeral'] == numeral)
             url, how, diff = resolve(info, numeral)
             report.append(f'{p["id"]} {n} {pid} {numeral} {mv["dur"]}s → {how} (Δ{diff})')
-            step = dict(pieceId=pid, numeral=numeral, movementIndex=ROMAN[numeral], title=dict(tr=short), tempo=mv['tempo'],
+            step = dict(pieceId=pid, numeral=numeral, movementIndex=ROMAN[numeral], title=dict(tr=short), tempo='' if mv['tempo'] == short else mv['tempo'],
                         durationSec=mv['dur'], bridge=dict(tr=bridge), spotifyUrl=url, spotifyIsTrack='/track/' in (url or ''))
             if (p['id'], n) in TEASER:
                 step['teaser'] = dict(tr=TEASER[(p['id'], n)])

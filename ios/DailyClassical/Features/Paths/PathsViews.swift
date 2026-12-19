@@ -125,7 +125,9 @@ private struct PathStepRow: View {
                         }
                         .font(Typography.stopTime).foregroundStyle(Palette.accent)
                         Text(verbatim: step.title.text).font(Typography.rowTitle).foregroundStyle(Palette.ink)
-                        Text(verbatim: step.tempo).font(Typography.meta13).foregroundStyle(Palette.ink2)
+                        if !step.tempo.isEmpty {
+                            Text(verbatim: step.tempo).font(Typography.meta13).foregroundStyle(Palette.ink2)
+                        }
                         if isNext, let teaser = step.teaser {
                             Text(verbatim: teaser.text).font(Typography.body15).foregroundStyle(Palette.ink2).padding(.top, 4)
                         }
@@ -162,7 +164,7 @@ private struct NextStepCard: View {
             VStack(alignment: .leading, spacing: 3) {
                 Text(verbatim: label).font(Typography.stopTime).foregroundStyle(Palette.accent)
                 Text(verbatim: step.title.text).font(Typography.rowTitle).foregroundStyle(Palette.ink)
-                Text(verbatim: showTeaser ? (step.teaser?.text ?? firstSentence(step.bridge.text)) : "\(step.tempo) · \(step.minutes) dk")
+                Text(verbatim: showTeaser ? (step.teaser?.text ?? firstSentence(step.bridge.text)) : [step.tempo, "\(step.minutes) dk"].filter { !$0.isEmpty }.joined(separator: " · "))
                     .font(Typography.meta13).foregroundStyle(Palette.ink2).lineLimit(2)
             }
             .frame(maxWidth: .infinity, alignment: .leading)
@@ -424,7 +426,12 @@ struct PathScreen: View {
                         .padding(.top, 18).padding(.leading, 28)
                     if done > 0 {
                         Button { confirmReset = true } label: { Text(verbatim: "İlerlemeyi sıfırlayın") }
-                            .buttonStyle(.dcTextLink).padding(.top, 10).padding(.leading, 28)
+                            .buttonStyle(.dcTextLink)
+                            // On the button itself: iOS points the question at the view it hangs on.
+                            .confirmationDialog(Text(verbatim: "Bu yoldaki ilerlemeniz silinsin mi?"), isPresented: $confirmReset, titleVisibility: .visible) {
+                                Button(role: .destructive) { store.reset(path.id) } label: { Text(verbatim: "İlerlemeyi sıfırlayın") }
+                            }
+                            .padding(.top, 10).padding(.leading, 28)
                     }
                     Color.clear.frame(height: 130)
                 }
@@ -446,9 +453,6 @@ struct PathScreen: View {
                 .padding(.bottom, 40)
             }
             .ignoresSafeArea(edges: .bottom)
-        }
-        .confirmationDialog(Text(verbatim: "Bu yoldaki ilerlemeniz silinsin mi?"), isPresented: $confirmReset, titleVisibility: .visible) {
-            Button(role: .destructive) { store.reset(path.id) } label: { Text(verbatim: "İlerlemeyi sıfırlayın") }
         }
     }
 
@@ -651,7 +655,7 @@ private struct PathStepContent: View {
         if let m = movement {
             if let t = m.tempo ?? m.title { parts.append(t) }
             if let k = m.key { parts.append(k) }
-        } else {
+        } else if !step.tempo.isEmpty {
             parts.append(step.tempo)
         }
         parts.append("\(step.minutes) dakika")
