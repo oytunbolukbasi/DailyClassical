@@ -81,7 +81,7 @@ struct BrowseHome: View {
             // Daily Quiz and Bestecinin Serüveni (1.7, board K1).
             DiscoverTiles()
                 .padding(.top, 20)
-            // Dinleme Yolları (test build): a stand-in entry while Fable redesigns it.
+            // Dinleme Yolları (1.8, board R1-B).
             PathsDiscoverEntry()
                 .padding(.top, 20)
             VStack(spacing: 34) {

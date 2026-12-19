@@ -262,6 +262,19 @@ enum ReminderScheduler {
 
     // MARK: Painting attachment
 
+    /// A piece's painting for the listening path's reminder: the bundled one, or the server's (a path
+    /// may have a piece that is not published yet) kept as a JPEG in the same place.
+    static func paintingAttachment(pieceID: String) async -> UNNotificationAttachment? {
+        let kept = imageCache.appending(path: "\(pieceID)-bundled.jpg")
+        if !FileManager.default.fileExists(atPath: kept.path), let url = BrowseArt.painting(pieceID), !url.isFileURL,
+           let (data, response) = try? await URLSession.shared.data(from: url), (response as? HTTPURLResponse)?.statusCode == 200,
+           let jpeg = UIImage(data: data)?.jpegData(compressionQuality: 0.85) {
+            try? FileManager.default.createDirectory(at: imageCache, withIntermediateDirectories: true)
+            try? jpeg.write(to: kept, options: .atomic)
+        }
+        return await paintingAttachment(UpcomingDay.Piece(id: pieceID, composer: .init(name: "", shortName: ""), title: "", hook: "", widgetImageUrl: nil))
+    }
+
     /// In Application Support, not Caches: iOS empties Caches when space runs low, and the next
     /// plan then had to download every painting again.
     private static var imageCache: URL {

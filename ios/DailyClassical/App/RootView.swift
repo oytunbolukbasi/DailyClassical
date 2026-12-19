@@ -114,7 +114,7 @@ struct RootView: View {
             router.tab = .search
             router.searchPath = NavigationPath([BrowseRoute.seruven])
             if let arg { router.story = arg }
-        // Dinleme Yolları (test build): dailyclassical://paths[/<path>[/<step 1-based>|/end]].
+        // Dinleme Yolları (1.8; also its reminder): dailyclassical://paths[/<path>[/<step 1-based>|/end]].
         case "paths":
             router.sheet = nil
             router.quiz = nil

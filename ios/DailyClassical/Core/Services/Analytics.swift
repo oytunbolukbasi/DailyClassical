@@ -1,7 +1,7 @@
 import Foundation
 
 /// Anonymous usage counts for the admin page (POST /v1/events, backend routes/events.ts): days the
-/// app was opened, piece pages opened, "Open in Spotify" taps, quizzes started and finished, Serüven stories opened and read to the end, the rating card and the widget tip shown and answered, the paywall opened and from where (1.8). The install id is a random UUID made
+/// app was opened, piece pages opened, "Open in Spotify" taps, quizzes started and finished, Serüven stories opened and read to the end, the rating card and the widget tip shown and answered, the paywall opened and from where, listening paths and their steps opened and listened to (1.8). The install id is a random UUID made
 /// here on first launch; it is never tied to the account, the device or an advertising id, and no
 /// other data is sent. Test builds (Xcode, TestFlight) are flagged so the counts leave them out.
 /// Events wait in UserDefaults until a send succeeds, so offline use is counted later.
@@ -20,6 +20,9 @@ final class Analytics {
         var storyId: String? = nil
         // The paywall (1.8): where it was opened from.
         var source: String? = nil
+        // Listening Paths (1.8): path_open / path_complete, path_step_open / path_step_done (step from 1).
+        var pathId: String? = nil
+        var step: Int? = nil
     }
 
     private let defaults = UserDefaults.standard
@@ -84,6 +87,13 @@ final class Analytics {
         record(Event(type: "paywall_open", day: Self.today(), pieceId: nil, source: source.rawValue))
     }
 
+    /// A listening path's page was opened, one of its steps opened or marked as listened (`step` from
+    /// 0 here, from 1 in the event), or its last step listened to.
+    func pathOpened(_ id: String) { record(Event(type: "path_open", day: Self.today(), pieceId: nil, pathId: id)) }
+    func pathStepOpened(_ id: String, step: Int) { record(Event(type: "path_step_open", day: Self.today(), pieceId: nil, pathId: id, step: step + 1)) }
+    func pathStepDone(_ id: String, step: Int) { record(Event(type: "path_step_done", day: Self.today(), pieceId: nil, pathId: id, step: step + 1)) }
+    func pathCompleted(_ id: String) { record(Event(type: "path_complete", day: Self.today(), pieceId: nil, pathId: id)) }
+
     private func record(_ event: Event) {
         queue.append(event)
         if queue.count > 300 { queue.removeFirst(queue.count - 300) }
@@ -123,6 +133,8 @@ final class Analytics {
                 if let s = e.score { d["score"] = s }
                 if let id = e.storyId { d["storyId"] = id }
                 if let s = e.source { d["source"] = s }
+                if let p = e.pathId { d["pathId"] = p }
+                if let n = e.step { d["step"] = n }
                 return d
             },
         ]

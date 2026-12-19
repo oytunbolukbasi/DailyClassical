@@ -74,13 +74,16 @@ extension APIClient {
         let _: Empty = try await send("v1/auth/password-reset", method: "POST", body: ["email": email], language: language)
     }
 
-    /// Change of address, step 1: checks the password and emails a code to the new address.
-    func requestEmailChange(to email: String, password: String, token: String, language: String) async throws {
-        let _: Empty = try await send("v1/me/email", method: "POST", body: ["email": email, "password": password], language: language, token: token)
+    /// Change of address, step 1: emails a code to the new address. Accounts with a password send it
+    /// along; without one (Sign in with Apple) the code is enough.
+    func requestEmailChange(to email: String, password: String?, token: String, language: String) async throws {
+        var body = ["email": email]
+        body["password"] = password
+        let _: Empty = try await send("v1/me/email", method: "POST", body: body, language: language, token: token)
     }
 
     func resendEmailChangeCode(token: String, language: String) async throws {
-        let _: Empty = try await send("v1/me/email/resend", method: "POST", body: [:], language: language, token: token)
+        let _: Empty = try await send("v1/me/email/resend", method: "POST", body: [String: String](), language: language, token: token)
     }
 
     /// Step 2: the code from the new inbox; returns the account with its new address.
@@ -104,12 +107,27 @@ extension APIClient {
         let _: Empty = try await send("v1/favourites/\(pieceId)", method: on ? "PUT" : "DELETE", token: token)
     }
 
+    /// Listening Paths progress (PathStore). PUT adds steps and answers with everything the account has.
+    private struct PathSteps: Codable, Sendable { let steps: [PathStepDTO] }
+
+    func pathProgress(adding steps: [PathStepDTO], token: String) async throws -> [PathStepDTO] {
+        let r: PathSteps = steps.isEmpty
+            ? try await send("v1/path-progress", method: "GET", token: token)
+            : try await send("v1/path-progress", method: "PUT", body: PathSteps(steps: steps), token: token)
+        return r.steps
+    }
+
+    /// `item`: "beethoven" (the whole path) or "beethoven/3" (one step).
+    func removePathProgress(_ item: String, token: String) async throws {
+        let _: Empty = try await send("v1/path-progress/\(item)", method: "DELETE", token: token)
+    }
+
     // MARK: Plumbing
 
     nonisolated struct Empty: Decodable {}
 
     private func send<T: Decodable>(
-        _ path: String, method: String, body: [String: String]? = nil, language: String = "en", token: String? = nil
+        _ path: String, method: String, body: (any Encodable & Sendable)? = nil, language: String = "en", token: String? = nil
     ) async throws -> T {
         var request = URLRequest(url: baseURL.appending(path: path))
         request.httpMethod = method

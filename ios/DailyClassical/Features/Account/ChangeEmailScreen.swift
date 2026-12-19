@@ -2,8 +2,8 @@ import SwiftUI
 
 /// Account › Email. Step 1: the new address and the current password; the server emails a code to
 /// the new address. Step 2: the code (same boxes as sign-up). Nothing changes until the code is
-/// confirmed; the session stays, and the old address gets a notice. Sign in with Apple accounts
-/// without a password don't get here (their email comes from Apple; AccountScreen).
+/// confirmed; the session stays, and the old address gets a notice. A Sign in with Apple account
+/// without a password has no password row: the code is enough (1.8).
 struct ChangeEmailScreen: View {
     @Environment(SessionStore.self) private var session
     @Environment(LanguageSettings.self) private var language
@@ -81,14 +81,21 @@ struct ChangeEmailScreen: View {
                 FormRow("account.changeEmail.newEmail", focus: { focus = .email }) {
                     EmailField(text: $newEmail)
                         .focused($focus, equals: .email)
-                        .submitLabel(.next)
-                        .onSubmit { focus = .password }
+                        .submitLabel(needsPassword ? .next : .send)
+                        .onSubmit { if needsPassword { focus = .password } else { Task { await submit() } } }
                 }
-                FormRow("auth.field.password", focus: { focus = .password }) {
-                    PasswordField(text: $password, contentType: .password, focus: $focus, secure: .password, plain: .passwordShown)
-                        .submitLabel(.send)
-                        .onSubmit { Task { await submit() } }
+                if needsPassword {
+                    FormRow("auth.field.password", focus: { focus = .password }) {
+                        PasswordField(text: $password, contentType: .password, focus: $focus, secure: .password, plain: .passwordShown)
+                            .submitLabel(.send)
+                            .onSubmit { Task { await submit() } }
+                    }
                 }
+            }
+            if !needsPassword {
+                Text("account.changeEmail.appleNote")
+                    .font(Typography.meta13).lineHeight(1.45).foregroundStyle(Palette.ink2)
+                    .fixedSize(horizontal: false, vertical: true)
             }
             if let error { FormMessage(text: Text(error), isError: true) }
         }
@@ -103,18 +110,19 @@ struct ChangeEmailScreen: View {
         .disabled(busy)
     }
 
+    private var needsPassword: Bool { session.accountHasPassword }
     private var trimmed: String { newEmail.trimmingCharacters(in: .whitespacesAndNewlines).lowercased() }
 
     private func submit() async {
         guard !busy else { return }
         guard AuthValidation.isPlausibleEmail(trimmed) else { error = "auth.error.invalidEmail"; focus = .email; return }
         guard trimmed != session.email?.lowercased() else { error = "auth.error.sameEmail"; focus = .email; return }
-        guard !password.isEmpty else { error = "auth.error.wrongPassword"; focus = .password; return }
+        guard !needsPassword || !password.isEmpty else { error = "auth.error.wrongPassword"; focus = .password; return }
         error = nil
         busy = true
         defer { busy = false }
         do {
-            try await session.requestEmailChange(to: trimmed, password: password, language: language.code)
+            try await session.requestEmailChange(to: trimmed, password: needsPassword ? password : nil, language: language.code)
             focus = nil
             password = ""
             sentTo = trimmed

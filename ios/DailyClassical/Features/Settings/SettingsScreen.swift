@@ -19,6 +19,8 @@ struct SettingsScreen: View {
     @AppStorage("reminderMinute") private var reminderMinute: Int?
     @AppStorage("quizReminderHour") private var quizReminderHour: Int?
     @AppStorage("quizReminderMinute") private var quizReminderMinute: Int?
+    @AppStorage(PathReminder.hourKey) private var pathReminderHour: Int?
+    @AppStorage(PathReminder.minuteKey) private var pathReminderMinute: Int?
     @Environment(QuizStore.self) private var quiz
     @Environment(SeruvenStore.self) private var seruven
 
@@ -219,6 +221,16 @@ struct SettingsScreen: View {
                     .frame(maxWidth: .infinity, alignment: .leading)
             }
             .settingsRow()
+            Button {
+                Task {
+                    await PathReminder.sendTest(language: language.code, second: false)
+                    await PathReminder.sendTest(language: language.code, second: true)
+                }
+            } label: {
+                Text(verbatim: "Yol bildirimlerini gönder (5 sn)").foregroundStyle(Palette.accent)
+                    .frame(maxWidth: .infinity, alignment: .leading)
+            }
+            .settingsRow()
             Button { quiz.resetToday() } label: {
                 Text(verbatim: "Bugünkü quiz'i sıfırla").foregroundStyle(Palette.accent)
                     .frame(maxWidth: .infinity, alignment: .leading)
@@ -314,11 +326,12 @@ struct SettingsScreen: View {
         }
     }
 
-    /// "08:00", "08:00, 12:30" (piece, then quiz), or "Off".
+    /// "08:00", "08:00, 12:30" (piece, quiz, then the listening path), or "Off".
     private var reminderValue: Text {
         var times: [String] = []
         if let hour = reminderHour, let minute = reminderMinute { times.append(DailyReminder.label(hour: hour, minute: minute)) }
         if let hour = quizReminderHour, let minute = quizReminderMinute { times.append(DailyReminder.label(hour: hour, minute: minute)) }
+        if let hour = pathReminderHour, let minute = pathReminderMinute { times.append(DailyReminder.label(hour: hour, minute: minute)) }
         return times.isEmpty ? Text("settings.dailyReminder.off") : Text(verbatim: times.joined(separator: ", "))
     }
 

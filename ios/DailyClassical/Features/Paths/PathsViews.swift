@@ -1,7 +1,7 @@
 import SwiftUI
 
-// Dinleme Yolları, TEST BUILD screens (design/listening-paths, boards L1, P1–P4, S1–S5, T2–T3).
-// Turkish copy in place ("siz"; buttons imperative). See ListeningPaths.swift.
+// Dinleme Yolları / Listening Paths (1.8): the screens (design/listening-paths, boards L1, P1–P4,
+// S1–S5, T2–T3, G1). Strings: ios/strings/paths.json; the paths' own texts come from the server.
 
 // MARK: - Small parts
 
@@ -66,17 +66,18 @@ private struct PathPlate: View {
     }
 }
 
-/// "Kapak: Turner, *…*, 1812. Tate Britain, Londra." from the piece's painting (library or loaded piece).
+/// "Cover: Turner, *…*, 1812. Tate Britain, Londra." from the piece's painting (library or loaded piece).
 private struct PieceCredit: View {
     let pieceID: String
-    var prefix: String? = nil
+    var isCover = false
     @Environment(ContentStore.self) private var content
+    @Environment(\.locale) private var locale
     @State private var painting: Painting?
 
     var body: some View {
         Group {
             if let p = painting ?? content.library.value?.first(where: { $0.id == pieceID })?.painting {
-                Text((prefix.map { AttributedString("\($0): ") } ?? AttributedString()) + p.credit)
+                Text((isCover ? AttributedString(locale.string("paths.cover") + ": ") : AttributedString()) + p.credit)
                     .font(Typography.caption).lineHeight(1.4).foregroundStyle(Palette.ink3)
                     .fixedSize(horizontal: false, vertical: true)
             } else {
@@ -96,13 +97,16 @@ private struct PathStepRow: View {
     let path: ListeningPath
     let index: Int
     let isLast: Bool
+    /// Needs Premium (G1): says so, never dimmed; a tap asks first.
+    let locked: Bool
+    let open: () -> Void
     @Environment(PathStore.self) private var store
 
     var body: some View {
         let step = path.steps[index]
         let done = store.isListened(path.id, index)
         let isNext = store.nextStep(path) == index
-        Button { store.open(path.id); routerPush() } label: {
+        Button(action: open) {
             HStack(alignment: .top, spacing: 14) {
                 VStack(spacing: 6) {
                     ZStack {
@@ -118,18 +122,20 @@ private struct PathStepRow: View {
                 HStack(alignment: .top, spacing: 12) {
                     VStack(alignment: .leading, spacing: 4) {
                         HStack(spacing: 6) {
-                            Text(verbatim: "\(index + 1). adım · \(step.minutes) dk")
+                            Text("paths.step \(index + 1) \(step.minutes)")
                             if done {
-                                HStack(spacing: 3) { Icon("checkmark", size: 12); Text(verbatim: "Dinlendi") }
+                                HStack(spacing: 3) { Icon("checkmark", size: 12); Text("paths.listened") }
+                            } else if locked {
+                                HStack(spacing: 3) { Icon("lock", size: 12); Text(verbatim: "Premium") }.foregroundStyle(Palette.ink2)
                             }
                         }
                         .font(Typography.stopTime).foregroundStyle(Palette.accent)
-                        Text(verbatim: step.title.text).font(Typography.rowTitle).foregroundStyle(Palette.ink)
-                        if !step.tempo.isEmpty {
-                            Text(verbatim: step.tempo).font(Typography.meta13).foregroundStyle(Palette.ink2)
+                        Text(verbatim: step.title).font(Typography.rowTitle).foregroundStyle(Palette.ink)
+                        if let tempo = step.tempo {
+                            Text(verbatim: tempo).font(Typography.meta13).foregroundStyle(Palette.ink2)
                         }
-                        if isNext, let teaser = step.teaser {
-                            Text(verbatim: teaser.text).font(Typography.body15).foregroundStyle(Palette.ink2).padding(.top, 4)
+                        if isNext {
+                            Text(verbatim: step.teaser).font(Typography.body15).foregroundStyle(Palette.ink2).padding(.top, 4)
                         }
                     }
                     .frame(maxWidth: .infinity, alignment: .leading)
@@ -144,44 +150,39 @@ private struct PathStepRow: View {
             .contentShape(.rect)
         }
         .buttonStyle(.plain)
+        .accessibilityElement(children: .combine)
+        .accessibilityAddTraits(.isButton)
     }
-
-    @Environment(AppRouter.self) private var router
-    private func routerPush() { router.showInPath(.step(path.id, index)) }
 }
 
-/// "Sıradaki adım · 3 / 6" card (L1, S4).
+/// The next step at the end of a step (S4).
 private struct NextStepCard: View {
     let path: ListeningPath
     let index: Int
-    var label: String
-    var showTeaser = false
+    var locked = false
 
     var body: some View {
         let step = path.steps[index]
         HStack(spacing: 14) {
             ThumbImage(pieceID: step.pieceId, size: 64)
             VStack(alignment: .leading, spacing: 3) {
-                Text(verbatim: label).font(Typography.stopTime).foregroundStyle(Palette.accent)
-                Text(verbatim: step.title.text).font(Typography.rowTitle).foregroundStyle(Palette.ink)
-                Text(verbatim: showTeaser ? (step.teaser?.text ?? firstSentence(step.bridge.text)) : [step.tempo, "\(step.minutes) dk"].filter { !$0.isEmpty }.joined(separator: " · "))
+                Text("paths.step.next \(step.minutes)").font(Typography.stopTime).foregroundStyle(Palette.accent)
+                Text(verbatim: step.title).font(Typography.rowTitle).foregroundStyle(Palette.ink)
+                Text(verbatim: step.teaser)
                     .font(Typography.meta13).foregroundStyle(Palette.ink2).lineLimit(2)
             }
             .frame(maxWidth: .infinity, alignment: .leading)
-            Icon("chevron-forward", size: 18).foregroundStyle(Palette.ink3)
+            Icon(locked ? "lock" : "chevron-forward", size: 18).foregroundStyle(Palette.ink3)
         }
         .multilineTextAlignment(.leading)
         .padding(12).padding(.trailing, 4)
         .card()
-    }
-
-    private func firstSentence(_ s: String) -> String {
-        guard let r = s.range(of: ". ") else { return s }
-        return String(s[..<r.lowerBound]) + "."
+        .accessibilityElement(children: .combine)
+        .accessibilityValue(locked ? Text("common.locked.accessibilityLabel") : Text(verbatim: ""))
     }
 }
 
-// MARK: - Rail card (Revizyon 1, option B: Keşfet entry and the list's "Kaldığınız yerden")
+// MARK: - Rail card (R1-B: Keşfet's entry and the list's "Where you left off")
 
 /// The path's steps laid flat across the card: filled = listened, ring = next, empty = ahead; the
 /// line is accent up to the next step.
@@ -220,7 +221,7 @@ struct PathRail: View {
 
 /// One paper card (136 pt): title + chevron, a subtitle, the rail, one line.
 struct PathRailCard: View {
-    let title: String
+    let title: Text
     let subtitle: String
     let path: ListeningPath
     let line: String
@@ -230,7 +231,7 @@ struct PathRailCard: View {
     var body: some View {
         VStack(alignment: .leading, spacing: 0) {
             HStack(alignment: .firstTextBaseline) {
-                Text(verbatim: title).font(Typography.titleS).lineHeight(1.25, literata: 20).foregroundStyle(Palette.ink)
+                title.font(Typography.titleS).lineHeight(1.25, literata: 20).foregroundStyle(Palette.ink)
                 Spacer()
                 Icon("chevron-forward", size: 18).foregroundStyle(Palette.ink3)
             }
@@ -253,45 +254,57 @@ struct PathRailCard: View {
 struct PathsDiscoverEntry: View {
     @Environment(PathStore.self) private var store
     @Environment(AppRouter.self) private var router
+    @Environment(ContentStore.self) private var content
+    @Environment(EntitlementStore.self) private var entitlements
+    @Environment(\.locale) private var locale
 
     var body: some View {
-        if let c = state {
+        if let c = card {
             Button { open(c) } label: {
-                PathRailCard(title: "Dinleme Yolları", subtitle: c.subtitle, path: c.path, line: c.line, lineIsAccent: c.accent)
+                PathRailCard(title: Text("paths.title"), subtitle: c.subtitle, path: c.path, line: c.line, lineIsAccent: c.accent)
             }
             .buttonStyle(.plain)
-            .accessibilityLabel(Text(verbatim: c.voice))
+            .accessibilityElement(children: .ignore)
+            .accessibilityAddTraits(.isButton)
+            .accessibilityLabel(Text(verbatim: [locale.string("paths.title"), c.voice, c.line].joined(separator: ", ")))
         }
     }
 
     /// Not started: the list. Running: the next step, in the cover over the list (✕ leads there).
-    private func open(_ c: State) {
+    private func open(_ c: Card) {
         router.searchPath.append(PathRoute.list)
-        if let root = c.push.first { router.openPath(root, c.push.dropFirst().first) }
+        if let root = c.opens.first { router.openPath(root, c.opens.dropFirst().first) }
     }
 
-    private struct State { let path: ListeningPath; let subtitle: String; let line: String; let accent: Bool; let push: [PathRoute]; let voice: String }
+    private struct Card {
+        let path: ListeningPath
+        let subtitle: String
+        var voice: String
+        let line: String
+        var accent = true
+        var opens: [PathRoute] = []
+    }
 
-    private var state: State? {
-        if let p = store.current {
-            let n = p.steps.count, done = store.doneCount(p.id)
+    private var card: Card? {
+        let free = store.freePath
+        let current = store.current ?? store.paths.first { store.doneCount($0.id) > 0 && !store.isComplete($0) }
+            ?? free.flatMap { store.isComplete($0) ? $0 : nil }
+        if let p = current {
             if let next = store.nextStep(p) {
-                let step = p.steps[next]
-                if store.listenedToday(p.id) {
-                    return State(path: p, subtitle: p.name.text, line: "Bugünkü adım dinlendi · sıradaki \(step.minutes) dk", accent: false,
-                                 push: [.path(p.id), .step(p.id, next)], voice: "Dinleme Yolları, \(p.name.text), \(n) adımdan \(done)’i dinlendi")
-                }
-                return State(path: p, subtitle: p.name.text, line: "Devam edin: \(step.title.text) · \(step.minutes) dk", accent: true,
-                             push: [.path(p.id), .step(p.id, next)], voice: "Dinleme Yolları, \(p.name.text), \(n) adımdan \(done)’i dinlendi, devam edin")
+                let line = PathCopy.nextLine(p, next, store: store, locked: store.isLocked(p, next, premium: entitlements.isPremium, content: content), locale: locale)
+                return Card(path: p, subtitle: p.name,
+                            voice: locale.string("paths.voice.progress \(p.name) \(store.doneCount(p.id)) \(p.steps.count)"),
+                            line: line.text, accent: line.accent, opens: line.locked ? [.path(p.id)] : [.path(p.id), .step(p.id, next)])
             }
+            let subtitle = locale.string("paths.completedName \(p.label)")
             if let np = store.nextPath(after: p) {
-                return State(path: p, subtitle: "\(p.name.text) · tamamlandı", line: "Sıradaki yol: \(np.name.text)", accent: true,
-                             push: [.path(np.id)], voice: "Dinleme Yolları, \(p.name.text) tamamlandı, sıradaki yol \(np.name.text)")
+                return Card(path: p, subtitle: subtitle, voice: subtitle, line: locale.string("paths.nextPathName \(np.label)"), opens: [.path(np.id)])
             }
+            return Card(path: p, subtitle: subtitle, voice: subtitle, line: locale.string("paths.all"))
         }
-        guard let first = store.path("ilk") else { return nil }
-        return State(path: first, subtitle: "Sekiz yol · her adım tek bir bölüm", line: "Başlangıç yolu: İlk hafta · ücretsiz", accent: true,
-                     push: [], voice: "Dinleme Yolları, sekiz yol")
+        guard let free else { return nil }
+        let subtitle = locale.string("paths.discover.subtitle \(store.paths.count)")
+        return Card(path: free, subtitle: subtitle, voice: subtitle, line: locale.string("paths.discover.start \(free.label)"))
     }
 }
 
@@ -300,25 +313,28 @@ struct PathsDiscoverEntry: View {
 struct PathsListScreen: View {
     @Environment(PathStore.self) private var store
     @Environment(AppRouter.self) private var router
+    @Environment(ContentStore.self) private var content
+    @Environment(EntitlementStore.self) private var entitlements
+    @Environment(\.locale) private var locale
 
     var body: some View {
         ScrollView {
             VStack(alignment: .leading, spacing: 0) {
-                Text(verbatim: "Dinleme Yolları").font(Typography.display).tracking(-0.34).foregroundStyle(Palette.ink)
-                Text(verbatim: "Her adım tek bir bölüm: altı ile on iki dakika. Günde bir adım yeter.")
-                    .font(Typography.body15).foregroundStyle(Palette.ink2).padding(.top, 8)
+                Text("paths.title").font(Typography.display).tracking(-0.34).foregroundStyle(Palette.ink)
+                    .accessibilityAddTraits(.isHeader)
+                Text("paths.list.intro")
+                    .font(Typography.body15).lineHeight(1.45).foregroundStyle(Palette.ink2).padding(.top, 8)
                 if let p = store.running, let next = store.nextStep(p) {
                     // R1-L: the same rail card as Keşfet's entry.
-                    SectionLabel(verbatim: "Kaldığınız yerden").padding(.top, 28).padding(.bottom, 12)
-                    Button { router.openPath(.path(p.id), .step(p.id, next)) } label: {
-                        PathRailCard(title: p.name.text, subtitle: "\(p.steps.count) adım · \(p.totalMinutes) dk", path: p,
-                                     line: store.listenedToday(p.id) ? "Bugünkü adım dinlendi · sıradaki \(p.steps[next].minutes) dk"
-                                                                     : "Devam edin: \(p.steps[next].title.text) · \(p.steps[next].minutes) dk",
-                                     lineIsAccent: !store.listenedToday(p.id))
+                    SectionLabel("paths.list.continue").padding(.top, 28).padding(.bottom, 12)
+                    let line = PathCopy.nextLine(p, next, store: store, locked: store.isLocked(p, next, premium: entitlements.isPremium, content: content), locale: locale)
+                    Button { router.openPath(.path(p.id), line.locked ? nil : .step(p.id, next)) } label: {
+                        PathRailCard(title: Text(verbatim: p.name), subtitle: locale.string("paths.meta \(p.steps.count) \(p.totalMinutes)"), path: p,
+                                     line: line.text, lineIsAccent: line.accent)
                     }
                     .buttonStyle(.plain)
                 }
-                SectionLabel(verbatim: "Bütün yollar").padding(.top, 30).padding(.bottom, 12)
+                SectionLabel("paths.all").padding(.top, 30).padding(.bottom, 12)
                 VStack(spacing: 24) {
                     ForEach(store.paths.filter { $0.id != store.running?.id }) { pathItem($0) }
                 }
@@ -337,7 +353,7 @@ struct PathsListScreen: View {
                 PathPlate(path: p)
                 HStack(alignment: .center, spacing: 12) {
                     VStack(alignment: .leading, spacing: 1) {
-                        Text(verbatim: p.name.text).font(Typography.titleS).foregroundStyle(Palette.ink)
+                        Text(verbatim: p.name).font(Typography.titleS).foregroundStyle(Palette.ink)
                         Text(verbatim: meta(p)).font(Typography.meta13).foregroundStyle(Palette.ink2)
                     }
                     .frame(maxWidth: .infinity, alignment: .leading)
@@ -355,8 +371,8 @@ struct PathsListScreen: View {
     }
 
     private func meta(_ p: ListeningPath) -> String {
-        var s = "\(p.steps.count) adım · \(p.totalMinutes) dk"
-        if store.isComplete(p) { s += " · Tamamlandı" } else if p.id == "ilk" { s += " · Tamamı ücretsiz" }
+        var s = locale.string("paths.meta \(p.steps.count) \(p.totalMinutes)")
+        if store.isComplete(p) { s += " · " + locale.string("paths.completed") } else if p.free { s += " · " + locale.string("paths.allFree") }
         return s
     }
 }
@@ -367,48 +383,71 @@ struct PathScreen: View {
     let pathID: String
     @Environment(PathStore.self) private var store
     @Environment(AppRouter.self) private var router
+    @Environment(ContentStore.self) private var content
+    @Environment(EntitlementStore.self) private var entitlements
+    @Environment(\.locale) private var locale
     @State private var confirmReset = false
+    @State private var showLock = false
+    @State private var counted = false
 
     var body: some View {
-        if let path = store.path(pathID) { content(path) }
+        if let path = store.path(pathID) {
+            page(path)
+                .pathLock(isPresented: $showLock)
+                .onAppear {
+                    guard !counted else { return }
+                    counted = true
+                    Analytics.shared.pathOpened(path.id)
+                }
+        }
     }
 
-    private func content(_ path: ListeningPath) -> some View {
+    private func isLocked(_ path: ListeningPath, _ step: Int) -> Bool {
+        store.isLocked(path, step, premium: entitlements.isPremium, content: content)
+    }
+
+    private func openStep(_ path: ListeningPath, _ step: Int) {
+        if isLocked(path, step) { showLock = true; return }
+        store.open(path.id)
+        router.showInPath(.step(path.id, step))
+    }
+
+    private func page(_ path: ListeningPath) -> some View {
         let done = store.doneCount(path.id)
         let n = path.steps.count
         let next = store.nextStep(path)
         return ScrollView {
             VStack(alignment: .leading, spacing: 0) {
-                PaintingImage(url: BrowseArt.painting(path.coverPieceId))
+                PaintingImage(url: BrowseArt.painting(path.cover))
                     .containerRelativeFrame(.vertical) { h, _ in HeroHeight.piece(in: h) }
                     .frame(maxWidth: .infinity)
                     .accessibilityHidden(true)
                 VStack(alignment: .leading, spacing: 0) {
-                    PieceCredit(pieceID: path.coverPieceId, prefix: "Kapak").padding(.top, 14)
+                    PieceCredit(pieceID: path.cover, isCover: true).padding(.top, 14)
                     HStack {
-                        SectionLabel(verbatim: "Dinleme yolu")
+                        SectionLabel("paths.path")
                         Spacer()
                         PathDots(count: n, isDone: { store.isListened(path.id, $0) }, next: next)
                     }
                     .padding(.top, 26)
-                    Text(verbatim: path.name.text).font(Typography.titleXL).lineHeight(1.15, literata: 30).tracking(-0.3)
+                    Text(verbatim: path.name).font(Typography.titleXL).lineHeight(1.15, literata: 30).tracking(-0.3)
                         .foregroundStyle(Palette.ink).padding(.top, 10).accessibilityAddTraits(.isHeader)
                     Text(verbatim: meta(path, done: done)).font(Typography.meta14).foregroundStyle(Palette.ink2).padding(.top, 10)
-                    Text(verbatim: path.hook.text).font(Typography.hookL).lineHeight(1.45, literata: 19).foregroundStyle(Palette.ink).padding(.top, 16)
+                    Text(verbatim: path.hook).font(Typography.hookL).lineHeight(1.45, literata: 19).foregroundStyle(Palette.ink).padding(.top, 16)
 
                     VStack(alignment: .leading, spacing: 14) {
-                        SectionLabel(verbatim: "Bu yolda")
-                        Text(verbatim: path.intro.text).readingStyle()
+                        SectionLabel("paths.section.about")
+                        Text(verbatim: path.intro).readingStyle()
                     }
                     .padding(.top, 22)
                     .frame(maxWidth: .infinity, alignment: .leading)
                     .hairlineTop()
                     .padding(.top, 28)
 
-                    if let learn = path.learn?.tr, !learn.isEmpty {
-                        SectionLabel(verbatim: "Neler duyacaksınız").padding(.top, 30).padding(.bottom, 12)
+                    if !path.learn.isEmpty {
+                        SectionLabel("paths.section.learn").padding(.top, 30).padding(.bottom, 12)
                         VStack(alignment: .leading, spacing: 10) {
-                            ForEach(Array(learn.enumerated()), id: \.offset) { i, line in
+                            ForEach(Array(path.learn.enumerated()), id: \.offset) { i, line in
                                 HStack(alignment: .firstTextBaseline, spacing: 8) {
                                     Text(verbatim: "\(i + 1)").font(Typography.reading).foregroundStyle(Palette.accent).frame(width: 24, alignment: .leading)
                                     Text(verbatim: line).readingStyle()
@@ -417,19 +456,19 @@ struct PathScreen: View {
                         }
                     }
 
-                    SectionLabel(verbatim: "Adımlar").padding(.top, 34).padding(.bottom, 14)
+                    SectionLabel("paths.section.steps").padding(.top, 34).padding(.bottom, 14)
                     ForEach(path.steps.indices, id: \.self) { i in
-                        PathStepRow(path: path, index: i, isLast: i == n - 1)
+                        PathStepRow(path: path, index: i, isLast: i == n - 1, locked: isLocked(path, i)) { openStep(path, i) }
                     }
-                    Text(verbatim: "Adımlar sıralıdır ama kilitli değildir; dilediğiniz adımı açabilirsiniz.")
+                    Text(path.free || entitlements.isPremium ? "paths.note.open" : "paths.note.premium")
                         .font(Typography.caption).lineHeight(1.4).foregroundStyle(Palette.ink3)
                         .padding(.top, 18).padding(.leading, 28)
                     if done > 0 {
-                        Button { confirmReset = true } label: { Text(verbatim: "İlerlemeyi sıfırlayın") }
+                        Button { confirmReset = true } label: { Text("paths.reset") }
                             .buttonStyle(.dcTextLink)
                             // On the button itself: iOS points the question at the view it hangs on.
-                            .confirmationDialog(Text(verbatim: "Bu yoldaki ilerlemeniz silinsin mi?"), isPresented: $confirmReset, titleVisibility: .visible) {
-                                Button(role: .destructive) { store.reset(path.id) } label: { Text(verbatim: "İlerlemeyi sıfırlayın") }
+                            .confirmationDialog(Text("paths.reset.confirm"), isPresented: $confirmReset, titleVisibility: .visible) {
+                                Button(role: .destructive) { store.reset(path.id) } label: { Text("paths.reset") }
                             }
                             .padding(.top, 10).padding(.leading, 28)
                     }
@@ -446,10 +485,8 @@ struct PathScreen: View {
         .overlay(alignment: .bottom) {
             ZStack(alignment: .bottom) {
                 BottomFade()
-                PrimaryGlassButton(title: LocalizedStringKey(primaryLabel(path, done: done, next: next))) {
-                    store.open(path.id)
-                    router.showInPath(.step(path.id, next ?? 0))
-                }
+                let locked = isLocked(path, next ?? 0)
+                PrimaryGlassButton(title: primaryLabel(done: done, next: next, locked: locked), locked: locked) { openStep(path, next ?? 0) }
                 .padding(.bottom, 40)
             }
             .ignoresSafeArea(edges: .bottom)
@@ -457,19 +494,19 @@ struct PathScreen: View {
     }
 
     private func meta(_ p: ListeningPath, done: Int) -> String {
-        var s = "\(p.steps.count) adım · \(p.totalMinutes) dakika"
+        var s = locale.string("paths.metaLong \(p.steps.count) \(p.totalMinutes)")
         if done == p.steps.count {
-            s += " · Tamamlandı"
+            s += " · " + locale.string("paths.completed")
         } else if done > 0 {
-            s += " · \(done) / \(p.steps.count) dinlendi"
+            s += " · " + locale.string("paths.listenedOf \(done) \(p.steps.count)")
         }
         return s
     }
 
-    private func primaryLabel(_ p: ListeningPath, done: Int, next: Int?) -> String {
-        if done == 0 { return "1. adımla başlayın" }
-        guard let next else { return "Yeniden dinleyin" }
-        return "\(next + 1). adıma devam edin"
+    private func primaryLabel(done: Int, next: Int?, locked: Bool) -> LocalizedStringKey {
+        if locked { return "paths.continuePremium" }
+        guard let next else { return "paths.again" }
+        return done == 0 ? "paths.begin" : "paths.continueStep \(next + 1)"
     }
 }
 
@@ -482,15 +519,18 @@ struct PathStepScreen: View {
     @Environment(ContentStore.self) private var content
     @Environment(LanguageSettings.self) private var language
     @State private var piece: Piece?
-    @State private var failed = false
+    @State private var failure: APIError?
+    @State private var counted = false
 
     var body: some View {
         Group {
             if let path = store.path(pathID), path.steps.indices.contains(index) {
                 if let p = piece ?? content.cachedPiece(id: path.steps[index].pieceId) {
                     PathStepContent(path: path, index: index, piece: p)
-                } else if failed {
-                    EmptyStateView(icon: "offline", title: Text("state.offline.title"), message: Text("state.offline.body")) {
+                } else if let failure {
+                    EmptyStateView(icon: failure.isOffline ? "offline" : nil,
+                                   title: failure.isOffline ? Text("state.offline.title") : Text("state.error.generic"),
+                                   message: failure.isOffline ? Text("state.offline.body") : Text("state.error.body")) {
                         Button("state.retry") { Task { await load(path) } }.buttonStyle(.retry)
                     }
                 } else {
@@ -503,13 +543,16 @@ struct PathStepScreen: View {
         .task(id: "\(pathID)/\(index)/\(language.code)") {
             guard let path = store.path(pathID), path.steps.indices.contains(index) else { return }
             store.open(pathID)
+            if !counted { counted = true; Analytics.shared.pathStepOpened(pathID, step: index) }
             await load(path)
         }
     }
 
     private func load(_ path: ListeningPath) async {
-        failed = false
-        do { piece = try await content.piece(id: path.steps[index].pieceId) } catch { failed = true }
+        failure = nil
+        do { piece = try await content.piece(id: path.steps[index].pieceId) } catch {
+            if !Task.isCancelled { failure = error as? APIError ?? .offline }
+        }
     }
 }
 
@@ -519,13 +562,19 @@ private struct PathStepContent: View {
     let piece: Piece
     @Environment(PathStore.self) private var store
     @Environment(AppRouter.self) private var router
+    @Environment(ContentStore.self) private var content
+    @Environment(EntitlementStore.self) private var entitlements
     @Environment(\.openURL) private var openURL
+    @Environment(\.locale) private var locale
+    @State private var showLock = false
+    /// "Shall we remind you tomorrow?", asked once, after the first "I've listened" ever.
+    @State private var asksReminder = false
     @State private var showGlossary = false
     @State private var endVisible = false
     @State private var position = ScrollPosition(edge: .top)
 
     private var step: ListeningPath.Step { path.steps[index] }
-    private var movement: Movement? { piece.document.movements.first { $0.index == step.movementIndex } ?? piece.document.movements.first }
+    private var movement: Movement? { piece.document.movements.first { $0.index == step.movement } ?? piece.document.movements.first }
     private var listenedDay: String? { store.listenedDay(path.id, index) }
 
     var body: some View {
@@ -538,19 +587,19 @@ private struct PathStepContent: View {
                 VStack(alignment: .leading, spacing: 0) {
                     if let painting = piece.painting { PaintingCaption(painting: painting).padding(.top, 14) }
                     HStack {
-                        SectionLabel(verbatim: "\(path.name.text) · \(index + 1) / \(path.steps.count)")
+                        SectionLabel("paths.step.header \(path.label) \(index + 1) \(path.steps.count)")
                         Spacer(minLength: 12)
                         PathDots(count: path.steps.count, isDone: { store.isListened(path.id, $0) }, next: index)
                     }
                     .padding(.top, 24)
                     ComposerLink(name: piece.composer.name) { router.present(.composer(piece.composer)) }.padding(.top, 14)
-                    Text(verbatim: step.title.text).font(Typography.titleXL).lineHeight(1.15, literata: 30).tracking(-0.3)
+                    Text(verbatim: step.title).font(Typography.titleXL).lineHeight(1.15, literata: 30).tracking(-0.3)
                         .foregroundStyle(Palette.ink).padding(.top, 10).accessibilityAddTraits(.isHeader)
                     Text(verbatim: metaLine).font(Typography.meta14).foregroundStyle(Palette.ink2).padding(.top, 10)
 
                     VStack(alignment: .leading, spacing: 14) {
-                        SectionLabel(verbatim: "Neden şimdi bu")
-                        Text(verbatim: step.bridge.text).readingStyle()
+                        SectionLabel("paths.step.why")
+                        Text(verbatim: step.bridge).readingStyle()
                     }
                     .padding(.top, 22)
                     .frame(maxWidth: .infinity, alignment: .leading)
@@ -560,7 +609,7 @@ private struct PathStepContent: View {
                     if let m = movement {
                         if let summary = m.summary, !summary.isEmpty {
                             VStack(alignment: .leading, spacing: 14) {
-                                SectionLabel(verbatim: "Bu bölümde")
+                                SectionLabel("paths.step.inMovement")
                                 RichTextView(source: summary)
                             }
                             .padding(.top, 30)
@@ -641,6 +690,7 @@ private struct PathStepContent: View {
         .animation(.easeOut(duration: 0.2), value: endVisible)
         .animation(.easeOut(duration: 0.25), value: listenedDay)
         .onGlossaryTap { router.present(.glossaryTerm($0)) }
+        .pathLock(isPresented: $showLock)
         .sheet(isPresented: $showGlossary) { PieceGlossarySheet(document: piece.document) }
         .onAppear { UIApplication.shared.isIdleTimerDisabled = true }
         .onDisappear {
@@ -655,54 +705,109 @@ private struct PathStepContent: View {
         if let m = movement {
             if let t = m.tempo ?? m.title { parts.append(t) }
             if let k = m.key { parts.append(k) }
-        } else if !step.tempo.isEmpty {
-            parts.append(step.tempo)
+        } else if let tempo = step.tempo {
+            parts.append(tempo)
         }
-        parts.append("\(step.minutes) dakika")
+        parts.append(locale.string("paths.step.minutes \(step.minutes)"))
         return parts.joined(separator: " · ")
     }
 
     @ViewBuilder private var endOfStep: some View {
-        let isLast = index == path.steps.count - 1
         let nextIndex = store.nextStep(path)
         VStack(alignment: .leading, spacing: 0) {
-            SectionLabel(verbatim: "Adımın sonu")
+            SectionLabel("paths.step.end")
             if let day = listenedDay {
                 HStack(spacing: 10) {
                     Icon("checkmark", size: 20).foregroundStyle(Palette.accent)
-                    Text(verbatim: "Dinlendi · \(PathCopy.dayLabel(day))").font(Typography.reading).foregroundStyle(Palette.ink)
+                    Text("paths.listenedOn \(PathCopy.dayLabel(day, locale: locale))").font(Typography.reading).foregroundStyle(Palette.ink)
                     Spacer()
-                    Button { store.undo(path.id, index) } label: { Text(verbatim: "Geri al") }.buttonStyle(.dcTextLink)
+                    Button("paths.step.undo") { asksReminder = false; store.undo(path.id, index) }.buttonStyle(.dcTextLink)
                 }
                 .padding(.top, 12)
+                if asksReminder { PathReminderCard { asksReminder = false }.padding(.top, 14) }
                 if let next = nextIndex {
-                    Button { router.showInPath(.step(path.id, next)) } label: {
-                        NextStepCard(path: path, index: next, label: "Sıradaki adım · \(path.steps[next].minutes) dk", showTeaser: true)
-                    }
-                    .buttonStyle(.plain).padding(.top, 14)
-                    Button { router.showInPath(.step(path.id, next)) } label: { Text(verbatim: "\(next + 1). adıma geçin") }
+                    let locked = store.isLocked(path, next, premium: entitlements.isPremium, content: content)
+                    let go = { if locked { showLock = true } else { router.showInPath(.step(path.id, next)) } }
+                    Button(action: go) { NextStepCard(path: path, index: next, locked: locked) }
+                        .buttonStyle(.plain).padding(.top, 14)
+                    Button(action: go) { Text(locked ? "paths.continuePremium" : "paths.step.go \(next + 1)") }
                         .buttonStyle(.dcPrimary).padding(.top, 16)
-                    Button { router.closePaths() } label: { Text(verbatim: "Yarına bırakın") }
+                    Button { router.closePaths() } label: { Text(locked ? "paths.lock.notNow" : "paths.step.tomorrow") }
                         .buttonStyle(.dcSecondary).padding(.top, 10)
                 } else {
-                    Button { router.showInPath(.end(path.id)) } label: { Text(verbatim: "Yolu tamamlayın") }
+                    Button("paths.step.finish") { router.showInPath(.end(path.id)) }
                         .buttonStyle(.dcPrimary).padding(.top, 18)
                 }
             } else {
-                Text(verbatim: isLast && store.doneCount(path.id) == path.steps.count - 1
-                     ? "Yolun son adımı. Dinlediyseniz işaretleyin."
-                     : "Dinlediyseniz işaretleyin; yolunuz buradan devam eder.")
+                Text(store.doneCount(path.id) == path.steps.count - 1 ? "paths.step.hintLast" : "paths.step.hint")
                     .font(Typography.readingItalic).lineHeight(1.45, literata: 17).foregroundStyle(Palette.ink2).padding(.top, 12)
-                Button { store.markListened(path.id, index) } label: {
-                    HStack(spacing: 8) { Icon("checkmark", size: 18); Text(verbatim: "Dinledim") }
+                Button(action: markListened) {
+                    HStack(spacing: 8) { Icon("checkmark", size: 18); Text("paths.step.mark") }
                 }
                 .buttonStyle(.dcPrimary).padding(.top, 18)
-                Button { router.openPiece(piece.id) } label: {
-                    HStack(spacing: 6) { Text(verbatim: "Eserin tamamını açın"); Icon("chevron-forward-small", size: 12) }
+                let locked = content.isLocked(piece.id, premium: entitlements.isPremium)
+                Button { locked ? router.present(.paywall(.paths)) : router.openPiece(piece.id) } label: {
+                    HStack(spacing: 6) {
+                        if locked { Icon("lock", size: 14).accessibilityHidden(true) }
+                        Text("paths.step.openPiece")
+                        Icon("chevron-forward-small", size: 12)
+                    }
                 }
+                .accessibilityValue(locked ? Text("common.locked.accessibilityLabel") : Text(verbatim: ""))
                 .buttonStyle(.dcTextLink).frame(maxWidth: .infinity).padding(.top, 8)
             }
         }
+    }
+
+    private func markListened() {
+        let completed = store.markListened(path.id, index)
+        Analytics.shared.pathStepDone(path.id, step: index)
+        if completed { Analytics.shared.pathCompleted(path.id) }
+        // Only when there is a step to remind of, and never again once answered or passed by.
+        if !PathReminder.wasAsked, let next = store.nextStep(path), entitlements.isPremium || path.free || next == 0 {
+            PathReminder.wasAsked = true
+            asksReminder = PathReminder.savedTime == nil
+        }
+    }
+}
+
+/// "Shall we remind you tomorrow?" (20:00): yes asks iOS for permission; a no is final (Settings ›
+/// Reminders has the switch).
+private struct PathReminderCard: View {
+    let dismiss: () -> Void
+    @Environment(\.openURL) private var openURL
+    @State private var answer: Answer?
+    private enum Answer { case on, denied }
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 0) {
+            switch answer {
+            case .on:
+                Text("paths.remind.on").font(Typography.body15).lineHeight(1.45).foregroundStyle(Palette.ink2)
+            case .denied:
+                Text("settings.reminder.denied").font(Typography.body15).lineHeight(1.45).foregroundStyle(Palette.ink2)
+                Button("settings.reminder.openSettings") {
+                    if let url = URL(string: UIApplication.openSettingsURLString) { openURL(url) }
+                }
+                .buttonStyle(.dcTextLink).padding(.top, 4)
+            case nil:
+                Text("paths.remind.title").font(Typography.rowTitle).foregroundStyle(Palette.ink)
+                Text("paths.remind.body \(DailyReminder.label(hour: PathReminder.defaultHour, minute: PathReminder.defaultMinute))")
+                    .font(Typography.body15).lineHeight(1.45).foregroundStyle(Palette.ink2)
+                    .fixedSize(horizontal: false, vertical: true).padding(.top, 4)
+                HStack(spacing: 24) {
+                    Button("paths.remind.yes") {
+                        Task { answer = await PathReminder.schedule(hour: PathReminder.defaultHour, minute: PathReminder.defaultMinute) ? .on : .denied }
+                    }
+                    Button("paths.remind.no", action: dismiss)
+                }
+                .buttonStyle(.dcTextLink).padding(.top, 6)
+            }
+        }
+        .padding(.vertical, 14).padding(.horizontal, 18)
+        .frame(maxWidth: .infinity, alignment: .leading)
+        .card()
+        .animation(.easeOut(duration: 0.2), value: answer)
     }
 }
 
@@ -712,6 +817,9 @@ struct PathEndScreen: View {
     let pathID: String
     @Environment(PathStore.self) private var store
     @Environment(AppRouter.self) private var router
+    @Environment(ContentStore.self) private var content
+    @Environment(EntitlementStore.self) private var entitlements
+    @Environment(\.locale) private var locale
 
     var body: some View {
         if let path = store.path(pathID) {
@@ -720,31 +828,33 @@ struct PathEndScreen: View {
                 VStack(alignment: .leading, spacing: 0) {
                     PathPlate(path: path, height: 168).padding(.top, 12)
                     HStack {
-                        SectionLabel(verbatim: "Yol tamamlandı")
+                        SectionLabel("paths.end.title")
                         Spacer()
                         PathDots(count: path.steps.count, isDone: { store.isListened(path.id, $0) }, next: nil)
                     }
                     .padding(.top, 26)
-                    Text(verbatim: path.name.text).font(Typography.titleXL).lineHeight(1.15, literata: 30).tracking(-0.3)
+                    Text(verbatim: path.name).font(Typography.titleXL).lineHeight(1.15, literata: 30).tracking(-0.3)
                         .foregroundStyle(Palette.ink).padding(.top, 10)
                     Text(verbatim: meta(path)).font(Typography.meta14).foregroundStyle(Palette.ink2).padding(.top, 10)
-                    Text(verbatim: path.closing.text).readingStyle().padding(.top, 18)
-                    Button {
-                        router.tab = .library
-                        router.closePaths()
-                    } label: {
-                        HStack(spacing: 6) { Text(verbatim: "Bu yoldaki eserler Kitaplık’ta"); Icon("chevron-forward-small", size: 12) }
+                    Text(verbatim: path.closing).readingStyle().padding(.top, 18)
+                    if inLibrary(path) {
+                        Button {
+                            router.tab = .library
+                            router.closePaths()
+                        } label: {
+                            HStack(spacing: 6) { Text("paths.end.library"); Icon("chevron-forward-small", size: 12) }
+                        }
+                        .buttonStyle(.dcTextLink).padding(.top, 6)
                     }
-                    .buttonStyle(.dcTextLink).padding(.top, 6)
 
                     if let np = nextPath {
-                        SectionLabel(verbatim: "Sıradaki yol").padding(.top, 26).padding(.bottom, 12)
+                        SectionLabel("paths.nextPath").padding(.top, 26).padding(.bottom, 12)
                         Button { router.showInPath(.path(np.id)) } label: {
                             HStack(spacing: 14) {
-                                ThumbImage(pieceID: np.coverPieceId, size: 64)
+                                ThumbImage(pieceID: np.cover, size: 64)
                                 VStack(alignment: .leading, spacing: 3) {
-                                    Text(verbatim: np.name.text).font(Typography.rowTitle).foregroundStyle(Palette.ink)
-                                    Text(verbatim: "\(np.steps.count) adım · \(np.totalMinutes) dk").font(Typography.meta13).foregroundStyle(Palette.ink2)
+                                    Text(verbatim: np.name).font(Typography.rowTitle).foregroundStyle(Palette.ink)
+                                    Text("paths.meta \(np.steps.count) \(np.totalMinutes)").font(Typography.meta13).foregroundStyle(Palette.ink2)
                                 }
                                 .frame(maxWidth: .infinity, alignment: .leading)
                                 Icon("chevron-forward", size: 18).foregroundStyle(Palette.ink3)
@@ -754,16 +864,16 @@ struct PathEndScreen: View {
                             .card()
                         }
                         .buttonStyle(.plain)
-                        if path.free {
-                            // Decision 7: a small Premium line under the suggestion, after the free path.
+                        if path.free, !entitlements.isPremium {
+                            // Decision 7 (13 Dec): a small Premium line under the suggestion, after the free path.
                             Button { router.present(.paywall(.paths)) } label: {
-                                Text(verbatim: "Sıradaki yolun ilk adımı ücretsiz; bütün yollar Premium’da.")
+                                Text("paths.end.premium").multilineTextAlignment(.leading)
                                     .font(Typography.meta13).foregroundStyle(Palette.accent)
                             }
                             .buttonStyle(.plain).padding(.top, 10)
                         }
                     }
-                    Button { router.showAllPaths() } label: { Text(verbatim: "Bütün yollar") }
+                    Button { router.showAllPaths() } label: { Text("paths.all") }
                         .buttonStyle(.dcSecondary).padding(.top, 30)
                     Color.clear.frame(height: 60)
                 }
@@ -776,46 +886,123 @@ struct PathEndScreen: View {
     }
 
     private func meta(_ p: ListeningPath) -> String {
-        var s = "\(p.steps.count) adım · \(p.totalMinutes) dakika müzik"
-        if let span = PathCopy.span(Array((store.listened[p.id] ?? [:]).values)) { s += " · \(span)" }
+        var s = locale.string("paths.metaMusic \(p.steps.count) \(p.totalMinutes)")
+        if let span = PathCopy.span(Array((store.listened[p.id] ?? [:]).values), locale: locale) { s += " · \(span)" }
         return s
+    }
+
+    /// The Library holds published pieces only; a path may have one that is still to come.
+    private func inLibrary(_ p: ListeningPath) -> Bool {
+        let ids = Set((content.library.value ?? []).map(\.id))
+        return p.steps.allSatisfy { ids.contains($0.pieceId) }
+    }
+}
+
+// MARK: - Premium (G1)
+
+extension View {
+    /// A tap on a step that needs Premium: a short sheet first, like the quiz's, then the paywall.
+    func pathLock(isPresented: Binding<Bool>) -> some View {
+        modifier(PathLock(isPresented: isPresented))
+    }
+}
+
+private struct PathLock: ViewModifier {
+    @Binding var isPresented: Bool
+    @Environment(AppRouter.self) private var router
+    @Environment(PathStore.self) private var store
+
+    func body(content: Content) -> some View {
+        content.sheet(isPresented: $isPresented) {
+            PathLockSheet(freePath: store.freePath?.label ?? "") {
+                isPresented = false
+                Task {
+                    try? await Task.sleep(for: .milliseconds(400))
+                    router.present(.paywall(.paths))
+                }
+            }
+        }
+    }
+}
+
+private struct PathLockSheet: View {
+    let freePath: String
+    let seePremium: () -> Void
+    @Environment(\.dismiss) private var dismiss
+    /// The copy's length differs by language: the sheet is as tall as it needs.
+    @State private var height: CGFloat = 450
+
+    var body: some View {
+        VStack(alignment: .leading, spacing: 0) {
+            BrandMedallion(diameter: 132)
+            Text("paths.lock.title")
+                .font(Typography.titleM)
+                .lineHeight(1.25, literata: 24)
+                .foregroundStyle(Palette.ink)
+                .fixedSize(horizontal: false, vertical: true)
+                .padding(.top, 14)
+                .accessibilityAddTraits(.isHeader)
+            Text("paths.lock.message \(freePath)")
+                .font(Typography.system(16, relativeTo: .callout))
+                .lineHeight(1.5)
+                .foregroundStyle(Palette.ink2)
+                .fixedSize(horizontal: false, vertical: true)
+                .padding(.top, 8)
+            Button("paths.lock.seePremium", action: seePremium)
+                .buttonStyle(.dcPrimary)
+                .padding(.top, 24)
+            Button("paths.lock.notNow") { dismiss() }
+                .buttonStyle(.dcSecondary)
+                .padding(.top, 10)
+        }
+        .padding(.horizontal, Spacing.pageGutter)
+        .padding(.top, 34)
+        .padding(.bottom, 16)
+        .fixedSize(horizontal: false, vertical: true)
+        .onGeometryChange(for: CGFloat.self) { $0.size.height } action: { height = $0 }
+        .frame(maxHeight: .infinity, alignment: .top)
+        .presentationDetents([.height(height)])
+        .presentationDragIndicator(.visible)
+        .presentationCornerRadius(Radius.sheet)
+        .presentationBackground(Palette.background)
     }
 }
 
 // MARK: - Today capsule (T2, T3)
 
 /// Under the date chip, in the birthday capsule's place: the running path's next step while today's
-/// step is not listened; "İlk hafta" until a path has been started.
+/// step is not listened. Before any path is started, the free path: 7 days for a new reader, 3 for
+/// one who updated (PathStore.showsIntro). A step that needs Premium never shows up on Today.
 struct PathTodayCapsule: View {
     @Environment(PathStore.self) private var store
     @Environment(AppRouter.self) private var router
+    @Environment(ContentStore.self) private var content
+    @Environment(EntitlementStore.self) private var entitlements
 
     var body: some View {
-        if let c = content {
-            Button(action: c.1) {
-                HStack(spacing: 8) {
-                    PathGlyph(size: 16)
-                    Text(verbatim: c.0)
-                    Icon("chevron-forward-small", size: 12)
-                }
-                .font(Typography.chip)
-                .foregroundStyle(Palette.glassInk)
-                .padding(.horizontal, 16)
-                .frame(height: 34)
-                .contentShape(.capsule)
-            }
-            .buttonStyle(.plain)
-            .glassEffect(.regular.interactive(), in: .capsule)
+        if let p = store.running, let next = store.nextStep(p), !store.listenedToday(p.id),
+           !store.isLocked(p, next, premium: entitlements.isPremium, content: content) {
+            capsule(Text("paths.capsule.step \(p.label) \(next + 1)")) { router.openPath(.step(p.id, next)) }
+        } else if store.showsIntro(), let first = store.freePath {
+            capsule(Text(verbatim: first.name)) { router.openPath(.path(first.id)) }
         }
     }
 
-    private var content: (String, () -> Void)? {
-        if let p = store.running, let next = store.nextStep(p), !store.listenedToday(p.id) {
-            return ("\(p.name.text) · \(next + 1). adım", { router.openPath(.step(p.id, next)) })
+    private func capsule(_ text: Text, action: @escaping () -> Void) -> some View {
+        Button(action: action) {
+            HStack(spacing: 8) {
+                PathGlyph(size: 16)
+                text.lineLimit(1)
+                Icon("chevron-forward-small", size: 12)
+            }
+            .font(Typography.chip)
+            .foregroundStyle(Palette.glassInk)
+            .padding(.horizontal, 16)
+            .frame(height: 34)
+            .contentShape(.capsule)
         }
-        if !store.hasStartedAny, let first = store.path("ilk") {
-            return ("İlk hafta: 7 adımda klasik müzik", { router.openPath(.path(first.id)) })
-        }
-        return nil
+        .buttonStyle(.plain)
+        .glassEffect(.regular.interactive(), in: .capsule)
+        .padding(.horizontal, 16)
     }
 }

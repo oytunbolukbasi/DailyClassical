@@ -12,6 +12,7 @@ struct DailyClassicalApp: App {
     @State private var router = AppRouter()
     @State private var quiz = QuizStore()
     @State private var seruven = SeruvenStore()
+    @State private var paths = PathStore.shared
     @Environment(\.scenePhase) private var scenePhase
 
     var body: some Scene {
@@ -25,7 +26,7 @@ struct DailyClassicalApp: App {
                 .environment(router)
                 .environment(quiz)
                 .environment(seruven)
-                .environment(PathStore.shared)  // Dinleme Yolları test build
+                .environment(paths)
                 // One switch drives every Text lookup, date/number format and the API locale.
                 .environment(\.locale, language.locale)
                 .preferredColorScheme(appearance.theme.colorScheme)
@@ -41,6 +42,15 @@ struct DailyClassicalApp: App {
                     async let s: Void = seruven.reload(language: language.code)
                     _ = await (q, s)
                     await QuizReminder.refresh(language: language.code)
+                }
+                // Dinleme Yolları (1.8): the texts; then, after each change the reader makes (a second
+                // later, so a few in a row go together), the account and the reminder.
+                .task(id: language.code) { await paths.reload(language: language.code) }
+                .task(id: "\(paths.revision)|\(session.userID ?? "-")|\(language.code)|\(entitlements.isPremium)") {
+                    try? await Task.sleep(for: .seconds(1))
+                    guard !Task.isCancelled else { return }
+                    await session.syncPaths()
+                    await PathReminder.refresh(premium: entitlements.isPremium, language: language.code)
                 }
                 .task {
                     // The widget fetches its own feed only when this build reads the API (debug builds
@@ -71,6 +81,7 @@ struct DailyClassicalApp: App {
                         await quiz.refreshIfNewDay()
                         await QuizReminder.refresh(language: language.code)
                     }
+                    Task { await PathReminder.refresh(premium: entitlements.isPremium, language: language.code) }
                 }
                 // Push registration (Core/Services/PushNotifications.swift): only with permission.
                 .task(id: "\(language.code)|\(entitlements.isPremium)|\(session.userID ?? "-")|\(scenePhase == .active)") {

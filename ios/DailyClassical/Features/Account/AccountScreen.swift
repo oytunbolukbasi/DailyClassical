@@ -17,23 +17,15 @@ struct AccountScreen: View {
             .listLargeTitleRow()
 
             Section {
-                if session.accountHasPassword {
-                    NavigationLink { ChangeEmailScreen() } label: {
-                        SettingsValueRow("account.email", value: session.email.map { Text(verbatim: $0) })
-                            .lineLimit(1)
-                    }
-                    .settingsRow()
-                } else {
+                NavigationLink { ChangeEmailScreen() } label: {
                     SettingsValueRow("account.email", value: session.email.map { Text(verbatim: $0) })
                         .lineLimit(1)
-                        .settingsRow()
                 }
+                .settingsRow()
                 NavigationLink { ChangePasswordScreen() } label: {
                     Text("account.changePassword").foregroundStyle(Palette.ink)
                 }
                 .settingsRow()
-            } footer: {
-                if !session.accountHasPassword { SettingsFooter("account.email.apple.footer") }
             }
 
             Section {

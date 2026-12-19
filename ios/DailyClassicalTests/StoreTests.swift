@@ -1,4 +1,5 @@
 import Foundation
+import StoreKit
 import StoreKitTest
 import Testing
 @testable import DailyClassical
@@ -20,8 +21,14 @@ struct StoreTests {
         await store.load()
         #expect(store.isAvailable(.lifetime))
         #expect(store.isAvailable(.monthly))
-        #expect(store.prices[.lifetime]?.contains("699") == true)
-        #expect(store.prices[.monthly]?.contains("129") == true)
+        #expect(store.prices[.lifetime]?.isEmpty == false)
+        #expect(store.prices[.monthly]?.isEmpty == false)
+        // On a fresh install the host app has already read the simulator's storefront, so "TUR"
+        // only counts from the next run; until then the prices are in that storefront's currency.
+        if await Storefront.current?.countryCode == "TUR" {
+            #expect(store.prices[.lifetime]?.contains("699") == true)
+            #expect(store.prices[.monthly]?.contains("129") == true)
+        }
         #expect(store.trialDays == 3)
     }
 }

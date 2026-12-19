@@ -68,6 +68,7 @@ struct PaywallScreen: View {
                         BenefitLine("paywall.benefit.library")
                         BenefitLine("paywall.benefit.search")
                         BenefitLine("paywall.benefit.catchUp")
+                        BenefitLine("paywall.benefit.paths")
                         BenefitLine("paywall.benefit.wallpaper")
                     }
                     .padding(.top, 18)

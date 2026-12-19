@@ -528,10 +528,10 @@
     "tr": "Yeni e-postanızı doğrulayın",
     "de": "Neue E-Mail-Adresse bestätigen"
   },
-  "account.email.apple.footer": {
-    "en": "You sign in with Apple, so your email comes from your Apple Account.",
-    "tr": "Apple ile giriş yaptığınız için e-postanız Apple hesabınızdan gelir.",
-    "de": "Sie melden sich mit Apple an, daher stammt Ihre E-Mail-Adresse aus Ihrem Apple Account."
+  "account.changeEmail.appleNote": {
+    "en": "You’ll keep signing in with Apple as before; only the address we write to changes.",
+    "tr": "Apple ile girişiniz aynen kalır; yalnızca size yazdığımız adres değişir.",
+    "de": "Sie melden sich weiterhin mit Apple an; es ändert sich nur die Adresse, an die wir schreiben."
   },
   "auth.error.wrongPassword": {
     "en": "That password isn’t right.",
@@ -861,6 +861,11 @@
     "en": "Catch up on the days you missed",
     "tr": "Kaçırdığınız günleri yakalayın",
     "de": "Verpasste Tage nachholen"
+  },
+  "paywall.benefit.paths": {
+    "en": "Every step of the Listening Paths",
+    "tr": "Dinleme Yolları’nın bütün adımları",
+    "de": "Alle Schritte der Hörwege"
   },
   "paywall.benefit.wallpaper": {
     "en": "Each day's painting as a wallpaper",

@@ -1,0 +1,349 @@
+{
+  "paths.title": {
+    "en": "Listening Paths",
+    "tr": "Dinleme Yolları",
+    "de": "Hörwege"
+  },
+  "paths.path": {
+    "en": "Listening path",
+    "tr": "Dinleme yolu",
+    "de": "Hörweg"
+  },
+  "paths.all": {
+    "en": "All paths",
+    "tr": "Bütün yollar",
+    "de": "Alle Hörwege"
+  },
+  "paths.list.intro": {
+    "en": "Each step is a single movement, most of them under ten minutes. One step a day is plenty.",
+    "tr": "Her adım tek bir bölüm, çoğu on dakikadan kısa. Günde bir adım yeter.",
+    "de": "Jeder Schritt ist ein einzelner Satz, meist unter zehn Minuten. Ein Schritt am Tag genügt."
+  },
+  "paths.list.continue": {
+    "en": "Where you left off",
+    "tr": "Kaldığınız yerden",
+    "de": "Hier geht es weiter"
+  },
+  "paths.meta %lld %lld": {
+    "en": "%lld steps · %lld min",
+    "tr": "%lld adım · %lld dk",
+    "de": "%lld Schritte · %lld Min.",
+    "comment": "steps, minutes"
+  },
+  "paths.metaLong %lld %lld": {
+    "en": "%lld steps · %lld minutes",
+    "tr": "%lld adım · %lld dakika",
+    "de": "%lld Schritte · %lld Minuten",
+    "comment": "steps, minutes"
+  },
+  "paths.metaMusic %lld %lld": {
+    "en": "%lld steps · %lld minutes of music",
+    "tr": "%lld adım · %lld dakika müzik",
+    "de": "%lld Schritte · %lld Minuten Musik",
+    "comment": "steps, minutes"
+  },
+  "paths.completed": {
+    "en": "Completed",
+    "tr": "Tamamlandı",
+    "de": "Abgeschlossen"
+  },
+  "paths.completedName %@": {
+    "en": "%@ · completed",
+    "tr": "%@ · tamamlandı",
+    "de": "%@ · abgeschlossen",
+    "comment": "path name"
+  },
+  "paths.allFree": {
+    "en": "All free",
+    "tr": "Tamamı ücretsiz",
+    "de": "Ganz kostenlos"
+  },
+  "paths.listenedOf %lld %lld": {
+    "en": "%lld of %lld listened",
+    "tr": "%lld / %lld dinlendi",
+    "de": "%lld von %lld gehört",
+    "comment": "steps listened, all steps"
+  },
+  "paths.discover.subtitle %lld": {
+    "en": "%lld paths · each step a single movement",
+    "tr": "%lld yol · her adım tek bir bölüm",
+    "de": "%lld Hörwege · jeder Schritt ein einzelner Satz"
+  },
+  "paths.discover.start %@": {
+    "en": "Start here: %@ · free",
+    "tr": "Başlangıç yolu: %@ · ücretsiz",
+    "de": "Für den Anfang: %@ · kostenlos",
+    "comment": "path name"
+  },
+  "paths.continue %@ %lld": {
+    "en": "Continue: %@ · %lld min",
+    "tr": "Devam edin: %@ · %lld dk",
+    "de": "Weiter: %@ · %lld Min.",
+    "comment": "step title, minutes"
+  },
+  "paths.todayDone %lld": {
+    "en": "Today’s step is done · the next one is %lld min",
+    "tr": "Bugünkü adım dinlendi · sıradaki %lld dk",
+    "de": "Heutiger Schritt gehört · der nächste: %lld Min."
+  },
+  "paths.lockedNext %lld %lld": {
+    "en": "Continues with Premium · step %lld, %lld min",
+    "tr": "Devamı Premium ile · %lld. adım, %lld dk",
+    "de": "Weiter mit Premium · Schritt %lld, %lld Min."
+  },
+  "paths.nextPathName %@": {
+    "en": "Next path: %@",
+    "tr": "Sıradaki yol: %@",
+    "de": "Nächster Hörweg: %@"
+  },
+  "paths.nextPath": {
+    "en": "Next path",
+    "tr": "Sıradaki yol",
+    "de": "Ein nächster Hörweg"
+  },
+  "paths.voice.progress %@ %lld %lld": {
+    "en": "%@, %lld of %lld steps listened",
+    "tr": "%@, dinlenen adım: %lld / %lld",
+    "de": "%@, %lld von %lld Schritten gehört"
+  },
+  "paths.cover": {
+    "en": "Cover",
+    "tr": "Kapak",
+    "de": "Titelbild",
+    "comment": "before the painting's credit: 'Cover: Turner, …'"
+  },
+  "paths.section.about": {
+    "en": "On this path",
+    "tr": "Bu yolda",
+    "de": "Auf diesem Hörweg"
+  },
+  "paths.section.learn": {
+    "en": "What you will hear",
+    "tr": "Neler duyacaksınız",
+    "de": "Was Sie hören werden"
+  },
+  "paths.section.steps": {
+    "en": "Steps",
+    "tr": "Adımlar",
+    "de": "Schritte"
+  },
+  "paths.step %lld %lld": {
+    "en": "Step %lld · %lld min",
+    "tr": "%lld. adım · %lld dk",
+    "de": "Schritt %lld · %lld Min.",
+    "comment": "step number, minutes"
+  },
+  "paths.listened": {
+    "en": "Listened",
+    "tr": "Dinlendi",
+    "de": "Gehört"
+  },
+  "paths.listenedOn %@": {
+    "en": "Listened · %@",
+    "tr": "Dinlendi · %@",
+    "de": "Gehört · %@",
+    "comment": "date"
+  },
+  "paths.note.open": {
+    "en": "The steps have an order, but none is locked; open any one you like.",
+    "tr": "Adımlar sıralıdır ama kilitli değildir; dilediğiniz adımı açabilirsiniz.",
+    "de": "Die Schritte haben eine Reihenfolge, aber keiner ist gesperrt; öffnen Sie, welchen Sie möchten."
+  },
+  "paths.note.premium": {
+    "en": "The first step is free; the others come with Premium.",
+    "tr": "İlk adım ücretsizdir; diğerleri Premium’dadır.",
+    "de": "Der erste Schritt ist kostenlos; die übrigen gehören zu Premium."
+  },
+  "paths.reset": {
+    "en": "Reset progress",
+    "tr": "İlerlemeyi sıfırlayın",
+    "de": "Fortschritt zurücksetzen"
+  },
+  "paths.reset.confirm": {
+    "en": "Delete your progress on this path?",
+    "tr": "Bu yoldaki ilerlemeniz silinsin mi?",
+    "de": "Ihren Fortschritt auf diesem Hörweg löschen?"
+  },
+  "paths.begin": {
+    "en": "Begin with step 1",
+    "tr": "1. adımla başlayın",
+    "de": "Mit Schritt 1 beginnen"
+  },
+  "paths.continueStep %lld": {
+    "en": "Continue with step %lld",
+    "tr": "%lld. adıma devam edin",
+    "de": "Weiter mit Schritt %lld"
+  },
+  "paths.again": {
+    "en": "Listen again",
+    "tr": "Yeniden dinleyin",
+    "de": "Noch einmal hören"
+  },
+  "paths.continuePremium": {
+    "en": "Continue with Premium",
+    "tr": "Premium ile devam edin",
+    "de": "Mit Premium fortfahren"
+  },
+  "paths.step.header %@ %lld %lld": {
+    "en": "%@ · %lld of %lld",
+    "tr": "%@ · %lld / %lld",
+    "de": "%@ · %lld von %lld",
+    "comment": "path name, step number, all steps"
+  },
+  "paths.step.minutes %lld": {
+    "en": "%lld minutes",
+    "tr": "%lld dakika",
+    "de": "%lld Minuten"
+  },
+  "paths.step.why": {
+    "en": "Why this, now",
+    "tr": "Neden şimdi bu",
+    "de": "Warum das jetzt"
+  },
+  "paths.step.inMovement": {
+    "en": "In this movement",
+    "tr": "Bu bölümde",
+    "de": "In diesem Satz"
+  },
+  "paths.step.end": {
+    "en": "End of the step",
+    "tr": "Adımın sonu",
+    "de": "Ende des Schritts"
+  },
+  "paths.step.next %lld": {
+    "en": "Next step · %lld min",
+    "tr": "Sıradaki adım · %lld dk",
+    "de": "Nächster Schritt · %lld Min.",
+    "comment": "minutes"
+  },
+  "paths.step.go %lld": {
+    "en": "Go to step %lld",
+    "tr": "%lld. adıma geçin",
+    "de": "Weiter zu Schritt %lld"
+  },
+  "paths.step.tomorrow": {
+    "en": "Leave it for tomorrow",
+    "tr": "Yarına bırakın",
+    "de": "Auf morgen verschieben"
+  },
+  "paths.step.finish": {
+    "en": "Finish the path",
+    "tr": "Yolu tamamlayın",
+    "de": "Hörweg abschließen"
+  },
+  "paths.step.hint": {
+    "en": "If you have listened, mark it; your path goes on from here.",
+    "tr": "Dinlediyseniz işaretleyin; yolunuz buradan devam eder.",
+    "de": "Wenn Sie zugehört haben, markieren Sie es; Ihr Hörweg geht hier weiter."
+  },
+  "paths.step.hintLast": {
+    "en": "The last step of the path. If you have listened, mark it.",
+    "tr": "Yolun son adımı. Dinlediyseniz işaretleyin.",
+    "de": "Der letzte Schritt des Hörwegs. Wenn Sie zugehört haben, markieren Sie es."
+  },
+  "paths.step.mark": {
+    "en": "I’ve listened",
+    "tr": "Dinledim",
+    "de": "Gehört"
+  },
+  "paths.step.undo": {
+    "en": "Undo",
+    "tr": "Geri al",
+    "de": "Zurücknehmen"
+  },
+  "paths.step.openPiece": {
+    "en": "Open the whole piece",
+    "tr": "Eserin tamamını açın",
+    "de": "Das ganze Werk öffnen"
+  },
+  "paths.end.title": {
+    "en": "Path completed",
+    "tr": "Yol tamamlandı",
+    "de": "Hörweg abgeschlossen"
+  },
+  "paths.end.library": {
+    "en": "The pieces on this path are in the Library",
+    "tr": "Bu yoldaki eserler Kitaplık’ta",
+    "de": "Die Werke dieses Hörwegs in der Bibliothek"
+  },
+  "paths.end.premium": {
+    "en": "The first step of the next path is free; every path comes with Premium.",
+    "tr": "Sıradaki yolun ilk adımı ücretsiz; bütün yollar Premium’da.",
+    "de": "Der erste Schritt des nächsten Hörwegs ist kostenlos; alle Hörwege gehören zu Premium."
+  },
+  "paths.capsule.step %@ %lld": {
+    "en": "%@ · Step %lld",
+    "tr": "%@ · %lld. adım",
+    "de": "%@ · Schritt %lld",
+    "comment": "path name, step number"
+  },
+  "paths.lock.title": {
+    "en": "The rest of this path is in Premium",
+    "tr": "Bu yolun devamı Premium’da",
+    "de": "Die weiteren Schritte gehören zu Premium"
+  },
+  "paths.lock.message %@": {
+    "en": "The first step of every path and the whole “%@” path are free. The other steps, and the full guide to every piece, come with Premium.",
+    "tr": "Her yolun ilk adımı ve “%@” yolunun tamamı ücretsiz. Diğer adımları, eserlerin bütün rehberleriyle birlikte Premium ile dinleyebilirsiniz.",
+    "de": "Der erste Schritt jedes Hörwegs und der ganze Hörweg „%@“ sind kostenlos. Die übrigen Schritte und die vollständigen Hörführer aller Werke gehören zu Premium.",
+    "comment": "name of the free path"
+  },
+  "paths.lock.seePremium": {
+    "en": "See Premium",
+    "tr": "Premium’u gör",
+    "de": "Premium ansehen"
+  },
+  "paths.lock.notNow": {
+    "en": "Not now",
+    "tr": "Şimdi değil",
+    "de": "Nicht jetzt"
+  },
+  "paths.remind.title": {
+    "en": "Shall we remind you tomorrow?",
+    "tr": "Yarın hatırlatalım mı?",
+    "de": "Sollen wir Sie morgen erinnern?"
+  },
+  "paths.remind.body %@": {
+    "en": "At %@, and only if you haven’t listened to that day’s step yet.",
+    "tr": "Saat %@’de, yalnızca o günün adımını dinlemediyseniz.",
+    "de": "Um %@ Uhr, und nur wenn Sie den Schritt des Tages noch nicht gehört haben.",
+    "comment": "time, 20:00"
+  },
+  "paths.remind.yes": {
+    "en": "Remind me",
+    "tr": "Hatırlatın",
+    "de": "Erinnern"
+  },
+  "paths.remind.no": {
+    "en": "No, thanks",
+    "tr": "Gerek yok",
+    "de": "Nein, danke"
+  },
+  "paths.remind.on": {
+    "en": "We’ll remind you. You can change the time in Settings › Reminders.",
+    "tr": "Hatırlatacağız. Saati Ayarlar › Hatırlatmalar’dan değiştirebilirsiniz.",
+    "de": "Wir erinnern Sie. Die Uhrzeit können Sie unter Einstellungen › Erinnerungen ändern."
+  },
+  "paths.notification.a.title": {
+    "en": "Your next step is ready",
+    "tr": "Sıradaki adım hazır",
+    "de": "Ihr nächster Schritt ist da"
+  },
+  "paths.notification.a.body %@ %lld %@ %lld": {
+    "en": "%1$@, step %2$lld: %3$@. %4$lld minutes.",
+    "tr": "%1$@, %2$lld. adım: %3$@. %4$lld dakika.",
+    "de": "%1$@, Schritt %2$lld: %3$@. %4$lld Minuten.",
+    "comment": "path name, step number, step title, minutes"
+  },
+  "paths.notification.b.title %lld": {
+    "en": "Do you have %lld minutes?",
+    "tr": "%lld dakikanız var mı?",
+    "de": "Haben Sie %lld Minuten?"
+  },
+  "paths.notification.b.body %@ %@ %lld": {
+    "en": "%@ %@, step %lld.",
+    "tr": "%@ %@, %lld. adım.",
+    "de": "%@ %@, Schritt %lld.",
+    "comment": "one-line teaser ending in a full stop, path name, step number"
+  }
+}

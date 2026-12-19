@@ -254,6 +254,13 @@ final class AppDelegate: NSObject, UIApplicationDelegate, UNUserNotificationCent
             await MainActor.run { DeepLinks.shared.open(url) }
             return
         }
+        // The listening path's reminder opens its step (PathReminder puts the link there).
+        if !(response.notification.request.trigger is UNPushNotificationTrigger),
+           response.actionIdentifier == UNNotificationDefaultActionIdentifier,
+           let link = content.userInfo["link"] as? String, let url = URL(string: link) {
+            await MainActor.run { DeepLinks.shared.open(url) }
+            return
+        }
         guard response.notification.request.trigger is UNPushNotificationTrigger,
               response.actionIdentifier == UNNotificationDefaultActionIdentifier else { return }
         PushNotifications.shared.opened(userInfo: content.userInfo)

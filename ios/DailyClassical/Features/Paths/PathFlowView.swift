@@ -37,9 +37,12 @@ private struct PathPage: View {
     let route: PathRoute
     var isRoot = false
     @Environment(AppRouter.self) private var router
+    @Environment(PathStore.self) private var store
+    @Environment(ContentStore.self) private var content
+    @Environment(EntitlementStore.self) private var entitlements
 
     var body: some View {
-        content
+        page
             .navigationBarBackButtonHidden(closes)
             .toolbar {
                 if closes {
@@ -55,18 +58,41 @@ private struct PathPage: View {
         if isRoot { return true }
         switch route {
         case .path: return true
-        case .step, .end: return !router.pathHasPage
+        case .step(let id, let i):
+            // Needs Premium: the path's page is on screen already (PathStepGate).
+            if let path = store.path(id), store.isLocked(path, i, premium: entitlements.isPremium, content: content) { return true }
+            return !router.pathHasPage
+        case .end: return !router.pathHasPage
         case .list, .piece: return false
         }
     }
 
-    @ViewBuilder private var content: some View {
+    @ViewBuilder private var page: some View {
         switch route {
         case .list: PathsListScreen()
         case .path(let id): PathScreen(pathID: id)
-        case .step(let id, let i): PathStepScreen(pathID: id, index: i)
+        case .step(let id, let i): PathStepGate(pathID: id, index: i)
         case .end(let id): PathEndScreen(pathID: id)
         case .piece(let id): PieceScreen(id: id)
+        }
+    }
+}
+
+/// A step opened by a link that needs Premium shows its path's page instead. Once on screen a step
+/// stays (midnight changes today's piece; nobody loses the page they are reading).
+private struct PathStepGate: View {
+    let pathID: String
+    let index: Int
+    @Environment(PathStore.self) private var store
+    @Environment(ContentStore.self) private var content
+    @Environment(EntitlementStore.self) private var entitlements
+    @State private var opened = false
+
+    var body: some View {
+        if !opened, let path = store.path(pathID), store.isLocked(path, index, premium: entitlements.isPremium, content: content) {
+            PathScreen(pathID: pathID)
+        } else {
+            PathStepScreen(pathID: pathID, index: index).onAppear { opened = true }
         }
     }
 }
@@ -112,7 +138,7 @@ extension AppRouter {
         ((pathRoot.map { [$0] } ?? []) + pathStack.map(pathRoute)).contains { if case .path = $0 { true } else { false } }
     }
 
-    /// "Bütün yollar": the list on Keşfet, whichever tab the cover was opened from.
+    /// "All paths": the list on Keşfet, whichever tab the cover was opened from.
     func showAllPaths() {
         searchQuery = ""
         searchPath = NavigationPath([PathRoute.list])

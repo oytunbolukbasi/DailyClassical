@@ -12,8 +12,9 @@ Her gün bir klasik eser: müzik çalarken okunan bir dinleme rehberi ve eserle 
 - **Ara / Keşfet:** Sekme boşken Keşfet'tir: Günün Quiz'i ve Bestecinin Serüveni kartları, altında Besteciler, Dönemler, Türler. Gezinmek herkese açık; arama Premium.
 - **Günün Quiz'i:** Günde 5 soru, ilkleri günün eserinden; herkese ücretsiz. Hızlı quiz Premium. Yumuşak seri (kaçan gün sıfırlar), ayrı quiz bildirimi. İlerleme yalnız cihazda.
 - **Bestecinin Serüveni:** Besteci hayatlarından anlar ve müzik efsaneleri, hikâye görünümünde. Her bestecinin bir anı ve bütün efsaneler ücretsiz, gerisi Premium.
+- **Dinleme Yolları (iOS 1.8):** sekiz yol, 46 adım; her adım bir eserin tek bölümü (6–16 dk). "İlk hafta" tamamen ücretsiz, diğerlerinde 1. adım ücretsiz; adımın eseri o günün eseriyse adım o gün açık. İlerleme cihazda, giriş yapılmışsa hesapla eşitlenir. 20:00 bildirimi ilk "Dinledim"den sonra sorulur, üç gün dinlenmezse susar. Bugün'de sürmekte olan yolun kapsülü; hiç başlamayana "İlk hafta" kapsülü (yeni kullanıcı 7 gün, 1.8'e güncelleyen 3 gün).
 - **Doğum günleri:** Bestecinin doğum gününde bütün eserleri o gün herkese açık.
-- **Premium:** geçmiş eserlerin tamamı, arama, tablonun duvar kâğıdı olarak kaydedilmesi, hızlı quiz, Serüven'in tamamı. Ömür boyu ₺699,99 (non-consumable `co.dailyclassical.premium.lifetime`), aylık ₺129,99 + 3 gün ücretsiz deneme (`co.dailyclassical.premium.monthly`, grup `Premium`). RevenueCat: entitlement `premium`, offering `default` (`$rc_lifetime`, `$rc_monthly`); uygulamada yalnızca public `appl_` anahtarı (`project.yml` › `REVENUECAT_API_KEY`). Android'de satın alma henüz yok.
+- **Premium:** geçmiş eserlerin tamamı, arama, tablonun duvar kâğıdı olarak kaydedilmesi, hızlı quiz, Serüven'in tamamı, Dinleme Yolları'nın bütün adımları (1.8). Ömür boyu ₺699,99 (non-consumable `co.dailyclassical.premium.lifetime`), aylık ₺129,99 + 3 gün ücretsiz deneme (`co.dailyclassical.premium.monthly`, grup `Premium`). RevenueCat: entitlement `premium`, offering `default` (`$rc_lifetime`, `$rc_monthly`); uygulamada yalnızca public `appl_` anahtarı (`project.yml` › `REVENUECAT_API_KEY`). Android'de satın alma henüz yok.
 - **Hesap (isteğe bağlı):** e-posta + 6 haneli kod ya da (iOS) Apple ile giriş; favoriler sunucuda. Hesap uygulamadan ya da e-postayla silinir.
 - **Bildirimler:** günlük eser ve quiz hatırlatmaları cihazda yerel olarak planlanır. Kampanya push'ları ve uygulama içi kartlar kendi sunucumuzdan (`/admin` › Engage, APNs).
 - **Widget (iOS):** küçük/orta/büyük, açık/koyu/renklendirilmiş; kendi akışını (`GET /v1/widget`) çeker, internetsiz çalışır.
@@ -25,6 +26,7 @@ Her gün bir klasik eser: müzik çalarken okunan bir dinleme rehberi ve eserle 
 | --- | --- | --- |
 | Bugün, eser sayfası, Kitaplık, Keşfet, arama, sözlük | Var | Var |
 | Quiz, Serüven, yerel hatırlatmalar | Var | Var |
+| Dinleme Yolları | 1.8 | Yok (herkese açık ilk sürümden önce planlı) |
 | E-postayla hesap, favoriler | Var | Var |
 | Apple ile giriş | Var | Yok (web üzerinden, planlı); Google ile giriş planlı |
 | Satın alma | StoreKit 2 + RevenueCat | Yok; geçici paywall ve test Premium'u var, production'dan önce Play Billing |
@@ -42,7 +44,7 @@ Yeni bir özellik tasarlanırken ikisi de düşünülür; birinde eksik kalan bu
 | `ios/` | SwiftUI uygulaması, widget, bildirim eklentisi; proje XcodeGen ile `ios/project.yml`'den |
 | `android/` | Kotlin / Compose uygulaması. Şimdilik yalnız `feature/android` dalında, `main`'de yok |
 | `backend/` | API, yönetim paneli, tanıtım sayfası (`site/`), hukuk metinleri (`legal/`), Claude KPI bağlantısı; Railway'de |
-| `content/` | İçeriğin kaynağı: `en|tr|de/pieces/<id>.md`, `glossary.md`, `composers.yaml`, `paintings.yaml`, `app-images.yaml`, `schedule.yaml`, `quiz/`, `seruven/`, `research/` (eser başına doğrulama notları, birleştirme betikleri) |
+| `content/` | İçeriğin kaynağı: `en|tr|de/pieces/<id>.md`, `glossary.md`, `composers.yaml`, `paintings.yaml`, `app-images.yaml`, `schedule.yaml`, `quiz/`, `seruven/`, `paths/` (Dinleme Yolları), `research/` (eser başına doğrulama notları, birleştirme betikleri) |
 | `design/` | Uygulama ikonu, SVG ikon seti (`icons/`), mağaza görselleri (`app-store/`), e-posta önizlemeleri, tanıtım sayfası ve quiz/Serüven tasarımı |
 | `marketing/` | Instagram gönderi ve hikâye kaynakları, kampanya görselleri |
 | `project-knowledge/` | Dokümanlar |
@@ -54,7 +56,7 @@ Yeni bir özellik tasarlanırken ikisi de düşünülür; birinde eksik kalan bu
 | iOS | Swift 6 (strict concurrency, varsayılan `MainActor`), SwiftUI, WidgetKit, StoreKit 2; en düşük iOS 26, iOS 27 SDK. Paketler: RevenueCat 5, Meta SDK 18 (yalnız `FacebookCore`). XcodeGen |
 | Android | Kotlin 2.5, Jetpack Compose (Material 3), Navigation Compose, DataStore, kotlinx.serialization, OkHttp 5, Coil 3; AGP 9.5, Gradle 9.9, Java 17. `minSdk` 28, `targetSdk` 36, `compileSdk` 37 |
 | Backend | Node ≥ 22, TypeScript 7 (`tsx` ile çalışır, derleme adımı yok), Hono 4, Drizzle ORM + `postgres`, Zod 4, jose (JWT). Testler `node:test` |
-| Veritabanı | Neon Postgres (ABD doğu); migration'lar `backend/drizzle/`, son migration 0028 |
+| Veritabanı | Neon Postgres (ABD doğu); migration'lar `backend/drizzle/`, son migration 0029 |
 | Barındırma | Railway (API ve site); Cloudflare (DNS, `dailyclassical-apex` Worker, Email Routing) |
 | Servisler | Resend (e-posta), APNs (push), RevenueCat (satın alma), Meta (reklam ölçümü). Üçüncü taraf analitik yok |
 | CI | GitHub Actions: `backend.yml` (tip kontrolü, test, içerik derleme), `content-publish.yml` (production içerik yayını) |
@@ -66,9 +68,9 @@ Sürüm numaralarının kaynağı kod: `ios/project.yml`, `android/gradle/libs.v
 - **Alan adları:** `api.dailyclassical.co` (API, Railway); `www.dailyclassical.co` aynı servis: `/` tanıtım sayfası, `/support`, `/privacy`, `/terms`, `/imprint`, `/contact`, `/app` ve `/coda` (sayılan App Store yönlendirmeleri), `/admin`, `/mcp`. Kök alan adı Cloudflare'de: `dailyclassical-apex` Worker'ı (`backend/cloudflare/apex-worker.js`) Apple'ın reklam raporlarını API'ye iletir, gerisini `www`'ye yönlendirir.
 - **Veritabanı:** Lokal `backend/.env` Neon'un `dev` branch'ine bağlı; production'a yalnızca Railway (deploy öncesi migration) ve `content-publish` GitHub Action'ı yazar. Plan: Launch (18 Aralık 2026'dan beri), işlem süresine göre ücret; 5 dakika sorgu gelmezse uyur, o yüzden arka planda sık sorgu atan döngü yazılmaz (`lib/push-clock.ts`).
 - **E-posta:** Resend; gönderen `EMAIL_FROM`. İletişim adresi `hello@dailyclassical.co` (Cloudflare Email Routing).
-- **Yönetim paneli:** `www.dailyclassical.co/admin`. Giriş, `ADMIN_EMAILS`'teki adrese gelen 6 haneli kodla; `/admin`'e sınırlı imzalı çerez. Bölümler: Dashboard (kullanıcı, Premium, aktif kullanıcı grafiği, quiz ve Serüven sayaçları, reklamdan gelen indirmeler, çökme raporları), takvim, katalog, Engage (push kampanyaları, uygulama içi kartlar, sürümler, test cihazları).
+- **Yönetim paneli:** `www.dailyclassical.co/admin`. Giriş, `ADMIN_EMAILS`'teki adrese gelen 6 haneli kodla; `/admin`'e sınırlı imzalı çerez. Bölümler: Dashboard (kullanıcı, Premium, aktif kullanıcı grafiği, quiz, Serüven ve Dinleme Yolları sayaçları, reklamdan gelen indirmeler, çökme raporları), takvim, katalog, Engage (push kampanyaları, uygulama içi kartlar, sürümler, test cihazları).
 - **Claude KPI bağlantısı:** `https://www.dailyclassical.co/mcp` (`src/routes/kpi-connector.ts`). Salt okunur MCP sunucusu, tek araç `get_kpis`: yalnız toplam sayılar. OAuth 2.1 + PKCE, yalnız Claude'un geri dönüş adresi kabul edilir, izin ekranı `/admin/connect`. Jetonlar saklanmaz; erişim, adres `ADMIN_EMAILS`'ten çıkarılınca kesilir.
-- **Anonim sayaç:** iOS uygulaması (`Core/Services/Analytics.swift`) ilk açılışta rastgele bir kurulum kimliği üretir; açılan günleri, eser açılışlarını, Spotify dokunuşlarını, quiz ve Serüven olaylarını `POST /v1/events`'e yollar (reklam kimliği yok; Xcode/TestFlight build'leri `test` işaretli ve sayılmaz). 400 günden eski satırlar silinir. Push token'ları kurulum kimliğiyle, giriş yapılmışsa hesapla birlikte saklanır. Paywall açılışları iOS 1.8'den itibaren (`paywall_activity`). Sunucunun tanımadığı bir olay türü bütün paketi 400 ile düşürür: yeni tür önce sunucuda yayınlanır.
+- **Anonim sayaç:** iOS uygulaması (`Core/Services/Analytics.swift`) ilk açılışta rastgele bir kurulum kimliği üretir; açılan günleri, eser açılışlarını, Spotify dokunuşlarını, quiz ve Serüven olaylarını `POST /v1/events`'e yollar (reklam kimliği yok; Xcode/TestFlight build'leri `test` işaretli ve sayılmaz). 400 günden eski satırlar silinir. Push token'ları kurulum kimliğiyle, giriş yapılmışsa hesapla birlikte saklanır. Paywall açılışları (`paywall_activity`) ve yol olayları (`path_activity`: açma, adım, "Dinledim", bitirme) iOS 1.8'den itibaren. Sunucunun tanımadığı bir olay türü bütün paketi 400 ile düşürür: yeni tür önce sunucuda yayınlanır.
 - **Mesaj hedeflemesi:** push ve uygulama içi kartlar kitleye ek olarak dört filtreyle daraltılabilir (`src/lib/segments.ts`): yeni indirenler, uzun süredir açmayanlar, bildirimi açık olmayanlar, çok okuyanlar. Bir kuruluma haftada en fazla bir yeni kart verilir (`in_app_deliveries`).
 - **Çökme raporları:** MetricKit → `POST /v1/diagnostics`; 180 gün sonra silinir.
 - **Railway değişkenleri** (tam liste ve açıklamalar `backend/src/env.ts`):
@@ -103,6 +105,7 @@ npm run typecheck
 | İçerik | `GET /today`, `/pieces`, `/pieces/:id`, `/schedule`, `/glossary`, `/composers`, `/widget`, `/config` |
 | Test cihazı | `GET /catalogue`, `/catalogue/:id` (bütün katalog; yalnız doğrulanmış test cihazı) |
 | Quiz, Serüven | `GET /quiz/today`, `/quiz/day/:date`, `/quiz/quick`, `/seruven`, `/seruven/:id` |
+| Dinleme Yolları | `GET /paths`; hesapla `GET|PUT /path-progress`, `DELETE /path-progress/:pathId`, `DELETE /path-progress/:pathId/:step` |
 | Hesap | `POST /auth/register`, `/auth/verify`, `/auth/verify/resend`, `/auth/login`, `/auth/password-reset`, `/auth/password-reset/confirm`, `/auth/apple`, `/auth/google` (Android); `GET|DELETE /me`; `POST /me/email`, `/me/email/confirm`, `/me/email/resend`; `GET /favourites`, `PUT|DELETE /favourites/:pieceId` |
 | Olaylar | `POST /events`, `/diagnostics` |
 | Push ve kartlar | `POST /push/devices`, `/push/opened`, `/push/test-device`; `GET /messages`, `POST /messages/:id/event` |
@@ -114,7 +117,7 @@ Auth POST'ları IP ve e-posta başına sınırlı (429 `rate_limited`, `Retry-Af
 
 | Betik | Ne yapar |
 | --- | --- |
-| `npm run content:build` | Markdown ve YAML → `content/build/<dil>.json`, `backend/data/{quiz,seruven}-<dil>.json`; `!` uyarısı olmamalı |
+| `npm run content:build` | Markdown ve YAML → `content/build/<dil>.json`, `backend/data/{quiz,seruven,paths}-<dil>.json` ve uygulamaya gömülü `FeatureFixtures/<dil>/paths.json`; `!` uyarısı olmamalı |
 | `npm run db:seed` | İçerik, besteciler ve `schedule.yaml` |
 | `npm run fixtures` | iOS uygulamasına gömülü offline/önizleme verisi |
 | `npm run images [-- --only <id>]` | Orijinalleri indirir (önbellek, git dışı), HEIC `hero` (kısa kenar 1800) / `thumb` (300) / `full` (4000, zoom için) yazar. Kırpılmış master `<id>.source.jpg` olarak durur; yaml'da "Do not pass --refresh" notu olanlarda `--refresh` kullanılmaz |
@@ -443,12 +446,13 @@ System TabView: **Today · Library · Settings** + **Search** (`Tab(role: .searc
 - **Search / Discover (Keşfet):** before anything is typed, two round tiles (Daily Quiz, Bestecinin Serüveni), then the plates Composers, Eras, Forms. Browsing is open to everyone; typing is Premium.
 - **Daily Quiz:** full-screen cover. Intro → five questions with an explanation after each answer → result with streak and stats. Quiz copy says "sen" (DE "du").
 - **Bestecinin Serüveni** (DE "Lebenswege"): home, one composer's moments, all myths; a moment opens in a full-screen story viewer (auto-advance 6 s, hold to pause, swipe down to close).
+- **Listening Paths** (1.8): full-screen cover with its own ✕. All paths → one path (steps, progress dots) → a step (painting, why now, in this movement, stops, things to notice, "Dinledim") → end page. ‹ from a step always goes to the path page. A locked step opens a sheet, then the paywall.
 - **Today:** full-bleed painting under the status bar; glass date chip (day numeral + WEEKDAY / MONTH YEAR) at safe top + 11; clear-glass "Start listening" on the painting's lower edge; caption with a 14 pt dash, composer link ›, title, italic hook, meta "1893 · About 46 minutes · 4 movements". Pages back through earlier days; pulling up opens the piece page.
 - **Piece page** (no tab bar): painting → caption → header (composer ›, title, meta, hook) → The big picture → Movements table (rows jump) → per movement: summary, Main ideas, Listening stops, Things to notice, In this recording → Threads → Recommended recordings → Sources and credits. Nav: back | heart, expand. Once Movement I scrolls under the bar: back | movement switcher (I–VI) | glossary, and the floating "Open in Spotify" hides for good.
 - **Sheets:** glossary term (small detent, "See all terms in Library ›"); Recordings (medium; first row = reference recording the stops follow); Composer (large: portrait, facts card, bio, "In DailyClassical"); sign-in prompt (medium); Create account / Sign in / Reset password / Check your email (large, solid).
 - **Library:** large title, glass segmented All pieces | Favourites, filter chips (Form, Composer, Era menus; Glossary link). Glossary: A–Z list with index rail and search field.
-- **Paywall:** full-screen cover, Friedrich *Wanderer above the Sea of Fog* on top, "More of this.", four benefit lines (library, missed days, search, wallpaper), two plan cards (Monthly with the trial preselected; "BEST VALUE" badge on Lifetime), solid CTA, Restore, Terms / Privacy.
-- **Settings:** ACCOUNT · READING (Reminders: piece of the day and Daily Quiz, Theme, Language, Home Screen widget) · PREMIUM (status, Restore, Redeem a code) · PRIVACY (Ad measurement) · ABOUT (About and credits, Painting and recording sources); the Test section shows in Xcode builds, and in TestFlight after seven taps on the version row. Detail pages hide the tab bar. Account: Email, Change password | Sign out | Delete account (native alert).
+- **Paywall:** full-screen cover, Friedrich *Wanderer above the Sea of Fog* on top, "More of this.", benefit lines (library, missed days, search, wallpaper, Listening Paths), two plan cards (Monthly with the trial preselected; "BEST VALUE" badge on Lifetime), solid CTA, Restore, Terms / Privacy.
+- **Settings:** ACCOUNT · READING (Reminders: piece of the day, Daily Quiz and Listening Path, Theme, Language, Home Screen widget) · PREMIUM (status, Restore, Redeem a code) · PRIVACY (Ad measurement) · ABOUT (About and credits, Painting and recording sources); the Test section shows in Xcode builds, and in TestFlight after seven taps on the version row. Detail pages hide the tab bar. Account: Email, Change password | Sign out | Delete account (native alert).
 - **Artwork viewer:** always black, aspect-fit, pinch / double-tap zoom to the tapped point, caption (artist, italic title + year, medium · collection · rights); wallpaper button (Premium).
 - **States** on every data screen: loading (skeleton), empty, offline (only for `APIError.offline`; other errors "Something went wrong"), locked.
 

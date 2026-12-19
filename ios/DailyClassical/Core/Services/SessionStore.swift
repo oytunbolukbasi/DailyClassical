@@ -15,7 +15,7 @@ final class SessionStore {
     private(set) var accountPremium = UserDefaults.standard.bool(forKey: "accountPremium") {
         didSet { UserDefaults.standard.set(accountPremium, forKey: "accountPremium") }
     }
-    /// False for Sign in with Apple accounts without a password: their email comes from Apple.
+    /// False for Sign in with Apple accounts without a password.
     private(set) var accountHasPassword = UserDefaults.standard.object(forKey: "accountHasPassword") as? Bool ?? true {
         didSet { UserDefaults.standard.set(accountHasPassword, forKey: "accountHasPassword") }
     }
@@ -81,8 +81,8 @@ final class SessionStore {
         try await api.requestPasswordReset(email: email, language: language)
     }
 
-    /// Change of address, step 1 (needs the current password).
-    func requestEmailChange(to newEmail: String, password: String, language: String) async throws {
+    /// Change of address, step 1 (with the current password, if the account has one).
+    func requestEmailChange(to newEmail: String, password: String?, language: String) async throws {
         guard let token else { throw APIError.unauthorized }
         try await api.requestEmailChange(to: newEmail, password: password, token: token, language: language)
     }
@@ -112,6 +112,7 @@ final class SessionStore {
         guard let token else { return }
         try await api.deleteAccount(token: token)
         signOut()
+        PathStore.shared.accountDeleted()
     }
 
     func refreshFavourites() async {
@@ -119,6 +120,33 @@ final class SessionStore {
         do {
             let list = try await api.favourites(token: token)
             favourites = Dictionary(list.map { ($0.pieceId, $0.createdAt) }, uniquingKeysWith: { a, _ in a })
+        } catch APIError.unauthorized {
+            signOut()
+        } catch {}
+    }
+
+    // MARK: Listening Paths
+
+    private var syncingPaths = false
+
+    /// Keeps the path progress in step with the account: what was taken back here goes first, then the
+    /// steps listened to since, and the answer is everything the account has. Offline or signed out,
+    /// the steps wait on the device. DailyClassicalApp calls it at launch, after signing in and after
+    /// every change.
+    func syncPaths(_ store: PathStore = .shared) async {
+        guard let token, let userID, !syncingPaths else { return }
+        syncingPaths = true
+        defer { syncingPaths = false }
+        store.prepareSync(for: userID)
+        do {
+            for item in store.pendingRemovals {
+                try await api.removePathProgress(item, token: token)
+                store.didRemove(item)
+            }
+            let steps = store.pendingSteps
+            let all = try await api.pathProgress(adding: steps, token: token)
+            guard self.userID == userID else { return }  // signed out meanwhile
+            store.apply(remote: all, sent: steps)
         } catch APIError.unauthorized {
             signOut()
         } catch {}

@@ -33,5 +33,20 @@
     "en": "The quiz notification comes at its own time, separate from the piece of the day. You can turn it off whenever you like; your streak doesn’t depend on it.",
     "tr": "Quiz bildirimi günün eserinden ayrı bir saatte gelir. Dilediğiniz zaman kapatabilirsiniz; seriniz bildirime bağlı değildir.",
     "de": "Die Quiz-Mitteilung kommt zu einer eigenen Uhrzeit, getrennt vom Werk des Tages. Sie können sie jederzeit ausschalten; Ihre Serie hängt nicht davon ab."
+  },
+  "settings.reminders.paths": {
+    "en": "Listening path",
+    "tr": "Dinleme yolu",
+    "de": "Hörweg"
+  },
+  "settings.pathReminder": {
+    "en": "Next step reminder",
+    "tr": "Sıradaki adım hatırlatması",
+    "de": "Erinnerung an den nächsten Schritt"
+  },
+  "settings.reminders.paths.footer": {
+    "en": "Comes only while a path is in progress and you haven’t listened to that day’s step. It stops on its own when the path ends, or after a few days without listening.",
+    "tr": "Yalnızca bir yol sürerken ve o günün adımını dinlemediyseniz gelir. Yol bitince ya da birkaç gün dinlemezseniz kendiliğinden susar.",
+    "de": "Kommt nur, solange ein Hörweg läuft und Sie den Schritt des Tages noch nicht gehört haben. Sie verstummt von selbst, wenn der Hörweg endet oder Sie einige Tage nicht hören."
   }
 }

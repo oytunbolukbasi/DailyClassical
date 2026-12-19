@@ -194,7 +194,7 @@ private struct TodayContent: View {
                                 if Calendar.current.isDateInToday(date), !content.birthdayComposers.isEmpty {
                                     BirthdayCapsule(composers: content.birthdayComposers)
                                 } else if Calendar.current.isDateInToday(date) {
-                                    // Dinleme Yolları (test build): the running path's next step.
+                                    // Dinleme Yolları (1.8): the running path's next step, or the free path.
                                     PathTodayCapsule()
                                 }
                             }
