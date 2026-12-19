@@ -4,9 +4,11 @@ import { HTTPException } from "hono/http-exception";
 import { z } from "zod";
 import { db } from "../db/client.js";
 import { emailChangeCodes, emailVerificationCodes, favourites, type Locale, locales, passwordResetTokens, pieces, users } from "../db/schema.js";
+import { env } from "../env.js";
 import { exchangeAppleCode, revokeAppleToken, verifyAppleIdentityToken } from "../lib/apple.js";
 import { type AuthVars, hashPassword, issueToken, requireUser, verifyPassword } from "../lib/auth.js";
 import { sendEmailChangeCodeEmail, sendEmailChangedEmail, sendPasswordResetEmail, sendVerificationCodeEmail, sendWelcomeEmail } from "../lib/email.js";
+import { googleLink, verifyGoogleIdToken } from "../lib/google.js";
 import { requestLocale } from "../lib/locale.js";
 import { enforceRateLimit, overRateLimit } from "../lib/rate-limit.js";
 import { generateResetToken, hashResetToken, resetTokenExpiry } from "../lib/reset-token.js";
@@ -30,13 +32,14 @@ async function body<T extends z.ZodTypeAny>(req: Request, schema: T): Promise<z.
 type UserRow = typeof users.$inferSelect;
 
 /** What the app needs about the signed-in account. */
-function userPayload(u: Pick<UserRow, "id" | "email" | "compPremiumUntil" | "appleSub" | "passwordHash">) {
+function userPayload(u: Pick<UserRow, "id" | "email" | "compPremiumUntil" | "appleSub" | "googleSub" | "passwordHash">) {
   return {
     id: u.id,
     email: u.email,
     premium: !!u.compPremiumUntil && u.compPremiumUntil.getTime() > Date.now(),
     apple: !!u.appleSub,
-    // Sign in with Apple accounts without one can't change their email (it comes from Apple).
+    google: !!u.googleSub,
+    // Apple and Google accounts without one can't change their email (it comes from there).
     password: !!u.passwordHash,
   };
 }
@@ -203,6 +206,50 @@ account.post("/auth/apple", async (c) => {
     const refreshToken = await exchangeAppleCode(authorizationCode);
     if (refreshToken) {
       [user] = await db.update(users).set({ appleRefreshToken: refreshToken }).where(eq(users.id, user!.id)).returning();
+    }
+  }
+  if (created) {
+    void sendWelcomeEmail(user!.email, locale).catch((err) => console.error("welcome email failed", err));
+  }
+  return c.json({ token: await issueToken(user!.id), user: userPayload(user!) });
+});
+
+// ---- Sign in with Google (Android) ----
+
+/**
+ * The same single call as /auth/apple, for the ID token Android's Credential Manager returns. An
+ * existing account is linked by email only when Google runs that mailbox (lib/google.ts googleLink);
+ * otherwise the person signs in with the email and password they already have.
+ */
+account.post("/auth/google", async (c) => {
+  const { idToken } = await body(c.req.raw, z.object({ idToken: z.string().min(20).max(8000) }));
+  if (!env.GOOGLE_CLIENT_ID) throw new HTTPException(404, { message: "not_found" });
+  await enforceRateLimit(c, "google");
+  const google = await verifyGoogleIdToken(idToken).catch(() => {
+    throw new HTTPException(401, { message: "invalid_google_token" });
+  });
+  const locale = requestLocale(c);
+
+  let [user] = await db.select().from(users).where(eq(users.googleSub, google.sub));
+  let created = false;
+  if (!user) {
+    if (!google.email || !google.emailVerified) throw new HTTPException(400, { message: "google_email_missing" });
+    const [existing] = await db.select().from(users).where(eq(users.email, google.email));
+    const link = googleLink(google, existing);
+    if (link === "other_google") throw new HTTPException(409, { message: "email_linked_to_other_google" });
+    if (link === "use_password") throw new HTTPException(409, { message: "email_has_account" });
+    if (existing) {
+      [user] = await db.update(users).set({
+        googleSub: google.sub,
+        emailVerifiedAt: existing.emailVerifiedAt ?? new Date(),
+        ...(existing.emailVerifiedAt ? {} : { passwordHash: null, passwordChangedAt: new Date() }),
+      }).where(eq(users.id, existing.id)).returning();
+      await db.delete(emailVerificationCodes).where(eq(emailVerificationCodes.userId, existing.id));
+    } else {
+      [user] = await db.insert(users).values({
+        email: google.email, passwordHash: null, locale, emailVerifiedAt: new Date(), googleSub: google.sub,
+      }).returning();
+      created = true;
     }
   }
   if (created) {

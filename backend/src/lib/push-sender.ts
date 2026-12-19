@@ -1,9 +1,11 @@
 import { sql } from "../db/client.js";
+import { pushClock } from "./push-clock.js";
+import { pushWhere, segmentOf, type SegmentColumns } from "./segments.js";
 import { apnsConfigured, apnsEnvironments, apnsSession, type ApnsEnvironment, type ApnsMessage } from "./apns.js";
 
 /**
- * Sends the push campaigns from /admin/messages when their time comes. A loop checks once a
- * minute; a campaign is taken with a single UPDATE … WHERE status = 'scheduled' RETURNING, so with
+ * Sends the push campaigns from /admin/messages when their time comes. A loop ticks once a
+ * minute and asks the database only when a campaign can be due (lib/push-clock.ts); a campaign is taken with a single UPDATE … WHERE status = 'scheduled' RETURNING, so with
  * several API instances only one sends it. Each device gets the text in its language (tr, or en
  * for everything else); a language whose title or text is empty is skipped.
  */
@@ -11,13 +13,13 @@ export type Audience = "all" | "free" | "premium";
 export type CampaignRow = {
   id: string; title_en: string | null; body_en: string | null; title_tr: string | null; body_tr: string | null;
   title_de: string | null; body_de: string | null; link: string | null; image_url: string | null; audience: Audience; test_only: boolean;
-};
+} & Partial<SegmentColumns>;
 type Device = { token: string; environment: ApnsEnvironment; locale: string };
 
 const PARALLEL = 20;
 
 /** The devices a campaign goes to, in the environments we can send to. */
-export async function recipients(c: Pick<CampaignRow, "audience" | "test_only">): Promise<Device[]> {
+export async function recipients(c: Pick<CampaignRow, "audience" | "test_only"> & Partial<SegmentColumns>): Promise<Device[]> {
   // Test sends go to the verified test devices (push_test_devices), whatever their Premium state.
   if (c.test_only) {
     return sql<Device[]>`
@@ -26,10 +28,8 @@ export async function recipients(c: Pick<CampaignRow, "audience" | "test_only">)
         and exists (select 1 from push_test_devices t where t.verified_at is not null
                     and (t.push_token = d.token or (t.install_id is not null and t.install_id = d.install_id)))`;
   }
-  return sql<Device[]>`
-    select token, environment, locale from push_devices
-    where environment = any(${apnsEnvironments()})
-      and (${c.audience} = 'all' or (${c.audience} = 'premium') = is_premium)`;
+  const segment = segmentOf({ segment: c.segment ?? null, segment_days: c.segment_days ?? null, segment_min: c.segment_min ?? null });
+  return sql<Device[]>`select d.token, d.environment, d.locale from push_devices d where ${pushWhere(c.audience, segment)}`;
 }
 
 export type MessageLanguage = "en" | "tr" | "de";
@@ -89,12 +89,13 @@ export async function sendCampaign(c: CampaignRow): Promise<{ sent: number; fail
   return { sent, failed };
 }
 
-/** Takes and sends every campaign whose time has come. */
-export async function sendDueCampaigns(): Promise<void> {
+/** Takes and sends the campaigns whose time has come (five at most); the time of the next one, if any. */
+export async function sendDueCampaigns(): Promise<Date | null> {
   const due = await sql<CampaignRow[]>`
     update push_campaigns set status = 'sending'
     where id in (select id from push_campaigns where status = 'scheduled' and send_at <= now() order by send_at limit 5)
-    returning id, title_en, body_en, title_tr, body_tr, title_de, body_de, link, image_url, audience, test_only`;
+    returning id, title_en, body_en, title_tr, body_tr, title_de, body_de, link, image_url, audience, test_only,
+      segment, segment_days, segment_min`;
   for (const c of due) {
     try {
       const r = await sendCampaign(c);
@@ -105,6 +106,10 @@ export async function sendDueCampaigns(): Promise<void> {
       await sql`update push_campaigns set status = 'failed', sent_at = now() where id = ${c.id}`;
     }
   }
+  // Milliseconds, as drizzle leaves timestamps as text on this client.
+  const [next] = await sql<{ ms: number | null }[]>`
+    select (extract(epoch from min(send_at)) * 1000)::float8 as ms from push_campaigns where status = 'scheduled'`;
+  return next?.ms == null ? null : new Date(next.ms);
 }
 
 /** Started once from index.ts. Without an APNs key it does nothing (campaigns wait). */
@@ -115,9 +120,10 @@ export function startPushLoop(): void {
   }
   let running = false;
   const tick = async () => {
-    if (running) return;
+    const now = Date.now();
+    if (running || !pushClock.due(now)) return;
     running = true;
-    try { await sendDueCampaigns(); } catch (e) { console.error("push loop", e); } finally { running = false; }
+    try { await pushClock.run(now, sendDueCampaigns); } catch (e) { console.error("push loop", e); } finally { running = false; }
   };
   setInterval(tick, 60_000).unref();
   void tick();

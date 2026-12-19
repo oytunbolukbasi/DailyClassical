@@ -1,6 +1,6 @@
 # Gizlilik Politikası
 
-Son güncelleme: 17 Aralık 2026
+Son güncelleme: 18 Aralık 2026
 
 DailyClassical (“biz”), her gün bir klasik eseri bir dinleme rehberiyle sunan bir uygulamadır. Bu politika, uygulamanın ve sunucumuzun hangi bilgileri neden işlediğini ve sizin hangi seçeneklere sahip olduğunuzu açıklar.
 
@@ -37,6 +37,8 @@ Ayarlarınız (dil, tema, günlük hatırlatıcı saati) ve açtığınız eserl
 - hesabınıza tarafımızdan Premium tanımlanıp tanımlanmadığı (örneğin test kullanıcılarına).
 
 **Apple ile giriş.** Apple ile devam ederseniz Apple, bu uygulama için Apple Kimliğinize ait değişmeyen bir tanımlayıcıyı ve doğruladığı e-posta adresinizi bize iletir. E-postanızı gizlemeyi seçebilirsiniz; bu durumda Apple’dan size yönlendirilen özel bir aktarma adresi alırız. Hesabınızı sildiğinizde DailyClassical’ın Apple Kimliğinizle bağlantısını kesebilmek için Apple’ın verdiği bir token’ı da saklarız. Adınızı, şifrenizi ya da Apple Kimliğinizden başka bir bilgiyi almayız.
+
+**Google ile giriş (Android).** Google ile devam ederseniz Google, hesabınıza ait değişmeyen bir tanımlayıcıyı ve e-posta adresinizi bize iletir. Google’ın giriş mesajında adınız ve profil fotoğrafınız da bulunur; bunları saklamaz ve kullanmayız. Şifrenizi almayız; Gmail’inize, kişilerinize ya da Google hesabınızdaki başka bir bilgiye erişimimiz yoktur. Bağlantıyı istediğiniz zaman Google hesabınızın ayarlarından kaldırabilirsiniz.
 
 E-posta adresinizi doğrulamak ya da şifrenizi sıfırlamak için size kısa bir kod veya bağlantı göndeririz. Bunlar yalnızca özet biçiminde saklanır; 10 ve 30 dakika sonra geçersiz olur.
 

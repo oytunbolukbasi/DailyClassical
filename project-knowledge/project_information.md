@@ -1,36 +1,85 @@
 # DailyClassical: proje bilgisi
 
-Son güncelleme: 17 Ekim 2026. Açık işler `backlog.md`'de, içerik durumu ve kulakla zamanlama `content_status.md`'de. Bu üç dosya projenin bütün dokümantasyonu; eski brief, denetim ve spec dosyaları 17 Ekim 2026'da silindi (git geçmişinde duruyorlar, bkz. en alttaki "Eski dokümanlar").
+Son güncelleme: 15 Aralık 2026. Açık işler ve kararlar `backlog.md`'de, içerik durumu `content_status.md`'de. Ajanlar için kısa çalışma kuralları repo kökündeki `CLAUDE.md`'de. Yayındaki sürüm, reklam bütçesi gibi sık değişen bilgiler yalnız `backlog.md`'de tutulur; burada tekrarlanmaz.
 
 ## 1. Ürün
 
-Her gün bir klasik eser: müzik çalarken okunan bir dinleme rehberi ve eserle eşleşen kamu malı bir tablo. Native iOS (SwiftUI, Liquid Glass), ilk sürümden itibaren İngilizce ve Türkçe.
+Her gün bir klasik eser: müzik çalarken okunan bir dinleme rehberi ve eserle eşleşen kamu malı bir tablo. İki native uygulama: **iOS** (SwiftUI, Liquid Glass; App Store'da) ve **Android** (Kotlin, Jetpack Compose; Google Play kapalı testinde). İkisi de aynı API'yi, aynı içeriği ve aynı metinleri kullanır. Diller: İngilizce, Türkçe, Almanca.
 
 - **Bugün:** Günün eseri herkese ücretsiz. Tablo ekranı doldurur, başlık ve "Dinlemeye başla" tab bar'ın üstünde; geçmiş günlere kaydırılır.
-- **Eser sayfası:** Genel bakış, bölümler tablosu, her bölüm için özet, ana fikirler, referans kayda göre zamanlanmış dinleme durakları, dikkat edilecekler, bağlayan ipler. Sözlük terimleri dokununca sheet açar. Kayıt Spotify'da açılır; uygulama ses çalmaz.
-- **Kitaplık:** Yayınlanmış eserler (Tür, Besteci, Dönem filtreleri), favoriler, sözlük. **Arama** ayrı sekme.
-- **Premium:** geçmiş eserlerin tamamı (kaçırılan günler), arama, tablonun duvar kâğıdı olarak kaydedilmesi. Ömür boyu ₺699,99 (non-consumable `co.dailyclassical.premium.lifetime`), aylık ₺129,99 + 3 gün ücretsiz deneme (`co.dailyclassical.premium.monthly`, grup `Premium`). RevenueCat: entitlement `premium`, offering `default` (`$rc_lifetime`, `$rc_monthly`); uygulamada yalnızca public `appl_` anahtarı (`project.yml` › `REVENUECAT_API_KEY`).
-- **Hesap (isteğe bağlı):** e-posta + 6 haneli kod ya da Apple ile giriş; favoriler sunucuda. Hesap silinebilir, Apple bağlantısı iptal edilir.
-- **Widget:** küçük/orta/büyük, açık/koyu/renklendirilmiş; kendi akışını (`GET /v1/widget`) çeker, internetsiz çalışır.
-- **Karşılama akışı:** tablolu dört kart (Vernet, Levitan, Friedrich *Deniz Kıyısındaki Keşiş*, Gezgin), 4. kart deneme teklifi (yalnızca hak varsa), ardından hatırlatıcı. Paywall'da aylık + deneme önceden seçili, "En avantajlı" rozeti ömür boyunda.
+- **Eser sayfası:** Genel bakış, bölümler tablosu, her bölüm için özet, ana fikirler, referans kayda göre dinleme durakları, dikkat edilecekler, bağlayan ipler. Sözlük terimleri dokununca sheet açar. Kayıt Spotify'da açılır; uygulama ses çalmaz.
+- **Kitaplık:** Yayınlanmış eserler (Tür, Besteci, Dönem filtreleri), favoriler, sözlük.
+- **Ara / Keşfet:** Sekme boşken Keşfet'tir: Günün Quiz'i ve Bestecinin Serüveni kartları, altında Besteciler, Dönemler, Türler. Gezinmek herkese açık; arama Premium.
+- **Günün Quiz'i:** Günde 5 soru, ilkleri günün eserinden; herkese ücretsiz. Hızlı quiz Premium. Yumuşak seri (kaçan gün sıfırlar), ayrı quiz bildirimi. İlerleme yalnız cihazda.
+- **Bestecinin Serüveni:** Besteci hayatlarından anlar ve müzik efsaneleri, hikâye görünümünde. Her bestecinin bir anı ve bütün efsaneler ücretsiz, gerisi Premium.
+- **Doğum günleri:** Bestecinin doğum gününde bütün eserleri o gün herkese açık.
+- **Premium:** geçmiş eserlerin tamamı, arama, tablonun duvar kâğıdı olarak kaydedilmesi, hızlı quiz, Serüven'in tamamı. Ömür boyu ₺699,99 (non-consumable `co.dailyclassical.premium.lifetime`), aylık ₺129,99 + 3 gün ücretsiz deneme (`co.dailyclassical.premium.monthly`, grup `Premium`). RevenueCat: entitlement `premium`, offering `default` (`$rc_lifetime`, `$rc_monthly`); uygulamada yalnızca public `appl_` anahtarı (`project.yml` › `REVENUECAT_API_KEY`). Android'de satın alma henüz yok.
+- **Hesap (isteğe bağlı):** e-posta + 6 haneli kod ya da (iOS) Apple ile giriş; favoriler sunucuda. Hesap uygulamadan ya da e-postayla silinir.
+- **Bildirimler:** günlük eser ve quiz hatırlatmaları cihazda yerel olarak planlanır. Kampanya push'ları ve uygulama içi kartlar kendi sunucumuzdan (`/admin` › Engage, APNs).
+- **Widget (iOS):** küçük/orta/büyük, açık/koyu/renklendirilmiş; kendi akışını (`GET /v1/widget`) çeker, internetsiz çalışır.
+- **Karşılama akışı (iOS):** üç tanıtım kartı, deneme teklifi (yalnızca hak varsa), hatırlatıcı, AB/BK/İsviçre'de reklam ölçümü onayı.
 
-## 2. Repo ve altyapı
+### Uygulamalar arasındaki fark
+
+| Özellik | iOS | Android |
+| --- | --- | --- |
+| Bugün, eser sayfası, Kitaplık, Keşfet, arama, sözlük | Var | Var |
+| Quiz, Serüven, yerel hatırlatmalar | Var | Var |
+| E-postayla hesap, favoriler | Var | Var |
+| Apple ile giriş | Var | Yok (web üzerinden, planlı); Google ile giriş planlı |
+| Satın alma | StoreKit 2 + RevenueCat | Yok; geçici paywall ve test Premium'u var, production'dan önce Play Billing |
+| Widget | WidgetKit | Yok (Glance planlı) |
+| Sunucudan push, uygulama içi kart | APNs | Yok (FCM planlı) |
+| Paylaşım kartı | Var | Yok (planlı) |
+| Reklam ölçümü | Meta SDK (sınırlı mod), SKAdNetwork, AdServices | Yok |
+
+Yeni bir özellik tasarlanırken ikisi de düşünülür; birinde eksik kalan bu tabloya ve `backlog.md`'ye yazılır.
+
+## 2. Repo, teknoloji ve altyapı
 
 | Klasör | İçerik |
 | --- | --- |
-| `ios/` | SwiftUI uygulaması; proje XcodeGen ile `ios/project.yml`'den |
-| `backend/` | API (Node + Hono + Drizzle), Railway'de; veri Neon Postgres. `backend/site/` tanıtım sayfası, `backend/legal/` gizlilik/koşullar/destek metinleri |
-| `content/` | İçeriğin kaynağı: `en|tr/pieces/<id>.md`, `glossary.md`, `composers.yaml`, `paintings.yaml`, `schedule.yaml`, `research/` (eser başına doğrulama notları, birleştirme betikleri) |
-| `design/` | Uygulama ikonu, SVG ikon seti (`icons/`), mağaza görselleri (`app-store/`), e-posta önizlemeleri, tanıtım sayfası tasarımı (`DailyClassical Landing.dc.html`) |
-| `project-knowledge/` | Bu üç doküman |
+| `ios/` | SwiftUI uygulaması, widget, bildirim eklentisi; proje XcodeGen ile `ios/project.yml`'den |
+| `android/` | Kotlin / Compose uygulaması. Şimdilik yalnız `feature/android` dalında, `main`'de yok |
+| `backend/` | API, yönetim paneli, tanıtım sayfası (`site/`), hukuk metinleri (`legal/`), Claude KPI bağlantısı; Railway'de |
+| `content/` | İçeriğin kaynağı: `en|tr|de/pieces/<id>.md`, `glossary.md`, `composers.yaml`, `paintings.yaml`, `app-images.yaml`, `schedule.yaml`, `quiz/`, `seruven/`, `research/` (eser başına doğrulama notları, birleştirme betikleri) |
+| `design/` | Uygulama ikonu, SVG ikon seti (`icons/`), mağaza görselleri (`app-store/`), e-posta önizlemeleri, tanıtım sayfası ve quiz/Serüven tasarımı |
+| `marketing/` | Instagram gönderi ve hikâye kaynakları, kampanya görselleri |
+| `project-knowledge/` | Dokümanlar |
 
-- **Alan adları:** `api.dailyclassical.co` (API, Railway, ABD doğu, Neon ile aynı bölge); `www.dailyclassical.co` aynı servis: `/` tanıtım sayfası, `/support`, `/privacy`, `/terms` (`?locale=tr`). Kök alan adı GoDaddy'de `www`'ye 301 yönlendirme; `www` CNAME Railway'e.
-- **Veritabanı:** Neon. Lokal `backend/.env` `dev` branch'ine bağlı; production'a yalnızca Railway (deploy öncesi migration) ve `content-publish` GitHub Action'ı yazar. Son migration 0011 (renaissance).
-- **E-posta:** Resend; gönderen `EMAIL_FROM`. İletişim adresi `hello@dailyclassical.co`.
-- **Yönetim sayfası:** `www.dailyclassical.co/admin` (`src/routes/admin.ts`). Giriş, `ADMIN_EMAILS`'teki adrese e-postayla gelen 6 haneli kodla; oturum 7 gün, `/admin`'e sınırlı imzalı çerez. Gösterdikleri: günlük/haftalık/aylık aktif kullanıcı, toplam kullanıcı (kurulum), hesap ve favori sayıları, 30 günlük aktif kullanıcı grafiği; ±14 günlük takvim (eser, tablo, referans kayıt, o günkü okuyan/açılış/Spotify); bütün katalog (tür, tablo, kayıt, takvim, toplam okuyan/açılış/Spotify).
-- **Anonim sayaç:** Uygulama (`Core/Services/Analytics.swift`) ilk açılışta rastgele bir kurulum kimliği üretir; açılan günleri, eser sayfası açılışlarını ve "Spotify'da aç" dokunuşlarını `POST /v1/events`'e yollar (hesaba, cihaza ya da reklam kimliğine bağlı değil; Xcode/TestFlight build'leri `test` işaretli ve sayılmaz). Tablolar `app_installs`, `app_install_days`, `piece_activity` (migration 0012); 400 günden eski satırlar silinir. Gizlilik metni ve manifest buna göre (Usage Data › Product Interaction ve Device ID, kullanıcıya bağlı değil, takip yok, amaç Analytics).
-- **Railway değişkenleri:** `DATABASE_URL`, `DATABASE_URL_UNPOOLED`, `JWT_SECRET`, `RESEND_API_KEY`, `EMAIL_FROM`, `PUBLIC_API_URL`, `NODE_ENV=production`; Apple ile giriş anahtarı; isteğe bağlı `APP_STORE_URL`, `LATEST_APP_VERSION`, `MIN_APP_VERSION`, `ADMIN_EMAILS` (virgülle ayrılmış; boşsa /admin kapalı). `railway.json` her deploy'dan önce migration çalıştırır, `/health`'i kontrol eder.
-- **Sırlar:** Neon URL'leri, Resend anahtarı, `JWT_SECRET`, Apple `.p8` anahtarları, RevenueCat secret key asla repoya, commit'e ya da sohbete girmez. `backend/.env` ve `backend/test-accounts.local.md` git'te yok.
+### Teknoloji
+
+| Katman | Kullanılan |
+| --- | --- |
+| iOS | Swift 6 (strict concurrency, varsayılan `MainActor`), SwiftUI, WidgetKit, StoreKit 2; en düşük iOS 26, iOS 27 SDK. Paketler: RevenueCat 5, Meta SDK 18 (yalnız `FacebookCore`). XcodeGen |
+| Android | Kotlin 2.5, Jetpack Compose (Material 3), Navigation Compose, DataStore, kotlinx.serialization, OkHttp 5, Coil 3; AGP 9.5, Gradle 9.9, Java 17. `minSdk` 28, `targetSdk` 36, `compileSdk` 37 |
+| Backend | Node ≥ 22, TypeScript 7 (`tsx` ile çalışır, derleme adımı yok), Hono 4, Drizzle ORM + `postgres`, Zod 4, jose (JWT). Testler `node:test` |
+| Veritabanı | Neon Postgres (ABD doğu); migration'lar `backend/drizzle/`, son migration 0028 |
+| Barındırma | Railway (API ve site); Cloudflare (DNS, `dailyclassical-apex` Worker, Email Routing) |
+| Servisler | Resend (e-posta), APNs (push), RevenueCat (satın alma), Meta (reklam ölçümü). Üçüncü taraf analitik yok |
+| CI | GitHub Actions: `backend.yml` (tip kontrolü, test, içerik derleme), `content-publish.yml` (production içerik yayını) |
+
+Sürüm numaralarının kaynağı kod: `ios/project.yml`, `android/gradle/libs.versions.toml`, `backend/package.json`.
+
+### Altyapı
+
+- **Alan adları:** `api.dailyclassical.co` (API, Railway); `www.dailyclassical.co` aynı servis: `/` tanıtım sayfası, `/support`, `/privacy`, `/terms`, `/imprint`, `/contact`, `/app` ve `/coda` (sayılan App Store yönlendirmeleri), `/admin`, `/mcp`. Kök alan adı Cloudflare'de: `dailyclassical-apex` Worker'ı (`backend/cloudflare/apex-worker.js`) Apple'ın reklam raporlarını API'ye iletir, gerisini `www`'ye yönlendirir.
+- **Veritabanı:** Lokal `backend/.env` Neon'un `dev` branch'ine bağlı; production'a yalnızca Railway (deploy öncesi migration) ve `content-publish` GitHub Action'ı yazar. Plan: Launch (18 Aralık 2026'dan beri), işlem süresine göre ücret; 5 dakika sorgu gelmezse uyur, o yüzden arka planda sık sorgu atan döngü yazılmaz (`lib/push-clock.ts`).
+- **E-posta:** Resend; gönderen `EMAIL_FROM`. İletişim adresi `hello@dailyclassical.co` (Cloudflare Email Routing).
+- **Yönetim paneli:** `www.dailyclassical.co/admin`. Giriş, `ADMIN_EMAILS`'teki adrese gelen 6 haneli kodla; `/admin`'e sınırlı imzalı çerez. Bölümler: Dashboard (kullanıcı, Premium, aktif kullanıcı grafiği, quiz ve Serüven sayaçları, reklamdan gelen indirmeler, çökme raporları), takvim, katalog, Engage (push kampanyaları, uygulama içi kartlar, sürümler, test cihazları).
+- **Claude KPI bağlantısı:** `https://www.dailyclassical.co/mcp` (`src/routes/kpi-connector.ts`). Salt okunur MCP sunucusu, tek araç `get_kpis`: yalnız toplam sayılar. OAuth 2.1 + PKCE, yalnız Claude'un geri dönüş adresi kabul edilir, izin ekranı `/admin/connect`. Jetonlar saklanmaz; erişim, adres `ADMIN_EMAILS`'ten çıkarılınca kesilir.
+- **Anonim sayaç:** iOS uygulaması (`Core/Services/Analytics.swift`) ilk açılışta rastgele bir kurulum kimliği üretir; açılan günleri, eser açılışlarını, Spotify dokunuşlarını, quiz ve Serüven olaylarını `POST /v1/events`'e yollar (reklam kimliği yok; Xcode/TestFlight build'leri `test` işaretli ve sayılmaz). 400 günden eski satırlar silinir. Push token'ları kurulum kimliğiyle, giriş yapılmışsa hesapla birlikte saklanır. Paywall açılışları iOS 1.8'den itibaren (`paywall_activity`). Sunucunun tanımadığı bir olay türü bütün paketi 400 ile düşürür: yeni tür önce sunucuda yayınlanır.
+- **Mesaj hedeflemesi:** push ve uygulama içi kartlar kitleye ek olarak dört filtreyle daraltılabilir (`src/lib/segments.ts`): yeni indirenler, uzun süredir açmayanlar, bildirimi açık olmayanlar, çok okuyanlar. Bir kuruluma haftada en fazla bir yeni kart verilir (`in_app_deliveries`).
+- **Çökme raporları:** MetricKit → `POST /v1/diagnostics`; 180 gün sonra silinir.
+- **Railway değişkenleri** (tam liste ve açıklamalar `backend/src/env.ts`):
+  - Zorunlu: `DATABASE_URL`, `DATABASE_URL_UNPOOLED`, `JWT_SECRET`, `RESEND_API_KEY`, `NODE_ENV=production`.
+  - Adresler: `PUBLIC_API_URL`, `EMAIL_FROM`, `APP_STORE_URL`, `ASSETS_BASE_URL`.
+  - Sürümler: `LATEST_APP_VERSION`, `MIN_APP_VERSION`.
+  - Apple: `APPLE_TEAM_ID`, `APPLE_KEY_ID`, `APPLE_PRIVATE_KEY` (giriş); `APNS_KEY_ID`, `APNS_PRIVATE_KEY` (push).
+  - Google: `GOOGLE_CLIENT_ID` (Android'de Google ile giriş; Web istemci kimliği, gizli değil; boşsa uç 404 döner).
+  - Diğer: `ADMIN_EMAILS` (boşsa `/admin` kapalı), `QUIZ_LAUNCH_DATE`, `REVENUECAT_WEBHOOK_AUTH`.
+- **Deploy:** `main`'e push Railway'i tetikler. `backend/railway.json` deploy'dan önce migration çalıştırır, `/health`'i kontrol eder.
+- **Sırlar:** Neon URL'leri, Resend anahtarı, `JWT_SECRET`, Apple `.p8` anahtarları, RevenueCat secret key, Android keystore şifreleri asla repoya, commit'e ya da sohbete girmez. `backend/.env`, `backend/test-accounts.local.md` ve `android/keystore.properties` git'te yok.
 - **Dış isteklerde gizlilik:** Kimsenin e-postası ya da adı URL'lere, header'lara, `User-Agent`'a girmez. İletişim isteyen API'lere `DailyClassical/1.0 (+https://dailyclassical.co)`.
 
 ## 3. Backend
@@ -39,50 +88,92 @@ Her gün bir klasik eser: müzik çalarken okunan bir dinleme rehberi ve eserle 
 cd backend
 cp .env.example .env          # Neon pooled + unpooled URL'ler, JWT secret
 npm install
-npm run content:build         # EN/TR markdown'ı ayrıştırır ve doğrular
+npm run content:build         # EN/TR/DE markdown'ı, quiz ve Serüven'i ayrıştırır ve doğrular
 npm run db:migrate            # drizzle/ migration'ları
 npm run db:seed               # içerik + takvim
 npm run dev                   # http://localhost:3100
+npm test                      # veritabanı gerektirmez
+npm run typecheck
 ```
 
-Uç noktalar (içerik uçları `?locale=en|tr` ya da `Accept-Language` alır): `GET /v1/today?date=`, `/v1/pieces`, `/v1/pieces/:id`, `/v1/glossary`, `/v1/composers`, `/v1/widget?date=&days=`, `/v1/config`; `POST /v1/auth/register` (202, 6 haneli kod), `/verify`, `/verify/resend`, `/login` (doğrulanmadan 403), `/password-reset`, `/password-reset/confirm`, `/apple`; `GET /reset-password` (web); `GET|DELETE /v1/me`; `GET /v1/favourites`, `PUT|DELETE /v1/favourites/:pieceId`; `POST /v1/events` (anonim sayaç); web: `GET /admin`, `POST /admin/login|verify|logout`. Auth POST'ları IP ve e-posta başına sınırlı (429 `rate_limited`, `Retry-After`; `src/lib/rate-limit.ts`, sayaçlar `rate_limit` tablosunda). İçerik sorguları 1 dk önbellekte.
+**Uç noktalar** (`/v1` altında; içerik uçları `?locale=en|tr|de` ya da `Accept-Language` alır):
+
+| Konu | Uçlar |
+| --- | --- |
+| İçerik | `GET /today`, `/pieces`, `/pieces/:id`, `/schedule`, `/glossary`, `/composers`, `/widget`, `/config` |
+| Test cihazı | `GET /catalogue`, `/catalogue/:id` (bütün katalog; yalnız doğrulanmış test cihazı) |
+| Quiz, Serüven | `GET /quiz/today`, `/quiz/day/:date`, `/quiz/quick`, `/seruven`, `/seruven/:id` |
+| Hesap | `POST /auth/register`, `/auth/verify`, `/auth/verify/resend`, `/auth/login`, `/auth/password-reset`, `/auth/password-reset/confirm`, `/auth/apple`, `/auth/google` (Android); `GET|DELETE /me`; `POST /me/email`, `/me/email/confirm`, `/me/email/resend`; `GET /favourites`, `PUT|DELETE /favourites/:pieceId` |
+| Olaylar | `POST /events`, `/diagnostics` |
+| Push ve kartlar | `POST /push/devices`, `/push/opened`, `/push/test-device`; `GET /messages`, `POST /messages/:id/event` |
+| Webhook | `POST /webhooks/revenuecat` |
+
+`/v1` dışında: `/admin…`, `/mcp…`, `/.well-known/…` (reklam raporları, OAuth), `/reset-password`, hukuk ve iletişim sayfaları, `/app`, `/coda`.
+
+Auth POST'ları IP ve e-posta başına sınırlı (429 `rate_limited`, `Retry-After`; `src/lib/rate-limit.ts`). İstek gövdesi 64 KB ile sınırlı (`/v1/diagnostics` 512 KB). İçerik sorguları 1 dk önbellekte. Quiz ve Serüven içeriği veritabanında değil, `backend/data/*.json`'dan belleğe okunur.
 
 | Betik | Ne yapar |
 | --- | --- |
-| `npm run content:build` | Markdown → `content/build/<dil>.json`; `!` uyarısı olmamalı |
+| `npm run content:build` | Markdown ve YAML → `content/build/<dil>.json`, `backend/data/{quiz,seruven}-<dil>.json`; `!` uyarısı olmamalı |
 | `npm run db:seed` | İçerik, besteciler ve `schedule.yaml` |
-| `npm run fixtures` | Uygulamaya gömülü offline/önizleme verisi |
+| `npm run fixtures` | iOS uygulamasına gömülü offline/önizleme verisi |
 | `npm run images [-- --only <id>]` | Orijinalleri indirir (önbellek, git dışı), HEIC `hero` (kısa kenar 1800) / `thumb` (300) / `full` (4000, zoom için) yazar. Kırpılmış master `<id>.source.jpg` olarak durur; yaml'da "Do not pass --refresh" notu olanlarda `--refresh` kullanılmaz |
 | `npm run images:widget` | Widget JPEG'leri (≤ 1100 px), `images`'tan sonra |
 | `npm run emails:preview` | E-postaları `design/emails/`'e çizer |
 | `npm run test-user -- <e-posta> [--free]` | Doğrulanmış test hesabı; şifre `test-accounts.local.md`'ye |
 
-**Tanıtım sayfası:** `backend/site/index.html`, `assets/site.css`, `site.js`; `src/routes/site.ts` CSS/JS'i içerik özetli adresle (`?v=`) sunar, dili Accept-Language'den seçer (tercih localStorage'da). Hero 1440 px'lik sahneyi dar pencerede ölçekler (`--hs = min(1, innerWidth/1440)`). Çerez ve analitik yok.
+**Tanıtım sayfası:** `backend/site/index.html`, `assets/site.css`, `site.js`; `src/routes/site.ts` CSS/JS'i içerik özetli adresle (`?v=`) sunar, dili (EN/TR/DE) Accept-Language'den seçer (tercih localStorage'da). Hero 1440 px'lik sahneyi dar pencerede ölçekler (`--hs = min(1, innerWidth/1440)`). Çerez ve analitik yok.
 
-## 4. iOS
+## 4. Uygulamalar
+
+Ortak kurallar:
+- Uygulama kimliği iki platformda da `co.dailyclassical.app`; derin bağlantı `dailyclassical://piece/<id>`.
+- Arayüz dili Sistem / English / Türkçe / Deutsch; içerik dili API'ye gider. İçerik eksikse İngilizceye düşer.
+- Eski sürümlere dayanıklılık: bilinmeyen tür, dönem ve kayıt rolü "diğer" okunur; çözülemeyen liste öğesi atlanır. API'de alan silinmez, yalnız eklenir.
+- İki uygulama da debug dahil production API'sine bağlanır.
+
+### 4.1 iOS
 
 ```bash
 brew install xcodegen
 cd ios && xcodegen generate && open DailyClassical.xcodeproj
+python3 ios/scripts/build-strings.py      # ios/strings/*.json değişince, repo kökünden
 ```
 
-- iOS 26 hedef, iOS 27 SDK ile derlenir. Sistem bileşenleri (arama sekmeli TabView, NavigationStack, sheet'ler, `glassEffect`): Liquid Glass, Şeffaflığı Azalt ve Dynamic Type sistemden gelir. Her işlev için ayrı cam yüzey.
-- Dil: Ayarlar › Dil (Sistem / English / Türkçe); arayüz `Localizable.xcstrings`, içerik dili API'ye gider. İçerik eksikse İngilizceye düşer.
-- Eski sürümlere dayanıklılık: bilinmeyen tür, dönem ve kayıt rolü "diğer" okunur; çözülemeyen liste öğesi atlanır. `GET /v1/config` ile güncelleme istemi.
-- Bundle ID `co.dailyclassical.app` (+ `.widget`, `.tests`). `ITSAppUsesNonExemptEncryption = NO`. Gizlilik manifestleri `Resources/PrivacyInfo.xcprivacy` (+ widget), App Privacy etiketleriyle aynı.
-- **Yükleme:** `cd ios && xcodebuild -exportArchive -archivePath "<archive>" -exportOptionsPlist ExportOptions.plist -exportPath build/export -allowProvisioningUpdates`, ya da Xcode › Organizer › Distribute App. Her yüklemede `CURRENT_PROJECT_VERSION` bir artar (1.0.0 (1) reddedildi, 1.0.0 (2) 22 Ekim'de yüklendi; sıradaki build 3).
+- Hedefler: uygulama, `DailyClassicalWidget`, `NotificationService` (görselli push), `DailyClassicalTests`. Yalnız iPhone, dikey.
+- Sistem bileşenleri (arama sekmeli TabView, NavigationStack, sheet'ler, `glassEffect`): Liquid Glass, Şeffaflığı Azalt ve Dynamic Type sistemden gelir. Her işlev için ayrı cam yüzey.
+- Arayüz dizgileri `ios/strings/*.json`'a yazılır; `Localizable.xcstrings` üretilir, elle düzenlenmez. Her anahtarda üç dil de zorunlu.
+- `GET /v1/config` ile güncelleme istemi. `ITSAppUsesNonExemptEncryption = NO`. Gizlilik manifesti `Resources/PrivacyInfo.xcprivacy`, App Privacy etiketleriyle aynı tutulur.
+- **Yükleme:** `cd ios && xcodebuild -exportArchive -archivePath "<archive>" -exportOptionsPlist ExportOptions.plist -exportPath build/export -allowProvisioningUpdates`, ya da Xcode › Organizer › Distribute App. Her yüklemede `CURRENT_PROJECT_VERSION` bir artar.
+
+### 4.2 Android
+
+```bash
+cd android
+./gradlew :app:assembleDebug        # emülatör
+./gradlew :app:assemblePreview      # telefona: küçültülmüş, debug imzalı, .preview son eki
+./gradlew :app:bundleRelease        # Play'e yüklenecek AAB (keystore.properties gerekir)
+```
+
+- Dal `feature/android`. Tek modül `:app`: `data/` (API, önbellek, oturum, quiz ve Serüven), `reminder/` (yerel bildirimler), `ui/` (ekranlar ve tema).
+- Ekran yapısı ve metinler iOS'la aynı; Liquid Glass yerine düz yüzeyler (`ChromeSurface`). Renk ve yazı rolleri §8.3'ten (`ui/theme/`).
+- Uygulamaya gömülü içerik yok; başarılı API yanıtları diskte önbelleklenir, internetsiz açılış oradan.
+- Dizgiler `res/values`, `values-tr`, `values-de`.
+- Dağıtım: Firebase App Distribution (telefonda deneme) ve Google Play (Play App Signing). Her yüklemede `versionCode` bir artar.
+- Debug uygulama production API'ye bağlı olduğu için emülatörden hesap açılmaz.
 
 ## 5. İçerik hattı ve yayın
 
 ```
 content/<dil>/pieces/*.md + glossary.md ──content:build──▶ content/build/<dil>.json ──db:seed──▶ Neon
                                                    └──fixtures──▶ ios/…/Resources/Fixtures
+content/quiz, content/seruven ──content:build──▶ backend/data/*.json ──Railway deploy──▶ API
 ```
 
-- `main`'e giren içerik yayına çıkar: `.github/workflows/content-publish.yml` doğrular, migration'ları çalıştırır, production'a seed eder (secret `DATABASE_URL_UNPOOLED`); görseller aynı push'un Railway deploy'uyla gider. Eser `schedule.yaml`'daki gününde kendiliğinden yayına girer; uygulama sürümü gerekmez. Yalnızca kod değişiklikleri yeni build ister.
-- **Görseller nerede:** Bütün görsellerin (hero, thumb, full, widget JPEG) sunucu kopyası `backend/public/images`'ta, Railway API'siyle birlikte yayınlanır (`api.dailyclassical.co/images/…`). Neon'da yalnızca metin ve adresler var. Uygulamaya gömülü olanlar: bütün thumb'lar ve portreler, yalnızca **takvimdeki** eserlerin tablo hero'ları ve widget JPEG'leri (`backend/scripts/scheduled.ts`); gerisi ilk açılışta Railway'den iner ve cihazda önbelleğe alınır. Takvime eser ekledikten sonra, build almadan önce `npm run images` (--only olmadan) ve `npm run images:widget`. Ayarlar › Test › "Tüm katalogu göster" test build'inde takvim dışı eserleri de Kitaplık'ta listeler.
+- `main`'e giren içerik yayına çıkar: `.github/workflows/content-publish.yml` doğrular, migration'ları çalıştırır, production'a seed eder (secret `DATABASE_URL_UNPOOLED`); görseller, quiz ve Serüven aynı push'un Railway deploy'uyla gider. Eser `schedule.yaml`'daki gününde kendiliğinden yayına girer; uygulama sürümü gerekmez.
+- **Görseller nerede:** Bütün görsellerin (hero, thumb, full, widget JPEG) sunucu kopyası `backend/public/images`'ta, Railway API'siyle birlikte yayınlanır (`api.dailyclassical.co/images/…`). Neon'da yalnızca metin ve adresler var. iOS uygulamasına gömülü olanlar: bütün thumb'lar ve portreler, yalnızca **takvimdeki** eserlerin tablo hero'ları ve widget JPEG'leri (`backend/scripts/scheduled.ts`); gerisi ilk açılışta Railway'den iner ve cihazda önbelleğe alınır. Takvime eser ekledikten sonra, build almadan önce `npm run images` (--only olmadan) ve `npm run images:widget`. Takvim dışı eserleri telefonda görmek: `backlog.md` › Test notları.
 - Durak süreleri referans kaydın ilgili parçasının başından, saniye olarak saklanır; uygulama dile göre biçimler.
-- `schedule.yaml`: `start` 0. gün; sıra eser eklenene kadar tekrar eder. Şu an test takvimi (bkz. `content_status.md` › Yayın planı).
+- **Takvim:** `schedule.yaml`'da gün 0, 9 Kasım 2026. Yalnız sondan eklenir; geçmiş günler değişmez ve en az 14 gün ileri dolu olmalı (`backlog.md` › Kararlar ve kurallar).
 
 ## 6. İçerik yazım rehberi
 
@@ -96,7 +187,9 @@ One work a day, with a listening guide read **while the music plays**, and one p
 | --- | --- |
 | `content/en/pieces/<id>.md` | English guide: yaml meta + markdown sections (§6.4) |
 | `content/tr/pieces/<id>.md` | Turkish guide, same structure, same `id` |
-| `content/en/glossary.md`, `content/tr/glossary.md` | Every `[[term]]` used in any guide (§6.6) |
+| `content/de/pieces/<id>.md` | German guide, same structure, same `id` (§6.7a) |
+| `content/quiz/pieces/<id>.yaml` | Five quiz questions for the piece, in all three languages |
+| `content/{en,tr,de}/glossary.md` | Every `[[term]]` used in any guide (§6.6) |
 | `content/composers.yaml` | Composer sheet (only if new) |
 | `content/paintings.yaml` | Image file, licence and credit (language-neutral) |
 | `content/research/<id>.md` | Verification note: every fact, credit and duration with its source URL |
@@ -105,7 +198,7 @@ One work a day, with a listening guide read **while the music plays**, and one p
 ### 6.2 Ids and forms
 
 - **id:** `<composer-surname>-<form>-<number>`, lower-case ASCII (`beethoven-symphony-5`, `haydn-string-quartet-op-76-3`); unnumbered works use a short slug (`berlioz-symphonie-fantastique`). Never changes once published.
-- **form** (drives the Library filter only): `symphony`, `piano-concerto`, `violin-concerto`, `cello-concerto`, `concerto` (other), `piano-sonata`, `sonata` (other), `string-quartet`, `chamber`, `orchestral` (overtures, tone poems, suites), `choral`. A new form needs a code change (backend `PIECE_FORMS`, iOS `PieceForm`, two strings): ask first.
+- **form** (drives the Library filter only): `symphony`, `piano-concerto`, `violin-concerto`, `cello-concerto`, `wind-concerto` (app 1.6 and later; older versions show "Other"), `concerto` (other), `piano-sonata`, `sonata` (other), `string-quartet`, `chamber`, `orchestral` (overtures, tone poems, suites), `choral`. A new form needs a code change (backend `PIECE_FORMS`, iOS `PieceForm`, the Android model, and strings in three languages): ask first.
 - **era** comes from the composer; `renaissance` exists since migration 0011 (1.0.0 shows it as "Other").
 - **At most 6 movements.** A movement is one Spotify track of the reference album; if the album splits a movement into several tracks, pick another recording.
 
@@ -196,7 +289,7 @@ painting:
 
 Rules the parser and app rely on:
 - Movement sections are `### <Roman numeral>. <heading>`, numerals matching the Movements table (which may use `Title` or `Title or tempo` columns).
-- Stop times from the start of **that movement's track**, `m:ss` or `h:mm:ss`. Three variants on purpose: a time, a range (`9:30–10:30`), or no time (`Near the end`, `Last minute`). `≈` marks an estimate; estimates are listed in `content_status.md` › "Zamanlanacak duraklar" until timed by ear.
+- Stop times from the start of **that movement's track**, `m:ss` or `h:mm:ss`. Three variants on purpose: a time, a range (`9:30–10:30`), or no time (`Near the end`, `Last minute`). `≈` marks an estimate. Stops are published as estimates; timing by ear ended on 24 October 2026.
 - At least one stop per movement; aim for 4–8.
 - `*italics*` only for work titles and dynamics; no other markdown in cells. Straight quotes are fine (the build typesets them).
 
@@ -211,7 +304,7 @@ Rules the parser and app rely on:
 ### 6.6 Glossary
 
 - EN `[[term]]`; TR `[[english key|türkçe yüzey]]` with the suffix in the surface (`[[cadenza|kadansı]]`).
-- Reuse existing terms. A new term gets a row in both files: EN `| Term | Short | Definition |`, TR `| Key | Terim | Kısa | Tanım |`. **Short** ≤ ~60 characters, a phrase, no full stop, does not repeat the term. **Definition** one or two sentences for the term sheet.
+- Reuse existing terms. A new term gets a row in all three files (German: §6.7a): EN `| Term | Short | Definition |`, TR `| Key | Terim | Kısa | Tanım |`. **Short** ≤ ~60 characters, a phrase, no full stop, does not repeat the term. **Definition** one or two sentences for the term sheet.
 - Mark a term once or twice per piece.
 
 ### 6.7 Turkish
@@ -283,36 +376,38 @@ Translate **from the English file**, not the Turkish one. Same facts, stops, tim
 
 ### 6.8 New composer
 
-Entry in `content/composers.yaml` (format at the top of the file): names EN/TR, nationality, facts, three-paragraph bio in both languages, public-domain or CC portrait with credit (or `null`). Sources in `content/research/composers-sources.md`.
+Entry in `content/composers.yaml` (format at the top of the file): names EN/TR/DE, nationality, facts, three-paragraph bio in all three languages, public-domain or CC portrait with credit (or `null`). Sources in `content/research/composers-sources.md`.
 
 ### 6.9 Checklist (from `backend/`)
 
 1. `npm run content:build`: no `!` warnings.
 2. Painting in `content/paintings.yaml`, then `npm run images -- --only <id>` and `npm run images:widget` (new composer: `--only <composer id>`).
-3. `npm run fixtures`; check the piece in both languages (`npm run db:seed` on dev, or `DC_USE_API=1`): every term opens, the movement switcher jumps correctly, the Spotify button opens the album.
-4. Merge to `main`: content-publish publishes it. It appears only on its `schedule.yaml` day.
+3. `npm run fixtures`; check the piece in all three languages (`npm run db:seed` on dev, or `DC_USE_API=1`): every term opens, the movement switcher jumps correctly, the Spotify button opens the album.
+4. `npm test` (not only `content:build`), then merge to `main`: content-publish publishes it. It appears only on its `schedule.yaml` day.
 
 ### 6.10 App copy
 
 The app is about works, not only symphonies: "work"/"piece" (TR "eser") in interface strings, App Store text and emails, unless the sentence is about a specific symphony.
 
-### 6.11 Running a content batch with agents (as in October 2026)
+### 6.11 Running a content batch with agents
 
-- Give each agent a group of ~5 pieces, the ids, fixed choices (product owner's favourite recordings), §6 and the hard limits above.
-- Agents write only: `content/drafts/{en,tr}/<id>.md`; `content/research/<id>.md` (verification note: recording check with URLs, exact track durations from the embed, every fact with its source, painting rights, a "Re-time" section); `content/research/<id>.shared.md` (paintings.yaml entry for the first-choice painting + two alternatives, new glossary rows EN and TR, new composers' full yaml entries with sources). They do not edit shared files, run npm/git, or touch the image pipeline.
+- Give each agent a group of ~3 pieces, the ids, fixed choices (product owner's favourite recordings), §6 and the hard limits above.
+- Agents write only: `content/drafts/{en,tr,de}/<id>.md`; `content/research/<id>.md` (verification note: recording check with URLs, exact track durations from the embed, every fact with its source, painting rights, a "Re-time" section); `content/research/<id>.shared.md` (paintings.yaml entry for the first-choice painting + two alternatives, new glossary rows EN and TR, new composers' full yaml entries with sources). They do not edit shared files, run npm/git, or touch the image pipeline.
 - Every stop is `≈` (agents cannot listen).
 - Merge: resolve painting clashes (`python3 content/research/swap-painting.py spec.json`), then `python3 content/research/merge-drafts.py <id> …` (paintings, composers, glossary, retime rows into `content_status.md`, moves drafts into `pieces/`), then images, `content:build`, `fixtures`, commit. After the merge the `.shared.md` notes can be deleted.
 
-## 7. App Store
+## 7. Mağazalar
 
-- **Kayıt:** Apple ID (App Store kimliği) `6820556910`, Name DailyClassical, SKU `dailyclassical-ios`, birincil dil İngilizce, TR yerelleştirmesi. Kategori Music / Education. Yaş 4+. Content Rights: "contains third-party content and I have the rights" (kamu malı tablolar, Spotify bağlantıları).
+### 7.1 App Store
+
+- **Kayıt:** Apple ID (App Store kimliği) `6820556910`, Name DailyClassical, SKU `dailyclassical-ios`, birincil dil İngilizce; TR ve DE yerelleştirmeleri. Kategori Music / Education. Yaş 4+. Content Rights: "contains third-party content and I have the rights" (kamu malı tablolar, Spotify bağlantıları).
 - **URL'ler:** Privacy `https://www.dailyclassical.co/privacy`, Support `https://www.dailyclassical.co/support`.
 - **Satın almalar:** §1'deki iki ürün; yerelleştirmeler EN `Premium, lifetime` / `Premium, monthly`, TR `Premium, ömür boyu` / `Premium, aylık`; grup yerelleştirmesi `DailyClassical Premium`. Review screenshot'ları `design/app-store/review/premium-*.png` (1320×2868), promosyon görselleri `design/app-store/promo/*-1024.png`. RevenueCat'e In-App Purchase Key, App Store Connect API Key ve sunucu bildirimleri (V2) bağlı.
-- **App Privacy:** veri toplanıyor, takip yok. Email Address, User ID, Purchase History, Other User Content (favoriler); hepsi App Functionality, kullanıcıya bağlı. Build 3'ten itibaren ayrıca Product Interaction ve Device ID: Analytics, kullanıcıya **bağlı değil**. **1.8 ile değişecek:** Product Interaction, Purchase History ve Device ID ayrıca "Used to Track You" (Meta SDK, yalnız izleme izniyle).
+- **App Privacy:** veri toplanıyor, takip yok. Etiketler `PrivacyInfo.xcprivacy` ile aynı tutulur. Kullanıcıya bağlı: Email Address, User ID, Other User Content (favoriler), Purchase History, Product Interaction, Device ID; amaçlar App Functionality, Analytics ve (Meta SDK için) Developer's Advertising. Bağlı değil: Crash Data, Performance Data. **1.8 ile değişecek:** Product Interaction, Purchase History ve Device ID ayrıca "Used to Track You" (Meta SDK, yalnız izleme izniyle).
 - **İnceleme notları:** test hesabı `premium-test@dailyclassical.co` (hediye Premium). Not metni: bugünün eseri ücretsiz; Premium geçmiş eserleri, aramayı ve duvar kâğıdını (Fotoğraflar'a yalnızca ekleme izni) açar; kayıtlar Spotify'da açılır, ses akışı yok; tablolar kamu malı (Ayarlar › Painting and recording sources); hesap Ayarlar › Account › Delete account ile silinir, Apple ile giriş iptal edilir. Sürüm yayını "Manually release".
 - **İnceleme süresince** `schedule.yaml` ileri bir tarihe alınmaz (boş Bugün/Kitaplık red riski).
 
-**Mağaza metinleri**
+**Mağaza metinleri** (Almanca metinler App Store Connect'te)
 
 | | English | Türkçe |
 | --- | --- | --- |
@@ -320,30 +415,40 @@ The app is about works, not only symphonies: "work"/"piece" (TR "eser") in inter
 | Promotional text | Today's work, a guide you read while it plays, and a painting to look at. New every day. | Günün eseri, çalarken okuyacağınız bir rehber ve bakacağınız bir tablo. Her gün yenisi. |
 | Keywords | classical,music,symphony,concerto,listening guide,orchestra,composer,piano,beethoven,mozart | klasik müzik,senfoni,konçerto,dinleme rehberi,orkestra,besteci,piyano,beethoven,mozart |
 
-Açıklama (EN): "One classical work a day, with a guide you read while it plays." ardından: her gün bir senfoni, konçerto ya da sonat, bölüm bölüm ne dinleneceği, büyük bir kayda göre zamanlanmış; dinleyiciler için yazılmış, terimlere dokununca kısa tanım; aynı dünyadan kamu malı bir tablo (Friedrich'ten Kuindzhi'ye); madde listesi (bugünün eseri ücretsiz, Spotify'da açılan kayda göre zamanlanmış duraklar, sözlük, besteci portreleri, English ve Türkçe, widget'lar); Premium paragrafı (kütüphane ve arama; ömür boyu ya da 3 gün denemeli aylık); Terms/Privacy bağlantıları. TR açıklama aynı yapıda ("zamansız bir kayda göre zamanlanmış"). Tam metin App Store Connect'te.
+Açıklama (EN): "One classical work a day, with a guide you read while it plays." ardından: her gün bir senfoni, konçerto ya da sonat, bölüm bölüm ne dinleneceği, büyük bir kayda göre zamanlanmış; dinleyiciler için yazılmış, terimlere dokununca kısa tanım; aynı dünyadan kamu malı bir tablo (Friedrich'ten Kuindzhi'ye); madde listesi (bugünün eseri ücretsiz, Spotify'da açılan kayda göre zamanlanmış duraklar, sözlük, besteci portreleri, desteklenen diller, widget'lar); Premium paragrafı (kütüphane ve arama; ömür boyu ya da 3 gün denemeli aylık); Terms/Privacy bağlantıları. TR açıklama aynı yapıda ("zamansız bir kayda göre zamanlanmış"). Tam metin App Store Connect'te.
 
-**Görseller:** 6.9" set `design/app-store/out/<dil>/01–06.png` (1320×2868), 6.3" set `out-6.3/<dil>/` (1206×2622); sıra Bugün, dinleme durakları, sözlük, Kitaplık, besteci, duvar kâğıdı. Ham ekranlar `ios/scripts/app-store-shots.sh <simülatör-udid>` (Debug, `App/ScreenshotScene.swift` launch argümanları), çerçeve `design/app-store/frame.html` + `render.sh`. Creative assets: header 21:9 `header/header-vernet-3840x1646.jpg` (universal 16:9 PNG de var), search 3:2 `search/search-<dil>-3840x2560.jpg`.
+**Görseller:** App Store Connect'te yalnız 6,3 inç yuvası dolu: `design/app-store/out-6.3/<dil>/` (1206×2622); 6,9 inç yuvası bilerek boş (`backlog.md` › Kararlar). Sıra Bugün, dinleme durakları, sözlük, Kitaplık, besteci, duvar kâğıdı. iPhone Duo görselleri `out-duo/` (`render-duo.sh`). Ham ekranlar `ios/scripts/app-store-shots.sh <simülatör-udid>` (Debug, `App/ScreenshotScene.swift` launch argümanları), çerçeve `design/app-store/frame.html` + `render.sh`. Creative assets: header 21:9 `header/header-vernet-3840x1646.jpg` (universal 16:9 PNG de var), search 3:2 `search/search-<dil>-3840x2560.jpg`.
+
+### 7.2 Google Play
+
+- **Kayıt:** paket `co.dailyclassical.app`, aynı ad ve aynı üç dil. Derecelendirme PEGI 3 / E10+. Mağaza görselleri `design/android/play/` (git'te yok).
+- **Yol:** internal test → kapalı test (Alpha) → production. Production erişimi için 12 test kullanıcısının 14 gün kesintisiz katılımı gerekir.
+- **İmza:** Play App Signing; yükleme anahtarı `android/keystore.properties` (git'te yok).
+- Güncel durum ve production'dan önce bitmesi gerekenler `backlog.md` › Android ve Güvenlik denetimi'nde.
 
 ## 8. Tasarım
 
-Uygulama tasarımı Claude Design'da; koddaki karşılıkları `ios/DailyClassical/DesignSystem/` (`Palette.swift`, `Typography.swift`, `Metrics.swift`). Kod ile bu bölüm ayrışırsa kod geçerli. Ayrıntılar İngilizce (spec dilinde).
+Uygulama tasarımı Claude Design'da; koddaki karşılıkları iOS'ta `ios/DailyClassical/DesignSystem/` (`Palette.swift`, `Typography.swift`, `Metrics.swift`), Android'de `ui/theme/` (`Palette.kt`, `Type.kt`, `Metrics.kt`). Ekranlar iOS'a göre anlatılır; Android aynı yapıyı izler, farkları §4.2'de. Kod ile bu bölüm ayrışırsa kod geçerli. Ayrıntılar İngilizce (spec dilinde).
 
 ### 8.1 Principles
 
 - **Core moment:** the user presses play in Spotify, comes back and reads along; one hand, headphones on. No audio sync: the user scrolls by hand; the screen never dims while a piece page is open (`isIdleTimerDisabled`).
 - Quiet museum wall label / concert programme: editorial, calm, generous space. The painting and the text are the product; the painting supplies the colour and the UI does not compete. No text or logos on paintings; album covers are never shown (so Spotify's artwork rules do not apply; rows are text, "Open in Spotify" deep-links to the album).
-- Avoid: album-cover grids, player chrome (waveforms, progress bars), gamification (streaks, badges), busy cards, emoji, SF Symbols.
+- Avoid: album-cover grids, player chrome (waveforms, progress bars), gamification (badges, points, leagues; the Daily Quiz's soft streak is the one exception), busy cards, emoji, SF Symbols.
 - Never interrupt Today with a paywall. Locked Library rows stay fully visible (painting + title, small lock, no dimming).
 
 ### 8.2 Screens
 
-System TabView: **Today · Library · Settings** + **Search** (`Tab(role: .search)`; opens the paywall for free users).
+System TabView: **Today · Library · Settings** + **Search** (`Tab(role: .search)`).
+- **Search / Discover (Keşfet):** before anything is typed, two round tiles (Daily Quiz, Bestecinin Serüveni), then the plates Composers, Eras, Forms. Browsing is open to everyone; typing is Premium.
+- **Daily Quiz:** full-screen cover. Intro → five questions with an explanation after each answer → result with streak and stats. Quiz copy says "sen" (DE "du").
+- **Bestecinin Serüveni** (DE "Lebenswege"): home, one composer's moments, all myths; a moment opens in a full-screen story viewer (auto-advance 6 s, hold to pause, swipe down to close).
 - **Today:** full-bleed painting under the status bar; glass date chip (day numeral + WEEKDAY / MONTH YEAR) at safe top + 11; clear-glass "Start listening" on the painting's lower edge; caption with a 14 pt dash, composer link ›, title, italic hook, meta "1893 · About 46 minutes · 4 movements". Pages back through earlier days; pulling up opens the piece page.
 - **Piece page** (no tab bar): painting → caption → header (composer ›, title, meta, hook) → The big picture → Movements table (rows jump) → per movement: summary, Main ideas, Listening stops, Things to notice, In this recording → Threads → Recommended recordings → Sources and credits. Nav: back | heart, expand. Once Movement I scrolls under the bar: back | movement switcher (I–VI) | glossary, and the floating "Open in Spotify" hides for good.
 - **Sheets:** glossary term (small detent, "See all terms in Library ›"); Recordings (medium; first row = reference recording the stops follow); Composer (large: portrait, facts card, bio, "In DailyClassical"); sign-in prompt (medium); Create account / Sign in / Reset password / Check your email (large, solid).
 - **Library:** large title, glass segmented All pieces | Favourites, filter chips (Form, Composer, Era menus; Glossary link). Glossary: A–Z list with index rail and search field.
 - **Paywall:** full-screen cover, Friedrich *Wanderer above the Sea of Fog* on top, "More of this.", four benefit lines (library, missed days, search, wallpaper), two plan cards (Monthly with the trial preselected; "BEST VALUE" badge on Lifetime), solid CTA, Restore, Terms / Privacy.
-- **Settings:** ACCOUNT · READING (Daily reminder, Theme, Language) · PREMIUM (status, Restore) · ABOUT (About and credits, Painting and recording sources); Test section only in Xcode-installed builds. Detail pages hide the tab bar. Account: Email, Change password | Sign out | Delete account (native alert).
+- **Settings:** ACCOUNT · READING (Reminders: piece of the day and Daily Quiz, Theme, Language, Home Screen widget) · PREMIUM (status, Restore, Redeem a code) · PRIVACY (Ad measurement) · ABOUT (About and credits, Painting and recording sources); the Test section shows in Xcode builds, and in TestFlight after seven taps on the version row. Detail pages hide the tab bar. Account: Email, Change password | Sign out | Delete account (native alert).
 - **Artwork viewer:** always black, aspect-fit, pinch / double-tap zoom to the tapped point, caption (artist, italic title + year, medium · collection · rights); wallpaper button (Premium).
 - **States** on every data screen: loading (skeleton), empty, offline (only for `APIError.offline`; other errors "Something went wrong"), locked.
 
@@ -390,6 +495,7 @@ Tabular figures for durations and the time picker.
 
 ### 8.4 Liquid Glass
 
+- iOS only. Android draws the same controls as solid `ChromeSurface`.
 - Glass only for bars and controls: tab bar, 44 pt nav circles, date chip, movement switcher, segmented control, filter chips, search field, toast, floating primary, partial sheets. Everything read is solid (stop cards, tables, plan cards, forms, lists, large sheets).
 - Never glass on glass. Separate functions get separate glass (`GlassEffectContainer(spacing: 0)` so chips never merge).
 - Glass is neutral, never tinted. The floating primary (clear glass, 54 pt, 32 pt side padding) stands out by size, position and shadow; solid umber 52 pt buttons on paper (paywall, sheets, onboarding).
@@ -401,9 +507,9 @@ Rail (8 pt dot + 1 pt line, none after the last) + solid card (time / hear / hap
 
 ### 8.6 Copy and voice
 
-- Plain, short, warm; sentence case (uppercase is only a rendering style). Allow 30 % expansion for TR.
+- Plain, short, warm; sentence case (uppercase is only a rendering style). Allow 30 % expansion for TR and DE.
 - Typography used literally: ’ “ ” · ≈ – › …
-- TR: buttons, links and nav titles short imperative ("Giriş yap"); body polite (-ın/-iniz).
+- TR: buttons, links and nav titles short imperative ("Giriş yap"); body polite (-ın/-iniz). DE: "Sie". Only the quiz is informal (TR "sen", DE "du").
 - No invented ratings, stats or numbers (app or site); no text baked into images; composer copy gender-neutral.
 
 ### 8.7 Icons
@@ -412,11 +518,11 @@ Custom SVG set in `Assets.xcassets/Icons/` (template, Preserve Vector Data): 24 
 
 ### 8.8 Onboarding (as built)
 
-Over the live Today screen, swipeable, glass "Skip" to the reminder page: (1) "One classical work a day." + "Already have an account? Sign in"; (2) "Press play, then follow along." with a real current-stop card; (3) "Written for listeners." with a glossary fragment; (4) trial, only while eligible and not Premium: "The whole library, free for 3 days.", "Start 3-day free trial", renewal line, equally easy "Continue with today's piece"; (5) reminder: "When should today’s piece arrive?", 5-minute wheel (default 08:00), "Remind me at {time}" / "Not now". Paintings only, no illustrations.
+Over the live Today screen, swipeable, glass "Skip" to the reminder page: (1) "One classical work a day." + "Already have an account? Sign in"; (2) "Press play, then follow along." with a real current-stop card; (3) "Written for listeners." with a glossary fragment; (4) trial, only while eligible and not Premium: "The whole library, whenever you like.", the monthly price and a button that names it; the free trial appears only in the small terms (App Review 3.1.2(c)), with an equally easy "Continue with today’s piece"; (5) reminder: "When should today’s piece arrive?", 5-minute wheel (default 08:00), "Remind me at {time}" / "Not now"; (6) ad-measurement consent, only in the EU, EEA, UK and Switzerland. Paintings only, no illustrations.
 
 ### 8.9 Landing page (www.dailyclassical.co)
 
-One page, one job: the App Store. Light/dark by system, EN/TR by browser with a toggle. (1) Hero: icon + wordmark, "One classical work a day.", App Store badge, drifting paintings, a date chip advancing every 3.2 s (Vernet → Levitan → Monk); (2) pinned phone story in 3 steps (Today, listening stops with a moving highlight, glossary sheet), stacked on mobile; (3) slow paintings band with credits on hover; (4) "Today's piece is waiting.", badge + QR, no prices. Footer /support · /privacy · /terms · hello@ · language. A sticky glass capsule appears after the hero. No cookies, analytics or third-party fonts; Reduce Motion stops all motion; OG image 1200×630 (Vernet); Smart App Banner app id 6820556910.
+One page, one job: the App Store. Light/dark by system, EN/TR/DE by browser with a toggle. (1) Hero: icon + wordmark, "One classical work a day.", App Store badge, drifting paintings, a date chip advancing every 3.2 s (Vernet → Levitan → Monk); (2) pinned phone story in 3 steps (Today, listening stops with a moving highlight, glossary sheet), stacked on mobile; (3) slow paintings band with credits on hover; (4) "Today's piece is waiting.", badge + QR, no prices. Footer /support · /privacy · /terms · /imprint · /contact · language. A sticky glass capsule appears after the hero. No cookies, analytics or third-party fonts; Reduce Motion stops all motion; OG image 1200×630 (Vernet); Smart App Banner app id 6820556910.
 
 ## Eski dokümanlar
 

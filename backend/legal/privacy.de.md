@@ -1,6 +1,6 @@
 # Datenschutzerklärung
 
-Stand: 17. Dezember 2026
+Stand: 18. Dezember 2026
 
 DailyClassical („wir“, „uns“) ist eine App, die jeden Tag ein klassisches Werk mit einem Hörführer anbietet. Diese Erklärung beschreibt, welche Daten die App und unser Server verarbeiten, warum, und welche Wahlmöglichkeiten Sie haben.
 
@@ -37,6 +37,8 @@ Ihre Einstellungen (Sprache, Erscheinungsbild, Uhrzeit der täglichen Erinnerung
 - ob wir Ihrem Konto Premium gewährt haben (zum Beispiel für Testzwecke).
 
 **Mit Apple anmelden.** Wenn Sie mit Apple fortfahren, übermittelt Apple uns eine dauerhafte Kennung für Ihre Apple-ID in dieser App sowie Ihre E-Mail-Adresse, die Apple bestätigt hat. Sie können Ihre E-Mail-Adresse verbergen; dann erhalten wir von Apple eine private Weiterleitungsadresse, über die E-Mails an Sie weitergeleitet werden. Außerdem bewahren wir ein von Apple ausgestelltes Token auf, damit wir DailyClassical von Ihrer Apple-ID trennen können, wenn Sie Ihr Konto löschen. Ihren Namen, Ihr Passwort oder andere Angaben aus Ihrer Apple-ID erhalten wir nicht.
+
+**Mit Google anmelden (Android).** Wenn Sie mit Google fortfahren, übermittelt Google uns eine dauerhafte Kennung für Ihr Google-Konto und Ihre E-Mail-Adresse. Die Anmeldenachricht von Google enthält auch Ihren Namen und Ihr Profilbild; beides speichern und verwenden wir nicht. Ihr Passwort erhalten wir nicht, und wir haben keinen Zugriff auf Ihr Gmail, Ihre Kontakte oder andere Inhalte Ihres Google-Kontos. Sie können die Verbindung jederzeit in den Einstellungen Ihres Google-Kontos entfernen.
 
 Um Ihre E-Mail-Adresse zu bestätigen oder Ihr Passwort zurückzusetzen, senden wir Ihnen einen kurzen Code oder einen Link. Diese werden nur in gehashter Form gespeichert und verfallen nach 10 bzw. 30 Minuten.
 

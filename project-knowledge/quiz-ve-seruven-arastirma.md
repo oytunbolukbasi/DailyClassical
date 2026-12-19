@@ -1,5 +1,7 @@
 # Günün Quiz'i ve Bestecinin Serüveni: araştırma ve öneri
 
+> **Durum: tamamlandı.** Özellikler 14 Aralık 2026'da iOS 1.7 ile yayına çıktı. Bu dosya araştırmanın ve o günkü kararların kaydı; "bugün" diye anlatılanlar 1.6'ya ait. Sonradan çıkarılanlar (maskot, paylaşım kartı, arşiv, dondurma hakkı) `1.7-coding-plan.md` › Tur 4'te.
+
 12 Aralık 2026. Tasarıma geçmeden önce tartışmak için hazırlandı. Kararlar netleşince Fable brief'i ve teknik plan bu dosyadan çıkacak.
 
 ---

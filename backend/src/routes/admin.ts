@@ -40,7 +40,7 @@ async function noStore(c: Context, next: () => Promise<void>) {
   c.header("X-Robots-Tag", "noindex, nofollow");
 }
 
-const isAdmin = (email: string) => env.ADMIN_EMAILS.includes(email.trim().toLowerCase());
+export const isAdmin = (email: string) => env.ADMIN_EMAILS.includes(email.trim().toLowerCase());
 
 export async function sessionEmail(c: Context): Promise<string | null> {
   const token = getCookie(c, COOKIE);
@@ -72,6 +72,9 @@ async function startSession(c: Context, email: string) {
 
 // ---- Sign-in ----
 
+/** Where to go after the code: the connector's consent page (routes/kpi-connector.ts), else the Panel. */
+export const safeNext = (v: unknown) => (typeof v === "string" && /^\/admin\/connect\?[\x21-\x7e]*$/.test(v) ? v : "");
+
 admin.get("/admin", async (c) => {
   if (env.ADMIN_EMAILS.length === 0) return c.html(page("Yönetim", closedView()), 404);
   const email = await sessionEmail(c);
@@ -86,10 +89,16 @@ admin.get("/admin", async (c) => {
   return c.html(body);
 });
 
+/** The daily-active chart alone, for another range (the buttons above it). */
+admin.get("/admin/dau", async (c) => {
+  if (!(await sessionEmail(c))) return c.text("", 401);
+  return c.html(dauView(await loadDau(dauRangeOf((k) => c.req.query(k)))));
+});
+
 admin.post("/admin/login", async (c) => {
   const form = await c.req.parseBody();
-  const email = String(form.email ?? "").trim().toLowerCase();
-  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return c.html(page("Giriş", loginView("Geçerli bir e-posta adresi girin.")), 400);
+  const email = String(form.email ?? "").trim().toLowerCase(), next = safeNext(form.next);
+  if (!/^[^@\s]+@[^@\s]+\.[^@\s]+$/.test(email)) return c.html(page("Giriş", loginView("Geçerli bir e-posta adresi girin.", next)), 400);
   await enforceRateLimit(c, "adminLogin", email);
   // Same answer whether or not the address is an admin, so the page can't be used to probe.
   if (isAdmin(email)) {
@@ -104,13 +113,13 @@ admin.post("/admin/login", async (c) => {
       await sendAdminCodeEmail(email, code).catch((e) => console.error("admin code email", e));
     }
   }
-  return c.html(page("Kod", codeView(email)));
+  return c.html(page("Kod", codeView(email, undefined, next)));
 });
 
 admin.post("/admin/verify", async (c) => {
   await enforceRateLimit(c, "adminVerify");
   const form = await c.req.parseBody();
-  const email = String(form.email ?? "").trim().toLowerCase();
+  const email = String(form.email ?? "").trim().toLowerCase(), next = safeNext(form.next);
   const code = String(form.code ?? "").replace(/\D/g, "");
   const [row] = await sql<{ code_hash: string; expires_at: Date | string; attempts: number }[]>`
     select code_hash, expires_at, attempts from admin_login_codes where email = ${email}`;
@@ -119,11 +128,11 @@ admin.post("/admin/verify", async (c) => {
     if (row) await sql`update admin_login_codes set attempts = attempts + 1 where email = ${email}`;
     const message = result === "expired" ? "Kodun süresi doldu; yeni kod isteyin."
       : result === "too_many_attempts" ? "Çok fazla deneme; yeni kod isteyin." : "Kod hatalı.";
-    return c.html(page("Kod", codeView(email, message)), 400);
+    return c.html(page("Kod", codeView(email, message, next)), 400);
   }
   await sql`delete from admin_login_codes where email = ${email}`;
   await startSession(c, email);
-  return c.redirect("/admin", 303);
+  return c.redirect(next || "/admin", 303);
 });
 
 admin.post("/admin/logout", (c) => {
@@ -183,11 +192,52 @@ const timed = <T,>(t: Timings, name: string, q: PromiseLike<T>): Promise<T> => {
 };
 const serverTiming = (t: Timings) => Object.entries(t).map(([k, v]) => `${k};dur=${v.toFixed(1)}`).join(", ");
 
-const todayIn = (tz: string) => new Intl.DateTimeFormat("en-CA", { timeZone: tz }).format(new Date());
+export const todayIn = (tz: string) => new Intl.DateTimeFormat("en-CA", { timeZone: tz }).format(new Date());
 
-async function loadDashboard(t: Timings = {}) {
+/** Range of the daily-active chart: the last n days, everything (null), or two chosen days. */
+const DAU_PRESETS = { "1m": { label: "1 ay", days: 30 }, "3m": { label: "3 ay", days: 90 }, "6m": { label: "6 ay", days: 180 }, all: { label: "Lifetime", days: null } } as const;
+type DauPreset = keyof typeof DAU_PRESETS;
+type DauRange = { preset: DauPreset } | { from: string; to: string };
+/** Above this many days a bar per day gets too thin to read: each bar is a week's average. */
+const DAU_DAILY_MAX = 120;
+
+const isDay = (d: string | undefined): d is string =>
+  !!d && /^\d{4}-\d{2}-\d{2}$/.test(d) && !Number.isNaN(Date.parse(d)) && new Date(d).toISOString().startsWith(d);
+
+export function dauRangeOf(q: (k: string) => string | undefined): DauRange {
+  const from = q("from"), to = q("to"), preset = q("r") ?? "";
+  if (isDay(from) && isDay(to)) return from <= to ? { from, to } : { from: to, to: from };
+  return { preset: Object.hasOwn(DAU_PRESETS, preset) ? (preset as DauPreset) : "1m" };
+}
+
+/** Averages whole weeks counted back from the last day; a shorter first week is averaged over its days. */
+export function weekly(series: { day: string; n: number }[]): { day: string; n: number }[] {
+  const out: { day: string; n: number }[] = [];
+  for (let end = series.length; end > 0; end -= 7) {
+    const week = series.slice(Math.max(0, end - 7), end);
+    out.unshift({ day: week[0]!.day, n: Math.round(week.reduce((a, d) => a + d.n, 0) / week.length) });
+  }
+  return out;
+}
+
+/** Days before the first one with data are left out, so 3 ay on a young app isn't mostly empty. */
+export async function loadDau(range: DauRange) {
   const today = todayIn(TZ);
-  const kpiQ = sql<{ dau: number; dau_yesterday: number; mau: number; wau: number; avg_dau_30: number; installs: number; new_7d: number; accounts: number; favourites: number; opens: number; opens_7d: number; premium: number; premium_trial: number; premium_monthly: number; premium_lifetime: number }[]>`
+  const days = "preset" in range ? DAU_PRESETS[range.preset].days : null;
+  const from = "from" in range ? range.from : null, to = "to" in range ? range.to : today;
+  const rows = await sql<{ day: string; n: number; first: string }[]>`
+    with real_days as (
+      select d.day from app_install_days d join app_installs i using (install_id) where not i.is_test
+    ), b as (select least(coalesce(min(day), ${today}::date), ${today}::date) as first from real_days),
+    r as (select first, least(greatest(first, coalesce(${from}::date, ${today}::date - ${days}::int + 1, first)), ${today}::date) as lo,
+      greatest(first, least(${to}::date, ${today}::date)) as hi from b)
+    select g::date::text as day, r.first::text as first, (select count(*) from real_days where day = g::date)::int as n
+    from r, generate_series(r.lo, greatest(r.lo, r.hi), interval '1 day') g order by g`;
+  return { range, today, first: rows[0]?.first ?? today, series: rows.map(({ day, n }) => ({ day, n })) };
+}
+
+/** The counts on the first tiles (routes/kpi-connector.ts shows the same ones). */
+export const kpiQuery = (today: string) => sql<{ dau: number; dau_yesterday: number; mau: number; wau: number; avg_dau_30: number; installs: number; new_7d: number; accounts: number; favourites: number; opens: number; opens_7d: number; premium: number; premium_trial: number; premium_monthly: number; premium_lifetime: number }[]>`
     with real_days as (
       select d.install_id, d.day from app_install_days d join app_installs i using (install_id) where not i.is_test
     )
@@ -211,9 +261,10 @@ async function loadDashboard(t: Timings = {}) {
       (select count(*) from users where not premium_sandbox and premium_status = 'trial')::int as premium_trial,
       (select count(*) from users where not premium_sandbox and premium_plan = 'monthly' and premium_status in ('active', 'cancelled', 'billing_issue'))::int as premium_monthly,
       (select count(*) from users where not premium_sandbox and premium_plan = 'lifetime' and premium_status = 'active')::int as premium_lifetime`;
-  // Every App Store sale RevenueCat reported (routes/revenuecat.ts), with or without an account:
-  // most buyers never sign in, so "Premium (hesaplı)" alone missed them. Sandbox left out.
-  const salesQ = sql<{ lifetime: number; monthly: number; monthly_active: number; trials: number; refunds: number; lifetime_refunds: number; revenue: number | null; last_event_ms: number | null; events: number }[]>`
+
+// Every App Store sale RevenueCat reported (routes/revenuecat.ts), with or without an account:
+// most buyers never sign in, so "Premium (hesaplı)" alone missed them. Sandbox left out.
+export const salesQuery = () => sql<{ lifetime: number; monthly: number; monthly_active: number; trials: number; refunds: number; lifetime_refunds: number; revenue: number | null; last_event_ms: number | null; events: number }[]>`
     -- raw holds the webhook body; older rows may hold it as a JSON string, so unwrap that first.
     with e as (select type, product_id,
         case when jsonb_typeof(raw) = 'string' then (raw #>> '{}')::jsonb else raw end as raw
@@ -247,12 +298,16 @@ async function loadDashboard(t: Timings = {}) {
       -- Epoch ms: this client returns timestamps as text, which Intl.DateTimeFormat rejects.
       (select extract(epoch from max(received_at)) * 1000 from revenuecat_events)::float as last_event_ms,
       (select count(*) from revenuecat_events)::int as events`;
-  const seriesQ = sql<{ day: string; n: number }[]>`
-    select g::date::text as day, count(i.install_id)::int as n
-    from generate_series(${today}::date - 29, ${today}::date, interval '1 day') g
-    left join app_install_days d on d.day = g::date
-    left join app_installs i on i.install_id = d.install_id and not i.is_test
-    group by g order by g`;
+
+/** Lifetime purchases with Apple's refunds taken off. */
+export const lifetimeSold = (x: { lifetime: number; lifetime_refunds: number }) =>
+  Math.max(0, x.lifetime + LIFETIME_BEFORE_WEBHOOK - x.lifetime_refunds);
+
+async function loadDashboard(t: Timings = {}) {
+  const today = todayIn(TZ);
+  const kpiQ = kpiQuery(today);
+  const salesQ = salesQuery();
+  const dauQ = loadDau({ preset: "1m" });
   const pieceColumns = sql`
     pl.title, cl.short_name as composer, p.artist, ptl.title as painting_title,
     p.image_url, p.source_url as painting_source,
@@ -333,8 +388,8 @@ async function loadDashboard(t: Timings = {}) {
     from ad_postbacks where received_at > now() - interval '90 days'
     group by ad_network_id, coalesce(source_identifier, '—') order by max(received_at) desc limit 50`;
     // Independent queries: run them together (they used to run one after another, ~2 s in all).
-  const [[kpi], [sales], series, schedule, catalogue, prompts, diagTotals, diagGroups, adGroups, engagement] = await Promise.all([timed(t, "kpi", kpiQ), timed(t, "sales", salesQ), timed(t, "series", seriesQ), timed(t, "schedule", scheduleQ), timed(t, "catalogue", catalogueQ), timed(t, "prompts", promptsQ), timed(t, "diagTotals", diagTotalsQ), timed(t, "diagGroups", diagGroupsQ), timed(t, "adGroups", adGroupsQ), loadEngagement(today, (name, q) => timed(t, name, q))]);
-  return { today, kpi: kpi!, sales: sales!, series, schedule, catalogue, prompts, diagTotals, diagGroups, adGroups, engagement };
+  const [[kpi], [sales], dau, schedule, catalogue, prompts, diagTotals, diagGroups, adGroups, engagement] = await Promise.all([timed(t, "kpi", kpiQ), timed(t, "sales", salesQ), timed(t, "dau", dauQ), timed(t, "schedule", scheduleQ), timed(t, "catalogue", catalogueQ), timed(t, "prompts", promptsQ), timed(t, "diagTotals", diagTotalsQ), timed(t, "diagGroups", diagGroupsQ), timed(t, "adGroups", adGroupsQ), loadEngagement(today, (name, q) => timed(t, name, q))]);
+  return { today, kpi: kpi!, sales: sales!, dau, schedule, catalogue, prompts, diagTotals, diagGroups, adGroups, engagement };
 }
 
 /**
@@ -460,15 +515,23 @@ function linkFilterForm(f: LinkFilter, options: LinkOption[]) {
   </form>`;
 }
 
-function chart(series: { day: string; n: number }[], unit = "aktif kullanıcı", label = "Son 30 günde günlük aktif kullanıcı") {
-  const w = 720, h = 160, gap = 2, bw = w / series.length - gap;
+/** Every bar carries its count: the type shrinks with the bar, and turns upright once a flat number no longer fits. */
+export function chart(series: { day: string; n: number }[], unit = "aktif kullanıcı", label = "Son 30 günde günlük aktif kullanıcı") {
+  const w = 720, h = 160, gap = series.length > 120 ? 0.75 : series.length > 60 ? 1 : 2, bw = w / series.length - gap;
+  const r = Math.min(4, bw / 3);
   const max = Math.max(1, ...series.map((s) => s.n));
+  const digits = 0.62 * fmt.format(max).length, flat = Math.min(8.5, (bw + gap) * 0.87 / digits);
+  const upright = flat < 5.5, size = upright ? Math.min(8.5, (bw + gap) * 0.95) : flat;
+  const top = upright ? Math.max(20, size * digits + 7) : 20;
+  const val = (x: number, y: number, n: number) => upright
+    ? `<text transform="translate(${(x + size * 0.36).toFixed(2)},${(y - 3).toFixed(2)}) rotate(-90)" class="val up" style="font-size:${size.toFixed(2)}px">${fmt.format(n)}</text>`
+    : `<text x="${x}" y="${y - 4}" class="val" style="font-size:${size.toFixed(2)}px">${fmt.format(n)}</text>`;
   const bars = series.map((s, i) => {
-    const bh = s.n ? Math.max(2, (s.n / max) * (h - 20)) : 0;
+    const bh = s.n ? Math.max(2, (s.n / max) * (h - top)) : 0;
     const x = i * (bw + gap), y = h - bh;
     return `<g class="bar"><rect class="hit" x="${x}" y="0" width="${bw + gap}" height="${h}"/>`
-      + (bh ? `<path d="M${x},${h} V${y + 4} q0,-4 4,-4 h${bw - 8} q4,0 4,4 V${h} Z"/>` : "")
-      + (s.n && series.length <= 31 ? `<text x="${x + bw / 2}" y="${y - 4}" class="val">${fmt.format(s.n)}</text>` : "")
+      + (bh ? `<path d="M${x},${h} V${y + r} q0,${-r} ${r},${-r} h${bw - 2 * r} q${r},0 ${r},${r} V${h} Z"/>` : "")
+      + (s.n ? val(x + bw / 2, y, s.n) : "")
       + `<title>${dayLabel(s.day)}: ${fmt.format(s.n)} ${unit}</title></g>`;
   }).join("");
   return raw(`<svg viewBox="0 0 ${w} ${h + 18}" role="img" aria-label="${label}" class="chart">
@@ -478,8 +541,31 @@ function chart(series: { day: string; n: number }[], unit = "aktif kullanıcı",
     <text x="0" y="10" class="tick">en çok ${fmt.format(max)}</text></svg>`);
 }
 
+const shortDay = (d: string, year: boolean) =>
+  new Intl.DateTimeFormat("tr-TR", { day: "numeric", month: "short", ...(year ? { year: "numeric" } : {}), timeZone: "UTC" }).format(new Date(`${d}T00:00:00Z`));
+
+/** Range buttons, title and chart; GET /admin/dau answers with the same markup (DAU_JS swaps it in). */
+function dauView({ range, today, first, series }: Awaited<ReturnType<typeof loadDau>>) {
+  const from = series[0]!.day, to = series.at(-1)!.day, years = from.slice(0, 4) !== to.slice(0, 4);
+  const picked = "from" in range;
+  const byWeek = series.length > DAU_DAILY_MAX;
+  const span = from === to ? shortDay(to, years) : `${shortDay(from, years)} – ${shortDay(to, years)}`;
+  const title = `Günlük aktif kullanıcı${byWeek ? ", haftalık ortalama" : ""}`;
+  return html`<div class="dauhead">
+      <div class="ct">${title} <span class="span">${span}</span></div>
+      <div class="rng" role="group" aria-label="Tarih aralığı">
+        ${(Object.entries(DAU_PRESETS) as [DauPreset, { label: string }][]).map(([k, v]) =>
+          html`<button type="button" data-r="${k}" aria-pressed="${String(!picked && range.preset === k)}">${v.label}</button>`)}
+        <button type="button" class="pick" aria-pressed="${String(picked)}" aria-expanded="false" aria-controls="dau-cal" aria-label="Tarih seç" title="Tarih seç"
+          data-first="${first}" data-today="${today}" data-from="${from}" data-to="${to}">${raw(CALENDAR_ICON)}</button>
+      </div>
+      <div id="dau-cal" class="rcal" role="dialog" aria-label="Tarih aralığı seç" hidden></div>
+    </div>
+    ${chart(byWeek ? weekly(series) : series, byWeek ? "ortalama günlük aktif kullanıcı (o günden başlayan hafta)" : "aktif kullanıcı", `${title}, ${span}`)}`;
+}
+
 async function dashboardView(email: string, linkFilter: LinkFilter, t: Timings = {}) {
-  const [{ today, kpi, sales, series, schedule, catalogue, prompts, diagTotals, diagGroups, adGroups, engagement }, links] =
+  const [{ today, kpi, sales, dau, schedule, catalogue, prompts, diagTotals, diagGroups, adGroups, engagement }, links] =
     await Promise.all([timed(t, "dashboard", loadDashboard(t)), timed(t, "links", loadLinks(todayIn(TZ), linkFilter, t))]);
   const linkGroups = links.groups;
   const linkTotal = (k: "clicks" | "visitors" | "ios" | "instagram") => linkGroups.reduce((a, g) => a + g[k], 0);
@@ -501,7 +587,7 @@ async function dashboardView(email: string, linkFilter: LinkFilter, t: Timings =
     html`<div class="tile"><div class="k">${label}</div><div class="v">${fmt.format(value)}</div>${note ? html`<div class="m">${note}</div>` : ""}</div>`;
   // Premium, split: lifetime purchases (refunds taken off) | monthly subscriptions active now.
   const premiumTile = (x: typeof sales) => html`<div class="tile split">
-      <div><div class="k">Premium · Lifetime</div><div class="v">${fmt.format(Math.max(0, x.lifetime + LIFETIME_BEFORE_WEBHOOK - x.lifetime_refunds))}</div></div>
+      <div><div class="k">Premium · Lifetime</div><div class="v">${fmt.format(lifetimeSold(x))}</div></div>
       <div><div class="k">Aylık · aktif</div><div class="v">${fmt.format(x.monthly_active)}</div></div>
       <div class="m">${x.lifetime_refunds ? `${fmt.format(x.lifetime_refunds)} iade düşüldü · ` : ""}${salesNote(x)}</div></div>`;
   const pctTile = (label: string, ratio: number | null, note: string) =>
@@ -520,10 +606,7 @@ async function dashboardView(email: string, linkFilter: LinkFilter, t: Timings =
         ${tile("Hesap açan", kpi.accounts, `${fmt.format(kpi.favourites)} favori`)}
         ${premiumTile(sales)}
       </div>
-      <div class="card">
-        <div class="ct">Günlük aktif kullanıcı, son 30 gün</div>
-        ${chart(series)}
-      </div>
+      <div class="card" id="dau">${dauView(dau)}</div>
       <p class="m small">Kullanıcı: uygulamanın bir kurulumu; test build'leri sayılmaz. Toplam okunma: eser sayfalarının kaç kez açıldığı. Stickiness: ortalama DAU / MAU. Premium: Lifetime satışları (Apple'ın onayladığı iadeler düşülerek) ve şu an aktif aylık abonelikler (deneme süresindekiler hariç), RevenueCat'ten.</p>
     `)}
 
@@ -677,7 +760,8 @@ async function dashboardView(email: string, linkFilter: LinkFilter, t: Timings =
       <p class="m small">Okuyan, açılış ve Spotify tüm zamanların toplamı. Küçük görsele tıklayınca tablonun Wikimedia sayfası açılır.</p>
     `)}
     <script>${raw(FOLD_JS)}</script>
-    <script>${raw(ADMIN_JS)}</script>`;
+    <script>${raw(ADMIN_JS)}</script>
+    <script>${raw(DAU_JS)}</script>`;
 }
 
 /** Data the calendar script renders: one entry per scheduled day, plus each piece's all-time totals. */
@@ -691,10 +775,12 @@ function calendarJson(today: string, schedule: ScheduleRow[], catalogue: Catalog
   return JSON.stringify({ today, days, totals }).replace(/</g, "\\u003c");
 }
 
-function loginView(error?: string) {
+const nextField = (next: string) => (next ? html`<input type="hidden" name="next" value="${next}">` : "");
+
+export function loginView(error?: string, next = "") {
   return html`<main class="narrow">
     <a class="wordmark" href="/admin" lang="en" style="margin-bottom:28px"><span class="icon" aria-hidden="true">d</span><span>DailyClassical</span></a><h1>Yönetim</h1>
-    <form method="post" action="/admin/login" class="stack">
+    <form method="post" action="/admin/login" class="stack">${nextField(next)}
       <label for="email">E-posta</label>
       <input id="email" name="email" type="email" autocomplete="email" required autofocus>
       ${error ? html`<p class="err">${error}</p>` : ""}
@@ -702,18 +788,18 @@ function loginView(error?: string) {
     </form></main>`;
 }
 
-function codeView(email: string, error?: string) {
+function codeView(email: string, error?: string, next = "") {
   return html`<main class="narrow">
     <a class="wordmark" href="/admin" lang="en" style="margin-bottom:28px"><span class="icon" aria-hidden="true">d</span><span>DailyClassical</span></a><h1>Kodu girin</h1>
     <p class="m">${email} yönetici adresiyse, 6 haneli bir kod gönderdik. Kod 10 dakika geçerli.</p>
-    <form method="post" action="/admin/verify" class="stack">
+    <form method="post" action="/admin/verify" class="stack">${nextField(next)}
       <input type="hidden" name="email" value="${email}">
       <label for="code">Kod</label>
       <input id="code" name="code" inputmode="numeric" autocomplete="one-time-code" pattern="[0-9 ]{6,7}" maxlength="7" required autofocus>
       ${error ? html`<p class="err">${error}</p>` : ""}
       <button class="primary">Giriş yap</button>
     </form>
-    <form method="post" action="/admin/login"><input type="hidden" name="email" value="${email}"><button class="link">Yeni kod gönder</button></form>
+    <form method="post" action="/admin/login">${nextField(next)}<input type="hidden" name="email" value="${email}"><button class="link">Yeni kod gönder</button></form>
   </main>`;
 }
 
@@ -835,6 +921,24 @@ code{font:12px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;word-break:break-
 .note ul{margin:10px 0 4px;padding-left:20px}
 .note li{margin:6px 0}
 .ct{font-size:13px;color:var(--ink2);margin-bottom:8px}
+.dauhead{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:6px 12px;margin-bottom:10px;position:relative}
+.dauhead .ct{margin:0}.dauhead .span{color:var(--ink3);margin-left:4px;white-space:nowrap}
+.rng{display:flex;gap:1px;padding:2px;border-radius:14px;box-shadow:inset 0 0 0 .5px var(--rule)}
+.rng button{border:0;background:none;color:var(--ink2);font-size:12px;font-weight:500;line-height:1;height:24px;padding:0 9px;border-radius:12px;display:flex;align-items:center;white-space:nowrap}
+.rng button:hover{color:var(--ink)}.rng button[aria-pressed=true]{background:var(--accent);color:var(--onaccent)}
+.rng .pick{padding:0 7px}.rng button:focus-visible,.rcal button:focus-visible{outline:2px solid var(--accent);outline-offset:1px}
+@media (pointer:coarse){.rng button{height:32px;padding:0 11px;border-radius:16px}.rng{border-radius:18px}}
+#dau.busy .chart{opacity:.45;transition:opacity .15s .1s}
+.rcal{position:absolute;right:0;top:calc(100% + 6px);z-index:5;width:256px;max-width:100%;padding:12px;border-radius:14px;background:var(--surface);box-shadow:0 0 0 .5px var(--rule),0 12px 32px rgba(0,0,0,.28)}
+.rcal .rh{display:flex;align-items:center;justify-content:space-between;font-size:13px;font-weight:600;margin-bottom:6px}
+.rcal button{border:0;background:none;color:var(--ink);padding:0;font-size:12px;font-variant-numeric:tabular-nums;height:30px}
+.rcal .rh button{width:30px;font-size:16px;color:var(--ink2)}
+.rcal .rg{display:grid;grid-template-columns:repeat(7,1fr);text-align:center}
+.rcal .rg span{font-size:10px;color:var(--ink3);line-height:20px}
+.rcal .rg button:disabled{color:var(--ink3);opacity:.45;cursor:default}.rcal .rh button:disabled{opacity:.3;cursor:default}
+.rcal .in{background:var(--today)}.rcal .rg button.end{background:var(--accent);color:var(--onaccent);border-radius:8px}
+.rcal .rg button:not(:disabled):not(.end):hover{box-shadow:inset 0 0 0 1px var(--accent);border-radius:8px}
+.rcal .rf{font-size:12px;color:var(--ink2);margin-top:8px;text-align:center}
 .chart{width:100%;height:auto;display:block}
 .chart path{fill:var(--accent)}
 .chart .hit{fill:transparent}
@@ -842,6 +946,7 @@ code{font:12px/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;word-break:break-
 .chart .axis{stroke:var(--rule)}
 .chart .tick{font:11px -apple-system,system-ui,sans-serif;fill:var(--ink3)}
 .chart .val{font:600 8.5px -apple-system,system-ui,sans-serif;fill:var(--ink2);text-anchor:middle;font-variant-numeric:tabular-nums}
+.chart .val.up{text-anchor:start}
 .scroll{overflow-x:auto;background:var(--surface);border-radius:16px;box-shadow:0 0 0 .5px var(--rule)}
 table{width:100%;border-collapse:collapse;font-size:14px}
 th,td{text-align:left;padding:10px 14px;border-bottom:.5px solid var(--rule);vertical-align:top}
@@ -926,6 +1031,91 @@ document.querySelectorAll("details.fold[id]").forEach((d) => {
 const target = location.hash.length > 1 && document.getElementById(decodeURIComponent(location.hash.slice(1)));
 const folded = target && target.closest("details.fold");
 if (folded && !folded.open) { folded.open = true; target.scrollIntoView(); }
+`;
+
+const CALENDAR_ICON = `<svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="3.5" y="5" width="17" height="15.5" rx="2.5"/><path d="M3.5 10h17M8 2.5V6M16 2.5V6"/></svg>`;
+
+/**
+ * Daily-active chart range: the presets and the range calendar (first tap starts, second ends)
+ * fetch /admin/dau and replace the card's content, so the rest of the page stays as it is.
+ */
+const DAU_JS = `
+(() => {
+  const card = document.getElementById("dau");
+  if (!card) return;
+  const monthFmt = new Intl.DateTimeFormat("tr-TR", { month: "long", year: "numeric", timeZone: "UTC" });
+  const dayFmt = new Intl.DateTimeFormat("tr-TR", { day: "numeric", month: "long", year: "numeric", timeZone: "UTC" });
+  const utc = (d) => new Date(d + "T00:00:00Z"), iso = (d) => d.toISOString().slice(0, 10);
+  let month, from, to, turn = 0;
+
+  async function load(query, focus) {
+    const mine = ++turn;
+    card.classList.add("busy");
+    try {
+      const res = await fetch("/admin/dau?" + query);
+      if (res.status === 401) { location.reload(); return; }
+      if (!res.ok) throw new Error(res.status);
+      const text = await res.text();
+      if (mine !== turn) return;
+      card.innerHTML = text;
+      card.querySelector(focus).focus({ preventScroll: true });
+    } catch (e) {
+      if (mine === turn) card.querySelector(".span").textContent = "yüklenemedi, yeniden deneyin";
+    } finally {
+      if (mine === turn) card.classList.remove("busy");
+    }
+  }
+
+  const cal = () => document.getElementById("dau-cal"), pick = () => card.querySelector(".pick");
+  function close() { if (cal().hidden) return; cal().hidden = true; pick().setAttribute("aria-expanded", "false"); }
+
+  function draw(focusDay) {
+    const { first, today } = pick().dataset, box = cal();
+    box.replaceChildren();
+    const el = (tag, cls, text) => { const e = document.createElement(tag); if (cls) e.className = cls; if (text != null) e.textContent = text; return e; };
+    const head = el("div", "rh");
+    const step = (n, label, sign, off) => {
+      const b = el("button", null, sign); b.type = "button"; b.setAttribute("aria-label", label); b.disabled = off;
+      b.onclick = () => { month.setUTCMonth(month.getUTCMonth() + n); draw(); };
+      return b;
+    };
+    const key = iso(month).slice(0, 7);
+    head.append(step(-1, "Önceki ay", "‹", key <= first.slice(0, 7)), el("span", null, monthFmt.format(month)), step(1, "Sonraki ay", "›", key >= today.slice(0, 7)));
+    const grid = el("div", "rg");
+    for (const w of ["Pt", "Sa", "Ça", "Pe", "Cu", "Ct", "Pz"]) grid.append(el("span", null, w));
+    for (let i = (month.getUTCDay() + 6) % 7; i > 0; i--) grid.append(el("span"));
+    const d = new Date(month);
+    for (; d.getUTCMonth() === month.getUTCMonth(); d.setUTCDate(d.getUTCDate() + 1)) {
+      const day = iso(d), b = el("button", null, String(d.getUTCDate()));
+      b.type = "button"; b.disabled = day < first || day > today; b.setAttribute("aria-label", dayFmt.format(d));
+      if (day === from || day === to) { b.classList.add("end"); b.setAttribute("aria-pressed", "true"); }
+      else if (to && day > from && day < to) b.classList.add("in");
+      b.onclick = () => {
+        if (!from || to) { from = day; to = null; draw(day); return; }
+        [from, to] = day < from ? [day, from] : [from, day];
+        load("from=" + from + "&to=" + to, ".pick");
+      };
+      grid.append(b);
+      if (day === focusDay) queueMicrotask(() => b.focus());
+    }
+    box.append(head, grid, el("div", "rf", to ? "Başlangıç gününü seçin" : dayFmt.format(utc(from)) + " · bitiş gününü seçin"));
+  }
+
+  card.addEventListener("click", (e) => {
+    const b = e.target.closest(".rng button");
+    if (!b) return;
+    if (b.dataset.r) return load("r=" + b.dataset.r, '[data-r="' + b.dataset.r + '"]');
+    if (!cal().hidden) return close();
+    ({ from, to } = b.dataset);
+    month = utc(to.slice(0, 7) + "-01");
+    draw();
+    cal().hidden = false;
+    b.setAttribute("aria-expanded", "true");
+  });
+  // Pointer down, not click: drawing the calendar replaces the tapped button before a click gets here.
+  document.addEventListener("pointerdown", (e) => { if (!e.target.closest("#dau-cal, #dau .pick")) close(); });
+  document.addEventListener("keydown", (e) => { if (e.key === "Escape" && !cal().hidden) { close(); pick().focus(); } });
+})();
 `;
 
 const ADMIN_JS = `

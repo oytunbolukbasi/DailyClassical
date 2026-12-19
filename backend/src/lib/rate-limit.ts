@@ -82,6 +82,10 @@ export const AUTH_RATE_LIMITS = {
     // Each call verifies a token Apple signed; this only bounds CPU and token replay.
     { scope: "ip", limit: 30, windowMs: 15 * MINUTE },
   ],
+  google: [
+    // As apple: the token is signed by Google.
+    { scope: "ip", limit: 30, windowMs: 15 * MINUTE },
+  ],
   events: [
     // Anonymous usage counts (routes/events.ts): an app sends a few batches a day; this only
     // stops a script from flooding the tables.
@@ -112,6 +116,11 @@ export const AUTH_RATE_LIMITS = {
   ],
   adminVerify: [
     { scope: "ip", limit: 20, windowMs: 15 * MINUTE },
+  ],
+  kpiConnector: [
+    // Claude's servers registering and fetching tokens (routes/kpi-connector.ts): a few calls an hour,
+    // but they come from addresses shared with every other Claude user.
+    { scope: "ip", limit: 120, windowMs: 15 * MINUTE },
   ],
   contact: [
     // The website's contact form (routes/contact.ts): each message is an email to our inbox.

@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Last updated: 17 December 2026
+Last updated: 18 December 2026
 
 DailyClassical (“we”, “us”) is an app that offers one classical work a day with a listening guide. This policy explains what information the app and our server handle, why, and the choices you have.
 
@@ -37,6 +37,8 @@ Your settings (language, theme, daily reminder time) and the pieces you have ope
 - whether Premium has been granted to your account by us (for example to testers).
 
 **Sign in with Apple.** If you continue with Apple, Apple tells us a stable identifier for your Apple ID in this app and your email address, which Apple has verified. You can choose to hide your email; we then receive a private relay address from Apple that forwards to you. We also keep a token Apple issues so that we can disconnect DailyClassical from your Apple ID when you delete your account. We do not receive your name, your password or anything else from your Apple ID.
+
+**Sign in with Google (Android).** If you continue with Google, Google tells us a stable identifier for your Google Account and your email address. Google’s sign-in message also contains your name and profile picture; we neither store nor use them. We do not receive your password and have no access to your Gmail, contacts or anything else in your Google Account. You can remove the connection at any time in your Google Account settings.
 
 To confirm your email address or reset your password we send you a short code or a link. These are stored only in hashed form and expire after 10 and 30 minutes.
 

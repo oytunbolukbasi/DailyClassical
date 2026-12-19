@@ -18,7 +18,7 @@ Oytun zamanlamayı bıraktı: çok vakit alıyor. Kulakla zamanlanan 7 eser (Ero
 ## Yayın planı
 
 - **Yayın (9 Kasım 2026):** `start` 2026-11-09, gün 0 Çaykovski 6; 9–22 Kasım incelemedeki 14 eser, 23–29 Kasım ilk hafta (aşağıda). Takvime yalnız sondan eklenir.
-- **15. günden itibaren** haftada yaklaşık 7 eser takvime girer; 30 Kasım'dan sonrası her hafta eklenecek. İlk hafta (takvimde): Beethoven 3, Vivaldi İlkbahar, Ay Işığı, Dvořák Çello, Boléro, Mozart 41, Chopin 1. Piyano Konçertosu.
+- **15. günden itibaren** haftada yaklaşık 7 eser takvime girer; eklemeler ayda bir, ~4 haftalık yapılır. İlk hafta (takvimde): Beethoven 3, Vivaldi İlkbahar, Ay Işığı, Dvořák Çello, Boléro, Mozart 41, Chopin 1. Piyano Konçertosu.
 - **28 Kasım değişikliği:** 5 Aralık'ta Şehrazat yerine Mahler 6 (Oytun'un isteği, yeni haftanın ilk günü); Şehrazat sona, 28 Aralık'a taşındı.
 - **30 Kasım – 27 Aralık (17 Kasım'da eklendi, 28 gün):** tanınmış eserler önce; özel günler: 6 Ara Finlandia (Finlandiya bağımsızlık günü), 17 Ara Beethoven 5. Piyano Konçertosu (uygulamada Beethoven günü, vaftiz), 21 Ara Vivaldi Kış (gündönümü), 24 Ara Ave verum corpus, 25 Ara Handel Havai Fişek Müziği.
 - **29 Aralık – 24 Ocak (6 Aralık'ta eklendi, 27 gün, takvim artık 77 gün):** tanınmış eserler önce; özel günler: 31 Ara *1812 Uvertürü* (yılbaşı gecesi), 1 Oca *The Lark Ascending* (yılbaşı), 4 Oca Pergolesi *Stabat Mater* (Pergolesi'nin doğum günü), 6 Oca Bruch 1. Keman Konçertosu (Bruch'un doğum günü). Zayıf zamanlamalı eserler hiç girmedi. 18 Ocak'ta Mozart Requiem yerine Pachelbel'in Kanon'u var: Requiem'den önce sürüm dağılımında 1.3.1 öncesi sürümlerin payına bakılacak.

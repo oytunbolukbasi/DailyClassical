@@ -1,9 +1,10 @@
 import assert from "node:assert/strict";
+import { readFileSync } from "node:fs";
 import { test } from "node:test";
 
 process.env.JWT_SECRET ??= "test-secret-test-secret-test-secret-123";
 process.env.DATABASE_URL ??= "postgres://user:pass@localhost:5432/none";
-const { aggregateEvents } = await import("../src/routes/events.js");
+const { aggregateEvents, PAYWALL_SOURCES } = await import("../src/routes/events.js");
 
 const NOW = Date.parse("2026-12-20T12:00:00Z");
 const known = { pieces: new Set(["beethoven-symphony-9"]), stories: new Set(["beethoven-e", "myth-d"]) };
@@ -45,4 +46,28 @@ test("story events: known moment and myth ids only", () => {
     { storyId: "myth-d", day: "2026-12-19", opens: 0, completes: 1 },
   ]);
   assert.equal(activity.get("beethoven-symphony-9|2026-12-20")?.opens, 1);
+});
+
+test("paywall opens: counted per place and day; an unknown place is kept as other", () => {
+  const { paywalls, activity } = aggregateEvents([
+    e({ type: "paywall_open", source: "library" }),
+    e({ type: "paywall_open", source: "library" }),
+    e({ type: "paywall_open", source: "link", day: "2026-12-19" }),
+    e({ type: "paywall_open", source: "somewhere-new" }),
+    e({ type: "paywall_open" }),
+  ], known, NOW);
+  assert.deepEqual([...paywalls.values()], [
+    { day: "2026-12-20", source: "library", opens: 2 },
+    { day: "2026-12-19", source: "link", opens: 1 },
+    { day: "2026-12-20", source: "other", opens: 2 },
+  ]);
+  assert.equal(activity.size, 0);
+});
+
+test("the paywall places are the app's own list", () => {
+  const swift = readFileSync(new URL("../../ios/DailyClassical/Features/Paywall/PaywallScreen.swift", import.meta.url), "utf8");
+  const block = /enum PaywallSource[^{]*\{([\s\S]*?)\n\}/.exec(swift)?.[1];
+  if (!block) return;  // iOS 1.8 is on its own branch until it is merged
+  const cases = [...block.matchAll(/^\s*case ([a-z, ]+)$/gm)].flatMap((m) => m[1]!.split(",").map((x) => x.trim()));
+  assert.deepEqual([...cases].sort(), [...PAYWALL_SOURCES].sort());
 });
