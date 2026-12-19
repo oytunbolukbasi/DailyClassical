@@ -1,0 +1,152 @@
+# Dinleme Yolları (1.8): one listening path. Fields: backend/src/content/paths-build.ts.
+# Titles: work + movement, no key or opus. A bridge note says why this step comes now.
+id: ilk
+order: 1
+free: true
+cover: vivaldi-four-seasons-spring
+name:
+  en: "Your first week: classical music in 7 steps"
+  tr: "İlk hafta: 7 adımda klasik müzik"
+  de: "Die erste Woche: Klassik in 7 Schritten"
+short_name:
+  en: Your first week
+  tr: İlk hafta
+  de: Die erste Woche
+hook:
+  en: Seven short listens, four centuries. No background needed.
+  tr: Yedi kısa dinleme, dört yüzyıl. Hiçbir ön bilgi gerekmez.
+  de: Sieben kurze Stücke, vier Jahrhunderte. Vorwissen brauchen Sie nicht.
+intro:
+  en: "Where do you begin with classical music? Here: seven short movements, from Vivaldi’s birds to Ravel’s orchestra, which grows out of a single tune. At each step we tell you in two sentences what to listen for; the music does the rest."
+  tr: "Klasik müziğe nereden başlanır? Buradan: yedi kısa bölüm, Vivaldi’nin kuşlarından Ravel’in tek bir ezgiyle büyüyen orkestrasına. Her adımda ne dinleyeceğinizi iki cümleyle söylüyoruz; gerisini müzik anlatıyor."
+  de: "Wo fängt man mit klassischer Musik an? Hier: sieben kurze Sätze, von Vivaldis Vögeln bis zu Ravels Orchester, das aus einer einzigen Melodie wächst. Bei jedem Schritt sagen wir Ihnen in zwei Sätzen, worauf Sie hören können; den Rest erzählt die Musik."
+learn:
+  en:
+    - To recognise a tune and notice when it comes back
+    - How differently Baroque, Classical and Romantic music sound
+    - How an orchestra makes a single idea grow
+  tr:
+    - Bir ezgiyi tanıyıp geri geldiğinde fark etmeyi
+    - Barok, Klasik ve Romantik müziğin nasıl ayrı duyulduğunu
+    - Bir orkestranın tek bir fikri nasıl büyüttüğünü
+  de:
+    - Eine Melodie wiederzuerkennen und zu merken, wann sie zurückkehrt
+    - Wie verschieden Barock, Klassik und Romantik klingen
+    - Wie ein Orchester einen einzigen Gedanken wachsen lässt
+closing:
+  en: "In seven steps you have heard four centuries, from Vivaldi’s birds to Ravel’s growing orchestra. If one movement stayed with you, go back to its step: the whole work opens from there, with a guide to every movement."
+  tr: "Yedi adımda dört yüzyılı dinlediniz: Vivaldi’nin kuşlarından Ravel’in büyüyen orkestrasına. Aklınızda kalan bir bölüm olduysa adımına dönün: eserin tamamı, bütün bölümlerinin rehberiyle oradan açılıyor."
+  de: "In sieben Schritten haben Sie vier Jahrhunderte gehört, von Vivaldis Vögeln bis zu Ravels wachsendem Orchester. Wenn Ihnen ein Satz im Ohr geblieben ist, kehren Sie zu seinem Schritt zurück: Von dort öffnet sich das ganze Werk, mit einem Hörführer zu allen Sätzen."
+steps:
+
+  - piece: vivaldi-four-seasons-spring
+    movement: I
+    spotify: https://open.spotify.com/track/0jFQU5hovk5Fmivd7mJ6d0
+    title:
+      en: Spring, 1st movement
+      tr: İlkbahar, I. bölüm
+      de: Der Frühling, 1. Satz
+    teaser:
+      en: "The lines of a sonnet: birds, a stream, a short storm."
+      tr: "Bir sonenin satırları: kuşlar, dere, kısa bir fırtına."
+      de: "Die Zeilen eines Sonetts: Vögel, ein Bach, ein kurzes Gewitter."
+    bridge:
+      en: "Begin classical music with a story: Vivaldi wrote this concerto to the lines of a sonnet. In three minutes you will hear the birds, the stream and a short storm."
+      tr: "Klasik müziğe bir hikâyeyle başlayın: Vivaldi bu konçertoyu bir sonenin satırlarına göre yazdı. Üç dakikada kuşları, dereyi ve kısa bir fırtınayı duyacaksınız."
+      de: "Beginnen Sie mit einer Geschichte: Vivaldi schrieb dieses Konzert nach den Zeilen eines Sonetts. In drei Minuten hören Sie die Vögel, den Bach und ein kurzes Gewitter."
+
+  - piece: bach-brandenburg-concerto-3
+    movement: I
+    spotify: https://open.spotify.com/track/7HRdO24VFK7CooTZogWUnh
+    title:
+      en: Brandenburg Concerto No. 3, 1st movement
+      tr: 3. Brandenburg Konçertosu, I. bölüm
+      de: Brandenburgisches Konzert Nr. 3, 1. Satz
+    teaser:
+      en: Nine strings, one figure, passed from hand to hand.
+      tr: Dokuz yaylı, elden ele geçen tek bir figür.
+      de: Neun Streicher, eine Figur, die von Hand zu Hand geht.
+    bridge:
+      en: "In Vivaldi one soloist stood in front. This concerto by Bach has none: three violins, three violas and three cellos toss the same small figure to one another in turn."
+      tr: "Vivaldi’de bir solist öndeydi. Bach’ın bu konçertosunda solist yok: üç keman, üç viyola ve üç çello aynı küçük figürü sırayla birbirine atar."
+      de: "Bei Vivaldi stand ein Solist im Vordergrund. In diesem Konzert von Bach gibt es keinen: Drei Geigen, drei Bratschen und drei Celli werfen sich reihum dieselbe kleine Figur zu."
+
+  - piece: mozart-eine-kleine-nachtmusik
+    movement: I
+    spotify: https://open.spotify.com/track/3C0OIz2xPOBnPrtRr2jkgH
+    title:
+      en: Eine kleine Nachtmusik, 1st movement
+      tr: Küçük Bir Gece Müziği, I. bölüm
+      de: Eine kleine Nachtmusik, 1. Satz
+    teaser:
+      en: Two contrasting themes; catch the second one.
+      tr: Birbirine zıt iki tema; ikincisini yakalayın.
+      de: Zwei gegensätzliche Themen; erkennen Sie das zweite.
+    bridge:
+      en: "From the Baroque we move to the Classical period: everything is clearer, more measured. Mozart builds this movement from two contrasting themes; notice when the second one arrives."
+      tr: "Barok’tan Klasik döneme geçiyoruz: her şey daha açık, daha ölçülü. Mozart bu bölümü birbirine zıt iki temayla kurar; ikincisi geldiğinde fark edin."
+      de: "Vom Barock geht es in die Klassik: Alles ist klarer, maßvoller. Mozart baut diesen Satz aus zwei gegensätzlichen Themen; achten Sie darauf, wann das zweite kommt."
+
+  - piece: beethoven-symphony-5
+    movement: I
+    spotify: https://open.spotify.com/track/4v3o4IJt1VRDNiM2LCoOXV
+    title:
+      en: Symphony No. 5, 1st movement
+      tr: 5. Senfoni, I. bölüm
+      de: Sinfonie Nr. 5, 1. Satz
+    teaser:
+      en: One idea, four notes, a whole movement.
+      tr: Tek bir fikir, dört nota, bütün bölüm.
+      de: Ein Gedanke, vier Töne, ein ganzer Satz.
+    bridge:
+      en: In Mozart the tunes followed one another politely. Here a single idea, four notes, carries the whole movement by itself; count it each time you hear it.
+      tr: Mozart’ta ezgiler birbirini nazikçe izliyordu. Burada tek bir fikir, dört nota, bütün bölümü kendi başına taşıyor; her duyduğunuzda sayın.
+      de: Bei Mozart folgten die Melodien höflich aufeinander. Hier trägt ein einziger Gedanke, vier Töne, den ganzen Satz allein; zählen Sie mit, so oft Sie ihn hören.
+
+  - piece: tchaikovsky-swan-lake
+    movement: I
+    spotify: https://open.spotify.com/track/7gwqbiFgNU1VddAK2XO5Wr
+    title:
+      en: "Swan Lake: Waltz"
+      tr: "Kuğu Gölü: Vals"
+      de: "Schwanensee: Walzer"
+    teaser:
+      en: A waltz for a prince, over a firm “oom-pah-pah”.
+      tr: Bir prens için vals, sağlam bir “um-pa-pa”nın üzerinde.
+      de: Ein Walzer für einen Prinzen, über einem festen „Hum-ta-ta“.
+    bridge:
+      en: After Beethoven’s tension, a dance. In Tchaikovsky’s first ballet the villagers dance this waltz for Prince Siegfried; the tune sways over a firm “oom-pah-pah”.
+      tr: Beethoven’ın gerginliğinden sonra bir dans. Çaykovski’nin ilk balesinde köylüler Prens Siegfried için bu valsi dans eder; ezgi sağlam bir “um-pa-pa”nın üzerinde salınır.
+      de: Nach Beethovens Spannung ein Tanz. In Tschaikowskys erstem Ballett tanzen die Dorfleute diesen Walzer für Prinz Siegfried; die Melodie wiegt sich über einem festen „Hum-ta-ta“.
+
+  - piece: debussy-prelude-faune
+    movement: I
+    spotify: https://open.spotify.com/track/2r1ENw12wA3Hslg3rZce2u
+    title:
+      en: Prélude à l’après-midi d’un faune
+      tr: Bir Faunun Öğleden Sonrasına Prelüd
+      de: Prélude à l’après-midi d’un faune
+    teaser:
+      en: One flute melody that keeps changing colour.
+      tr: Durmadan renk değiştiren tek bir flüt ezgisi.
+      de: Eine Flötenmelodie, die ständig ihre Farbe wechselt.
+    bridge:
+      en: Almost the whole piece grows out of one flute melody. It never quite settles in a key; listen to how its colour changes as it passes from instrument to instrument.
+      tr: Neredeyse bütün bölüm tek bir flüt ezgisinden doğar. Ezgi hiçbir tona tam yerleşmez; çalgıdan çalgıya geçtikçe rengini nasıl değiştirdiğini dinleyin.
+      de: Fast das ganze Stück entsteht aus einer einzigen Flötenmelodie. Sie lässt sich in keiner Tonart richtig nieder; hören Sie, wie sich ihre Farbe ändert, wenn sie von Instrument zu Instrument wandert.
+
+  - piece: ravel-bolero
+    movement: I
+    spotify: https://open.spotify.com/track/418dTwOTWCJ8M113A6O6sP
+    title:
+      en: Boléro
+      tr: Bolero
+      de: Boléro
+    teaser:
+      en: The rhythm never changes; the orchestra keeps growing.
+      tr: Ritim hiç değişmiyor; orkestra durmadan büyüyor.
+      de: Der Rhythmus ändert sich nie; das Orchester wächst immer weiter.
+    bridge:
+      en: The end of the path, and its longest step. The rhythm never changes and the two tunes never develop; all that changes is who plays them, until the whole orchestra plays together.
+      tr: Yolun sonu, en uzun adım. Ritim hiç değişmez, iki ezgi hiç gelişmez; değişen yalnızca onları kimin çaldığıdır, ta ki bütün orkestra birlikte çalana dek.
+      de: Das Ende des Weges und sein längster Schritt. Der Rhythmus ändert sich nie, die beiden Melodien entwickeln sich nie; es wechselt nur, wer sie spielt, bis das ganze Orchester zusammen spielt.

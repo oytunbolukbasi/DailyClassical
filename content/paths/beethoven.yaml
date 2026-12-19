@@ -1,0 +1,132 @@
+# Dinleme Yolları (1.8): one listening path. Fields: backend/src/content/paths-build.ts.
+# Titles: work + movement, no key or opus. A bridge note says why this step comes now.
+id: beethoven
+order: 2
+free: false
+cover: beethoven-symphony-5
+name:
+  en: Getting to know Beethoven
+  tr: Beethoven’a giriş
+  de: Beethoven zum Einstieg
+hook:
+  en: "From a sonata’s tune to the human voice: thirty years in six steps."
+  tr: "Bir sonat ezgisinden insan sesine: altı adımda otuz yıl."
+  de: "Von einer Sonatenmelodie zur menschlichen Stimme: dreißig Jahre in sechs Schritten."
+intro:
+  en: "It is hard to know Beethoven from one work: he began as a young pianist and ended writing for an orchestra he could not hear. This path crosses those thirty years in six movements, each starting where the last one left off."
+  tr: "Beethoven’ı tek bir eserle tanımak zor: genç bir piyanist olarak başladı, duyamadığı bir orkestra için yazarak bitirdi. Bu yol o otuz yılı altı bölümle kat ediyor; her adım bir öncekinin bıraktığı yerden başlıyor."
+  de: "Beethoven aus einem einzigen Werk kennenzulernen, ist schwer: Er begann als junger Pianist und schrieb am Ende für ein Orchester, das er nicht hören konnte. Dieser Weg durchquert die dreißig Jahre in sechs Sätzen; jeder Schritt beginnt dort, wo der vorige aufgehört hat."
+learn:
+  en:
+    - How a small idea can carry a whole movement
+    - How rhythm alone can tell a story
+    - Why late Beethoven sounds different
+  tr:
+    - Küçük bir fikrin koca bir bölümü nasıl taşıdığını
+    - Ritmin tek başına nasıl hikâye anlattığını
+    - Geç dönem Beethoven’ın neden başka duyulduğunu
+  de:
+    - Wie ein kleiner Gedanke einen ganzen Satz trägt
+    - Wie der Rhythmus allein eine Geschichte erzählt
+    - Warum der späte Beethoven anders klingt
+closing:
+  en: "From a sonata’s tune to the human voice: in six steps you have heard thirty years of Beethoven. If one movement stayed with you, go back to its step: the whole work opens from there, with a guide to every movement."
+  tr: "Bir sonat ezgisinden insan sesine: altı adımda Beethoven’ın otuz yılını dinlediniz. Aklınızda kalan bir bölüm olduysa adımına dönün: eserin tamamı, bütün bölümlerinin rehberiyle oradan açılıyor."
+  de: "Von einer Sonatenmelodie zur menschlichen Stimme: In sechs Schritten haben Sie dreißig Jahre Beethoven gehört. Wenn Ihnen ein Satz im Ohr geblieben ist, kehren Sie zu seinem Schritt zurück: Von dort öffnet sich das ganze Werk, mit einem Hörführer zu allen Sätzen."
+steps:
+
+  - piece: beethoven-piano-sonata-8
+    movement: II
+    spotify: https://open.spotify.com/track/5kOjCb8KXOm6YfwrqhT57Q
+    title:
+      en: “Pathétique” Sonata, 2nd movement
+      tr: “Patetik” Sonat, II. bölüm
+      de: Sonate „Pathétique“, 2. Satz
+    teaser:
+      en: A tune that breathes like a human voice.
+      tr: İnsan sesi gibi nefes alan bir ezgi.
+      de: Eine Melodie, die atmet wie eine Stimme.
+    bridge:
+      en: We begin not with Beethoven’s storms but with his singing. He wrote this tune at twenty-seven; on the piano it breathes like a human voice.
+      tr: Beethoven’a fırtınalarından değil, şarkı söyleyişinden başlıyoruz. Yirmi yedi yaşında yazdığı bu ezgi, piyanoda bir insan sesi gibi nefes alır.
+      de: Wir beginnen nicht mit Beethovens Stürmen, sondern mit seinem Gesang. Diese Melodie schrieb er mit siebenundzwanzig; auf dem Klavier atmet sie wie eine menschliche Stimme.
+
+  - piece: beethoven-symphony-5
+    movement: I
+    spotify: https://open.spotify.com/track/4v3o4IJt1VRDNiM2LCoOXV
+    title:
+      en: Symphony No. 5, 1st movement
+      tr: 5. Senfoni, I. bölüm
+      de: Sinfonie Nr. 5, 1. Satz
+    teaser:
+      en: Four notes, a whole movement.
+      tr: Dört nota, koca bir bölüm.
+      de: Vier Töne, ein ganzer Satz.
+    bridge:
+      en: "From song to drama: Beethoven builds almost every bar of this movement from its first four notes. Short, short, short, long; it is both the theme and the accompaniment."
+      tr: "Şarkıdan dramaya: Beethoven bu bölümün neredeyse her ölçüsünü ilk dört notadan kurar. Kısa, kısa, kısa, uzun; hem tema hem eşlik bu."
+      de: "Vom Lied zum Drama: Fast jeden Takt dieses Satzes baut Beethoven aus den ersten vier Tönen. Kurz, kurz, kurz, lang; das ist Thema und Begleitung zugleich."
+
+  - piece: beethoven-symphony-7
+    movement: II
+    spotify: https://open.spotify.com/track/2eUTKi0fVDzpnlTn6tdxNx
+    title:
+      en: Symphony No. 7, 2nd movement
+      tr: 7. Senfoni, II. bölüm
+      de: Sinfonie Nr. 7, 2. Satz
+    teaser:
+      en: One walking rhythm that grows all the way through.
+      tr: Tek bir yürüyüş ritmi, bölüm boyunca büyüyor.
+      de: Ein einziger Schreitrhythmus, der den ganzen Satz über wächst.
+    bridge:
+      en: "In the Fifth you heard a four-note idea carry a whole movement. Here Beethoven does the same with a single walking rhythm: long, short-short, long, long. The rhythm never stops; he only adds layers on top."
+      tr: "5. Senfoni’de dört notalık bir fikrin koca bir bölümü nasıl taşıdığını duydunuz. Burada Beethoven aynı şeyi tek bir yürüyüş ritmiyle yapıyor: uzun, kısa-kısa, uzun, uzun. Ritim hiç durmuyor; yalnızca üstüne katman ekleniyor."
+      de: "In der Fünften haben Sie gehört, wie ein Gedanke aus vier Tönen einen ganzen Satz trägt. Hier macht Beethoven dasselbe mit einem einzigen Schreitrhythmus: lang, kurz-kurz, lang, lang. Der Rhythmus hört nie auf; es kommt nur Schicht um Schicht dazu."
+
+  - piece: beethoven-violin-concerto
+    movement: III
+    spotify: https://open.spotify.com/track/4u91tkPNyRslod7xA8lGan
+    title:
+      en: Violin Concerto, 3rd movement
+      tr: Keman Konçertosu, III. bölüm
+      de: Violinkonzert, 3. Satz
+    teaser:
+      en: The violin does not show off here, it dances.
+      tr: Keman burada gösteriş yapmıyor, dans ediyor.
+      de: Die Geige prahlt hier nicht, sie tanzt.
+    bridge:
+      en: "From rhythm to song: in this finale the violin does not show off, it dances."
+      tr: "Ritimden şarkıya: bu finalde keman gösteriş yapmıyor, dans ediyor."
+      de: "Vom Rhythmus zum Lied: In diesem Finale prahlt die Geige nicht, sie tanzt."
+
+  - piece: beethoven-string-quartet-16
+    movement: III
+    spotify: https://open.spotify.com/track/48DqyUAKxYrU0osFGyVxis
+    title:
+      en: String Quartet No. 16, 3rd movement
+      tr: 16. Yaylı Dörtlü, III. bölüm
+      de: Streichquartett Nr. 16, 3. Satz
+    teaser:
+      en: A “song of peace” from his last completed work.
+      tr: Tamamladığı son eserden bir “huzur şarkısı”.
+      de: Ein „Friedensgesang“ aus seinem letzten vollendeten Werk.
+    bridge:
+      en: From the orchestra to four instruments, and to the last years. In his sketches Beethoven called this slow movement, from the last work he completed, a “song of peace”; the tune hardly changes, what surrounds it does.
+      tr: Orkestradan dört çalgıya, son yıllara. Beethoven tamamladığı son eserin bu yavaş bölümünü eskizlerinde “huzur şarkısı” diye anmıştı; ezgi pek değişmez, onu saran şey değişir.
+      de: Vom Orchester zu vier Instrumenten und in die letzten Jahre. Diesen langsamen Satz aus seinem letzten vollendeten Werk nannte Beethoven in den Skizzen einen „Friedensgesang“; die Melodie ändert sich kaum, wohl aber das, was sie umgibt.
+
+  - piece: beethoven-missa-solemnis
+    movement: XVII
+    spotify: https://open.spotify.com/track/4SmxedZZp6gwTp0rxZJbxp
+    title:
+      en: "Missa solemnis: Benedictus"
+      tr: "Missa solemnis: Benedictus"
+      de: "Missa solemnis: Benedictus"
+    teaser:
+      en: A solo violin, then the voices.
+      tr: Önce solo keman, sonra insan sesleri.
+      de: Erst eine Solovioline, dann die Stimmen.
+    bridge:
+      en: The path ends with the human voice. In this movement of the Missa solemnis a solo violin drifts down from high above, then sings with the soloists and at last with the choir.
+      tr: Yol insan sesiyle bitiyor. Missa solemnis’in bu bölümünde solo bir keman çok yukarıdan süzülür, sonra solistlerle ve en sonunda koroyla birlikte şarkı söyler.
+      de: Der Weg endet mit der menschlichen Stimme. In diesem Satz der Missa solemnis schwebt eine Solovioline aus großer Höhe herab, singt dann mit den Solisten und zuletzt mit dem Chor.

@@ -1,0 +1,107 @@
+# Dinleme Yolları (1.8): one listening path. Fields: backend/src/content/paths-build.ts.
+# Titles: work + movement, no key or opus. A bridge note says why this step comes now.
+id: konserto
+order: 4
+free: false
+cover: mozart-piano-concerto-21
+name:
+  en: "The concerto: one voice, one orchestra"
+  tr: "Konçerto: bir kişi, bir orkestra"
+  de: "Das Konzert: eine Stimme, ein Orchester"
+short_name:
+  en: The concerto
+  tr: Konçerto
+  de: Das Konzert
+hook:
+  en: A conversation between soloist and orchestra, from Mozart to Rachmaninoff.
+  tr: Solist ile orkestranın sohbeti; Mozart’tan Rahmaninov’a.
+  de: Ein Gespräch zwischen Solist und Orchester, von Mozart bis Rachmaninow.
+intro:
+  en: In a concerto a soloist and an orchestra talk. On this path the piano, the violin and the cello take turns in front; from Mozart to Rachmaninoff you will hear how the soloist’s relationship with the orchestra changes.
+  tr: Konçertoda bir solist ve bir orkestra konuşur. Bu yolda piyano, keman ve viyolonsel sırayla öne çıkıyor; Mozart’tan Rahmaninov’a solistin orkestrayla ilişkisinin nasıl değiştiğini duyacaksınız.
+  de: In einem Konzert sprechen ein Solist und ein Orchester miteinander. Auf diesem Weg treten Klavier, Geige und Cello nacheinander hervor; von Mozart bis Rachmaninow hören Sie, wie sich das Verhältnis des Solisten zum Orchester verändert.
+closing:
+  en: "In five concertos you have heard soloist and orchestra in conversation. If one movement stayed with you, go back to its step: the whole work opens from there, with a guide to every movement."
+  tr: "Beş konçertoda solist ile orkestranın sohbetini dinlediniz. Aklınızda kalan bir bölüm olduysa adımına dönün: eserin tamamı, bütün bölümlerinin rehberiyle oradan açılıyor."
+  de: "In fünf Konzerten haben Sie das Gespräch zwischen Solist und Orchester gehört. Wenn Ihnen ein Satz im Ohr geblieben ist, kehren Sie zu seinem Schritt zurück: Von dort öffnet sich das ganze Werk, mit einem Hörführer zu allen Sätzen."
+steps:
+
+  - piece: mozart-piano-concerto-21
+    movement: II
+    spotify: https://open.spotify.com/track/0WFJevI4GWI5NftdIpRL9O
+    title:
+      en: Piano Concerto No. 21, 2nd movement
+      tr: 21. Piyano Konçertosu, II. bölüm
+      de: Klavierkonzert Nr. 21, 2. Satz
+    teaser:
+      en: The piano sings, almost without raising its voice.
+      tr: Piyano neredeyse hiç yükselmeden şarkı söylüyor.
+      de: Das Klavier singt, fast ohne lauter zu werden.
+    bridge:
+      en: "A concerto is a conversation: one person speaks, the orchestra listens and answers. On this page of Mozart the piano sings almost without ever raising its voice."
+      tr: "Konçerto bir sohbettir: bir kişi konuşur, orkestra dinler ve cevap verir. Mozart’ın bu sayfasında piyano neredeyse hiç yükselmeden şarkı söyler."
+      de: "Ein Konzert ist ein Gespräch: Einer spricht, das Orchester hört zu und antwortet. Auf dieser Seite Mozarts singt das Klavier, fast ohne je lauter zu werden."
+
+  - piece: mendelssohn-violin-concerto
+    movement: I
+    spotify: https://open.spotify.com/track/75XSTqAdVtvybngW9DhEtB
+    title:
+      en: "Mendelssohn: Violin Concerto, 1st movement"
+      tr: Mendelssohn Keman Konçertosu, I. bölüm
+      de: "Mendelssohn: Violinkonzert, 1. Satz"
+    teaser:
+      en: The violin is there from the second bar.
+      tr: Keman daha ikinci ölçüde söze giriyor.
+      de: Die Geige setzt schon im zweiten Takt ein.
+    bridge:
+      en: In Mozart the piano sang quietly. In Mendelssohn the violin starts a passionate high melody as early as the second bar; the three movements run into one another without a break.
+      tr: Mozart’ta piyano sessizce şarkı söylüyordu. Mendelssohn’da keman daha ikinci ölçüde tizde tutkulu bir melodiye başlar; üç bölüm de ara vermeden birbirine akar.
+      de: Bei Mozart sang das Klavier leise. Bei Mendelssohn setzt die Geige schon im zweiten Takt mit einer leidenschaftlichen, hohen Melodie ein; die drei Sätze gehen ohne Pause ineinander über.
+
+  - piece: grieg-piano-concerto
+    movement: I
+    spotify: https://open.spotify.com/track/4puzh3mYR481Qj9WeOAqdv
+    title:
+      en: "Grieg: Piano Concerto, 1st movement"
+      tr: Grieg Piyano Konçertosu, I. bölüm
+      de: "Grieg: Klavierkonzert, 1. Satz"
+    teaser:
+      en: A timpani roll, then a cascade down the keyboard.
+      tr: Bir davul gürlemesi, ardından klavyeden aşağı bir çağlayan.
+      de: Ein Paukenwirbel, dann eine Kaskade die Tastatur hinab.
+    bridge:
+      en: "A roll on the timpani and a cascade down the keyboard: one of the most famous openings in music. What follows is gentler than that beginning suggests; wait for the piano’s long cadenza near the end."
+      tr: "Bir davul gürlemesi ve klavyeden aşağı bir çağlayan: müziğin en ünlü açılışlarından biri. Sonrası bu başlangıcın düşündürdüğünden yumuşak; sona doğru piyanonun uzun kadansını bekleyin."
+      de: "Ein Paukenwirbel und eine Kaskade die Tastatur hinab: einer der berühmtesten Anfänge der Musik. Was folgt, ist sanfter, als dieser Beginn vermuten lässt; warten Sie auf die lange Kadenz des Klaviers gegen Ende."
+
+  - piece: dvorak-cello-concerto
+    movement: II
+    spotify: https://open.spotify.com/track/3wnl66DYJJQzzGCcMmpDdr
+    title:
+      en: "Dvořák: Cello Concerto, 2nd movement"
+      tr: Dvořák Viyolonsel Konçertosu, II. bölüm
+      de: "Dvořák: Cellokonzert, 2. Satz"
+    teaser:
+      en: A cello, and a song Dvořák wrote himself.
+      tr: Bir viyolonsel ve Dvořák’ın kendi şarkısı.
+      de: Ein Cello und ein Lied von Dvořák selbst.
+    bridge:
+      en: This time the soloist is a cello. The movement opens with a rustic song in the woodwinds; the sorrowful tune in the middle comes from Dvořák’s own song “Leave Me Alone”.
+      tr: Bu kez solist bir viyolonsel. Bölüm tahta üflemelilerin kırsal bir şarkısıyla açılır; ortadaki hüzünlü ezgi Dvořák’ın kendi “Beni Yalnız Bırakın” şarkısından alınmıştır.
+      de: Diesmal ist der Solist ein Cello. Der Satz beginnt mit einem ländlichen Lied der Holzbläser; die wehmütige Melodie in der Mitte stammt aus Dvořáks eigenem Lied „Lasst mich allein“.
+
+  - piece: rachmaninoff-piano-concerto-2
+    movement: I
+    spotify: https://open.spotify.com/track/0g7XE8n6KLLniLGbC96I5V
+    title:
+      en: "Rachmaninoff: Piano Concerto No. 2, 1st movement"
+      tr: Rahmaninov 2. Piyano Konçertosu, I. bölüm
+      de: "Rachmaninow: Klavierkonzert Nr. 2, 1. Satz"
+    teaser:
+      en: Eight chords like tolling bells.
+      tr: Çan vuruşu gibi sekiz akor.
+      de: Acht Akkorde wie Glockenschläge.
+    bridge:
+      en: In the steps so far the soloist always stood in front. In Rachmaninoff the piano opens with eight chords like tolling bells, then leaves the tune to the strings and accompanies them.
+      tr: Önceki adımlarda solist hep öndeydi. Rahmaninov’da piyano çan vuruşu gibi sekiz akorla açar, sonra ezgiyi yaylılara bırakıp onlara eşlik eder.
+      de: In den bisherigen Schritten stand der Solist immer vorn. Bei Rachmaninow beginnt das Klavier mit acht Akkorden wie Glockenschlägen, überlässt die Melodie dann den Streichern und begleitet sie.

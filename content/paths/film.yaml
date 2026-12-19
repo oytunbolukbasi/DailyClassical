@@ -1,0 +1,119 @@
+# Dinleme Yolları (1.8): one listening path. Fields: backend/src/content/paths-build.ts.
+# Titles: work + movement, no key or opus. A bridge note says why this step comes now.
+id: film
+order: 7
+free: false
+cover: barber-adagio-for-strings
+name:
+  en: You know these from the movies
+  tr: Filmlerden tanıdıklarınız
+  de: Aus dem Kino bekannt
+hook:
+  en: Six pages you love without knowing their names.
+  tr: Adını bilmeden sevdiğiniz altı sayfa.
+  de: Sechs Seiten, die Sie lieben, ohne ihren Namen zu kennen.
+intro:
+  en: You know most of the music on this path from somewhere, perhaps without knowing its name. At each step we set the scene aside and listen to the music itself.
+  tr: Bu yoldaki müziklerin çoğunu bir yerden tanıyorsunuz, belki adını bilmeden. Her adımda sahneyi bir kenara bırakıp müziğin kendisini dinleyeceğiz.
+  de: Die meiste Musik auf diesem Weg kennen Sie irgendwoher, vielleicht ohne ihren Namen zu wissen. Bei jedem Schritt lassen wir die Filmszene beiseite und hören auf die Musik selbst.
+closing:
+  en: "This time you have heard familiar pages without their scenes. If one movement stayed with you, go back to its step: the whole work opens from there, with a guide to every movement."
+  tr: "Tanıdık sayfaları bu kez sahnesiz dinlediniz. Aklınızda kalan bir bölüm olduysa adımına dönün: eserin tamamı, bütün bölümlerinin rehberiyle oradan açılıyor."
+  de: "Diesmal haben Sie vertraute Seiten ohne ihre Szenen gehört. Wenn Ihnen ein Satz im Ohr geblieben ist, kehren Sie zu seinem Schritt zurück: Von dort öffnet sich das ganze Werk, mit einem Hörführer zu allen Sätzen."
+steps:
+
+  - piece: barber-adagio-for-strings
+    movement: I
+    spotify: https://open.spotify.com/track/6FA8uHmE0w5bdjdhYdAqpM
+    title:
+      en: Adagio for Strings
+      tr: Yaylılar için Adagio
+      de: Adagio for Strings
+    teaser:
+      en: One tune climbs step by step, then falls silent.
+      tr: Tek bir ezgi basamak basamak tırmanıyor, sonra susuyor.
+      de: Eine Melodie steigt Stufe um Stufe, dann verstummt sie.
+    bridge:
+      en: "You have probably heard this music in a film, at a farewell. Now listen without the scene: a single tune climbs step by step and falls silent at its peak."
+      tr: "Bu müziği büyük olasılıkla bir filmde, bir veda sahnesinde duydunuz. Şimdi sahnesiz dinleyin: tek bir ezgi basamak basamak tırmanır, doruğunda susar."
+      de: "Diese Musik haben Sie wahrscheinlich in einem Film gehört, bei einem Abschied. Hören Sie sie jetzt ohne die Szene: Eine einzige Melodie steigt Stufe um Stufe und verstummt auf ihrem Höhepunkt."
+
+  - piece: rachmaninoff-piano-concerto-2
+    movement: II
+    spotify: https://open.spotify.com/track/6iQp6PN964ySmZCC7DAQp8
+    title:
+      en: "Rachmaninoff: Piano Concerto No. 2, 2nd movement"
+      tr: Rahmaninov 2. Piyano Konçertosu, II. bölüm
+      de: "Rachmaninow: Klavierkonzert Nr. 2, 2. Satz"
+    teaser:
+      en: "Flute, clarinet, piano: one melody passed along."
+      tr: "Flüt, klarnet, piyano: elden ele geçen bir melodi."
+      de: "Flöte, Klarinette, Klavier: eine Melodie wandert weiter."
+    bridge:
+      en: A slow movement in warm E major. A simple melody passes from the flute to the clarinet and on to the piano; underneath, the piano never stops rocking.
+      tr: Sıcak bir Mi majörde yavaş bir bölüm. Sade bir melodi flütten klarnete, oradan piyanoya geçer; altında piyano hiç durmadan sallanır.
+      de: Ein langsamer Satz in warmem E-Dur. Eine schlichte Melodie wandert von der Flöte zur Klarinette und weiter zum Klavier; darunter wiegt sich das Klavier ohne Unterlass.
+
+  - piece: beethoven-symphony-7
+    movement: II
+    spotify: https://open.spotify.com/track/2eUTKi0fVDzpnlTn6tdxNx
+    title:
+      en: Symphony No. 7, 2nd movement
+      tr: 7. Senfoni, II. bölüm
+      de: Sinfonie Nr. 7, 2. Satz
+    teaser:
+      en: A walking rhythm that never stops.
+      tr: Hiç durmayan bir yürüyüş ritmi.
+      de: Ein Schreitrhythmus, der nie aufhört.
+    bridge:
+      en: This walking rhythm plays in many films behind a decision or a loss. Beethoven wrote it in 1812; its first audiences wanted to hear it again at once.
+      tr: Bu yürüyüş ritmi pek çok filmde bir kararın ya da bir yasın arkasında çalar. Beethoven onu 1812’de yazdı; ilk dinleyiciler hemen yeniden çalınmasını istedi.
+      de: Dieser Schreitrhythmus erklingt in vielen Filmen hinter einer Entscheidung oder einer Trauer. Beethoven schrieb ihn 1812; das erste Publikum wollte ihn sofort noch einmal hören.
+
+  - piece: mozart-piano-concerto-23
+    movement: II
+    spotify: https://open.spotify.com/track/76vRw5NUtM96b4SU3YNhQE
+    title:
+      en: Piano Concerto No. 23, 2nd movement
+      tr: 23. Piyano Konçertosu, II. bölüm
+      de: Klavierkonzert Nr. 23, 2. Satz
+    teaser:
+      en: The piano begins alone, like an unaccompanied singer.
+      tr: Piyano tek başına, eşliksiz bir şarkıcı gibi başlıyor.
+      de: Das Klavier beginnt allein, wie eine Stimme ohne Begleitung.
+    bridge:
+      en: Deep sadness in the middle of a sunny concerto. The piano begins alone, like an unaccompanied singer; the swaying tune moves in unusually wide leaps.
+      tr: Güneşli bir konçertonun ortasında derin bir hüzün. Piyano tek başına, eşliksiz bir şarkıcı gibi başlar; salınan ezgi alışılmadık genişlikte sıçrayışlarla ilerler.
+      de: Tiefe Trauer mitten in einem sonnigen Konzert. Das Klavier beginnt allein, wie eine Stimme ohne Begleitung; die wiegende Melodie bewegt sich in ungewöhnlich weiten Sprüngen.
+
+  - piece: wagner-tristan-prelude-and-liebestod
+    movement: I
+    spotify: https://open.spotify.com/track/0DrH9PwOYz1SpzQGSooMU1
+    title:
+      en: "Tristan und Isolde: Prelude"
+      tr: "Tristan ve Isolde: Prelüd"
+      de: "Tristan und Isolde: Vorspiel"
+    teaser:
+      en: A chord that longs to resolve.
+      tr: Çözülmeyi özleyen bir akor.
+      de: Ein Akkord, der sich nach Auflösung sehnt.
+    bridge:
+      en: This prelude begins with a single chord that longs to resolve. A short phrase is repeated a little higher each time, reaches an enormous climax and draws back without arriving anywhere.
+      tr: Bu prelüd çözülmeyi özleyen tek bir akorla başlar. Kısa bir cümle her seferinde biraz daha yukarıdan tekrarlanır, dev bir doruğa ulaşır ve hiçbir yere varmadan geri çekilir.
+      de: Dieses Vorspiel beginnt mit einem einzigen Akkord, der sich nach Auflösung sehnt. Eine kurze Phrase wiederholt sich jedes Mal ein wenig höher, erreicht einen gewaltigen Höhepunkt und zieht sich zurück, ohne irgendwo anzukommen.
+
+  - piece: mahler-symphony-5
+    movement: IV
+    spotify: https://open.spotify.com/track/1FDMJ0sheMse5ELss1p7s0
+    title:
+      en: "Mahler: Symphony No. 5, 4th movement"
+      tr: Mahler 5. Senfoni, IV. bölüm
+      de: "Mahler: Sinfonie Nr. 5, 4. Satz"
+    teaser:
+      en: A melody that seems to hold its breath.
+      tr: Nefesini tutuyormuş gibi bir melodi.
+      de: Eine Melodie, die den Atem anzuhalten scheint.
+    bridge:
+      en: The last page of the path is for strings and harp alone. The melody seems to hold its breath, always a little late in reaching where it is going.
+      tr: Yolun son sayfası yalnızca yaylılar ve arp için. Melodi nefesini tutuyormuş gibi, varacağı yere hep gecikerek ulaşır.
+      de: Die letzte Seite des Weges ist nur für Streicher und Harfe. Die Melodie scheint den Atem anzuhalten und kommt immer etwas verspätet dort an, wohin sie will.

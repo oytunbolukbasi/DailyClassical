@@ -39,7 +39,7 @@ function userPayload(u: Pick<UserRow, "id" | "email" | "compPremiumUntil" | "app
     premium: !!u.compPremiumUntil && u.compPremiumUntil.getTime() > Date.now(),
     apple: !!u.appleSub,
     google: !!u.googleSub,
-    // Apple and Google accounts without one can't change their email (it comes from there).
+    // Without one the app doesn't ask for it when the email changes (apps before 1.8 hide the change).
     password: !!u.passwordHash,
   };
 }
@@ -327,17 +327,16 @@ account.get("/me", requireUser, async (c) => {
 // ---- Changing the email address ----
 
 /**
- * Step 1: the current password (accounts that have one) and the new address; a code goes to the
- * new address, and nothing changes until it's confirmed. Sign in with Apple accounts without a
- * password get their address from Apple and can't change it here.
+ * Step 1: the current password and the new address; a code goes to the new address, and nothing
+ * changes until it's confirmed. An account without a password (Sign in with Apple or Google) sends
+ * none: the code is enough, and the old address gets a notice in step 2 (founder, 19 Dec).
  */
 account.post("/me/email", requireUser, async (c) => {
-  const { email, password } = await body(c.req.raw, z.object({ email: credentials.shape.email, password: z.string().max(200) }));
+  const { email, password } = await body(c.req.raw, z.object({ email: credentials.shape.email, password: z.string().max(200).optional() }));
   const [user] = await db.select().from(users).where(eq(users.id, c.get("userId")));
   if (!user) throw new HTTPException(401, { message: "unauthorized" });
   await enforceRateLimit(c, "emailChange", user.email);
-  if (!user.passwordHash) throw new HTTPException(400, { message: "no_password" });
-  if (!(await verifyPassword(password, user.passwordHash))) throw new HTTPException(400, { message: "wrong_password" });
+  if (user.passwordHash && !(await verifyPassword(password ?? "", user.passwordHash))) throw new HTTPException(400, { message: "wrong_password" });
   if (email === user.email) throw new HTTPException(400, { message: "same_email" });
   const [taken] = await db.select({ id: users.id }).from(users).where(and(eq(users.email, email), isNotNull(users.emailVerifiedAt)));
   if (taken) throw new HTTPException(409, { message: "email_taken" });

@@ -256,6 +256,22 @@ export const favourites = pgTable(
 );
 
 /**
+ * Dinleme Yolları (1.8): the steps a signed-in reader marked as listened ("Dinledim"), kept like
+ * favourites so a path goes on across devices. `step` counts from 1; `day` is the reader's own date.
+ * Path ids come from content/paths (no table).
+ */
+export const pathProgress = pgTable(
+  "path_progress",
+  {
+    userId: uuid("user_id").notNull().references(() => users.id, { onDelete: "cascade" }),
+    pathId: text("path_id").notNull(),
+    step: smallint("step").notNull(),
+    day: date("day").notNull(),
+  },
+  (t) => [primaryKey({ columns: [t.userId, t.pathId, t.step] })],
+);
+
+/**
  * Single-use password reset links. Only a SHA-256 hash of the token is stored, so a
  * database leak cannot be turned into account takeovers. Links expire after 30 minutes
  * (the app's "Check your email" copy depends on that number).
@@ -373,6 +389,24 @@ export const storyActivity = pgTable(
     completes: integer("completes").notNull().default(0),
   },
   (t) => [primaryKey({ columns: [t.installId, t.storyId, t.day] }), index("story_activity_story_idx").on(t.storyId, t.day)],
+);
+
+/**
+ * Dinleme Yolları (1.8), per install, day, path and step. Step 0 is the path itself: `opens` counts
+ * its page, `completes` the whole path finished. Steps from 1: `opens` the step's page, `completes`
+ * "Dinledim". From POST /v1/events path_open, path_step_open, path_step_done, path_complete.
+ */
+export const pathActivity = pgTable(
+  "path_activity",
+  {
+    installId: uuid("install_id").notNull().references(() => appInstalls.installId, { onDelete: "cascade" }),
+    day: date("day").notNull(),
+    pathId: text("path_id").notNull(),
+    step: smallint("step").notNull().default(0),
+    opens: integer("opens").notNull().default(0),
+    completes: integer("completes").notNull().default(0),
+  },
+  (t) => [primaryKey({ columns: [t.installId, t.day, t.pathId, t.step] }), index("path_activity_day_idx").on(t.day)],
 );
 
 /**

@@ -1,0 +1,123 @@
+# Dinleme Yolları (1.8): one listening path. Fields: backend/src/content/paths-build.ts.
+# Titles: work + movement, no key or opus. A bridge note says why this step comes now.
+id: donemler
+order: 5
+free: false
+cover: tallis-spem-in-alium
+name:
+  en: "From the Renaissance to the 20th century: six eras"
+  tr: "Rönesans’tan 20. yüzyıla: altı dönem"
+  de: "Von der Renaissance ins 20. Jahrhundert: sechs Epochen"
+short_name:
+  en: Six eras
+  tr: Altı dönem
+  de: Sechs Epochen
+hook:
+  en: "From a Renaissance choir to Shostakovich: how the sound of music changed."
+  tr: Rönesans korosundan Şostakoviç’e; müziğin sesi nasıl değişti.
+  de: "Vom Renaissancechor zu Schostakowitsch: wie sich der Klang der Musik verändert hat."
+intro:
+  en: "Can you hear four hundred years in six steps? Not quite, but it is enough to hear how the sound changed: from a Renaissance choir to the Baroque, from Classical order to the end of the Romantic era, and on to the 20th century."
+  tr: "Dört yüz yılı altı adımda dinlemek mümkün mü? Tam değil, ama sesin nasıl değiştiğini duymaya yeter: Rönesans korosundan Barok’a, Klasik düzenden Romantik dönemin sonuna, oradan 20. yüzyıla."
+  de: "Kann man vierhundert Jahre in sechs Schritten hören? Nicht ganz, aber es reicht, um zu hören, wie sich der Klang verändert hat: vom Chor der Renaissance zum Barock, von der Ordnung der Klassik zum Ende der Romantik und weiter ins 20. Jahrhundert."
+closing:
+  en: "From the Renaissance to the 20th century, in six steps you have heard how the sound of music changed. If one movement stayed with you, go back to its step: the whole work opens from there, with a guide to every movement."
+  tr: "Rönesans’tan 20. yüzyıla, altı adımda müziğin sesinin nasıl değiştiğini dinlediniz. Aklınızda kalan bir bölüm olduysa adımına dönün: eserin tamamı, bütün bölümlerinin rehberiyle oradan açılıyor."
+  de: "Von der Renaissance bis ins 20. Jahrhundert: In sechs Schritten haben Sie gehört, wie sich der Klang der Musik verändert hat. Wenn Ihnen ein Satz im Ohr geblieben ist, kehren Sie zu seinem Schritt zurück: Von dort öffnet sich das ganze Werk, mit einem Hörführer zu allen Sätzen."
+steps:
+
+  - piece: tallis-spem-in-alium
+    movement: I
+    spotify: https://open.spotify.com/track/40ycH0Nw9nAOoEHZzKYEuj
+    title:
+      en: Spem in alium
+      tr: Spem in alium
+      de: Spem in alium
+    teaser:
+      en: Forty separate voices, no instruments.
+      tr: Kırk ayrı ses, hiç çalgı yok.
+      de: Vierzig einzelne Stimmen, kein Instrument.
+    bridge:
+      en: "The journey begins around 1570, without instruments: forty separate voices, eight choirs. Don’t try to follow the tune; listen to how the sound travels around you."
+      tr: "Yolculuk 1570 dolaylarında, çalgısız başlıyor: kırk ayrı ses, sekiz koro. Ezgiyi izlemeye çalışmayın; sesin etrafınızda nasıl dolaştığını dinleyin."
+      de: "Die Reise beginnt um 1570, ohne Instrumente: vierzig einzelne Stimmen, acht Chöre. Versuchen Sie nicht, der Melodie zu folgen; hören Sie, wie der Klang um Sie herumwandert."
+
+  - piece: bach-orchestral-suite-3
+    movement: II
+    spotify: https://open.spotify.com/track/2HAg45S1QrPxx5gNUoWmQd
+    title:
+      en: Orchestral Suite No. 3, 2nd movement
+      tr: 3. Orkestra Süiti, II. bölüm
+      de: Orchestersuite Nr. 3, 2. Satz
+    teaser:
+      en: One long note, then one of Bach’s best-known tunes.
+      tr: Uzun bir nota, sonra Bach’ın en tanınmış ezgilerinden biri.
+      de: Ein langer Ton, dann eine der bekanntesten Melodien Bachs.
+    bridge:
+      en: After forty voices, a single Baroque melody. Over a bass that walks in even steps the violins hold one long note, then slowly unfold one of Bach’s best-known tunes.
+      tr: Kırk sesten sonra Barok’un tek bir ezgisi. Eşit adımlarla yürüyen bir basın üzerinde kemanlar uzun bir nota tutar, sonra Bach’ın en tanınmış melodilerinden birini yavaşça açar.
+      de: Nach vierzig Stimmen eine einzige Melodie des Barock. Über einem Bass, der in gleichmäßigen Schritten geht, halten die Geigen einen langen Ton und entfalten dann langsam eine der bekanntesten Melodien Bachs.
+
+  - piece: haydn-symphony-104
+    movement: I
+    spotify: https://open.spotify.com/track/72R66WB4NkJZi1mBMoH9In
+    title:
+      en: “London” Symphony, 1st movement
+      tr: “Londra” Senfonisi, I. bölüm
+      de: Sinfonie „London“, 1. Satz
+    teaser:
+      en: A dark opening; after two minutes the clouds part.
+      tr: Karanlık bir giriş; iki dakika sonra bulutlar dağılıyor.
+      de: Ein dunkler Beginn; nach zwei Minuten reißen die Wolken auf.
+    bridge:
+      en: "The Classical period: order and clarity. Haydn’s last symphony opens with a dark introduction; after about two minutes the clouds part, and the whole fast movement is built from one cheerful tune."
+      tr: "Klasik dönem: düzen ve açıklık. Haydn’ın son senfonisi karanlık bir girişle açılır; yaklaşık iki dakika sonra bulutlar dağılır ve bütün hızlı bölüm tek bir neşeli ezgiden kurulur."
+      de: "Die Klassik: Ordnung und Klarheit. Haydns letzte Sinfonie beginnt mit einer dunklen Einleitung; nach etwa zwei Minuten reißen die Wolken auf, und der ganze schnelle Satz entsteht aus einer einzigen heiteren Melodie."
+
+  - piece: schubert-symphony-8
+    movement: I
+    spotify: https://open.spotify.com/track/4nX3K5AkLIXC1cXOuFrlbl
+    title:
+      en: “Unfinished” Symphony, 1st movement
+      tr: “Bitmemiş” Senfoni, I. bölüm
+      de: „Unvollendete“, 1. Satz
+    teaser:
+      en: It opens with a whisper in the cellos.
+      tr: Çellolarda bir fısıltıyla açılıyor.
+      de: Es beginnt mit einem Flüstern der Celli.
+    bridge:
+      en: "In Haydn everything was in its place. About thirty years later Schubert takes the same mould and puts a secret in it: the movement opens with a whisper in the cellos."
+      tr: "Haydn’da her şey yerli yerindeydi. Yaklaşık otuz yıl sonra Schubert aynı kalıbı alır, içine bir sır koyar: bölüm çellolarda bir fısıltıyla açılır."
+      de: "Bei Haydn war alles an seinem Platz. Rund dreißig Jahre später nimmt Schubert dieselbe Form und legt ein Geheimnis hinein: Der Satz beginnt mit einem Flüstern der Celli."
+
+  - piece: mahler-symphony-1
+    movement: III
+    spotify: https://open.spotify.com/track/2gt2DXnhBewwdnBuP9VOTd
+    title:
+      en: "Mahler: Symphony No. 1, 3rd movement"
+      tr: Mahler 1. Senfoni, III. bölüm
+      de: "Mahler: Sinfonie Nr. 1, 3. Satz"
+    teaser:
+      en: A children’s round turned into a funeral march.
+      tr: Cenaze marşına dönüşen bir çocuk kanonu.
+      de: Ein Kinderkanon wird zum Trauermarsch.
+    bridge:
+      en: At the end of the Romantic era music learns irony. Mahler turns a children’s round, “Frère Jacques”, to the minor and makes it a funeral march; a village band and a dream break in.
+      tr: Romantik dönemin sonunda müzik ironiyi öğrenir. Mahler bir çocuk kanonunu, “Frère Jacques”ı, minöre çevirip cenaze marşı yapar; araya bir köy bandosu ve bir düş girer.
+      de: Am Ende der Romantik lernt die Musik Ironie. Mahler wendet einen Kinderkanon, „Bruder Jakob“, nach Moll und macht daraus einen Trauermarsch; eine Dorfkapelle und ein Traum kommen dazwischen.
+
+  - piece: shostakovich-symphony-5
+    movement: IV
+    spotify: https://open.spotify.com/track/2LR6lZHhpdzlTQsEfiJQaP
+    title:
+      en: "Shostakovich: Symphony No. 5, 4th movement"
+      tr: Şostakoviç 5. Senfoni, IV. bölüm
+      de: "Schostakowitsch: Sinfonie Nr. 5, 4. Satz"
+    teaser:
+      en: A blazing ending; is it a triumph?
+      tr: Alev alev bir son; bu bir zafer mi?
+      de: Ein loderndes Ende; ist es ein Triumph?
+    bridge:
+      en: The journey ends in the 20th century. Timpani and brass storm in with a march, and the music grows to a blazing D major; whether this ending is a triumph is for you to decide.
+      tr: Yolculuk 20. yüzyılda bitiyor. Davullar ve bakırlar bir marşla içeri dalar, müzik alev alev bir Re majöre büyür; bu sonun bir zafer olup olmadığına siz karar verin.
+      de: Die Reise endet im 20. Jahrhundert. Pauken und Blech stürmen mit einem Marsch herein, die Musik wächst zu einem lodernden D-Dur; ob dieses Ende ein Triumph ist, entscheiden Sie.
