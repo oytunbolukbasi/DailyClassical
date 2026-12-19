@@ -68,7 +68,7 @@ Sürüm numaralarının kaynağı kod: `ios/project.yml`, `android/gradle/libs.v
 - **Alan adları:** `api.dailyclassical.co` (API, Railway); `www.dailyclassical.co` aynı servis: `/` tanıtım sayfası, `/support`, `/privacy`, `/terms`, `/imprint`, `/contact`, `/app` ve `/coda` (sayılan App Store yönlendirmeleri), `/admin`, `/mcp`. Kök alan adı Cloudflare'de: `dailyclassical-apex` Worker'ı (`backend/cloudflare/apex-worker.js`) Apple'ın reklam raporlarını API'ye iletir, gerisini `www`'ye yönlendirir.
 - **Veritabanı:** Lokal `backend/.env` Neon'un `dev` branch'ine bağlı; production'a yalnızca Railway (deploy öncesi migration) ve `content-publish` GitHub Action'ı yazar. Plan: Launch (18 Aralık 2026'dan beri), işlem süresine göre ücret; 5 dakika sorgu gelmezse uyur, o yüzden arka planda sık sorgu atan döngü yazılmaz (`lib/push-clock.ts`).
 - **E-posta:** Resend; gönderen `EMAIL_FROM`. İletişim adresi `hello@dailyclassical.co` (Cloudflare Email Routing).
-- **Yönetim paneli:** `www.dailyclassical.co/admin`. Giriş, `ADMIN_EMAILS`'teki adrese gelen 6 haneli kodla; `/admin`'e sınırlı imzalı çerez. Bölümler: Dashboard (kullanıcı, Premium, aktif kullanıcı grafiği, quiz, Serüven ve Dinleme Yolları sayaçları, reklamdan gelen indirmeler, çökme raporları), takvim, katalog, Engage (push kampanyaları, uygulama içi kartlar, sürümler, test cihazları).
+- **Yönetim paneli:** `www.dailyclassical.co/admin`. Giriş, `ADMIN_EMAILS`'teki adrese gelen 6 haneli kodla; `/admin`'e sınırlı imzalı çerez. Bölümler: Dashboard (kullanıcı, Premium, aktif kullanıcı grafiği, quiz, Serüven ve Dinleme Yolları sayaçları, reklamdan gelen indirmeler, çökme raporları), takvim, katalog, Engage (push kampanyaları, uygulama içi kartlar, sürümler, test cihazları), Timings (durakların kulakla zamanlanması, telefona uygun; `src/routes/admin-timings.ts`). Timings'te girilen süreler `piece_timings` tablosunda bekler, uygulamaya kendiliğinden gitmez; eser, besteci, takvim, durak ve referans kayıt listesi her zaman yayındaki içerikten gelir, parça bağlantıları `backend/data/spotify-tracks.json`'dan.
 - **Claude KPI bağlantısı:** `https://www.dailyclassical.co/mcp` (`src/routes/kpi-connector.ts`). Salt okunur MCP sunucusu, tek araç `get_kpis`: yalnız toplam sayılar. OAuth 2.1 + PKCE, yalnız Claude'un geri dönüş adresi kabul edilir, izin ekranı `/admin/connect`. Jetonlar saklanmaz; erişim, adres `ADMIN_EMAILS`'ten çıkarılınca kesilir.
 - **Anonim sayaç:** iOS uygulaması (`Core/Services/Analytics.swift`) ilk açılışta rastgele bir kurulum kimliği üretir; açılan günleri, eser açılışlarını, Spotify dokunuşlarını, quiz ve Serüven olaylarını `POST /v1/events`'e yollar (reklam kimliği yok; Xcode/TestFlight build'leri `test` işaretli ve sayılmaz). 400 günden eski satırlar silinir. Push token'ları kurulum kimliğiyle, giriş yapılmışsa hesapla birlikte saklanır. Paywall açılışları (`paywall_activity`) ve yol olayları (`path_activity`: açma, adım, "Dinledim", bitirme) iOS 1.8'den itibaren. Sunucunun tanımadığı bir olay türü bütün paketi 400 ile düşürür: yeni tür önce sunucuda yayınlanır.
 - **Mesaj hedeflemesi:** push ve uygulama içi kartlar kitleye ek olarak dört filtreyle daraltılabilir (`src/lib/segments.ts`): yeni indirenler, uzun süredir açmayanlar, bildirimi açık olmayanlar, çok okuyanlar. Bir kuruluma haftada en fazla bir yeni kart verilir (`in_app_deliveries`).
@@ -79,7 +79,7 @@ Sürüm numaralarının kaynağı kod: `ios/project.yml`, `android/gradle/libs.v
   - Sürümler: `LATEST_APP_VERSION`, `MIN_APP_VERSION`.
   - Apple: `APPLE_TEAM_ID`, `APPLE_KEY_ID`, `APPLE_PRIVATE_KEY` (giriş); `APNS_KEY_ID`, `APNS_PRIVATE_KEY` (push).
   - Google: `GOOGLE_CLIENT_ID` (Android'de Google ile giriş; Web istemci kimliği, gizli değil; boşsa uç 404 döner).
-  - Diğer: `ADMIN_EMAILS` (boşsa `/admin` kapalı), `QUIZ_LAUNCH_DATE`, `REVENUECAT_WEBHOOK_AUTH`.
+  - Diğer: `ADMIN_EMAILS` (boşsa `/admin` kapalı), `QUIZ_LAUNCH_DATE`, `REVENUECAT_WEBHOOK_AUTH`, `TIMINGS_TOKEN` (Claude'un zamanlanan durakları okuduğu anahtar, en az 32 karakter; boşsa `/v1/timings` 404).
 - **Deploy:** `main`'e push Railway'i tetikler. `backend/railway.json` deploy'dan önce migration çalıştırır, `/health`'i kontrol eder.
 - **Sırlar:** Neon URL'leri, Resend anahtarı, `JWT_SECRET`, Apple `.p8` anahtarları, RevenueCat secret key, Android keystore şifreleri asla repoya, commit'e ya da sohbete girmez. `backend/.env`, `backend/test-accounts.local.md` ve `android/keystore.properties` git'te yok.
 - **Dış isteklerde gizlilik:** Kimsenin e-postası ya da adı URL'lere, header'lara, `User-Agent`'a girmez. İletişim isteyen API'lere `DailyClassical/1.0 (+https://dailyclassical.co)`.
@@ -110,6 +110,7 @@ npm run typecheck
 | Olaylar | `POST /events`, `/diagnostics` |
 | Push ve kartlar | `POST /push/devices`, `/push/opened`, `/push/test-device`; `GET /messages`, `POST /messages/:id/event` |
 | Webhook | `POST /webhooks/revenuecat` |
+| Zamanlama | `GET /timings` (Bearer `TIMINGS_TOKEN`; panelde tamamlanıp içeriğe henüz işlenmemiş bölümler, salt okunur) |
 
 `/v1` dışında: `/admin…`, `/mcp…`, `/.well-known/…` (reklam raporları, OAuth), `/reset-password`, hukuk ve iletişim sayfaları, `/app`, `/coda`.
 
@@ -385,8 +386,9 @@ Entry in `content/composers.yaml` (format at the top of the file): names EN/TR/D
 
 1. `npm run content:build`: no `!` warnings.
 2. Painting in `content/paintings.yaml`, then `npm run images -- --only <id>` and `npm run images:widget` (new composer: `--only <composer id>`).
-3. `npm run fixtures`; check the piece in all three languages (`npm run db:seed` on dev, or `DC_USE_API=1`): every term opens, the movement switcher jumps correctly, the Spotify button opens the album.
-4. `npm test` (not only `content:build`), then merge to `main`: content-publish publishes it. It appears only on its `schedule.yaml` day.
+3. `python3 ../content/research/spotify-tracks.py` (after `content:build`): writes the Spotify track of every movement to `backend/data/spotify-tracks.json`, which the panel's Timings tab links to. Run it for every new piece and every changed reference recording, resolve its CHECK lines by hand and commit the file; `npm test` fails while a piece is missing. Nothing else has to be refreshed for Timings: pieces, stops and dates come from the published content.
+4. `npm run fixtures`; check the piece in all three languages (`npm run db:seed` on dev, or `DC_USE_API=1`): every term opens, the movement switcher jumps correctly, the Spotify button opens the album.
+5. `npm test` (not only `content:build`), then merge to `main`: content-publish publishes it. It appears only on its `schedule.yaml` day.
 
 ### 6.10 App copy
 
@@ -397,7 +399,7 @@ The app is about works, not only symphonies: "work"/"piece" (TR "eser") in inter
 - Give each agent a group of ~3 pieces, the ids, fixed choices (product owner's favourite recordings), §6 and the hard limits above.
 - Agents write only: `content/drafts/{en,tr,de}/<id>.md`; `content/research/<id>.md` (verification note: recording check with URLs, exact track durations from the embed, every fact with its source, painting rights, a "Re-time" section); `content/research/<id>.shared.md` (paintings.yaml entry for the first-choice painting + two alternatives, new glossary rows EN and TR, new composers' full yaml entries with sources). They do not edit shared files, run npm/git, or touch the image pipeline.
 - Every stop is `≈` (agents cannot listen).
-- Merge: resolve painting clashes (`python3 content/research/swap-painting.py spec.json`), then `python3 content/research/merge-drafts.py <id> …` (paintings, composers, glossary, retime rows into `content_status.md`, moves drafts into `pieces/`), then images, `content:build`, `fixtures`, commit. After the merge the `.shared.md` notes can be deleted.
+- Merge: resolve painting clashes (`python3 content/research/swap-painting.py spec.json`), then `python3 content/research/merge-drafts.py <id> …` (paintings, composers, glossary, retime rows into `content_status.md`, moves drafts into `pieces/`), then images, `content:build`, `python3 content/research/spotify-tracks.py` (track links for the panel's Timings tab), `fixtures`, commit. After the merge the `.shared.md` notes can be deleted.
 
 ## 7. Mağazalar
 

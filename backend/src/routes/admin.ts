@@ -35,7 +35,7 @@ const LIFETIME_BEFORE_WEBHOOK = 2;
 
 admin.use("/admin/*", noStore);
 admin.use("/admin", noStore);
-async function noStore(c: Context, next: () => Promise<void>) {
+export async function noStore(c: Context, next: () => Promise<void>) {
   await next();
   c.header("Cache-Control", "no-store");
   c.header("X-Robots-Tag", "noindex, nofollow");
@@ -812,7 +812,7 @@ export function headerView(email: string, current: "panel" | "messages" | "timin
     html`<a href="${href}" class="${key === current ? "on" : ""}" ${key === current ? raw('aria-current="page"') : ""}>${label}</a>`;
   return html`<header class="top">
       <a class="wordmark" href="/admin" lang="en"><span class="icon" aria-hidden="true">d</span><span>DailyClassical</span></a>
-      <nav class="tabs">${tab("/admin", "panel", "Dashboard")}${tab("/admin/messages", "messages", "Engage")}${tab("/admin/timings", "timings", "Duraklar")}</nav>
+      <nav class="tabs">${tab("/admin", "panel", "Dashboard")}${tab("/admin/messages", "messages", "Engage")}${tab("/admin/timings", "timings", "Timings")}</nav>
       <form method="post" action="/admin/logout">
         <button class="out" title="Çıkış · ${email}" aria-label="Çıkış (${email})">${raw(DOOR_ICON)}</button>
       </form>

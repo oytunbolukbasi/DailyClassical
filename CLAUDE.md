@@ -35,7 +35,7 @@ cd android && ./gradlew :app:assembleDebug
 - **Two platforms.** A feature, string or API change covers iOS and Android, or the gap is recorded in the table in `project_information.md` §1 and in the backlog. Old app versions stay in use: add API fields, never remove or repurpose them.
 - **Three languages.** Every user-facing string and every piece exists in EN, TR and DE. iOS strings are edited in `ios/strings/*.json`, never in `Localizable.xcstrings`.
 - **Tone:** plain and warm. TR "siz", DE "Sie"; only the quiz uses "sen" / "du". No hype, no exclamation marks, no emoji.
-- **Content:** every fact needs a source in `content/research/`. The schedule is only appended to; past days never change.
+- **Content:** every fact needs a source in `content/research/`. The schedule is only appended to; past days never change. A new piece or a changed reference recording also needs `python3 content/research/spotify-tracks.py` after `content:build` (track links of the panel's Timings tab; `npm test` checks it).
 - **Design:** follow §8 and existing components. On iOS, separate functions get separate glass. Check changes on a simulator or emulator in light and dark mode before calling them done.
 - **Test accounts:** debug apps talk to the production API. Do not register or sign in with made-up accounts.
 - **Do not commit** exploratory work under `design/` or `marketing/` unless asked, nor `.claude/launch.json`.

@@ -64,6 +64,11 @@ const schema = z.object({
    * Webhooks (routes/revenuecat.ts). Unset = the webhook endpoint answers 404.
    */
   REVENUECAT_WEBHOOK_AUTH: z.string().optional().transform((v) => v?.trim() || undefined),
+  /**
+   * GET /v1/timings (routes/admin-timings.ts): the bearer token with which Claude reads the stops timed
+   * on the panel's Timings tab. At least 32 characters. Unset = 404.
+   */
+  TIMINGS_TOKEN: z.string().optional().transform((v) => v?.trim() || undefined).refine((v) => !v || v.length >= 32, "at least 32 characters"),
 }).superRefine((e, ctx) => {
   if (e.NODE_ENV === "production" && !e.RESEND_API_KEY) {
     ctx.addIssue({ code: "custom", path: ["RESEND_API_KEY"], message: "required in production" });

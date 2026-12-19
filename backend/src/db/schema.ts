@@ -653,3 +653,18 @@ export const pushTestDevices = pgTable("push_test_devices", {
   device: text("device"),
   appVersion: text("app_version"),
 });
+
+/**
+ * Listening stops timed by ear on the panel's Timings tab (routes/admin-timings.ts): what the admin
+ * entered, per movement, until it is written into content/ and published. `album`: the reference
+ * recording it was timed against; a changed recording makes the row void. Never read by the app.
+ */
+export const pieceTimings = pgTable("piece_timings", {
+  pieceId: text("piece_id").primaryKey().references(() => pieces.id, { onDelete: "cascade" }),
+  album: text("album").notNull(),
+  movements: jsonb("movements").$type<Record<string, TimedMovement>>().notNull(),
+  updatedAt: timestamp("updated_at", { withTimezone: true }).notNull().defaultNow(),
+});
+/** Seconds from the start of the movement; null = the published time is right. `keep`: not heard. */
+export type TimedStop = { t: number | null; t2: number | null; keep: boolean; note: string };
+export type TimedMovement = { done: boolean; stops: TimedStop[] };

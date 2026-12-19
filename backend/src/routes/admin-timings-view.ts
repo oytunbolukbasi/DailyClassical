@@ -1,5 +1,5 @@
 /**
- * Admin › Duraklar: the screen where listening stops are timed by ear, against the piece's reference
+ * Admin › Timings: the screen where listening stops are timed by ear, against the piece's reference
  * recording in Spotify. Built for the phone first: the list and the piece are two screens there
  * (the address hash holds the open piece, so Back works), side by side from 900 px.
  * Data and saving: routes/admin-timings.ts. DOM nodes with textContent only, never innerHTML with data.
@@ -7,7 +7,7 @@
 import { html, raw } from "hono/html";
 import { headerView } from "./admin.js";
 
-/** One row of the list. `live`: no stop of the piece is an estimate any more. `done`: movements marked done. */
+/** One row of the list. `live`: the app has the timed stops. `done`: movements finished here or already timed. */
 export type TimingListItem = {
   id: string; composer: string; title: string; date: string | null; movements: number; done: number; started: boolean; live: boolean;
 };
@@ -157,63 +157,85 @@ const JS = String.raw`
     drop: (id) => { try { localStorage.removeItem("timing:" + id); } catch {} },
     ids: () => { try { return Object.keys(localStorage).filter((k) => k.startsWith("timing:")).map((k) => k.slice(7)); } catch { return []; } },
   };
-  const timers = new Map(); let saveText = "", saveBad = false;
+  const timers = new Map(), unsaved = new Map();  // unsaved: id → JSON of the changed movements
+  let saveText = "", saveBad = false;
   function status(text, bad) { saveText = text; saveBad = !!bad; const s = document.getElementById("tsave"); if (s) { s.textContent = text; s.className = "tsave" + (bad ? " bad" : ""); } }
   function changed(id) {
     const { piece, rec } = loaded.get(id), p = byId.get(id);
-    p.done = piece.movements.filter((m) => rec.movements[m.n].done).length;
+    const timed = (m) => m.stops.every((s) => !s.approx);
+    p.done = piece.movements.filter((m) => rec.movements[m.n].done || timed(m)).length;
+    if (rec.movements[piece.movements[mv].n].done) p.live = false;  // a timed piece, timed again
     p.started = Object.values(rec.movements).some((m) => m.stops.some((s) => s.t != null || s.keep || s.note));
-    keep.set(id, JSON.stringify(rec));
+    const n = piece.movements[mv].n, all = unsaved.has(id) ? JSON.parse(unsaved.get(id)) : { movements: {} };
+    all.movements[n] = rec.movements[n]; unsaved.set(id, JSON.stringify(all)); keep.set(id, unsaved.get(id));
     drawList(); status("Kaydediliyor…");
     clearTimeout(timers.get(id)); timers.set(id, setTimeout(() => save(id), 600));
   }
   async function save(id) {
-    const body = keep.get(id) || JSON.stringify(loaded.get(id).rec);
+    clearTimeout(timers.get(id)); timers.delete(id);
+    const body = unsaved.get(id) || keep.get(id);
+    if (!body) return;
+    unsaved.set(id, body);
     try {
-      const r = await fetch("/admin/timings/" + id, { method: "PUT", headers: { "Content-Type": "application/json" }, body });
+      const r = await fetch("/admin/timings/" + id, { method: "PUT", headers: { "Content-Type": "application/json" }, body, keepalive: true });
       if (r.status === 401) { location.reload(); return; }
+      if (r.status === 400) { unsaved.delete(id); keep.drop(id); loaded.delete(id); status("Eserin durakları değişmiş; sayfayı yenile", true); return; }
       if (!r.ok) throw new Error(r.status);
-      if (keep.get(id) === body) keep.drop(id);
+      if (unsaved.get(id) !== body) return save(id);  // changed while it was on its way
+      unsaved.delete(id); keep.drop(id);
       status("Kaydedildi " + new Date().toLocaleTimeString("tr-TR", { hour: "2-digit", minute: "2-digit" }));
-    } catch { status("Bağlantı yok; bu cihazda saklandı", true); }
+    } catch { status(navigator.onLine ? "Kaydedilemedi; bu cihazda saklandı" : "Bağlantı yok; bu cihazda saklandı", true); }
   }
-  addEventListener("online", () => { keep.ids().forEach(save); });
+  addEventListener("online", () => keep.ids().forEach(save));
+  /* Leaving for Spotify freezes the page: save first. */
+  document.addEventListener("visibilitychange", () => { if (document.hidden) [...timers.keys()].forEach(save); });
+  keep.ids().forEach(save);
+  setInterval(() => unsaved.forEach((_, id) => { if (!timers.has(id)) save(id); }), 20000);  // only while something waits
 
   // ---- One piece ----
-  async function open(id) {
+  async function open(hash) {
+    const [id, n] = hash.split("/");
     const mine = ++turn;
     if (!byId.has(id)) { current = null; root.classList.remove("open"); drawList(); scrollTo(0, listScroll); return; }
     if (current !== id) { mv = 0; status(""); }
     current = id; root.classList.add("open"); drawList();
-    if (!loaded.has(id)) {
-      bench.replaceChildren(el("p", "m tempty", "Yükleniyor…"));
+    if (!loaded.has(id) || !unsaved.has(id)) {  // always the latest: the other screen may have saved
+      bench.replaceChildren(topBar(), el("p", "m tempty", "Yükleniyor…"));
       try {
         const r = await fetch("/admin/timings/" + id);
         if (r.status === 401) { location.reload(); return; }
         if (!r.ok) throw new Error(r.status);
-        const d = await r.json(), kept = keep.get(id);
-        loaded.set(id, kept ? { piece: d.piece, rec: JSON.parse(kept) } : d);
-        if (kept) save(id);
+        const d = await r.json(), kept = unsaved.get(id) || keep.get(id);
+        if (kept) for (const [n, m] of Object.entries(JSON.parse(kept).movements)) if (d.rec.movements[n]?.stops.length === m.stops.length) d.rec.movements[n] = m;
+        loaded.set(id, d);
       } catch {
         if (mine !== turn) return;
         const b = el("button", "link", "Yeniden dene"); b.type = "button"; b.onclick = () => open(id);
-        bench.replaceChildren(el("p", "m tempty", "Eser yüklenemedi."), b); return;
+        bench.replaceChildren(topBar(), el("p", "m tempty", "Eser yüklenemedi."), b); return;
       }
       if (mine !== turn) return;
     }
-    const { piece, rec } = loaded.get(id), first = piece.movements.findIndex((m) => !rec.movements[m.n].done);
-    mv = first < 0 ? 0 : first;
+    const { piece, rec } = loaded.get(id), named = piece.movements.findIndex((m) => m.n === n), first = piece.movements.findIndex((m) => !rec.movements[m.n].done);
+    mv = named >= 0 ? named : Math.max(0, first);
     draw(); scrollTo(0, 0);
   }
 
-  function draw() {
-    const { piece, rec } = loaded.get(current), m = piece.movements[mv], r = rec.movements[m.n];
+  function topBar() {
     const bar = el("div", "tbar"), back = el("button", "tback", "‹ Eserler"); back.type = "button"; back.onclick = () => { location.hash = ""; };
     const s = el("span", "tsave" + (saveBad ? " bad" : ""), saveText); s.id = "tsave"; s.setAttribute("role", "status"); bar.append(back, el("span", "", ""), s);
+    return bar;
+  }
+
+  /* The address keeps the movement, so a page the phone reloads after Spotify opens where it was. */
+  function go(i) { mv = i; history.replaceState(null, "", "#" + current + "/" + loaded.get(current).piece.movements[i].n); draw(); }
+
+  function draw() {
+    const { piece, rec } = loaded.get(current), m = piece.movements[mv], r = rec.movements[m.n];
+    const bar = topBar();
     const mvs = el("div", "tmv"); mvs.setAttribute("role", "group"); mvs.setAttribute("aria-label", "Bölümler");
     if (piece.movements.length > 1) piece.movements.forEach((x, i) => {
       const done = rec.movements[x.n].done, b = el("button", "", x.n + (done ? " ✓" : "")); b.type = "button";
-      b.setAttribute("aria-pressed", String(i === mv)); b.setAttribute("aria-label", x.n + ". bölüm" + (done ? ", tamamlandı" : "")); b.onclick = () => { mv = i; draw(); }; mvs.append(b);
+      b.setAttribute("aria-pressed", String(i === mv)); b.setAttribute("aria-label", x.n + ". bölüm" + (done ? ", tamamlandı" : "")); b.onclick = () => go(i); mvs.append(b);
     });
     const card = el("section", "tcard"), info = el("div", "tinfo"), links = el("div", "tlinks");
     info.append(el("div", "m small", (piece.movements.length > 1 ? m.n + ". bölüm · " : "") + fmt(m.dur)), el("div", "th", m.heading));
@@ -229,7 +251,7 @@ const JS = String.raw`
     b.onclick = () => { r.done = !r.done; changed(current); draw(); };
     const all = piece.movements.every((x) => rec.movements[x.n].done);
     foot.append(el("span", "m", all ? "Eser kontrole hazır." : "Boş kalan durak “tahmin doğru” sayılır."), b);
-    if (r.done && next >= 0) { const g = el("button", "", piece.movements[next].n + ". bölüme geç"); g.type = "button"; g.onclick = () => { mv = next; draw(); scrollTo(0, 0); }; foot.append(g); }
+    if (r.done && next >= 0) { const g = el("button", "", piece.movements[next].n + ". bölüme geç"); g.type = "button"; g.onclick = () => { go(next); scrollTo(0, 0); }; foot.append(g); }
     bench.replaceChildren(bar, el("div", "m small", (piece.date ? day(piece.date) + " · " : "") + piece.composer), el("h1", "", piece.title), el("div", "m", piece.recording), mvs, card, list, foot);
     bench.children[1].style.margin = "0";
   }

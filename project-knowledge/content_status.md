@@ -11,11 +11,11 @@ Son güncelleme: 15 Aralık 2026. Katalog: **223 eser** (takvimdekiler `schedule
 
 ## Kulakla zamanlama (19 Aralık 2026'da yeniden başladı)
 
-Oytun eserleri dinlediği günlerde Durak Zamanlayıcı'da (https://claude.ai/artifact/XxHjkkNYbpT5qA823QbPpH) zamanlıyor; hedef, günün eserini bir gün önceden bitirmek. Sayfada 223 eserin hepsi güncel referans kaydı ve parça linkleriyle duruyor (19 Aralık); bugünün ve yarının eseri üstte.
+Oytun eserleri dinlediği günlerde panelin Timings sekmesinde (https://www.dailyclassical.co/admin/timings, telefonda da) zamanlıyor; hedef, günün eserini bir gün önceden bitirmek. Bütün eserler orada; bugünün ve yarının eseri üstte. Eski Durak Zamanlayıcı sayfası (claude.ai) artık kullanılmıyor.
 
-- **Akış:** Oytun "zamanladım" der → Claude sayfanın kaydını okur → `content/research/apply-timings.py <id> <kayıt.json>` süreleri TR/EN/DE dosyalarına yazar ve ≈'yi kaldırır → düz yazıda geçen süreler (PROSE satırları) elle düzeltilir → `content:build`, test, `main`'e push. Şüpheli süre (CHECK satırı) yoksa sormadan yayına alınır (Oytun, 19 Aralık); varsa önce sorulur. Boş bırakılan durak "tahmin doğru" demektir.
+- **Akış:** Oytun panelde "tamamladım" işaretler ve sohbette haber verir → Claude `content/research/pull-timings.py <klasör>` ile tamamlananları çeker (`GET /v1/timings`) → `content/research/apply-timings.py <id> <kayıt.json>` süreleri TR/EN/DE dosyalarına yazar ve ≈'yi kaldırır → düz yazıda geçen süreler (PROSE satırları) elle düzeltilir → `content:build`, test, `main`'e push. Şüpheli süre (CHECK satırı) yoksa sormadan yayına alınır (Oytun, 19 Aralık); varsa önce sorulur. Boş bırakılan durak "tahmin doğru" demektir.
 - **Zamanlananlar (9):** Eroica, Vivaldi İlkbahar, Ay Işığı, Dvořák Çello, Boléro, Mozart 41, Spem in alium, Vivaldi Kış ve Çaykovski 1. Piyano Konçertosu (19 Aralık). Geri kalan bütün duraklar tahmin olarak ≈ ile yayında.
-- **Katalog ya da referans kayıt değişirse** sayfanın verisi de yenilenmeli. Yeni partilerde duraklar yine kaynaktan ve parça süresinden tahmin edilir (≈).
+- **Yeni eser eklenince ya da referans kayıt değişince** `content/research/spotify-tracks.py` çalıştırılır ve `backend/data/spotify-tracks.json` commit'lenir (eksikse `npm test` düşer). Gerisi kendiliğinden tazelenir: Timings listesi yayındaki içerikten gelir; yayına giren eser "Uygulamada" olur. Kayıt değişirse o esere panelde girilmiş süreler geçersiz sayılır. Yeni partilerde duraklar yine kaynaktan ve parça süresinden tahmin edilir (≈).
 
 - **Kayıt değişirse:** Spotify embed sayfasından parça süreleri ve Türkiye'de çalınabilirlik (`isPlayable`) okunur; `reference_recording` ile `also_recommended` yer değiştirir; Bölümler tablosu, `duration_min`, duraklar (parça süresine oranla; tekrar farkı varsa ölçü sayısına göre) ve kayda özel cümleler ("Bu kayıtta") güncellenir.
 
