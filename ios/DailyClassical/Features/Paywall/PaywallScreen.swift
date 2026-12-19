@@ -8,6 +8,8 @@ enum PaywallSource: String, CaseIterable {
     /// sheet; a birthday sheet or the "gift ended" line.
     case today, library, browse, search, composer, birthday
     case settings, wallpaper, seruven, quiz
+    /// Dinleme Yolları (1.8): a locked step, or the line at the end of the free path.
+    case paths
     /// dailyclassical://premium: a push, an in-app message or a web link.
     case link
 }

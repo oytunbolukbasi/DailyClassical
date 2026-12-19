@@ -31,26 +31,18 @@ struct RootView: View {
         // may place the field at the top of the screen (it did on iPhone 16 Pro Max, iOS 27.0.1).
         .searchable(text: $router.searchQuery, prompt: Text("search.placeholder"))
         .tabViewSearchActivation(.searchTabSelection)
-        .sheet(item: Binding(get: { router.sheet?.paywallSource == nil ? router.sheet : nil }, set: { router.sheet = $0 })) { sheet in
-            AppSheetView(sheet: sheet)
-        }
-        // The paywall is a full-height page with the painting under the status bar (SPEC §4.10).
-        .fullScreenCover(isPresented: Binding(get: { router.sheet?.paywallSource != nil }, set: { if !$0 { router.sheet = nil } })) {
-            PaywallScreen(source: router.sheet?.paywallSource ?? .link)
-        }
-        // The quiz and the story viewer cover everything, tab bar included. Attached to a background
+        .appPresentations(active: router.pathRoot == nil)
+        // The quiz and a listening path cover everything, tab bar included. Attached to a background
         // view so they never compete with the sheet and paywall presentations above.
         .background {
             Color.clear
                 .fullScreenCover(item: $router.quiz) { QuizFlowView(launch: $0) }
             Color.clear
-                .fullScreenCover(item: Binding(get: { router.story.map(StoryID.init) }, set: { router.story = $0?.id })) {
-                    StoryViewer(id: $0.id)
-                        .presentationBackground(.clear)  // swipe-down shows the app behind the viewer
+                .fullScreenCover(isPresented: Binding(get: { router.pathRoot != nil }, set: { if !$0 { router.closePaths() } })) {
+                    PathFlowView()
                 }
         }
         .onAppear { QuizNavigation.router = router }
-        .toast($router.toast)
         .onGlossaryTap { router.present(.glossaryTerm($0)) }
         // dailyclassical:// links from the widget, pushes, in-app messages and test invites.
         .onOpenURL { open($0) }
@@ -79,6 +71,7 @@ struct RootView: View {
     private func open(_ url: URL) {
         if url.scheme == "https" { openURL(url); return }
         guard url.scheme == "dailyclassical" else { return }
+        if url.host() != "premium", url.host() != "test-device" { router.closePaths() }
         let arg = url.pathComponents.dropFirst().first
         switch url.host() {
         case "piece":
@@ -121,6 +114,19 @@ struct RootView: View {
             router.tab = .search
             router.searchPath = NavigationPath([BrowseRoute.seruven])
             if let arg { router.story = arg }
+        // Dinleme Yolları (test build): dailyclassical://paths[/<path>[/<step 1-based>|/end]].
+        case "paths":
+            router.sheet = nil
+            router.quiz = nil
+            router.story = nil
+            router.searchQuery = ""
+            router.tab = .search
+            router.searchPath = NavigationPath([PathRoute.list])
+            let parts = Array(url.pathComponents.dropFirst())
+            if let id = parts.first {
+                let last: PathRoute? = parts.count < 2 ? nil : parts[1] == "end" ? .end(id) : Int(parts[1]).map { .step(id, $0 - 1) }
+                router.openPath(.path(id), last)
+            }
         // iOS Settings › Notifications › "DailyClassical Notification Settings".
         case "reminders":
             router.sheet = nil
@@ -141,6 +147,41 @@ struct RootView: View {
         default:
             break
         }
+    }
+}
+
+extension View {
+    /// The router's sheets, paywall, story viewer and toast. They hang on the root, and on the paths
+    /// cover while it is open (a page can't present over a cover that is on top of it).
+    func appPresentations(active: Bool) -> some View { modifier(AppPresentations(active: active)) }
+}
+
+private struct AppPresentations: ViewModifier {
+    let active: Bool
+    @Environment(AppRouter.self) private var router
+
+    func body(content: Content) -> some View {
+        @Bindable var router = router
+        // Read here, not only inside the bindings: inside the cover nothing else makes this body
+        // depend on the router, and the sheets never opened.
+        let sheet = active ? router.sheet : nil
+        let story = active ? router.story : nil
+        content
+            .sheet(item: Binding(get: { sheet?.paywallSource == nil ? sheet : nil }, set: { if active { router.sheet = $0 } })) { sheet in
+                AppSheetView(sheet: sheet)
+            }
+            // The paywall is a full-height page with the painting under the status bar (SPEC §4.10).
+            .fullScreenCover(isPresented: Binding(get: { sheet?.paywallSource != nil }, set: { if active, !$0 { router.sheet = nil } })) {
+                PaywallScreen(source: sheet?.paywallSource ?? .link)
+            }
+            .background {
+                Color.clear
+                    .fullScreenCover(item: Binding(get: { story.map(StoryID.init) }, set: { if active { router.story = $0?.id } })) {
+                        StoryViewer(id: $0.id)
+                            .presentationBackground(.clear)  // swipe-down shows the app behind the viewer
+                    }
+            }
+            .toast(active ? $router.toast : .constant(nil))
     }
 }
 

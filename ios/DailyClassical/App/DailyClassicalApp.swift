@@ -25,6 +25,7 @@ struct DailyClassicalApp: App {
                 .environment(router)
                 .environment(quiz)
                 .environment(seruven)
+                .environment(PathStore.shared)  // Dinleme Yolları test build
                 // One switch drives every Text lookup, date/number format and the API locale.
                 .environment(\.locale, language.locale)
                 .preferredColorScheme(appearance.theme.colorScheme)

@@ -193,6 +193,9 @@ private struct TodayContent: View {
                                 // A composer's birthday, on today's page only (Features/Birthday, A1).
                                 if Calendar.current.isDateInToday(date), !content.birthdayComposers.isEmpty {
                                     BirthdayCapsule(composers: content.birthdayComposers)
+                                } else if Calendar.current.isDateInToday(date) {
+                                    // Dinleme Yolları (test build): the running path's next step.
+                                    PathTodayCapsule()
                                 }
                             }
                             .padding(.top, metrics.top + 11)

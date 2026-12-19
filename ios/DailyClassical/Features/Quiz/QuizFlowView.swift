@@ -94,7 +94,7 @@ enum QuizNavigation {
             try? await Task.sleep(for: .milliseconds(350))
             // The piece the reader came from is already on screen: showing it again would stack a copy.
             guard !router.isShowing(piece: id) else { return }
-            if router.tab == .search { router.searchPath.append(PieceRoute(id: id)) } else { router.openPiece(id) }
+            if router.tab == .search, router.pathRoot == nil { router.searchPath.append(PieceRoute(id: id)) } else { router.openPiece(id) }
         }
     }
 

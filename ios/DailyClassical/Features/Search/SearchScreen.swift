@@ -39,6 +39,7 @@ struct SearchScreen: View {
                     .environment(\.quizSystemBack, true)
                 }
                 .navigationDestination(for: PieceRoute.self) { PieceScreen(id: $0.id) }
+                .navigationDestination(for: PathRoute.self) { _ in PathsListScreen() }
         }
         // The glass field stays at the bottom on pushed pages: typing there goes back to the
         // results at the root.
