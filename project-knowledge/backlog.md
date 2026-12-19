@@ -73,6 +73,8 @@ Son güncelleme: 19 Aralık 2026. **[Claude]** kod ve içerik tarafı, **[Oytun]
 
 ### Backend ve admin
 
+- **Timings sekmesi (yayında, 19 Aralık):** durakların kulakla zamanlanması panelde, telefona uygun. Süreler `piece_timings` tablosunda bekler (migration 0030), uygulamaya ancak Claude kontrol edip içeriğe işleyince gider; `GET /v1/timings` bunları anahtarla verir. Yeni eserde ve değişen referans kayıtta `content/research/spotify-tracks.py` çalıştırılır.
+  - **[Oytun]** Railway'e `TIMINGS_TOKEN` değişkeni eklenecek; eklenene kadar `/v1/timings` 404 döner, panel yine çalışır.
 - **Panel hedeflemesi (yayında, 17 Aralık):** nasıl çalıştığı:
   - **Dört filtre:** yeni indirenler (son n gün; push ve kart), uzun süredir açmayanlar (n gündür; yalnız push), bildirimi açık olmayanlar (yalnız kart), çok okuyanlar (n günde en az x farklı eser; push ve kart). "Kime" seçimiyle birlikte çalışır.
   - **Kişi sayısı:** form doldurulurken ve onay penceresinde, dile göre kırılımla. Push'ta gönderimle aynı kural; kartta son 30 günde açanlardan tahmin.
@@ -87,7 +89,7 @@ Son güncelleme: 19 Aralık 2026. **[Claude]** kod ve içerik tarafı, **[Oytun]
 
 ### İçerik
 
-- **[Oytun] Kulakla zamanlama yeniden başladı (19 Aralık):** dinlediği günlerde eserin duraklarını Durak Zamanlayıcı'da işaretliyor, hedef günün eserini bir gün önceden bitirmek. **[Claude]** "Zamanladım" denince süreleri üç dile işleyip yayına alıyor; şüpheli süre yoksa sormadan. Akış `content_status.md` › Kulakla zamanlama. Zamanlanan: 9 / 223.
+- **[Oytun] Kulakla zamanlama yeniden başladı (19 Aralık):** dinlediği günlerde eserin duraklarını panelin Timings sekmesinde işaretliyor (19 Aralık'tan beri; eski Durak Zamanlayıcı sayfasının yerini aldı), hedef günün eserini bir gün önceden bitirmek. **[Claude]** "Zamanladım" denince tamamlananları `pull-timings.py` ile çekip süreleri üç dile işleyip yayına alıyor; şüpheli süre yoksa sormadan. Akış `content_status.md` › Kulakla zamanlama. Zamanlanan: 9 / 223.
 - **[Claude] 10 Ocak'a kadar takvim eklemesi** (26 Ocak'tan itibaren, ~4 hafta; Oytun'un onayıyla):
   - 12b partisinin takvim dışı 5 eseri: R. Strauss piyano dörtlüsü ve *Sinfonia domestica*, Erkin 2. Senfoni, Schmidt 4. Senfoni, Saint-Saëns 2. Piyano Konçertosu. Schmidt'in eseri takvime girince doğum günü "12-22" geri yazılır.
   - Doğum günleri: Lalo *Symphonie espagnole* 27 Ocak'ta ya da önce; Corelli 17 Şubat'tan önce; Erkin Keman Konçertosu 14 Mart'ta; Bartók 25 Mart'tan önce.
@@ -259,6 +261,7 @@ Kalanlar:
 
 ## Yayın geçmişi
 
+- **Panel, 19 Aralık:** Timings sekmesi (durakların kulakla zamanlanması) ve `GET /v1/timings`; uygulamada değişiklik yok.
 - **1.8 (18), 19 Aralık'ta incelemeye gönderildi.** Dinleme Yolları (sekiz yol, 46 adım), izleme izni sorusu (ATT), paywall sayacı, widget yerleşimi ve dönem sayfası düzeltmeleri, Apple ile açılan hesaplarda e-posta değiştirme.
 - **1.7 (17), 14 Aralık 2026.** Günün Quiz'i, Bestecinin Serüveni (DE "Lebenswege"), Keşfet'te iki kart, ayrı quiz bildirimi; admin Dashboard'da quiz ve Serüven sayaçları. Backend 0b04d4b, içerik 530ad87, iOS 5c1c086.
 - **1.6 (16), 5 Aralık.** Almanca (217 eser, 157 terim), AB reklam ölçümü onay ekranı, Impressum ve iletişim formu, test cihazlarına sunucudan bütün katalog, `wind-concerto` türü (dd6cd98 … 74ddcab, b3f95e8).
