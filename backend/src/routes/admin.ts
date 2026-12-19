@@ -806,13 +806,13 @@ function codeView(email: string, error?: string, next = "") {
   </main>`;
 }
 
-/** The page header: wordmark, the two sections, sign-out. */
-export function headerView(email: string, current: "panel" | "messages") {
+/** The page header: wordmark, the three sections, sign-out. */
+export function headerView(email: string, current: "panel" | "messages" | "timings") {
   const tab = (href: string, key: typeof current, label: string) =>
     html`<a href="${href}" class="${key === current ? "on" : ""}" ${key === current ? raw('aria-current="page"') : ""}>${label}</a>`;
   return html`<header class="top">
       <a class="wordmark" href="/admin" lang="en"><span class="icon" aria-hidden="true">d</span><span>DailyClassical</span></a>
-      <nav class="tabs">${tab("/admin", "panel", "Dashboard")}${tab("/admin/messages", "messages", "Engage")}</nav>
+      <nav class="tabs">${tab("/admin", "panel", "Dashboard")}${tab("/admin/messages", "messages", "Engage")}${tab("/admin/timings", "timings", "Duraklar")}</nav>
       <form method="post" action="/admin/logout">
         <button class="out" title="Çıkış · ${email}" aria-label="Çıkış (${email})">${raw(DOOR_ICON)}</button>
       </form>
