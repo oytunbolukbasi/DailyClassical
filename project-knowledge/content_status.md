@@ -6,12 +6,16 @@ Son güncelleme: 15 Aralık 2026. Katalog: **223 eser** (takvimdekiler `schedule
 
 1. **Taslak:** `content/drafts/<dil>/<id>.md`. Yayın hattının dışında, hiçbir yere yüklenmez (şu an taslak yok).
 2. **Takvim dışı (birleştirildi):** `content/<dil>/pieces/`'te; tablo, besteci ve sözlük girdileri ortak dosyalarda, görseller üretildi. Sunucuya yüklenir ama takvimde olmadığı için kimse görmez.
-3. ~~**Kulakla zamanlandı**~~ (24 Ekim'de bırakıldı; duraklar tahmin olarak ≈ ile yayına girer).
+3. **Kulakla zamanlandı** (19 Aralık'ta yeniden başladı; yayına engel değil, zamanlanmayan duraklar tahmin olarak ≈ ile kalır).
 4. **Takvimde:** `content/schedule.yaml`'da; günü gelince Bugün'de ve Kitaplık'ta.
 
-## Kulakla zamanlama (kapandı, 24 Ekim 2026)
+## Kulakla zamanlama (19 Aralık 2026'da yeniden başladı)
 
-Oytun zamanlamayı bıraktı: çok vakit alıyor. Kulakla zamanlanan 7 eser (Eroica, Vivaldi İlkbahar, Ay Işığı, Dvořák Çello, Boléro, Mozart 41; Chopin 1 Zimerman'a geçti ama zamanlanmadı) ≈'siz; geri kalan bütün duraklar tahmin olarak ≈ ile yayında ve öyle kalıyor. Durak Zamanlayıcı sayfası (https://claude.ai/artifact/XxHjkkNYbpT5qA823QbPpH) duruyor ama kullanılmıyor. Yeni partilerde duraklar yine kaynak ve parça süresinden tahmin edilir (≈); "Zamanlanacak duraklar" listesi artık bir yapılacak işi değil, tahminlerin kaydını tutar.
+Oytun eserleri dinlediği günlerde Durak Zamanlayıcı'da (https://claude.ai/artifact/XxHjkkNYbpT5qA823QbPpH) zamanlıyor; hedef, günün eserini bir gün önceden bitirmek. Sayfada 223 eserin hepsi güncel referans kaydı ve parça linkleriyle duruyor (19 Aralık); bugünün ve yarının eseri üstte.
+
+- **Akış:** Oytun "zamanladım" der → Claude sayfanın kaydını okur → `content/research/apply-timings.py <id> <kayıt.json>` süreleri TR/EN/DE dosyalarına yazar ve ≈'yi kaldırır → düz yazıda geçen süreler (PROSE satırları) elle düzeltilir → `content:build`, test, `main`'e push. Şüpheli süre (CHECK satırı) yoksa sormadan yayına alınır (Oytun, 19 Aralık); varsa önce sorulur. Boş bırakılan durak "tahmin doğru" demektir.
+- **Zamanlananlar (6):** Eroica, Vivaldi İlkbahar, Ay Işığı, Dvořák Çello, Boléro, Mozart 41. Geri kalan bütün duraklar tahmin olarak ≈ ile yayında.
+- **Katalog ya da referans kayıt değişirse** sayfanın verisi de yenilenmeli. Yeni partilerde duraklar yine kaynaktan ve parça süresinden tahmin edilir (≈).
 
 - **Kayıt değişirse:** Spotify embed sayfasından parça süreleri ve Türkiye'de çalınabilirlik (`isPlayable`) okunur; `reference_recording` ile `also_recommended` yer değiştirir; Bölümler tablosu, `duration_min`, duraklar (parça süresine oranla; tekrar farkı varsa ölçü sayısına göre) ve kayda özel cümleler ("Bu kayıtta") güncellenir.
 
