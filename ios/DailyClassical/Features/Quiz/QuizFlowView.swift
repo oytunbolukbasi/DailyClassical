@@ -89,7 +89,7 @@ enum QuizNavigation {
         guard let router else { return }
         Task {
             try? await Task.sleep(for: .milliseconds(350))
-            if router.tab == .search { router.searchPath.append(PieceRoute(id: id)) } else { router.openPiece(id) }
+            if router.tab == .search, router.pathRoot == nil { router.searchPath.append(PieceRoute(id: id)) } else { router.openPiece(id) }
         }
     }
 

@@ -482,6 +482,7 @@ struct SeruvenComposerSection: View {
                     Spacer()
                     Button {
                         router.sheet = nil
+                        router.pathRoot = nil
                         router.tab = .search
                         router.searchQuery = ""
                         var path = NavigationPath()

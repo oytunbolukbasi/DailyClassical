@@ -145,7 +145,7 @@ private struct PathStepRow: View {
     }
 
     @Environment(AppRouter.self) private var router
-    private func routerPush() { router.pushPath(.step(path.id, index)) }
+    private func routerPush() { router.showInPath(.step(path.id, index)) }
 }
 
 /// "Sıradaki adım · 3 / 6" card (L1, S4).
@@ -254,12 +254,18 @@ struct PathsDiscoverEntry: View {
 
     var body: some View {
         if let c = state {
-            Button { router.searchPath.append(PathRoute.list); for r in c.push { router.searchPath.append(r) } } label: {
+            Button { open(c) } label: {
                 PathRailCard(title: "Dinleme Yolları", subtitle: c.subtitle, path: c.path, line: c.line, lineIsAccent: c.accent)
             }
             .buttonStyle(.plain)
             .accessibilityLabel(Text(verbatim: c.voice))
         }
+    }
+
+    /// Not started: the list. Running: the next step, in the cover over the list (✕ leads there).
+    private func open(_ c: State) {
+        router.searchPath.append(PathRoute.list)
+        if let root = c.push.first { router.openPath(root, c.push.dropFirst().first) }
     }
 
     private struct State { let path: ListeningPath; let subtitle: String; let line: String; let accent: Bool; let push: [PathRoute]; let voice: String }
@@ -302,7 +308,7 @@ struct PathsListScreen: View {
                 if let p = store.running, let next = store.nextStep(p) {
                     // R1-L: the same rail card as Keşfet's entry.
                     SectionLabel(verbatim: "Kaldığınız yerden").padding(.top, 28).padding(.bottom, 12)
-                    Button { router.pushPath(.path(p.id)); router.pushPath(.step(p.id, next)) } label: {
+                    Button { router.openPath(.path(p.id), .step(p.id, next)) } label: {
                         PathRailCard(title: p.name.text, subtitle: "\(p.steps.count) adım · \(p.totalMinutes) dk", path: p,
                                      line: store.listenedToday(p.id) ? "Bugünkü adım dinlendi · sıradaki \(p.steps[next].minutes) dk"
                                                                      : "Devam edin: \(p.steps[next].title.text) · \(p.steps[next].minutes) dk",
@@ -324,7 +330,7 @@ struct PathsListScreen: View {
     }
 
     private func pathItem(_ p: ListeningPath) -> some View {
-        Button { router.pushPath(.path(p.id)) } label: {
+        Button { router.openPath(.path(p.id)) } label: {
             VStack(alignment: .leading, spacing: 6) {
                 PathPlate(path: p)
                 HStack(alignment: .center, spacing: 12) {
@@ -435,7 +441,7 @@ struct PathScreen: View {
                 BottomFade()
                 PrimaryGlassButton(title: LocalizedStringKey(primaryLabel(path, done: done, next: next))) {
                     store.open(path.id)
-                    if let next { router.pushPath(.step(path.id, next)) } else { router.pushPath(.step(path.id, 0)) }
+                    router.showInPath(.step(path.id, next ?? 0))
                 }
                 .padding(.bottom, 40)
             }
@@ -633,7 +639,11 @@ private struct PathStepContent: View {
         .onGlossaryTap { router.present(.glossaryTerm($0)) }
         .sheet(isPresented: $showGlossary) { PieceGlossarySheet(document: piece.document) }
         .onAppear { UIApplication.shared.isIdleTimerDisabled = true }
-        .onDisappear { UIApplication.shared.isIdleTimerDisabled = false }
+        .onDisappear {
+            // Going on to the next step: that one is already on screen and keeps the display awake.
+            if router.pathRoot != nil, let top = router.pathStack.last, case .step = router.pathRoute(top) { return }
+            UIApplication.shared.isIdleTimerDisabled = false
+        }
     }
 
     private var metaLine: String {
@@ -662,16 +672,16 @@ private struct PathStepContent: View {
                 }
                 .padding(.top, 12)
                 if let next = nextIndex {
-                    Button { router.pushPath(.step(path.id, next)) } label: {
+                    Button { router.showInPath(.step(path.id, next)) } label: {
                         NextStepCard(path: path, index: next, label: "Sıradaki adım · \(path.steps[next].minutes) dk", showTeaser: true)
                     }
                     .buttonStyle(.plain).padding(.top, 14)
-                    Button { router.pushPath(.step(path.id, next)) } label: { Text(verbatim: "\(next + 1). adıma geçin") }
+                    Button { router.showInPath(.step(path.id, next)) } label: { Text(verbatim: "\(next + 1). adıma geçin") }
                         .buttonStyle(.dcPrimary).padding(.top, 16)
-                    Button { router.popPathsToRoot() } label: { Text(verbatim: "Yarına bırakın") }
+                    Button { router.closePaths() } label: { Text(verbatim: "Yarına bırakın") }
                         .buttonStyle(.dcSecondary).padding(.top, 10)
                 } else {
-                    Button { router.pushPath(.end(path.id)) } label: { Text(verbatim: "Yolu tamamlayın") }
+                    Button { router.showInPath(.end(path.id)) } label: { Text(verbatim: "Yolu tamamlayın") }
                         .buttonStyle(.dcPrimary).padding(.top, 18)
                 }
             } else {
@@ -683,7 +693,7 @@ private struct PathStepContent: View {
                     HStack(spacing: 8) { Icon("checkmark", size: 18); Text(verbatim: "Dinledim") }
                 }
                 .buttonStyle(.dcPrimary).padding(.top, 18)
-                Button { router.pushPath(.piece(piece.id)) } label: {
+                Button { router.openPiece(piece.id) } label: {
                     HStack(spacing: 6) { Text(verbatim: "Eserin tamamını açın"); Icon("chevron-forward-small", size: 12) }
                 }
                 .buttonStyle(.dcTextLink).frame(maxWidth: .infinity).padding(.top, 8)
@@ -717,6 +727,7 @@ struct PathEndScreen: View {
                     Text(verbatim: path.closing.text).readingStyle().padding(.top, 18)
                     Button {
                         router.tab = .library
+                        router.closePaths()
                     } label: {
                         HStack(spacing: 6) { Text(verbatim: "Bu yoldaki eserler Kitaplık’ta"); Icon("chevron-forward-small", size: 12) }
                     }
@@ -724,7 +735,7 @@ struct PathEndScreen: View {
 
                     if let np = nextPath {
                         SectionLabel(verbatim: "Sıradaki yol").padding(.top, 26).padding(.bottom, 12)
-                        Button { router.pushPath(.path(np.id)) } label: {
+                        Button { router.showInPath(.path(np.id)) } label: {
                             HStack(spacing: 14) {
                                 ThumbImage(pieceID: np.coverPieceId, size: 64)
                                 VStack(alignment: .leading, spacing: 3) {
@@ -748,7 +759,7 @@ struct PathEndScreen: View {
                             .buttonStyle(.plain).padding(.top, 10)
                         }
                     }
-                    Button { router.popPathsToRoot(); router.pushPath(.list) } label: { Text(verbatim: "Bütün yollar") }
+                    Button { router.showAllPaths() } label: { Text(verbatim: "Bütün yollar") }
                         .buttonStyle(.dcSecondary).padding(.top, 30)
                     Color.clear.frame(height: 60)
                 }
@@ -796,28 +807,11 @@ struct PathTodayCapsule: View {
 
     private var content: (String, () -> Void)? {
         if let p = store.running, let next = store.nextStep(p), !store.listenedToday(p.id) {
-            return ("\(p.name.text) · \(next + 1). adım", { router.todayPath.append(PathRoute.step(p.id, next)) })
+            return ("\(p.name.text) · \(next + 1). adım", { router.openPath(.step(p.id, next)) })
         }
         if !store.hasStartedAny, let first = store.path("ilk") {
-            return ("İlk hafta: 7 adımda klasik müzik", { router.todayPath.append(PathRoute.path(first.id)) })
+            return ("İlk hafta: 7 adımda klasik müzik", { router.openPath(.path(first.id)) })
         }
         return nil
-    }
-}
-
-// MARK: - Navigation
-
-extension View {
-    /// The paths' pages on a tab's NavigationStack (Today and Keşfet).
-    func pathDestinations() -> some View {
-        navigationDestination(for: PathRoute.self) { route in
-            switch route {
-            case .list: PathsListScreen()
-            case .path(let id): PathScreen(pathID: id)
-            case .step(let id, let i): PathStepScreen(pathID: id, index: i)
-            case .end(let id): PathEndScreen(pathID: id)
-            case .piece(let id): PieceScreen(id: id)
-            }
-        }
     }
 }

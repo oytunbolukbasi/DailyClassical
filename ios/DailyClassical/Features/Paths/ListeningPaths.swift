@@ -43,7 +43,7 @@ nonisolated struct ListeningPath: Codable, Hashable, Identifiable, Sendable {
     var totalMinutes: Int { Int((Double(steps.reduce(0) { $0 + $1.durationSec }) / 60).rounded()) }
 }
 
-/// Pushed on the Today and Keşfet stacks.
+/// The list is a page on Keşfet; the rest are pages of the paths cover (PathFlowView).
 enum PathRoute: Hashable {
     case list
     case path(String)
@@ -178,33 +178,5 @@ enum PathCopy {
             return "\(da.formatted(.dateTime.day().locale(tr)))–\(db.formatted(.dateTime.day().month(.wide).locale(tr)))"
         }
         return "\(dayLabel(a)) – \(dayLabel(b))"
-    }
-}
-
-extension AppRouter {
-    /// Pushes on the stack of the tab on screen (Today or Keşfet; anything else goes to Keşfet).
-    func pushPath(_ route: PathRoute) {
-        switch tab {
-        case .today: todayPath.append(route)
-        case .search: searchPath.append(route)
-        default:
-            tab = .search
-            searchPath.append(route)
-        }
-    }
-
-    /// Back to the root of the tab on screen.
-    func popPathsToRoot() {
-        switch tab {
-        case .today: todayPath = NavigationPath()
-        default: searchPath = NavigationPath()
-        }
-    }
-
-    func popPath(_ count: Int = 1) {
-        switch tab {
-        case .today: if todayPath.count >= count { todayPath.removeLast(count) }
-        default: if searchPath.count >= count { searchPath.removeLast(count) }
-        }
     }
 }

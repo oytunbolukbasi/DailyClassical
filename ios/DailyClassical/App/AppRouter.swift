@@ -47,6 +47,11 @@ final class AppRouter {
     /// The Daily Quiz cover (Features/Quiz), and the Serüven story viewer (Features/Seruven).
     var quiz: QuizLaunch?
     var story: String?
+    /// The Dinleme Yolları cover (Features/Paths/PathFlowView): its first page, and the pages on it.
+    var pathRoot: PathRoute?
+    var pathStack: [PathEntry] = []
+    /// Steps on the stack that were read on from: their pages show the path's page.
+    var pathReadOn: Set<UUID> = []
     /// Settings › Reminders opened from iOS's notification settings or a link.
     var settingsPath = NavigationPath()
     var toast: LocalizedStringResource?
@@ -66,6 +71,7 @@ final class AppRouter {
 
     /// Pushes a piece on the current tab (Today stays on Today; anything else goes to Library).
     func openPiece(_ id: String) {
+        if pathRoot != nil { pathStack.append(PathEntry(route: .piece(id))); return }
         if tab == .today {
             todayPath.append(PieceRoute(id: id))
         } else {
@@ -77,6 +83,7 @@ final class AppRouter {
     /// "See all terms in Library". From a piece opened in Library the list is pushed on top, so
     /// Back returns to the piece; from another tab the Library stack starts over at the list.
     func openGlossaryList() {
+        pathRoot = nil
         if tab == .library {
             if !glossaryListVisible { libraryPath.append(GlossaryListRoute()) }
         } else {

@@ -26,7 +26,6 @@ struct TodayScreen: View {
                 // felt finished; coming back is an ordinary "back" now.
                 PieceScreen(id: route.id)
             }
-            .pathDestinations()
         }
     }
 }
