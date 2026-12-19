@@ -33,7 +33,7 @@ export type Engagement = {
   quizDaily: DayCount[]; storyDaily: DayCount[];
 };
 
-type Timed = <T>(name: string, q: PromiseLike<T>) => Promise<T>;
+export type Timed = <T>(name: string, q: PromiseLike<T>) => Promise<T>;
 
 export async function loadEngagement(today: string, timed: Timed): Promise<Engagement> {
   const quizQ = sql<QuizKpi[]>`
@@ -113,7 +113,7 @@ export function quizDay(n: number, launch = env.QUIZ_LAUNCH_DATE): string {
   return d.toISOString().slice(0, 10);
 }
 
-type Helpers = {
+export type Helpers = {
   fmt: Intl.NumberFormat;
   dayLabel: (d: string) => string;
   tile: (label: string, value: number, note?: string) => unknown;

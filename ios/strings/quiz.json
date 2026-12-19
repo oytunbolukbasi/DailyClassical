@@ -229,26 +229,6 @@
     "tr": "Hepsi doğru. Yarın yeni bir eser ve beş yeni soru.",
     "de": "Alles richtig. Morgen: ein neues Werk und fünf neue Fragen."
   },
-  "quiz.share": {
-    "en": "Share",
-    "tr": "Paylaş",
-    "de": "Teilen"
-  },
-  "quiz.share.title": {
-    "en": "Share your score",
-    "tr": "Sonucunu paylaş",
-    "de": "Ergebnis teilen"
-  },
-  "quiz.share.over %lld": {
-    "en": "Daily Quiz #%lld",
-    "tr": "Günün Quiz’i #%lld",
-    "de": "Tagesquiz Nr. %lld"
-  },
-  "quiz.share.text %lld %lld %lld": {
-    "en": "DailyClassical Quiz #%1$lld · %2$lld/%3$lld",
-    "tr": "DailyClassical Quiz #%1$lld · %2$lld/%3$lld",
-    "de": "DailyClassical Quiz Nr. %1$lld · %2$lld/%3$lld"
-  },
   "quiz.rows.stats": {
     "en": "Statistics",
     "tr": "İstatistikler",
@@ -258,11 +238,6 @@
     "en": "Quick quiz",
     "tr": "Hızlı quiz",
     "de": "Schnellquiz"
-  },
-  "quiz.rows.archive": {
-    "en": "Archive",
-    "tr": "Arşiv",
-    "de": "Archiv"
   },
   "quiz.rows.answers": {
     "en": "Review answers",
@@ -284,21 +259,6 @@
     "tr": "%1$lld / %2$lld",
     "de": "%1$lld / %2$lld"
   },
-  "quiz.tile.tomorrow": {
-    "en": "New quiz tomorrow",
-    "tr": "Yarın yeni quiz",
-    "de": "Morgen ein neues Quiz"
-  },
-  "quiz.tile.meta %lld": {
-    "en": "Quiz #%lld · 5 questions",
-    "tr": "Quiz #%lld · 5 soru",
-    "de": "Quiz Nr. %lld · 5 Fragen"
-  },
-  "quiz.tile.solved %lld %lld": {
-    "en": "%1$lld/%2$lld",
-    "tr": "%1$lld/%2$lld",
-    "de": "%1$lld/%2$lld"
-  },
   "quiz.tile.done.accessibilityValue": {
     "en": "Done",
     "tr": "Tamamlandı",
@@ -313,16 +273,6 @@
     "en": "Quick quiz",
     "tr": "Hızlı quiz",
     "de": "Schnellquiz"
-  },
-  "quiz.archive.title": {
-    "en": "Archive",
-    "tr": "Arşiv",
-    "de": "Archiv"
-  },
-  "quiz.archive.number %lld": {
-    "en": "Quiz #%lld",
-    "tr": "Quiz #%lld",
-    "de": "Quiz Nr. %lld"
   },
   "quiz.error.title": {
     "en": "The quiz didn’t load",
@@ -340,9 +290,9 @@
     "de": "Das Schnellquiz gehört zu Premium"
   },
   "quiz.lock.message": {
-    "en": "The Daily Quiz stays open to everyone. With Premium you can start a new five-question round any time, and solve past days’ quizzes from the archive.",
-    "tr": "Günün quiz’i herkese açık kalır. Premium ile istediğin zaman beş soruluk yeni bir tur açabilir, geçmiş günlerin quiz’lerini arşivden çözebilirsin.",
-    "de": "Das Tagesquiz bleibt für alle offen. Mit Premium startest du jederzeit eine neue Runde mit fünf Fragen und löst die Quizze vergangener Tage im Archiv."
+    "en": "The Daily Quiz stays open to everyone. With Premium you can start a new five-question round any time.",
+    "tr": "Günün quiz’i herkese açık kalır. Premium ile istediğin zaman beş soruluk yeni bir tur açabilirsin.",
+    "de": "Das Tagesquiz bleibt für alle offen. Mit Premium startest du jederzeit eine neue Runde mit fünf Fragen."
   },
   "quiz.lock.seePremium": {
     "en": "See Premium",
@@ -360,9 +310,9 @@
     "de": "Statistik"
   },
   "quiz.stats.played": {
-    "en": "Quizzes played",
-    "tr": "Oynanan quiz",
-    "de": "Gespielte Quizze"
+    "en": "Quizzes solved",
+    "tr": "Çözülen quiz",
+    "de": "Gelöste Quizze"
   },
   "quiz.stats.rate": {
     "en": "Correct",
@@ -384,35 +334,10 @@
     "tr": "Son 7 gün",
     "de": "Letzte 7 Tage"
   },
-  "quiz.stats.freeze": {
-    "en": "Streak freeze",
-    "tr": "Dondurma hakkı",
-    "de": "Serien-Joker"
-  },
   "quiz.stats.footer": {
     "en": "Your streak and statistics are only shown here.",
     "tr": "Seri ve istatistikler yalnızca burada görünür.",
     "de": "Serie und Statistik siehst nur du, hier."
-  },
-  "quiz.freeze.ready": {
-    "en": "Ready to use",
-    "tr": "Kullanıma hazır",
-    "de": "Bereit"
-  },
-  "quiz.freeze.notYet": {
-    "en": "Not earned yet",
-    "tr": "Henüz kazanılmadı",
-    "de": "Noch nicht verdient"
-  },
-  "quiz.freeze.used %@": {
-    "en": "Used on %@",
-    "tr": "%@ günü kullanıldı",
-    "de": "Am %@ eingesetzt"
-  },
-  "quiz.freeze.explainReady": {
-    "en": "Miss a day and your streak stays. The freeze comes back after a 7-day streak.",
-    "tr": "Bir günü kaçırırsan serin bozulmaz. Hak, yedi günlük seriden sonra yenilenir.",
-    "de": "Verpasst du einen Tag, bleibt deine Serie. Der Joker kommt nach 7 Tagen in Folge wieder."
   },
   "quiz.notification.title": {
     "en": "Today’s quiz is ready",
@@ -489,60 +414,6 @@
         "de": {
           "one": "%arg Tag",
           "other": "%arg Tage"
-        }
-      }
-    }
-  },
-  "quiz.tile.solvedStreak %lld %lld %lld": {
-    "en": "%1$lld/%2$lld · %3$#@days@-day streak",
-    "tr": "%1$lld/%2$lld · Seri %3$lld gün",
-    "de": "%1$lld/%2$lld · Serie: %3$#@days@",
-    "plurals": {
-      "days": {
-        "arg": 3,
-        "en": {
-          "one": "%arg",
-          "other": "%arg"
-        },
-        "de": {
-          "one": "%arg Tag",
-          "other": "%arg Tage"
-        }
-      }
-    }
-  },
-  "quiz.tile.streakWaits %lld": {
-    "en": "%#@days@-day streak · today’s quiz is ready",
-    "tr": "Seri %lld gün · bugünkü quiz hazır",
-    "de": "Serie: %#@days@ · das heutige Quiz wartet",
-    "plurals": {
-      "days": {
-        "arg": 1,
-        "en": {
-          "one": "%arg",
-          "other": "%arg"
-        },
-        "de": {
-          "one": "%arg Tag",
-          "other": "%arg Tage"
-        }
-      }
-    }
-  },
-  "quiz.freeze.explain %lld": {
-    "en": "Miss a day and your streak stays. The freeze comes back after a 7-day streak; the next one is ready in %#@days@.",
-    "tr": "Bir günü kaçırırsan serin bozulmaz. Hak, yedi günlük seriden sonra yenilenir; yenisi %lld gün sonra hazır.",
-    "de": "Verpasst du einen Tag, bleibt deine Serie. Der Joker kommt nach 7 Tagen in Folge wieder; der nächste ist in %#@days@ bereit.",
-    "plurals": {
-      "days": {
-        "arg": 1,
-        "en": {
-          "one": "%arg day",
-          "other": "%arg days"
-        },
-        "de": {
-          "one": "%arg Tag",
-          "other": "%arg Tagen"
         }
       }
     }

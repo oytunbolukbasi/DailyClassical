@@ -5,6 +5,7 @@ import type { HtmlEscapedString } from "hono/utils/html";
 import { jwtVerify, SignJWT } from "jose";
 import { sql } from "../db/client.js";
 import { engagementSides, loadEngagement, type Side } from "./admin-engagement.js";
+import { loadPathStats, pathSides } from "./admin-paths.js";
 import { env } from "../env.js";
 import { AD_NETWORKS } from "../lib/ad-postback.js";
 import { sendAdminCodeEmail } from "../lib/email.js";
@@ -388,8 +389,8 @@ async function loadDashboard(t: Timings = {}) {
     from ad_postbacks where received_at > now() - interval '90 days'
     group by ad_network_id, coalesce(source_identifier, '—') order by max(received_at) desc limit 50`;
     // Independent queries: run them together (they used to run one after another, ~2 s in all).
-  const [[kpi], [sales], dau, schedule, catalogue, prompts, diagTotals, diagGroups, adGroups, engagement] = await Promise.all([timed(t, "kpi", kpiQ), timed(t, "sales", salesQ), timed(t, "dau", dauQ), timed(t, "schedule", scheduleQ), timed(t, "catalogue", catalogueQ), timed(t, "prompts", promptsQ), timed(t, "diagTotals", diagTotalsQ), timed(t, "diagGroups", diagGroupsQ), timed(t, "adGroups", adGroupsQ), loadEngagement(today, (name, q) => timed(t, name, q))]);
-  return { today, kpi: kpi!, sales: sales!, dau, schedule, catalogue, prompts, diagTotals, diagGroups, adGroups, engagement };
+  const [[kpi], [sales], dau, schedule, catalogue, prompts, diagTotals, diagGroups, adGroups, engagement, pathStats] = await Promise.all([timed(t, "kpi", kpiQ), timed(t, "sales", salesQ), timed(t, "dau", dauQ), timed(t, "schedule", scheduleQ), timed(t, "catalogue", catalogueQ), timed(t, "prompts", promptsQ), timed(t, "diagTotals", diagTotalsQ), timed(t, "diagGroups", diagGroupsQ), timed(t, "adGroups", adGroupsQ), loadEngagement(today, (name, q) => timed(t, name, q)), loadPathStats(today, (name, q) => timed(t, name, q))]);
+  return { today, kpi: kpi!, sales: sales!, dau, schedule, catalogue, prompts, diagTotals, diagGroups, adGroups, engagement, pathStats };
 }
 
 /**
@@ -565,7 +566,7 @@ function dauView({ range, today, first, series }: Awaited<ReturnType<typeof load
 }
 
 async function dashboardView(email: string, linkFilter: LinkFilter, t: Timings = {}) {
-  const [{ today, kpi, sales, dau, schedule, catalogue, prompts, diagTotals, diagGroups, adGroups, engagement }, links] =
+  const [{ today, kpi, sales, dau, schedule, catalogue, prompts, diagTotals, diagGroups, adGroups, engagement, pathStats }, links] =
     await Promise.all([timed(t, "dashboard", loadDashboard(t)), timed(t, "links", loadLinks(todayIn(TZ), linkFilter, t))]);
   const linkGroups = links.groups;
   const linkTotal = (k: "clicks" | "visitors" | "ios" | "instagram") => linkGroups.reduce((a, g) => a + g[k], 0);
@@ -611,6 +612,8 @@ async function dashboardView(email: string, linkFilter: LinkFilter, t: Timings =
     `)}
 
     ${foldPair("quiz", ...engagementSides(engagement, { fmt, dayLabel, tile, chart, num }))}
+
+    ${foldPair("paths", ...pathSides(pathStats, { fmt, dayLabel, tile, chart, num }))}
 
     ${foldPair("prompts",
       { title: "Değerlendirme istemi", rows: [html`<div class="tiles">

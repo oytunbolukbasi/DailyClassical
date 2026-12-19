@@ -4,9 +4,11 @@ import { fileURLToPath } from "node:url";
 import { parse as parseYaml } from "yaml";
 import { parseContent, validateContent } from "../src/content/parse.js";
 import { buildQuiz, quizReferences, quizSourceDir } from "../src/content/quiz-build.js";
+import { buildPaths } from "../src/content/paths-build.js";
 import { buildSeruven } from "../src/content/seruven-build.js";
 import { readLocaleMarkdown } from "../src/content/sources.js";
-import { locales } from "../src/db/schema.js";
+import type { ParsedPiece } from "../src/content/types.js";
+import { type Locale, locales } from "../src/db/schema.js";
 
 /**
  * content/<locale>/glossary.md + content/<locale>/pieces/*.md  →  content/build/<locale>.json
@@ -15,6 +17,7 @@ import { locales } from "../src/db/schema.js";
  * 1.7 (project-knowledge/1.7-coding-plan.md), no database:
  *   content/quiz/{pieces,general}/*.yaml  →  quiz-<locale>.json
  *   content/seruven/*.yaml                →  seruven-<locale>.json
+ *   content/paths/*.yaml (1.8)            →  paths-<locale>.json
  * written to content/build/ and to backend/data/ (committed: the API loads that copy, since the
  * Railway deploy has only backend/). Until content/quiz exists the quiz is built from
  * content/drafts/quiz (local only, with a warning).
@@ -27,6 +30,7 @@ mkdirSync(join(root, "build"), { recursive: true });
 mkdirSync(dataDir, { recursive: true });
 let failed = false;
 let englishTerms: string[] = [];
+const parsedPieces: Partial<Record<Locale, ParsedPiece[]>> = {};
 for (const locale of locales) {
   const markdown = readLocaleMarkdown(root, locale);
   if (markdown === null) {
@@ -34,6 +38,7 @@ for (const locale of locales) {
     continue;
   }
   const parsed = parseContent(markdown, locale);
+  parsedPieces[locale] = parsed.pieces;
   // German is published in batches: a term not yet in de/glossary.md is served in English.
   const problems = validateContent(parsed, locale === "de" ? englishTerms : []);
   if (locale === "en") englishTerms = parsed.glossary.map((g) => g.id);
@@ -89,5 +94,21 @@ if (!existsSync(seruvenDir)) {
   const moments = en.composers.reduce((n, c) => n + c.moments.length, 0);
   console.log(`✓ seruven: ${moments} moments for ${en.composers.length} composers, ${en.myths.length} myths`);
   report("seruven", seruven.problems, seruven.warnings);
+}
+
+// --- Dinleme Yolları --------------------------------------------------------------------------------
+const pathsDir = join(root, "paths");
+if (!existsSync(pathsDir)) {
+  console.warn("· paths: content/paths not found, skipped");
+} else {
+  const paths = buildPaths({ dir: pathsDir, pieces: parsedPieces });
+  // The app carries the same files: the paths open offline on the first launch.
+  const appDir = join(repo, "ios/DailyClassical/Resources/FeatureFixtures");
+  for (const l of locales) {
+    write(`paths-${l}.json`, paths.builds[l]);
+    if (existsSync(join(appDir, l))) writeFileSync(join(appDir, l, "paths.json"), JSON.stringify(paths.builds[l]));
+  }
+  console.log(`✓ paths: ${paths.builds.en.paths.length} paths, ${paths.builds.en.paths.reduce((n, p) => n + p.steps.length, 0)} steps`);
+  report("paths", paths.problems, paths.warnings);
 }
 process.exit(failed ? 1 : 0);

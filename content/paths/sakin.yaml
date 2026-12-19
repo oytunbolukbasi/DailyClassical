@@ -1,0 +1,103 @@
+# Dinleme Yolları (1.8): one listening path. Fields: backend/src/content/paths-build.ts.
+# Titles: work + movement, no key or opus. A bridge note says why this step comes now.
+id: sakin
+order: 8
+free: false
+cover: bach-cello-suite-1
+name:
+  en: Quiet evenings
+  tr: Sakin akşamlar
+  de: Ruhige Abende
+hook:
+  en: Five slow pages for the end of the day.
+  tr: Günün sonunda beş yavaş sayfa.
+  de: Fünf langsame Seiten für das Ende des Tages.
+intro:
+  en: "Five slow pages for the end of the day: a lone cello, a clarinet, a piano, strings and a violin. None of them is in a hurry; turn down the lights and listen."
+  tr: "Günün sonu için beş yavaş sayfa: tek bir çello, bir klarnet, bir piyano, yaylılar ve bir keman. Hiçbiri acele etmiyor; ışıkları kısıp dinleyin."
+  de: "Fünf langsame Seiten für das Ende des Tages: ein einzelnes Cello, eine Klarinette, ein Klavier, Streicher und eine Geige. Keine davon hat es eilig; dämpfen Sie das Licht und hören Sie zu."
+closing:
+  en: "Five quiet evenings are behind you. If one movement stayed with you, go back to its step: the whole work opens from there, with a guide to every movement."
+  tr: "Beş sakin akşam geride kaldı. Aklınızda kalan bir bölüm olduysa adımına dönün: eserin tamamı, bütün bölümlerinin rehberiyle oradan açılıyor."
+  de: "Fünf ruhige Abende liegen hinter Ihnen. Wenn Ihnen ein Satz im Ohr geblieben ist, kehren Sie zu seinem Schritt zurück: Von dort öffnet sich das ganze Werk, mit einem Hörführer zu allen Sätzen."
+steps:
+
+  - piece: bach-cello-suite-1
+    movement: I
+    spotify: https://open.spotify.com/track/6A65YQWLzsBz56THvZNzGj
+    title:
+      en: Cello Suite No. 1, 1st movement
+      tr: 1. Çello Süiti, I. bölüm
+      de: Cellosuite Nr. 1, 1. Satz
+    teaser:
+      en: One cello, three minutes.
+      tr: Tek bir çello, üç dakika.
+      de: Ein Cello, drei Minuten.
+    bridge:
+      en: Begin the evening with one instrument. The cello opens the same broken chord again and again; there seems to be no tune, yet for three minutes nothing is missing.
+      tr: Akşama tek bir çalgıyla başlayın. Çello aynı kırık akoru tekrar tekrar açar; ezgi yok gibidir, ama üç dakika boyunca hiçbir şey eksik gelmez.
+      de: Beginnen Sie den Abend mit einem einzigen Instrument. Das Cello öffnet immer wieder denselben gebrochenen Akkord; eine Melodie scheint es nicht zu geben, und doch fehlt drei Minuten lang nichts.
+
+  - piece: mozart-clarinet-concerto
+    movement: II
+    spotify: https://open.spotify.com/track/1Bl1ozSJY1J18RV17yBnmk
+    title:
+      en: Clarinet Concerto, 2nd movement
+      tr: Klarnet Konçertosu, II. bölüm
+      de: Klarinettenkonzert, 2. Satz
+    teaser:
+      en: A clarinet sings; the orchestra answers more warmly.
+      tr: Klarnet söylüyor, orkestra daha sıcak bir sesle tekrarlıyor.
+      de: Eine Klarinette singt; das Orchester wiederholt es wärmer.
+    bridge:
+      en: You began with a lone cello; now a lone clarinet. In the slow movement of Mozart’s last concerto the clarinet sings a simple melody, and the orchestra repeats it in a warmer voice.
+      tr: Tek bir çelloyla başladınız; şimdi tek bir klarnet. Mozart’ın son konçertosunun yavaş bölümünde klarnet sade bir melodi söyler, orkestra onu daha sıcak bir sesle tekrarlar.
+      de: Sie haben mit einem einzelnen Cello begonnen; jetzt eine einzelne Klarinette. Im langsamen Satz von Mozarts letztem Konzert singt die Klarinette eine schlichte Melodie, und das Orchester wiederholt sie mit wärmerer Stimme.
+
+  - piece: beethoven-piano-sonata-14
+    movement: I
+    spotify: https://open.spotify.com/track/7edAygxi1ST8WJdcT48lWB
+    title:
+      en: “Moonlight” Sonata, 1st movement
+      tr: “Ay Işığı” Sonatı, I. bölüm
+      de: „Mondscheinsonate“, 1. Satz
+    teaser:
+      en: The tune stays almost on a single note.
+      tr: Ezgi neredeyse tek bir nota üzerinde duruyor.
+      de: Die Melodie verharrt fast auf einem Ton.
+    bridge:
+      en: After the clarinet’s long breath, the piano’s most famous night music. The triplets never stop rocking; the tune stays almost on a single note.
+      tr: Klarnetin uzun nefesinden sonra piyanonun en ünlü gece müziği. Üçlemeler durmadan sallanır; ezgi neredeyse tek bir nota üzerinde durur.
+      de: Nach dem langen Atem der Klarinette die berühmteste Nachtmusik des Klaviers. Die Triolen wiegen sich ohne Unterlass; die Melodie verharrt fast auf einem einzigen Ton.
+
+  - piece: elgar-serenade-for-strings
+    movement: II
+    spotify: https://open.spotify.com/track/6qUv5gpNPhC2U7Z6rW6psb
+    title:
+      en: Serenade for Strings, 2nd movement
+      tr: Yaylı Çalgılar Serenadı, II. bölüm
+      de: Serenade für Streichorchester, 2. Satz
+    teaser:
+      en: An anniversary present for his wife.
+      tr: Karısına bir evlilik yıldönümü armağanı.
+      de: Ein Geschenk zum Hochzeitstag für seine Frau.
+    bridge:
+      en: Elgar wrote this serenade as a wedding anniversary present for his wife. In this movement the first violins sing a long melody that seems to unfold without a break.
+      tr: Elgar bu serenadı karısına bir evlilik yıldönümü armağanı olarak yazdı. Bu bölümde birinci kemanlar, hiç kesilmeden açılıyormuş gibi görünen uzun bir melodi söyler.
+      de: Elgar schrieb diese Serenade als Geschenk zum Hochzeitstag für seine Frau. In diesem Satz singen die ersten Geigen eine lange Melodie, die sich ohne Unterbrechung zu entfalten scheint.
+
+  - piece: vaughan-williams-lark-ascending
+    movement: I
+    spotify: https://open.spotify.com/track/1wglWrfecdrCSX5NIHlYc8
+    title:
+      en: The Lark Ascending
+      tr: Yükselen Tarlakuşu
+      de: The Lark Ascending
+    teaser:
+      en: A violin rises alone, like a lark.
+      tr: Bir keman tek başına, tarlakuşu gibi yükseliyor.
+      de: Eine Geige steigt allein auf, wie eine Lerche.
+    bridge:
+      en: The last page of the evening, and the longest. The violin rises alone like a lark, with no beat to follow; below, the orchestra paints the land.
+      tr: Akşamın son sayfası, en uzunu. Keman tek başına, izlenecek bir vuruş olmadan bir tarlakuşu gibi yükselir; orkestra aşağıda toprağı resmeder.
+      de: Die letzte Seite des Abends und die längste. Die Geige steigt allein auf wie eine Lerche, ohne einen Schlag, dem man folgen müsste; unten malt das Orchester das Land.

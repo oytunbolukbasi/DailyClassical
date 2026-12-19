@@ -1,6 +1,6 @@
 # Privacy Policy
 
-Last updated: 18 December 2026
+Last updated: 19 December 2026
 
 DailyClassical (“we”, “us”) is an app that offers one classical work a day with a listening guide. This policy explains what information the app and our server handle, why, and the choices you have.
 
@@ -11,7 +11,7 @@ The controller for your data is İsmail Oytun Bölükbaşı, Çınar Mahallesi, 
 ## The short version
 
 - You can use DailyClassical without an account. In that case we store nothing about you on our servers apart from anonymous usage counts and crash reports that are not linked to you.
-- If you create an account, we store your email address, a protected form of your password, your language and your favourites.
+- If you create an account, we store your email address, a protected form of your password, your language, your favourites and the steps you listened to on the Listening Paths.
 - Purchases are handled by Apple. We never see your payment details.
 - There are no ads in the app. To measure our own ad campaigns we use Apple’s anonymous install reports. We tell the platforms we advertise on about a few steps, from version 1.8 only if you allow tracking when iOS asks, and without the advertising identifier (see Ad measurement). We never sell your data.
 
@@ -21,7 +21,7 @@ The controller for your data is İsmail Oytun Bölükbaşı, Çınar Mahallesi, 
 
 Your settings (language, theme, daily reminder time) and the pieces you have opened are stored only on your device.
 
-**Anonymous usage counts.** To see how many people use the app and which pieces they read, the app sends our server a few counts: the days it was opened, which piece pages were opened, how often "Open in Spotify" was tapped, which quizzes (with the score) and stories were opened or finished, how the rating and widget cards were answered and, from version 1.8, how often the Premium page was opened and from which screen. These are sent with a random identifier that the app creates on first launch. It is not linked to your Apple ID or any advertising identifier, and it changes if you reinstall the app. If you allow notifications, it is stored together with your push token and, if you are signed in, your account id (see "Notifications and messages"). We do not use third-party analytics software for this. We look at totals, and our server uses the counts to choose who gets one of our own notifications or messages; we do not look at what any one person reads. The counts are deleted after 400 days.
+**Anonymous usage counts.** To see how many people use the app and which pieces they read, the app sends our server a few counts: the days it was opened, which piece pages were opened, how often "Open in Spotify" was tapped, which quizzes (with the score) and stories were opened or finished, how the rating and widget cards were answered and, from version 1.8, how often the Premium page was opened and from which screen, and which listening paths and steps were opened or completed. These are sent with a random identifier that the app creates on first launch. It is not linked to your Apple ID or any advertising identifier, and it changes if you reinstall the app. If you allow notifications, it is stored together with your push token and, if you are signed in, your account id (see "Notifications and messages"). We do not use third-party analytics software for this. We look at totals, and our server uses the counts to choose who gets one of our own notifications or messages; we do not look at what any one person reads. The counts are deleted after 400 days.
 
 **Crash and performance reports.** When the app crashes, freezes, starts slowly or uses too much processor time or storage, iOS prepares a technical report (Apple’s MetricKit) and hands it to the app on a later launch, and the app sends it to our server. A report contains the app and iOS version, the device model (such as “iPhone17,2”) and where in the program it happened; it contains nothing you wrote or read, no identifier and nothing linked to your account. We use these reports only to find and fix faults and delete them after 180 days.
 
@@ -34,6 +34,7 @@ Your settings (language, theme, daily reminder time) and the pieces you have ope
 - the language you use the app in;
 - when the account was created and when your email address was confirmed;
 - your favourite pieces and when you saved them;
+- from version 1.8, the steps you marked as listened on the Listening Paths, and on which day;
 - whether Premium has been granted to your account by us (for example to testers).
 
 **Sign in with Apple.** If you continue with Apple, Apple tells us a stable identifier for your Apple ID in this app and your email address, which Apple has verified. You can choose to hide your email; we then receive a private relay address from Apple that forwards to you. We also keep a token Apple issues so that we can disconnect DailyClassical from your Apple ID when you delete your account. We do not receive your name, your password or anything else from your Apple ID.
@@ -60,7 +61,7 @@ To confirm your email address or reset your password we send you a short code or
 
 ## Why we use your information
 
-We use account information to provide the service you asked for: signing you in, keeping your favourites across devices and giving you access to Premium. We use the push token and its labels only to send our own notifications and messages. We use anonymous usage counts to understand which pieces people read to plan the catalogue and, because we have a legitimate interest in sending our own messages only to people they suit, to choose who gets them, crash and performance reports to fix faults, and technical request data and abuse counters because we have a legitimate interest in keeping the service available and secure. Where the law requires us to keep or disclose information, we do so only to that extent. From version 1.8, reporting to ad platforms is based on your permission. Apple’s anonymous reports, and measurement in older versions, are based on your consent where the law requires it (the EU, the EEA, the UK and Switzerland) and otherwise on our legitimate interest in knowing which ads work. You can turn both off in Settings.
+We use account information to provide the service you asked for: signing you in, keeping your favourites and your progress on the listening paths across devices and giving you access to Premium. We use the push token and its labels only to send our own notifications and messages. We use anonymous usage counts to understand which pieces people read to plan the catalogue and, because we have a legitimate interest in sending our own messages only to people they suit, to choose who gets them, crash and performance reports to fix faults, and technical request data and abuse counters because we have a legitimate interest in keeping the service available and secure. Where the law requires us to keep or disclose information, we do so only to that extent. From version 1.8, reporting to ad platforms is based on your permission. Apple’s anonymous reports, and measurement in older versions, are based on your consent where the law requires it (the EU, the EEA, the UK and Switzerland) and otherwise on our legitimate interest in knowing which ads work. You can turn both off in Settings.
 
 ## Service providers
 
@@ -83,7 +84,7 @@ If you write to us through the contact form on our website, Resend delivers your
 
 ## How long we keep information
 
-We keep your account information for as long as you have an account. You can delete your account at any time in the app (Settings › Account › Delete account). Your email address, password hash and favourites are then deleted from our database immediately, and your devices’ push tokens are no longer linked to an account. Push tokens are deleted as soon as Apple reports them invalid (for example after you turn notifications off or delete the app). Copies may remain in encrypted database backups for a short time, after which they are overwritten.
+We keep your account information for as long as you have an account. You can delete your account at any time in the app (Settings › Account › Delete account). Your email address, password hash, favourites and progress on the listening paths are then deleted from our database immediately, and your devices’ push tokens are no longer linked to an account. Push tokens are deleted as soon as Apple reports them invalid (for example after you turn notifications off or delete the app). Copies may remain in encrypted database backups for a short time, after which they are overwritten.
 
 ## Your rights
 

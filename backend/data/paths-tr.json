@@ -1,0 +1,623 @@
+{
+ "locale": "tr",
+ "paths": [
+  {
+   "id": "ilk",
+   "free": true,
+   "name": "İlk hafta: 7 adımda klasik müzik",
+   "shortName": "İlk hafta",
+   "hook": "Yedi kısa dinleme, dört yüzyıl. Hiçbir ön bilgi gerekmez.",
+   "intro": "Klasik müziğe nereden başlanır? Buradan: yedi kısa bölüm, Vivaldi’nin kuşlarından Ravel’in tek bir ezgiyle büyüyen orkestrasına. Her adımda ne dinleyeceğinizi iki cümleyle söylüyoruz; gerisini müzik anlatıyor.",
+   "learn": [
+    "Bir ezgiyi tanıyıp geri geldiğinde fark etmeyi",
+    "Barok, Klasik ve Romantik müziğin nasıl ayrı duyulduğunu",
+    "Bir orkestranın tek bir fikri nasıl büyüttüğünü"
+   ],
+   "closing": "Yedi adımda dört yüzyılı dinlediniz: Vivaldi’nin kuşlarından Ravel’in büyüyen orkestrasına. Aklınızda kalan bir bölüm olduysa adımına dönün: eserin tamamı, bütün bölümlerinin rehberiyle oradan açılıyor.",
+   "cover": "vivaldi-four-seasons-spring",
+   "steps": [
+    {
+     "pieceId": "vivaldi-four-seasons-spring",
+     "movement": 1,
+     "numeral": "I",
+     "title": "İlkbahar, I. bölüm",
+     "tempo": "Allegro",
+     "durationSec": 198,
+     "bridge": "Klasik müziğe bir hikâyeyle başlayın: Vivaldi bu konçertoyu bir sonenin satırlarına göre yazdı. Üç dakikada kuşları, dereyi ve kısa bir fırtınayı duyacaksınız.",
+     "teaser": "Bir sonenin satırları: kuşlar, dere, kısa bir fırtına.",
+     "spotifyUrl": "https://open.spotify.com/track/0jFQU5hovk5Fmivd7mJ6d0"
+    },
+    {
+     "pieceId": "bach-brandenburg-concerto-3",
+     "movement": 1,
+     "numeral": "I",
+     "title": "3. Brandenburg Konçertosu, I. bölüm",
+     "tempo": "Allegro",
+     "durationSec": 345,
+     "bridge": "Vivaldi’de bir solist öndeydi. Bach’ın bu konçertosunda solist yok: üç keman, üç viyola ve üç çello aynı küçük figürü sırayla birbirine atar.",
+     "teaser": "Dokuz yaylı, elden ele geçen tek bir figür.",
+     "spotifyUrl": "https://open.spotify.com/track/7HRdO24VFK7CooTZogWUnh"
+    },
+    {
+     "pieceId": "mozart-eine-kleine-nachtmusik",
+     "movement": 1,
+     "numeral": "I",
+     "title": "Küçük Bir Gece Müziği, I. bölüm",
+     "tempo": "Allegro",
+     "durationSec": 335,
+     "bridge": "Barok’tan Klasik döneme geçiyoruz: her şey daha açık, daha ölçülü. Mozart bu bölümü birbirine zıt iki temayla kurar; ikincisi geldiğinde fark edin.",
+     "teaser": "Birbirine zıt iki tema; ikincisini yakalayın.",
+     "spotifyUrl": "https://open.spotify.com/track/3C0OIz2xPOBnPrtRr2jkgH"
+    },
+    {
+     "pieceId": "beethoven-symphony-5",
+     "movement": 1,
+     "numeral": "I",
+     "title": "5. Senfoni, I. bölüm",
+     "tempo": "Allegro con brio",
+     "durationSec": 442,
+     "bridge": "Mozart’ta ezgiler birbirini nazikçe izliyordu. Burada tek bir fikir, dört nota, bütün bölümü kendi başına taşıyor; her duyduğunuzda sayın.",
+     "teaser": "Tek bir fikir, dört nota, bütün bölüm.",
+     "spotifyUrl": "https://open.spotify.com/track/4v3o4IJt1VRDNiM2LCoOXV"
+    },
+    {
+     "pieceId": "tchaikovsky-swan-lake",
+     "movement": 1,
+     "numeral": "I",
+     "title": "Kuğu Gölü: Vals",
+     "tempo": "Tempo di valse",
+     "durationSec": 437,
+     "bridge": "Beethoven’ın gerginliğinden sonra bir dans. Çaykovski’nin ilk balesinde köylüler Prens Siegfried için bu valsi dans eder; ezgi sağlam bir “um-pa-pa”nın üzerinde salınır.",
+     "teaser": "Bir prens için vals, sağlam bir “um-pa-pa”nın üzerinde.",
+     "spotifyUrl": "https://open.spotify.com/track/7gwqbiFgNU1VddAK2XO5Wr"
+    },
+    {
+     "pieceId": "debussy-prelude-faune",
+     "movement": 1,
+     "numeral": "I",
+     "title": "Bir Faunun Öğleden Sonrasına Prelüd",
+     "tempo": "Très modéré",
+     "durationSec": 534,
+     "bridge": "Neredeyse bütün bölüm tek bir flüt ezgisinden doğar. Ezgi hiçbir tona tam yerleşmez; çalgıdan çalgıya geçtikçe rengini nasıl değiştirdiğini dinleyin.",
+     "teaser": "Durmadan renk değiştiren tek bir flüt ezgisi.",
+     "spotifyUrl": "https://open.spotify.com/track/2r1ENw12wA3Hslg3rZce2u"
+    },
+    {
+     "pieceId": "ravel-bolero",
+     "movement": 1,
+     "numeral": "I",
+     "title": "Bolero",
+     "tempo": "Tempo di Bolero, moderato assai",
+     "durationSec": 903,
+     "bridge": "Yolun sonu, en uzun adım. Ritim hiç değişmez, iki ezgi hiç gelişmez; değişen yalnızca onları kimin çaldığıdır, ta ki bütün orkestra birlikte çalana dek.",
+     "teaser": "Ritim hiç değişmiyor; orkestra durmadan büyüyor.",
+     "spotifyUrl": "https://open.spotify.com/track/418dTwOTWCJ8M113A6O6sP"
+    }
+   ]
+  },
+  {
+   "id": "beethoven",
+   "free": false,
+   "name": "Beethoven’a giriş",
+   "shortName": null,
+   "hook": "Bir sonat ezgisinden insan sesine: altı adımda otuz yıl.",
+   "intro": "Beethoven’ı tek bir eserle tanımak zor: genç bir piyanist olarak başladı, duyamadığı bir orkestra için yazarak bitirdi. Bu yol o otuz yılı altı bölümle kat ediyor; her adım bir öncekinin bıraktığı yerden başlıyor.",
+   "learn": [
+    "Küçük bir fikrin koca bir bölümü nasıl taşıdığını",
+    "Ritmin tek başına nasıl hikâye anlattığını",
+    "Geç dönem Beethoven’ın neden başka duyulduğunu"
+   ],
+   "closing": "Bir sonat ezgisinden insan sesine: altı adımda Beethoven’ın otuz yılını dinlediniz. Aklınızda kalan bir bölüm olduysa adımına dönün: eserin tamamı, bütün bölümlerinin rehberiyle oradan açılıyor.",
+   "cover": "beethoven-symphony-5",
+   "steps": [
+    {
+     "pieceId": "beethoven-piano-sonata-8",
+     "movement": 2,
+     "numeral": "II",
+     "title": "“Patetik” Sonat, II. bölüm",
+     "tempo": "Adagio cantabile",
+     "durationSec": 323,
+     "bridge": "Beethoven’a fırtınalarından değil, şarkı söyleyişinden başlıyoruz. Yirmi yedi yaşında yazdığı bu ezgi, piyanoda bir insan sesi gibi nefes alır.",
+     "teaser": "İnsan sesi gibi nefes alan bir ezgi.",
+     "spotifyUrl": "https://open.spotify.com/track/5kOjCb8KXOm6YfwrqhT57Q"
+    },
+    {
+     "pieceId": "beethoven-symphony-5",
+     "movement": 1,
+     "numeral": "I",
+     "title": "5. Senfoni, I. bölüm",
+     "tempo": "Allegro con brio",
+     "durationSec": 442,
+     "bridge": "Şarkıdan dramaya: Beethoven bu bölümün neredeyse her ölçüsünü ilk dört notadan kurar. Kısa, kısa, kısa, uzun; hem tema hem eşlik bu.",
+     "teaser": "Dört nota, koca bir bölüm.",
+     "spotifyUrl": "https://open.spotify.com/track/4v3o4IJt1VRDNiM2LCoOXV"
+    },
+    {
+     "pieceId": "beethoven-symphony-7",
+     "movement": 2,
+     "numeral": "II",
+     "title": "7. Senfoni, II. bölüm",
+     "tempo": "Allegretto",
+     "durationSec": 489,
+     "bridge": "5. Senfoni’de dört notalık bir fikrin koca bir bölümü nasıl taşıdığını duydunuz. Burada Beethoven aynı şeyi tek bir yürüyüş ritmiyle yapıyor: uzun, kısa-kısa, uzun, uzun. Ritim hiç durmuyor; yalnızca üstüne katman ekleniyor.",
+     "teaser": "Tek bir yürüyüş ritmi, bölüm boyunca büyüyor.",
+     "spotifyUrl": "https://open.spotify.com/track/2eUTKi0fVDzpnlTn6tdxNx"
+    },
+    {
+     "pieceId": "beethoven-violin-concerto",
+     "movement": 3,
+     "numeral": "III",
+     "title": "Keman Konçertosu, III. bölüm",
+     "tempo": "Rondo: Allegro",
+     "durationSec": 654,
+     "bridge": "Ritimden şarkıya: bu finalde keman gösteriş yapmıyor, dans ediyor.",
+     "teaser": "Keman burada gösteriş yapmıyor, dans ediyor.",
+     "spotifyUrl": "https://open.spotify.com/track/4u91tkPNyRslod7xA8lGan"
+    },
+    {
+     "pieceId": "beethoven-string-quartet-16",
+     "movement": 3,
+     "numeral": "III",
+     "title": "16. Yaylı Dörtlü, III. bölüm",
+     "tempo": "Lento assai, cantante e tranquillo",
+     "durationSec": 469,
+     "bridge": "Orkestradan dört çalgıya, son yıllara. Beethoven tamamladığı son eserin bu yavaş bölümünü eskizlerinde “huzur şarkısı” diye anmıştı; ezgi pek değişmez, onu saran şey değişir.",
+     "teaser": "Tamamladığı son eserden bir “huzur şarkısı”.",
+     "spotifyUrl": "https://open.spotify.com/track/48DqyUAKxYrU0osFGyVxis"
+    },
+    {
+     "pieceId": "beethoven-missa-solemnis",
+     "movement": 17,
+     "numeral": "XVII",
+     "title": "Missa solemnis: Benedictus",
+     "tempo": "Andante molto cantabile e non troppo mosso",
+     "durationSec": 735,
+     "bridge": "Yol insan sesiyle bitiyor. Missa solemnis’in bu bölümünde solo bir keman çok yukarıdan süzülür, sonra solistlerle ve en sonunda koroyla birlikte şarkı söyler.",
+     "teaser": "Önce solo keman, sonra insan sesleri.",
+     "spotifyUrl": "https://open.spotify.com/track/4SmxedZZp6gwTp0rxZJbxp"
+    }
+   ]
+  },
+  {
+   "id": "senfoni",
+   "free": false,
+   "name": "Senfoni nasıl dinlenir",
+   "shortName": null,
+   "hook": "Dört bölümün her biri ne iş görür? Altı senfoniden altı örnek.",
+   "intro": "Bir senfoninin bölümlerinin her birinin bir işi vardır: yavaş bölüm şarkı söyler, ilk bölüm iki fikri karşı karşıya getirir, scherzo dans eder, final toparlar. Bu yol her işi altı senfoniden birer örnekle dinletiyor.",
+   "learn": [],
+   "closing": "Bir senfoninin bölümlerinin ne iş gördüğünü altı örnekle dinlediniz. Aklınızda kalan bir bölüm olduysa adımına dönün: eserin tamamı, bütün bölümlerinin rehberiyle oradan açılıyor.",
+   "cover": "haydn-symphony-94",
+   "steps": [
+    {
+     "pieceId": "haydn-symphony-94",
+     "movement": 2,
+     "numeral": "II",
+     "title": "“Sürpriz” Senfonisi, II. bölüm",
+     "tempo": "Andante",
+     "durationSec": 375,
+     "bridge": "Bir senfoninin yavaş bölümü çoğu zaman tek bir ezgiyle oynar. Haydn ezgiyi çocuk şarkısı kadar sade kurar, sonra her dönüşte kılığını değiştirir; ilk sürprizi kaçırmayın.",
+     "teaser": "Çocuk şarkısı kadar sade bir ezgi ve bir sürpriz.",
+     "spotifyUrl": "https://open.spotify.com/track/4eQ8nOEZUz1B5plIGiXrx3"
+    },
+    {
+     "pieceId": "mozart-symphony-40",
+     "movement": 1,
+     "numeral": "I",
+     "title": "40. Senfoni, I. bölüm",
+     "tempo": "Molto allegro",
+     "durationSec": 426,
+     "bridge": "İlk bölüm çoğu zaman iki temayı karşı karşıya getirir. Mozart’ta ilki iç çeker gibi telaşlı, ikincisi yumuşak bir nefes; ikisini ayırt etmeye çalışın.",
+     "teaser": "İki tema: telaşlı bir iç çekiş, yumuşak bir nefes.",
+     "spotifyUrl": "https://open.spotify.com/track/6ykNHP43vH854rvGVm0KS6"
+    },
+    {
+     "pieceId": "beethoven-symphony-3",
+     "movement": 3,
+     "numeral": "III",
+     "title": "“Eroica”, III. bölüm",
+     "tempo": "Scherzo: Allegro vivace",
+     "durationSec": 374,
+     "bridge": "Üçüncü bölüm çoğu zaman hızlı ve hafif bir scherzo’dur. Beethoven’ınki fısıltıyla başlar, bütün orkestra patlayana dek güç toplar; ortadaki trio üç kornoya aittir.",
+     "teaser": "Fısıltıyla başlıyor; ortası üç kornonun.",
+     "spotifyUrl": "https://open.spotify.com/track/6TWoMfPCpFHVYJNqFQPeZa"
+    },
+    {
+     "pieceId": "brahms-symphony-4",
+     "movement": 4,
+     "numeral": "IV",
+     "title": "Brahms 4. Senfoni, IV. bölüm",
+     "tempo": "Allegro energico e passionato",
+     "durationSec": 551,
+     "bridge": "Final genellikle rahatlatır. Brahms ise sekiz ölçülük eski bir kalıbı otuz kez döndürür ve her dönüşte başka bir şey söyler.",
+     "teaser": "Sekiz eski ölçü, otuz kez, hiç aynı değil.",
+     "spotifyUrl": "https://open.spotify.com/track/5YCEXgNt8AATFFrL0KVdVu"
+    },
+    {
+     "pieceId": "tchaikovsky-symphony-6",
+     "movement": 3,
+     "numeral": "III",
+     "title": "“Patetik” Senfoni, III. bölüm",
+     "tempo": "Allegro molto vivace",
+     "durationSec": 516,
+     "bridge": "Bu bölüm bir final gibi biter; dinleyiciler sık sık burada alkışlar. Ama bu bir tuzak: Çaykovski’nin gerçek sonu hâlâ ileride.",
+     "teaser": "Final gibi bitiyor, ama son değil.",
+     "spotifyUrl": "https://open.spotify.com/track/7oTCu38AeZt4UovsUjQpoc"
+    },
+    {
+     "pieceId": "mahler-symphony-5",
+     "movement": 4,
+     "numeral": "IV",
+     "title": "Mahler 5. Senfoni, IV. bölüm",
+     "tempo": "Adagietto",
+     "durationSec": 659,
+     "bridge": "Bir senfoninin yavaş bölümü bazen tek başına ünlü olur. Mahler’in Adagietto’sunda yalnızca yaylılar ve arp çalar; her cümle oraya ait olmayan bir notaya yaslanır, sonra çözülür.",
+     "teaser": "Yalnızca yaylılar ve bir arp.",
+     "spotifyUrl": "https://open.spotify.com/track/1FDMJ0sheMse5ELss1p7s0"
+    }
+   ]
+  },
+  {
+   "id": "konserto",
+   "free": false,
+   "name": "Konçerto: bir kişi, bir orkestra",
+   "shortName": null,
+   "hook": "Solist ile orkestranın sohbeti; Mozart’tan Rahmaninov’a.",
+   "intro": "Konçertoda bir solist ve bir orkestra konuşur. Bu yolda piyano, keman ve viyolonsel sırayla öne çıkıyor; Mozart’tan Rahmaninov’a solistin orkestrayla ilişkisinin nasıl değiştiğini duyacaksınız.",
+   "learn": [],
+   "closing": "Beş konçertoda solist ile orkestranın sohbetini dinlediniz. Aklınızda kalan bir bölüm olduysa adımına dönün: eserin tamamı, bütün bölümlerinin rehberiyle oradan açılıyor.",
+   "cover": "mozart-piano-concerto-21",
+   "steps": [
+    {
+     "pieceId": "mozart-piano-concerto-21",
+     "movement": 2,
+     "numeral": "II",
+     "title": "21. Piyano Konçertosu, II. bölüm",
+     "tempo": "Andante",
+     "durationSec": 435,
+     "bridge": "Konçerto bir sohbettir: bir kişi konuşur, orkestra dinler ve cevap verir. Mozart’ın bu sayfasında piyano neredeyse hiç yükselmeden şarkı söyler.",
+     "teaser": "Piyano neredeyse hiç yükselmeden şarkı söylüyor.",
+     "spotifyUrl": "https://open.spotify.com/track/0WFJevI4GWI5NftdIpRL9O"
+    },
+    {
+     "pieceId": "mendelssohn-violin-concerto",
+     "movement": 1,
+     "numeral": "I",
+     "title": "Mendelssohn Keman Konçertosu, I. bölüm",
+     "tempo": "Allegro molto appassionato",
+     "durationSec": 835,
+     "bridge": "Mozart’ta piyano sessizce şarkı söylüyordu. Mendelssohn’da keman daha ikinci ölçüde tizde tutkulu bir melodiye başlar; üç bölüm de ara vermeden birbirine akar.",
+     "teaser": "Keman daha ikinci ölçüde söze giriyor.",
+     "spotifyUrl": "https://open.spotify.com/track/75XSTqAdVtvybngW9DhEtB"
+    },
+    {
+     "pieceId": "grieg-piano-concerto",
+     "movement": 1,
+     "numeral": "I",
+     "title": "Grieg Piyano Konçertosu, I. bölüm",
+     "tempo": "Allegro molto moderato",
+     "durationSec": 842,
+     "bridge": "Bir davul gürlemesi ve klavyeden aşağı bir çağlayan: müziğin en ünlü açılışlarından biri. Sonrası bu başlangıcın düşündürdüğünden yumuşak; sona doğru piyanonun uzun kadansını bekleyin.",
+     "teaser": "Bir davul gürlemesi, ardından klavyeden aşağı bir çağlayan.",
+     "spotifyUrl": "https://open.spotify.com/track/4puzh3mYR481Qj9WeOAqdv"
+    },
+    {
+     "pieceId": "dvorak-cello-concerto",
+     "movement": 2,
+     "numeral": "II",
+     "title": "Dvořák Viyolonsel Konçertosu, II. bölüm",
+     "tempo": "Adagio, ma non troppo",
+     "durationSec": 761,
+     "bridge": "Bu kez solist bir viyolonsel. Bölüm tahta üflemelilerin kırsal bir şarkısıyla açılır; ortadaki hüzünlü ezgi Dvořák’ın kendi “Beni Yalnız Bırakın” şarkısından alınmıştır.",
+     "teaser": "Bir viyolonsel ve Dvořák’ın kendi şarkısı.",
+     "spotifyUrl": "https://open.spotify.com/track/3wnl66DYJJQzzGCcMmpDdr"
+    },
+    {
+     "pieceId": "rachmaninoff-piano-concerto-2",
+     "movement": 1,
+     "numeral": "I",
+     "title": "Rahmaninov 2. Piyano Konçertosu, I. bölüm",
+     "tempo": "Moderato",
+     "durationSec": 673,
+     "bridge": "Önceki adımlarda solist hep öndeydi. Rahmaninov’da piyano çan vuruşu gibi sekiz akorla açar, sonra ezgiyi yaylılara bırakıp onlara eşlik eder.",
+     "teaser": "Çan vuruşu gibi sekiz akor.",
+     "spotifyUrl": "https://open.spotify.com/track/0g7XE8n6KLLniLGbC96I5V"
+    }
+   ]
+  },
+  {
+   "id": "donemler",
+   "free": false,
+   "name": "Rönesans’tan 20. yüzyıla: altı dönem",
+   "shortName": null,
+   "hook": "Rönesans korosundan Şostakoviç’e; müziğin sesi nasıl değişti.",
+   "intro": "Dört yüz yılı altı adımda dinlemek mümkün mü? Tam değil, ama sesin nasıl değiştiğini duymaya yeter: Rönesans korosundan Barok’a, Klasik düzenden Romantik dönemin sonuna, oradan 20. yüzyıla.",
+   "learn": [],
+   "closing": "Rönesans’tan 20. yüzyıla, altı adımda müziğin sesinin nasıl değiştiğini dinlediniz. Aklınızda kalan bir bölüm olduysa adımına dönün: eserin tamamı, bütün bölümlerinin rehberiyle oradan açılıyor.",
+   "cover": "tallis-spem-in-alium",
+   "steps": [
+    {
+     "pieceId": "tallis-spem-in-alium",
+     "movement": 1,
+     "numeral": "I",
+     "title": "Spem in alium",
+     "tempo": null,
+     "durationSec": 597,
+     "bridge": "Yolculuk 1570 dolaylarında, çalgısız başlıyor: kırk ayrı ses, sekiz koro. Ezgiyi izlemeye çalışmayın; sesin etrafınızda nasıl dolaştığını dinleyin.",
+     "teaser": "Kırk ayrı ses, hiç çalgı yok.",
+     "spotifyUrl": "https://open.spotify.com/track/40ycH0Nw9nAOoEHZzKYEuj"
+    },
+    {
+     "pieceId": "bach-orchestral-suite-3",
+     "movement": 2,
+     "numeral": "II",
+     "title": "3. Orkestra Süiti, II. bölüm",
+     "tempo": "Air",
+     "durationSec": 287,
+     "bridge": "Kırk sesten sonra Barok’un tek bir ezgisi. Eşit adımlarla yürüyen bir basın üzerinde kemanlar uzun bir nota tutar, sonra Bach’ın en tanınmış melodilerinden birini yavaşça açar.",
+     "teaser": "Uzun bir nota, sonra Bach’ın en tanınmış ezgilerinden biri.",
+     "spotifyUrl": "https://open.spotify.com/track/2HAg45S1QrPxx5gNUoWmQd"
+    },
+    {
+     "pieceId": "haydn-symphony-104",
+     "movement": 1,
+     "numeral": "I",
+     "title": "“Londra” Senfonisi, I. bölüm",
+     "tempo": "Adagio – Allegro",
+     "durationSec": 539,
+     "bridge": "Klasik dönem: düzen ve açıklık. Haydn’ın son senfonisi karanlık bir girişle açılır; yaklaşık iki dakika sonra bulutlar dağılır ve bütün hızlı bölüm tek bir neşeli ezgiden kurulur.",
+     "teaser": "Karanlık bir giriş; iki dakika sonra bulutlar dağılıyor.",
+     "spotifyUrl": "https://open.spotify.com/track/72R66WB4NkJZi1mBMoH9In"
+    },
+    {
+     "pieceId": "schubert-symphony-8",
+     "movement": 1,
+     "numeral": "I",
+     "title": "“Bitmemiş” Senfoni, I. bölüm",
+     "tempo": "Allegro moderato",
+     "durationSec": 926,
+     "bridge": "Haydn’da her şey yerli yerindeydi. Yaklaşık otuz yıl sonra Schubert aynı kalıbı alır, içine bir sır koyar: bölüm çellolarda bir fısıltıyla açılır.",
+     "teaser": "Çellolarda bir fısıltıyla açılıyor.",
+     "spotifyUrl": "https://open.spotify.com/track/4nX3K5AkLIXC1cXOuFrlbl"
+    },
+    {
+     "pieceId": "mahler-symphony-1",
+     "movement": 3,
+     "numeral": "III",
+     "title": "Mahler 1. Senfoni, III. bölüm",
+     "tempo": "Feierlich und gemessen, ohne zu schleppen",
+     "durationSec": 636,
+     "bridge": "Romantik dönemin sonunda müzik ironiyi öğrenir. Mahler bir çocuk kanonunu, “Frère Jacques”ı, minöre çevirip cenaze marşı yapar; araya bir köy bandosu ve bir düş girer.",
+     "teaser": "Cenaze marşına dönüşen bir çocuk kanonu.",
+     "spotifyUrl": "https://open.spotify.com/track/2gt2DXnhBewwdnBuP9VOTd"
+    },
+    {
+     "pieceId": "shostakovich-symphony-5",
+     "movement": 4,
+     "numeral": "IV",
+     "title": "Şostakoviç 5. Senfoni, IV. bölüm",
+     "tempo": "Allegro non troppo",
+     "durationSec": 539,
+     "bridge": "Yolculuk 20. yüzyılda bitiyor. Davullar ve bakırlar bir marşla içeri dalar, müzik alev alev bir Re majöre büyür; bu sonun bir zafer olup olmadığına siz karar verin.",
+     "teaser": "Alev alev bir son; bu bir zafer mi?",
+     "spotifyUrl": "https://open.spotify.com/track/2LR6lZHhpdzlTQsEfiJQaP"
+    }
+   ]
+  },
+  {
+   "id": "dortlu",
+   "free": false,
+   "name": "Dört kişilik sohbet: yaylı dörtlü",
+   "shortName": null,
+   "hook": "İki keman, bir viyola, bir çello; oda müziğinin kalbi.",
+   "intro": "Yaylı dörtlü dört eşit sesin sohbetidir: iki keman, bir viyola, bir çello. Haydn’dan Şostakoviç’e beş adımda bu sohbetin nasıl derinleştiğini dinleyeceksiniz.",
+   "learn": [],
+   "closing": "Haydn’dan Şostakoviç’e dört kişilik sohbeti beş adımda dinlediniz. Aklınızda kalan bir bölüm olduysa adımına dönün: eserin tamamı, bütün bölümlerinin rehberiyle oradan açılıyor.",
+   "cover": "haydn-string-quartet-op-76-3",
+   "steps": [
+    {
+     "pieceId": "haydn-string-quartet-op-76-3",
+     "movement": 2,
+     "numeral": "II",
+     "title": "“İmparator” Dörtlüsü, II. bölüm",
+     "tempo": "Poco adagio, cantabile",
+     "durationSec": 463,
+     "bridge": "Dört çalgı, dört eşit ses. Haydn bir ilahiyi sırayla her birine verir; ezgi hiç değişmez, etrafındaki sohbet değişir.",
+     "teaser": "Tek bir ilahi, sırayla dört çalgı.",
+     "spotifyUrl": "https://open.spotify.com/track/0KP364oZLyEIGRfcar0XS3"
+    },
+    {
+     "pieceId": "schubert-string-quartet-14",
+     "movement": 2,
+     "numeral": "II",
+     "title": "“Ölüm ve Genç Kız”, II. bölüm",
+     "tempo": "Andante con moto",
+     "durationSec": 866,
+     "bridge": "Haydn’ın ilahisi gibi bu bölüm de bir tema ve varyasyonlar. Tema, Schubert’in bir şarkısında Ölüm’ün müziğidir; her varyasyon biçimini korur, karakterini değiştirir.",
+     "teaser": "Bir Schubert şarkısından Ölüm’ün müziği ve varyasyonları.",
+     "spotifyUrl": "https://open.spotify.com/track/5qvznRXXAmgvcvSpBXHnpY"
+    },
+    {
+     "pieceId": "borodin-string-quartet-2",
+     "movement": 3,
+     "numeral": "III",
+     "title": "Borodin 2. Dörtlü, III. bölüm",
+     "tempo": "Notturno: Andante",
+     "durationSec": 421,
+     "bridge": "Schubert’te dört çalgı Ölüm’ün müziğinin çevresinde toplanmıştı. Borodin’de çello bir aşk şarkısı söyler, keman onu yukarıda yankılar.",
+     "teaser": "Çello bir aşk şarkısı söylüyor, keman yankılıyor.",
+     "spotifyUrl": "https://open.spotify.com/track/1LdrGmGiHoH0fHubZjymLI"
+    },
+    {
+     "pieceId": "dvorak-string-quartet-12",
+     "movement": 1,
+     "numeral": "I",
+     "title": "“Amerikan” Dörtlüsü, I. bölüm",
+     "tempo": "Allegro ma non troppo",
+     "durationSec": 578,
+     "bridge": "Gece müziğinden açık havaya. Dvořák bu dörtlüyü Iowa’da bir Çek köyünde, mutlu bir yazda yazdı; ilk temayı dörtlünün genellikle en sessiz sesi olan viyola söyler.",
+     "teaser": "Iowa’da mutlu bir yaz; ilk söz viyolanın.",
+     "spotifyUrl": "https://open.spotify.com/track/5D5r5Wo2IDdfxX10G5OA5b"
+    },
+    {
+     "pieceId": "shostakovich-string-quartet-8",
+     "movement": 1,
+     "numeral": "I",
+     "title": "Şostakoviç 8. Dörtlü, I. bölüm",
+     "tempo": "Largo",
+     "durationSec": 300,
+     "bridge": "Son adım bir otoportre. Çelloda dört ağır nota Şostakoviç’in kendi imzasıdır; her çalgı onu sırayla devralır ve bölüm gri, durgun bir ağıta dönüşür.",
+     "teaser": "Dört ağır nota: bestecinin kendi imzası.",
+     "spotifyUrl": "https://open.spotify.com/track/0EMcsuTiP3cAfQNodLrfU7"
+    }
+   ]
+  },
+  {
+   "id": "film",
+   "free": false,
+   "name": "Filmlerden tanıdıklarınız",
+   "shortName": null,
+   "hook": "Adını bilmeden sevdiğiniz altı sayfa.",
+   "intro": "Bu yoldaki müziklerin çoğunu bir yerden tanıyorsunuz, belki adını bilmeden. Her adımda sahneyi bir kenara bırakıp müziğin kendisini dinleyeceğiz.",
+   "learn": [],
+   "closing": "Tanıdık sayfaları bu kez sahnesiz dinlediniz. Aklınızda kalan bir bölüm olduysa adımına dönün: eserin tamamı, bütün bölümlerinin rehberiyle oradan açılıyor.",
+   "cover": "barber-adagio-for-strings",
+   "steps": [
+    {
+     "pieceId": "barber-adagio-for-strings",
+     "movement": 1,
+     "numeral": "I",
+     "title": "Yaylılar için Adagio",
+     "tempo": "Molto adagio",
+     "durationSec": 524,
+     "bridge": "Bu müziği büyük olasılıkla bir filmde, bir veda sahnesinde duydunuz. Şimdi sahnesiz dinleyin: tek bir ezgi basamak basamak tırmanır, doruğunda susar.",
+     "teaser": "Tek bir ezgi basamak basamak tırmanıyor, sonra susuyor.",
+     "spotifyUrl": "https://open.spotify.com/track/6FA8uHmE0w5bdjdhYdAqpM"
+    },
+    {
+     "pieceId": "rachmaninoff-piano-concerto-2",
+     "movement": 2,
+     "numeral": "II",
+     "title": "Rahmaninov 2. Piyano Konçertosu, II. bölüm",
+     "tempo": "Adagio sostenuto",
+     "durationSec": 714,
+     "bridge": "Sıcak bir Mi majörde yavaş bir bölüm. Sade bir melodi flütten klarnete, oradan piyanoya geçer; altında piyano hiç durmadan sallanır.",
+     "teaser": "Flüt, klarnet, piyano: elden ele geçen bir melodi.",
+     "spotifyUrl": "https://open.spotify.com/track/6iQp6PN964ySmZCC7DAQp8"
+    },
+    {
+     "pieceId": "beethoven-symphony-7",
+     "movement": 2,
+     "numeral": "II",
+     "title": "7. Senfoni, II. bölüm",
+     "tempo": "Allegretto",
+     "durationSec": 489,
+     "bridge": "Bu yürüyüş ritmi pek çok filmde bir kararın ya da bir yasın arkasında çalar. Beethoven onu 1812’de yazdı; ilk dinleyiciler hemen yeniden çalınmasını istedi.",
+     "teaser": "Hiç durmayan bir yürüyüş ritmi.",
+     "spotifyUrl": "https://open.spotify.com/track/2eUTKi0fVDzpnlTn6tdxNx"
+    },
+    {
+     "pieceId": "mozart-piano-concerto-23",
+     "movement": 2,
+     "numeral": "II",
+     "title": "23. Piyano Konçertosu, II. bölüm",
+     "tempo": "Adagio",
+     "durationSec": 441,
+     "bridge": "Güneşli bir konçertonun ortasında derin bir hüzün. Piyano tek başına, eşliksiz bir şarkıcı gibi başlar; salınan ezgi alışılmadık genişlikte sıçrayışlarla ilerler.",
+     "teaser": "Piyano tek başına, eşliksiz bir şarkıcı gibi başlıyor.",
+     "spotifyUrl": "https://open.spotify.com/track/76vRw5NUtM96b4SU3YNhQE"
+    },
+    {
+     "pieceId": "wagner-tristan-prelude-and-liebestod",
+     "movement": 1,
+     "numeral": "I",
+     "title": "Tristan ve Isolde: Prelüd",
+     "tempo": "Langsam und schmachtend",
+     "durationSec": 729,
+     "bridge": "Bu prelüd çözülmeyi özleyen tek bir akorla başlar. Kısa bir cümle her seferinde biraz daha yukarıdan tekrarlanır, dev bir doruğa ulaşır ve hiçbir yere varmadan geri çekilir.",
+     "teaser": "Çözülmeyi özleyen bir akor.",
+     "spotifyUrl": "https://open.spotify.com/track/0DrH9PwOYz1SpzQGSooMU1"
+    },
+    {
+     "pieceId": "mahler-symphony-5",
+     "movement": 4,
+     "numeral": "IV",
+     "title": "Mahler 5. Senfoni, IV. bölüm",
+     "tempo": "Adagietto",
+     "durationSec": 659,
+     "bridge": "Yolun son sayfası yalnızca yaylılar ve arp için. Melodi nefesini tutuyormuş gibi, varacağı yere hep gecikerek ulaşır.",
+     "teaser": "Nefesini tutuyormuş gibi bir melodi.",
+     "spotifyUrl": "https://open.spotify.com/track/1FDMJ0sheMse5ELss1p7s0"
+    }
+   ]
+  },
+  {
+   "id": "sakin",
+   "free": false,
+   "name": "Sakin akşamlar",
+   "shortName": null,
+   "hook": "Günün sonunda beş yavaş sayfa.",
+   "intro": "Günün sonu için beş yavaş sayfa: tek bir çello, bir klarnet, bir piyano, yaylılar ve bir keman. Hiçbiri acele etmiyor; ışıkları kısıp dinleyin.",
+   "learn": [],
+   "closing": "Beş sakin akşam geride kaldı. Aklınızda kalan bir bölüm olduysa adımına dönün: eserin tamamı, bütün bölümlerinin rehberiyle oradan açılıyor.",
+   "cover": "bach-cello-suite-1",
+   "steps": [
+    {
+     "pieceId": "bach-cello-suite-1",
+     "movement": 1,
+     "numeral": "I",
+     "title": "1. Çello Süiti, I. bölüm",
+     "tempo": "Prélude",
+     "durationSec": 170,
+     "bridge": "Akşama tek bir çalgıyla başlayın. Çello aynı kırık akoru tekrar tekrar açar; ezgi yok gibidir, ama üç dakika boyunca hiçbir şey eksik gelmez.",
+     "teaser": "Tek bir çello, üç dakika.",
+     "spotifyUrl": "https://open.spotify.com/track/6A65YQWLzsBz56THvZNzGj"
+    },
+    {
+     "pieceId": "mozart-clarinet-concerto",
+     "movement": 2,
+     "numeral": "II",
+     "title": "Klarnet Konçertosu, II. bölüm",
+     "tempo": "Adagio",
+     "durationSec": 489,
+     "bridge": "Tek bir çelloyla başladınız; şimdi tek bir klarnet. Mozart’ın son konçertosunun yavaş bölümünde klarnet sade bir melodi söyler, orkestra onu daha sıcak bir sesle tekrarlar.",
+     "teaser": "Klarnet söylüyor, orkestra daha sıcak bir sesle tekrarlıyor.",
+     "spotifyUrl": "https://open.spotify.com/track/1Bl1ozSJY1J18RV17yBnmk"
+    },
+    {
+     "pieceId": "beethoven-piano-sonata-14",
+     "movement": 1,
+     "numeral": "I",
+     "title": "“Ay Işığı” Sonatı, I. bölüm",
+     "tempo": "Adagio sostenuto",
+     "durationSec": 400,
+     "bridge": "Klarnetin uzun nefesinden sonra piyanonun en ünlü gece müziği. Üçlemeler durmadan sallanır; ezgi neredeyse tek bir nota üzerinde durur.",
+     "teaser": "Ezgi neredeyse tek bir nota üzerinde duruyor.",
+     "spotifyUrl": "https://open.spotify.com/track/7edAygxi1ST8WJdcT48lWB"
+    },
+    {
+     "pieceId": "elgar-serenade-for-strings",
+     "movement": 2,
+     "numeral": "II",
+     "title": "Yaylı Çalgılar Serenadı, II. bölüm",
+     "tempo": "Larghetto",
+     "durationSec": 359,
+     "bridge": "Elgar bu serenadı karısına bir evlilik yıldönümü armağanı olarak yazdı. Bu bölümde birinci kemanlar, hiç kesilmeden açılıyormuş gibi görünen uzun bir melodi söyler.",
+     "teaser": "Karısına bir evlilik yıldönümü armağanı.",
+     "spotifyUrl": "https://open.spotify.com/track/6qUv5gpNPhC2U7Z6rW6psb"
+    },
+    {
+     "pieceId": "vaughan-williams-lark-ascending",
+     "movement": 1,
+     "numeral": "I",
+     "title": "Yükselen Tarlakuşu",
+     "tempo": "Andante sostenuto",
+     "durationSec": 964,
+     "bridge": "Akşamın son sayfası, en uzunu. Keman tek başına, izlenecek bir vuruş olmadan bir tarlakuşu gibi yükselir; orkestra aşağıda toprağı resmeder.",
+     "teaser": "Bir keman tek başına, tarlakuşu gibi yükseliyor.",
+     "spotifyUrl": "https://open.spotify.com/track/1wglWrfecdrCSX5NIHlYc8"
+    }
+   ]
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 # Gizlilik Politikası
 
-Son güncelleme: 18 Aralık 2026
+Son güncelleme: 19 Aralık 2026
 
 DailyClassical (“biz”), her gün bir klasik eseri bir dinleme rehberiyle sunan bir uygulamadır. Bu politika, uygulamanın ve sunucumuzun hangi bilgileri neden işlediğini ve sizin hangi seçeneklere sahip olduğunuzu açıklar.
 
@@ -11,7 +11,7 @@ Verilerinizin sorumlusu İsmail Oytun Bölükbaşı’dır: Çınar Mahallesi, A
 ## Kısaca
 
 - DailyClassical’ı hesap açmadan kullanabilirsiniz. Bu durumda sunucularımızda, size bağlanmayan anonim kullanım sayıları ve çökme raporları dışında sizinle ilgili hiçbir bilgi saklamayız.
-- Hesap açarsanız e-posta adresinizi, şifrenizin korunmuş bir biçimini, dilinizi ve favorilerinizi saklarız.
+- Hesap açarsanız e-posta adresinizi, şifrenizin korunmuş bir biçimini, dilinizi, favorilerinizi ve Dinleme Yolları’nda dinlediğiniz adımları saklarız.
 - Satın almaları Apple yönetir. Ödeme bilgilerinizi hiçbir zaman görmeyiz.
 - Uygulamada reklam yoktur. Kendi reklam kampanyalarımızı ölçmek için Apple’ın anonim kurulum raporlarını kullanırız. Reklam verdiğimiz platformlara birkaç adımı, 1.8 sürümünden itibaren yalnızca iOS’un izleme sorusuna izin verirseniz ve reklam tanımlayıcısı olmadan bildiririz (bkz. Reklam ölçümü). Verilerinizi asla satmayız.
 
@@ -21,7 +21,7 @@ Verilerinizin sorumlusu İsmail Oytun Bölükbaşı’dır: Çınar Mahallesi, A
 
 Ayarlarınız (dil, tema, günlük hatırlatıcı saati) ve açtığınız eserler yalnızca cihazınızda saklanır.
 
-**Anonim kullanım sayıları.** Uygulamayı kaç kişinin kullandığını ve hangi eserlerin okunduğunu görmek için uygulama sunucumuza birkaç sayı gönderir: uygulamanın açıldığı günler, hangi eser sayfalarının açıldığı, "Spotify'da aç"a kaç kez dokunulduğu, hangi quizlerin (puanıyla birlikte) ve hikâyelerin açıldığı ya da bitirildiği, puanlama ve widget kartlarına verilen yanıt ve 1.8 sürümünden itibaren Premium sayfasının kaç kez ve hangi ekrandan açıldığı. Bunlar, uygulamanın ilk açılışta oluşturduğu rastgele bir tanımlayıcıyla gönderilir. Bu tanımlayıcı Apple Kimliğinize ya da herhangi bir reklam tanımlayıcısına bağlı değildir; uygulamayı yeniden kurarsanız değişir. Bildirimlere izin verirseniz bildirim anahtarınızla, giriş yaptıysanız hesap kimliğinizle birlikte saklanır (bkz. "Bildirimler ve mesajlar"). Bunun için üçüncü taraf analitik yazılımı kullanmayız. Biz toplamlara bakarız; sunucumuz da kendi bildirim ve mesajlarımızın kime gideceğini bu sayılara göre seçer. Tek bir kişinin ne okuduğuna bakmayız. Sayılar 400 gün sonra silinir.
+**Anonim kullanım sayıları.** Uygulamayı kaç kişinin kullandığını ve hangi eserlerin okunduğunu görmek için uygulama sunucumuza birkaç sayı gönderir: uygulamanın açıldığı günler, hangi eser sayfalarının açıldığı, "Spotify'da aç"a kaç kez dokunulduğu, hangi quizlerin (puanıyla birlikte) ve hikâyelerin açıldığı ya da bitirildiği, puanlama ve widget kartlarına verilen yanıt ve 1.8 sürümünden itibaren Premium sayfasının kaç kez ve hangi ekrandan açıldığı ile hangi dinleme yollarının ve adımlarının açıldığı ya da tamamlandığı. Bunlar, uygulamanın ilk açılışta oluşturduğu rastgele bir tanımlayıcıyla gönderilir. Bu tanımlayıcı Apple Kimliğinize ya da herhangi bir reklam tanımlayıcısına bağlı değildir; uygulamayı yeniden kurarsanız değişir. Bildirimlere izin verirseniz bildirim anahtarınızla, giriş yaptıysanız hesap kimliğinizle birlikte saklanır (bkz. "Bildirimler ve mesajlar"). Bunun için üçüncü taraf analitik yazılımı kullanmayız. Biz toplamlara bakarız; sunucumuz da kendi bildirim ve mesajlarımızın kime gideceğini bu sayılara göre seçer. Tek bir kişinin ne okuduğuna bakmayız. Sayılar 400 gün sonra silinir.
 
 **Çökme ve performans raporları.** Uygulama çöktüğünde, donduğunda, yavaş açıldığında ya da çok fazla işlemci zamanı veya depolama kullandığında iOS teknik bir rapor hazırlar (Apple’ın MetricKit’i) ve bunu uygulamaya daha sonraki bir açılışta verir; uygulama da raporu sunucumuza gönderir. Raporda uygulamanın ve iOS’un sürümü, cihaz modeli (örneğin “iPhone17,2”) ve hatanın programın neresinde olduğu bulunur; yazdığınız ya da okuduğunuz bir şey, herhangi bir tanımlayıcı ya da hesabınıza bağlı bir bilgi bulunmaz. Bu raporları yalnızca hataları bulup düzeltmek için kullanır, 180 gün sonra sileriz.
 
@@ -34,6 +34,7 @@ Ayarlarınız (dil, tema, günlük hatırlatıcı saati) ve açtığınız eserl
 - uygulamayı kullandığınız dil;
 - hesabın ne zaman açıldığı ve e-posta adresinizin ne zaman doğrulandığı;
 - favori eserleriniz ve onları ne zaman kaydettiğiniz;
+- 1.8 sürümünden itibaren, Dinleme Yolları’nda “Dinledim” diye işaretlediğiniz adımlar ve günleri;
 - hesabınıza tarafımızdan Premium tanımlanıp tanımlanmadığı (örneğin test kullanıcılarına).
 
 **Apple ile giriş.** Apple ile devam ederseniz Apple, bu uygulama için Apple Kimliğinize ait değişmeyen bir tanımlayıcıyı ve doğruladığı e-posta adresinizi bize iletir. E-postanızı gizlemeyi seçebilirsiniz; bu durumda Apple’dan size yönlendirilen özel bir aktarma adresi alırız. Hesabınızı sildiğinizde DailyClassical’ın Apple Kimliğinizle bağlantısını kesebilmek için Apple’ın verdiği bir token’ı da saklarız. Adınızı, şifrenizi ya da Apple Kimliğinizden başka bir bilgiyi almayız.
@@ -60,7 +61,7 @@ E-posta adresinizi doğrulamak ya da şifrenizi sıfırlamak için size kısa bi
 
 ## Bilgilerinizi neden kullanıyoruz
 
-Hesap bilgilerinizi istediğiniz hizmeti sunmak için kullanırız: girişinizi yapmak, favorilerinizi cihazlar arasında korumak ve Premium’a erişiminizi sağlamak. Bildirim anahtarını ve etiketlerini yalnızca kendi bildirim ve mesajlarımızı göndermek için kullanırız. Anonim kullanım sayılarını hangi eserlerin okunduğunu anlamak, kataloğu planlamak ve kendi mesajlarımızı yalnızca ilgilendirdiği kişilere göndermekteki meşru menfaatimiz nedeniyle kime gideceğini seçmek için, çökme ve performans raporlarını hataları düzeltmek için; teknik istek verilerini ve kötüye kullanım sayaçlarını ise hizmeti erişilebilir ve güvenli tutmaktaki meşru menfaatimiz nedeniyle kullanırız. Kanunun bilgi saklamamızı ya da paylaşmamızı gerektirdiği durumlarda bunu yalnızca o ölçüde yaparız. Reklam platformlarına bildirim yapılması 1.8 sürümünden itibaren izninize dayanır. Apple’ın anonim raporları ve daha eski sürümlerdeki ölçüm, kanunun gerektirdiği yerlerde (AB, AEA, Birleşik Krallık ve İsviçre) onayınıza, diğer yerlerde hangi reklamların işe yaradığını bilmekteki meşru menfaatimize dayanır. İkisini de Ayarlar’dan kapatabilirsiniz.
+Hesap bilgilerinizi istediğiniz hizmeti sunmak için kullanırız: girişinizi yapmak, favorilerinizi ve dinleme yollarındaki ilerlemenizi cihazlar arasında korumak ve Premium’a erişiminizi sağlamak. Bildirim anahtarını ve etiketlerini yalnızca kendi bildirim ve mesajlarımızı göndermek için kullanırız. Anonim kullanım sayılarını hangi eserlerin okunduğunu anlamak, kataloğu planlamak ve kendi mesajlarımızı yalnızca ilgilendirdiği kişilere göndermekteki meşru menfaatimiz nedeniyle kime gideceğini seçmek için, çökme ve performans raporlarını hataları düzeltmek için; teknik istek verilerini ve kötüye kullanım sayaçlarını ise hizmeti erişilebilir ve güvenli tutmaktaki meşru menfaatimiz nedeniyle kullanırız. Kanunun bilgi saklamamızı ya da paylaşmamızı gerektirdiği durumlarda bunu yalnızca o ölçüde yaparız. Reklam platformlarına bildirim yapılması 1.8 sürümünden itibaren izninize dayanır. Apple’ın anonim raporları ve daha eski sürümlerdeki ölçüm, kanunun gerektirdiği yerlerde (AB, AEA, Birleşik Krallık ve İsviçre) onayınıza, diğer yerlerde hangi reklamların işe yaradığını bilmekteki meşru menfaatimize dayanır. İkisini de Ayarlar’dan kapatabilirsiniz.
 
 ## Hizmet sağlayıcılar
 
@@ -83,7 +84,7 @@ Sitemizdeki iletişim formuyla bize yazarsanız adınız (verdiyseniz), e-posta 
 
 ## Bilgileri ne kadar süre saklıyoruz
 
-Hesap bilgilerinizi hesabınız olduğu sürece saklarız. Hesabınızı istediğiniz zaman uygulamadan silebilirsiniz (Ayarlar › Hesap › Hesabı sil). Bu durumda e-posta adresiniz, şifre özetiniz ve favorileriniz veritabanımızdan hemen silinir; cihazlarınızın bildirim anahtarları da artık bir hesaba bağlı olmaz. Bildirim anahtarları, Apple geçersiz olduklarını bildirdiği anda (örneğin bildirimleri kapattığınızda ya da uygulamayı sildiğinizde) silinir. Kopyalar kısa bir süre şifreli veritabanı yedeklerinde kalabilir; ardından üzerine yazılır.
+Hesap bilgilerinizi hesabınız olduğu sürece saklarız. Hesabınızı istediğiniz zaman uygulamadan silebilirsiniz (Ayarlar › Hesap › Hesabı sil). Bu durumda e-posta adresiniz, şifre özetiniz, favorileriniz ve dinleme yollarındaki ilerlemeniz veritabanımızdan hemen silinir; cihazlarınızın bildirim anahtarları da artık bir hesaba bağlı olmaz. Bildirim anahtarları, Apple geçersiz olduklarını bildirdiği anda (örneğin bildirimleri kapattığınızda ya da uygulamayı sildiğinizde) silinir. Kopyalar kısa bir süre şifreli veritabanı yedeklerinde kalabilir; ardından üzerine yazılır.
 
 ## Haklarınız
 
